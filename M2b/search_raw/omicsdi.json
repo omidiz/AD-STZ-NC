@@ -1,0 +1,156 @@
+{
+ "OD_STZ_icv": {
+  "query": "streptozotocin AND (intracerebroventricular OR icv) AND omics_type:\"Transcriptomics\"",
+  "count": 4,
+  "results": [
+   {
+    "id": "GSE281803",
+    "source": "geo",
+    "title": "Effect of intrananasally administered deferoxamine in the intracerebroventricular streptozotocin rat model of Alzheimer's disease",
+    "organisms": [
+     "Rattus norvegicus"
+    ]
+   },
+   {
+    "id": "E-GEOD-62013",
+    "source": "biostudies-arrayexpress",
+    "title": "Diabetes and Insulin in Regulation of Brain Cholesterol Metabolism",
+    "organisms": [
+     "Mus musculus"
+    ]
+   },
+   {
+    "id": "GSE272311",
+    "source": "geo",
+    "title": "Hyperglycemia-independent neonatal streptozotocin-induced retinopathy (NSIR) in rats",
+    "organisms": [
+     "Rattus norvegicus"
+    ]
+   },
+   {
+    "id": "GSE137782",
+    "source": "geo",
+    "title": "Endogenous retroviruses are associated with hippocampus-based memory impairment",
+    "organisms": [
+     "Mus musculus"
+    ]
+   }
+  ]
+ },
+ "OD_STZ_hip": {
+  "query": "streptozotocin AND hippocampus AND omics_type:\"Transcriptomics\"",
+  "count": 3,
+  "results": [
+   {
+    "id": "E-GEOD-34451",
+    "source": "biostudies-arrayexpress",
+    "title": "Altered gene expression profiles  in the hippocampus and prefrontal cortex of type 2 diabetic rats",
+    "organisms": [
+     "Rattus norvegicus"
+    ]
+   },
+   {
+    "id": "GSE34451",
+    "source": "geo",
+    "title": "Altered gene expression profiles in the hippocampus and prefrontal cortex of type 2 diabetic rats",
+    "organisms": [
+     "Rattus norvegicus"
+    ]
+   },
+   {
+    "id": "GSE137782",
+    "source": "geo",
+    "title": "Endogenous retroviruses are associated with hippocampus-based memory impairment",
+    "organisms": [
+     "Mus musculus"
+    ]
+   }
+  ]
+ },
+ "OD_NIC_hip": {
+  "query": "nicotine AND hippocampus AND omics_type:\"Transcriptomics\"",
+  "count": 10,
+  "results": [
+   {
+    "id": "E-GEOD-6388",
+    "source": "biostudies-arrayexpress",
+    "title": "Transcription profiling of mouse neocortex and hippocampus kainate- and nicotine-injected juvenile mice",
+    "organisms": [
+     "Mus musculus"
+    ]
+   },
+   {
+    "id": "GSE199661",
+    "source": "geo",
+    "title": "Effects of paternal nicotine taking on gene expression in dorsal hippocampus of drug na\u00efve male offspring",
+    "organisms": [
+     "Rattus norvegicus"
+    ]
+   },
+   {
+    "id": "GSE86828",
+    "source": "geo",
+    "title": "Age- and Nicotine-Associated Gene Expression Changes in the Hippocampus of APP/PS1 Mice",
+    "organisms": [
+     "Mus musculus"
+    ]
+   },
+   {
+    "id": "GSE291083",
+    "source": "geo",
+    "title": "Effect of LPS and Nicotine on gene expression in the hippocampus and PFC",
+    "organisms": [
+     "Mus musculus"
+    ]
+   },
+   {
+    "id": "GSE166311",
+    "source": "geo",
+    "title": "Maternal Nicotine Exposure Alters Hippocampal Microglia Polarization and Promotes Anti-Inflammatory Signaling in Juvenile Offspring in Mice",
+    "organisms": [
+     "Mus musculus"
+    ]
+   },
+   {
+    "id": "E-MEXP-3555",
+    "source": "biostudies-arrayexpress",
+    "title": "Vitamin B6 reduces hippocampal apoptosis in experimental pneumococcal meningitis",
+    "organisms": [
+     "Rattus norvegicus"
+    ]
+   },
+   {
+    "id": "E-GEOD-49684",
+    "source": "biostudies-arrayexpress",
+    "title": "Mouse Fetal Cortical-derived Neurosphere cultures transfected with null control or miRNA-153 mimetic",
+    "organisms": [
+     "Mus musculus"
+    ]
+   },
+   {
+    "id": "GSE272324",
+    "source": "geo",
+    "title": "The cholinergic receptor nicotinic \u03b13 was reduced in the hippocampus of cognitively impaired old mice and upregulated by nicotine and cytisine in HT22 cells",
+    "organisms": [
+     "Mus musculus"
+    ]
+   },
+   {
+    "id": "E-MTAB-11912",
+    "source": "biostudies-arrayexpress",
+    "title": "scRNA-seq of intestinal epithelial organoids derived from human fetal duodenum",
+    "organisms": [
+     "Homo sapiens"
+    ]
+   },
+   {
+    "id": "E-MTAB-13629",
+    "source": "biostudies-arrayexpress",
+    "title": "In vitro modelling of the human embryo implantation niche",
+    "organisms": [
+     "Homo sapiens"
+    ]
+   }
+  ]
+ }
+}

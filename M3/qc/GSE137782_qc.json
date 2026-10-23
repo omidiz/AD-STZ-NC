@@ -1,0 +1,163 @@
+{
+ "dataset": "GSE137782",
+ "file": "GSE137782_wt-veh-vs-stz-protein-coding-gene-counts.csv.gz",
+ "n_rows": 45232,
+ "columns_used": [
+  "Veh1",
+  "Veh2",
+  "STZ1",
+  "STZ2",
+  "STZ3"
+ ],
+ "columns_dropped": [],
+ "non_numeric_cells": 0,
+ "missing_cells": 0,
+ "negative_cells": 0,
+ "non_integer_cells": 0,
+ "duplicate_ids": {
+  "n_ids": 88,
+  "n_rows": 207,
+  "examples": [
+   "1600017P15Rik",
+   "1700030C10Rik",
+   "1810026B05Rik",
+   "4930556M19Rik",
+   "4930594C11Rik",
+   "5430401F13Rik",
+   "A530058N18Rik",
+   "ACEA_U3",
+   "Adora3",
+   "Ankrd23"
+  ]
+ },
+ "all_zero_rows": 14948,
+ "samples": {
+  "Veh1": {
+   "group": "Veh",
+   "batch": "BC7NCLANXX",
+   "animal": "WT-C-1",
+   "library_size": 84383691,
+   "genes_detected_ge1": 26153,
+   "genes_detected_ge10": 20653,
+   "pct_mito": 2.76,
+   "pct_top20_genes": 9.06,
+   "cpm_sex_female": 0.3,
+   "cpm_sex_male": 292.1,
+   "cpm_hippocampus": 1652.5,
+   "cpm_cerebellum": 7.1,
+   "cpm_striatum": 60.9,
+   "cpm_hypothalamus": 0.5,
+   "cpm_choroid_plexus": 1863.5,
+   "cpm_blood": 91.7
+  },
+  "Veh2": {
+   "group": "Veh",
+   "batch": "BC7NCLANXX+BC7FHHANXX",
+   "animal": "WT-C-2 (2 runs merged)",
+   "library_size": 80053392,
+   "genes_detected_ge1": 26395,
+   "genes_detected_ge10": 20864,
+   "pct_mito": 2.7,
+   "pct_top20_genes": 9.31,
+   "cpm_sex_female": 0.2,
+   "cpm_sex_male": 266.2,
+   "cpm_hippocampus": 1503.5,
+   "cpm_cerebellum": 11.5,
+   "cpm_striatum": 71.9,
+   "cpm_hypothalamus": 1.0,
+   "cpm_choroid_plexus": 2988.7,
+   "cpm_blood": 154.9
+  },
+  "STZ1": {
+   "group": "STZ",
+   "batch": "BC7NCLANXX",
+   "animal": "WT-STZ-1",
+   "library_size": 89687657,
+   "genes_detected_ge1": 26662,
+   "genes_detected_ge10": 20976,
+   "pct_mito": 2.85,
+   "pct_top20_genes": 9.31,
+   "cpm_sex_female": 0.1,
+   "cpm_sex_male": 278.8,
+   "cpm_hippocampus": 1369.6,
+   "cpm_cerebellum": 11.6,
+   "cpm_striatum": 49.9,
+   "cpm_hypothalamus": 1.1,
+   "cpm_choroid_plexus": 43.3,
+   "cpm_blood": 84.6
+  },
+  "STZ2": {
+   "group": "STZ",
+   "batch": "BC7NCLANXX",
+   "animal": "WT-STZ-2",
+   "library_size": 82530488,
+   "genes_detected_ge1": 26240,
+   "genes_detected_ge10": 20831,
+   "pct_mito": 2.73,
+   "pct_top20_genes": 9.38,
+   "cpm_sex_female": 0.1,
+   "cpm_sex_male": 275.2,
+   "cpm_hippocampus": 1367.5,
+   "cpm_cerebellum": 11.9,
+   "cpm_striatum": 56.6,
+   "cpm_hypothalamus": 0.5,
+   "cpm_choroid_plexus": 31.4,
+   "cpm_blood": 126.4
+  },
+  "STZ3": {
+   "group": "STZ",
+   "batch": "BC7NCLANXX",
+   "animal": "WT-STZ-3",
+   "library_size": 83665248,
+   "genes_detected_ge1": 26476,
+   "genes_detected_ge10": 20900,
+   "pct_mito": 2.49,
+   "pct_top20_genes": 9.07,
+   "cpm_sex_female": 0.1,
+   "cpm_sex_male": 263.5,
+   "cpm_hippocampus": 1637.2,
+   "cpm_cerebellum": 7.9,
+   "cpm_striatum": 44.0,
+   "cpm_hypothalamus": 0.4,
+   "cpm_choroid_plexus": 109.0,
+   "cpm_blood": 92.6
+  }
+ },
+ "genes_for_pca": 15778,
+ "median_corr_to_others": {
+  "Veh1": 0.9925,
+  "Veh2": 0.9902,
+  "STZ1": 0.9931,
+  "STZ2": 0.9917,
+  "STZ3": 0.9908
+ },
+ "pca_var_explained": [
+  0.482,
+  0.289,
+  0.133,
+  0.095
+ ],
+ "pca_coords": {
+  "Veh1": [
+   -14.84,
+   2.43
+  ],
+  "Veh2": [
+   -20.61,
+   -3.9
+  ],
+  "STZ1": [
+   8.89,
+   9.09
+  ],
+  "STZ2": [
+   12.53,
+   12.23
+  ],
+  "STZ3": [
+   14.03,
+   -19.84
+  ]
+ },
+ "outlier_flags": []
+}

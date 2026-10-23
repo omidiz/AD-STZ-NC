@@ -1,0 +1,37 @@
+{
+ "species": "rat",
+ "sep": "\t",
+ "id_col": 0,
+ "columns": {
+  "17097_Sham_M3B1_rat_100": {
+   "group": "Sham",
+   "batch": "B1",
+   "animal": "100"
+  },
+  "17097_Sham_M3B1_rat_90": {
+   "group": "Sham",
+   "batch": "B1",
+   "animal": "90"
+  },
+  "17097_Sham_M3B2_rat_112": {
+   "group": "Sham",
+   "batch": "B2",
+   "animal": "112"
+  },
+  "17097_STZSal_M3B1_rat_91": {
+   "group": "STZ",
+   "batch": "B1",
+   "animal": "91"
+  },
+  "17097_STZSal_M3B1_rat_101": {
+   "group": "STZ",
+   "batch": "B1",
+   "animal": "101"
+  },
+  "17097_STZSal_M3B2_rat_127": {
+   "group": "STZ",
+   "batch": "B2",
+   "animal": "127"
+  }
+ }
+}

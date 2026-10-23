@@ -1,0 +1,12 @@
+# large or regenerable data
+work/
+**/work/
+*.sra
+*.fastq
+*.fastq.gz
+*.fq.gz
+**/index/
+**/quant/
+__pycache__/
+*.pyc
+.DS_Store

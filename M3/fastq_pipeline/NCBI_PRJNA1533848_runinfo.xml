@@ -1,0 +1,3925 @@
+<?xml version="1.0" encoding="UTF-8"  ?>
+<SraRunInfo>
+<Row>
+<Run>SRR40811350</Run>
+<ReleaseDate>2026-09-23 09:07:06</ReleaseDate>
+<LoadDate>2026-09-23 09:02:15</LoadDate>
+<spots>22203461</spots>
+<bases>6661038300</bases>
+<spots_with_mates>22203461</spots_with_mates>
+<avgLength>300</avgLength>
+<size_MB>4159</size_MB>
+<download_path>https://sra-downloadb.be-md.ncbi.nlm.nih.gov/sos13/sra-pub-zq-1303/SRR040/40811/SRR40811350/SRR40811350.lite.1</download_path>
+<Experiment>SRX35370353</Experiment>
+<LibraryName>library_46</LibraryName>
+<LibraryStrategy>RNA-Seq</LibraryStrategy>
+<LibrarySelection>PCR</LibrarySelection>
+<LibrarySource>TRANSCRIPTOMIC</LibrarySource>
+<LibraryLayout>PAIRED</LibraryLayout>
+<InsertSize>0</InsertSize>
+<InsertDev>0</InsertDev>
+<Platform>ILLUMINA</Platform>
+<Model>Illumina NovaSeq 6000</Model>
+<SRAStudy>SRP739405</SRAStudy>
+<BioProject>PRJNA1533848</BioProject>
+<ProjectID>1533848</ProjectID>
+<Sample>SRS30852696</Sample>
+<BioSample>SAMN63380501</BioSample>
+<SampleType>simple</SampleType>
+<TaxID>10090</TaxID>
+<ScientificName>Mus musculus</ScientificName>
+<SampleName>NW5_HIP</SampleName>
+<Sex>missing</Sex>
+<Tumor>no</Tumor>
+<CenterName>BEIJING LIFE SCIENCE ACADEMY</CenterName>
+<Submission>SRA2549175</Submission>
+<Consent>public</Consent>
+<RunHash>BE134107BBE4E4F2479156442A6C9B71</RunHash>
+<ReadHash>1B04E6163ED7596A8A29D51CA0C55FDA</ReadHash>
+</Row>
+<Row>
+<Run>SRR40811349</Run>
+<ReleaseDate>2026-09-23 09:07:06</ReleaseDate>
+<LoadDate>2026-09-23 09:02:55</LoadDate>
+<spots>22151663</spots>
+<bases>6645498900</bases>
+<spots_with_mates>22151663</spots_with_mates>
+<avgLength>300</avgLength>
+<size_MB>4145</size_MB>
+<download_path>https://sra-downloadb.be-md.ncbi.nlm.nih.gov/sos13/sra-pub-zq-1303/SRR040/40811/SRR40811349/SRR40811349.lite.1</download_path>
+<Experiment>SRX35370354</Experiment>
+<LibraryName>library_47</LibraryName>
+<LibraryStrategy>RNA-Seq</LibraryStrategy>
+<LibrarySelection>PCR</LibrarySelection>
+<LibrarySource>TRANSCRIPTOMIC</LibrarySource>
+<LibraryLayout>PAIRED</LibraryLayout>
+<InsertSize>0</InsertSize>
+<InsertDev>0</InsertDev>
+<Platform>ILLUMINA</Platform>
+<Model>Illumina NovaSeq 6000</Model>
+<SRAStudy>SRP739405</SRAStudy>
+<BioProject>PRJNA1533848</BioProject>
+<ProjectID>1533848</ProjectID>
+<Sample>SRS30852697</Sample>
+<BioSample>SAMN63380502</BioSample>
+<SampleType>simple</SampleType>
+<TaxID>10090</TaxID>
+<ScientificName>Mus musculus</ScientificName>
+<SampleName>NW5_NAc</SampleName>
+<Sex>missing</Sex>
+<Tumor>no</Tumor>
+<CenterName>BEIJING LIFE SCIENCE ACADEMY</CenterName>
+<Submission>SRA2549175</Submission>
+<Consent>public</Consent>
+<RunHash>E127D48A059CF8EDF0204292B7210300</RunHash>
+<ReadHash>46F94967C50244D3E661A3A6F834882E</ReadHash>
+</Row>
+<Row>
+<Run>SRR40811348</Run>
+<ReleaseDate>2026-09-23 09:07:06</ReleaseDate>
+<LoadDate>2026-09-23 09:02:13</LoadDate>
+<spots>22637533</spots>
+<bases>6791259900</bases>
+<spots_with_mates>22637533</spots_with_mates>
+<avgLength>300</avgLength>
+<size_MB>4189</size_MB>
+<download_path>https://sra-downloadb.be-md.ncbi.nlm.nih.gov/sos13/sra-pub-zq-1303/SRR040/40811/SRR40811348/SRR40811348.lite.1</download_path>
+<Experiment>SRX35370355</Experiment>
+<LibraryName>library_48</LibraryName>
+<LibraryStrategy>RNA-Seq</LibraryStrategy>
+<LibrarySelection>PCR</LibrarySelection>
+<LibrarySource>TRANSCRIPTOMIC</LibrarySource>
+<LibraryLayout>PAIRED</LibraryLayout>
+<InsertSize>0</InsertSize>
+<InsertDev>0</InsertDev>
+<Platform>ILLUMINA</Platform>
+<Model>Illumina NovaSeq 6000</Model>
+<SRAStudy>SRP739405</SRAStudy>
+<BioProject>PRJNA1533848</BioProject>
+<ProjectID>1533848</ProjectID>
+<Sample>SRS30852698</Sample>
+<BioSample>SAMN63380503</BioSample>
+<SampleType>simple</SampleType>
+<TaxID>10090</TaxID>
+<ScientificName>Mus musculus</ScientificName>
+<SampleName>NW5_PFC</SampleName>
+<Sex>missing</Sex>
+<Tumor>no</Tumor>
+<CenterName>BEIJING LIFE SCIENCE ACADEMY</CenterName>
+<Submission>SRA2549175</Submission>
+<Consent>public</Consent>
+<RunHash>A8AA54B653BF32722A8213DCA0793429</RunHash>
+<ReadHash>B6AD2A0F7E6225387782C9FAEA97F5B6</ReadHash>
+</Row>
+<Row>
+<Run>SRR40811347</Run>
+<ReleaseDate>2026-09-23 09:03:51</ReleaseDate>
+<LoadDate>2026-09-23 08:57:52</LoadDate>
+<spots>22077212</spots>
+<bases>6623163600</bases>
+<spots_with_mates>22077212</spots_with_mates>
+<avgLength>300</avgLength>
+<size_MB>4135</size_MB>
+<download_path>https://sra-downloadb.be-md.ncbi.nlm.nih.gov/sos13/sra-pub-zq-1303/SRR040/40811/SRR40811347/SRR40811347.lite.1</download_path>
+<Experiment>SRX35370356</Experiment>
+<LibraryName>library_49</LibraryName>
+<LibraryStrategy>RNA-Seq</LibraryStrategy>
+<LibrarySelection>PCR</LibrarySelection>
+<LibrarySource>TRANSCRIPTOMIC</LibrarySource>
+<LibraryLayout>PAIRED</LibraryLayout>
+<InsertSize>0</InsertSize>
+<InsertDev>0</InsertDev>
+<Platform>ILLUMINA</Platform>
+<Model>Illumina NovaSeq 6000</Model>
+<SRAStudy>SRP739405</SRAStudy>
+<BioProject>PRJNA1533848</BioProject>
+<ProjectID>1533848</ProjectID>
+<Sample>SRS30852699</Sample>
+<BioSample>SAMN63380504</BioSample>
+<SampleType>simple</SampleType>
+<TaxID>10090</TaxID>
+<ScientificName>Mus musculus</ScientificName>
+<SampleName>NW5_SN</SampleName>
+<Sex>missing</Sex>
+<Tumor>no</Tumor>
+<CenterName>BEIJING LIFE SCIENCE ACADEMY</CenterName>
+<Submission>SRA2549175</Submission>
+<Consent>public</Consent>
+<RunHash>B2549A39F72A8C828C42AB1C31C27A14</RunHash>
+<ReadHash>9ABD69FDA9D0B70B34F978580FFFF16D</ReadHash>
+</Row>
+<Row>
+<Run>SRR40811346</Run>
+<ReleaseDate>2026-09-23 09:07:06</ReleaseDate>
+<LoadDate>2026-09-23 09:03:52</LoadDate>
+<spots>22021171</spots>
+<bases>6606351300</bases>
+<spots_with_mates>22021171</spots_with_mates>
+<avgLength>300</avgLength>
+<size_MB>4133</size_MB>
+<download_path>https://sra-downloadb.be-md.ncbi.nlm.nih.gov/sos13/sra-pub-zq-1303/SRR040/40811/SRR40811346/SRR40811346.lite.1</download_path>
+<Experiment>SRX35370357</Experiment>
+<LibraryName>library_50</LibraryName>
+<LibraryStrategy>RNA-Seq</LibraryStrategy>
+<LibrarySelection>PCR</LibrarySelection>
+<LibrarySource>TRANSCRIPTOMIC</LibrarySource>
+<LibraryLayout>PAIRED</LibraryLayout>
+<InsertSize>0</InsertSize>
+<InsertDev>0</InsertDev>
+<Platform>ILLUMINA</Platform>
+<Model>Illumina NovaSeq 6000</Model>
+<SRAStudy>SRP739405</SRAStudy>
+<BioProject>PRJNA1533848</BioProject>
+<ProjectID>1533848</ProjectID>
+<Sample>SRS30852700</Sample>
+<BioSample>SAMN63380505</BioSample>
+<SampleType>simple</SampleType>
+<TaxID>10090</TaxID>
+<ScientificName>Mus musculus</ScientificName>
+<SampleName>NW5_VTA</SampleName>
+<Sex>missing</Sex>
+<Tumor>no</Tumor>
+<CenterName>BEIJING LIFE SCIENCE ACADEMY</CenterName>
+<Submission>SRA2549175</Submission>
+<Consent>public</Consent>
+<RunHash>3154FAFFC39046A3AC0AE70699D9F271</RunHash>
+<ReadHash>F38BEF6A60037AD457D09BAE4860108E</ReadHash>
+</Row>
+<Row>
+<Run>SRR40811345</Run>
+<ReleaseDate>2026-09-23 09:07:06</ReleaseDate>
+<LoadDate>2026-09-23 09:03:52</LoadDate>
+<spots>22177937</spots>
+<bases>6653381100</bases>
+<spots_with_mates>22177937</spots_with_mates>
+<avgLength>300</avgLength>
+<size_MB>4299</size_MB>
+<download_path>https://sra-downloadb.be-md.ncbi.nlm.nih.gov/sos13/sra-pub-zq-1303/SRR040/40811/SRR40811345/SRR40811345.lite.1</download_path>
+<Experiment>SRX35370358</Experiment>
+<LibraryName>library_6</LibraryName>
+<LibraryStrategy>RNA-Seq</LibraryStrategy>
+<LibrarySelection>PCR</LibrarySelection>
+<LibrarySource>TRANSCRIPTOMIC</LibrarySource>
+<LibraryLayout>PAIRED</LibraryLayout>
+<InsertSize>0</InsertSize>
+<InsertDev>0</InsertDev>
+<Platform>ILLUMINA</Platform>
+<Model>Illumina NovaSeq 6000</Model>
+<SRAStudy>SRP739405</SRAStudy>
+<BioProject>PRJNA1533848</BioProject>
+<ProjectID>1533848</ProjectID>
+<Sample>SRS30852701</Sample>
+<BioSample>SAMN63380461</BioSample>
+<SampleType>simple</SampleType>
+<TaxID>10090</TaxID>
+<ScientificName>Mus musculus</ScientificName>
+<SampleName>N2_HIP</SampleName>
+<Sex>missing</Sex>
+<Tumor>no</Tumor>
+<CenterName>BEIJING LIFE SCIENCE ACADEMY</CenterName>
+<Submission>SRA2549175</Submission>
+<Consent>public</Consent>
+<RunHash>536C54BBAA2BAD31ACE4FAF042E7175B</RunHash>
+<ReadHash>8DF9262F4066773CAFCDAC09B4A9AC22</ReadHash>
+</Row>
+<Row>
+<Run>SRR40811344</Run>
+<ReleaseDate>2026-09-23 09:07:06</ReleaseDate>
+<LoadDate>2026-09-23 09:02:54</LoadDate>
+<spots>22505445</spots>
+<bases>6751633500</bases>
+<spots_with_mates>22505445</spots_with_mates>
+<avgLength>300</avgLength>
+<size_MB>4348</size_MB>
+<download_path>https://sra-downloadb.be-md.ncbi.nlm.nih.gov/sos13/sra-pub-zq-1303/SRR040/40811/SRR40811344/SRR40811344.lite.1</download_path>
+<Experiment>SRX35370359</Experiment>
+<LibraryName>library_51</LibraryName>
+<LibraryStrategy>RNA-Seq</LibraryStrategy>
+<LibrarySelection>PCR</LibrarySelection>
+<LibrarySource>TRANSCRIPTOMIC</LibrarySource>
+<LibraryLayout>PAIRED</LibraryLayout>
+<InsertSize>0</InsertSize>
+<InsertDev>0</InsertDev>
+<Platform>ILLUMINA</Platform>
+<Model>Illumina NovaSeq 6000</Model>
+<SRAStudy>SRP739405</SRAStudy>
+<BioProject>PRJNA1533848</BioProject>
+<ProjectID>1533848</ProjectID>
+<Sample>SRS30852702</Sample>
+<BioSample>SAMN63380506</BioSample>
+<SampleType>simple</SampleType>
+<TaxID>10090</TaxID>
+<ScientificName>Mus musculus</ScientificName>
+<SampleName>S1_CPU</SampleName>
+<Sex>missing</Sex>
+<Tumor>no</Tumor>
+<CenterName>BEIJING LIFE SCIENCE ACADEMY</CenterName>
+<Submission>SRA2549175</Submission>
+<Consent>public</Consent>
+<RunHash>CE72E32020EDC567F5E5E5BD335DA82D</RunHash>
+<ReadHash>B76176797A3178D36C2EA4A8F8F0F536</ReadHash>
+</Row>
+<Row>
+<Run>SRR40811343</Run>
+<ReleaseDate>2026-09-23 09:07:06</ReleaseDate>
+<LoadDate>2026-09-23 09:02:11</LoadDate>
+<spots>22593594</spots>
+<bases>6778078200</bases>
+<spots_with_mates>22593594</spots_with_mates>
+<avgLength>300</avgLength>
+<size_MB>4393</size_MB>
+<download_path>https://sra-downloadb.be-md.ncbi.nlm.nih.gov/sos13/sra-pub-zq-1303/SRR040/40811/SRR40811343/SRR40811343.lite.1</download_path>
+<Experiment>SRX35370360</Experiment>
+<LibraryName>library_52</LibraryName>
+<LibraryStrategy>RNA-Seq</LibraryStrategy>
+<LibrarySelection>PCR</LibrarySelection>
+<LibrarySource>TRANSCRIPTOMIC</LibrarySource>
+<LibraryLayout>PAIRED</LibraryLayout>
+<InsertSize>0</InsertSize>
+<InsertDev>0</InsertDev>
+<Platform>ILLUMINA</Platform>
+<Model>Illumina NovaSeq 6000</Model>
+<SRAStudy>SRP739405</SRAStudy>
+<BioProject>PRJNA1533848</BioProject>
+<ProjectID>1533848</ProjectID>
+<Sample>SRS30852703</Sample>
+<BioSample>SAMN63380507</BioSample>
+<SampleType>simple</SampleType>
+<TaxID>10090</TaxID>
+<ScientificName>Mus musculus</ScientificName>
+<SampleName>S1_HIP</SampleName>
+<Sex>missing</Sex>
+<Tumor>no</Tumor>
+<CenterName>BEIJING LIFE SCIENCE ACADEMY</CenterName>
+<Submission>SRA2549175</Submission>
+<Consent>public</Consent>
+<RunHash>7870673417E3B06F492F61A3AB6AB5CA</RunHash>
+<ReadHash>529994B1C3CC071F908778EA74D66449</ReadHash>
+</Row>
+<Row>
+<Run>SRR40811342</Run>
+<ReleaseDate>2026-09-23 09:07:06</ReleaseDate>
+<LoadDate>2026-09-23 09:01:52</LoadDate>
+<spots>21532863</spots>
+<bases>6459858900</bases>
+<spots_with_mates>21532863</spots_with_mates>
+<avgLength>300</avgLength>
+<size_MB>4217</size_MB>
+<download_path>https://sra-downloadb.be-md.ncbi.nlm.nih.gov/sos13/sra-pub-zq-1303/SRR040/40811/SRR40811342/SRR40811342.lite.1</download_path>
+<Experiment>SRX35370361</Experiment>
+<LibraryName>library_53</LibraryName>
+<LibraryStrategy>RNA-Seq</LibraryStrategy>
+<LibrarySelection>PCR</LibrarySelection>
+<LibrarySource>TRANSCRIPTOMIC</LibrarySource>
+<LibraryLayout>PAIRED</LibraryLayout>
+<InsertSize>0</InsertSize>
+<InsertDev>0</InsertDev>
+<Platform>ILLUMINA</Platform>
+<Model>Illumina NovaSeq 6000</Model>
+<SRAStudy>SRP739405</SRAStudy>
+<BioProject>PRJNA1533848</BioProject>
+<ProjectID>1533848</ProjectID>
+<Sample>SRS30852704</Sample>
+<BioSample>SAMN63380508</BioSample>
+<SampleType>simple</SampleType>
+<TaxID>10090</TaxID>
+<ScientificName>Mus musculus</ScientificName>
+<SampleName>S1_PFC</SampleName>
+<Sex>missing</Sex>
+<Tumor>no</Tumor>
+<CenterName>BEIJING LIFE SCIENCE ACADEMY</CenterName>
+<Submission>SRA2549175</Submission>
+<Consent>public</Consent>
+<RunHash>98A636266F2E2B9BDE1AC7E4EF737C71</RunHash>
+<ReadHash>DE98DFFDD4D4B6FC2D937748BB6A53A8</ReadHash>
+</Row>
+<Row>
+<Run>SRR40811341</Run>
+<ReleaseDate>2026-09-23 09:07:06</ReleaseDate>
+<LoadDate>2026-09-23 09:03:12</LoadDate>
+<spots>22642548</spots>
+<bases>6792764400</bases>
+<spots_with_mates>22642548</spots_with_mates>
+<avgLength>300</avgLength>
+<size_MB>4432</size_MB>
+<download_path>https://sra-downloadb.be-md.ncbi.nlm.nih.gov/sos13/sra-pub-zq-1303/SRR040/40811/SRR40811341/SRR40811341.lite.1</download_path>
+<Experiment>SRX35370362</Experiment>
+<LibraryName>library_54</LibraryName>
+<LibraryStrategy>RNA-Seq</LibraryStrategy>
+<LibrarySelection>PCR</LibrarySelection>
+<LibrarySource>TRANSCRIPTOMIC</LibrarySource>
+<LibraryLayout>PAIRED</LibraryLayout>
+<InsertSize>0</InsertSize>
+<InsertDev>0</InsertDev>
+<Platform>ILLUMINA</Platform>
+<Model>Illumina NovaSeq 6000</Model>
+<SRAStudy>SRP739405</SRAStudy>
+<BioProject>PRJNA1533848</BioProject>
+<ProjectID>1533848</ProjectID>
+<Sample>SRS30852705</Sample>
+<BioSample>SAMN63380509</BioSample>
+<SampleType>simple</SampleType>
+<TaxID>10090</TaxID>
+<ScientificName>Mus musculus</ScientificName>
+<SampleName>S1_SN</SampleName>
+<Sex>missing</Sex>
+<Tumor>no</Tumor>
+<CenterName>BEIJING LIFE SCIENCE ACADEMY</CenterName>
+<Submission>SRA2549175</Submission>
+<Consent>public</Consent>
+<RunHash>7F278A40CD2D404C5CAA7950F2ED1C63</RunHash>
+<ReadHash>28FADFC9F9C188296CC131DD63FD57C4</ReadHash>
+</Row>
+<Row>
+<Run>SRR40811340</Run>
+<ReleaseDate>2026-09-23 09:07:06</ReleaseDate>
+<LoadDate>2026-09-23 09:03:44</LoadDate>
+<spots>22601842</spots>
+<bases>6780552600</bases>
+<spots_with_mates>22601842</spots_with_mates>
+<avgLength>300</avgLength>
+<size_MB>4371</size_MB>
+<download_path>https://sra-downloadb.be-md.ncbi.nlm.nih.gov/sos13/sra-pub-zq-1303/SRR040/40811/SRR40811340/SRR40811340.lite.1</download_path>
+<Experiment>SRX35370363</Experiment>
+<LibraryName>library_55</LibraryName>
+<LibraryStrategy>RNA-Seq</LibraryStrategy>
+<LibrarySelection>PCR</LibrarySelection>
+<LibrarySource>TRANSCRIPTOMIC</LibrarySource>
+<LibraryLayout>PAIRED</LibraryLayout>
+<InsertSize>0</InsertSize>
+<InsertDev>0</InsertDev>
+<Platform>ILLUMINA</Platform>
+<Model>Illumina NovaSeq 6000</Model>
+<SRAStudy>SRP739405</SRAStudy>
+<BioProject>PRJNA1533848</BioProject>
+<ProjectID>1533848</ProjectID>
+<Sample>SRS30852706</Sample>
+<BioSample>SAMN63380510</BioSample>
+<SampleType>simple</SampleType>
+<TaxID>10090</TaxID>
+<ScientificName>Mus musculus</ScientificName>
+<SampleName>S2_CPU</SampleName>
+<Sex>missing</Sex>
+<Tumor>no</Tumor>
+<CenterName>BEIJING LIFE SCIENCE ACADEMY</CenterName>
+<Submission>SRA2549175</Submission>
+<Consent>public</Consent>
+<RunHash>33A421A1E39D9AB725BFDC93D6573C36</RunHash>
+<ReadHash>1BA96FFD87756C7F0C3CD9DF60DB96EA</ReadHash>
+</Row>
+<Row>
+<Run>SRR40811339</Run>
+<ReleaseDate>2026-09-23 09:07:06</ReleaseDate>
+<LoadDate>2026-09-23 09:01:47</LoadDate>
+<spots>22077420</spots>
+<bases>6623226000</bases>
+<spots_with_mates>22077420</spots_with_mates>
+<avgLength>300</avgLength>
+<size_MB>4293</size_MB>
+<download_path>https://sra-downloadb.be-md.ncbi.nlm.nih.gov/sos13/sra-pub-zq-1303/SRR040/40811/SRR40811339/SRR40811339.lite.1</download_path>
+<Experiment>SRX35370364</Experiment>
+<LibraryName>library_56</LibraryName>
+<LibraryStrategy>RNA-Seq</LibraryStrategy>
+<LibrarySelection>PCR</LibrarySelection>
+<LibrarySource>TRANSCRIPTOMIC</LibrarySource>
+<LibraryLayout>PAIRED</LibraryLayout>
+<InsertSize>0</InsertSize>
+<InsertDev>0</InsertDev>
+<Platform>ILLUMINA</Platform>
+<Model>Illumina NovaSeq 6000</Model>
+<SRAStudy>SRP739405</SRAStudy>
+<BioProject>PRJNA1533848</BioProject>
+<ProjectID>1533848</ProjectID>
+<Sample>SRS30852707</Sample>
+<BioSample>SAMN63380511</BioSample>
+<SampleType>simple</SampleType>
+<TaxID>10090</TaxID>
+<ScientificName>Mus musculus</ScientificName>
+<SampleName>S2_HIP</SampleName>
+<Sex>missing</Sex>
+<Tumor>no</Tumor>
+<CenterName>BEIJING LIFE SCIENCE ACADEMY</CenterName>
+<Submission>SRA2549175</Submission>
+<Consent>public</Consent>
+<RunHash>C3A81F7272D4F90C1BF7EFA1765D54DB</RunHash>
+<ReadHash>E686F732FA892D15ED8B230E7827A188</ReadHash>
+</Row>
+<Row>
+<Run>SRR40811338</Run>
+<ReleaseDate>2026-09-23 09:07:06</ReleaseDate>
+<LoadDate>2026-09-23 09:02:32</LoadDate>
+<spots>22674287</spots>
+<bases>6802286100</bases>
+<spots_with_mates>22674287</spots_with_mates>
+<avgLength>300</avgLength>
+<size_MB>4478</size_MB>
+<download_path>https://sra-downloadb.be-md.ncbi.nlm.nih.gov/sos13/sra-pub-zq-1303/SRR040/40811/SRR40811338/SRR40811338.lite.1</download_path>
+<Experiment>SRX35370365</Experiment>
+<LibraryName>library_57</LibraryName>
+<LibraryStrategy>RNA-Seq</LibraryStrategy>
+<LibrarySelection>PCR</LibrarySelection>
+<LibrarySource>TRANSCRIPTOMIC</LibrarySource>
+<LibraryLayout>PAIRED</LibraryLayout>
+<InsertSize>0</InsertSize>
+<InsertDev>0</InsertDev>
+<Platform>ILLUMINA</Platform>
+<Model>Illumina NovaSeq 6000</Model>
+<SRAStudy>SRP739405</SRAStudy>
+<BioProject>PRJNA1533848</BioProject>
+<ProjectID>1533848</ProjectID>
+<Sample>SRS30852708</Sample>
+<BioSample>SAMN63380512</BioSample>
+<SampleType>simple</SampleType>
+<TaxID>10090</TaxID>
+<ScientificName>Mus musculus</ScientificName>
+<SampleName>S2_PFC</SampleName>
+<Sex>missing</Sex>
+<Tumor>no</Tumor>
+<CenterName>BEIJING LIFE SCIENCE ACADEMY</CenterName>
+<Submission>SRA2549175</Submission>
+<Consent>public</Consent>
+<RunHash>5267ADE928BE98AF494BCAA7D11C1EA1</RunHash>
+<ReadHash>106C4E9AFBE39B8376A0EF61ADDBC912</ReadHash>
+</Row>
+<Row>
+<Run>SRR40811337</Run>
+<ReleaseDate>2026-09-23 09:07:06</ReleaseDate>
+<LoadDate>2026-09-23 09:02:20</LoadDate>
+<spots>22274922</spots>
+<bases>6682476600</bases>
+<spots_with_mates>22274922</spots_with_mates>
+<avgLength>300</avgLength>
+<size_MB>4379</size_MB>
+<download_path>https://sra-downloadb.be-md.ncbi.nlm.nih.gov/sos13/sra-pub-zq-1303/SRR040/40811/SRR40811337/SRR40811337.lite.1</download_path>
+<Experiment>SRX35370366</Experiment>
+<LibraryName>library_58</LibraryName>
+<LibraryStrategy>RNA-Seq</LibraryStrategy>
+<LibrarySelection>PCR</LibrarySelection>
+<LibrarySource>TRANSCRIPTOMIC</LibrarySource>
+<LibraryLayout>PAIRED</LibraryLayout>
+<InsertSize>0</InsertSize>
+<InsertDev>0</InsertDev>
+<Platform>ILLUMINA</Platform>
+<Model>Illumina NovaSeq 6000</Model>
+<SRAStudy>SRP739405</SRAStudy>
+<BioProject>PRJNA1533848</BioProject>
+<ProjectID>1533848</ProjectID>
+<Sample>SRS30852709</Sample>
+<BioSample>SAMN63380513</BioSample>
+<SampleType>simple</SampleType>
+<TaxID>10090</TaxID>
+<ScientificName>Mus musculus</ScientificName>
+<SampleName>S2_SN</SampleName>
+<Sex>missing</Sex>
+<Tumor>no</Tumor>
+<CenterName>BEIJING LIFE SCIENCE ACADEMY</CenterName>
+<Submission>SRA2549175</Submission>
+<Consent>public</Consent>
+<RunHash>854D1E52BE489459495727153F3136A5</RunHash>
+<ReadHash>5F50447D3EFBC6B0466EB71601CCE595</ReadHash>
+</Row>
+<Row>
+<Run>SRR40811336</Run>
+<ReleaseDate>2026-09-23 09:07:06</ReleaseDate>
+<LoadDate>2026-09-23 09:01:04</LoadDate>
+<spots>19279226</spots>
+<bases>5783767800</bases>
+<spots_with_mates>19279226</spots_with_mates>
+<avgLength>300</avgLength>
+<size_MB>3728</size_MB>
+<download_path>https://sra-downloadb.be-md.ncbi.nlm.nih.gov/sos13/sra-pub-zq-1303/SRR040/40811/SRR40811336/SRR40811336.lite.1</download_path>
+<Experiment>SRX35370367</Experiment>
+<LibraryName>library_59</LibraryName>
+<LibraryStrategy>RNA-Seq</LibraryStrategy>
+<LibrarySelection>PCR</LibrarySelection>
+<LibrarySource>TRANSCRIPTOMIC</LibrarySource>
+<LibraryLayout>PAIRED</LibraryLayout>
+<InsertSize>0</InsertSize>
+<InsertDev>0</InsertDev>
+<Platform>ILLUMINA</Platform>
+<Model>Illumina NovaSeq 6000</Model>
+<SRAStudy>SRP739405</SRAStudy>
+<BioProject>PRJNA1533848</BioProject>
+<ProjectID>1533848</ProjectID>
+<Sample>SRS30852710</Sample>
+<BioSample>SAMN63380514</BioSample>
+<SampleType>simple</SampleType>
+<TaxID>10090</TaxID>
+<ScientificName>Mus musculus</ScientificName>
+<SampleName>S3_CPU</SampleName>
+<Sex>missing</Sex>
+<Tumor>no</Tumor>
+<CenterName>BEIJING LIFE SCIENCE ACADEMY</CenterName>
+<Submission>SRA2549175</Submission>
+<Consent>public</Consent>
+<RunHash>03B516F43273DB2394C9BA4C58AEEF1D</RunHash>
+<ReadHash>FF81467F14FC751366F8E3DEDF8B15F0</ReadHash>
+</Row>
+<Row>
+<Run>SRR40811335</Run>
+<ReleaseDate>2026-09-23 09:07:06</ReleaseDate>
+<LoadDate>2026-09-23 09:03:52</LoadDate>
+<spots>22653943</spots>
+<bases>6796182900</bases>
+<spots_with_mates>22653943</spots_with_mates>
+<avgLength>300</avgLength>
+<size_MB>4405</size_MB>
+<download_path>https://sra-downloadb.be-md.ncbi.nlm.nih.gov/sos13/sra-pub-zq-1303/SRR040/40811/SRR40811335/SRR40811335.lite.1</download_path>
+<Experiment>SRX35370368</Experiment>
+<LibraryName>library_60</LibraryName>
+<LibraryStrategy>RNA-Seq</LibraryStrategy>
+<LibrarySelection>PCR</LibrarySelection>
+<LibrarySource>TRANSCRIPTOMIC</LibrarySource>
+<LibraryLayout>PAIRED</LibraryLayout>
+<InsertSize>0</InsertSize>
+<InsertDev>0</InsertDev>
+<Platform>ILLUMINA</Platform>
+<Model>Illumina NovaSeq 6000</Model>
+<SRAStudy>SRP739405</SRAStudy>
+<BioProject>PRJNA1533848</BioProject>
+<ProjectID>1533848</ProjectID>
+<Sample>SRS30852711</Sample>
+<BioSample>SAMN63380515</BioSample>
+<SampleType>simple</SampleType>
+<TaxID>10090</TaxID>
+<ScientificName>Mus musculus</ScientificName>
+<SampleName>S3_HIP</SampleName>
+<Sex>missing</Sex>
+<Tumor>no</Tumor>
+<CenterName>BEIJING LIFE SCIENCE ACADEMY</CenterName>
+<Submission>SRA2549175</Submission>
+<Consent>public</Consent>
+<RunHash>588D0798EA51A98EF1BA32B16349B6F3</RunHash>
+<ReadHash>33226A96DBA343410531ABE2BD41BBCD</ReadHash>
+</Row>
+<Row>
+<Run>SRR40811334</Run>
+<ReleaseDate>2026-09-23 09:03:51</ReleaseDate>
+<LoadDate>2026-09-23 08:57:54</LoadDate>
+<spots>22344794</spots>
+<bases>6703438200</bases>
+<spots_with_mates>22344794</spots_with_mates>
+<avgLength>300</avgLength>
+<size_MB>4375</size_MB>
+<download_path>https://sra-downloadb.be-md.ncbi.nlm.nih.gov/sos13/sra-pub-zq-1303/SRR040/40811/SRR40811334/SRR40811334.lite.1</download_path>
+<Experiment>SRX35370369</Experiment>
+<LibraryName>library_7</LibraryName>
+<LibraryStrategy>RNA-Seq</LibraryStrategy>
+<LibrarySelection>PCR</LibrarySelection>
+<LibrarySource>TRANSCRIPTOMIC</LibrarySource>
+<LibraryLayout>PAIRED</LibraryLayout>
+<InsertSize>0</InsertSize>
+<InsertDev>0</InsertDev>
+<Platform>ILLUMINA</Platform>
+<Model>Illumina NovaSeq 6000</Model>
+<SRAStudy>SRP739405</SRAStudy>
+<BioProject>PRJNA1533848</BioProject>
+<ProjectID>1533848</ProjectID>
+<Sample>SRS30852712</Sample>
+<BioSample>SAMN63380462</BioSample>
+<SampleType>simple</SampleType>
+<TaxID>10090</TaxID>
+<ScientificName>Mus musculus</ScientificName>
+<SampleName>N2_PFC</SampleName>
+<Sex>missing</Sex>
+<Tumor>no</Tumor>
+<CenterName>BEIJING LIFE SCIENCE ACADEMY</CenterName>
+<Submission>SRA2549175</Submission>
+<Consent>public</Consent>
+<RunHash>04B0A9440B8B63D8956F711BEEA72A9D</RunHash>
+<ReadHash>6275652CECC1F6FEC19B1281490606A5</ReadHash>
+</Row>
+<Row>
+<Run>SRR40811333</Run>
+<ReleaseDate>2026-09-23 09:07:06</ReleaseDate>
+<LoadDate>2026-09-23 09:02:45</LoadDate>
+<spots>22184353</spots>
+<bases>6655305900</bases>
+<spots_with_mates>22184353</spots_with_mates>
+<avgLength>300</avgLength>
+<size_MB>4357</size_MB>
+<download_path>https://sra-downloadb.be-md.ncbi.nlm.nih.gov/sos13/sra-pub-zq-1303/SRR040/40811/SRR40811333/SRR40811333.lite.1</download_path>
+<Experiment>SRX35370370</Experiment>
+<LibraryName>library_61</LibraryName>
+<LibraryStrategy>RNA-Seq</LibraryStrategy>
+<LibrarySelection>PCR</LibrarySelection>
+<LibrarySource>TRANSCRIPTOMIC</LibrarySource>
+<LibraryLayout>PAIRED</LibraryLayout>
+<InsertSize>0</InsertSize>
+<InsertDev>0</InsertDev>
+<Platform>ILLUMINA</Platform>
+<Model>Illumina NovaSeq 6000</Model>
+<SRAStudy>SRP739405</SRAStudy>
+<BioProject>PRJNA1533848</BioProject>
+<ProjectID>1533848</ProjectID>
+<Sample>SRS30852713</Sample>
+<BioSample>SAMN63380516</BioSample>
+<SampleType>simple</SampleType>
+<TaxID>10090</TaxID>
+<ScientificName>Mus musculus</ScientificName>
+<SampleName>S3_PFC</SampleName>
+<Sex>missing</Sex>
+<Tumor>no</Tumor>
+<CenterName>BEIJING LIFE SCIENCE ACADEMY</CenterName>
+<Submission>SRA2549175</Submission>
+<Consent>public</Consent>
+<RunHash>26ED3DCB8F02C23B9E38A18CA8DE8FA6</RunHash>
+<ReadHash>BB1C7D49C9493194B8A959C645C39A96</ReadHash>
+</Row>
+<Row>
+<Run>SRR40811332</Run>
+<ReleaseDate>2026-09-23 09:07:06</ReleaseDate>
+<LoadDate>2026-09-23 09:04:14</LoadDate>
+<spots>22122628</spots>
+<bases>6636788400</bases>
+<spots_with_mates>22122628</spots_with_mates>
+<avgLength>300</avgLength>
+<size_MB>4328</size_MB>
+<download_path>https://sra-downloadb.be-md.ncbi.nlm.nih.gov/sos13/sra-pub-zq-1303/SRR040/40811/SRR40811332/SRR40811332.lite.1</download_path>
+<Experiment>SRX35370371</Experiment>
+<LibraryName>library_62</LibraryName>
+<LibraryStrategy>RNA-Seq</LibraryStrategy>
+<LibrarySelection>PCR</LibrarySelection>
+<LibrarySource>TRANSCRIPTOMIC</LibrarySource>
+<LibraryLayout>PAIRED</LibraryLayout>
+<InsertSize>0</InsertSize>
+<InsertDev>0</InsertDev>
+<Platform>ILLUMINA</Platform>
+<Model>Illumina NovaSeq 6000</Model>
+<SRAStudy>SRP739405</SRAStudy>
+<BioProject>PRJNA1533848</BioProject>
+<ProjectID>1533848</ProjectID>
+<Sample>SRS30852714</Sample>
+<BioSample>SAMN63380517</BioSample>
+<SampleType>simple</SampleType>
+<TaxID>10090</TaxID>
+<ScientificName>Mus musculus</ScientificName>
+<SampleName>S3_SN</SampleName>
+<Sex>missing</Sex>
+<Tumor>no</Tumor>
+<CenterName>BEIJING LIFE SCIENCE ACADEMY</CenterName>
+<Submission>SRA2549175</Submission>
+<Consent>public</Consent>
+<RunHash>B384379DF87657C38673D0E132D5B70F</RunHash>
+<ReadHash>44C6A4F6813E445D43F581859ED5694A</ReadHash>
+</Row>
+<Row>
+<Run>SRR40811331</Run>
+<ReleaseDate>2026-09-23 09:07:06</ReleaseDate>
+<LoadDate>2026-09-23 09:03:10</LoadDate>
+<spots>23344909</spots>
+<bases>7003472700</bases>
+<spots_with_mates>23344909</spots_with_mates>
+<avgLength>300</avgLength>
+<size_MB>4534</size_MB>
+<download_path>https://sra-downloadb.be-md.ncbi.nlm.nih.gov/sos13/sra-pub-zq-1303/SRR040/40811/SRR40811331/SRR40811331.lite.1</download_path>
+<Experiment>SRX35370372</Experiment>
+<LibraryName>library_63</LibraryName>
+<LibraryStrategy>RNA-Seq</LibraryStrategy>
+<LibrarySelection>PCR</LibrarySelection>
+<LibrarySource>TRANSCRIPTOMIC</LibrarySource>
+<LibraryLayout>PAIRED</LibraryLayout>
+<InsertSize>0</InsertSize>
+<InsertDev>0</InsertDev>
+<Platform>ILLUMINA</Platform>
+<Model>Illumina NovaSeq 6000</Model>
+<SRAStudy>SRP739405</SRAStudy>
+<BioProject>PRJNA1533848</BioProject>
+<ProjectID>1533848</ProjectID>
+<Sample>SRS30852715</Sample>
+<BioSample>SAMN63380518</BioSample>
+<SampleType>simple</SampleType>
+<TaxID>10090</TaxID>
+<ScientificName>Mus musculus</ScientificName>
+<SampleName>S4_CPU</SampleName>
+<Sex>missing</Sex>
+<Tumor>no</Tumor>
+<CenterName>BEIJING LIFE SCIENCE ACADEMY</CenterName>
+<Submission>SRA2549175</Submission>
+<Consent>public</Consent>
+<RunHash>02C0E16E47DA6B6BC5DB51BCA5AFDF9B</RunHash>
+<ReadHash>6DFC48B06806024CB156AFD48C9293EA</ReadHash>
+</Row>
+<Row>
+<Run>SRR40811330</Run>
+<ReleaseDate>2026-09-23 09:07:06</ReleaseDate>
+<LoadDate>2026-09-23 09:02:30</LoadDate>
+<spots>21931704</spots>
+<bases>6579511200</bases>
+<spots_with_mates>21931704</spots_with_mates>
+<avgLength>300</avgLength>
+<size_MB>4260</size_MB>
+<download_path>https://sra-downloadb.be-md.ncbi.nlm.nih.gov/sos13/sra-pub-zq-1303/SRR040/40811/SRR40811330/SRR40811330.lite.1</download_path>
+<Experiment>SRX35370373</Experiment>
+<LibraryName>library_64</LibraryName>
+<LibraryStrategy>RNA-Seq</LibraryStrategy>
+<LibrarySelection>PCR</LibrarySelection>
+<LibrarySource>TRANSCRIPTOMIC</LibrarySource>
+<LibraryLayout>PAIRED</LibraryLayout>
+<InsertSize>0</InsertSize>
+<InsertDev>0</InsertDev>
+<Platform>ILLUMINA</Platform>
+<Model>Illumina NovaSeq 6000</Model>
+<SRAStudy>SRP739405</SRAStudy>
+<BioProject>PRJNA1533848</BioProject>
+<ProjectID>1533848</ProjectID>
+<Sample>SRS30852716</Sample>
+<BioSample>SAMN63380519</BioSample>
+<SampleType>simple</SampleType>
+<TaxID>10090</TaxID>
+<ScientificName>Mus musculus</ScientificName>
+<SampleName>S4_HIP</SampleName>
+<Sex>missing</Sex>
+<Tumor>no</Tumor>
+<CenterName>BEIJING LIFE SCIENCE ACADEMY</CenterName>
+<Submission>SRA2549175</Submission>
+<Consent>public</Consent>
+<RunHash>E981E6525EFC25E6D639782BDB168C85</RunHash>
+<ReadHash>6055F9E04C8AFF321472BAE6E4A6AF87</ReadHash>
+</Row>
+<Row>
+<Run>SRR40811329</Run>
+<ReleaseDate>2026-09-23 09:07:06</ReleaseDate>
+<LoadDate>2026-09-23 09:02:22</LoadDate>
+<spots>21980686</spots>
+<bases>6594205800</bases>
+<spots_with_mates>21980686</spots_with_mates>
+<avgLength>300</avgLength>
+<size_MB>4317</size_MB>
+<download_path>https://sra-downloadb.be-md.ncbi.nlm.nih.gov/sos13/sra-pub-zq-1303/SRR040/40811/SRR40811329/SRR40811329.lite.1</download_path>
+<Experiment>SRX35370374</Experiment>
+<LibraryName>library_65</LibraryName>
+<LibraryStrategy>RNA-Seq</LibraryStrategy>
+<LibrarySelection>PCR</LibrarySelection>
+<LibrarySource>TRANSCRIPTOMIC</LibrarySource>
+<LibraryLayout>PAIRED</LibraryLayout>
+<InsertSize>0</InsertSize>
+<InsertDev>0</InsertDev>
+<Platform>ILLUMINA</Platform>
+<Model>Illumina NovaSeq 6000</Model>
+<SRAStudy>SRP739405</SRAStudy>
+<BioProject>PRJNA1533848</BioProject>
+<ProjectID>1533848</ProjectID>
+<Sample>SRS30852717</Sample>
+<BioSample>SAMN63380520</BioSample>
+<SampleType>simple</SampleType>
+<TaxID>10090</TaxID>
+<ScientificName>Mus musculus</ScientificName>
+<SampleName>S4_PFC</SampleName>
+<Sex>missing</Sex>
+<Tumor>no</Tumor>
+<CenterName>BEIJING LIFE SCIENCE ACADEMY</CenterName>
+<Submission>SRA2549175</Submission>
+<Consent>public</Consent>
+<RunHash>7254BC7A3B2BC29F202D55F54B48FD26</RunHash>
+<ReadHash>800305938FDCA4FB4A91534EFB8DE551</ReadHash>
+</Row>
+<Row>
+<Run>SRR40811328</Run>
+<ReleaseDate>2026-09-23 09:07:06</ReleaseDate>
+<LoadDate>2026-09-23 09:02:11</LoadDate>
+<spots>22072440</spots>
+<bases>6621732000</bases>
+<spots_with_mates>22072440</spots_with_mates>
+<avgLength>300</avgLength>
+<size_MB>4278</size_MB>
+<download_path>https://sra-downloadb.be-md.ncbi.nlm.nih.gov/sos13/sra-pub-zq-1303/SRR040/40811/SRR40811328/SRR40811328.lite.1</download_path>
+<Experiment>SRX35370375</Experiment>
+<LibraryName>library_66</LibraryName>
+<LibraryStrategy>RNA-Seq</LibraryStrategy>
+<LibrarySelection>PCR</LibrarySelection>
+<LibrarySource>TRANSCRIPTOMIC</LibrarySource>
+<LibraryLayout>PAIRED</LibraryLayout>
+<InsertSize>0</InsertSize>
+<InsertDev>0</InsertDev>
+<Platform>ILLUMINA</Platform>
+<Model>Illumina NovaSeq 6000</Model>
+<SRAStudy>SRP739405</SRAStudy>
+<BioProject>PRJNA1533848</BioProject>
+<ProjectID>1533848</ProjectID>
+<Sample>SRS30852718</Sample>
+<BioSample>SAMN63380521</BioSample>
+<SampleType>simple</SampleType>
+<TaxID>10090</TaxID>
+<ScientificName>Mus musculus</ScientificName>
+<SampleName>S4_SN</SampleName>
+<Sex>missing</Sex>
+<Tumor>no</Tumor>
+<CenterName>BEIJING LIFE SCIENCE ACADEMY</CenterName>
+<Submission>SRA2549175</Submission>
+<Consent>public</Consent>
+<RunHash>7D44B9E676850C1C818F22FA992D28ED</RunHash>
+<ReadHash>A803DD84AB2C757E1632714381237727</ReadHash>
+</Row>
+<Row>
+<Run>SRR40811327</Run>
+<ReleaseDate>2026-09-23 09:07:06</ReleaseDate>
+<LoadDate>2026-09-23 09:01:36</LoadDate>
+<spots>22096128</spots>
+<bases>6628838400</bases>
+<spots_with_mates>22096128</spots_with_mates>
+<avgLength>300</avgLength>
+<size_MB>4145</size_MB>
+<download_path>https://sra-downloadb.be-md.ncbi.nlm.nih.gov/sos13/sra-pub-zq-1303/SRR040/40811/SRR40811327/SRR40811327.lite.1</download_path>
+<Experiment>SRX35370376</Experiment>
+<LibraryName>library_67</LibraryName>
+<LibraryStrategy>RNA-Seq</LibraryStrategy>
+<LibrarySelection>PCR</LibrarySelection>
+<LibrarySource>TRANSCRIPTOMIC</LibrarySource>
+<LibraryLayout>PAIRED</LibraryLayout>
+<InsertSize>0</InsertSize>
+<InsertDev>0</InsertDev>
+<Platform>ILLUMINA</Platform>
+<Model>Illumina NovaSeq 6000</Model>
+<SRAStudy>SRP739405</SRAStudy>
+<BioProject>PRJNA1533848</BioProject>
+<ProjectID>1533848</ProjectID>
+<Sample>SRS30852719</Sample>
+<BioSample>SAMN63380522</BioSample>
+<SampleType>simple</SampleType>
+<TaxID>10090</TaxID>
+<ScientificName>Mus musculus</ScientificName>
+<SampleName>S5_CPU</SampleName>
+<Sex>missing</Sex>
+<Tumor>no</Tumor>
+<CenterName>BEIJING LIFE SCIENCE ACADEMY</CenterName>
+<Submission>SRA2549175</Submission>
+<Consent>public</Consent>
+<RunHash>1772A8442D2F3E469FEB3D516A3C365C</RunHash>
+<ReadHash>30430DBDC043CE5B439CB64685008339</ReadHash>
+</Row>
+<Row>
+<Run>SRR40811326</Run>
+<ReleaseDate>2026-09-23 09:11:34</ReleaseDate>
+<LoadDate>2026-09-23 09:05:28</LoadDate>
+<spots>22133058</spots>
+<bases>6639917400</bases>
+<spots_with_mates>22133058</spots_with_mates>
+<avgLength>300</avgLength>
+<size_MB>4160</size_MB>
+<download_path>https://sra-downloadb.be-md.ncbi.nlm.nih.gov/sos13/sra-pub-zq-1303/SRR040/40811/SRR40811326/SRR40811326.lite.1</download_path>
+<Experiment>SRX35370377</Experiment>
+<LibraryName>library_68</LibraryName>
+<LibraryStrategy>RNA-Seq</LibraryStrategy>
+<LibrarySelection>PCR</LibrarySelection>
+<LibrarySource>TRANSCRIPTOMIC</LibrarySource>
+<LibraryLayout>PAIRED</LibraryLayout>
+<InsertSize>0</InsertSize>
+<InsertDev>0</InsertDev>
+<Platform>ILLUMINA</Platform>
+<Model>Illumina NovaSeq 6000</Model>
+<SRAStudy>SRP739405</SRAStudy>
+<BioProject>PRJNA1533848</BioProject>
+<ProjectID>1533848</ProjectID>
+<Sample>SRS30852720</Sample>
+<BioSample>SAMN63380523</BioSample>
+<SampleType>simple</SampleType>
+<TaxID>10090</TaxID>
+<ScientificName>Mus musculus</ScientificName>
+<SampleName>S5_HIP</SampleName>
+<Sex>missing</Sex>
+<Tumor>no</Tumor>
+<CenterName>BEIJING LIFE SCIENCE ACADEMY</CenterName>
+<Submission>SRA2549175</Submission>
+<Consent>public</Consent>
+<RunHash>62C6A0830C5A92736E29E13C95FCCDFD</RunHash>
+<ReadHash>AA5E9393E9BB71F84F0081AE07E95094</ReadHash>
+</Row>
+<Row>
+<Run>SRR40811325</Run>
+<ReleaseDate>2026-09-23 09:07:06</ReleaseDate>
+<LoadDate>2026-09-23 09:01:47</LoadDate>
+<spots>22103158</spots>
+<bases>6630947400</bases>
+<spots_with_mates>22103158</spots_with_mates>
+<avgLength>300</avgLength>
+<size_MB>4135</size_MB>
+<download_path>https://sra-downloadb.be-md.ncbi.nlm.nih.gov/sos13/sra-pub-zq-1303/SRR040/40811/SRR40811325/SRR40811325.lite.1</download_path>
+<Experiment>SRX35370378</Experiment>
+<LibraryName>library_69</LibraryName>
+<LibraryStrategy>RNA-Seq</LibraryStrategy>
+<LibrarySelection>PCR</LibrarySelection>
+<LibrarySource>TRANSCRIPTOMIC</LibrarySource>
+<LibraryLayout>PAIRED</LibraryLayout>
+<InsertSize>0</InsertSize>
+<InsertDev>0</InsertDev>
+<Platform>ILLUMINA</Platform>
+<Model>Illumina NovaSeq 6000</Model>
+<SRAStudy>SRP739405</SRAStudy>
+<BioProject>PRJNA1533848</BioProject>
+<ProjectID>1533848</ProjectID>
+<Sample>SRS30852721</Sample>
+<BioSample>SAMN63380524</BioSample>
+<SampleType>simple</SampleType>
+<TaxID>10090</TaxID>
+<ScientificName>Mus musculus</ScientificName>
+<SampleName>S5_PFC</SampleName>
+<Sex>missing</Sex>
+<Tumor>no</Tumor>
+<CenterName>BEIJING LIFE SCIENCE ACADEMY</CenterName>
+<Submission>SRA2549175</Submission>
+<Consent>public</Consent>
+<RunHash>7DB879A1128CA70658D4731DC1ABF8EC</RunHash>
+<ReadHash>806E94874ED08CF7E7DA6A91323133A6</ReadHash>
+</Row>
+<Row>
+<Run>SRR40811324</Run>
+<ReleaseDate>2026-09-23 09:07:06</ReleaseDate>
+<LoadDate>2026-09-23 09:02:30</LoadDate>
+<spots>22681418</spots>
+<bases>6804425400</bases>
+<spots_with_mates>22681418</spots_with_mates>
+<avgLength>300</avgLength>
+<size_MB>4240</size_MB>
+<download_path>https://sra-downloadb.be-md.ncbi.nlm.nih.gov/sos13/sra-pub-zq-1303/SRR040/40811/SRR40811324/SRR40811324.lite.1</download_path>
+<Experiment>SRX35370379</Experiment>
+<LibraryName>library_70</LibraryName>
+<LibraryStrategy>RNA-Seq</LibraryStrategy>
+<LibrarySelection>PCR</LibrarySelection>
+<LibrarySource>TRANSCRIPTOMIC</LibrarySource>
+<LibraryLayout>PAIRED</LibraryLayout>
+<InsertSize>0</InsertSize>
+<InsertDev>0</InsertDev>
+<Platform>ILLUMINA</Platform>
+<Model>Illumina NovaSeq 6000</Model>
+<SRAStudy>SRP739405</SRAStudy>
+<BioProject>PRJNA1533848</BioProject>
+<ProjectID>1533848</ProjectID>
+<Sample>SRS30852722</Sample>
+<BioSample>SAMN63380525</BioSample>
+<SampleType>simple</SampleType>
+<TaxID>10090</TaxID>
+<ScientificName>Mus musculus</ScientificName>
+<SampleName>S5_SN</SampleName>
+<Sex>missing</Sex>
+<Tumor>no</Tumor>
+<CenterName>BEIJING LIFE SCIENCE ACADEMY</CenterName>
+<Submission>SRA2549175</Submission>
+<Consent>public</Consent>
+<RunHash>BBB807BA5089D5D01C0BD0B0C962F9D8</RunHash>
+<ReadHash>8915B0BB3205993A85E7DF0463A5BAB9</ReadHash>
+</Row>
+<Row>
+<Run>SRR40811323</Run>
+<ReleaseDate>2026-09-23 09:07:06</ReleaseDate>
+<LoadDate>2026-09-23 09:00:15</LoadDate>
+<spots>22476859</spots>
+<bases>6743057700</bases>
+<spots_with_mates>22476859</spots_with_mates>
+<avgLength>300</avgLength>
+<size_MB>4394</size_MB>
+<download_path>https://sra-downloadb.be-md.ncbi.nlm.nih.gov/sos13/sra-pub-zq-1303/SRR040/40811/SRR40811323/SRR40811323.lite.1</download_path>
+<Experiment>SRX35370380</Experiment>
+<LibraryName>library_8</LibraryName>
+<LibraryStrategy>RNA-Seq</LibraryStrategy>
+<LibrarySelection>PCR</LibrarySelection>
+<LibrarySource>TRANSCRIPTOMIC</LibrarySource>
+<LibraryLayout>PAIRED</LibraryLayout>
+<InsertSize>0</InsertSize>
+<InsertDev>0</InsertDev>
+<Platform>ILLUMINA</Platform>
+<Model>Illumina NovaSeq 6000</Model>
+<SRAStudy>SRP739405</SRAStudy>
+<BioProject>PRJNA1533848</BioProject>
+<ProjectID>1533848</ProjectID>
+<Sample>SRS30852723</Sample>
+<BioSample>SAMN63380463</BioSample>
+<SampleType>simple</SampleType>
+<TaxID>10090</TaxID>
+<ScientificName>Mus musculus</ScientificName>
+<SampleName>N2_SN</SampleName>
+<Sex>missing</Sex>
+<Tumor>no</Tumor>
+<CenterName>BEIJING LIFE SCIENCE ACADEMY</CenterName>
+<Submission>SRA2549175</Submission>
+<Consent>public</Consent>
+<RunHash>5391BBC30FB31B9EB3B7B3B43B99AEB1</RunHash>
+<ReadHash>E521E4633594353D67239B5937F899DD</ReadHash>
+</Row>
+<Row>
+<Run>SRR40811322</Run>
+<ReleaseDate>2026-09-23 09:03:51</ReleaseDate>
+<LoadDate>2026-09-23 09:00:04</LoadDate>
+<spots>23039669</spots>
+<bases>6911900700</bases>
+<spots_with_mates>23039669</spots_with_mates>
+<avgLength>300</avgLength>
+<size_MB>4457</size_MB>
+<download_path>https://sra-downloadb.be-md.ncbi.nlm.nih.gov/sos13/sra-pub-zq-1303/SRR040/40811/SRR40811322/SRR40811322.lite.1</download_path>
+<Experiment>SRX35370381</Experiment>
+<LibraryName>library_71</LibraryName>
+<LibraryStrategy>RNA-Seq</LibraryStrategy>
+<LibrarySelection>PCR</LibrarySelection>
+<LibrarySource>TRANSCRIPTOMIC</LibrarySource>
+<LibraryLayout>PAIRED</LibraryLayout>
+<InsertSize>0</InsertSize>
+<InsertDev>0</InsertDev>
+<Platform>ILLUMINA</Platform>
+<Model>Illumina NovaSeq 6000</Model>
+<SRAStudy>SRP739405</SRAStudy>
+<BioProject>PRJNA1533848</BioProject>
+<ProjectID>1533848</ProjectID>
+<Sample>SRS30852724</Sample>
+<BioSample>SAMN63380526</BioSample>
+<SampleType>simple</SampleType>
+<TaxID>10090</TaxID>
+<ScientificName>Mus musculus</ScientificName>
+<SampleName>SW1_CPU</SampleName>
+<Sex>missing</Sex>
+<Tumor>no</Tumor>
+<CenterName>BEIJING LIFE SCIENCE ACADEMY</CenterName>
+<Submission>SRA2549175</Submission>
+<Consent>public</Consent>
+<RunHash>B0C3F655E174FC378801324EF2396696</RunHash>
+<ReadHash>D8BFB71D61F168D287F47E38AB865E2B</ReadHash>
+</Row>
+<Row>
+<Run>SRR40811321</Run>
+<ReleaseDate>2026-09-23 09:07:06</ReleaseDate>
+<LoadDate>2026-09-23 09:02:19</LoadDate>
+<spots>22674106</spots>
+<bases>6802231800</bases>
+<spots_with_mates>22674106</spots_with_mates>
+<avgLength>300</avgLength>
+<size_MB>4400</size_MB>
+<download_path>https://sra-downloadb.be-md.ncbi.nlm.nih.gov/sos13/sra-pub-zq-1303/SRR040/40811/SRR40811321/SRR40811321.lite.1</download_path>
+<Experiment>SRX35370382</Experiment>
+<LibraryName>library_72</LibraryName>
+<LibraryStrategy>RNA-Seq</LibraryStrategy>
+<LibrarySelection>PCR</LibrarySelection>
+<LibrarySource>TRANSCRIPTOMIC</LibrarySource>
+<LibraryLayout>PAIRED</LibraryLayout>
+<InsertSize>0</InsertSize>
+<InsertDev>0</InsertDev>
+<Platform>ILLUMINA</Platform>
+<Model>Illumina NovaSeq 6000</Model>
+<SRAStudy>SRP739405</SRAStudy>
+<BioProject>PRJNA1533848</BioProject>
+<ProjectID>1533848</ProjectID>
+<Sample>SRS30852725</Sample>
+<BioSample>SAMN63380527</BioSample>
+<SampleType>simple</SampleType>
+<TaxID>10090</TaxID>
+<ScientificName>Mus musculus</ScientificName>
+<SampleName>SW1_HIP</SampleName>
+<Sex>missing</Sex>
+<Tumor>no</Tumor>
+<CenterName>BEIJING LIFE SCIENCE ACADEMY</CenterName>
+<Submission>SRA2549175</Submission>
+<Consent>public</Consent>
+<RunHash>935CA30BC6C215ECE59C5D92BA559744</RunHash>
+<ReadHash>4A7BB102245DB06F4D51265F85068AE2</ReadHash>
+</Row>
+<Row>
+<Run>SRR40811320</Run>
+<ReleaseDate>2026-09-23 09:07:06</ReleaseDate>
+<LoadDate>2026-09-23 09:02:20</LoadDate>
+<spots>22700500</spots>
+<bases>6810150000</bases>
+<spots_with_mates>22700500</spots_with_mates>
+<avgLength>300</avgLength>
+<size_MB>4430</size_MB>
+<download_path>https://sra-downloadb.be-md.ncbi.nlm.nih.gov/sos13/sra-pub-zq-1303/SRR040/40811/SRR40811320/SRR40811320.lite.1</download_path>
+<Experiment>SRX35370383</Experiment>
+<LibraryName>library_73</LibraryName>
+<LibraryStrategy>RNA-Seq</LibraryStrategy>
+<LibrarySelection>PCR</LibrarySelection>
+<LibrarySource>TRANSCRIPTOMIC</LibrarySource>
+<LibraryLayout>PAIRED</LibraryLayout>
+<InsertSize>0</InsertSize>
+<InsertDev>0</InsertDev>
+<Platform>ILLUMINA</Platform>
+<Model>Illumina NovaSeq 6000</Model>
+<SRAStudy>SRP739405</SRAStudy>
+<BioProject>PRJNA1533848</BioProject>
+<ProjectID>1533848</ProjectID>
+<Sample>SRS30852726</Sample>
+<BioSample>SAMN63380528</BioSample>
+<SampleType>simple</SampleType>
+<TaxID>10090</TaxID>
+<ScientificName>Mus musculus</ScientificName>
+<SampleName>SW1_NAc</SampleName>
+<Sex>missing</Sex>
+<Tumor>no</Tumor>
+<CenterName>BEIJING LIFE SCIENCE ACADEMY</CenterName>
+<Submission>SRA2549175</Submission>
+<Consent>public</Consent>
+<RunHash>B678E551873BE756657557CD5212CE9B</RunHash>
+<ReadHash>AED0F6D5C6C761A057B4898E887B236B</ReadHash>
+</Row>
+<Row>
+<Run>SRR40811319</Run>
+<ReleaseDate>2026-09-23 09:07:06</ReleaseDate>
+<LoadDate>2026-09-23 09:00:23</LoadDate>
+<spots>22166779</spots>
+<bases>6650033700</bases>
+<spots_with_mates>22166779</spots_with_mates>
+<avgLength>300</avgLength>
+<size_MB>4350</size_MB>
+<download_path>https://sra-downloadb.be-md.ncbi.nlm.nih.gov/sos13/sra-pub-zq-1303/SRR040/40811/SRR40811319/SRR40811319.lite.1</download_path>
+<Experiment>SRX35370384</Experiment>
+<LibraryName>library_74</LibraryName>
+<LibraryStrategy>RNA-Seq</LibraryStrategy>
+<LibrarySelection>PCR</LibrarySelection>
+<LibrarySource>TRANSCRIPTOMIC</LibrarySource>
+<LibraryLayout>PAIRED</LibraryLayout>
+<InsertSize>0</InsertSize>
+<InsertDev>0</InsertDev>
+<Platform>ILLUMINA</Platform>
+<Model>Illumina NovaSeq 6000</Model>
+<SRAStudy>SRP739405</SRAStudy>
+<BioProject>PRJNA1533848</BioProject>
+<ProjectID>1533848</ProjectID>
+<Sample>SRS30852727</Sample>
+<BioSample>SAMN63380529</BioSample>
+<SampleType>simple</SampleType>
+<TaxID>10090</TaxID>
+<ScientificName>Mus musculus</ScientificName>
+<SampleName>SW1_PFC</SampleName>
+<Sex>missing</Sex>
+<Tumor>no</Tumor>
+<CenterName>BEIJING LIFE SCIENCE ACADEMY</CenterName>
+<Submission>SRA2549175</Submission>
+<Consent>public</Consent>
+<RunHash>B95A707BF87229924580FFB6A4F965C0</RunHash>
+<ReadHash>112233D8FB07C01DC237B59C1EDA9A00</ReadHash>
+</Row>
+<Row>
+<Run>SRR40811318</Run>
+<ReleaseDate>2026-09-23 09:11:34</ReleaseDate>
+<LoadDate>2026-09-23 09:04:26</LoadDate>
+<spots>22333311</spots>
+<bases>6699993300</bases>
+<spots_with_mates>22333311</spots_with_mates>
+<avgLength>300</avgLength>
+<size_MB>4335</size_MB>
+<download_path>https://sra-downloadb.be-md.ncbi.nlm.nih.gov/sos13/sra-pub-zq-1303/SRR040/40811/SRR40811318/SRR40811318.lite.1</download_path>
+<Experiment>SRX35370385</Experiment>
+<LibraryName>library_75</LibraryName>
+<LibraryStrategy>RNA-Seq</LibraryStrategy>
+<LibrarySelection>PCR</LibrarySelection>
+<LibrarySource>TRANSCRIPTOMIC</LibrarySource>
+<LibraryLayout>PAIRED</LibraryLayout>
+<InsertSize>0</InsertSize>
+<InsertDev>0</InsertDev>
+<Platform>ILLUMINA</Platform>
+<Model>Illumina NovaSeq 6000</Model>
+<SRAStudy>SRP739405</SRAStudy>
+<BioProject>PRJNA1533848</BioProject>
+<ProjectID>1533848</ProjectID>
+<Sample>SRS30852728</Sample>
+<BioSample>SAMN63380530</BioSample>
+<SampleType>simple</SampleType>
+<TaxID>10090</TaxID>
+<ScientificName>Mus musculus</ScientificName>
+<SampleName>SW1_SN</SampleName>
+<Sex>missing</Sex>
+<Tumor>no</Tumor>
+<CenterName>BEIJING LIFE SCIENCE ACADEMY</CenterName>
+<Submission>SRA2549175</Submission>
+<Consent>public</Consent>
+<RunHash>584FD148703863EE2B2957B80EEE0968</RunHash>
+<ReadHash>D1F17E50D64CD37F0EA3E098CA7A3938</ReadHash>
+</Row>
+<Row>
+<Run>SRR40811317</Run>
+<ReleaseDate>2026-09-23 09:03:51</ReleaseDate>
+<LoadDate>2026-09-23 08:57:34</LoadDate>
+<spots>22006959</spots>
+<bases>6602087700</bases>
+<spots_with_mates>22006959</spots_with_mates>
+<avgLength>300</avgLength>
+<size_MB>4311</size_MB>
+<download_path>https://sra-downloadb.be-md.ncbi.nlm.nih.gov/sos13/sra-pub-zq-1303/SRR040/40811/SRR40811317/SRR40811317.lite.1</download_path>
+<Experiment>SRX35370386</Experiment>
+<LibraryName>library_76</LibraryName>
+<LibraryStrategy>RNA-Seq</LibraryStrategy>
+<LibrarySelection>PCR</LibrarySelection>
+<LibrarySource>TRANSCRIPTOMIC</LibrarySource>
+<LibraryLayout>PAIRED</LibraryLayout>
+<InsertSize>0</InsertSize>
+<InsertDev>0</InsertDev>
+<Platform>ILLUMINA</Platform>
+<Model>Illumina NovaSeq 6000</Model>
+<SRAStudy>SRP739405</SRAStudy>
+<BioProject>PRJNA1533848</BioProject>
+<ProjectID>1533848</ProjectID>
+<Sample>SRS30852729</Sample>
+<BioSample>SAMN63380531</BioSample>
+<SampleType>simple</SampleType>
+<TaxID>10090</TaxID>
+<ScientificName>Mus musculus</ScientificName>
+<SampleName>SW1_VTA</SampleName>
+<Sex>missing</Sex>
+<Tumor>no</Tumor>
+<CenterName>BEIJING LIFE SCIENCE ACADEMY</CenterName>
+<Submission>SRA2549175</Submission>
+<Consent>public</Consent>
+<RunHash>895E6A5EC2DAE402F6A4AB7738C031F1</RunHash>
+<ReadHash>501843C770CE5FD45F286CCC898D822D</ReadHash>
+</Row>
+<Row>
+<Run>SRR40811316</Run>
+<ReleaseDate>2026-09-23 09:07:06</ReleaseDate>
+<LoadDate>2026-09-23 09:01:53</LoadDate>
+<spots>21956279</spots>
+<bases>6586883700</bases>
+<spots_with_mates>21956279</spots_with_mates>
+<avgLength>300</avgLength>
+<size_MB>4271</size_MB>
+<download_path>https://sra-downloadb.be-md.ncbi.nlm.nih.gov/sos13/sra-pub-zq-1303/SRR040/40811/SRR40811316/SRR40811316.lite.1</download_path>
+<Experiment>SRX35370387</Experiment>
+<LibraryName>library_77</LibraryName>
+<LibraryStrategy>RNA-Seq</LibraryStrategy>
+<LibrarySelection>PCR</LibrarySelection>
+<LibrarySource>TRANSCRIPTOMIC</LibrarySource>
+<LibraryLayout>PAIRED</LibraryLayout>
+<InsertSize>0</InsertSize>
+<InsertDev>0</InsertDev>
+<Platform>ILLUMINA</Platform>
+<Model>Illumina NovaSeq 6000</Model>
+<SRAStudy>SRP739405</SRAStudy>
+<BioProject>PRJNA1533848</BioProject>
+<ProjectID>1533848</ProjectID>
+<Sample>SRS30852730</Sample>
+<BioSample>SAMN63380532</BioSample>
+<SampleType>simple</SampleType>
+<TaxID>10090</TaxID>
+<ScientificName>Mus musculus</ScientificName>
+<SampleName>SW2_CPU</SampleName>
+<Sex>missing</Sex>
+<Tumor>no</Tumor>
+<CenterName>BEIJING LIFE SCIENCE ACADEMY</CenterName>
+<Submission>SRA2549175</Submission>
+<Consent>public</Consent>
+<RunHash>C65B50340B9C241B8E5F51BA8186F221</RunHash>
+<ReadHash>FF084C366FE8B8104FED215B86431E26</ReadHash>
+</Row>
+<Row>
+<Run>SRR40811315</Run>
+<ReleaseDate>2026-09-23 09:11:34</ReleaseDate>
+<LoadDate>2026-09-23 09:04:59</LoadDate>
+<spots>22680782</spots>
+<bases>6804234600</bases>
+<spots_with_mates>22680782</spots_with_mates>
+<avgLength>300</avgLength>
+<size_MB>4392</size_MB>
+<download_path>https://sra-downloadb.be-md.ncbi.nlm.nih.gov/sos13/sra-pub-zq-1303/SRR040/40811/SRR40811315/SRR40811315.lite.1</download_path>
+<Experiment>SRX35370388</Experiment>
+<LibraryName>library_78</LibraryName>
+<LibraryStrategy>RNA-Seq</LibraryStrategy>
+<LibrarySelection>PCR</LibrarySelection>
+<LibrarySource>TRANSCRIPTOMIC</LibrarySource>
+<LibraryLayout>PAIRED</LibraryLayout>
+<InsertSize>0</InsertSize>
+<InsertDev>0</InsertDev>
+<Platform>ILLUMINA</Platform>
+<Model>Illumina NovaSeq 6000</Model>
+<SRAStudy>SRP739405</SRAStudy>
+<BioProject>PRJNA1533848</BioProject>
+<ProjectID>1533848</ProjectID>
+<Sample>SRS30852731</Sample>
+<BioSample>SAMN63380533</BioSample>
+<SampleType>simple</SampleType>
+<TaxID>10090</TaxID>
+<ScientificName>Mus musculus</ScientificName>
+<SampleName>SW2_HIP</SampleName>
+<Sex>missing</Sex>
+<Tumor>no</Tumor>
+<CenterName>BEIJING LIFE SCIENCE ACADEMY</CenterName>
+<Submission>SRA2549175</Submission>
+<Consent>public</Consent>
+<RunHash>68CAC194A0079E6DAA4656F97A24E079</RunHash>
+<ReadHash>41884852815F8442921EB2AC5B732D4A</ReadHash>
+</Row>
+<Row>
+<Run>SRR40811314</Run>
+<ReleaseDate>2026-09-23 09:07:06</ReleaseDate>
+<LoadDate>2026-09-23 09:01:50</LoadDate>
+<spots>21921445</spots>
+<bases>6576433500</bases>
+<spots_with_mates>21921445</spots_with_mates>
+<avgLength>300</avgLength>
+<size_MB>4264</size_MB>
+<download_path>https://sra-downloadb.be-md.ncbi.nlm.nih.gov/sos13/sra-pub-zq-1303/SRR040/40811/SRR40811314/SRR40811314.lite.1</download_path>
+<Experiment>SRX35370389</Experiment>
+<LibraryName>library_79</LibraryName>
+<LibraryStrategy>RNA-Seq</LibraryStrategy>
+<LibrarySelection>PCR</LibrarySelection>
+<LibrarySource>TRANSCRIPTOMIC</LibrarySource>
+<LibraryLayout>PAIRED</LibraryLayout>
+<InsertSize>0</InsertSize>
+<InsertDev>0</InsertDev>
+<Platform>ILLUMINA</Platform>
+<Model>Illumina NovaSeq 6000</Model>
+<SRAStudy>SRP739405</SRAStudy>
+<BioProject>PRJNA1533848</BioProject>
+<ProjectID>1533848</ProjectID>
+<Sample>SRS30852732</Sample>
+<BioSample>SAMN63380534</BioSample>
+<SampleType>simple</SampleType>
+<TaxID>10090</TaxID>
+<ScientificName>Mus musculus</ScientificName>
+<SampleName>SW2_NAc</SampleName>
+<Sex>missing</Sex>
+<Tumor>no</Tumor>
+<CenterName>BEIJING LIFE SCIENCE ACADEMY</CenterName>
+<Submission>SRA2549175</Submission>
+<Consent>public</Consent>
+<RunHash>35DFD2180B6DBD08FCC95DA341BC8F48</RunHash>
+<ReadHash>6375059120B660DCF416360153EF353A</ReadHash>
+</Row>
+<Row>
+<Run>SRR40811313</Run>
+<ReleaseDate>2026-09-23 09:07:06</ReleaseDate>
+<LoadDate>2026-09-23 09:01:28</LoadDate>
+<spots>22131508</spots>
+<bases>6639452400</bases>
+<spots_with_mates>22131508</spots_with_mates>
+<avgLength>300</avgLength>
+<size_MB>4339</size_MB>
+<download_path>https://sra-downloadb.be-md.ncbi.nlm.nih.gov/sos13/sra-pub-zq-1303/SRR040/40811/SRR40811313/SRR40811313.lite.1</download_path>
+<Experiment>SRX35370390</Experiment>
+<LibraryName>library_80</LibraryName>
+<LibraryStrategy>RNA-Seq</LibraryStrategy>
+<LibrarySelection>PCR</LibrarySelection>
+<LibrarySource>TRANSCRIPTOMIC</LibrarySource>
+<LibraryLayout>PAIRED</LibraryLayout>
+<InsertSize>0</InsertSize>
+<InsertDev>0</InsertDev>
+<Platform>ILLUMINA</Platform>
+<Model>Illumina NovaSeq 6000</Model>
+<SRAStudy>SRP739405</SRAStudy>
+<BioProject>PRJNA1533848</BioProject>
+<ProjectID>1533848</ProjectID>
+<Sample>SRS30852733</Sample>
+<BioSample>SAMN63380535</BioSample>
+<SampleType>simple</SampleType>
+<TaxID>10090</TaxID>
+<ScientificName>Mus musculus</ScientificName>
+<SampleName>SW2_PFC</SampleName>
+<Sex>missing</Sex>
+<Tumor>no</Tumor>
+<CenterName>BEIJING LIFE SCIENCE ACADEMY</CenterName>
+<Submission>SRA2549175</Submission>
+<Consent>public</Consent>
+<RunHash>62314271A3C75CDC5D307137EA7D5849</RunHash>
+<ReadHash>57D455BB30ED6A219A58FB0AC8DE6617</ReadHash>
+</Row>
+<Row>
+<Run>SRR40811312</Run>
+<ReleaseDate>2026-09-23 09:07:06</ReleaseDate>
+<LoadDate>2026-09-23 09:02:44</LoadDate>
+<spots>22267735</spots>
+<bases>6680320500</bases>
+<spots_with_mates>22267735</spots_with_mates>
+<avgLength>300</avgLength>
+<size_MB>4327</size_MB>
+<download_path>https://sra-downloadb.be-md.ncbi.nlm.nih.gov/sos13/sra-pub-zq-1303/SRR040/40811/SRR40811312/SRR40811312.lite.1</download_path>
+<Experiment>SRX35370391</Experiment>
+<LibraryName>library_9</LibraryName>
+<LibraryStrategy>RNA-Seq</LibraryStrategy>
+<LibrarySelection>PCR</LibrarySelection>
+<LibrarySource>TRANSCRIPTOMIC</LibrarySource>
+<LibraryLayout>PAIRED</LibraryLayout>
+<InsertSize>0</InsertSize>
+<InsertDev>0</InsertDev>
+<Platform>ILLUMINA</Platform>
+<Model>Illumina NovaSeq 6000</Model>
+<SRAStudy>SRP739405</SRAStudy>
+<BioProject>PRJNA1533848</BioProject>
+<ProjectID>1533848</ProjectID>
+<Sample>SRS30852734</Sample>
+<BioSample>SAMN63380464</BioSample>
+<SampleType>simple</SampleType>
+<TaxID>10090</TaxID>
+<ScientificName>Mus musculus</ScientificName>
+<SampleName>N3_CPU</SampleName>
+<Sex>missing</Sex>
+<Tumor>no</Tumor>
+<CenterName>BEIJING LIFE SCIENCE ACADEMY</CenterName>
+<Submission>SRA2549175</Submission>
+<Consent>public</Consent>
+<RunHash>263B3BA288C81E8D0A523A5D11D1F3F9</RunHash>
+<ReadHash>34215746CF1858DED997813D80DFB8BD</ReadHash>
+</Row>
+<Row>
+<Run>SRR40811311</Run>
+<ReleaseDate>2026-09-23 09:07:06</ReleaseDate>
+<LoadDate>2026-09-23 09:01:25</LoadDate>
+<spots>21936473</spots>
+<bases>6580941900</bases>
+<spots_with_mates>21936473</spots_with_mates>
+<avgLength>300</avgLength>
+<size_MB>4254</size_MB>
+<download_path>https://sra-downloadb.be-md.ncbi.nlm.nih.gov/sos13/sra-pub-zq-1303/SRR040/40811/SRR40811311/SRR40811311.lite.1</download_path>
+<Experiment>SRX35370392</Experiment>
+<LibraryName>library_81</LibraryName>
+<LibraryStrategy>RNA-Seq</LibraryStrategy>
+<LibrarySelection>PCR</LibrarySelection>
+<LibrarySource>TRANSCRIPTOMIC</LibrarySource>
+<LibraryLayout>PAIRED</LibraryLayout>
+<InsertSize>0</InsertSize>
+<InsertDev>0</InsertDev>
+<Platform>ILLUMINA</Platform>
+<Model>Illumina NovaSeq 6000</Model>
+<SRAStudy>SRP739405</SRAStudy>
+<BioProject>PRJNA1533848</BioProject>
+<ProjectID>1533848</ProjectID>
+<Sample>SRS30852735</Sample>
+<BioSample>SAMN63380536</BioSample>
+<SampleType>simple</SampleType>
+<TaxID>10090</TaxID>
+<ScientificName>Mus musculus</ScientificName>
+<SampleName>SW2_SN</SampleName>
+<Sex>missing</Sex>
+<Tumor>no</Tumor>
+<CenterName>BEIJING LIFE SCIENCE ACADEMY</CenterName>
+<Submission>SRA2549175</Submission>
+<Consent>public</Consent>
+<RunHash>FAA332FFF076FE560301C286212FF32A</RunHash>
+<ReadHash>EE43F7454120633DFAE62186F9626DB8</ReadHash>
+</Row>
+<Row>
+<Run>SRR40811310</Run>
+<ReleaseDate>2026-09-23 09:07:06</ReleaseDate>
+<LoadDate>2026-09-23 09:03:02</LoadDate>
+<spots>22708019</spots>
+<bases>6812405700</bases>
+<spots_with_mates>22708019</spots_with_mates>
+<avgLength>300</avgLength>
+<size_MB>4463</size_MB>
+<download_path>https://sra-downloadb.be-md.ncbi.nlm.nih.gov/sos13/sra-pub-zq-1303/SRR040/40811/SRR40811310/SRR40811310.lite.1</download_path>
+<Experiment>SRX35370393</Experiment>
+<LibraryName>library_82</LibraryName>
+<LibraryStrategy>RNA-Seq</LibraryStrategy>
+<LibrarySelection>PCR</LibrarySelection>
+<LibrarySource>TRANSCRIPTOMIC</LibrarySource>
+<LibraryLayout>PAIRED</LibraryLayout>
+<InsertSize>0</InsertSize>
+<InsertDev>0</InsertDev>
+<Platform>ILLUMINA</Platform>
+<Model>Illumina NovaSeq 6000</Model>
+<SRAStudy>SRP739405</SRAStudy>
+<BioProject>PRJNA1533848</BioProject>
+<ProjectID>1533848</ProjectID>
+<Sample>SRS30852736</Sample>
+<BioSample>SAMN63380537</BioSample>
+<SampleType>simple</SampleType>
+<TaxID>10090</TaxID>
+<ScientificName>Mus musculus</ScientificName>
+<SampleName>SW2_VTA</SampleName>
+<Sex>missing</Sex>
+<Tumor>no</Tumor>
+<CenterName>BEIJING LIFE SCIENCE ACADEMY</CenterName>
+<Submission>SRA2549175</Submission>
+<Consent>public</Consent>
+<RunHash>4A1110E013F904D50138B8BA0412FE71</RunHash>
+<ReadHash>55A41E15423811D54CC081A12DC20302</ReadHash>
+</Row>
+<Row>
+<Run>SRR40811309</Run>
+<ReleaseDate>2026-09-23 09:07:06</ReleaseDate>
+<LoadDate>2026-09-23 09:01:26</LoadDate>
+<spots>22160154</spots>
+<bases>6648046200</bases>
+<spots_with_mates>22160154</spots_with_mates>
+<avgLength>300</avgLength>
+<size_MB>4158</size_MB>
+<download_path>https://sra-downloadb.be-md.ncbi.nlm.nih.gov/sos13/sra-pub-zq-1303/SRR040/40811/SRR40811309/SRR40811309.lite.1</download_path>
+<Experiment>SRX35370394</Experiment>
+<LibraryName>library_83</LibraryName>
+<LibraryStrategy>RNA-Seq</LibraryStrategy>
+<LibrarySelection>PCR</LibrarySelection>
+<LibrarySource>TRANSCRIPTOMIC</LibrarySource>
+<LibraryLayout>PAIRED</LibraryLayout>
+<InsertSize>0</InsertSize>
+<InsertDev>0</InsertDev>
+<Platform>ILLUMINA</Platform>
+<Model>Illumina NovaSeq 6000</Model>
+<SRAStudy>SRP739405</SRAStudy>
+<BioProject>PRJNA1533848</BioProject>
+<ProjectID>1533848</ProjectID>
+<Sample>SRS30852737</Sample>
+<BioSample>SAMN63380538</BioSample>
+<SampleType>simple</SampleType>
+<TaxID>10090</TaxID>
+<ScientificName>Mus musculus</ScientificName>
+<SampleName>SW3_CPU</SampleName>
+<Sex>missing</Sex>
+<Tumor>no</Tumor>
+<CenterName>BEIJING LIFE SCIENCE ACADEMY</CenterName>
+<Submission>SRA2549175</Submission>
+<Consent>public</Consent>
+<RunHash>9A75F1380DAB724BBE2BAC6E5C8A5067</RunHash>
+<ReadHash>0175A928536E96BEA9963A77A0F91A0C</ReadHash>
+</Row>
+<Row>
+<Run>SRR40811308</Run>
+<ReleaseDate>2026-09-23 09:07:06</ReleaseDate>
+<LoadDate>2026-09-23 09:01:16</LoadDate>
+<spots>22195278</spots>
+<bases>6658583400</bases>
+<spots_with_mates>22195278</spots_with_mates>
+<avgLength>300</avgLength>
+<size_MB>4148</size_MB>
+<download_path>https://sra-downloadb.be-md.ncbi.nlm.nih.gov/sos13/sra-pub-zq-1303/SRR040/40811/SRR40811308/SRR40811308.lite.1</download_path>
+<Experiment>SRX35370395</Experiment>
+<LibraryName>library_84</LibraryName>
+<LibraryStrategy>RNA-Seq</LibraryStrategy>
+<LibrarySelection>PCR</LibrarySelection>
+<LibrarySource>TRANSCRIPTOMIC</LibrarySource>
+<LibraryLayout>PAIRED</LibraryLayout>
+<InsertSize>0</InsertSize>
+<InsertDev>0</InsertDev>
+<Platform>ILLUMINA</Platform>
+<Model>Illumina NovaSeq 6000</Model>
+<SRAStudy>SRP739405</SRAStudy>
+<BioProject>PRJNA1533848</BioProject>
+<ProjectID>1533848</ProjectID>
+<Sample>SRS30852738</Sample>
+<BioSample>SAMN63380539</BioSample>
+<SampleType>simple</SampleType>
+<TaxID>10090</TaxID>
+<ScientificName>Mus musculus</ScientificName>
+<SampleName>SW3_HIP</SampleName>
+<Sex>missing</Sex>
+<Tumor>no</Tumor>
+<CenterName>BEIJING LIFE SCIENCE ACADEMY</CenterName>
+<Submission>SRA2549175</Submission>
+<Consent>public</Consent>
+<RunHash>AD4410FEA433BD52342F02E0284CF561</RunHash>
+<ReadHash>36A66697A068B785B668CB7889C7CFE3</ReadHash>
+</Row>
+<Row>
+<Run>SRR40811307</Run>
+<ReleaseDate>2026-09-23 09:03:51</ReleaseDate>
+<LoadDate>2026-09-23 08:58:51</LoadDate>
+<spots>22184576</spots>
+<bases>6655372800</bases>
+<spots_with_mates>22184576</spots_with_mates>
+<avgLength>300</avgLength>
+<size_MB>4152</size_MB>
+<download_path>https://sra-downloadb.be-md.ncbi.nlm.nih.gov/sos13/sra-pub-zq-1303/SRR040/40811/SRR40811307/SRR40811307.lite.1</download_path>
+<Experiment>SRX35370396</Experiment>
+<LibraryName>library_85</LibraryName>
+<LibraryStrategy>RNA-Seq</LibraryStrategy>
+<LibrarySelection>PCR</LibrarySelection>
+<LibrarySource>TRANSCRIPTOMIC</LibrarySource>
+<LibraryLayout>PAIRED</LibraryLayout>
+<InsertSize>0</InsertSize>
+<InsertDev>0</InsertDev>
+<Platform>ILLUMINA</Platform>
+<Model>Illumina NovaSeq 6000</Model>
+<SRAStudy>SRP739405</SRAStudy>
+<BioProject>PRJNA1533848</BioProject>
+<ProjectID>1533848</ProjectID>
+<Sample>SRS30852739</Sample>
+<BioSample>SAMN63380540</BioSample>
+<SampleType>simple</SampleType>
+<TaxID>10090</TaxID>
+<ScientificName>Mus musculus</ScientificName>
+<SampleName>SW3_NAc</SampleName>
+<Sex>missing</Sex>
+<Tumor>no</Tumor>
+<CenterName>BEIJING LIFE SCIENCE ACADEMY</CenterName>
+<Submission>SRA2549175</Submission>
+<Consent>public</Consent>
+<RunHash>BC109DACF3F379FF8B78600F844F7C10</RunHash>
+<ReadHash>F5D3AADE71749AF69D1A98794D187AF8</ReadHash>
+</Row>
+<Row>
+<Run>SRR40811306</Run>
+<ReleaseDate>2026-09-23 09:03:51</ReleaseDate>
+<LoadDate>2026-09-23 09:00:02</LoadDate>
+<spots>22216766</spots>
+<bases>6665029800</bases>
+<spots_with_mates>22216766</spots_with_mates>
+<avgLength>300</avgLength>
+<size_MB>4144</size_MB>
+<download_path>https://sra-downloadb.be-md.ncbi.nlm.nih.gov/sos13/sra-pub-zq-1303/SRR040/40811/SRR40811306/SRR40811306.lite.1</download_path>
+<Experiment>SRX35370397</Experiment>
+<LibraryName>library_86</LibraryName>
+<LibraryStrategy>RNA-Seq</LibraryStrategy>
+<LibrarySelection>PCR</LibrarySelection>
+<LibrarySource>TRANSCRIPTOMIC</LibrarySource>
+<LibraryLayout>PAIRED</LibraryLayout>
+<InsertSize>0</InsertSize>
+<InsertDev>0</InsertDev>
+<Platform>ILLUMINA</Platform>
+<Model>Illumina NovaSeq 6000</Model>
+<SRAStudy>SRP739405</SRAStudy>
+<BioProject>PRJNA1533848</BioProject>
+<ProjectID>1533848</ProjectID>
+<Sample>SRS30852740</Sample>
+<BioSample>SAMN63380541</BioSample>
+<SampleType>simple</SampleType>
+<TaxID>10090</TaxID>
+<ScientificName>Mus musculus</ScientificName>
+<SampleName>SW3_PFC</SampleName>
+<Sex>missing</Sex>
+<Tumor>no</Tumor>
+<CenterName>BEIJING LIFE SCIENCE ACADEMY</CenterName>
+<Submission>SRA2549175</Submission>
+<Consent>public</Consent>
+<RunHash>4A948D383252727F0DDD0096D9045628</RunHash>
+<ReadHash>B3CB03FEE015F30751DBBD6820C046A3</ReadHash>
+</Row>
+<Row>
+<Run>SRR40811305</Run>
+<ReleaseDate>2026-09-23 09:03:51</ReleaseDate>
+<LoadDate>2026-09-23 08:57:35</LoadDate>
+<spots>20399448</spots>
+<bases>6119834400</bases>
+<spots_with_mates>20399448</spots_with_mates>
+<avgLength>300</avgLength>
+<size_MB>3829</size_MB>
+<download_path>https://sra-downloadb.be-md.ncbi.nlm.nih.gov/sos13/sra-pub-zq-1303/SRR040/40811/SRR40811305/SRR40811305.lite.1</download_path>
+<Experiment>SRX35370398</Experiment>
+<LibraryName>library_87</LibraryName>
+<LibraryStrategy>RNA-Seq</LibraryStrategy>
+<LibrarySelection>PCR</LibrarySelection>
+<LibrarySource>TRANSCRIPTOMIC</LibrarySource>
+<LibraryLayout>PAIRED</LibraryLayout>
+<InsertSize>0</InsertSize>
+<InsertDev>0</InsertDev>
+<Platform>ILLUMINA</Platform>
+<Model>Illumina NovaSeq 6000</Model>
+<SRAStudy>SRP739405</SRAStudy>
+<BioProject>PRJNA1533848</BioProject>
+<ProjectID>1533848</ProjectID>
+<Sample>SRS30852741</Sample>
+<BioSample>SAMN63380542</BioSample>
+<SampleType>simple</SampleType>
+<TaxID>10090</TaxID>
+<ScientificName>Mus musculus</ScientificName>
+<SampleName>SW3_SN</SampleName>
+<Sex>missing</Sex>
+<Tumor>no</Tumor>
+<CenterName>BEIJING LIFE SCIENCE ACADEMY</CenterName>
+<Submission>SRA2549175</Submission>
+<Consent>public</Consent>
+<RunHash>810FA4AF7F0506DFF2D6C87089AA3EE7</RunHash>
+<ReadHash>E966779EBDB970E8477B4D1EE7AE0D0F</ReadHash>
+</Row>
+<Row>
+<Run>SRR40811304</Run>
+<ReleaseDate>2026-09-23 09:07:06</ReleaseDate>
+<LoadDate>2026-09-23 09:00:09</LoadDate>
+<spots>22103100</spots>
+<bases>6630930000</bases>
+<spots_with_mates>22103100</spots_with_mates>
+<avgLength>300</avgLength>
+<size_MB>4130</size_MB>
+<download_path>https://sra-downloadb.be-md.ncbi.nlm.nih.gov/sos13/sra-pub-zq-1303/SRR040/40811/SRR40811304/SRR40811304.lite.1</download_path>
+<Experiment>SRX35370399</Experiment>
+<LibraryName>library_88</LibraryName>
+<LibraryStrategy>RNA-Seq</LibraryStrategy>
+<LibrarySelection>PCR</LibrarySelection>
+<LibrarySource>TRANSCRIPTOMIC</LibrarySource>
+<LibraryLayout>PAIRED</LibraryLayout>
+<InsertSize>0</InsertSize>
+<InsertDev>0</InsertDev>
+<Platform>ILLUMINA</Platform>
+<Model>Illumina NovaSeq 6000</Model>
+<SRAStudy>SRP739405</SRAStudy>
+<BioProject>PRJNA1533848</BioProject>
+<ProjectID>1533848</ProjectID>
+<Sample>SRS30852742</Sample>
+<BioSample>SAMN63380543</BioSample>
+<SampleType>simple</SampleType>
+<TaxID>10090</TaxID>
+<ScientificName>Mus musculus</ScientificName>
+<SampleName>SW3_VTA</SampleName>
+<Sex>missing</Sex>
+<Tumor>no</Tumor>
+<CenterName>BEIJING LIFE SCIENCE ACADEMY</CenterName>
+<Submission>SRA2549175</Submission>
+<Consent>public</Consent>
+<RunHash>50C0AF0EFE36746724CE0F91C7A4737F</RunHash>
+<ReadHash>631F0D603F34A58D042F2CCCB3BB0E7E</ReadHash>
+</Row>
+<Row>
+<Run>SRR40811303</Run>
+<ReleaseDate>2026-09-23 09:03:51</ReleaseDate>
+<LoadDate>2026-09-23 08:58:00</LoadDate>
+<spots>22336145</spots>
+<bases>6700843500</bases>
+<spots_with_mates>22336145</spots_with_mates>
+<avgLength>300</avgLength>
+<size_MB>4140</size_MB>
+<download_path>https://sra-downloadb.be-md.ncbi.nlm.nih.gov/sos13/sra-pub-zq-1303/SRR040/40811/SRR40811303/SRR40811303.lite.1</download_path>
+<Experiment>SRX35370400</Experiment>
+<LibraryName>library_89</LibraryName>
+<LibraryStrategy>RNA-Seq</LibraryStrategy>
+<LibrarySelection>PCR</LibrarySelection>
+<LibrarySource>TRANSCRIPTOMIC</LibrarySource>
+<LibraryLayout>PAIRED</LibraryLayout>
+<InsertSize>0</InsertSize>
+<InsertDev>0</InsertDev>
+<Platform>ILLUMINA</Platform>
+<Model>Illumina NovaSeq 6000</Model>
+<SRAStudy>SRP739405</SRAStudy>
+<BioProject>PRJNA1533848</BioProject>
+<ProjectID>1533848</ProjectID>
+<Sample>SRS30852743</Sample>
+<BioSample>SAMN63380544</BioSample>
+<SampleType>simple</SampleType>
+<TaxID>10090</TaxID>
+<ScientificName>Mus musculus</ScientificName>
+<SampleName>SW4_CPU</SampleName>
+<Sex>missing</Sex>
+<Tumor>no</Tumor>
+<CenterName>BEIJING LIFE SCIENCE ACADEMY</CenterName>
+<Submission>SRA2549175</Submission>
+<Consent>public</Consent>
+<RunHash>F430F00D166CDBA29E1DC304A0FB5DF7</RunHash>
+<ReadHash>2516C4F64E8AD47D9938E6118C90B937</ReadHash>
+</Row>
+<Row>
+<Run>SRR40811302</Run>
+<ReleaseDate>2026-09-23 09:07:06</ReleaseDate>
+<LoadDate>2026-09-23 09:01:25</LoadDate>
+<spots>22218342</spots>
+<bases>6665502600</bases>
+<spots_with_mates>22218342</spots_with_mates>
+<avgLength>300</avgLength>
+<size_MB>4172</size_MB>
+<download_path>https://sra-downloadb.be-md.ncbi.nlm.nih.gov/sos13/sra-pub-zq-1303/SRR040/40811/SRR40811302/SRR40811302.lite.1</download_path>
+<Experiment>SRX35370401</Experiment>
+<LibraryName>library_90</LibraryName>
+<LibraryStrategy>RNA-Seq</LibraryStrategy>
+<LibrarySelection>PCR</LibrarySelection>
+<LibrarySource>TRANSCRIPTOMIC</LibrarySource>
+<LibraryLayout>PAIRED</LibraryLayout>
+<InsertSize>0</InsertSize>
+<InsertDev>0</InsertDev>
+<Platform>ILLUMINA</Platform>
+<Model>Illumina NovaSeq 6000</Model>
+<SRAStudy>SRP739405</SRAStudy>
+<BioProject>PRJNA1533848</BioProject>
+<ProjectID>1533848</ProjectID>
+<Sample>SRS30852744</Sample>
+<BioSample>SAMN63380545</BioSample>
+<SampleType>simple</SampleType>
+<TaxID>10090</TaxID>
+<ScientificName>Mus musculus</ScientificName>
+<SampleName>SW4_HIP</SampleName>
+<Sex>missing</Sex>
+<Tumor>no</Tumor>
+<CenterName>BEIJING LIFE SCIENCE ACADEMY</CenterName>
+<Submission>SRA2549175</Submission>
+<Consent>public</Consent>
+<RunHash>E4B727571E902B49035487C5528A37CB</RunHash>
+<ReadHash>F8C4288D6F8AB8F96BC847DAF21D375F</ReadHash>
+</Row>
+<Row>
+<Run>SRR40811301</Run>
+<ReleaseDate>2026-09-23 09:03:51</ReleaseDate>
+<LoadDate>2026-09-23 08:58:14</LoadDate>
+<spots>21359878</spots>
+<bases>6407963400</bases>
+<spots_with_mates>21359878</spots_with_mates>
+<avgLength>300</avgLength>
+<size_MB>4166</size_MB>
+<download_path>https://sra-downloadb.be-md.ncbi.nlm.nih.gov/sos13/sra-pub-zq-1303/SRR040/40811/SRR40811301/SRR40811301.lite.1</download_path>
+<Experiment>SRX35370402</Experiment>
+<LibraryName>library_10</LibraryName>
+<LibraryStrategy>RNA-Seq</LibraryStrategy>
+<LibrarySelection>PCR</LibrarySelection>
+<LibrarySource>TRANSCRIPTOMIC</LibrarySource>
+<LibraryLayout>PAIRED</LibraryLayout>
+<InsertSize>0</InsertSize>
+<InsertDev>0</InsertDev>
+<Platform>ILLUMINA</Platform>
+<Model>Illumina NovaSeq 6000</Model>
+<SRAStudy>SRP739405</SRAStudy>
+<BioProject>PRJNA1533848</BioProject>
+<ProjectID>1533848</ProjectID>
+<Sample>SRS30852745</Sample>
+<BioSample>SAMN63380465</BioSample>
+<SampleType>simple</SampleType>
+<TaxID>10090</TaxID>
+<ScientificName>Mus musculus</ScientificName>
+<SampleName>N3_HIP</SampleName>
+<Sex>missing</Sex>
+<Tumor>no</Tumor>
+<CenterName>BEIJING LIFE SCIENCE ACADEMY</CenterName>
+<Submission>SRA2549175</Submission>
+<Consent>public</Consent>
+<RunHash>DD9D1F84881A65452616997AA07DA45B</RunHash>
+<ReadHash>3F215A8CD741038B2CC19385B9DF4389</ReadHash>
+</Row>
+<Row>
+<Run>SRR40811300</Run>
+<ReleaseDate>2026-09-23 09:07:06</ReleaseDate>
+<LoadDate>2026-09-23 09:02:06</LoadDate>
+<spots>22303641</spots>
+<bases>6691092300</bases>
+<spots_with_mates>22303641</spots_with_mates>
+<avgLength>300</avgLength>
+<size_MB>4190</size_MB>
+<download_path>https://sra-downloadb.be-md.ncbi.nlm.nih.gov/sos13/sra-pub-zq-1303/SRR040/40811/SRR40811300/SRR40811300.lite.1</download_path>
+<Experiment>SRX35370403</Experiment>
+<LibraryName>library_91</LibraryName>
+<LibraryStrategy>RNA-Seq</LibraryStrategy>
+<LibrarySelection>PCR</LibrarySelection>
+<LibrarySource>TRANSCRIPTOMIC</LibrarySource>
+<LibraryLayout>PAIRED</LibraryLayout>
+<InsertSize>0</InsertSize>
+<InsertDev>0</InsertDev>
+<Platform>ILLUMINA</Platform>
+<Model>Illumina NovaSeq 6000</Model>
+<SRAStudy>SRP739405</SRAStudy>
+<BioProject>PRJNA1533848</BioProject>
+<ProjectID>1533848</ProjectID>
+<Sample>SRS30852746</Sample>
+<BioSample>SAMN63380546</BioSample>
+<SampleType>simple</SampleType>
+<TaxID>10090</TaxID>
+<ScientificName>Mus musculus</ScientificName>
+<SampleName>SW4_NAc</SampleName>
+<Sex>missing</Sex>
+<Tumor>no</Tumor>
+<CenterName>BEIJING LIFE SCIENCE ACADEMY</CenterName>
+<Submission>SRA2549175</Submission>
+<Consent>public</Consent>
+<RunHash>EBA8434B9B4B635107B11BEFDF84AC32</RunHash>
+<ReadHash>D6EAC370113C7DA10C49BE7A9150051F</ReadHash>
+</Row>
+<Row>
+<Run>SRR40811299</Run>
+<ReleaseDate>2026-09-23 09:07:06</ReleaseDate>
+<LoadDate>2026-09-23 09:01:26</LoadDate>
+<spots>22012405</spots>
+<bases>6603721500</bases>
+<spots_with_mates>22012405</spots_with_mates>
+<avgLength>300</avgLength>
+<size_MB>4112</size_MB>
+<download_path>https://sra-downloadb.be-md.ncbi.nlm.nih.gov/sos13/sra-pub-zq-1303/SRR040/40811/SRR40811299/SRR40811299.lite.1</download_path>
+<Experiment>SRX35370404</Experiment>
+<LibraryName>library_92</LibraryName>
+<LibraryStrategy>RNA-Seq</LibraryStrategy>
+<LibrarySelection>PCR</LibrarySelection>
+<LibrarySource>TRANSCRIPTOMIC</LibrarySource>
+<LibraryLayout>PAIRED</LibraryLayout>
+<InsertSize>0</InsertSize>
+<InsertDev>0</InsertDev>
+<Platform>ILLUMINA</Platform>
+<Model>Illumina NovaSeq 6000</Model>
+<SRAStudy>SRP739405</SRAStudy>
+<BioProject>PRJNA1533848</BioProject>
+<ProjectID>1533848</ProjectID>
+<Sample>SRS30852747</Sample>
+<BioSample>SAMN63380547</BioSample>
+<SampleType>simple</SampleType>
+<TaxID>10090</TaxID>
+<ScientificName>Mus musculus</ScientificName>
+<SampleName>SW4_PFC</SampleName>
+<Sex>missing</Sex>
+<Tumor>no</Tumor>
+<CenterName>BEIJING LIFE SCIENCE ACADEMY</CenterName>
+<Submission>SRA2549175</Submission>
+<Consent>public</Consent>
+<RunHash>D1DB36D6C4B80F7500E70C598098A473</RunHash>
+<ReadHash>112D6B41C9F6B8B004DC88C4AE3A499E</ReadHash>
+</Row>
+<Row>
+<Run>SRR40811298</Run>
+<ReleaseDate>2026-09-23 09:07:06</ReleaseDate>
+<LoadDate>2026-09-23 09:01:25</LoadDate>
+<spots>22018238</spots>
+<bases>6605471400</bases>
+<spots_with_mates>22018238</spots_with_mates>
+<avgLength>300</avgLength>
+<size_MB>4099</size_MB>
+<download_path>https://sra-downloadb.be-md.ncbi.nlm.nih.gov/sos13/sra-pub-zq-1303/SRR040/40811/SRR40811298/SRR40811298.lite.1</download_path>
+<Experiment>SRX35370405</Experiment>
+<LibraryName>library_93</LibraryName>
+<LibraryStrategy>RNA-Seq</LibraryStrategy>
+<LibrarySelection>PCR</LibrarySelection>
+<LibrarySource>TRANSCRIPTOMIC</LibrarySource>
+<LibraryLayout>PAIRED</LibraryLayout>
+<InsertSize>0</InsertSize>
+<InsertDev>0</InsertDev>
+<Platform>ILLUMINA</Platform>
+<Model>Illumina NovaSeq 6000</Model>
+<SRAStudy>SRP739405</SRAStudy>
+<BioProject>PRJNA1533848</BioProject>
+<ProjectID>1533848</ProjectID>
+<Sample>SRS30852748</Sample>
+<BioSample>SAMN63380548</BioSample>
+<SampleType>simple</SampleType>
+<TaxID>10090</TaxID>
+<ScientificName>Mus musculus</ScientificName>
+<SampleName>SW4_SN</SampleName>
+<Sex>missing</Sex>
+<Tumor>no</Tumor>
+<CenterName>BEIJING LIFE SCIENCE ACADEMY</CenterName>
+<Submission>SRA2549175</Submission>
+<Consent>public</Consent>
+<RunHash>86498886C73BB32C59D72DE6301BD1CF</RunHash>
+<ReadHash>DB379CBE80BE39CD33B55C1964859399</ReadHash>
+</Row>
+<Row>
+<Run>SRR40811297</Run>
+<ReleaseDate>2026-09-23 09:07:06</ReleaseDate>
+<LoadDate>2026-09-23 09:01:27</LoadDate>
+<spots>22030817</spots>
+<bases>6609245100</bases>
+<spots_with_mates>22030817</spots_with_mates>
+<avgLength>300</avgLength>
+<size_MB>4137</size_MB>
+<download_path>https://sra-downloadb.be-md.ncbi.nlm.nih.gov/sos13/sra-pub-zq-1303/SRR040/40811/SRR40811297/SRR40811297.lite.1</download_path>
+<Experiment>SRX35370406</Experiment>
+<LibraryName>library_94</LibraryName>
+<LibraryStrategy>RNA-Seq</LibraryStrategy>
+<LibrarySelection>PCR</LibrarySelection>
+<LibrarySource>TRANSCRIPTOMIC</LibrarySource>
+<LibraryLayout>PAIRED</LibraryLayout>
+<InsertSize>0</InsertSize>
+<InsertDev>0</InsertDev>
+<Platform>ILLUMINA</Platform>
+<Model>Illumina NovaSeq 6000</Model>
+<SRAStudy>SRP739405</SRAStudy>
+<BioProject>PRJNA1533848</BioProject>
+<ProjectID>1533848</ProjectID>
+<Sample>SRS30852749</Sample>
+<BioSample>SAMN63380549</BioSample>
+<SampleType>simple</SampleType>
+<TaxID>10090</TaxID>
+<ScientificName>Mus musculus</ScientificName>
+<SampleName>SW4_VTA</SampleName>
+<Sex>missing</Sex>
+<Tumor>no</Tumor>
+<CenterName>BEIJING LIFE SCIENCE ACADEMY</CenterName>
+<Submission>SRA2549175</Submission>
+<Consent>public</Consent>
+<RunHash>13EDB477EC13C37FA38D93A0AF6ED83C</RunHash>
+<ReadHash>2B24EE2AD999F27719137ACB932727A7</ReadHash>
+</Row>
+<Row>
+<Run>SRR40811296</Run>
+<ReleaseDate>2026-09-23 09:07:06</ReleaseDate>
+<LoadDate>2026-09-23 09:02:08</LoadDate>
+<spots>22170482</spots>
+<bases>6651144600</bases>
+<spots_with_mates>22170482</spots_with_mates>
+<avgLength>300</avgLength>
+<size_MB>4159</size_MB>
+<download_path>https://sra-downloadb.be-md.ncbi.nlm.nih.gov/sos13/sra-pub-zq-1303/SRR040/40811/SRR40811296/SRR40811296.lite.1</download_path>
+<Experiment>SRX35370407</Experiment>
+<LibraryName>library_95</LibraryName>
+<LibraryStrategy>RNA-Seq</LibraryStrategy>
+<LibrarySelection>PCR</LibrarySelection>
+<LibrarySource>TRANSCRIPTOMIC</LibrarySource>
+<LibraryLayout>PAIRED</LibraryLayout>
+<InsertSize>0</InsertSize>
+<InsertDev>0</InsertDev>
+<Platform>ILLUMINA</Platform>
+<Model>Illumina NovaSeq 6000</Model>
+<SRAStudy>SRP739405</SRAStudy>
+<BioProject>PRJNA1533848</BioProject>
+<ProjectID>1533848</ProjectID>
+<Sample>SRS30852750</Sample>
+<BioSample>SAMN63380550</BioSample>
+<SampleType>simple</SampleType>
+<TaxID>10090</TaxID>
+<ScientificName>Mus musculus</ScientificName>
+<SampleName>SW5_CPU</SampleName>
+<Sex>missing</Sex>
+<Tumor>no</Tumor>
+<CenterName>BEIJING LIFE SCIENCE ACADEMY</CenterName>
+<Submission>SRA2549175</Submission>
+<Consent>public</Consent>
+<RunHash>99685A5DC64CEEF5437960FB90A67569</RunHash>
+<ReadHash>D21E74D7BCD246A0C432AF4BD39EE8C4</ReadHash>
+</Row>
+<Row>
+<Run>SRR40811295</Run>
+<ReleaseDate>2026-09-23 09:03:51</ReleaseDate>
+<LoadDate>2026-09-23 08:58:23</LoadDate>
+<spots>22199512</spots>
+<bases>6659853600</bases>
+<spots_with_mates>22199512</spots_with_mates>
+<avgLength>300</avgLength>
+<size_MB>4168</size_MB>
+<download_path>https://sra-downloadb.be-md.ncbi.nlm.nih.gov/sos13/sra-pub-zq-1303/SRR040/40811/SRR40811295/SRR40811295.lite.1</download_path>
+<Experiment>SRX35370408</Experiment>
+<LibraryName>library_96</LibraryName>
+<LibraryStrategy>RNA-Seq</LibraryStrategy>
+<LibrarySelection>PCR</LibrarySelection>
+<LibrarySource>TRANSCRIPTOMIC</LibrarySource>
+<LibraryLayout>PAIRED</LibraryLayout>
+<InsertSize>0</InsertSize>
+<InsertDev>0</InsertDev>
+<Platform>ILLUMINA</Platform>
+<Model>Illumina NovaSeq 6000</Model>
+<SRAStudy>SRP739405</SRAStudy>
+<BioProject>PRJNA1533848</BioProject>
+<ProjectID>1533848</ProjectID>
+<Sample>SRS30852751</Sample>
+<BioSample>SAMN63380551</BioSample>
+<SampleType>simple</SampleType>
+<TaxID>10090</TaxID>
+<ScientificName>Mus musculus</ScientificName>
+<SampleName>SW5_HIP</SampleName>
+<Sex>missing</Sex>
+<Tumor>no</Tumor>
+<CenterName>BEIJING LIFE SCIENCE ACADEMY</CenterName>
+<Submission>SRA2549175</Submission>
+<Consent>public</Consent>
+<RunHash>AC4A8CCA855307CB2E3285EFB3FB9DB0</RunHash>
+<ReadHash>CB4ED167376FF3992A8A8C1AE9099041</ReadHash>
+</Row>
+<Row>
+<Run>SRR40811294</Run>
+<ReleaseDate>2026-09-23 09:07:06</ReleaseDate>
+<LoadDate>2026-09-23 09:02:47</LoadDate>
+<spots>22272149</spots>
+<bases>6681644700</bases>
+<spots_with_mates>22272149</spots_with_mates>
+<avgLength>300</avgLength>
+<size_MB>4184</size_MB>
+<download_path>https://sra-downloadb.be-md.ncbi.nlm.nih.gov/sos13/sra-pub-zq-1303/SRR040/40811/SRR40811294/SRR40811294.lite.1</download_path>
+<Experiment>SRX35370409</Experiment>
+<LibraryName>library_97</LibraryName>
+<LibraryStrategy>RNA-Seq</LibraryStrategy>
+<LibrarySelection>PCR</LibrarySelection>
+<LibrarySource>TRANSCRIPTOMIC</LibrarySource>
+<LibraryLayout>PAIRED</LibraryLayout>
+<InsertSize>0</InsertSize>
+<InsertDev>0</InsertDev>
+<Platform>ILLUMINA</Platform>
+<Model>Illumina NovaSeq 6000</Model>
+<SRAStudy>SRP739405</SRAStudy>
+<BioProject>PRJNA1533848</BioProject>
+<ProjectID>1533848</ProjectID>
+<Sample>SRS30852752</Sample>
+<BioSample>SAMN63380552</BioSample>
+<SampleType>simple</SampleType>
+<TaxID>10090</TaxID>
+<ScientificName>Mus musculus</ScientificName>
+<SampleName>SW5_NAc</SampleName>
+<Sex>missing</Sex>
+<Tumor>no</Tumor>
+<CenterName>BEIJING LIFE SCIENCE ACADEMY</CenterName>
+<Submission>SRA2549175</Submission>
+<Consent>public</Consent>
+<RunHash>1386243FD84FF616F58806F2553AB1B8</RunHash>
+<ReadHash>E8E8C5E5B75B13B2343CF43F596CC52E</ReadHash>
+</Row>
+<Row>
+<Run>SRR40811293</Run>
+<ReleaseDate>2026-09-23 09:07:06</ReleaseDate>
+<LoadDate>2026-09-23 09:02:55</LoadDate>
+<spots>22160398</spots>
+<bases>6648119400</bases>
+<spots_with_mates>22160398</spots_with_mates>
+<avgLength>300</avgLength>
+<size_MB>4135</size_MB>
+<download_path>https://sra-downloadb.be-md.ncbi.nlm.nih.gov/sos13/sra-pub-zq-1303/SRR040/40811/SRR40811293/SRR40811293.lite.1</download_path>
+<Experiment>SRX35370410</Experiment>
+<LibraryName>library_98</LibraryName>
+<LibraryStrategy>RNA-Seq</LibraryStrategy>
+<LibrarySelection>PCR</LibrarySelection>
+<LibrarySource>TRANSCRIPTOMIC</LibrarySource>
+<LibraryLayout>PAIRED</LibraryLayout>
+<InsertSize>0</InsertSize>
+<InsertDev>0</InsertDev>
+<Platform>ILLUMINA</Platform>
+<Model>Illumina NovaSeq 6000</Model>
+<SRAStudy>SRP739405</SRAStudy>
+<BioProject>PRJNA1533848</BioProject>
+<ProjectID>1533848</ProjectID>
+<Sample>SRS30852753</Sample>
+<BioSample>SAMN63380553</BioSample>
+<SampleType>simple</SampleType>
+<TaxID>10090</TaxID>
+<ScientificName>Mus musculus</ScientificName>
+<SampleName>SW5_PFC</SampleName>
+<Sex>missing</Sex>
+<Tumor>no</Tumor>
+<CenterName>BEIJING LIFE SCIENCE ACADEMY</CenterName>
+<Submission>SRA2549175</Submission>
+<Consent>public</Consent>
+<RunHash>FAAAE5040FD96C648F825BC97CAEDC5E</RunHash>
+<ReadHash>BC96008F6860D1E6BA0C326DDB13239F</ReadHash>
+</Row>
+<Row>
+<Run>SRR40811292</Run>
+<ReleaseDate>2026-09-23 09:07:06</ReleaseDate>
+<LoadDate>2026-09-23 09:04:11</LoadDate>
+<spots>22168758</spots>
+<bases>6650627400</bases>
+<spots_with_mates>22168758</spots_with_mates>
+<avgLength>300</avgLength>
+<size_MB>4149</size_MB>
+<download_path>https://sra-downloadb.be-md.ncbi.nlm.nih.gov/sos13/sra-pub-zq-1303/SRR040/40811/SRR40811292/SRR40811292.lite.1</download_path>
+<Experiment>SRX35370411</Experiment>
+<LibraryName>library_99</LibraryName>
+<LibraryStrategy>RNA-Seq</LibraryStrategy>
+<LibrarySelection>PCR</LibrarySelection>
+<LibrarySource>TRANSCRIPTOMIC</LibrarySource>
+<LibraryLayout>PAIRED</LibraryLayout>
+<InsertSize>0</InsertSize>
+<InsertDev>0</InsertDev>
+<Platform>ILLUMINA</Platform>
+<Model>Illumina NovaSeq 6000</Model>
+<SRAStudy>SRP739405</SRAStudy>
+<BioProject>PRJNA1533848</BioProject>
+<ProjectID>1533848</ProjectID>
+<Sample>SRS30852754</Sample>
+<BioSample>SAMN63380554</BioSample>
+<SampleType>simple</SampleType>
+<TaxID>10090</TaxID>
+<ScientificName>Mus musculus</ScientificName>
+<SampleName>SW5_SN</SampleName>
+<Sex>missing</Sex>
+<Tumor>no</Tumor>
+<CenterName>BEIJING LIFE SCIENCE ACADEMY</CenterName>
+<Submission>SRA2549175</Submission>
+<Consent>public</Consent>
+<RunHash>A58DC9CA6B3B5F39165F1991DC1CEB9A</RunHash>
+<ReadHash>E8A57A40A1F8F57D2196FF6BFA1EF533</ReadHash>
+</Row>
+<Row>
+<Run>SRR40811291</Run>
+<ReleaseDate>2026-09-23 09:07:06</ReleaseDate>
+<LoadDate>2026-09-23 09:01:40</LoadDate>
+<spots>22601720</spots>
+<bases>6780516000</bases>
+<spots_with_mates>22601720</spots_with_mates>
+<avgLength>300</avgLength>
+<size_MB>4211</size_MB>
+<download_path>https://sra-downloadb.be-md.ncbi.nlm.nih.gov/sos13/sra-pub-zq-1303/SRR040/40811/SRR40811291/SRR40811291.lite.1</download_path>
+<Experiment>SRX35370412</Experiment>
+<LibraryName>library_100</LibraryName>
+<LibraryStrategy>RNA-Seq</LibraryStrategy>
+<LibrarySelection>PCR</LibrarySelection>
+<LibrarySource>TRANSCRIPTOMIC</LibrarySource>
+<LibraryLayout>PAIRED</LibraryLayout>
+<InsertSize>0</InsertSize>
+<InsertDev>0</InsertDev>
+<Platform>ILLUMINA</Platform>
+<Model>Illumina NovaSeq 6000</Model>
+<SRAStudy>SRP739405</SRAStudy>
+<BioProject>PRJNA1533848</BioProject>
+<ProjectID>1533848</ProjectID>
+<Sample>SRS30852755</Sample>
+<BioSample>SAMN63380555</BioSample>
+<SampleType>simple</SampleType>
+<TaxID>10090</TaxID>
+<ScientificName>Mus musculus</ScientificName>
+<SampleName>SW5_VTA</SampleName>
+<Sex>missing</Sex>
+<Tumor>no</Tumor>
+<CenterName>BEIJING LIFE SCIENCE ACADEMY</CenterName>
+<Submission>SRA2549175</Submission>
+<Consent>public</Consent>
+<RunHash>B7108B47CC1B1D6D63D261EC669AD21D</RunHash>
+<ReadHash>A4674CD40205F312D1EAC54A0E980213</ReadHash>
+</Row>
+<Row>
+<Run>SRR40811351</Run>
+<ReleaseDate>2026-09-23 09:07:06</ReleaseDate>
+<LoadDate>2026-09-23 09:03:23</LoadDate>
+<spots>22027712</spots>
+<bases>6608313600</bases>
+<spots_with_mates>22027712</spots_with_mates>
+<avgLength>300</avgLength>
+<size_MB>4111</size_MB>
+<download_path>https://sra-downloadb.be-md.ncbi.nlm.nih.gov/sos13/sra-pub-zq-1303/SRR040/40811/SRR40811351/SRR40811351.lite.1</download_path>
+<Experiment>SRX35370352</Experiment>
+<LibraryName>library_45</LibraryName>
+<LibraryStrategy>RNA-Seq</LibraryStrategy>
+<LibrarySelection>PCR</LibrarySelection>
+<LibrarySource>TRANSCRIPTOMIC</LibrarySource>
+<LibraryLayout>PAIRED</LibraryLayout>
+<InsertSize>0</InsertSize>
+<InsertDev>0</InsertDev>
+<Platform>ILLUMINA</Platform>
+<Model>Illumina NovaSeq 6000</Model>
+<SRAStudy>SRP739405</SRAStudy>
+<BioProject>PRJNA1533848</BioProject>
+<ProjectID>1533848</ProjectID>
+<Sample>SRS30852695</Sample>
+<BioSample>SAMN63380500</BioSample>
+<SampleType>simple</SampleType>
+<TaxID>10090</TaxID>
+<ScientificName>Mus musculus</ScientificName>
+<SampleName>NW5_CPU</SampleName>
+<Sex>missing</Sex>
+<Tumor>no</Tumor>
+<CenterName>BEIJING LIFE SCIENCE ACADEMY</CenterName>
+<Submission>SRA2549175</Submission>
+<Consent>public</Consent>
+<RunHash>490656E27734E9245687B895D3F29309</RunHash>
+<ReadHash>C8776D9369230C87D5A9B72728DC6ADE</ReadHash>
+</Row>
+<Row>
+<Run>SRR40811352</Run>
+<ReleaseDate>2026-09-23 09:07:06</ReleaseDate>
+<LoadDate>2026-09-23 09:03:53</LoadDate>
+<spots>21980098</spots>
+<bases>6594029400</bases>
+<spots_with_mates>21980098</spots_with_mates>
+<avgLength>300</avgLength>
+<size_MB>4317</size_MB>
+<download_path>https://sra-downloadb.be-md.ncbi.nlm.nih.gov/sos13/sra-pub-zq-1303/SRR040/40811/SRR40811352/SRR40811352.lite.1</download_path>
+<Experiment>SRX35370351</Experiment>
+<LibraryName>library_44</LibraryName>
+<LibraryStrategy>RNA-Seq</LibraryStrategy>
+<LibrarySelection>PCR</LibrarySelection>
+<LibrarySource>TRANSCRIPTOMIC</LibrarySource>
+<LibraryLayout>PAIRED</LibraryLayout>
+<InsertSize>0</InsertSize>
+<InsertDev>0</InsertDev>
+<Platform>ILLUMINA</Platform>
+<Model>Illumina NovaSeq 6000</Model>
+<SRAStudy>SRP739405</SRAStudy>
+<BioProject>PRJNA1533848</BioProject>
+<ProjectID>1533848</ProjectID>
+<Sample>SRS30852694</Sample>
+<BioSample>SAMN63380499</BioSample>
+<SampleType>simple</SampleType>
+<TaxID>10090</TaxID>
+<ScientificName>Mus musculus</ScientificName>
+<SampleName>NW4_VTA</SampleName>
+<Sex>missing</Sex>
+<Tumor>no</Tumor>
+<CenterName>BEIJING LIFE SCIENCE ACADEMY</CenterName>
+<Submission>SRA2549175</Submission>
+<Consent>public</Consent>
+<RunHash>583A4FB1CE697481978FC92BBCF1FD49</RunHash>
+<ReadHash>A01BC0B28A9B6ADBF15320D329D62ABF</ReadHash>
+</Row>
+<Row>
+<Run>SRR40811353</Run>
+<ReleaseDate>2026-09-23 09:07:06</ReleaseDate>
+<LoadDate>2026-09-23 09:01:49</LoadDate>
+<spots>22625621</spots>
+<bases>6787686300</bases>
+<spots_with_mates>22625621</spots_with_mates>
+<avgLength>300</avgLength>
+<size_MB>4379</size_MB>
+<download_path>https://sra-downloadb.be-md.ncbi.nlm.nih.gov/sos13/sra-pub-zq-1303/SRR040/40811/SRR40811353/SRR40811353.lite.1</download_path>
+<Experiment>SRX35370350</Experiment>
+<LibraryName>library_43</LibraryName>
+<LibraryStrategy>RNA-Seq</LibraryStrategy>
+<LibrarySelection>PCR</LibrarySelection>
+<LibrarySource>TRANSCRIPTOMIC</LibrarySource>
+<LibraryLayout>PAIRED</LibraryLayout>
+<InsertSize>0</InsertSize>
+<InsertDev>0</InsertDev>
+<Platform>ILLUMINA</Platform>
+<Model>Illumina NovaSeq 6000</Model>
+<SRAStudy>SRP739405</SRAStudy>
+<BioProject>PRJNA1533848</BioProject>
+<ProjectID>1533848</ProjectID>
+<Sample>SRS30852693</Sample>
+<BioSample>SAMN63380498</BioSample>
+<SampleType>simple</SampleType>
+<TaxID>10090</TaxID>
+<ScientificName>Mus musculus</ScientificName>
+<SampleName>NW4_SN</SampleName>
+<Sex>missing</Sex>
+<Tumor>no</Tumor>
+<CenterName>BEIJING LIFE SCIENCE ACADEMY</CenterName>
+<Submission>SRA2549175</Submission>
+<Consent>public</Consent>
+<RunHash>2996B1A431361CA79CA55CC90D62B209</RunHash>
+<ReadHash>AE3B70A28B29D7BDED6F5DD5AEC13B42</ReadHash>
+</Row>
+<Row>
+<Run>SRR40811354</Run>
+<ReleaseDate>2026-09-23 09:07:06</ReleaseDate>
+<LoadDate>2026-09-23 09:02:03</LoadDate>
+<spots>22018213</spots>
+<bases>6605463900</bases>
+<spots_with_mates>22018213</spots_with_mates>
+<avgLength>300</avgLength>
+<size_MB>4305</size_MB>
+<download_path>https://sra-downloadb.be-md.ncbi.nlm.nih.gov/sos13/sra-pub-zq-1303/SRR040/40811/SRR40811354/SRR40811354.lite.1</download_path>
+<Experiment>SRX35370349</Experiment>
+<LibraryName>library_42</LibraryName>
+<LibraryStrategy>RNA-Seq</LibraryStrategy>
+<LibrarySelection>PCR</LibrarySelection>
+<LibrarySource>TRANSCRIPTOMIC</LibrarySource>
+<LibraryLayout>PAIRED</LibraryLayout>
+<InsertSize>0</InsertSize>
+<InsertDev>0</InsertDev>
+<Platform>ILLUMINA</Platform>
+<Model>Illumina NovaSeq 6000</Model>
+<SRAStudy>SRP739405</SRAStudy>
+<BioProject>PRJNA1533848</BioProject>
+<ProjectID>1533848</ProjectID>
+<Sample>SRS30852692</Sample>
+<BioSample>SAMN63380497</BioSample>
+<SampleType>simple</SampleType>
+<TaxID>10090</TaxID>
+<ScientificName>Mus musculus</ScientificName>
+<SampleName>NW4_PFC</SampleName>
+<Sex>missing</Sex>
+<Tumor>no</Tumor>
+<CenterName>BEIJING LIFE SCIENCE ACADEMY</CenterName>
+<Submission>SRA2549175</Submission>
+<Consent>public</Consent>
+<RunHash>031D9C62B66F782C9085349A30BAAC96</RunHash>
+<ReadHash>AD0748349EEBBBF60970D89E232BB8F0</ReadHash>
+</Row>
+<Row>
+<Run>SRR40811355</Run>
+<ReleaseDate>2026-09-23 09:07:06</ReleaseDate>
+<LoadDate>2026-09-23 09:02:15</LoadDate>
+<spots>22585367</spots>
+<bases>6775610100</bases>
+<spots_with_mates>22585367</spots_with_mates>
+<avgLength>300</avgLength>
+<size_MB>4391</size_MB>
+<download_path>https://sra-downloadb.be-md.ncbi.nlm.nih.gov/sos13/sra-pub-zq-1303/SRR040/40811/SRR40811355/SRR40811355.lite.1</download_path>
+<Experiment>SRX35370348</Experiment>
+<LibraryName>library_41</LibraryName>
+<LibraryStrategy>RNA-Seq</LibraryStrategy>
+<LibrarySelection>PCR</LibrarySelection>
+<LibrarySource>TRANSCRIPTOMIC</LibrarySource>
+<LibraryLayout>PAIRED</LibraryLayout>
+<InsertSize>0</InsertSize>
+<InsertDev>0</InsertDev>
+<Platform>ILLUMINA</Platform>
+<Model>Illumina NovaSeq 6000</Model>
+<SRAStudy>SRP739405</SRAStudy>
+<BioProject>PRJNA1533848</BioProject>
+<ProjectID>1533848</ProjectID>
+<Sample>SRS30852691</Sample>
+<BioSample>SAMN63380496</BioSample>
+<SampleType>simple</SampleType>
+<TaxID>10090</TaxID>
+<ScientificName>Mus musculus</ScientificName>
+<SampleName>NW4_NAc</SampleName>
+<Sex>missing</Sex>
+<Tumor>no</Tumor>
+<CenterName>BEIJING LIFE SCIENCE ACADEMY</CenterName>
+<Submission>SRA2549175</Submission>
+<Consent>public</Consent>
+<RunHash>382A80B2F74596529996B078909CA75B</RunHash>
+<ReadHash>C42ACBD580FAC9FBC3DE287F0683C859</ReadHash>
+</Row>
+<Row>
+<Run>SRR40811356</Run>
+<ReleaseDate>2026-09-23 09:07:06</ReleaseDate>
+<LoadDate>2026-09-23 09:02:12</LoadDate>
+<spots>22315006</spots>
+<bases>6694501800</bases>
+<spots_with_mates>22315006</spots_with_mates>
+<avgLength>300</avgLength>
+<size_MB>4327</size_MB>
+<download_path>https://sra-downloadb.be-md.ncbi.nlm.nih.gov/sos13/sra-pub-zq-1303/SRR040/40811/SRR40811356/SRR40811356.lite.1</download_path>
+<Experiment>SRX35370347</Experiment>
+<LibraryName>library_5</LibraryName>
+<LibraryStrategy>RNA-Seq</LibraryStrategy>
+<LibrarySelection>PCR</LibrarySelection>
+<LibrarySource>TRANSCRIPTOMIC</LibrarySource>
+<LibraryLayout>PAIRED</LibraryLayout>
+<InsertSize>0</InsertSize>
+<InsertDev>0</InsertDev>
+<Platform>ILLUMINA</Platform>
+<Model>Illumina NovaSeq 6000</Model>
+<SRAStudy>SRP739405</SRAStudy>
+<BioProject>PRJNA1533848</BioProject>
+<ProjectID>1533848</ProjectID>
+<Sample>SRS30852690</Sample>
+<BioSample>SAMN63380460</BioSample>
+<SampleType>simple</SampleType>
+<TaxID>10090</TaxID>
+<ScientificName>Mus musculus</ScientificName>
+<SampleName>N2_CPU</SampleName>
+<Sex>missing</Sex>
+<Tumor>no</Tumor>
+<CenterName>BEIJING LIFE SCIENCE ACADEMY</CenterName>
+<Submission>SRA2549175</Submission>
+<Consent>public</Consent>
+<RunHash>7676A3C00329B7E72B1C5B1D12CD1EFA</RunHash>
+<ReadHash>1B6F820A62D326BF7C7D6D8B41C2EBA5</ReadHash>
+</Row>
+<Row>
+<Run>SRR40811357</Run>
+<ReleaseDate>2026-09-23 09:07:06</ReleaseDate>
+<LoadDate>2026-09-23 09:02:02</LoadDate>
+<spots>22732026</spots>
+<bases>6819607800</bases>
+<spots_with_mates>22732026</spots_with_mates>
+<avgLength>300</avgLength>
+<size_MB>4421</size_MB>
+<download_path>https://sra-downloadb.be-md.ncbi.nlm.nih.gov/sos13/sra-pub-zq-1303/SRR040/40811/SRR40811357/SRR40811357.lite.1</download_path>
+<Experiment>SRX35370346</Experiment>
+<LibraryName>library_40</LibraryName>
+<LibraryStrategy>RNA-Seq</LibraryStrategy>
+<LibrarySelection>PCR</LibrarySelection>
+<LibrarySource>TRANSCRIPTOMIC</LibrarySource>
+<LibraryLayout>PAIRED</LibraryLayout>
+<InsertSize>0</InsertSize>
+<InsertDev>0</InsertDev>
+<Platform>ILLUMINA</Platform>
+<Model>Illumina NovaSeq 6000</Model>
+<SRAStudy>SRP739405</SRAStudy>
+<BioProject>PRJNA1533848</BioProject>
+<ProjectID>1533848</ProjectID>
+<Sample>SRS30852689</Sample>
+<BioSample>SAMN63380495</BioSample>
+<SampleType>simple</SampleType>
+<TaxID>10090</TaxID>
+<ScientificName>Mus musculus</ScientificName>
+<SampleName>NW4_HIP</SampleName>
+<Sex>missing</Sex>
+<Tumor>no</Tumor>
+<CenterName>BEIJING LIFE SCIENCE ACADEMY</CenterName>
+<Submission>SRA2549175</Submission>
+<Consent>public</Consent>
+<RunHash>D6A8025DDFADE751EBD3AFBEB7C030B8</RunHash>
+<ReadHash>BC12B09BD5970A0777CEC572897DF486</ReadHash>
+</Row>
+<Row>
+<Run>SRR40811358</Run>
+<ReleaseDate>2026-09-23 09:07:06</ReleaseDate>
+<LoadDate>2026-09-23 09:02:51</LoadDate>
+<spots>23353772</spots>
+<bases>7006131600</bases>
+<spots_with_mates>23353772</spots_with_mates>
+<avgLength>300</avgLength>
+<size_MB>4530</size_MB>
+<download_path>https://sra-downloadb.be-md.ncbi.nlm.nih.gov/sos13/sra-pub-zq-1303/SRR040/40811/SRR40811358/SRR40811358.lite.1</download_path>
+<Experiment>SRX35370345</Experiment>
+<LibraryName>library_39</LibraryName>
+<LibraryStrategy>RNA-Seq</LibraryStrategy>
+<LibrarySelection>PCR</LibrarySelection>
+<LibrarySource>TRANSCRIPTOMIC</LibrarySource>
+<LibraryLayout>PAIRED</LibraryLayout>
+<InsertSize>0</InsertSize>
+<InsertDev>0</InsertDev>
+<Platform>ILLUMINA</Platform>
+<Model>Illumina NovaSeq 6000</Model>
+<SRAStudy>SRP739405</SRAStudy>
+<BioProject>PRJNA1533848</BioProject>
+<ProjectID>1533848</ProjectID>
+<Sample>SRS30852688</Sample>
+<BioSample>SAMN63380494</BioSample>
+<SampleType>simple</SampleType>
+<TaxID>10090</TaxID>
+<ScientificName>Mus musculus</ScientificName>
+<SampleName>NW4_CPU</SampleName>
+<Sex>missing</Sex>
+<Tumor>no</Tumor>
+<CenterName>BEIJING LIFE SCIENCE ACADEMY</CenterName>
+<Submission>SRA2549175</Submission>
+<Consent>public</Consent>
+<RunHash>8FD4149DB74BDA658D8FCA76396E9471</RunHash>
+<ReadHash>6F4938E5A6F07C0C3ECC9226A776F734</ReadHash>
+</Row>
+<Row>
+<Run>SRR40811359</Run>
+<ReleaseDate>2026-09-23 09:03:51</ReleaseDate>
+<LoadDate>2026-09-23 08:59:11</LoadDate>
+<spots>21963704</spots>
+<bases>6589111200</bases>
+<spots_with_mates>21963704</spots_with_mates>
+<avgLength>300</avgLength>
+<size_MB>4313</size_MB>
+<download_path>https://sra-downloadb.be-md.ncbi.nlm.nih.gov/sos13/sra-pub-zq-1303/SRR040/40811/SRR40811359/SRR40811359.lite.1</download_path>
+<Experiment>SRX35370344</Experiment>
+<LibraryName>library_38</LibraryName>
+<LibraryStrategy>RNA-Seq</LibraryStrategy>
+<LibrarySelection>PCR</LibrarySelection>
+<LibrarySource>TRANSCRIPTOMIC</LibrarySource>
+<LibraryLayout>PAIRED</LibraryLayout>
+<InsertSize>0</InsertSize>
+<InsertDev>0</InsertDev>
+<Platform>ILLUMINA</Platform>
+<Model>Illumina NovaSeq 6000</Model>
+<SRAStudy>SRP739405</SRAStudy>
+<BioProject>PRJNA1533848</BioProject>
+<ProjectID>1533848</ProjectID>
+<Sample>SRS30852687</Sample>
+<BioSample>SAMN63380493</BioSample>
+<SampleType>simple</SampleType>
+<TaxID>10090</TaxID>
+<ScientificName>Mus musculus</ScientificName>
+<SampleName>NW3_VTA</SampleName>
+<Sex>missing</Sex>
+<Tumor>no</Tumor>
+<CenterName>BEIJING LIFE SCIENCE ACADEMY</CenterName>
+<Submission>SRA2549175</Submission>
+<Consent>public</Consent>
+<RunHash>726FF334B6EA5C2862D6DD65D5BC0B39</RunHash>
+<ReadHash>67516EDD0783FBF3940F481E3689F34A</ReadHash>
+</Row>
+<Row>
+<Run>SRR40811360</Run>
+<ReleaseDate>2026-09-23 09:03:51</ReleaseDate>
+<LoadDate>2026-09-23 08:57:44</LoadDate>
+<spots>22529201</spots>
+<bases>6758760300</bases>
+<spots_with_mates>22529201</spots_with_mates>
+<avgLength>300</avgLength>
+<size_MB>4350</size_MB>
+<download_path>https://sra-downloadb.be-md.ncbi.nlm.nih.gov/sos13/sra-pub-zq-1303/SRR040/40811/SRR40811360/SRR40811360.lite.1</download_path>
+<Experiment>SRX35370343</Experiment>
+<LibraryName>library_37</LibraryName>
+<LibraryStrategy>RNA-Seq</LibraryStrategy>
+<LibrarySelection>PCR</LibrarySelection>
+<LibrarySource>TRANSCRIPTOMIC</LibrarySource>
+<LibraryLayout>PAIRED</LibraryLayout>
+<InsertSize>0</InsertSize>
+<InsertDev>0</InsertDev>
+<Platform>ILLUMINA</Platform>
+<Model>Illumina NovaSeq 6000</Model>
+<SRAStudy>SRP739405</SRAStudy>
+<BioProject>PRJNA1533848</BioProject>
+<ProjectID>1533848</ProjectID>
+<Sample>SRS30852686</Sample>
+<BioSample>SAMN63380492</BioSample>
+<SampleType>simple</SampleType>
+<TaxID>10090</TaxID>
+<ScientificName>Mus musculus</ScientificName>
+<SampleName>NW3_SN</SampleName>
+<Sex>missing</Sex>
+<Tumor>no</Tumor>
+<CenterName>BEIJING LIFE SCIENCE ACADEMY</CenterName>
+<Submission>SRA2549175</Submission>
+<Consent>public</Consent>
+<RunHash>667B337569AD6CE5C93EA95C607AFC13</RunHash>
+<ReadHash>235453E2D2F236681AFF03B0D1174FAC</ReadHash>
+</Row>
+<Row>
+<Run>SRR40811361</Run>
+<ReleaseDate>2026-09-23 09:07:06</ReleaseDate>
+<LoadDate>2026-09-23 09:02:33</LoadDate>
+<spots>22518175</spots>
+<bases>6755452500</bases>
+<spots_with_mates>22518175</spots_with_mates>
+<avgLength>300</avgLength>
+<size_MB>4413</size_MB>
+<download_path>https://sra-downloadb.be-md.ncbi.nlm.nih.gov/sos13/sra-pub-zq-1303/SRR040/40811/SRR40811361/SRR40811361.lite.1</download_path>
+<Experiment>SRX35370342</Experiment>
+<LibraryName>library_36</LibraryName>
+<LibraryStrategy>RNA-Seq</LibraryStrategy>
+<LibrarySelection>PCR</LibrarySelection>
+<LibrarySource>TRANSCRIPTOMIC</LibrarySource>
+<LibraryLayout>PAIRED</LibraryLayout>
+<InsertSize>0</InsertSize>
+<InsertDev>0</InsertDev>
+<Platform>ILLUMINA</Platform>
+<Model>Illumina NovaSeq 6000</Model>
+<SRAStudy>SRP739405</SRAStudy>
+<BioProject>PRJNA1533848</BioProject>
+<ProjectID>1533848</ProjectID>
+<Sample>SRS30852685</Sample>
+<BioSample>SAMN63380491</BioSample>
+<SampleType>simple</SampleType>
+<TaxID>10090</TaxID>
+<ScientificName>Mus musculus</ScientificName>
+<SampleName>NW3_PFC</SampleName>
+<Sex>missing</Sex>
+<Tumor>no</Tumor>
+<CenterName>BEIJING LIFE SCIENCE ACADEMY</CenterName>
+<Submission>SRA2549175</Submission>
+<Consent>public</Consent>
+<RunHash>57D309E99E114D87CD46D5DE37F7040E</RunHash>
+<ReadHash>0E094CE75B1AD088CE9ED76467BE5147</ReadHash>
+</Row>
+<Row>
+<Run>SRR40811362</Run>
+<ReleaseDate>2026-09-23 09:07:06</ReleaseDate>
+<LoadDate>2026-09-23 09:02:35</LoadDate>
+<spots>21951648</spots>
+<bases>6585494400</bases>
+<spots_with_mates>21951648</spots_with_mates>
+<avgLength>300</avgLength>
+<size_MB>4297</size_MB>
+<download_path>https://sra-downloadb.be-md.ncbi.nlm.nih.gov/sos13/sra-pub-zq-1303/SRR040/40811/SRR40811362/SRR40811362.lite.1</download_path>
+<Experiment>SRX35370341</Experiment>
+<LibraryName>library_35</LibraryName>
+<LibraryStrategy>RNA-Seq</LibraryStrategy>
+<LibrarySelection>PCR</LibrarySelection>
+<LibrarySource>TRANSCRIPTOMIC</LibrarySource>
+<LibraryLayout>PAIRED</LibraryLayout>
+<InsertSize>0</InsertSize>
+<InsertDev>0</InsertDev>
+<Platform>ILLUMINA</Platform>
+<Model>Illumina NovaSeq 6000</Model>
+<SRAStudy>SRP739405</SRAStudy>
+<BioProject>PRJNA1533848</BioProject>
+<ProjectID>1533848</ProjectID>
+<Sample>SRS30852684</Sample>
+<BioSample>SAMN63380490</BioSample>
+<SampleType>simple</SampleType>
+<TaxID>10090</TaxID>
+<ScientificName>Mus musculus</ScientificName>
+<SampleName>NW3_NAc</SampleName>
+<Sex>missing</Sex>
+<Tumor>no</Tumor>
+<CenterName>BEIJING LIFE SCIENCE ACADEMY</CenterName>
+<Submission>SRA2549175</Submission>
+<Consent>public</Consent>
+<RunHash>4E5805C68EB13774C1EA69A76D7FC142</RunHash>
+<ReadHash>1DFBD676A80F8D7421E56EC2CB9F7734</ReadHash>
+</Row>
+<Row>
+<Run>SRR40811363</Run>
+<ReleaseDate>2026-09-23 09:07:06</ReleaseDate>
+<LoadDate>2026-09-23 09:01:12</LoadDate>
+<spots>21973328</spots>
+<bases>6591998400</bases>
+<spots_with_mates>21973328</spots_with_mates>
+<avgLength>300</avgLength>
+<size_MB>4278</size_MB>
+<download_path>https://sra-downloadb.be-md.ncbi.nlm.nih.gov/sos13/sra-pub-zq-1303/SRR040/40811/SRR40811363/SRR40811363.lite.1</download_path>
+<Experiment>SRX35370340</Experiment>
+<LibraryName>library_34</LibraryName>
+<LibraryStrategy>RNA-Seq</LibraryStrategy>
+<LibrarySelection>PCR</LibrarySelection>
+<LibrarySource>TRANSCRIPTOMIC</LibrarySource>
+<LibraryLayout>PAIRED</LibraryLayout>
+<InsertSize>0</InsertSize>
+<InsertDev>0</InsertDev>
+<Platform>ILLUMINA</Platform>
+<Model>Illumina NovaSeq 6000</Model>
+<SRAStudy>SRP739405</SRAStudy>
+<BioProject>PRJNA1533848</BioProject>
+<ProjectID>1533848</ProjectID>
+<Sample>SRS30852683</Sample>
+<BioSample>SAMN63380489</BioSample>
+<SampleType>simple</SampleType>
+<TaxID>10090</TaxID>
+<ScientificName>Mus musculus</ScientificName>
+<SampleName>NW3_HIP</SampleName>
+<Sex>missing</Sex>
+<Tumor>no</Tumor>
+<CenterName>BEIJING LIFE SCIENCE ACADEMY</CenterName>
+<Submission>SRA2549175</Submission>
+<Consent>public</Consent>
+<RunHash>DF8D0643D037BB7BE5E855B80D1384D7</RunHash>
+<ReadHash>321379C070C192AB91C4FED99704411D</ReadHash>
+</Row>
+<Row>
+<Run>SRR40811364</Run>
+<ReleaseDate>2026-09-23 09:07:06</ReleaseDate>
+<LoadDate>2026-09-23 09:02:37</LoadDate>
+<spots>22011813</spots>
+<bases>6603543900</bases>
+<spots_with_mates>22011813</spots_with_mates>
+<avgLength>300</avgLength>
+<size_MB>4276</size_MB>
+<download_path>https://sra-downloadb.be-md.ncbi.nlm.nih.gov/sos13/sra-pub-zq-1303/SRR040/40811/SRR40811364/SRR40811364.lite.1</download_path>
+<Experiment>SRX35370339</Experiment>
+<LibraryName>library_33</LibraryName>
+<LibraryStrategy>RNA-Seq</LibraryStrategy>
+<LibrarySelection>PCR</LibrarySelection>
+<LibrarySource>TRANSCRIPTOMIC</LibrarySource>
+<LibraryLayout>PAIRED</LibraryLayout>
+<InsertSize>0</InsertSize>
+<InsertDev>0</InsertDev>
+<Platform>ILLUMINA</Platform>
+<Model>Illumina NovaSeq 6000</Model>
+<SRAStudy>SRP739405</SRAStudy>
+<BioProject>PRJNA1533848</BioProject>
+<ProjectID>1533848</ProjectID>
+<Sample>SRS30852682</Sample>
+<BioSample>SAMN63380488</BioSample>
+<SampleType>simple</SampleType>
+<TaxID>10090</TaxID>
+<ScientificName>Mus musculus</ScientificName>
+<SampleName>NW3_CPU</SampleName>
+<Sex>missing</Sex>
+<Tumor>no</Tumor>
+<CenterName>BEIJING LIFE SCIENCE ACADEMY</CenterName>
+<Submission>SRA2549175</Submission>
+<Consent>public</Consent>
+<RunHash>5838A8041B575268026AE26DCA2017A5</RunHash>
+<ReadHash>6DDCC2CAEF1B1DB480F0EAFAADB722F8</ReadHash>
+</Row>
+<Row>
+<Run>SRR40811365</Run>
+<ReleaseDate>2026-09-23 09:07:06</ReleaseDate>
+<LoadDate>2026-09-23 09:01:45</LoadDate>
+<spots>20810077</spots>
+<bases>6243023100</bases>
+<spots_with_mates>20810077</spots_with_mates>
+<avgLength>300</avgLength>
+<size_MB>4122</size_MB>
+<download_path>https://sra-downloadb.be-md.ncbi.nlm.nih.gov/sos13/sra-pub-zq-1303/SRR040/40811/SRR40811365/SRR40811365.lite.1</download_path>
+<Experiment>SRX35370338</Experiment>
+<LibraryName>library_32</LibraryName>
+<LibraryStrategy>RNA-Seq</LibraryStrategy>
+<LibrarySelection>PCR</LibrarySelection>
+<LibrarySource>TRANSCRIPTOMIC</LibrarySource>
+<LibraryLayout>PAIRED</LibraryLayout>
+<InsertSize>0</InsertSize>
+<InsertDev>0</InsertDev>
+<Platform>ILLUMINA</Platform>
+<Model>Illumina NovaSeq 6000</Model>
+<SRAStudy>SRP739405</SRAStudy>
+<BioProject>PRJNA1533848</BioProject>
+<ProjectID>1533848</ProjectID>
+<Sample>SRS30852681</Sample>
+<BioSample>SAMN63380487</BioSample>
+<SampleType>simple</SampleType>
+<TaxID>10090</TaxID>
+<ScientificName>Mus musculus</ScientificName>
+<SampleName>NW2_VTA</SampleName>
+<Sex>missing</Sex>
+<Tumor>no</Tumor>
+<CenterName>BEIJING LIFE SCIENCE ACADEMY</CenterName>
+<Submission>SRA2549175</Submission>
+<Consent>public</Consent>
+<RunHash>F0DCF07FEA5075CB64FD8C886678BFA5</RunHash>
+<ReadHash>FAFB01391F215B9B0FAECD74E8AD8C39</ReadHash>
+</Row>
+<Row>
+<Run>SRR40811366</Run>
+<ReleaseDate>2026-09-23 09:16:01</ReleaseDate>
+<LoadDate>2026-09-23 09:08:02</LoadDate>
+<spots>22678963</spots>
+<bases>6803688900</bases>
+<spots_with_mates>22678963</spots_with_mates>
+<avgLength>300</avgLength>
+<size_MB>4396</size_MB>
+<download_path>https://sra-downloadb.be-md.ncbi.nlm.nih.gov/sos13/sra-pub-zq-1303/SRR040/40811/SRR40811366/SRR40811366.lite.1</download_path>
+<Experiment>SRX35370337</Experiment>
+<LibraryName>library_31</LibraryName>
+<LibraryStrategy>RNA-Seq</LibraryStrategy>
+<LibrarySelection>PCR</LibrarySelection>
+<LibrarySource>TRANSCRIPTOMIC</LibrarySource>
+<LibraryLayout>PAIRED</LibraryLayout>
+<InsertSize>0</InsertSize>
+<InsertDev>0</InsertDev>
+<Platform>ILLUMINA</Platform>
+<Model>Illumina NovaSeq 6000</Model>
+<SRAStudy>SRP739405</SRAStudy>
+<BioProject>PRJNA1533848</BioProject>
+<ProjectID>1533848</ProjectID>
+<Sample>SRS30852680</Sample>
+<BioSample>SAMN63380486</BioSample>
+<SampleType>simple</SampleType>
+<TaxID>10090</TaxID>
+<ScientificName>Mus musculus</ScientificName>
+<SampleName>NW2_SN</SampleName>
+<Sex>missing</Sex>
+<Tumor>no</Tumor>
+<CenterName>BEIJING LIFE SCIENCE ACADEMY</CenterName>
+<Submission>SRA2549175</Submission>
+<Consent>public</Consent>
+<RunHash>F24D1A469BB1F6EE28C83B0358D17F14</RunHash>
+<ReadHash>6932AC78FFE2773ED471EFDB38BD86E6</ReadHash>
+</Row>
+<Row>
+<Run>SRR40811367</Run>
+<ReleaseDate>2026-09-23 09:07:06</ReleaseDate>
+<LoadDate>2026-09-23 09:01:28</LoadDate>
+<spots>19642317</spots>
+<bases>5892695100</bases>
+<spots_with_mates>19642317</spots_with_mates>
+<avgLength>300</avgLength>
+<size_MB>3887</size_MB>
+<download_path>https://sra-downloadb.be-md.ncbi.nlm.nih.gov/sos13/sra-pub-zq-1303/SRR040/40811/SRR40811367/SRR40811367.lite.1</download_path>
+<Experiment>SRX35370336</Experiment>
+<LibraryName>library_4</LibraryName>
+<LibraryStrategy>RNA-Seq</LibraryStrategy>
+<LibrarySelection>PCR</LibrarySelection>
+<LibrarySource>TRANSCRIPTOMIC</LibrarySource>
+<LibraryLayout>PAIRED</LibraryLayout>
+<InsertSize>0</InsertSize>
+<InsertDev>0</InsertDev>
+<Platform>ILLUMINA</Platform>
+<Model>Illumina NovaSeq 6000</Model>
+<SRAStudy>SRP739405</SRAStudy>
+<BioProject>PRJNA1533848</BioProject>
+<ProjectID>1533848</ProjectID>
+<Sample>SRS30852679</Sample>
+<BioSample>SAMN63380459</BioSample>
+<SampleType>simple</SampleType>
+<TaxID>10090</TaxID>
+<ScientificName>Mus musculus</ScientificName>
+<SampleName>N1_SN</SampleName>
+<Sex>missing</Sex>
+<Tumor>no</Tumor>
+<CenterName>BEIJING LIFE SCIENCE ACADEMY</CenterName>
+<Submission>SRA2549175</Submission>
+<Consent>public</Consent>
+<RunHash>749B77DDC60733A3A0631BD8B893972C</RunHash>
+<ReadHash>7984D34A2EF27DD4393BC0DACF53AF0E</ReadHash>
+</Row>
+<Row>
+<Run>SRR40811368</Run>
+<ReleaseDate>2026-09-23 09:07:06</ReleaseDate>
+<LoadDate>2026-09-23 09:02:16</LoadDate>
+<spots>22343282</spots>
+<bases>6702984600</bases>
+<spots_with_mates>22343282</spots_with_mates>
+<avgLength>300</avgLength>
+<size_MB>4384</size_MB>
+<download_path>https://sra-downloadb.be-md.ncbi.nlm.nih.gov/sos13/sra-pub-zq-1303/SRR040/40811/SRR40811368/SRR40811368.lite.1</download_path>
+<Experiment>SRX35370335</Experiment>
+<LibraryName>library_30</LibraryName>
+<LibraryStrategy>RNA-Seq</LibraryStrategy>
+<LibrarySelection>PCR</LibrarySelection>
+<LibrarySource>TRANSCRIPTOMIC</LibrarySource>
+<LibraryLayout>PAIRED</LibraryLayout>
+<InsertSize>0</InsertSize>
+<InsertDev>0</InsertDev>
+<Platform>ILLUMINA</Platform>
+<Model>Illumina NovaSeq 6000</Model>
+<SRAStudy>SRP739405</SRAStudy>
+<BioProject>PRJNA1533848</BioProject>
+<ProjectID>1533848</ProjectID>
+<Sample>SRS30852678</Sample>
+<BioSample>SAMN63380485</BioSample>
+<SampleType>simple</SampleType>
+<TaxID>10090</TaxID>
+<ScientificName>Mus musculus</ScientificName>
+<SampleName>NW2_PFC</SampleName>
+<Sex>missing</Sex>
+<Tumor>no</Tumor>
+<CenterName>BEIJING LIFE SCIENCE ACADEMY</CenterName>
+<Submission>SRA2549175</Submission>
+<Consent>public</Consent>
+<RunHash>D9F2A4B8D2BB9F7DAA3D5775A74924D8</RunHash>
+<ReadHash>3039421F84ACC5FF9EA843CF71F730D5</ReadHash>
+</Row>
+<Row>
+<Run>SRR40811369</Run>
+<ReleaseDate>2026-09-23 09:03:51</ReleaseDate>
+<LoadDate>2026-09-23 08:58:41</LoadDate>
+<spots>22691960</spots>
+<bases>6807588000</bases>
+<spots_with_mates>22691960</spots_with_mates>
+<avgLength>300</avgLength>
+<size_MB>4426</size_MB>
+<download_path>https://sra-downloadb.be-md.ncbi.nlm.nih.gov/sos13/sra-pub-zq-1303/SRR040/40811/SRR40811369/SRR40811369.lite.1</download_path>
+<Experiment>SRX35370334</Experiment>
+<LibraryName>library_29</LibraryName>
+<LibraryStrategy>RNA-Seq</LibraryStrategy>
+<LibrarySelection>PCR</LibrarySelection>
+<LibrarySource>TRANSCRIPTOMIC</LibrarySource>
+<LibraryLayout>PAIRED</LibraryLayout>
+<InsertSize>0</InsertSize>
+<InsertDev>0</InsertDev>
+<Platform>ILLUMINA</Platform>
+<Model>Illumina NovaSeq 6000</Model>
+<SRAStudy>SRP739405</SRAStudy>
+<BioProject>PRJNA1533848</BioProject>
+<ProjectID>1533848</ProjectID>
+<Sample>SRS30852677</Sample>
+<BioSample>SAMN63380484</BioSample>
+<SampleType>simple</SampleType>
+<TaxID>10090</TaxID>
+<ScientificName>Mus musculus</ScientificName>
+<SampleName>NW2_NAc</SampleName>
+<Sex>missing</Sex>
+<Tumor>no</Tumor>
+<CenterName>BEIJING LIFE SCIENCE ACADEMY</CenterName>
+<Submission>SRA2549175</Submission>
+<Consent>public</Consent>
+<RunHash>647DF66BA418914AB5F06A415C312EB4</RunHash>
+<ReadHash>F6A625487F5B4BBD5BE408E8095496D9</ReadHash>
+</Row>
+<Row>
+<Run>SRR40811370</Run>
+<ReleaseDate>2026-09-23 09:03:51</ReleaseDate>
+<LoadDate>2026-09-23 08:57:56</LoadDate>
+<spots>22532639</spots>
+<bases>6759791700</bases>
+<spots_with_mates>22532639</spots_with_mates>
+<avgLength>300</avgLength>
+<size_MB>4360</size_MB>
+<download_path>https://sra-downloadb.be-md.ncbi.nlm.nih.gov/sos13/sra-pub-zq-1303/SRR040/40811/SRR40811370/SRR40811370.lite.1</download_path>
+<Experiment>SRX35370333</Experiment>
+<LibraryName>library_28</LibraryName>
+<LibraryStrategy>RNA-Seq</LibraryStrategy>
+<LibrarySelection>PCR</LibrarySelection>
+<LibrarySource>TRANSCRIPTOMIC</LibrarySource>
+<LibraryLayout>PAIRED</LibraryLayout>
+<InsertSize>0</InsertSize>
+<InsertDev>0</InsertDev>
+<Platform>ILLUMINA</Platform>
+<Model>Illumina NovaSeq 6000</Model>
+<SRAStudy>SRP739405</SRAStudy>
+<BioProject>PRJNA1533848</BioProject>
+<ProjectID>1533848</ProjectID>
+<Sample>SRS30852676</Sample>
+<BioSample>SAMN63380483</BioSample>
+<SampleType>simple</SampleType>
+<TaxID>10090</TaxID>
+<ScientificName>Mus musculus</ScientificName>
+<SampleName>NW2_HIP</SampleName>
+<Sex>missing</Sex>
+<Tumor>no</Tumor>
+<CenterName>BEIJING LIFE SCIENCE ACADEMY</CenterName>
+<Submission>SRA2549175</Submission>
+<Consent>public</Consent>
+<RunHash>DDFE3DEB00198E6654D760C6FC000DCF</RunHash>
+<ReadHash>C064F3DF382495C990B1C5C2086E777E</ReadHash>
+</Row>
+<Row>
+<Run>SRR40811371</Run>
+<ReleaseDate>2026-09-23 09:03:51</ReleaseDate>
+<LoadDate>2026-09-23 08:58:54</LoadDate>
+<spots>23174600</spots>
+<bases>6952380000</bases>
+<spots_with_mates>23174600</spots_with_mates>
+<avgLength>300</avgLength>
+<size_MB>4518</size_MB>
+<download_path>https://sra-downloadb.be-md.ncbi.nlm.nih.gov/sos13/sra-pub-zq-1303/SRR040/40811/SRR40811371/SRR40811371.lite.1</download_path>
+<Experiment>SRX35370332</Experiment>
+<LibraryName>library_27</LibraryName>
+<LibraryStrategy>RNA-Seq</LibraryStrategy>
+<LibrarySelection>PCR</LibrarySelection>
+<LibrarySource>TRANSCRIPTOMIC</LibrarySource>
+<LibraryLayout>PAIRED</LibraryLayout>
+<InsertSize>0</InsertSize>
+<InsertDev>0</InsertDev>
+<Platform>ILLUMINA</Platform>
+<Model>Illumina NovaSeq 6000</Model>
+<SRAStudy>SRP739405</SRAStudy>
+<BioProject>PRJNA1533848</BioProject>
+<ProjectID>1533848</ProjectID>
+<Sample>SRS30852675</Sample>
+<BioSample>SAMN63380482</BioSample>
+<SampleType>simple</SampleType>
+<TaxID>10090</TaxID>
+<ScientificName>Mus musculus</ScientificName>
+<SampleName>NW2_CPU</SampleName>
+<Sex>missing</Sex>
+<Tumor>no</Tumor>
+<CenterName>BEIJING LIFE SCIENCE ACADEMY</CenterName>
+<Submission>SRA2549175</Submission>
+<Consent>public</Consent>
+<RunHash>D9F587E05B63F4EC7356F9403E41B982</RunHash>
+<ReadHash>59DF6D2155BE5E94F8993DB8AA756E3E</ReadHash>
+</Row>
+<Row>
+<Run>SRR40811372</Run>
+<ReleaseDate>2026-09-23 09:03:51</ReleaseDate>
+<LoadDate>2026-09-23 08:59:33</LoadDate>
+<spots>22072251</spots>
+<bases>6621675300</bases>
+<spots_with_mates>22072251</spots_with_mates>
+<avgLength>300</avgLength>
+<size_MB>4344</size_MB>
+<download_path>https://sra-downloadb.be-md.ncbi.nlm.nih.gov/sos13/sra-pub-zq-1303/SRR040/40811/SRR40811372/SRR40811372.lite.1</download_path>
+<Experiment>SRX35370331</Experiment>
+<LibraryName>library_26</LibraryName>
+<LibraryStrategy>RNA-Seq</LibraryStrategy>
+<LibrarySelection>PCR</LibrarySelection>
+<LibrarySource>TRANSCRIPTOMIC</LibrarySource>
+<LibraryLayout>PAIRED</LibraryLayout>
+<InsertSize>0</InsertSize>
+<InsertDev>0</InsertDev>
+<Platform>ILLUMINA</Platform>
+<Model>Illumina NovaSeq 6000</Model>
+<SRAStudy>SRP739405</SRAStudy>
+<BioProject>PRJNA1533848</BioProject>
+<ProjectID>1533848</ProjectID>
+<Sample>SRS30852674</Sample>
+<BioSample>SAMN63380481</BioSample>
+<SampleType>simple</SampleType>
+<TaxID>10090</TaxID>
+<ScientificName>Mus musculus</ScientificName>
+<SampleName>NW1_VTA</SampleName>
+<Sex>missing</Sex>
+<Tumor>no</Tumor>
+<CenterName>BEIJING LIFE SCIENCE ACADEMY</CenterName>
+<Submission>SRA2549175</Submission>
+<Consent>public</Consent>
+<RunHash>DC92DC4B9B658DBACB32DD02E0DCB080</RunHash>
+<ReadHash>AF5B4ACE0AF86080DD88F22290359812</ReadHash>
+</Row>
+<Row>
+<Run>SRR40811373</Run>
+<ReleaseDate>2026-09-23 09:07:06</ReleaseDate>
+<LoadDate>2026-09-23 09:02:21</LoadDate>
+<spots>22338074</spots>
+<bases>6701422200</bases>
+<spots_with_mates>22338074</spots_with_mates>
+<avgLength>300</avgLength>
+<size_MB>4342</size_MB>
+<download_path>https://sra-downloadb.be-md.ncbi.nlm.nih.gov/sos13/sra-pub-zq-1303/SRR040/40811/SRR40811373/SRR40811373.lite.1</download_path>
+<Experiment>SRX35370330</Experiment>
+<LibraryName>library_25</LibraryName>
+<LibraryStrategy>RNA-Seq</LibraryStrategy>
+<LibrarySelection>PCR</LibrarySelection>
+<LibrarySource>TRANSCRIPTOMIC</LibrarySource>
+<LibraryLayout>PAIRED</LibraryLayout>
+<InsertSize>0</InsertSize>
+<InsertDev>0</InsertDev>
+<Platform>ILLUMINA</Platform>
+<Model>Illumina NovaSeq 6000</Model>
+<SRAStudy>SRP739405</SRAStudy>
+<BioProject>PRJNA1533848</BioProject>
+<ProjectID>1533848</ProjectID>
+<Sample>SRS30852673</Sample>
+<BioSample>SAMN63380480</BioSample>
+<SampleType>simple</SampleType>
+<TaxID>10090</TaxID>
+<ScientificName>Mus musculus</ScientificName>
+<SampleName>NW1_SN</SampleName>
+<Sex>missing</Sex>
+<Tumor>no</Tumor>
+<CenterName>BEIJING LIFE SCIENCE ACADEMY</CenterName>
+<Submission>SRA2549175</Submission>
+<Consent>public</Consent>
+<RunHash>616D21642334637611764C4088382A52</RunHash>
+<ReadHash>2DDA3DB43CBBD608E02C070ECDC62EC3</ReadHash>
+</Row>
+<Row>
+<Run>SRR40811374</Run>
+<ReleaseDate>2026-09-23 09:03:51</ReleaseDate>
+<LoadDate>2026-09-23 08:59:07</LoadDate>
+<spots>22564736</spots>
+<bases>6769420800</bases>
+<spots_with_mates>22564736</spots_with_mates>
+<avgLength>300</avgLength>
+<size_MB>4422</size_MB>
+<download_path>https://sra-downloadb.be-md.ncbi.nlm.nih.gov/sos13/sra-pub-zq-1303/SRR040/40811/SRR40811374/SRR40811374.lite.1</download_path>
+<Experiment>SRX35370329</Experiment>
+<LibraryName>library_24</LibraryName>
+<LibraryStrategy>RNA-Seq</LibraryStrategy>
+<LibrarySelection>PCR</LibrarySelection>
+<LibrarySource>TRANSCRIPTOMIC</LibrarySource>
+<LibraryLayout>PAIRED</LibraryLayout>
+<InsertSize>0</InsertSize>
+<InsertDev>0</InsertDev>
+<Platform>ILLUMINA</Platform>
+<Model>Illumina NovaSeq 6000</Model>
+<SRAStudy>SRP739405</SRAStudy>
+<BioProject>PRJNA1533848</BioProject>
+<ProjectID>1533848</ProjectID>
+<Sample>SRS30852672</Sample>
+<BioSample>SAMN63380479</BioSample>
+<SampleType>simple</SampleType>
+<TaxID>10090</TaxID>
+<ScientificName>Mus musculus</ScientificName>
+<SampleName>NW1_PFC</SampleName>
+<Sex>missing</Sex>
+<Tumor>no</Tumor>
+<CenterName>BEIJING LIFE SCIENCE ACADEMY</CenterName>
+<Submission>SRA2549175</Submission>
+<Consent>public</Consent>
+<RunHash>763C89D5291988EDC9AFF6B51784EAEA</RunHash>
+<ReadHash>F81D856554B1B549F46A7ED26943725B</ReadHash>
+</Row>
+<Row>
+<Run>SRR40811375</Run>
+<ReleaseDate>2026-09-23 09:03:51</ReleaseDate>
+<LoadDate>2026-09-23 08:58:48</LoadDate>
+<spots>22364714</spots>
+<bases>6709414200</bases>
+<spots_with_mates>22364714</spots_with_mates>
+<avgLength>300</avgLength>
+<size_MB>4333</size_MB>
+<download_path>https://sra-downloadb.be-md.ncbi.nlm.nih.gov/sos13/sra-pub-zq-1303/SRR040/40811/SRR40811375/SRR40811375.lite.1</download_path>
+<Experiment>SRX35370328</Experiment>
+<LibraryName>library_23</LibraryName>
+<LibraryStrategy>RNA-Seq</LibraryStrategy>
+<LibrarySelection>PCR</LibrarySelection>
+<LibrarySource>TRANSCRIPTOMIC</LibrarySource>
+<LibraryLayout>PAIRED</LibraryLayout>
+<InsertSize>0</InsertSize>
+<InsertDev>0</InsertDev>
+<Platform>ILLUMINA</Platform>
+<Model>Illumina NovaSeq 6000</Model>
+<SRAStudy>SRP739405</SRAStudy>
+<BioProject>PRJNA1533848</BioProject>
+<ProjectID>1533848</ProjectID>
+<Sample>SRS30852671</Sample>
+<BioSample>SAMN63380478</BioSample>
+<SampleType>simple</SampleType>
+<TaxID>10090</TaxID>
+<ScientificName>Mus musculus</ScientificName>
+<SampleName>NW1_NAc</SampleName>
+<Sex>missing</Sex>
+<Tumor>no</Tumor>
+<CenterName>BEIJING LIFE SCIENCE ACADEMY</CenterName>
+<Submission>SRA2549175</Submission>
+<Consent>public</Consent>
+<RunHash>46603CF705589AFE85ECE93611B12F09</RunHash>
+<ReadHash>5BBB646EAF312EF375D1D28D97892D92</ReadHash>
+</Row>
+<Row>
+<Run>SRR40811376</Run>
+<ReleaseDate>2026-09-23 09:03:51</ReleaseDate>
+<LoadDate>2026-09-23 09:00:07</LoadDate>
+<spots>22707030</spots>
+<bases>6812109000</bases>
+<spots_with_mates>22707030</spots_with_mates>
+<avgLength>300</avgLength>
+<size_MB>4394</size_MB>
+<download_path>https://sra-downloadb.be-md.ncbi.nlm.nih.gov/sos13/sra-pub-zq-1303/SRR040/40811/SRR40811376/SRR40811376.lite.1</download_path>
+<Experiment>SRX35370327</Experiment>
+<LibraryName>library_22</LibraryName>
+<LibraryStrategy>RNA-Seq</LibraryStrategy>
+<LibrarySelection>PCR</LibrarySelection>
+<LibrarySource>TRANSCRIPTOMIC</LibrarySource>
+<LibraryLayout>PAIRED</LibraryLayout>
+<InsertSize>0</InsertSize>
+<InsertDev>0</InsertDev>
+<Platform>ILLUMINA</Platform>
+<Model>Illumina NovaSeq 6000</Model>
+<SRAStudy>SRP739405</SRAStudy>
+<BioProject>PRJNA1533848</BioProject>
+<ProjectID>1533848</ProjectID>
+<Sample>SRS30852670</Sample>
+<BioSample>SAMN63380477</BioSample>
+<SampleType>simple</SampleType>
+<TaxID>10090</TaxID>
+<ScientificName>Mus musculus</ScientificName>
+<SampleName>NW1_HIP</SampleName>
+<Sex>missing</Sex>
+<Tumor>no</Tumor>
+<CenterName>BEIJING LIFE SCIENCE ACADEMY</CenterName>
+<Submission>SRA2549175</Submission>
+<Consent>public</Consent>
+<RunHash>44D88ADE084371C95889A9FC516C24B4</RunHash>
+<ReadHash>730B840278ECCE91C22BF7F0167B5E3C</ReadHash>
+</Row>
+<Row>
+<Run>SRR40811377</Run>
+<ReleaseDate>2026-09-23 09:03:51</ReleaseDate>
+<LoadDate>2026-09-23 08:59:38</LoadDate>
+<spots>24244906</spots>
+<bases>7273471800</bases>
+<spots_with_mates>24244906</spots_with_mates>
+<avgLength>300</avgLength>
+<size_MB>4696</size_MB>
+<download_path>https://sra-downloadb.be-md.ncbi.nlm.nih.gov/sos13/sra-pub-zq-1303/SRR040/40811/SRR40811377/SRR40811377.lite.1</download_path>
+<Experiment>SRX35370326</Experiment>
+<LibraryName>library_21</LibraryName>
+<LibraryStrategy>RNA-Seq</LibraryStrategy>
+<LibrarySelection>PCR</LibrarySelection>
+<LibrarySource>TRANSCRIPTOMIC</LibrarySource>
+<LibraryLayout>PAIRED</LibraryLayout>
+<InsertSize>0</InsertSize>
+<InsertDev>0</InsertDev>
+<Platform>ILLUMINA</Platform>
+<Model>Illumina NovaSeq 6000</Model>
+<SRAStudy>SRP739405</SRAStudy>
+<BioProject>PRJNA1533848</BioProject>
+<ProjectID>1533848</ProjectID>
+<Sample>SRS30852669</Sample>
+<BioSample>SAMN63380476</BioSample>
+<SampleType>simple</SampleType>
+<TaxID>10090</TaxID>
+<ScientificName>Mus musculus</ScientificName>
+<SampleName>NW1_CPU</SampleName>
+<Sex>missing</Sex>
+<Tumor>no</Tumor>
+<CenterName>BEIJING LIFE SCIENCE ACADEMY</CenterName>
+<Submission>SRA2549175</Submission>
+<Consent>public</Consent>
+<RunHash>6535D1D70ED328E46F186FEBF1561ECC</RunHash>
+<ReadHash>CDD750EDB81F26BC3C39FFFD77CF995C</ReadHash>
+</Row>
+<Row>
+<Run>SRR40811378</Run>
+<ReleaseDate>2026-09-23 09:03:51</ReleaseDate>
+<LoadDate>2026-09-23 08:58:53</LoadDate>
+<spots>22683805</spots>
+<bases>6805141500</bases>
+<spots_with_mates>22683805</spots_with_mates>
+<avgLength>300</avgLength>
+<size_MB>4442</size_MB>
+<download_path>https://sra-downloadb.be-md.ncbi.nlm.nih.gov/sos13/sra-pub-zq-1303/SRR040/40811/SRR40811378/SRR40811378.lite.1</download_path>
+<Experiment>SRX35370325</Experiment>
+<LibraryName>library_3</LibraryName>
+<LibraryStrategy>RNA-Seq</LibraryStrategy>
+<LibrarySelection>PCR</LibrarySelection>
+<LibrarySource>TRANSCRIPTOMIC</LibrarySource>
+<LibraryLayout>PAIRED</LibraryLayout>
+<InsertSize>0</InsertSize>
+<InsertDev>0</InsertDev>
+<Platform>ILLUMINA</Platform>
+<Model>Illumina NovaSeq 6000</Model>
+<SRAStudy>SRP739405</SRAStudy>
+<BioProject>PRJNA1533848</BioProject>
+<ProjectID>1533848</ProjectID>
+<Sample>SRS30852668</Sample>
+<BioSample>SAMN63380458</BioSample>
+<SampleType>simple</SampleType>
+<TaxID>10090</TaxID>
+<ScientificName>Mus musculus</ScientificName>
+<SampleName>N1_PFC</SampleName>
+<Sex>missing</Sex>
+<Tumor>no</Tumor>
+<CenterName>BEIJING LIFE SCIENCE ACADEMY</CenterName>
+<Submission>SRA2549175</Submission>
+<Consent>public</Consent>
+<RunHash>3598E86ACFB0957E92E7D23AEB5140D3</RunHash>
+<ReadHash>8DB9AE8EFF5C81ED4D4372AEA35520F3</ReadHash>
+</Row>
+<Row>
+<Run>SRR40811379</Run>
+<ReleaseDate>2026-09-23 09:03:51</ReleaseDate>
+<LoadDate>2026-09-23 08:59:20</LoadDate>
+<spots>21948147</spots>
+<bases>6584444100</bases>
+<spots_with_mates>21948147</spots_with_mates>
+<avgLength>300</avgLength>
+<size_MB>4281</size_MB>
+<download_path>https://sra-downloadb.be-md.ncbi.nlm.nih.gov/sos13/sra-pub-zq-1303/SRR040/40811/SRR40811379/SRR40811379.lite.1</download_path>
+<Experiment>SRX35370324</Experiment>
+<LibraryName>library_20</LibraryName>
+<LibraryStrategy>RNA-Seq</LibraryStrategy>
+<LibrarySelection>PCR</LibrarySelection>
+<LibrarySource>TRANSCRIPTOMIC</LibrarySource>
+<LibraryLayout>PAIRED</LibraryLayout>
+<InsertSize>0</InsertSize>
+<InsertDev>0</InsertDev>
+<Platform>ILLUMINA</Platform>
+<Model>Illumina NovaSeq 6000</Model>
+<SRAStudy>SRP739405</SRAStudy>
+<BioProject>PRJNA1533848</BioProject>
+<ProjectID>1533848</ProjectID>
+<Sample>SRS30852667</Sample>
+<BioSample>SAMN63380475</BioSample>
+<SampleType>simple</SampleType>
+<TaxID>10090</TaxID>
+<ScientificName>Mus musculus</ScientificName>
+<SampleName>N5_SN</SampleName>
+<Sex>missing</Sex>
+<Tumor>no</Tumor>
+<CenterName>BEIJING LIFE SCIENCE ACADEMY</CenterName>
+<Submission>SRA2549175</Submission>
+<Consent>public</Consent>
+<RunHash>1AEA8BF99736E1B2B87D0744CE7341EB</RunHash>
+<ReadHash>B63832BBF65C2075680D11AD70E0F259</ReadHash>
+</Row>
+<Row>
+<Run>SRR40811380</Run>
+<ReleaseDate>2026-09-23 09:03:51</ReleaseDate>
+<LoadDate>2026-09-23 08:58:40</LoadDate>
+<spots>22174469</spots>
+<bases>6652340700</bases>
+<spots_with_mates>22174469</spots_with_mates>
+<avgLength>300</avgLength>
+<size_MB>4370</size_MB>
+<download_path>https://sra-downloadb.be-md.ncbi.nlm.nih.gov/sos13/sra-pub-zq-1303/SRR040/40811/SRR40811380/SRR40811380.lite.1</download_path>
+<Experiment>SRX35370323</Experiment>
+<LibraryName>library_19</LibraryName>
+<LibraryStrategy>RNA-Seq</LibraryStrategy>
+<LibrarySelection>PCR</LibrarySelection>
+<LibrarySource>TRANSCRIPTOMIC</LibrarySource>
+<LibraryLayout>PAIRED</LibraryLayout>
+<InsertSize>0</InsertSize>
+<InsertDev>0</InsertDev>
+<Platform>ILLUMINA</Platform>
+<Model>Illumina NovaSeq 6000</Model>
+<SRAStudy>SRP739405</SRAStudy>
+<BioProject>PRJNA1533848</BioProject>
+<ProjectID>1533848</ProjectID>
+<Sample>SRS30852666</Sample>
+<BioSample>SAMN63380474</BioSample>
+<SampleType>simple</SampleType>
+<TaxID>10090</TaxID>
+<ScientificName>Mus musculus</ScientificName>
+<SampleName>N5_PFC</SampleName>
+<Sex>missing</Sex>
+<Tumor>no</Tumor>
+<CenterName>BEIJING LIFE SCIENCE ACADEMY</CenterName>
+<Submission>SRA2549175</Submission>
+<Consent>public</Consent>
+<RunHash>A9F24B578F395B8B2DBE9B30ED44CAE1</RunHash>
+<ReadHash>F9BD689FDFF617B6428D4BA8EBF394BC</ReadHash>
+</Row>
+<Row>
+<Run>SRR40811381</Run>
+<ReleaseDate>2026-09-23 09:07:06</ReleaseDate>
+<LoadDate>2026-09-23 09:02:30</LoadDate>
+<spots>21934944</spots>
+<bases>6580483200</bases>
+<spots_with_mates>21934944</spots_with_mates>
+<avgLength>300</avgLength>
+<size_MB>4256</size_MB>
+<download_path>https://sra-downloadb.be-md.ncbi.nlm.nih.gov/sos13/sra-pub-zq-1303/SRR040/40811/SRR40811381/SRR40811381.lite.1</download_path>
+<Experiment>SRX35370322</Experiment>
+<LibraryName>library_18</LibraryName>
+<LibraryStrategy>RNA-Seq</LibraryStrategy>
+<LibrarySelection>PCR</LibrarySelection>
+<LibrarySource>TRANSCRIPTOMIC</LibrarySource>
+<LibraryLayout>PAIRED</LibraryLayout>
+<InsertSize>0</InsertSize>
+<InsertDev>0</InsertDev>
+<Platform>ILLUMINA</Platform>
+<Model>Illumina NovaSeq 6000</Model>
+<SRAStudy>SRP739405</SRAStudy>
+<BioProject>PRJNA1533848</BioProject>
+<ProjectID>1533848</ProjectID>
+<Sample>SRS30852665</Sample>
+<BioSample>SAMN63380473</BioSample>
+<SampleType>simple</SampleType>
+<TaxID>10090</TaxID>
+<ScientificName>Mus musculus</ScientificName>
+<SampleName>N5_HIP</SampleName>
+<Sex>missing</Sex>
+<Tumor>no</Tumor>
+<CenterName>BEIJING LIFE SCIENCE ACADEMY</CenterName>
+<Submission>SRA2549175</Submission>
+<Consent>public</Consent>
+<RunHash>18094FA4D0D274EBA8FD25A924727EA3</RunHash>
+<ReadHash>E8F6D23EFB5812CC4E2AF5DCD8ED2DFB</ReadHash>
+</Row>
+<Row>
+<Run>SRR40811382</Run>
+<ReleaseDate>2026-09-23 09:07:06</ReleaseDate>
+<LoadDate>2026-09-23 09:02:18</LoadDate>
+<spots>22019905</spots>
+<bases>6605971500</bases>
+<spots_with_mates>22019905</spots_with_mates>
+<avgLength>300</avgLength>
+<size_MB>4278</size_MB>
+<download_path>https://sra-downloadb.be-md.ncbi.nlm.nih.gov/sos13/sra-pub-zq-1303/SRR040/40811/SRR40811382/SRR40811382.lite.1</download_path>
+<Experiment>SRX35370321</Experiment>
+<LibraryName>library_17</LibraryName>
+<LibraryStrategy>RNA-Seq</LibraryStrategy>
+<LibrarySelection>PCR</LibrarySelection>
+<LibrarySource>TRANSCRIPTOMIC</LibrarySource>
+<LibraryLayout>PAIRED</LibraryLayout>
+<InsertSize>0</InsertSize>
+<InsertDev>0</InsertDev>
+<Platform>ILLUMINA</Platform>
+<Model>Illumina NovaSeq 6000</Model>
+<SRAStudy>SRP739405</SRAStudy>
+<BioProject>PRJNA1533848</BioProject>
+<ProjectID>1533848</ProjectID>
+<Sample>SRS30852664</Sample>
+<BioSample>SAMN63380472</BioSample>
+<SampleType>simple</SampleType>
+<TaxID>10090</TaxID>
+<ScientificName>Mus musculus</ScientificName>
+<SampleName>N5_CPU</SampleName>
+<Sex>missing</Sex>
+<Tumor>no</Tumor>
+<CenterName>BEIJING LIFE SCIENCE ACADEMY</CenterName>
+<Submission>SRA2549175</Submission>
+<Consent>public</Consent>
+<RunHash>2B299C4865A0D5587EA3F9E752BEA710</RunHash>
+<ReadHash>A810F76391D6DD55587E6E4AC12936BD</ReadHash>
+</Row>
+<Row>
+<Run>SRR40811383</Run>
+<ReleaseDate>2026-09-23 09:03:51</ReleaseDate>
+<LoadDate>2026-09-23 08:58:47</LoadDate>
+<spots>22720795</spots>
+<bases>6816238500</bases>
+<spots_with_mates>22720795</spots_with_mates>
+<avgLength>300</avgLength>
+<size_MB>4417</size_MB>
+<download_path>https://sra-downloadb.be-md.ncbi.nlm.nih.gov/sos13/sra-pub-zq-1303/SRR040/40811/SRR40811383/SRR40811383.lite.1</download_path>
+<Experiment>SRX35370320</Experiment>
+<LibraryName>library_16</LibraryName>
+<LibraryStrategy>RNA-Seq</LibraryStrategy>
+<LibrarySelection>PCR</LibrarySelection>
+<LibrarySource>TRANSCRIPTOMIC</LibrarySource>
+<LibraryLayout>PAIRED</LibraryLayout>
+<InsertSize>0</InsertSize>
+<InsertDev>0</InsertDev>
+<Platform>ILLUMINA</Platform>
+<Model>Illumina NovaSeq 6000</Model>
+<SRAStudy>SRP739405</SRAStudy>
+<BioProject>PRJNA1533848</BioProject>
+<ProjectID>1533848</ProjectID>
+<Sample>SRS30852663</Sample>
+<BioSample>SAMN63380471</BioSample>
+<SampleType>simple</SampleType>
+<TaxID>10090</TaxID>
+<ScientificName>Mus musculus</ScientificName>
+<SampleName>N4_SN</SampleName>
+<Sex>missing</Sex>
+<Tumor>no</Tumor>
+<CenterName>BEIJING LIFE SCIENCE ACADEMY</CenterName>
+<Submission>SRA2549175</Submission>
+<Consent>public</Consent>
+<RunHash>C42E1B228A07C14B90640EC0A3DE216B</RunHash>
+<ReadHash>B22AFFFD2A41C17F5F77B2AC082EFEC6</ReadHash>
+</Row>
+<Row>
+<Run>SRR40811384</Run>
+<ReleaseDate>2026-09-23 09:03:51</ReleaseDate>
+<LoadDate>2026-09-23 08:58:44</LoadDate>
+<spots>22456318</spots>
+<bases>6736895400</bases>
+<spots_with_mates>22456318</spots_with_mates>
+<avgLength>300</avgLength>
+<size_MB>4433</size_MB>
+<download_path>https://sra-downloadb.be-md.ncbi.nlm.nih.gov/sos13/sra-pub-zq-1303/SRR040/40811/SRR40811384/SRR40811384.lite.1</download_path>
+<Experiment>SRX35370319</Experiment>
+<LibraryName>library_15</LibraryName>
+<LibraryStrategy>RNA-Seq</LibraryStrategy>
+<LibrarySelection>PCR</LibrarySelection>
+<LibrarySource>TRANSCRIPTOMIC</LibrarySource>
+<LibraryLayout>PAIRED</LibraryLayout>
+<InsertSize>0</InsertSize>
+<InsertDev>0</InsertDev>
+<Platform>ILLUMINA</Platform>
+<Model>Illumina NovaSeq 6000</Model>
+<SRAStudy>SRP739405</SRAStudy>
+<BioProject>PRJNA1533848</BioProject>
+<ProjectID>1533848</ProjectID>
+<Sample>SRS30852662</Sample>
+<BioSample>SAMN63380470</BioSample>
+<SampleType>simple</SampleType>
+<TaxID>10090</TaxID>
+<ScientificName>Mus musculus</ScientificName>
+<SampleName>N4_PFC</SampleName>
+<Sex>missing</Sex>
+<Tumor>no</Tumor>
+<CenterName>BEIJING LIFE SCIENCE ACADEMY</CenterName>
+<Submission>SRA2549175</Submission>
+<Consent>public</Consent>
+<RunHash>3048E15E1F5DE7F264CAAB57AB786A71</RunHash>
+<ReadHash>725A298D391F6683AFF2C23796715846</ReadHash>
+</Row>
+<Row>
+<Run>SRR40811385</Run>
+<ReleaseDate>2026-09-23 09:03:51</ReleaseDate>
+<LoadDate>2026-09-23 08:58:48</LoadDate>
+<spots>22061917</spots>
+<bases>6618575100</bases>
+<spots_with_mates>22061917</spots_with_mates>
+<avgLength>300</avgLength>
+<size_MB>4322</size_MB>
+<download_path>https://sra-downloadb.be-md.ncbi.nlm.nih.gov/sos13/sra-pub-zq-1303/SRR040/40811/SRR40811385/SRR40811385.lite.1</download_path>
+<Experiment>SRX35370318</Experiment>
+<LibraryName>library_14</LibraryName>
+<LibraryStrategy>RNA-Seq</LibraryStrategy>
+<LibrarySelection>PCR</LibrarySelection>
+<LibrarySource>TRANSCRIPTOMIC</LibrarySource>
+<LibraryLayout>PAIRED</LibraryLayout>
+<InsertSize>0</InsertSize>
+<InsertDev>0</InsertDev>
+<Platform>ILLUMINA</Platform>
+<Model>Illumina NovaSeq 6000</Model>
+<SRAStudy>SRP739405</SRAStudy>
+<BioProject>PRJNA1533848</BioProject>
+<ProjectID>1533848</ProjectID>
+<Sample>SRS30852661</Sample>
+<BioSample>SAMN63380469</BioSample>
+<SampleType>simple</SampleType>
+<TaxID>10090</TaxID>
+<ScientificName>Mus musculus</ScientificName>
+<SampleName>N4_HIP</SampleName>
+<Sex>missing</Sex>
+<Tumor>no</Tumor>
+<CenterName>BEIJING LIFE SCIENCE ACADEMY</CenterName>
+<Submission>SRA2549175</Submission>
+<Consent>public</Consent>
+<RunHash>99D00D5B2909195517CD5CA185A3E9FD</RunHash>
+<ReadHash>93339A85740FB48BF98FC34C5A1881FA</ReadHash>
+</Row>
+<Row>
+<Run>SRR40811386</Run>
+<ReleaseDate>2026-09-23 09:03:51</ReleaseDate>
+<LoadDate>2026-09-23 08:58:43</LoadDate>
+<spots>22106569</spots>
+<bases>6631970700</bases>
+<spots_with_mates>22106569</spots_with_mates>
+<avgLength>300</avgLength>
+<size_MB>4302</size_MB>
+<download_path>https://sra-downloadb.be-md.ncbi.nlm.nih.gov/sos13/sra-pub-zq-1303/SRR040/40811/SRR40811386/SRR40811386.lite.1</download_path>
+<Experiment>SRX35370317</Experiment>
+<LibraryName>library_13</LibraryName>
+<LibraryStrategy>RNA-Seq</LibraryStrategy>
+<LibrarySelection>PCR</LibrarySelection>
+<LibrarySource>TRANSCRIPTOMIC</LibrarySource>
+<LibraryLayout>PAIRED</LibraryLayout>
+<InsertSize>0</InsertSize>
+<InsertDev>0</InsertDev>
+<Platform>ILLUMINA</Platform>
+<Model>Illumina NovaSeq 6000</Model>
+<SRAStudy>SRP739405</SRAStudy>
+<BioProject>PRJNA1533848</BioProject>
+<ProjectID>1533848</ProjectID>
+<Sample>SRS30852660</Sample>
+<BioSample>SAMN63380468</BioSample>
+<SampleType>simple</SampleType>
+<TaxID>10090</TaxID>
+<ScientificName>Mus musculus</ScientificName>
+<SampleName>N4_CPU</SampleName>
+<Sex>missing</Sex>
+<Tumor>no</Tumor>
+<CenterName>BEIJING LIFE SCIENCE ACADEMY</CenterName>
+<Submission>SRA2549175</Submission>
+<Consent>public</Consent>
+<RunHash>DF6A4C0A88AFADAC7924B33D7CB2F404</RunHash>
+<ReadHash>0DA945E8F22BAD71406C9BCB226E4651</ReadHash>
+</Row>
+<Row>
+<Run>SRR40811387</Run>
+<ReleaseDate>2026-09-23 09:03:51</ReleaseDate>
+<LoadDate>2026-09-23 08:59:21</LoadDate>
+<spots>22490214</spots>
+<bases>6747064200</bases>
+<spots_with_mates>22490214</spots_with_mates>
+<avgLength>300</avgLength>
+<size_MB>4389</size_MB>
+<download_path>https://sra-downloadb.be-md.ncbi.nlm.nih.gov/sos13/sra-pub-zq-1303/SRR040/40811/SRR40811387/SRR40811387.lite.1</download_path>
+<Experiment>SRX35370316</Experiment>
+<LibraryName>library_12</LibraryName>
+<LibraryStrategy>RNA-Seq</LibraryStrategy>
+<LibrarySelection>PCR</LibrarySelection>
+<LibrarySource>TRANSCRIPTOMIC</LibrarySource>
+<LibraryLayout>PAIRED</LibraryLayout>
+<InsertSize>0</InsertSize>
+<InsertDev>0</InsertDev>
+<Platform>ILLUMINA</Platform>
+<Model>Illumina NovaSeq 6000</Model>
+<SRAStudy>SRP739405</SRAStudy>
+<BioProject>PRJNA1533848</BioProject>
+<ProjectID>1533848</ProjectID>
+<Sample>SRS30852659</Sample>
+<BioSample>SAMN63380467</BioSample>
+<SampleType>simple</SampleType>
+<TaxID>10090</TaxID>
+<ScientificName>Mus musculus</ScientificName>
+<SampleName>N3_SN</SampleName>
+<Sex>missing</Sex>
+<Tumor>no</Tumor>
+<CenterName>BEIJING LIFE SCIENCE ACADEMY</CenterName>
+<Submission>SRA2549175</Submission>
+<Consent>public</Consent>
+<RunHash>2D764A81F5E78CB467027D8CEF418B93</RunHash>
+<ReadHash>6D9CBB1F78D8D156FA02382BC38254B7</ReadHash>
+</Row>
+<Row>
+<Run>SRR40811388</Run>
+<ReleaseDate>2026-09-23 09:03:51</ReleaseDate>
+<LoadDate>2026-09-23 08:58:38</LoadDate>
+<spots>22027561</spots>
+<bases>6608268300</bases>
+<spots_with_mates>22027561</spots_with_mates>
+<avgLength>300</avgLength>
+<size_MB>4116</size_MB>
+<download_path>https://sra-downloadb.be-md.ncbi.nlm.nih.gov/sos13/sra-pub-zq-1303/SRR040/40811/SRR40811388/SRR40811388.lite.1</download_path>
+<Experiment>SRX35370315</Experiment>
+<LibraryName>library_106</LibraryName>
+<LibraryStrategy>RNA-Seq</LibraryStrategy>
+<LibrarySelection>PCR</LibrarySelection>
+<LibrarySource>TRANSCRIPTOMIC</LibrarySource>
+<LibraryLayout>PAIRED</LibraryLayout>
+<InsertSize>0</InsertSize>
+<InsertDev>0</InsertDev>
+<Platform>ILLUMINA</Platform>
+<Model>Illumina NovaSeq 6000</Model>
+<SRAStudy>SRP739405</SRAStudy>
+<BioProject>PRJNA1533848</BioProject>
+<ProjectID>1533848</ProjectID>
+<Sample>SRS30852658</Sample>
+<BioSample>SAMN63380561</BioSample>
+<SampleType>simple</SampleType>
+<TaxID>10090</TaxID>
+<ScientificName>Mus musculus</ScientificName>
+<SampleName>SW6_VTA</SampleName>
+<Sex>missing</Sex>
+<Tumor>no</Tumor>
+<CenterName>BEIJING LIFE SCIENCE ACADEMY</CenterName>
+<Submission>SRA2549175</Submission>
+<Consent>public</Consent>
+<RunHash>34737EDFE6E18891CCD7F145858F801D</RunHash>
+<ReadHash>BA9EE3E94A2056AE6F275244F3B2C7A5</ReadHash>
+</Row>
+<Row>
+<Run>SRR40811389</Run>
+<ReleaseDate>2026-09-23 09:03:51</ReleaseDate>
+<LoadDate>2026-09-23 08:58:29</LoadDate>
+<spots>22151289</spots>
+<bases>6645386700</bases>
+<spots_with_mates>22151289</spots_with_mates>
+<avgLength>300</avgLength>
+<size_MB>4134</size_MB>
+<download_path>https://sra-downloadb.be-md.ncbi.nlm.nih.gov/sos13/sra-pub-zq-1303/SRR040/40811/SRR40811389/SRR40811389.lite.1</download_path>
+<Experiment>SRX35370314</Experiment>
+<LibraryName>library_105</LibraryName>
+<LibraryStrategy>RNA-Seq</LibraryStrategy>
+<LibrarySelection>PCR</LibrarySelection>
+<LibrarySource>TRANSCRIPTOMIC</LibrarySource>
+<LibraryLayout>PAIRED</LibraryLayout>
+<InsertSize>0</InsertSize>
+<InsertDev>0</InsertDev>
+<Platform>ILLUMINA</Platform>
+<Model>Illumina NovaSeq 6000</Model>
+<SRAStudy>SRP739405</SRAStudy>
+<BioProject>PRJNA1533848</BioProject>
+<ProjectID>1533848</ProjectID>
+<Sample>SRS30852657</Sample>
+<BioSample>SAMN63380560</BioSample>
+<SampleType>simple</SampleType>
+<TaxID>10090</TaxID>
+<ScientificName>Mus musculus</ScientificName>
+<SampleName>SW6_SN</SampleName>
+<Sex>missing</Sex>
+<Tumor>no</Tumor>
+<CenterName>BEIJING LIFE SCIENCE ACADEMY</CenterName>
+<Submission>SRA2549175</Submission>
+<Consent>public</Consent>
+<RunHash>29C4F39B55955BEA2C6CBB752EEB7216</RunHash>
+<ReadHash>C34F936E0D7582B8A5399CC37405B3D7</ReadHash>
+</Row>
+<Row>
+<Run>SRR40811390</Run>
+<ReleaseDate>2026-09-23 09:03:51</ReleaseDate>
+<LoadDate>2026-09-23 08:59:39</LoadDate>
+<spots>21995541</spots>
+<bases>6598662300</bases>
+<spots_with_mates>21995541</spots_with_mates>
+<avgLength>300</avgLength>
+<size_MB>4127</size_MB>
+<download_path>https://sra-downloadb.be-md.ncbi.nlm.nih.gov/sos13/sra-pub-zq-1303/SRR040/40811/SRR40811390/SRR40811390.lite.1</download_path>
+<Experiment>SRX35370313</Experiment>
+<LibraryName>library_104</LibraryName>
+<LibraryStrategy>RNA-Seq</LibraryStrategy>
+<LibrarySelection>PCR</LibrarySelection>
+<LibrarySource>TRANSCRIPTOMIC</LibrarySource>
+<LibraryLayout>PAIRED</LibraryLayout>
+<InsertSize>0</InsertSize>
+<InsertDev>0</InsertDev>
+<Platform>ILLUMINA</Platform>
+<Model>Illumina NovaSeq 6000</Model>
+<SRAStudy>SRP739405</SRAStudy>
+<BioProject>PRJNA1533848</BioProject>
+<ProjectID>1533848</ProjectID>
+<Sample>SRS30852656</Sample>
+<BioSample>SAMN63380559</BioSample>
+<SampleType>simple</SampleType>
+<TaxID>10090</TaxID>
+<ScientificName>Mus musculus</ScientificName>
+<SampleName>SW6_PFC</SampleName>
+<Sex>missing</Sex>
+<Tumor>no</Tumor>
+<CenterName>BEIJING LIFE SCIENCE ACADEMY</CenterName>
+<Submission>SRA2549175</Submission>
+<Consent>public</Consent>
+<RunHash>DEEBA821B6F31A99D9DEAA09B95F4FCC</RunHash>
+<ReadHash>ABB2777F8521AC54D33AC2F452E27939</ReadHash>
+</Row>
+<Row>
+<Run>SRR40811391</Run>
+<ReleaseDate>2026-09-23 09:11:34</ReleaseDate>
+<LoadDate>2026-09-23 09:06:55</LoadDate>
+<spots>22152127</spots>
+<bases>6645638100</bases>
+<spots_with_mates>22152127</spots_with_mates>
+<avgLength>300</avgLength>
+<size_MB>4148</size_MB>
+<download_path>https://sra-downloadb.be-md.ncbi.nlm.nih.gov/sos13/sra-pub-zq-1303/SRR040/40811/SRR40811391/SRR40811391.lite.1</download_path>
+<Experiment>SRX35370312</Experiment>
+<LibraryName>library_103</LibraryName>
+<LibraryStrategy>RNA-Seq</LibraryStrategy>
+<LibrarySelection>PCR</LibrarySelection>
+<LibrarySource>TRANSCRIPTOMIC</LibrarySource>
+<LibraryLayout>PAIRED</LibraryLayout>
+<InsertSize>0</InsertSize>
+<InsertDev>0</InsertDev>
+<Platform>ILLUMINA</Platform>
+<Model>Illumina NovaSeq 6000</Model>
+<SRAStudy>SRP739405</SRAStudy>
+<BioProject>PRJNA1533848</BioProject>
+<ProjectID>1533848</ProjectID>
+<Sample>SRS30852655</Sample>
+<BioSample>SAMN63380558</BioSample>
+<SampleType>simple</SampleType>
+<TaxID>10090</TaxID>
+<ScientificName>Mus musculus</ScientificName>
+<SampleName>SW6_NAc</SampleName>
+<Sex>missing</Sex>
+<Tumor>no</Tumor>
+<CenterName>BEIJING LIFE SCIENCE ACADEMY</CenterName>
+<Submission>SRA2549175</Submission>
+<Consent>public</Consent>
+<RunHash>14C5E90D04C3A60163F0CD879E168E58</RunHash>
+<ReadHash>A23FD3C278D5F3AEC2DEE57989FFC112</ReadHash>
+</Row>
+<Row>
+<Run>SRR40811392</Run>
+<ReleaseDate>2026-09-23 09:07:06</ReleaseDate>
+<LoadDate>2026-09-23 09:02:29</LoadDate>
+<spots>22196113</spots>
+<bases>6658833900</bases>
+<spots_with_mates>22196113</spots_with_mates>
+<avgLength>300</avgLength>
+<size_MB>4195</size_MB>
+<download_path>https://sra-downloadb.be-md.ncbi.nlm.nih.gov/sos13/sra-pub-zq-1303/SRR040/40811/SRR40811392/SRR40811392.lite.1</download_path>
+<Experiment>SRX35370311</Experiment>
+<LibraryName>library_102</LibraryName>
+<LibraryStrategy>RNA-Seq</LibraryStrategy>
+<LibrarySelection>PCR</LibrarySelection>
+<LibrarySource>TRANSCRIPTOMIC</LibrarySource>
+<LibraryLayout>PAIRED</LibraryLayout>
+<InsertSize>0</InsertSize>
+<InsertDev>0</InsertDev>
+<Platform>ILLUMINA</Platform>
+<Model>Illumina NovaSeq 6000</Model>
+<SRAStudy>SRP739405</SRAStudy>
+<BioProject>PRJNA1533848</BioProject>
+<ProjectID>1533848</ProjectID>
+<Sample>SRS30852654</Sample>
+<BioSample>SAMN63380557</BioSample>
+<SampleType>simple</SampleType>
+<TaxID>10090</TaxID>
+<ScientificName>Mus musculus</ScientificName>
+<SampleName>SW6_HIP</SampleName>
+<Sex>missing</Sex>
+<Tumor>no</Tumor>
+<CenterName>BEIJING LIFE SCIENCE ACADEMY</CenterName>
+<Submission>SRA2549175</Submission>
+<Consent>public</Consent>
+<RunHash>5ED04A78FCABE4F0EE42DA91E9CC868E</RunHash>
+<ReadHash>CE7A7199333B67FD67A64AB9DAEBA731</ReadHash>
+</Row>
+<Row>
+<Run>SRR40811393</Run>
+<ReleaseDate>2026-09-23 09:07:06</ReleaseDate>
+<LoadDate>2026-09-23 09:02:47</LoadDate>
+<spots>22147386</spots>
+<bases>6644215800</bases>
+<spots_with_mates>22147386</spots_with_mates>
+<avgLength>300</avgLength>
+<size_MB>4158</size_MB>
+<download_path>https://sra-downloadb.be-md.ncbi.nlm.nih.gov/sos13/sra-pub-zq-1303/SRR040/40811/SRR40811393/SRR40811393.lite.1</download_path>
+<Experiment>SRX35370310</Experiment>
+<LibraryName>library_101</LibraryName>
+<LibraryStrategy>RNA-Seq</LibraryStrategy>
+<LibrarySelection>PCR</LibrarySelection>
+<LibrarySource>TRANSCRIPTOMIC</LibrarySource>
+<LibraryLayout>PAIRED</LibraryLayout>
+<InsertSize>0</InsertSize>
+<InsertDev>0</InsertDev>
+<Platform>ILLUMINA</Platform>
+<Model>Illumina NovaSeq 6000</Model>
+<SRAStudy>SRP739405</SRAStudy>
+<BioProject>PRJNA1533848</BioProject>
+<ProjectID>1533848</ProjectID>
+<Sample>SRS30852653</Sample>
+<BioSample>SAMN63380556</BioSample>
+<SampleType>simple</SampleType>
+<TaxID>10090</TaxID>
+<ScientificName>Mus musculus</ScientificName>
+<SampleName>SW6_CPU</SampleName>
+<Sex>missing</Sex>
+<Tumor>no</Tumor>
+<CenterName>BEIJING LIFE SCIENCE ACADEMY</CenterName>
+<Submission>SRA2549175</Submission>
+<Consent>public</Consent>
+<RunHash>87F905A6A8C9C933FFD37079A9E0A430</RunHash>
+<ReadHash>24C108E0EACBB31A0A5AF918F75C79FF</ReadHash>
+</Row>
+<Row>
+<Run>SRR40811394</Run>
+<ReleaseDate>2026-09-23 09:03:51</ReleaseDate>
+<LoadDate>2026-09-23 08:58:59</LoadDate>
+<spots>22692035</spots>
+<bases>6807610500</bases>
+<spots_with_mates>22692035</spots_with_mates>
+<avgLength>300</avgLength>
+<size_MB>4448</size_MB>
+<download_path>https://sra-downloadb.be-md.ncbi.nlm.nih.gov/sos13/sra-pub-zq-1303/SRR040/40811/SRR40811394/SRR40811394.lite.1</download_path>
+<Experiment>SRX35370309</Experiment>
+<LibraryName>library_11</LibraryName>
+<LibraryStrategy>RNA-Seq</LibraryStrategy>
+<LibrarySelection>PCR</LibrarySelection>
+<LibrarySource>TRANSCRIPTOMIC</LibrarySource>
+<LibraryLayout>PAIRED</LibraryLayout>
+<InsertSize>0</InsertSize>
+<InsertDev>0</InsertDev>
+<Platform>ILLUMINA</Platform>
+<Model>Illumina NovaSeq 6000</Model>
+<SRAStudy>SRP739405</SRAStudy>
+<BioProject>PRJNA1533848</BioProject>
+<ProjectID>1533848</ProjectID>
+<Sample>SRS30852652</Sample>
+<BioSample>SAMN63380466</BioSample>
+<SampleType>simple</SampleType>
+<TaxID>10090</TaxID>
+<ScientificName>Mus musculus</ScientificName>
+<SampleName>N3_PFC</SampleName>
+<Sex>missing</Sex>
+<Tumor>no</Tumor>
+<CenterName>BEIJING LIFE SCIENCE ACADEMY</CenterName>
+<Submission>SRA2549175</Submission>
+<Consent>public</Consent>
+<RunHash>6AB0C8CD7C97034080938F2853FD0BCF</RunHash>
+<ReadHash>019C3BD938276BCCD47A543E0E156F22</ReadHash>
+</Row>
+<Row>
+<Run>SRR40811395</Run>
+<ReleaseDate>2026-09-23 09:07:06</ReleaseDate>
+<LoadDate>2026-09-23 09:02:56</LoadDate>
+<spots>20997810</spots>
+<bases>6299343000</bases>
+<spots_with_mates>20997810</spots_with_mates>
+<avgLength>300</avgLength>
+<size_MB>4085</size_MB>
+<download_path>https://sra-downloadb.be-md.ncbi.nlm.nih.gov/sos13/sra-pub-zq-1303/SRR040/40811/SRR40811395/SRR40811395.lite.1</download_path>
+<Experiment>SRX35370308</Experiment>
+<LibraryName>library_2</LibraryName>
+<LibraryStrategy>RNA-Seq</LibraryStrategy>
+<LibrarySelection>PCR</LibrarySelection>
+<LibrarySource>TRANSCRIPTOMIC</LibrarySource>
+<LibraryLayout>PAIRED</LibraryLayout>
+<InsertSize>0</InsertSize>
+<InsertDev>0</InsertDev>
+<Platform>ILLUMINA</Platform>
+<Model>Illumina NovaSeq 6000</Model>
+<SRAStudy>SRP739405</SRAStudy>
+<BioProject>PRJNA1533848</BioProject>
+<ProjectID>1533848</ProjectID>
+<Sample>SRS30852651</Sample>
+<BioSample>SAMN63380457</BioSample>
+<SampleType>simple</SampleType>
+<TaxID>10090</TaxID>
+<ScientificName>Mus musculus</ScientificName>
+<SampleName>N1_HIP</SampleName>
+<Sex>missing</Sex>
+<Tumor>no</Tumor>
+<CenterName>BEIJING LIFE SCIENCE ACADEMY</CenterName>
+<Submission>SRA2549175</Submission>
+<Consent>public</Consent>
+<RunHash>9E535DFCA5EEE17AAFD1070F2021D38B</RunHash>
+<ReadHash>270C7FE6807C2B2EF2D92FDB760DBE6A</ReadHash>
+</Row>
+<Row>
+<Run>SRR40811396</Run>
+<ReleaseDate>2026-09-23 09:07:06</ReleaseDate>
+<LoadDate>2026-09-23 09:02:54</LoadDate>
+<spots>22255803</spots>
+<bases>6676740900</bases>
+<spots_with_mates>22255803</spots_with_mates>
+<avgLength>300</avgLength>
+<size_MB>4315</size_MB>
+<download_path>https://sra-downloadb.be-md.ncbi.nlm.nih.gov/sos13/sra-pub-zq-1303/SRR040/40811/SRR40811396/SRR40811396.lite.1</download_path>
+<Experiment>SRX35370307</Experiment>
+<LibraryName>library_1</LibraryName>
+<LibraryStrategy>RNA-Seq</LibraryStrategy>
+<LibrarySelection>PCR</LibrarySelection>
+<LibrarySource>TRANSCRIPTOMIC</LibrarySource>
+<LibraryLayout>PAIRED</LibraryLayout>
+<InsertSize>0</InsertSize>
+<InsertDev>0</InsertDev>
+<Platform>ILLUMINA</Platform>
+<Model>Illumina NovaSeq 6000</Model>
+<SRAStudy>SRP739405</SRAStudy>
+<BioProject>PRJNA1533848</BioProject>
+<ProjectID>1533848</ProjectID>
+<Sample>SRS30852650</Sample>
+<BioSample>SAMN63380456</BioSample>
+<SampleType>simple</SampleType>
+<TaxID>10090</TaxID>
+<ScientificName>Mus musculus</ScientificName>
+<SampleName>N1_CPU</SampleName>
+<Sex>missing</Sex>
+<Tumor>no</Tumor>
+<CenterName>BEIJING LIFE SCIENCE ACADEMY</CenterName>
+<Submission>SRA2549175</Submission>
+<Consent>public</Consent>
+<RunHash>2A76D6967C7FCA3E3B33C19B07E2B38B</RunHash>
+<ReadHash>B8CD4F51CAB249BB181D7A52C9A23AC3</ReadHash>
+</Row>
+</SraRunInfo>

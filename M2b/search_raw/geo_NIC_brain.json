@@ -1,0 +1,842 @@
+{
+ "label": "NIC_brain",
+ "term": "(nicotine OR nicotinic) AND (brain OR cortex OR striatum OR accumbens OR \"ventral tegmental\" OR habenula) AND (\"Mus musculus\"[Organism] OR \"Rattus norvegicus\"[Organism]) AND gse[ETYP]",
+ "count": 73,
+ "results": [
+  {
+   "acc": "GSE303257",
+   "title": "Nicotine alleviates Parkinson\u2019s disease by restoring BDNF-AMPK-mediated lipid metabolism homeostasis",
+   "taxon": "Rattus norvegicus",
+   "n": 36,
+   "type": "Expression profiling by high throughput sequencing",
+   "pdat": "2026/10/01",
+   "pmids": [],
+   "summary": "Parkinson's disease (PD) is the second most prevalent neurodegenerative disorder, with its incidence steadily increasing. At present, no effective disease-modifying therapies exist for PD. Natural compounds found in tobacco are considered promising candidates for novel drug discovery, owing to their unique structures and diverse biological activities. In this study, we demonstrate that nicotine exerts significant neuroprotective effects in a 6-hydroxydopamine (6-OHDA)-induced neurotoxic model. RNA sequencing analyses revealed that nicotine markedly restored lipid metabolism homeostasis in PD m"
+  },
+  {
+   "acc": "GSE311821",
+   "title": "PVN\u2013DMV\u2013Liver Circuit Drives Hepatocellular Carcinoma Progression in the Context of Depression Comorbidity",
+   "taxon": "Mus musculus",
+   "n": 6,
+   "type": "Expression profiling by high throughput sequencing",
+   "pdat": "2026/08/21",
+   "pmids": [],
+   "summary": "Hepatocellular carcinoma (HCC) and depression frequently co-occur, yet whether and how depression affects HCC progression is unknown. Here, we show that stress-induced mouse depression models, chronic restraint stress and chronic social defeat stress, robustly promote orthotopic HCC growth, shorten survival, and increase tumor proliferative and invasive abilities. Mechanistically, comorbidity between HCC and depression hyper-activates the glutamatergic paraventricular-hypothalamic (GluPVN) \u2192 cholinergic dorsal motor nucleus of vagus (AChDMV) \u2192 liver circuit that amplifies intra-tumor acetylcho"
+  },
+  {
+   "acc": "GSE336012",
+   "title": "Nicotine and tobacco smoke reshape neuronal signaling networks at a single-cell perspective",
+   "taxon": "Mus musculus",
+   "n": 6,
+   "type": "Expression profiling by high throughput sequencing",
+   "pdat": "2026/06/24",
+   "pmids": [],
+   "summary": "Nicotine and cigarette smoke exposure significantly impact brain function, yet their distinct cellular and molecular mechanisms remain unclear. To address this, we conducted comprehensive single-nucleus RNA sequencing (snRNA-seq) analysis on whole-brain samples and specifically on the ventral tegmental area (VTA) of adult C57BL/6 mice following nicotine or smoke exposure. Our study identified 18 major transcriptionally distinct cell populations across the whole brain and 27 distinct clusters within the VTA, covering major neuronal and glial cell types. Differential gene expression and KEGG pat"
+  },
+  {
+   "acc": "GSE328531",
+   "title": "Paternal morphine exposure enhances morphine self-administration and induces region-specific neural adaptations in reward-related brain regions of male offspring",
+   "taxon": "Rattus norvegicus",
+   "n": 24,
+   "type": "Expression profiling by high throughput sequencing",
+   "pdat": "2026/05/01",
+   "pmids": [],
+   "summary": "BACKGROUND: A growing body of preclinical studies report that parental exposures can impact the behavior and physiology of offspring. Despite the prevalence of opioid exposure throughout human populations, little is known about the impact of paternal (male-line) opioid use on progeny; METHODS: Adult male rats self-administered morphine or saline for 60 days. These sires were then bred to drug-na\u00efve dams to produce first-generation (F1) offspring. Morphine, cocaine, and nicotine self-administration were evaluated in adult F1 progeny. Molecular correlates of addiction-like behaviors in reward-re"
+  },
+  {
+   "acc": "GSE319475",
+   "title": "Transcriptomic Analysis Reveals Differential Gene Expression in the Mouse Medial Habenula During Nicotine Withdrawal",
+   "taxon": "Mus musculus",
+   "n": 10,
+   "type": "Expression profiling by high throughput sequencing",
+   "pdat": "2026/02/13",
+   "pmids": [],
+   "summary": "Negative emotion during smoking cessation is a major obstacle to successful quitting, yet the underlying molecular mechanisms remain poorly understood. Nicotine withdrawal induces profound transcriptional alterations in brain regions associated with affective processing, prompting us to investigate their contribution to withdrawal-induced negative emotional states. Here, by performing transcriptomic sequencing of the ventral medial habenula (MHb) in a mouse model of nicotine withdrawal, we found that calcium channel\u2013related genes were markedly upregulated. Further analysis revealed a concomita"
+  },
+  {
+   "acc": "GSE291083",
+   "title": "Effect of LPS and Nicotine on gene expression in the hippocampus and PFC",
+   "taxon": "Mus musculus",
+   "n": 20,
+   "type": "Expression profiling by high throughput sequencing",
+   "pdat": "2025/09/04",
+   "pmids": [],
+   "summary": "Gene expression changes have been identified in the response to immune challenges such as LPS, yet there is little information on whether there are changes in response to nicotine exposure. In order to observe whether nicotine can induce changes at the gene expression level that are consistent with other changes seen in the astrocyte activation response, we performed RNA sequencing on mice exposed to saline, LPS, or nicotine. LPS produced a robust immune response consisten with the literature, and nicotine exposure did not result in many differentially expressed genes. The changes with nicotin"
+  },
+  {
+   "acc": "GSE280559",
+   "title": "Paired-Tag single-cell joint profiling of H3K27me3-H3K4me1 and transcriptome revealed prenatal e-cigarette induced abnormal neuronal lineage development in rat neonatal prefrontal cortex",
+   "taxon": "Rattus norvegicus",
+   "n": 6,
+   "type": "Expression profiling by high throughput sequencing; Genome binding/occupancy profiling by high throughput sequencing",
+   "pdat": "2025/07/21",
+   "pmids": [
+    "40890554",
+    "41030449"
+   ],
+   "summary": "We performed single-nucleus joint profiling of transcriptome and histone modifications, namely H3K27me3 and H3K4me1, in prenatal electronic cigarette exposed neonatal rat prefrontal cortex. We found that e-cig not only induced unique histone mark patterns for H3K27me3-H3K4me1 within the gene body in many cell type-specific marker genes, e.g., Fibcd1, Slc1a3, Apq4, and Rfx4, but also caused a differential gene expression for these genes. We demonstrated that H3K27me3-H3K4me1 bivalency regulated the neuronal lineage differentiation by controlling the accessibility of promoter regions in genes  r"
+  },
+  {
+   "acc": "GSE280272",
+   "title": "Comparative Effects of Arecoline, Caffeine, and Nicotine on Transcription Level in the NAc of Mice",
+   "taxon": "Mus musculus",
+   "n": 16,
+   "type": "Expression profiling by high throughput sequencing",
+   "pdat": "2024/11/11",
+   "pmids": [],
+   "summary": "Though widely consumed, current research on the neural mechanisms of arecoline, caffeine, and nicotine remains limited, and the similarities and differences of these three substances on the nervous system are still not clear. This study used RNA-seq to analyze the gene expression in the nucleus accumbens (NAc) of mice, and further compared the behavioral changes through open field and conditioned place preference (CPP), exploring the effects of different psychoactive substances at the transcriptional and behavioral levels. Gene Ontology enrichment analysis revealed that nicotine and caffeine s"
+  },
+  {
+   "acc": "GSE280062",
+   "title": "Single nuclei sequencing of the nodose ganglia",
+   "taxon": "Rattus norvegicus",
+   "n": 8,
+   "type": "Expression profiling by high throughput sequencing",
+   "pdat": "2024/11/01",
+   "pmids": [
+    "41196683"
+   ],
+   "summary": "The vagus nerves are important carriers of sensory information from the viscera to the brain. Emerging evidence suggests that sensory signaling through the right, but not the left, vagus nerve evokes striatal dopamine release and reinforces appetitive behaviors. However, the extent to which differential gene expression within vagal sensory neurons may underlie this asymmetric reward-related signaling is unknown. Here, we use single-nucleus RNA sequencing, in situ hybridization, and calcium imaging to identify a single cluster of neurons, defined by co-expression of Chrna3 (nicotinic acetylchol"
+  },
+  {
+   "acc": "GSE280738",
+   "title": "miRNA expression profiles in the dorsal striatum of a mouse model of nicotine withdrawal",
+   "taxon": "Mus musculus",
+   "n": 6,
+   "type": "Non-coding RNA profiling by high throughput sequencing",
+   "pdat": "2024/10/31",
+   "pmids": [
+    "39616277"
+   ],
+   "summary": "Nicotine withdrawal can diversely affect brain gene expression patterns. In the brain, the dorsal striatum is a hub of nicotine dependence. Previous studies have shown that nicotine dependence leads to functional alterations in the dorsal striatum. miRNAs are small non-coding RNAs that regulates cellular functions and dysfunctions. Here, we performed small RNA sequencing from the dorsal striatum of mice at 7 days after nicotine withdrawal. Our results show that nicotine withdrawal does not notably impact miRNA expression profile in the dorsal striatum, but a few miRNAs were significantly alter"
+  },
+  {
+   "acc": "GSE272324",
+   "title": "The cholinergic receptor nicotinic \u03b13 was reduced in the hippocampus of cognitively impaired old mice and upregulated by nicotine and cytisine in HT22 cells",
+   "taxon": "Mus musculus",
+   "n": 9,
+   "type": "Expression profiling by array",
+   "pdat": "2024/07/21",
+   "pmids": [
+    "40072069"
+   ],
+   "summary": "Microarrays were performed to facilitate a comparative analysis of the hippocampi in old mice exhibiting normal versus declined cognitive function. The results demonstrated that the expression of the cholinergic receptor nicotinic \u03b13 subunit (Chrna3) was significantly reduced in old mice with cognitive decline compared to control."
+  },
+  {
+   "acc": "GSE253596",
+   "title": "The prenatal nicotine exposure leads to epigenetic alterations in nervous system signaling genes in the rat",
+   "taxon": "Rattus norvegicus",
+   "n": 13,
+   "type": "Expression profiling by high throughput sequencing; Methylation profiling by high throughput sequencing",
+   "pdat": "2024/04/26",
+   "pmids": [],
+   "summary": "This SuperSeries is composed of the SubSeries listed below."
+  },
+  {
+   "acc": "GSE253595",
+   "title": "The prenatal nicotine exposure leads to epigenetic alterations in nervous system signaling genes in the rat [RNA-seq]",
+   "taxon": "Rattus norvegicus",
+   "n": 6,
+   "type": "Expression profiling by high throughput sequencing",
+   "pdat": "2024/04/26",
+   "pmids": [
+    "38715099"
+   ],
+   "summary": "Background. Prenatal exposure to nicotine has been documented to impose numerous deleterious effects on fetal development. However, the epigenetic changes promoted by nicotine exposure on germ cell are still not well understood. Objectives. In this study, we focused on elucidating the impact of prenatal nicotine exposure on regulatory epigenetic mechanisms important for the germ cells development.  Objectives. In this study, we focused on elucidating the impact of prenatal nicotine exposure on regulatory epigenetic mechanisms important for the germ cells development."
+  },
+  {
+   "acc": "GSE208081",
+   "title": "Relapse to cocaine-seeking is regulated by medial habenula Nr4a2",
+   "taxon": "Mus musculus",
+   "n": 19,
+   "type": "Expression profiling by high throughput sequencing",
+   "pdat": "2024/03/01",
+   "pmids": [
+    "38489267"
+   ],
+   "summary": "After exposure to drugs of abuse, the reward circuit can experience persistent changes that are thought to underlie relapse behavior. These changes can be epigenetic in nature, and here we identify an epigenetic regulator of memory processes, nuclear orphan receptor subfamily4 groupA member2 (NR4A2 aka NURR1), as necessary for relapse to cocaine-seeking behavior.  Nr4a2 is an epigenetically regulated immediate early gene and transcription factor that is highly expressed in the medial habenula (MHb). Despite the well-studied contributions of the MHb to nicotine-associated behaviors, the MHb is "
+  },
+  {
+   "acc": "GSE211983",
+   "title": "Chronic oral administration of nicotine affects transcriptomic profiling in conditional Presenilin 1/2 knockout mice and wild type mice",
+   "taxon": "Mus musculus",
+   "n": 15,
+   "type": "Expression profiling by high throughput sequencing",
+   "pdat": "2024/01/01",
+   "pmids": [
+    "39936411"
+   ],
+   "summary": "we found that chronic oral (3 months) administration of nicotine had different effects on transcriptomic profiling in prefrontal forebrain cortex of wildtype (WT) and Presenilin 1/2 double knockout mice."
+  },
+  {
+   "acc": "GSE186660",
+   "title": "Nicotine exposure declines quality of early embryos and disrupts placental structure by destabilizing Notch signaling pathway",
+   "taxon": "Mus musculus",
+   "n": 13,
+   "type": "Expression profiling by high throughput sequencing",
+   "pdat": "2023/10/17",
+   "pmids": [
+    "37310899"
+   ],
+   "summary": "Nicotine is a common environmental pollution which is diffused into the air in the form of cigarette smoke fumes. Due to its lipophilic nature, nicotine can rapidly transport through membrane barriers and spread throughout the body which leads to abnormalities in the human brain, heart and even the fatal. However, the effects of nicotine on early embryonic development remains elusive. In this study, we found that nicotine significantly affected early embryonic development with decreased blastocyst formation. In addition, embryos treated with nicotine caused increased level of ROS, DNA damage a"
+  },
+  {
+   "acc": "GSE217000",
+   "title": "Hedgehog Interaction Protein Acts in the Habenula to Regulate Nicotine Intake",
+   "taxon": "Mus musculus",
+   "n": 4,
+   "type": "Expression profiling by high throughput sequencing",
+   "pdat": "2022/11/06",
+   "pmids": [],
+   "summary": "Medial habenular (mHb) cholinergic neurons that project to the interpeduncular nucleus (IPn) regulate aversive behavioral responses to nicotine that protect against tobacco addiction. Little is known about the nicotine-evoked cellular or molecular adaptations in these neurons that influence the development of the smoking habit. Using in vivo calcium imaging and single-cell RNA sequencing, we show that a dose of nicotine that stimulates mHb neural activity evokes robust transcriptional plasticity in neuronal and non-neuronal cells in the mHb, including upregulated expression of Hedgehog-interac"
+  },
+  {
+   "acc": "GSE185538",
+   "title": "Single-nucleus chromatin accessibility and RNA-seq reveal impaired brain development in prenatal e-cigarette exposed neonatal rats",
+   "taxon": "Rattus norvegicus",
+   "n": 8,
+   "type": "Expression profiling by high throughput sequencing; Genome binding/occupancy profiling by high throughput sequencing",
+   "pdat": "2022/06/20",
+   "pmids": [
+    "35874099"
+   ],
+   "summary": "We studied the influence of maternal vaping on rat neonates' brain development, using single nucleus -ATAC-seq (snATAC-seq) and -RNA-seq (snRNA-seq) technologies. We found that maternal vaping distorted neuronal lineage differentiation by promoting excitatory neuron and inhibiting lateral ganglionic eminence derived inhibitory neuron differentiation. Maternal vaping also diminished microglia population in rat developing brain. Functional enrichment revealed that the distorted neuronal differentiation and reduced microglia population were associated with disrupted brain calcium homeostasis and "
+  },
+  {
+   "acc": "GSE199661",
+   "title": "Effects of paternal nicotine taking on gene expression in dorsal hippocampus of drug na\u00efve male offspring",
+   "taxon": "Rattus norvegicus",
+   "n": 8,
+   "type": "Expression profiling by array",
+   "pdat": "2022/04/01",
+   "pmids": [
+    "35595980"
+   ],
+   "summary": "Nicotine intake, whether through tobacco smoking or e-cigarettes, remains a global health concern. An emerging preclinical literature indicates that parental nicotine exposure produces behavioral, physiological, and molecular changes in subsequent generations. However, the heritable effects of voluntary parental nicotine taking are unknown. Here, we show increased acquisition of nicotine taking in male and female offspring of sires that self-administered nicotine. In contrast, self-administration of sucrose and cocaine were unaltered in male and female offspring suggesting that the intergenera"
+  },
+  {
+   "acc": "GSE181547",
+   "title": "Genetic and genomic analysis of chronic nicotine treatment and withdrawal in the mouse",
+   "taxon": "Mus musculus",
+   "n": 46,
+   "type": "Expression profiling by array",
+   "pdat": "2022/01/03",
+   "pmids": [
+    "36781202"
+   ],
+   "summary": "C57BL/6J and DBA/2J mice were delivered (-)-Nicotine hydrogen tartrate [(-)-1-methyl-2-(3- pyridyl) pyrrolidine (\u00fe)-bitartrate] in 0.9% sodium chloride solution by osmotic minipump for 14 days. Mice in the chronic cohort were delivered nicotine up to moment of sacrifice. Mice in the withdrawal cohort had the minipumps surgically removed 24 hours before sacrifice. Nucleus accumbens tissue was dissected and snap frozen in liquid nitrogen. RNA was then extracted and hybridized to Affymetrix Mouse Transcriptome 1.0 arrays for transcriptome quantification."
+  },
+  {
+   "acc": "GSE162402",
+   "title": "Expression profiles and their potential roles of tRNA-derived small RNAs in hippocampus of nicotine dependence rat",
+   "taxon": "Rattus norvegicus",
+   "n": 6,
+   "type": "Non-coding RNA profiling by high throughput sequencing",
+   "pdat": "2021/12/31",
+   "pmids": [],
+   "summary": "The mechanism of nicotine dependence and nicotine related pain remains unclear. tRNAs, a major source of small noncoding RNAs (ncRNA), are the immediate areas of research focus, which have an important role in many pathophysiological processes. However, the role of tRNAs on nicotine dependence and related pain hasn\u2019t been explored yet. In this study, our results indicated that the expression profiles of tRNAs have changed in nicotine treated rats as compared with normal rats, and among those, some differentially expressed tRNAs might be novel targets for nicotine dependence or nicotine related"
+  },
+  {
+   "acc": "GSE183614",
+   "title": "E-cigarette Aerosol Reduces Left Ventricular Function in Adolescent Mice",
+   "taxon": "Mus musculus",
+   "n": 23,
+   "type": "Expression profiling by high throughput sequencing",
+   "pdat": "2021/12/25",
+   "pmids": [
+    "35184570"
+   ],
+   "summary": "Purpose: to determine the cardiac complications of vaping in adult (3 month old) and juvenile (3 week old) FVB mice. Methods: mice were exposed to filtered air or vape with or without nicotine for 4 hrs/day, 5 days/week for a total of 3 months time. RNA-seq. was conducted on RNA isolated from the left ventricle of mice from each group."
+  },
+  {
+   "acc": "GSE184792",
+   "title": "The Cholinergic Anti-Inflammatory Pathway Regulates Mammalian Heart Regeneration",
+   "taxon": "Mus musculus",
+   "n": 16,
+   "type": "Expression profiling by high throughput sequencing",
+   "pdat": "2021/09/28",
+   "pmids": [],
+   "summary": "Bulk RNA expression profiles were captured from hearts of alpha7 nicotinic acetylcholine receptor (Chrna7) knockout (KO) and wild type (WT) mice that underwent myocardial infarction (MI) or sham (SH) surgery at postnatal day 1 and full ventricle collection at 7 days post-surgery"
+  },
+  {
+   "acc": "GSE157726",
+   "title": "Sex-specific transcriptomic profiles of nicotine sensitization in rats inform the genetic basis of human smoking behavior",
+   "taxon": "Rattus norvegicus",
+   "n": 96,
+   "type": "Expression profiling by high throughput sequencing",
+   "pdat": "2021/06/14",
+   "pmids": [
+    "34007041"
+   ],
+   "summary": "Tobacco cigarette smoking, with nicotine (NIC) as the addictive component, is a large risk factor for human mortality. In animals, repeated NIC exposure leads to sensitization (SST) and enhances self-administration (SA) of NIC. However, the molecular basis of SST and SA and their genetic relevance to smoking behavior are poorly understood. Using F1 progeny of inbred Envigo rats (F344/BN), we carried out a transcriptional profiling of NIC SST and SA in ventral tegmental area (VTA), nucleus accumbens core (Nac) and shell (Nash). We observed male-specific NIC SST and a parental effect of NIC with"
+  },
+  {
+   "acc": "GSE157683",
+   "title": "Sex-specific transcriptomic profiles and imprinting drive nicotine self-administration in rats and inform the genetic basis of human smoking behavior",
+   "taxon": "Rattus norvegicus",
+   "n": 24,
+   "type": "Expression profiling by high throughput sequencing",
+   "pdat": "2021/06/14",
+   "pmids": [
+    "34007041"
+   ],
+   "summary": "Tobacco cigarette smoking, with nicotine (NIC) as the addictive component, is a large risk factor for human mortality. In animals, repeated NIC exposure leads to sensitization (SST) and enhances self-administration (SA) of NIC. However, the molecular basis of SST and SA and their genetic relevance to smoking behavior are poorly understood. Using F1 progeny of inbred Envigo rats (F344/BN), we carried out a transcriptional profiling of NIC SST and SA in ventral tegmental area (VTA), nucleus accumbens core (Nac) and shell (Nash). We observed male-specific NIC SST and a parental effect of NIC with"
+  },
+  {
+   "acc": "GSE166311",
+   "title": "Maternal Nicotine Exposure Alters Hippocampal Microglia Polarization and Promotes Anti-Inflammatory Signaling in Juvenile Offspring in Mice",
+   "taxon": "Mus musculus",
+   "n": 6,
+   "type": "Expression profiling by array",
+   "pdat": "2021/06/02",
+   "pmids": [
+    "34045967"
+   ],
+   "summary": "To further detect possible developmental neurotoxic effects of nicotine in offspring and underlying mechanism, whole genome microarray analysis of the expression profile of hippocampus was performed on PND 20. Significant alterations in the expression of genes related to inflammatory, neurotransmitter and synapsis were observed in the hippocampus after maternal nicotine exposure, as compared to the vehicle control."
+  },
+  {
+   "acc": "GSE173898",
+   "title": "Perinatal exposure to nicotine alters spermatozoal DNA methylation near genes controlling nicotine action",
+   "taxon": "Rattus norvegicus",
+   "n": 20,
+   "type": "Methylation profiling by high throughput sequencing",
+   "pdat": "2021/05/17",
+   "pmids": [
+    "34153130"
+   ],
+   "summary": "Perinatal smoke/nicotine exposure alters lung development and causes asthma in exposed offspring, transmitted transgenerationally. The mechanism underlying the transgenerational inheritance of perinatal smoke/nicotine-induced asthma remains unknown, but germline epigenetic modulations may play a role. Using a well-established rat model of perinatal nicotine-induced asthma, we determined the DNA methylation pattern of spermatozoa of F1 rats exposed perinatally to nicotine in F0 gestation. To identify differentially methylated regions (DMRs), reduced representation bisulfite sequencing was perfo"
+  },
+  {
+   "acc": "GSE142400",
+   "title": "Electronic cigarette exposure disrupts blood-brain barrier integrity, promotes neuroinflammation, and leads to cognitive dysfunction",
+   "taxon": "Mus musculus",
+   "n": 19,
+   "type": "Expression profiling by high throughput sequencing",
+   "pdat": "2020/11/23",
+   "pmids": [],
+   "summary": "Electronic cigarette (EC) use has grown substantially since entry into the US market, particularly among adolescents and combustible tobacco users. Despite growing popularity and claims of harm reduction, the health effects of these products outside the lung is poorly understood. Several constituents of cigarette smoke (CS) with known neurovascular and inflammatory effects are present in EC liquids or formed during the generation of vapor. The present study characterizes the impact of EC exposure on neuroinflammation and blood-brain barrier (BBB) function, and provides comparison of outcomes w"
+  },
+  {
+   "acc": "GSE150801",
+   "title": "Varenicline reduces ethanol consumption in male C57BL/6J mice: Potential gene expression mechanisms",
+   "taxon": "Mus musculus",
+   "n": 12,
+   "type": "Expression profiling by high throughput sequencing",
+   "pdat": "2020/05/19",
+   "pmids": [],
+   "summary": "In recent years, varenicline has been shown to decrease ethanol consumption in adult rodents providing support as a therapeutic treatment for alcohol use disorder (AUD). Varenicline is a partial agonist at alpha4beta2 nicotinic acetylcholine receptors, but interacts with other receptors at high concentrations. In order to gain a greater understanding of the mechanisms by which varenicline decreases ethanol consumption, we performed RNA sequencing on striatal tissue from C57BL/6J mice treated with varenicline or saline prior to an ethanol Drinking-in-the-Dark (DID) session. Using classical tool"
+  },
+  {
+   "acc": "GSE146631",
+   "title": "L-methionine counteracts cocaine-conditioned place preference in mice through Glutamatergic plasticity pathways",
+   "taxon": "Mus musculus",
+   "n": 12,
+   "type": "Non-coding RNA profiling by high throughput sequencing",
+   "pdat": "2020/03/10",
+   "pmids": [],
+   "summary": "Drug-induced alterations in gene expression play an important role in the development of addictive behavior. Methionine has been proven to inhibit addictive behaviors of cocaine dependence. However, the mechanisms underlying how methionine use corresponds to drug-induced behaviors still remain unclear. We performed mRNA and miRNA high-throughput sequencing of the prefrontal cortex in a mouse model of cocaine CPP combined with L-methionine in order to identify L-methionine target miRNAs and genes that participate in the cocaine conditioned place preference (CPP). We found that the L-methionine "
+  },
+  {
+   "acc": "GSE143854",
+   "title": "The Habenular G-Protein-Coupled Receptor 151 regulates synaptic plasticity and nicotine intake",
+   "taxon": "Mus musculus",
+   "n": 13,
+   "type": "Expression profiling by high throughput sequencing",
+   "pdat": "2020/01/18",
+   "pmids": [],
+   "summary": "The habenula, an ancient small brain area in the epithalamus, densely expresses nicotinic acetylcholine receptors and is critical for nicotine intake and aversion. As such, identification of strategies to manipulate habenular activity may yield new approaches to treat nicotine addiction.  Here we show that GPR151, an orphan G protein-coupled receptor (GPCR) highly enriched in the habenula of humans and rodents is expressed at presynaptic membranes and synaptic vesicles, and associates with synaptic components controlling vesicle release and ion transport. Deletion of Gpr151 inhibits evoked neu"
+  },
+  {
+   "acc": "GSE117069",
+   "title": "Integrated miRNA/mRNA-Seq of the Habenulo-Interpeduncular Withdrawal Circuit",
+   "taxon": "Mus musculus",
+   "n": 141,
+   "type": "Expression profiling by high throughput sequencing; Non-coding RNA profiling by high throughput sequencing",
+   "pdat": "2020/01/08",
+   "pmids": [
+    "31965003"
+   ],
+   "summary": "Nicotine dependence is responsible for perpetuating the adverse health effects due to tobacco use, the leading cause of preventable death worldwide. Nicotine is an agonist for nicotinic acetylcholine receptors, which are enriched in the habenulo-interpeduncular withdrawal circuit. Drugs of abuse, including nicotine, induce stable neuroadaptations, requiring protein synthesis through regulation of transcription factors, epigenetic mechanisms, and non-coding RNAs. It also been shown that miRNAs in brain are regulated by nicotine and that miRNA dysregulation contributes to brain dysfunction, incl"
+  },
+  {
+   "acc": "GSE140905",
+   "title": "Paternal nicotine enhances fear memory, reduces nicotine administration and alters hippocampal genetic and neural function in offspring",
+   "taxon": "Mus musculus",
+   "n": 48,
+   "type": "Expression profiling by high throughput sequencing; Methylation profiling by high throughput sequencing",
+   "pdat": "2019/11/25",
+   "pmids": [],
+   "summary": "This SuperSeries is composed of the SubSeries listed below."
+  },
+  {
+   "acc": "GSE140904",
+   "title": "Paternal nicotine enhances fear memory, reduces nicotine administration and alters hippocampal genetic and neural function in offspring [Bisulfite-seq]",
+   "taxon": "Mus musculus",
+   "n": 24,
+   "type": "Methylation profiling by high throughput sequencing",
+   "pdat": "2019/11/25",
+   "pmids": [],
+   "summary": "We tested the effects of chronic paternal nicotine exposure in C57BL6/J mice on hippocampal DNA methylation in F1 offspring."
+  },
+  {
+   "acc": "GSE140903",
+   "title": "Paternal nicotine enhances fear memory, reduces nicotine administration and alters hippocampal genetic and neural function in offspring [RNA-seq]",
+   "taxon": "Mus musculus",
+   "n": 24,
+   "type": "Expression profiling by high throughput sequencing",
+   "pdat": "2019/11/25",
+   "pmids": [
+    "31782218"
+   ],
+   "summary": "We tested the effects of chronic paternal nicotine exposure in C57BL6/J mice on hippocampal RNA expression in F1 offspring."
+  },
+  {
+   "acc": "GSE140142",
+   "title": "Habenular Tcf7l2 links nicotine addiction to diabetes.",
+   "taxon": "Mus musculus",
+   "n": 20,
+   "type": "Expression profiling by high throughput sequencing",
+   "pdat": "2019/11/09",
+   "pmids": [
+    "31619789"
+   ],
+   "summary": "Translational profiling of cholinergic neurons in the MHb allow identification of genes that are responsive to metabolic changes. Here we use bac TRAP to access translating mRNAs. We confirm a role for the transcription factor Tcf7l2 in the MHb in both glucose homeostasis and nicotine intake."
+  },
+  {
+   "acc": "GSE137175",
+   "title": "Retrograde inhibition by a specific subset of interpeduncular \u03b15 nicotinic neurons regulates nicotine preference.",
+   "taxon": "Mus musculus",
+   "n": 44,
+   "type": "Expression profiling by high throughput sequencing",
+   "pdat": "2019/09/11",
+   "pmids": [
+    "29158387"
+   ],
+   "summary": "Translational profiling of specific populations in the MHb-IPN circuit allow identification of neurons in the relatively uncharacterized circuit. Here we use bac Cre drivers  to direct expression of a Cre-iducible EGFP-tagged ribosomal protein to access translating mRNAs. We describe unique and complementary subsets of Chrna5 cells with differential response to nicotine treatment."
+  },
+  {
+   "acc": "GSE137118",
+   "title": "Habenular Tcf7l2 links nicotine addiction to diabetes",
+   "taxon": "Rattus norvegicus",
+   "n": 36,
+   "type": "Expression profiling by high throughput sequencing",
+   "pdat": "2019/09/10",
+   "pmids": [
+    "31619789"
+   ],
+   "summary": "Nicotine contained in tobacco smoke increases blood glucose levels in humans, and the risk of developing diabetes is dramatically increased in habitual smokers. Little is currently known about how nicotine increases blood glucose levels or the relevance of this action to either the persistence of the smoking habit or the pathophysiology of diabetes in smokers. Here, we show that the diabetes-associated gene Tcf7l2 is highly expressed in the medial habenula (mHb), where it regulates the function of local nicotinic acetylcholine receptors. We find that Tcf7l2 mutant (Tcf7l2mut) rats consume far "
+  },
+  {
+   "acc": "GSE86828",
+   "title": "Age- and Nicotine-Associated Gene Expression Changes in the Hippocampus of APP/PS1 Mice",
+   "taxon": "Mus musculus",
+   "n": 12,
+   "type": "Expression profiling by high throughput sequencing",
+   "pdat": "2019/09/10",
+   "pmids": [
+    "31399937"
+   ],
+   "summary": "The etiology of Alzheimer's disease (AD) has been intensively studied. However, little is known about the molecular alterations in early-stage and late-stage AD. Hence, we performed RNA sequencing and assessed differentially expressed genes (DEGs) in the hippocampus of 18-month and 7-month-old APP/PS1 mice. Moreover, the DEGs induced by treatment with nicotine, the nicotinic acetylcholine receptor agonist that is known to improve cognition in AD, were also analyzed in old and young APP/PS1 mice. When comparing old APP/PS1 mice with their younger littermates, we found an upregulation in genes a"
+  },
+  {
+   "acc": "GSE109329",
+   "title": "Transcriptome sequencing elucidates gene modules in microglia",
+   "taxon": "Mus musculus",
+   "n": 816,
+   "type": "Expression profiling by high throughput sequencing",
+   "pdat": "2018/12/15",
+   "pmids": [
+    "30819113"
+   ],
+   "summary": "Microglia are multifunctional cells that are important for brain development and homeostasis. Despite the growing evidence of their complexity, the field lacks a unified system for categorizing the many microglial states. In an effort to develop a comprehensive classification system, we profiled transcriptomes of mouse microglia in 96 different stimulus conditions. We generated fine-resolution gene modules that are robustly preserved across datasets by employing a two-step clustering approach. These modules served as the basis for a combinatorial code that we then used to characterize microgli"
+  },
+  {
+   "acc": "GSE115188",
+   "title": "The influence of adolescent nicotine exposure on ethanol intake brain gene expression",
+   "taxon": "Mus musculus",
+   "n": 16,
+   "type": "Expression profiling by high throughput sequencing",
+   "pdat": "2018/06/02",
+   "pmids": [
+    "29912970"
+   ],
+   "summary": "Background: Nicotine and alcohol are often co-abused. Adolescence is a vulnerable period for the initiation of both nicotine and alcohol use, which can lead to subsequent neurodevelopmental and behavioral alterations. Aim: The aim was to to determine the effect of nicotine exposure during adolescence on ethanol intake, and the effect of both substances on brain gene expression. Methods: RNA was extracted from a randomly selected subset of mice (16 total; 4 samples from each experimental group). Whole brains (including cerebellum) were dissected. Total RNA was extracted with an RNeasy\u00ae Midi Kit"
+  },
+  {
+   "acc": "GSE89899",
+   "title": "Chronic nicotine differentially affects murine transcriptome profiling in isolated cortical interneurons and pyramidal neurons",
+   "taxon": "Mus musculus",
+   "n": 12,
+   "type": "Expression profiling by high throughput sequencing",
+   "pdat": "2017/06/12",
+   "pmids": [
+    "28219337"
+   ],
+   "summary": "Nicotine differentially affected subset of genes in Sst- and Thy1- neurons, which might contribute to the distinct effect of nicotine on interneuron and pyramidal neuron activities. Meanwhile, the altered transcripts associated with mitochondrial activity were found between interneurons and pyramidal neurons after chronic nicotine."
+  },
+  {
+   "acc": "GSE99307",
+   "title": "Dynamic changes in murine forebrain miR-211 expression associate with cholinergic imbalances and epileptiform activity",
+   "taxon": "Mus musculus",
+   "n": 17,
+   "type": "Expression profiling by high throughput sequencing",
+   "pdat": "2017/05/26",
+   "pmids": [
+    "28584127"
+   ],
+   "summary": "Epilepsy is a common neurological disease, manifested in unprovoked recurrent seizures. Epileptogenesis may develop due to genetic or pharmacological origins or following injury, but it remains unclear how the unaffected brain escapes this susceptibility to seizures. Here, we report that dynamic changes in forebrain microRNA (miR)-211 in the mouse brain shift the threshold for spontaneous and pharmacologically-induced seizures alongside changes in the cholinergic pathway genes, implicating this miR in the avoidance of seizures. We identified miR-211 as a putative attenuator of cholinergic-medi"
+  },
+  {
+   "acc": "GSE80656",
+   "title": "Alteration of gene expression profile of cerebelllar neuron-enriched cultures from neonatal rats by nicotine, acetamiprid, or imidacloprid treatment",
+   "taxon": "Rattus norvegicus",
+   "n": 36,
+   "type": "Expression profiling by array",
+   "pdat": "2016/10/04",
+   "pmids": [
+    "27782041"
+   ],
+   "summary": "This SuperSeries is composed of the SubSeries listed below."
+  },
+  {
+   "acc": "GSE80653",
+   "title": "Alteration of gene expression profile of cerebelllar neuron-enriched cultures from neonatal rats by nicotine, acetamiprid, or imidacloprid treatment [imidacloprid]",
+   "taxon": "Rattus norvegicus",
+   "n": 12,
+   "type": "Expression profiling by array",
+   "pdat": "2016/10/04",
+   "pmids": [
+    "27782041"
+   ],
+   "summary": "Neonicotinoids are considered safe because of their low affinities to mammalian nicotinic acetylcholine receptors (nAChRs) relative to insect nAChRs. However, because of importance of nAChRs in mammalian brain development, there remains a need to establish the safety of chronic neonicotinoid exposures with regards to children\u2019s health. Here we examined the effects of long-term (14 days) and low dose (1 \u03bcM) exposure of neuron-enriched cultures from neonatal rat cerebellum to nicotine and two neonicotinoids: acetamiprid and imidacloprid. Immunocytochemistry revealed no differences in the number "
+  },
+  {
+   "acc": "GSE80652",
+   "title": "Alteration of gene expression profile of cerebelllar neuron-enriched cultures from neonatal rats by nicotine, acetamiprid, or imidacloprid treatment [acetamiprid]",
+   "taxon": "Rattus norvegicus",
+   "n": 12,
+   "type": "Expression profiling by array",
+   "pdat": "2016/10/04",
+   "pmids": [
+    "27782041"
+   ],
+   "summary": "Neonicotinoids are considered safe because of their low affinities to mammalian nicotinic acetylcholine receptors (nAChRs) relative to insect nAChRs. However, because of importance of nAChRs in mammalian brain development, there remains a need to establish the safety of chronic neonicotinoid exposures with regards to children\u2019s health. Here we examined the effects of long-term (14 days) and low dose (1 \u03bcM) exposure of neuron-enriched cultures from neonatal rat cerebellum to nicotine and two neonicotinoids: acetamiprid and imidacloprid. Immunocytochemistry revealed no differences in the number "
+  },
+  {
+   "acc": "GSE80638",
+   "title": "Alteration of gene expression profile of cerebelllar neuron-enriched cultures from neonatal rats by nicotine, acetamiprid, or imidacloprid treatment [nicotine]",
+   "taxon": "Rattus norvegicus",
+   "n": 12,
+   "type": "Expression profiling by array",
+   "pdat": "2016/10/04",
+   "pmids": [
+    "27782041"
+   ],
+   "summary": "Neonicotinoids are considered safe because of their low affinities to mammalian nicotinic acetylcholine receptors (nAChRs) relative to insect nAChRs. However, because of importance of nAChRs in mammalian brain development, there remains a need to establish the safety of chronic neonicotinoid exposures with regards to children\u2019s health. Here we examined the effects of long-term (14 days) and low dose (1 \u03bcM) exposure of neuron-enriched cultures from neonatal rat cerebellum to nicotine and two neonicotinoids: acetamiprid and imidacloprid. Immunocytochemistry revealed no differences in the number "
+  },
+  {
+   "acc": "GSE82097",
+   "title": "Regulation of Tlx3 by Pax6 is required for the restricted expression of Chrn\u03b13 in Cerebellar Granule Neuron progenitors during development",
+   "taxon": "Mus musculus",
+   "n": 4,
+   "type": "Expression profiling by array",
+   "pdat": "2016/06/30",
+   "pmids": [
+    "27452274"
+   ],
+   "summary": "Homeobox gene Tlx3 is known to promote glutamatergic differentiation and is expressed in post-mitotic neurons of CNS.  Contrary to this here, we discovered that Tlx3 is expressed in the proliferating progenitors of the external granule layer in the cerebellum, and examined factors that regulate this expression. Using Pax6-/-Sey mouse model and molecular interaction studies we demonstrate Pax6 is a key activator of Tlx3 specifically in cerebellum, and induces its expression starting at embryonic day (E)15. By Postnatal day (PN)7, Tlx3 is expressed in a highly restricted manner in the cerebellar"
+  },
+  {
+   "acc": "GSE80789",
+   "title": "An epigenetic mechanism mediates developmental nicotine effects on neuronal structure and behavior",
+   "taxon": "Mus musculus",
+   "n": 18,
+   "type": "Expression profiling by array; Genome binding/occupancy profiling by high throughput sequencing",
+   "pdat": "2016/05/30",
+   "pmids": [
+    "27239938"
+   ],
+   "summary": "This SuperSeries is composed of the SubSeries listed below."
+  },
+  {
+   "acc": "GSE80788",
+   "title": "Developmental nicotine mediated gene expression and epigenetic change effects on neuronal structure and behavior [ChIP-seq]",
+   "taxon": "Mus musculus",
+   "n": 14,
+   "type": "Genome binding/occupancy profiling by high throughput sequencing",
+   "pdat": "2016/05/30",
+   "pmids": [
+    "27239938"
+   ],
+   "summary": "Developmental nicotine exposure causes persistent changes in cortical neuron morphology and in behavior. We used microarray screening to identify master transcriptional or epigenetic regulators mediating these effects of nicotine and discovered increases in Ash2l, a component of a histone methyltransferase complex. We therefore examined genome-wide changes in H3MeK4 tri-methylation, a mark induced by the Ash2l complex associated with increased gene transcription. A significant number of regulated promoter sites were involved in synapse maintenance. We found that Mef2c interacts with Ash2l and "
+  },
+  {
+   "acc": "GSE80787",
+   "title": "Developmental nicotine mediated gene expression and epigenetic change effects on neuronal structure and behavior [gene expression]",
+   "taxon": "Mus musculus",
+   "n": 4,
+   "type": "Expression profiling by array",
+   "pdat": "2016/05/30",
+   "pmids": [
+    "27239938"
+   ],
+   "summary": "Developmental nicotine exposure causes persistent changes in cortical neuron morphology and in behavior. We used microarray screening to identify master transcriptional or epigenetic regulators mediating these effects of nicotine"
+  },
+  {
+   "acc": "GSE75858",
+   "title": "Frontal Cortex Transcriptome Analysis of Mice Exposed to Electronic Cigarettes During Early Life Stages",
+   "taxon": "Mus musculus",
+   "n": 33,
+   "type": "Expression profiling by high throughput sequencing",
+   "pdat": "2016/02/01",
+   "pmids": [
+    "27077873",
+    "29161446"
+   ],
+   "summary": "Our study demonstrated that e-cigarettes, both with and without nicotine, induced sex-dependent gene expression change. This RNA-seq study examined the expression profiles of brain frontal cortex samples from mice exposed to classic tobacco flavored blu\u2122 e-cigarettes during gestation and lactation."
+  },
+  {
+   "acc": "GSE66453",
+   "title": "Expression data from the Lateral Habenula (LHb) and the Medial Habenula (MHb) of the mouse (C57BL/6) brain after nicotine self-administration",
+   "taxon": "synthetic construct; Mus musculus",
+   "n": 8,
+   "type": "Expression profiling by array; Non-coding RNA profiling by array",
+   "pdat": "2015/03/04",
+   "pmids": [],
+   "summary": "This SuperSeries is composed of the SubSeries listed below."
+  },
+  {
+   "acc": "GSE66452",
+   "title": "Expression data from the Lateral Habenula (LHb) and the Medial Habenula (MHb) of the mouse (C57BL/6) brain after nicotine self-administration (microRNA)",
+   "taxon": "synthetic construct; Mus musculus",
+   "n": 4,
+   "type": "Non-coding RNA profiling by array",
+   "pdat": "2015/03/04",
+   "pmids": [],
+   "summary": "After intarvenouse catheter surgery, nicotine self-administration using an operant self-administration chamber, was conducted for 44 days with various doses of nicotine solution. Age-matched mice were used for control. After the self-administration, the Lateral Habenual (LHb) and the Medial Habenula (MHb) of the mouse brain were collected."
+  },
+  {
+   "acc": "GSE66451",
+   "title": "Expression data from the Lateral Habenula (LHb) and the Medial Habenula (MHb) of the mouse (C57BL/6) brain after nicotine self-administration (mRNA)",
+   "taxon": "Mus musculus",
+   "n": 4,
+   "type": "Expression profiling by array",
+   "pdat": "2015/03/04",
+   "pmids": [],
+   "summary": "After intarvenouse catheter surgery, nicotine self-administration using an operant self-administration chamber, was conducted for 44 days with various doses of nicotine solution. Age-matched mice were used for control. After the self-administration, the Lateral Habenual (LHb) and the Medial Habenula (MHb) of the mouse brain were collected."
+  },
+  {
+   "acc": "GSE62258",
+   "title": "Addiction and Reward-related Genes Show Altered Expression in the Postpartum Nucleus Accumbens",
+   "taxon": "Mus musculus",
+   "n": 12,
+   "type": "Expression profiling by array",
+   "pdat": "2014/12/01",
+   "pmids": [
+    "25414651"
+   ],
+   "summary": "Motherhood involves a switch in natural rewards, whereby offspring become highly rewarding. Nucleus accumbens (NAC) is a key CNS region for natural rewards and addictions, but to date no study has evaluated on a large scale the events in NAC that underlie the maternal change in natural rewards. In this study we utilized microarray and bioinformatics approaches to evaluate postpartum NAC gene expression changes in mice. Modular Single-set Enrichment Test (MSET) indicated that postpartum (relative to virgin) NAC gene expression profile was significantly enriched for genes related to addiction an"
+  },
+  {
+   "acc": "GSE59927",
+   "title": "Drug Matrix Data - CodeLink Arrays",
+   "taxon": "Rattus norvegicus",
+   "n": 12921,
+   "type": "Expression profiling by array",
+   "pdat": "2014/08/18",
+   "pmids": [],
+   "summary": "This SuperSeries is composed of the SubSeries listed below."
+  },
+  {
+   "acc": "GSE59895",
+   "title": "Exposure of rat to a variety of toxicants, brain assayed by CodeLink microarray",
+   "taxon": "Rattus norvegicus",
+   "n": 222,
+   "type": "Expression profiling by array",
+   "pdat": "2014/08/18",
+   "pmids": [],
+   "summary": "DrugMatrix is a comprehensive rat toxicogenomics database and analysis tool developed to facilitate the integration of toxicogenomics into hazard assessment.  Using the whole genome and a diverse set of compounds allows a comprehensive view of most pharmacological and toxicological questions and is applicable to other situations such as disease and development."
+  },
+  {
+   "acc": "GSE49684",
+   "title": "Mouse Fetal Cortical-derived Neurosphere cultures transfected with null control or miRNA-153 mimetic",
+   "taxon": "Mus musculus",
+   "n": 12,
+   "type": "Expression profiling by array",
+   "pdat": "2014/08/01",
+   "pmids": [
+    "25063196"
+   ],
+   "summary": "The expression of the mciroRNA, miR-153 is significantly altered in neural stem cells (NSCs) following exposure to the teratogens, alcohol and nicotine (PMIDs:22458409, 17687032). To better understand how miR-153 may mediate teratogenesis, we first needed to identify miR153 targets in fetal NSCs. Gestational day 12.5 fetal mouse cortical neural epithelium was isolated and grown as neurospheres in defined medium for studies. We overexpressed miR-153 in fetal NSCs for 24 hours in a transient transfection assay, and profiled mRNA expression using a microarray platform (codelink array) to identify"
+  },
+  {
+   "acc": "GSE43164",
+   "title": "Relapse from nicotine abstinence increases the pacemaking frequency of cholinergic habenular neurons",
+   "taxon": "Mus musculus",
+   "n": 6,
+   "type": "Expression profiling by array",
+   "pdat": "2013/12/30",
+   "pmids": [
+    "24082085",
+    "24453331"
+   ],
+   "summary": "The discovery of genetic variants in the CHRNA5-CHRNA3-CHRNB4 gene cluster associated with heavy smoking and higher relapse risk has led to the identification of the midbrain habenula- interpeduncular axis as a critical relay circuit in the control of nicotine addiction Here we profile the cholinergic neurons of the medial habenula and identify the unique transcirptional features of this population of neurons."
+  },
+  {
+   "acc": "GSE50607",
+   "title": "Gestational food-restriction but not nicotine exposure regulates gene expression in the striatum of adolescent rats",
+   "taxon": "Rattus norvegicus",
+   "n": 25,
+   "type": "Expression profiling by array",
+   "pdat": "2013/09/06",
+   "pmids": [
+    "24586432"
+   ],
+   "summary": "We used microarrays to determine the effect of prenatal nicotine exposure on gene expression profiles in the striatum of adolescent rats. We found a number of immediate early genes to be differentially expressed due to food-restriction."
+  },
+  {
+   "acc": "GSE47474",
+   "title": "Transcriptome Sequencing of Gene Expression in the brain of HIV transgenic transgenic rat",
+   "taxon": "Rattus norvegicus",
+   "n": 144,
+   "type": "Expression profiling by high throughput sequencing",
+   "pdat": "2013/05/30",
+   "pmids": [
+    "23536882",
+    "23874651"
+   ],
+   "summary": "Purpose: The study was designed to determine expression differences in brain regions of F344 and HIV-1 Transgenic rats by using RNA-sq analysis. Methods: 144 RNA samples (2 strains, 2 treatments, 3 regions, and 12 animals per group) were analyzed. Following deep-sequencing analysis of 50-bp paired-end reads of RNA-Seq, we used Bowtie/Tophat/Cufflinks suites to align these reads into transcripts based on the Rn4 rat reference genome and to measure the relative abundance of each transcript. MATLAB was used to conduct all statistical analysis. qRT\u2013PCR validation was performed using TaqMan and SYB"
+  },
+  {
+   "acc": "GSE35326",
+   "title": "KC001: Genome wide expression profiling of the mesodiencephalic region led to the identification of novel factors involved in early and late dopaminergic development.",
+   "taxon": "Mus musculus",
+   "n": 24,
+   "type": "Expression profiling by array",
+   "pdat": "2012/07/09",
+   "pmids": [
+    "23213462"
+   ],
+   "summary": "Meso-diencephalic dopaminergic (mdDA) neurons are critical for motor control and cognitive functioning and their loss or dysfunction is associated with disorders such as Parkinson\u2019s disease (PD), schizophrenia and addiction. However, relatively little is known about the molecular mechanisms underlying mdDA neuron development and maintenance. Here, we determined the spatiotemporal map of genes involved in the development of mdDA neurons to gain further insights into their molecular programming. Genome-wide gene expression profiles of the developing ventral mesencephalon (VM) were compared at di"
+  },
+  {
+   "acc": "GSE28435",
+   "title": "Transcriptomic Analysis of Rat Brain Following Exposure to the Organophosphonate Anticholinesterase Sarin",
+   "taxon": "Rattus norvegicus",
+   "n": 335,
+   "type": "Expression profiling by array",
+   "pdat": "2011/12/31",
+   "pmids": [
+    "21777429"
+   ],
+   "summary": "Organophosphorus nerve agents irreversibly inhibit acetylcholinesterase, causing a toxic buildup of acetylcholine at muscarinic and nicotinic receptors.  Current medical countermeasures to nerve agent intoxication increase survival if administered within a short period of time following exposure but may not fully prevent neurological damage.  Therefore, there is a need to discover drug treatments that are effective when administered after the onset of seizures and secondary responses that lead to brain injury.  Methods  To determine potential therapeutic targets for such treatments, we analyze"
+  },
+  {
+   "acc": "GSE22824",
+   "title": "Gene expression in retina and LGN of wild type and Chrnb2-/- mice",
+   "taxon": "Mus musculus",
+   "n": 24,
+   "type": "Expression profiling by array",
+   "pdat": "2011/01/01",
+   "pmids": [
+    "21547082"
+   ],
+   "summary": "Mice lacking the beta 2 subunit (Chrnb2) of the neuronal nicotinic acetylcholine receptor display altered retinal waves and disorganized projections of the retinal ganglion cells to the lateral geniculate nucleus (LGN).  mRNA populations from retinas and LGN from Chrnb2-/-and wild type (C57BL/6J)  mice  were compared at 4 days postnatal, when RGC segregation to the LGN begins in WT mice.  Retinal mRNAs were also compared at adulthood. Using microarray hybridization, we identified transcripts which are differentially expressed between Chrnb2-/- and wild type animals in these two tissues at thes"
+  },
+  {
+   "acc": "GSE20411",
+   "title": "The effects of aging vs. alpha7 nAChR subunit deficiency on the mouse brain transcriptome",
+   "taxon": "Mus musculus",
+   "n": 20,
+   "type": "Expression profiling by array",
+   "pdat": "2011/01/01",
+   "pmids": [
+    "20526689"
+   ],
+   "summary": "Aging is accompanied by expression changes in multiple genes and the brain is one of the tissues most vulnerable to aging. Since the alpha7 nicotinic acetylcholine receptor (nAChR) subunit has been associated with neurodevelopmental disorders and cognitive decline during aging, we hypothesized that its absence might affect gene expression profiles in aged brains. To study whether transcriptional changes occur due to aging, alpha7 deficiency or both, we analyzed whole brain transcriptomes of young (8 week) and aged (2 year) alpha7 deficient and wild-type control mice, using Mouse Genome 430 2.0"
+  },
+  {
+   "acc": "GSE15774",
+   "title": "Transcriptional networks regulated by drugs of abuse in mouse striatum",
+   "taxon": "Mus musculus",
+   "n": 108,
+   "type": "Expression profiling by array",
+   "pdat": "2010/04/14",
+   "pmids": [
+    "20459597",
+    "24010892"
+   ],
+   "summary": "In summary, we characterized genomic signatures of response to drugs of abuse and we found positive correlations between the drug-induced expression and various behavioral effects. These signatures are formed by two dynamically inducible transcriptional networks: (1) CREB/SRF-dependent gene pattern that appears to be related to drug-induced neuronal activity, (2) the pattern of genes controlled at least in part via release of glucocorticoids and androgens that are associated with rewarding and harmful drug effects. The discovery of co-expressed networks of genes allowed for the identification "
+  },
+  {
+   "acc": "GSE13311",
+   "title": "Whole genome analysis of nicotine-exposed cells from the brainstem of spontaneously hypertensive and Wistar Kyoto rats",
+   "taxon": "Rattus norvegicus",
+   "n": 12,
+   "type": "Expression profiling by array",
+   "pdat": "2009/09/16",
+   "pmids": [
+    "19752883"
+   ],
+   "summary": "The development of hypertension may be highly influenced by the use of nicotine especially in genetically susceptible subjects. In this study the effects of nicotine on gene expression of cultured cells from the brainstem of spontaneously hypertensive (SHR) and Wistar Kyoto (WKY) rats were evaluated using whole genome microarray platforms. It was described for the first time that nicotine may act differentially on the gene expression profile of SHR and WKY. The influence of strain was present in 348 genes that were differentially expressed in SHR as compared to WKY brainstem cells independentl"
+  },
+  {
+   "acc": "GSE6614",
+   "title": "Expression changes in mouse brains following nicotine-induced seizures; the modulation of transcription factor networks ",
+   "taxon": "Mus musculus",
+   "n": 28,
+   "type": "Expression profiling by array",
+   "pdat": "2007/12/26",
+   "pmids": [
+    "17456735"
+   ],
+   "summary": "Nicotine, acting through the neuronal nicotinic acetylcholine receptors (nAChR), can induce seizures in mice. We aimed to study brain transcriptional response to seizure and to identify genes whose expression is altered after nicotine-induced seizures. Whole brains of untreated mice were compared to brains one hour after seizure activity, using Affymetrix U74Av2 microaarays. Experimental groups included wild-type mice and both nicotine-induced seizures sensitive and resistant nAChR mutant mice. Each genotype group received different nicotine doses to generate seizures. This approach allowed th"
+  },
+  {
+   "acc": "GSE6388",
+   "title": "Neocortical and hippocampal gene expression in kainate- and nicotine-injected juvenile mice",
+   "taxon": "Mus musculus",
+   "n": 34,
+   "type": "Expression profiling by array",
+   "pdat": "2007/01/04",
+   "pmids": [
+    "17997037"
+   ],
+   "summary": "To examine irreversible changes in the developing brain following seizures, juvenile inbred mice were intraperitoneally injected with kainate and nicotine. Keywords: seizure induction"
+  },
+  {
+   "acc": "GSE5320",
+   "title": "whole brains from nicotinic acetylcholine receptor subunit mutant mice and littermate controls",
+   "taxon": "Mus musculus",
+   "n": 11,
+   "type": "Expression profiling by array",
+   "pdat": "2006/09/22",
+   "pmids": [
+    "16985005"
+   ],
+   "summary": "Studies using mice with beta4 nicotinic acetylcholine receptor (nAChR) subunit deficiency (beta4-/- mice) helped reveal the roles of this subunit in bradycardiac response to vagal stimulation, nicotine-induced seizure activity and anxiety. In order to identify genes that might be related to beta4-containing nAChRs activity, we compared the mRNA expression profiles of brains from beta4-/- and wild-type mice using Affymetrix U74Avr2 microarray.  Keywords: knockout mice, nicotinic acetylcholine receptor "
+  },
+  {
+   "acc": "GSE4242",
+   "title": "devellis-5U24NS043562-02",
+   "taxon": "Rattus norvegicus",
+   "n": 112,
+   "type": "Expression profiling by array",
+   "pdat": "2006/02/14",
+   "pmids": [],
+   "summary": "Nicotinic receptors (nAChR) are widely distributed in the adult brain where they mediate excitatory postsynaptic transmission and presynaptic release of other neurotransmitters. Functional nicotinic receptors are also present in the embryonic brain. Several studies have suggested a role for nAChRs in cognitive functions (learning and memory) and cellular events such as degeneration and survival. In vitro, activation of nAChR can differentially modulate neuritic outgrowth, and enhance early gene expression prior to neuronal differentiation. Furthermore, several reports have shown that nicotine "
+  },
+  {
+   "acc": "GSE421",
+   "title": "Aging in rat heart",
+   "taxon": "Rattus norvegicus",
+   "n": 11,
+   "type": "Expression profiling by array",
+   "pdat": "2003/08/28",
+   "pmids": [
+    "12902548"
+   ],
+   "summary": "Myocardial aging leads to a reduction of beta-adrenergic receptor-induced metabolic and contractile responsiveness. We hypothesize that a change in the patterns of gene expression is important in these age-related events. To test this, hearts were harvested from young and aged male rats (3-4 and 20-22 mo, respectively). Total mRNA was extracted and prepared for hybridization to Affymetrix U34A GeneChips. Filtering criteria, involving fold change and a statistical significance cutoff were employed, yielding 263 probe pairs exhibiting differential signals. Of the 163 annotated genes, at least 56"
+  }
+ ]
+}

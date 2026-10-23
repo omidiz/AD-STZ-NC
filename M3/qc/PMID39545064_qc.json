@@ -1,0 +1,232 @@
+{
+ "dataset": "PMID39545064",
+ "file": "Table4.XLSX",
+ "n_rows": 20057,
+ "columns_used": [
+  "Sham1",
+  "Sham2",
+  "Sham3",
+  "Sham4",
+  "Model1",
+  "Model2",
+  "Model3",
+  "Model4"
+ ],
+ "columns_dropped": [
+  "Gene_0me",
+  "CPGB1",
+  "CPGB2",
+  "CPGB3",
+  "CPGB4"
+ ],
+ "non_numeric_cells": 0,
+ "missing_cells": 0,
+ "negative_cells": 0,
+ "non_integer_cells": 0,
+ "duplicate_ids": {
+  "n_ids": 0,
+  "n_rows": 0,
+  "examples": []
+ },
+ "all_zero_rows": 543,
+ "samples": {
+  "Sham1": {
+   "group": "Sham",
+   "batch": "NA",
+   "animal": "Sham1",
+   "library_size": 9810854,
+   "genes_detected_ge1": 17290,
+   "genes_detected_ge10": 14020,
+   "pct_mito": 3.43,
+   "pct_top20_genes": 8.07,
+   "cpm_sex_female": null,
+   "cpm_sex_male": 259.2,
+   "cpm_hippocampus": 1080.4,
+   "cpm_cerebellum": 13.9,
+   "cpm_striatum": 88.8,
+   "cpm_hypothalamus": 1.7,
+   "cpm_choroid_plexus": 2.5,
+   "cpm_blood": 93.7
+  },
+  "Sham2": {
+   "group": "Sham",
+   "batch": "NA",
+   "animal": "Sham2",
+   "library_size": 9762211,
+   "genes_detected_ge1": 17321,
+   "genes_detected_ge10": 14038,
+   "pct_mito": 3.33,
+   "pct_top20_genes": 8.68,
+   "cpm_sex_female": null,
+   "cpm_sex_male": 244.2,
+   "cpm_hippocampus": 721.4,
+   "cpm_cerebellum": 8.3,
+   "cpm_striatum": 66.4,
+   "cpm_hypothalamus": 1.9,
+   "cpm_choroid_plexus": 1.6,
+   "cpm_blood": 104.0
+  },
+  "Sham3": {
+   "group": "Sham",
+   "batch": "NA",
+   "animal": "Sham3",
+   "library_size": 9610359,
+   "genes_detected_ge1": 17415,
+   "genes_detected_ge10": 14113,
+   "pct_mito": 3.46,
+   "pct_top20_genes": 8.75,
+   "cpm_sex_female": null,
+   "cpm_sex_male": 230.1,
+   "cpm_hippocampus": 691.2,
+   "cpm_cerebellum": 17.2,
+   "cpm_striatum": 88.3,
+   "cpm_hypothalamus": 1.5,
+   "cpm_choroid_plexus": 1.1,
+   "cpm_blood": 86.4
+  },
+  "Sham4": {
+   "group": "Sham",
+   "batch": "NA",
+   "animal": "Sham4",
+   "library_size": 10707570,
+   "genes_detected_ge1": 17367,
+   "genes_detected_ge10": 14135,
+   "pct_mito": 3.08,
+   "pct_top20_genes": 8.27,
+   "cpm_sex_female": null,
+   "cpm_sex_male": 229.5,
+   "cpm_hippocampus": 1030.6,
+   "cpm_cerebellum": 11.3,
+   "cpm_striatum": 81.9,
+   "cpm_hypothalamus": 0.2,
+   "cpm_choroid_plexus": 0.8,
+   "cpm_blood": 110.4
+  },
+  "Model1": {
+   "group": "STZ",
+   "batch": "NA",
+   "animal": "Model1",
+   "library_size": 11268885,
+   "genes_detected_ge1": 17650,
+   "genes_detected_ge10": 14320,
+   "pct_mito": 3.16,
+   "pct_top20_genes": 8.11,
+   "cpm_sex_female": null,
+   "cpm_sex_male": 224.8,
+   "cpm_hippocampus": 869.8,
+   "cpm_cerebellum": 13.3,
+   "cpm_striatum": 92.7,
+   "cpm_hypothalamus": 0.9,
+   "cpm_choroid_plexus": 0.8,
+   "cpm_blood": 93.0
+  },
+  "Model2": {
+   "group": "STZ",
+   "batch": "NA",
+   "animal": "Model2",
+   "library_size": 9900764,
+   "genes_detected_ge1": 17651,
+   "genes_detected_ge10": 14293,
+   "pct_mito": 3.3,
+   "pct_top20_genes": 8.27,
+   "cpm_sex_female": null,
+   "cpm_sex_male": 236.0,
+   "cpm_hippocampus": 849.7,
+   "cpm_cerebellum": 15.8,
+   "cpm_striatum": 79.2,
+   "cpm_hypothalamus": 0.8,
+   "cpm_choroid_plexus": 1.8,
+   "cpm_blood": 125.2
+  },
+  "Model3": {
+   "group": "STZ",
+   "batch": "NA",
+   "animal": "Model3",
+   "library_size": 9868619,
+   "genes_detected_ge1": 17425,
+   "genes_detected_ge10": 14108,
+   "pct_mito": 3.06,
+   "pct_top20_genes": 7.82,
+   "cpm_sex_female": null,
+   "cpm_sex_male": 206.9,
+   "cpm_hippocampus": 734.2,
+   "cpm_cerebellum": 9.2,
+   "cpm_striatum": 85.5,
+   "cpm_hypothalamus": 1.2,
+   "cpm_choroid_plexus": 0.7,
+   "cpm_blood": 119.8
+  },
+  "Model4": {
+   "group": "STZ",
+   "batch": "NA",
+   "animal": "Model4",
+   "library_size": 9795149,
+   "genes_detected_ge1": 17342,
+   "genes_detected_ge10": 13967,
+   "pct_mito": 2.93,
+   "pct_top20_genes": 7.79,
+   "cpm_sex_female": null,
+   "cpm_sex_male": 215.1,
+   "cpm_hippocampus": 889.2,
+   "cpm_cerebellum": 5.3,
+   "cpm_striatum": 80.9,
+   "cpm_hypothalamus": 1.9,
+   "cpm_choroid_plexus": 1.1,
+   "cpm_blood": 157.4
+  }
+ },
+ "genes_for_pca": 14120,
+ "median_corr_to_others": {
+  "Sham1": 0.984,
+  "Sham2": 0.9839,
+  "Sham3": 0.9848,
+  "Sham4": 0.983,
+  "Model1": 0.9856,
+  "Model2": 0.984,
+  "Model3": 0.9847,
+  "Model4": 0.9809
+ },
+ "pca_var_explained": [
+  0.25,
+  0.17,
+  0.162,
+  0.134
+ ],
+ "pca_coords": {
+  "Sham1": [
+   -7.47,
+   18.41
+  ],
+  "Sham2": [
+   -3.75,
+   11.57
+  ],
+  "Sham3": [
+   -18.4,
+   2.96
+  ],
+  "Sham4": [
+   7.95,
+   8.66
+  ],
+  "Model1": [
+   -11.92,
+   -10.69
+  ],
+  "Model2": [
+   -7.64,
+   -19.32
+  ],
+  "Model3": [
+   10.0,
+   -11.95
+  ],
+  "Model4": [
+   31.22,
+   0.36
+  ]
+ },
+ "outlier_flags": [
+  "Model4"
+ ]
+}

@@ -1,0 +1,180 @@
+{
+ "label": "NIC_hip",
+ "term": "nicotine AND (hippocampus OR hippocampal) AND (\"Mus musculus\"[Organism] OR \"Rattus norvegicus\"[Organism]) AND gse[ETYP]",
+ "count": 15,
+ "results": [
+  {
+   "acc": "GSE291083",
+   "title": "Effect of LPS and Nicotine on gene expression in the hippocampus and PFC",
+   "taxon": "Mus musculus",
+   "n": 20,
+   "type": "Expression profiling by high throughput sequencing",
+   "pdat": "2025/09/04",
+   "pmids": [],
+   "summary": "Gene expression changes have been identified in the response to immune challenges such as LPS, yet there is little information on whether there are changes in response to nicotine exposure. In order to observe whether nicotine can induce changes at the gene expression level that are consistent with other changes seen in the astrocyte activation response, we performed RNA sequencing on mice exposed to saline, LPS, or nicotine. LPS produced a robust immune response consisten with the literature, and nicotine exposure did not result in many differentially expressed genes. The changes with nicotin"
+  },
+  {
+   "acc": "GSE290914",
+   "title": "Genome-wide DNA methylation analysis of hippocampal tissue in a murine model of Attention Deficit-Hyperactivity Disorder",
+   "taxon": "Mus musculus",
+   "n": 12,
+   "type": "Methylation profiling by array",
+   "pdat": "2025/06/16",
+   "pmids": [
+    "40465750"
+   ],
+   "summary": "Attention Deficit-Hyperactivity Disorder (ADHD) is a neurodevelopmental disorder with a prevalence around 5% in children and adolescents and 2.5% in adults. Recent reports using GWAS approaches have identified several genetic risk loci for this disorder. However, the epigenetic influence of extrinsic factors during pregnancy or the exposure to environmental factors during childhood, on the onset of the disorder remains unclear. This question has been addressed by analyzing blood or saliva samples from ADHD patients or by postmortem analysis. The aim of this study was to determine differential "
+  },
+  {
+   "acc": "GSE272324",
+   "title": "The cholinergic receptor nicotinic \u03b13 was reduced in the hippocampus of cognitively impaired old mice and upregulated by nicotine and cytisine in HT22 cells",
+   "taxon": "Mus musculus",
+   "n": 9,
+   "type": "Expression profiling by array",
+   "pdat": "2024/07/21",
+   "pmids": [
+    "40072069"
+   ],
+   "summary": "Microarrays were performed to facilitate a comparative analysis of the hippocampi in old mice exhibiting normal versus declined cognitive function. The results demonstrated that the expression of the cholinergic receptor nicotinic \u03b13 subunit (Chrna3) was significantly reduced in old mice with cognitive decline compared to control."
+  },
+  {
+   "acc": "GSE185538",
+   "title": "Single-nucleus chromatin accessibility and RNA-seq reveal impaired brain development in prenatal e-cigarette exposed neonatal rats",
+   "taxon": "Rattus norvegicus",
+   "n": 8,
+   "type": "Expression profiling by high throughput sequencing; Genome binding/occupancy profiling by high throughput sequencing",
+   "pdat": "2022/06/20",
+   "pmids": [
+    "35874099"
+   ],
+   "summary": "We studied the influence of maternal vaping on rat neonates' brain development, using single nucleus -ATAC-seq (snATAC-seq) and -RNA-seq (snRNA-seq) technologies. We found that maternal vaping distorted neuronal lineage differentiation by promoting excitatory neuron and inhibiting lateral ganglionic eminence derived inhibitory neuron differentiation. Maternal vaping also diminished microglia population in rat developing brain. Functional enrichment revealed that the distorted neuronal differentiation and reduced microglia population were associated with disrupted brain calcium homeostasis and "
+  },
+  {
+   "acc": "GSE199661",
+   "title": "Effects of paternal nicotine taking on gene expression in dorsal hippocampus of drug na\u00efve male offspring",
+   "taxon": "Rattus norvegicus",
+   "n": 8,
+   "type": "Expression profiling by array",
+   "pdat": "2022/04/01",
+   "pmids": [
+    "35595980"
+   ],
+   "summary": "Nicotine intake, whether through tobacco smoking or e-cigarettes, remains a global health concern. An emerging preclinical literature indicates that parental nicotine exposure produces behavioral, physiological, and molecular changes in subsequent generations. However, the heritable effects of voluntary parental nicotine taking are unknown. Here, we show increased acquisition of nicotine taking in male and female offspring of sires that self-administered nicotine. In contrast, self-administration of sucrose and cocaine were unaltered in male and female offspring suggesting that the intergenera"
+  },
+  {
+   "acc": "GSE162402",
+   "title": "Expression profiles and their potential roles of tRNA-derived small RNAs in hippocampus of nicotine dependence rat",
+   "taxon": "Rattus norvegicus",
+   "n": 6,
+   "type": "Non-coding RNA profiling by high throughput sequencing",
+   "pdat": "2021/12/31",
+   "pmids": [],
+   "summary": "The mechanism of nicotine dependence and nicotine related pain remains unclear. tRNAs, a major source of small noncoding RNAs (ncRNA), are the immediate areas of research focus, which have an important role in many pathophysiological processes. However, the role of tRNAs on nicotine dependence and related pain hasn\u2019t been explored yet. In this study, our results indicated that the expression profiles of tRNAs have changed in nicotine treated rats as compared with normal rats, and among those, some differentially expressed tRNAs might be novel targets for nicotine dependence or nicotine related"
+  },
+  {
+   "acc": "GSE166311",
+   "title": "Maternal Nicotine Exposure Alters Hippocampal Microglia Polarization and Promotes Anti-Inflammatory Signaling in Juvenile Offspring in Mice",
+   "taxon": "Mus musculus",
+   "n": 6,
+   "type": "Expression profiling by array",
+   "pdat": "2021/06/02",
+   "pmids": [
+    "34045967"
+   ],
+   "summary": "To further detect possible developmental neurotoxic effects of nicotine in offspring and underlying mechanism, whole genome microarray analysis of the expression profile of hippocampus was performed on PND 20. Significant alterations in the expression of genes related to inflammatory, neurotransmitter and synapsis were observed in the hippocampus after maternal nicotine exposure, as compared to the vehicle control."
+  },
+  {
+   "acc": "GSE140905",
+   "title": "Paternal nicotine enhances fear memory, reduces nicotine administration and alters hippocampal genetic and neural function in offspring",
+   "taxon": "Mus musculus",
+   "n": 48,
+   "type": "Expression profiling by high throughput sequencing; Methylation profiling by high throughput sequencing",
+   "pdat": "2019/11/25",
+   "pmids": [],
+   "summary": "This SuperSeries is composed of the SubSeries listed below."
+  },
+  {
+   "acc": "GSE140904",
+   "title": "Paternal nicotine enhances fear memory, reduces nicotine administration and alters hippocampal genetic and neural function in offspring [Bisulfite-seq]",
+   "taxon": "Mus musculus",
+   "n": 24,
+   "type": "Methylation profiling by high throughput sequencing",
+   "pdat": "2019/11/25",
+   "pmids": [],
+   "summary": "We tested the effects of chronic paternal nicotine exposure in C57BL6/J mice on hippocampal DNA methylation in F1 offspring."
+  },
+  {
+   "acc": "GSE140903",
+   "title": "Paternal nicotine enhances fear memory, reduces nicotine administration and alters hippocampal genetic and neural function in offspring [RNA-seq]",
+   "taxon": "Mus musculus",
+   "n": 24,
+   "type": "Expression profiling by high throughput sequencing",
+   "pdat": "2019/11/25",
+   "pmids": [
+    "31782218"
+   ],
+   "summary": "We tested the effects of chronic paternal nicotine exposure in C57BL6/J mice on hippocampal RNA expression in F1 offspring."
+  },
+  {
+   "acc": "GSE137118",
+   "title": "Habenular Tcf7l2 links nicotine addiction to diabetes",
+   "taxon": "Rattus norvegicus",
+   "n": 36,
+   "type": "Expression profiling by high throughput sequencing",
+   "pdat": "2019/09/10",
+   "pmids": [
+    "31619789"
+   ],
+   "summary": "Nicotine contained in tobacco smoke increases blood glucose levels in humans, and the risk of developing diabetes is dramatically increased in habitual smokers. Little is currently known about how nicotine increases blood glucose levels or the relevance of this action to either the persistence of the smoking habit or the pathophysiology of diabetes in smokers. Here, we show that the diabetes-associated gene Tcf7l2 is highly expressed in the medial habenula (mHb), where it regulates the function of local nicotinic acetylcholine receptors. We find that Tcf7l2 mutant (Tcf7l2mut) rats consume far "
+  },
+  {
+   "acc": "GSE86828",
+   "title": "Age- and Nicotine-Associated Gene Expression Changes in the Hippocampus of APP/PS1 Mice",
+   "taxon": "Mus musculus",
+   "n": 12,
+   "type": "Expression profiling by high throughput sequencing",
+   "pdat": "2019/09/10",
+   "pmids": [
+    "31399937"
+   ],
+   "summary": "The etiology of Alzheimer's disease (AD) has been intensively studied. However, little is known about the molecular alterations in early-stage and late-stage AD. Hence, we performed RNA sequencing and assessed differentially expressed genes (DEGs) in the hippocampus of 18-month and 7-month-old APP/PS1 mice. Moreover, the DEGs induced by treatment with nicotine, the nicotinic acetylcholine receptor agonist that is known to improve cognition in AD, were also analyzed in old and young APP/PS1 mice. When comparing old APP/PS1 mice with their younger littermates, we found an upregulation in genes a"
+  },
+  {
+   "acc": "GSE49684",
+   "title": "Mouse Fetal Cortical-derived Neurosphere cultures transfected with null control or miRNA-153 mimetic",
+   "taxon": "Mus musculus",
+   "n": 12,
+   "type": "Expression profiling by array",
+   "pdat": "2014/08/01",
+   "pmids": [
+    "25063196"
+   ],
+   "summary": "The expression of the mciroRNA, miR-153 is significantly altered in neural stem cells (NSCs) following exposure to the teratogens, alcohol and nicotine (PMIDs:22458409, 17687032). To better understand how miR-153 may mediate teratogenesis, we first needed to identify miR153 targets in fetal NSCs. Gestational day 12.5 fetal mouse cortical neural epithelium was isolated and grown as neurospheres in defined medium for studies. We overexpressed miR-153 in fetal NSCs for 24 hours in a transient transfection assay, and profiled mRNA expression using a microarray platform (codelink array) to identify"
+  },
+  {
+   "acc": "GSE47474",
+   "title": "Transcriptome Sequencing of Gene Expression in the brain of HIV transgenic transgenic rat",
+   "taxon": "Rattus norvegicus",
+   "n": 144,
+   "type": "Expression profiling by high throughput sequencing",
+   "pdat": "2013/05/30",
+   "pmids": [
+    "23536882",
+    "23874651"
+   ],
+   "summary": "Purpose: The study was designed to determine expression differences in brain regions of F344 and HIV-1 Transgenic rats by using RNA-sq analysis. Methods: 144 RNA samples (2 strains, 2 treatments, 3 regions, and 12 animals per group) were analyzed. Following deep-sequencing analysis of 50-bp paired-end reads of RNA-Seq, we used Bowtie/Tophat/Cufflinks suites to align these reads into transcripts based on the Rn4 rat reference genome and to measure the relative abundance of each transcript. MATLAB was used to conduct all statistical analysis. qRT\u2013PCR validation was performed using TaqMan and SYB"
+  },
+  {
+   "acc": "GSE6388",
+   "title": "Neocortical and hippocampal gene expression in kainate- and nicotine-injected juvenile mice",
+   "taxon": "Mus musculus",
+   "n": 34,
+   "type": "Expression profiling by array",
+   "pdat": "2007/01/04",
+   "pmids": [
+    "17997037"
+   ],
+   "summary": "To examine irreversible changes in the developing brain following seizures, juvenile inbred mice were intraperitoneally injected with kainate and nicotine. Keywords: seizure induction"
+  }
+ ]
+}

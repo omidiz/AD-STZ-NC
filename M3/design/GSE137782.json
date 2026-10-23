@@ -1,0 +1,32 @@
+{
+ "species": "mouse",
+ "sep": ",",
+ "id_col": 0,
+ "columns": {
+  "Veh1": {
+   "group": "Veh",
+   "batch": "BC7NCLANXX",
+   "animal": "WT-C-1"
+  },
+  "Veh2": {
+   "group": "Veh",
+   "batch": "BC7NCLANXX+BC7FHHANXX",
+   "animal": "WT-C-2 (2 runs merged)"
+  },
+  "STZ1": {
+   "group": "STZ",
+   "batch": "BC7NCLANXX",
+   "animal": "WT-STZ-1"
+  },
+  "STZ2": {
+   "group": "STZ",
+   "batch": "BC7NCLANXX",
+   "animal": "WT-STZ-2"
+  },
+  "STZ3": {
+   "group": "STZ",
+   "batch": "BC7NCLANXX",
+   "animal": "WT-STZ-3"
+  }
+ }
+}

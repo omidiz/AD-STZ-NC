@@ -1,0 +1,156 @@
+{
+ "query": "nicotine[tiab] AND (hippocampus[tiab] OR hippocampal[tiab]) AND (transcriptom*[tiab] OR \"RNA-seq\"[tiab] OR \"RNA sequencing\"[tiab] OR microarray[tiab]) AND (mice[tiab] OR mouse[tiab] OR rat[tiab] OR rats[tiab])",
+ "count": "25",
+ "results": [
+  [
+   "42843638",
+   true,
+   "2026",
+   "Spatial Lipidomics and Transcriptomics Reveal Nicotine-Mediated Restoration of Lipid Homeostasis in Parkinson's Disease."
+  ],
+  [
+   "41236580",
+   true,
+   "2025",
+   "Nicotine Improves Memory Impairment in Aged Rats Through Enhanced Mitochondrial Homeostasis."
+  ],
+  [
+   "40939860",
+   false,
+   "2025",
+   "Impact of surgical interventions on postoperative cognitive dysfunction: A focus on gene expression in the hippocampus and cerebral cortex and peripheral blood cells."
+  ],
+  [
+   "40620832",
+   true,
+   "2025",
+   "Theobromine prevents affective symptoms of nicotine withdrawal by modulating the neuroendocrine and immune systems, as well as the glutathione mechanism in the hippocampus."
+  ],
+  [
+   "40072069",
+   false,
+   "2025",
+   "The Cholinergic Receptor Nicotinic \u03b13 Was Reduced in the Hippocampus of Early Cognitively Impaired Adult Male Mice and Upregulated by Nicotine and Cytisine in HT22 Cells."
+  ],
+  [
+   "40026213",
+   false,
+   "2025",
+   "CPNE7 Regulates Amyloidogenesis Through CAP1-Dependent ADAM10 Translation."
+  ],
+  [
+   "39829117",
+   false,
+   "2025",
+   "Identification of Critical Signature in Post-Traumatic Stress Disorder Using Bioinformatics Analysis and in Vitro Analyses."
+  ],
+  [
+   "38377778",
+   false,
+   "2024",
+   "Maternal nicotine exposure promotes hippocampal CeRNA-mediated excitotoxicity and social barriers in adolescent offspring mice."
+  ],
+  [
+   "38025780",
+   false,
+   "2023",
+   "Single nucleotide polymorphisms rs148582811 regulates its host gene ARVCF expression to affect nicotine-associated hippocampus-dependent memory."
+  ],
+  [
+   "37864452",
+   true,
+   "2024",
+   "Nicotine suppresses crystalline silica-induced astrocyte activation and neuronal death by inhibiting NF-\u03baB in the mouse hippocampus."
+  ],
+  [
+   "37324729",
+   true,
+   "2023",
+   "Utilizing Andrographis paniculata leaves and roots by effective usage of the bioactive andrographolide and its nanodelivery: investigation of antikindling and antioxidant activities through in silico and in vivo studies."
+  ],
+  [
+   "36164400",
+   false,
+   "2022",
+   "Systematic Analysis of tRNA-Derived Small RNAs Reveals the Effects of Xuefu-Zhuyu Decoction on the Hippocampi of Rats after Traumatic Brain Injury."
+  ],
+  [
+   "35840630",
+   true,
+   "2022",
+   "Repeated ketamine anesthesia during neurodevelopment upregulates hippocampal activity and enhances drug reward in male mice."
+  ],
+  [
+   "34045967",
+   false,
+   "2021",
+   "Maternal Nicotine Exposure Alters Hippocampal Microglia Polarization and Promotes Anti-inflammatory Signaling in Juvenile Offspring in Mice."
+  ],
+  [
+   "31399937",
+   true,
+   "2019",
+   "Age- and Nicotine-Associated Gene Expression Changes in the Hippocampus of APP/PS1 Mice."
+  ],
+  [
+   "28583088",
+   false,
+   "2017",
+   "Uncovering the transcriptomic and epigenomic landscape of nicotinic receptor genes in non-neuronal tissues."
+  ],
+  [
+   "23977941",
+   false,
+   "2013",
+   "Vitamin B6 reduces hippocampal apoptosis in experimental pneumococcal meningitis."
+  ],
+  [
+   "23874651",
+   true,
+   "2013",
+   "RNA deep sequencing analysis reveals that nicotine restores impaired gene expression by viral proteins in the brains of HIV-1 transgenic rats."
+  ],
+  [
+   "19460297",
+   true,
+   "2009",
+   "Significant modulation of mitochondrial electron transport system by nicotine in various rat brain regions."
+  ],
+  [
+   "19252272",
+   true,
+   "2009",
+   "Na+ -Ca2+ exchanger expression and its modulation."
+  ],
+  [
+   "18776044",
+   true,
+   "2008",
+   "Nicotine relieves anxiogenic-like behavior in mice that overexpress the read-through variant of acetylcholinesterase but not in wild-type mice."
+  ],
+  [
+   "17997037",
+   true,
+   "2007",
+   "Increased expression of the lysosomal protease cathepsin S in hippocampal microglia following kainate-induced seizures."
+  ],
+  [
+   "17504244",
+   true,
+   "2008",
+   "Strain- and region-specific gene expression profiles in mouse brain in response to chronic nicotine treatment."
+  ],
+  [
+   "16707114",
+   true,
+   "2006",
+   "Nicotine modulates expression of amyloid precursor protein and amyloid precursor-like protein 2 in mouse brain and in SH-SY5Y neuroblastoma cells."
+  ],
+  [
+   "12566565",
+   false,
+   "2003",
+   "Short-term administration of omega 3 fatty acids from fish oil results in increased transthyretin transcription in old rat hippocampus."
+  ]
+ ]
+}
