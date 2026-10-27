@@ -106,6 +106,7 @@ h1{ font-size:46px; } .kicker{ font-size:21px; }
 .fig3{ background:#fff; border:1px solid var(--line); border-radius:12px; padding:10px; text-align:center; }
 .fig3 img{ width:100%; height:390px; object-fit:contain; }
 .fig3 .cap{ font-size:20px; color:var(--brand); font-weight:700; margin-top:6px; }
+.mir li{ font-size:22px !important; line-height:1.7 !important; margin-bottom:8px; }
 .fig3 .sub{ font-size:15px; color:var(--muted); }
 </style>
 </head>
@@ -134,7 +135,7 @@ h1{ font-size:46px; } .kicker{ font-size:21px; }
     <div class="col arm a3"><h3>ژنتیک</h3><p style="font-size:21px;margin:0">GWAS آلزایمر و وابستگی به نیکوتین</p></div>
   </div>
   <div class="arrow">⬇</div>
-  <div class="merge" style="font-size:23px"><b>تلفیق:</b> ژن‌ها و مسیرهای مشترک ← شبکه ← <b>ژن‌های هاب</b> درجه‌بندی‌شده</div>
+  <div class="merge" style="font-size:23px"><b>تلفیق:</b> ژن‌ها و مسیرهای مشترک ← شبکه ← <b>ژن‌های هاب</b> درجه‌بندی‌شده ← <b>miRNAهای تنظیم‌کننده</b></div>
   <div class="arrow">⬇</div>
   <div class="merge app" style="font-size:23px"><b>کاربرد (فقط انسان):</b> نشانگر زیستی · فرضیهٔ دارویی · زیرگروه‌بندی بیماران</div>
   <div class="foot">ND × AD</div><div class="num">2</div>
@@ -145,7 +146,7 @@ h1{ font-size:46px; } .kicker{ font-size:21px; }
   <h1>اصول کلیدی</h1>
   <div class="row" style="margin-top:14px">
     <div class="col card"><h3>داده</h3><ul><li>انتخاب نظام‌مند (PRISMA)</li><li>فقط داده‌های آزاد</li><li>هر بافت جداگانه</li></ul></div>
-    <div class="col card"><h3>تحلیل</h3><ul><li>تغییرات جهت‌دار مشترک</li><li>شبکهٔ هم‌بیانی و پروتئینی</li><li>اعتبارسنجی مستقل</li></ul></div>
+    <div class="col card"><h3>تحلیل</h3><ul><li>تغییرات جهت‌دار مشترک</li><li>شبکه‌های ژنی و miRNA</li><li>اعتبارسنجی مستقل</li></ul></div>
     <div class="col card"><h3>شفافیت</h3><ul><li>ثبت پیشین در OSF</li><li>«سیگاری ≠ وابسته»</li><li>گزارش نتایج منفی</li></ul></div>
   </div>
   <div class="callout" style="margin-top:30px; font-size:23px">نشانگرها و داروها «کاندید»اند؛ ادعای کاربرد بالینی مطرح نمی‌شود.</div>
@@ -170,6 +171,25 @@ h1{ font-size:46px; } .kicker{ font-size:21px; }
   <div class="foot">ND × AD</div><div class="num">5</div>
 </section>
 
+<section class="slide" style="justify-content:flex-start; padding-top:46px"><div class="bar"></div>
+  <h1 style="font-size:40px">خروجی‌های مورد انتظار (۳): تنظیم miRNA</h1>
+  <div class="schem">نمونهٔ شماتیک — نتیجهٔ واقعی نیست</div>
+  <div class="row" style="gap:22px; margin-top:16px; align-items:stretch">
+    <div class="fig3" style="flex:1.35"><img src="schematic_user/mirna.png" style="height:430px"><div class="cap">شبکهٔ miRNA–هدف ژن‌های مشترک</div><div class="sub">multiMiR · miRTarBase/TarBase</div></div>
+    <div class="col card" style="flex:1">
+      <h3>دو لایه</h3>
+      <ul class="mir">
+        <li><b>شبکهٔ miRNA–هدف:</b> برای همهٔ ژن‌های مشترک و هاب؛ miRNAهایی که بیش از انتظار آن‌ها را هدف می‌گیرند</li>
+        <li><b>بیان miRNA</b> (در صورت وجود دادهٔ آزاد): تغییر miRNA در مغز و خون، خلاف‌جهت با هدف‌هایش</li>
+        <li><b>miRNA خون:</b> نشانگر محیطی کاندید</li>
+      </ul>
+      <p class="mirnote" style="font-size:18px !important; color:var(--muted); margin:6px 0 0">بدون دادهٔ بیان، فقط «فرضیهٔ تنظیمی» است.</p>
+    </div>
+  </div>
+  <p style="text-align:center; font-size:17px; color:var(--muted); margin:10px 0 0">مثال از شاخهٔ جونده (mmu)؛ برای انسان (hsa) هم جداگانه ساخته می‌شود.</p>
+  <div class="foot">ND × AD</div><div class="num">6</div>
+</section>
+
 <!-- 4 -->
 <section class="slide"><div class="bar"></div>
   <h1>پیشرفت و برنامه</h1>
@@ -185,7 +205,7 @@ h1{ font-size:46px; } .kicker{ font-size:21px; }
     <div class="ph"><b>۵</b><span>کاربرد</span></div>
     <div class="ph"><b>۶</b><span>مقاله</span></div>
   </div>
-  <div class="foot">ND × AD</div><div class="num">6</div>
+  <div class="foot">ND × AD</div><div class="num">7</div>
 </section>
 
 </body>
