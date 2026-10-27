@@ -94,3 +94,8 @@ h2.step { font-size: 13pt; }
 .tag.open { background: #fdf1e4; color: #b4570b; border-color: #efb27a; }
 .tag.done { background: #e8f5ec; color: #2e7d32; border-color: #9fd0aa; }
 .tag.prop { background: #eaf1fb; color: #2f5d9a; border-color: #a9c1e4; }
+.tag.fix { background: #f3e8fb; color: #6a2c91; border-color: #cfa6e6; }
+.tag.flex { background: #eef6e8; color: #3d6b1f; border-color: #b5d69a; }
+.twocol { display: flex; gap: 10px; break-inside: avoid; }
+.twocol > div { flex: 1; border: 1px solid var(--line); border-radius: 6px; padding: 6px 10px; }
+.twocol h4 { margin: 0 0 4px; color: var(--brand); font-size: 9.6pt; }
