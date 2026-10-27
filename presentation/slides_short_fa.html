@@ -93,6 +93,14 @@ h1{ font-size:46px; } .kicker{ font-size:21px; }
 .callout{ font-size:27px !important; }
 .ph{ padding:20px 6px; } .ph b{ font-size:28px; } .ph span{ font-size:19px; }
 .arrow{ font-size:40px; margin:12px 0; }
+
+.grid6{ display:grid; grid-template-columns:repeat(3,1fr); gap:12px 18px; margin-top:6px; }
+.fig{ background:#fff; border:1px solid var(--line); border-radius:10px; padding:6px 8px 4px; text-align:center; }
+.fig img{ height:190px; max-width:100%; object-fit:contain; }
+.fig .cap{ font-size:17px !important; color:var(--brand); font-weight:700; line-height:1.4; }
+.fig .sub{ font-size:14px; color:var(--muted); }
+.schem{ position:absolute; top:58px; left:80px; background:#fff3e0; color:#b4570b; border:1px solid #efb27a;
+        border-radius:16px; padding:4px 16px; font-size:16px; font-weight:700; }
 </style>
 </head>
 <body>
@@ -138,6 +146,22 @@ h1{ font-size:46px; } .kicker{ font-size:21px; }
   <div class="foot">ND × AD</div><div class="num">3</div>
 </section>
 
+
+<!-- outputs -->
+<section class="slide" style="justify-content:flex-start; padding-top:46px"><div class="bar"></div>
+  <h1 style="font-size:40px">خروجی‌های مورد انتظار</h1>
+  <div class="schem">نمونهٔ شماتیک — نتیجهٔ واقعی نیست</div>
+  <div class="grid6">
+    <div class="fig"><img src="schematic/volcano.png"><div class="cap">ژن‌های تغییریافته در هر بیماری</div><div class="sub">Volcano plot · امضاها</div></div>
+    <div class="fig"><img src="schematic/rrho.png"><div class="cap">هم‌پوشانی کلی و جهت‌دار</div><div class="sub">RRHO2 · H1</div></div>
+    <div class="fig"><img src="schematic/quadrant.png"><div class="cap">ژن‌های مشترک هم‌جهت و خلاف‌جهت</div><div class="sub">پراکنش چهارربعی · F1</div></div>
+    <div class="fig"><img src="schematic/ppi.png"><div class="cap">ژن‌های هاب در شبکه</div><div class="sub">شبکهٔ PPI · هاب‌ها</div></div>
+    <div class="fig"><img src="schematic/axes.png"><div class="cap">پنج محور زیستی در دو بیماری</div><div class="sub">نقشهٔ محورها · F2</div></div>
+    <div class="fig"><img src="schematic/roc.png"><div class="cap">عملکرد نشانگر زیستی</div><div class="sub">منحنی ROC · H6</div></div>
+  </div>
+  <div class="foot">ND × AD</div><div class="num">4</div>
+</section>
+
 <!-- 4 -->
 <section class="slide"><div class="bar"></div>
   <h1>پیشرفت و برنامه</h1>
@@ -153,7 +177,7 @@ h1{ font-size:46px; } .kicker{ font-size:21px; }
     <div class="ph"><b>۵</b><span>کاربرد</span></div>
     <div class="ph"><b>۶</b><span>مقاله</span></div>
   </div>
-  <div class="foot">ND × AD</div><div class="num">4</div>
+  <div class="foot">ND × AD</div><div class="num">5</div>
 </section>
 
 </body>
