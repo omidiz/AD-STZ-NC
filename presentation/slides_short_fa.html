@@ -108,51 +108,81 @@ h1{ font-size:46px; } .kicker{ font-size:21px; }
 .fig3 .cap{ font-size:20px; color:var(--brand); font-weight:700; margin-top:6px; }
 .mir li{ font-size:22px !important; line-height:1.7 !important; margin-bottom:8px; }
 .fig3 .sub{ font-size:15px; color:var(--muted); }
+
+/* one-page overview */
+.ov{ justify-content:flex-start !important; padding:40px 56px 44px !important; }
+.ov h1{ font-size:32px; margin:0 0 14px; }
+.ov .grid{ display:grid; grid-template-columns:1fr 1fr; gap:14px 18px; flex:1; }
+.ov .box{ background:var(--soft); border:1px solid var(--line); border-radius:12px; padding:12px 16px; display:flex; flex-direction:column; }
+.ov .box h3{ font-size:19px; color:var(--brand); margin:0 0 8px; }
+.ov p, .ov li{ font-size:15.5px !important; line-height:1.65 !important; margin:0; }
+.ov .q{ background:#fff; border-right:4px solid var(--brand2); border-radius:6px; padding:8px 12px; margin-top:8px; }
+.ov .duo{ display:flex; gap:10px; }
+.ov .duo div{ flex:1; background:#fff; border-radius:8px; padding:6px 10px; font-size:15px; line-height:1.55; }
+.ov .arms{ display:flex; gap:8px; }
+.ov .arms div{ flex:1; color:#fff; border-radius:8px; padding:6px 10px; font-size:14.5px; line-height:1.5; }
+.ov .arms b{ color:#fff; display:block; font-size:15.5px; }
+.ov .ar{ text-align:center; color:var(--brand2); font-size:16px; line-height:1; margin:4px 0; }
+.ov .mg{ background:#fff; border:1.5px solid var(--brand2); border-radius:8px; padding:5px 10px; text-align:center; font-size:14.5px; line-height:1.55; }
+.ov .mg.app{ border-color:var(--accent); background:#fff7ec; }
+.ov .pr{ display:grid; grid-template-columns:repeat(3,1fr); gap:8px; }
+.ov .pr div{ background:#fff; border-radius:8px; padding:6px 10px; }
+.ov .pr b{ display:block; font-size:15.5px; }
+.ov .pr ul{ padding-right:16px; }
+.ov .pr li{ font-size:14.5px !important; line-height:1.6 !important; }
+.ov .tl{ display:flex; gap:6px; margin-top:8px; }
+.ov .tl div{ flex:1; text-align:center; background:#fff; border:1px solid var(--line); border-radius:8px; padding:6px 4px; font-size:13.5px; color:var(--muted); line-height:1.4; }
+.ov .tl b{ display:block; font-size:16px; }
+.ov .tl .now{ background:#fff7ec; border-color:var(--accent); }
+.ov .claim{ margin-top:8px; font-size:14.5px; color:#b4570b; }
 </style>
 </head>
 <body>
-<!-- 1 -->
-<section class="slide"><div class="bar"></div>
-  <h1>مسئله و پرسش</h1>
-  <p class="kicker">«پارادوکس نیکوتین»</p>
-  <div class="row">
-    <div class="col card" style="border-top:6px solid var(--red)"><h3>سیگار</h3><p class="big">عامل خطر قابل‌تغییر دمانس</p></div>
-    <div class="col card" style="border-top:6px solid var(--green)"><h3>نیکوتین</h3><p class="big">اثر بر توجه و حافظه از طریق گیرنده‌های نیکوتینی</p></div>
-  </div>
-  <div class="callout blue" style="margin-top:34px; font-size:24px; line-height:1.8">
-    <b>پرسش:</b> کدام ژن‌ها و مسیرهای مولکولی در <b>آلزایمر</b> و <b>وابستگی به نیکوتین</b> به‌طور مشترک — هم‌جهت یا خلاف‌جهت — تغییر می‌کنند، و کدام‌یک ژن هاب، نشانگر زیستی یا هدف درمانی کاندید هستند؟
+
+<section class="slide ov"><div class="bar"></div>
+  <h1>مرور کلی طرح</h1>
+  <div class="grid">
+    <div class="box">
+      <h3>۱. مسئله و پرسش</h3>
+      <div class="duo"><div><b>سیگار:</b> عامل خطر قابل‌تغییر دمانس</div><div><b>نیکوتین:</b> اثر بر توجه و حافظه از راه گیرنده‌های نیکوتینی</div></div>
+      <p class="q"><b>پرسش:</b> کدام ژن‌ها و مسیرها در <b>آلزایمر</b> و <b>وابستگی به نیکوتین</b> به‌طور مشترک (هم‌جهت یا خلاف‌جهت) تغییر می‌کنند، و کدام‌یک ژن هاب، نشانگر زیستی یا هدف درمانی کاندید است؟</p>
+    </div>
+    <div class="box">
+      <h3>۲. طرح پژوهش</h3>
+      <div class="arms">
+        <div class="a1"><b>انسان (اصلی)</b>مغز و خون؛ آلزایمر و سیگار</div>
+        <div class="a2"><b>جونده (پشتیبان)</b>مدل آلزایمر و نیکوتین</div>
+        <div class="a3"><b>ژنتیک</b>GWAS آلزایمر و وابستگی</div>
+      </div>
+      <div class="ar">⬇</div>
+      <div class="mg"><b>تلفیق:</b> ژن‌ها و مسیرهای مشترک ← شبکه ← ژن‌های هاب ← miRNAهای تنظیم‌کننده</div>
+      <div class="ar">⬇</div>
+      <div class="mg app"><b>کاربرد (فقط انسان):</b> نشانگر زیستی · فرضیهٔ دارویی · زیرگروه‌بندی</div>
+    </div>
+    <div class="box">
+      <h3>۳. اصول کلیدی</h3>
+      <div class="pr">
+        <div><b>داده</b><ul><li>انتخاب نظام‌مند (PRISMA)</li><li>فقط دادهٔ آزاد</li><li>هر بافت جدا</li></ul></div>
+        <div><b>تحلیل</b><ul><li>تغییر جهت‌دار مشترک</li><li>شبکه‌های ژنی و miRNA</li><li>اعتبارسنجی مستقل</li></ul></div>
+        <div><b>شفافیت</b><ul><li>ثبت پیشین (OSF)</li><li>«سیگاری ≠ وابسته»</li><li>گزارش نتایج منفی</li></ul></div>
+      </div>
+      <p class="claim">نشانگرها و داروها «کاندید»اند؛ ادعای کاربرد بالینی مطرح نمی‌شود.</p>
+    </div>
+    <div class="box">
+      <h3>۴. پیشرفت و برنامه</h3>
+      <p><b>انجام‌شده:</b> پروتکل نهایی · شناسایی دیتاست‌های کلیدی انسان و جونده · کنترل کیفیت اولیه · خط پردازش داده</p>
+      <div class="tl">
+        <div class="now"><b>۱</b>امکان‌سنجی و ثبت</div>
+        <div><b>۲</b>جست‌وجوی نظام‌مند</div>
+        <div><b>۳</b>داده و QC</div>
+        <div><b>۴</b>تحلیل و هاب‌ها</div>
+        <div><b>۵</b>کاربرد</div>
+        <div><b>۶</b>مقاله</div>
+      </div>
+    </div>
   </div>
   <div class="foot">ND × AD</div><div class="num">1</div>
 </section>
-
-<!-- 2 -->
-<section class="slide"><div class="bar"></div>
-  <h1>طرح پژوهش</h1>
-  <p class="kicker">بازتحلیل نظام‌مند داده‌های عمومی · دو شاخه + ژنتیک</p>
-  <div class="row" style="gap:18px">
-    <div class="col arm a1"><h3>انسان (اصلی)</h3><p style="font-size:21px;margin:0">مغز و خون بیماران آلزایمر و افراد سیگاری</p></div>
-    <div class="col arm a2"><h3>جونده (پشتیبان)</h3><p style="font-size:21px;margin:0">مدل‌های آلزایمر و مواجهه با نیکوتین</p></div>
-    <div class="col arm a3"><h3>ژنتیک</h3><p style="font-size:21px;margin:0">GWAS آلزایمر و وابستگی به نیکوتین</p></div>
-  </div>
-  <div class="arrow">⬇</div>
-  <div class="merge" style="font-size:23px"><b>تلفیق:</b> ژن‌ها و مسیرهای مشترک ← شبکه ← <b>ژن‌های هاب</b> درجه‌بندی‌شده ← <b>miRNAهای تنظیم‌کننده</b></div>
-  <div class="arrow">⬇</div>
-  <div class="merge app" style="font-size:23px"><b>کاربرد (فقط انسان):</b> نشانگر زیستی · فرضیهٔ دارویی · زیرگروه‌بندی بیماران</div>
-  <div class="foot">ND × AD</div><div class="num">2</div>
-</section>
-
-<!-- 3 -->
-<section class="slide"><div class="bar"></div>
-  <h1>اصول کلیدی</h1>
-  <div class="row" style="margin-top:14px">
-    <div class="col card"><h3>داده</h3><ul><li>انتخاب نظام‌مند (PRISMA)</li><li>فقط داده‌های آزاد</li><li>هر بافت جداگانه</li></ul></div>
-    <div class="col card"><h3>تحلیل</h3><ul><li>تغییرات جهت‌دار مشترک</li><li>شبکه‌های ژنی و miRNA</li><li>اعتبارسنجی مستقل</li></ul></div>
-    <div class="col card"><h3>شفافیت</h3><ul><li>ثبت پیشین در OSF</li><li>«سیگاری ≠ وابسته»</li><li>گزارش نتایج منفی</li></ul></div>
-  </div>
-  <div class="callout" style="margin-top:30px; font-size:23px">نشانگرها و داروها «کاندید»اند؛ ادعای کاربرد بالینی مطرح نمی‌شود.</div>
-  <div class="foot">ND × AD</div><div class="num">3</div>
-</section>
-
 
 <!-- outputs -->
 <section class="slide" style="justify-content:flex-start; padding-top:46px"><div class="bar"></div>
@@ -160,7 +190,7 @@ h1{ font-size:46px; } .kicker{ font-size:21px; }
   <div class="schem">نمونهٔ شماتیک — نتیجهٔ واقعی نیست</div>
   <div class="grid3"><div class="fig3"><img src="schematic_user/volcano.webp"><div class="cap">امضای هر مواجهه</div><div class="sub">Volcano · متاآنالیز</div></div><div class="fig3"><img src="schematic_user/rrho.png"><div class="cap">هم‌پوشانی کلی و جهت‌دار</div><div class="sub">RRHO2 · H1</div></div><div class="fig3"><img src="schematic_user/quadrant.png"><div class="cap">ژن‌های مشترک در چهار جهت</div><div class="sub">پراکنش چهارربعی · F1</div></div></div>
   <p style="text-align:center; font-size:17px; color:var(--muted); margin:10px 0 0">مثال از شاخهٔ جونده (ICV-STZ در برابر نیکوتین)؛ همین خروجی‌ها برای شاخهٔ انسان (آلزایمر در برابر سیگار) هم تولید می‌شوند.</p>
-  <div class="foot">ND × AD</div><div class="num">4</div>
+  <div class="foot">ND × AD</div><div class="num">2</div>
 </section>
 
 <section class="slide" style="justify-content:flex-start; padding-top:46px"><div class="bar"></div>
@@ -168,7 +198,7 @@ h1{ font-size:46px; } .kicker{ font-size:21px; }
   <div class="schem">نمونهٔ شماتیک — نتیجهٔ واقعی نیست</div>
   <div class="grid3"><div class="fig3"><img src="schematic_user/gsea.png"><div class="cap">محورهای زیستی</div><div class="sub">GSEA · F2</div></div><div class="fig3"><img src="schematic_user/ora.webp"><div class="cap">مسیرهای غنی‌شده</div><div class="sub">ORA · اکتشافی</div></div><div class="fig3"><img src="schematic_user/ppi.png"><div class="cap">ژن‌های هاب</div><div class="sub">شبکهٔ PPI</div></div></div>
   <p style="text-align:center; font-size:17px; color:var(--muted); margin:10px 0 0">مثال از شاخهٔ جونده (ICV-STZ در برابر نیکوتین)؛ همین خروجی‌ها برای شاخهٔ انسان (آلزایمر در برابر سیگار) هم تولید می‌شوند.</p>
-  <div class="foot">ND × AD</div><div class="num">5</div>
+  <div class="foot">ND × AD</div><div class="num">3</div>
 </section>
 
 <section class="slide" style="justify-content:flex-start; padding-top:46px"><div class="bar"></div>
@@ -187,25 +217,7 @@ h1{ font-size:46px; } .kicker{ font-size:21px; }
     </div>
   </div>
   <p style="text-align:center; font-size:17px; color:var(--muted); margin:10px 0 0">مثال از شاخهٔ جونده (mmu)؛ برای انسان (hsa) هم جداگانه ساخته می‌شود.</p>
-  <div class="foot">ND × AD</div><div class="num">6</div>
-</section>
-
-<!-- 4 -->
-<section class="slide"><div class="bar"></div>
-  <h1>پیشرفت و برنامه</h1>
-  <div class="card" style="margin-top:10px">
-    <h3>انجام‌شده</h3>
-    <p style="font-size:21px;margin:0">پروتکل نهایی · شناسایی دیتاست‌های کلیدی انسان و جونده · کنترل کیفیت اولیه · خط پردازش داده</p>
-  </div>
-  <div class="timeline" style="margin-top:34px">
-    <div class="ph now"><b>۱</b><span>امکان‌سنجی و ثبت</span></div>
-    <div class="ph"><b>۲</b><span>جست‌وجوی نظام‌مند</span></div>
-    <div class="ph"><b>۳</b><span>داده و کنترل کیفیت</span></div>
-    <div class="ph"><b>۴</b><span>تحلیل و ژن‌های هاب</span></div>
-    <div class="ph"><b>۵</b><span>کاربرد</span></div>
-    <div class="ph"><b>۶</b><span>مقاله</span></div>
-  </div>
-  <div class="foot">ND × AD</div><div class="num">7</div>
+  <div class="foot">ND × AD</div><div class="num">4</div>
 </section>
 
 </body>
