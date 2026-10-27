@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>ND × AD — ارائهٔ کوتاه</title>
+<style>
+@font-face { font-family: "Vazirmatn"; src: url("Vazirmatn-Regular.ttf"); font-weight: 400; }
+@font-face { font-family: "Vazirmatn"; src: url("Vazirmatn-Medium.ttf"); font-weight: 500; }
+@font-face { font-family: "Vazirmatn"; src: url("Vazirmatn-Bold.ttf"); font-weight: 700; }
+:root{
+  --ink:#1c2731; --muted:#5d6b78; --brand:#1f4e6b; --brand2:#2b7a9e; --accent:#d9822b;
+  --soft:#eef4f8; --line:#d5dee5; --green:#2e7d4f; --greenbg:#e7f4ec; --red:#b33a3a; --redbg:#fbeaea;
+}
+@page { size: 1280px 720px; margin: 0; }
+*{ box-sizing:border-box; }
+html,body{ margin:0; padding:0; background:#fff; }
+body{ font-family:"Vazirmatn",sans-serif; color:var(--ink); direction:rtl; }
+.slide{ width:1280px; height:720px; position:relative; overflow:hidden; page-break-after:always; break-after:page;
+        padding:54px 70px 50px 70px; background:#fff; }
+.slide:last-child{ page-break-after:auto; }
+.bar{ position:absolute; top:0; right:0; left:0; height:10px; background:linear-gradient(90deg,var(--accent),var(--brand2) 40%,var(--brand)); }
+.num{ position:absolute; bottom:20px; left:70px; font-size:14px; color:var(--muted); direction:ltr; }
+.foot{ position:absolute; bottom:20px; right:70px; font-size:13px; color:var(--muted); }
+h1{ font-size:38px; color:var(--brand); margin:0 0 6px; font-weight:700; }
+.kicker{ font-size:17px; color:var(--brand2); font-weight:500; margin:0 0 22px; }
+p,li{ font-size:22px; line-height:1.75; }
+ul{ margin:0; padding-right:26px; }
+li{ margin:4px 0; }
+b{ color:var(--brand); }
+.ltr{ direction:ltr; unicode-bidi:embed; display:inline-block; }
+.row{ display:flex; gap:26px; }
+.col{ flex:1; }
+.card{ background:var(--soft); border-radius:14px; padding:20px 24px; border:1px solid var(--line); }
+.card h3{ margin:0 0 8px; font-size:24px; color:var(--brand); }
+.card p, .card li{ font-size:20px; }
+.big{ font-size:26px; line-height:1.8; }
+.center{ text-align:center; }
+.pill{ display:inline-block; padding:3px 14px; border-radius:20px; font-size:16px; font-weight:500; margin:0 4px; }
+.p-conf{ background:var(--greenbg); color:var(--green); }
+.p-sec{ background:#e8f0fb; color:#2f5d9a; }
+.p-cond{ background:#fdf1e4; color:#b4570b; }
+.p-exp{ background:#f3e8fb; color:#6a2c91; }
+table{ width:100%; border-collapse:collapse; font-size:19px; }
+th{ background:var(--brand); color:#fff; padding:10px 14px; text-align:right; font-weight:700; }
+td{ padding:9px 14px; border-bottom:1px solid var(--line); vertical-align:top; }
+tr:nth-child(even) td{ background:#f7fafc; }
+.callout{ background:#fff7ec; border-right:6px solid var(--accent); padding:14px 20px; border-radius:8px; font-size:21px; line-height:1.7; }
+.callout.blue{ background:var(--soft); border-right-color:var(--brand2); }
+
+/* title slide */
+.title-slide{ background:linear-gradient(135deg,#123a52 0%,#1f4e6b 55%,#2b7a9e 100%); color:#fff; padding:80px 90px; }
+.title-slide .eyebrow{ font-size:18px; letter-spacing:2px; color:#ffd9a8; direction:ltr; text-align:right; font-weight:500; }
+.title-slide h1{ color:#fff; font-size:40px; line-height:1.55; margin:18px 0 14px; }
+.title-slide .en{ direction:ltr; text-align:left; font-size:19px; color:#cfe3ef; line-height:1.5; margin:0 0 40px; }
+.title-slide .who{ font-size:22px; line-height:1.9; color:#fff; }
+.title-slide .who span{ color:#ffd9a8; }
+
+/* diagram */
+.arm{ border-radius:14px; padding:16px 20px; color:#fff; }
+.arm h3{ margin:0 0 8px; font-size:24px; }
+.arm ol{ margin:0; padding-right:28px; list-style-type:persian; }
+.arm li{ font-size:19px; line-height:1.6; }
+.a1{ background:var(--brand); } .a2{ background:#3d7d5a; } .a3{ background:#7a4f9a; }
+.arrow{ text-align:center; font-size:34px; color:var(--brand2); line-height:1; margin:8px 0; }
+.merge{ border:2px solid var(--brand2); background:var(--soft); border-radius:14px; padding:12px 20px; text-align:center; font-size:21px; }
+.merge.app{ border-color:var(--accent); background:#fff7ec; }
+
+/* pipeline */
+.pipe{ display:flex; gap:10px; align-items:stretch; margin-top:10px; }
+.step{ flex:1; background:var(--soft); border:1px solid var(--line); border-radius:12px; padding:14px 10px; text-align:center; position:relative; }
+.step .n{ display:inline-block; width:34px; height:34px; border-radius:50%; background:var(--brand); color:#fff; font-weight:700; line-height:34px; font-size:17px; margin-bottom:8px; }
+.step .t{ font-size:19px; font-weight:700; color:var(--brand); }
+.step .d{ font-size:15px; color:var(--muted); line-height:1.5; margin-top:6px; }
+
+.neq td{ font-size:20px; }
+.neq td:first-child{ font-weight:700; color:var(--brand); width:46%; }
+.done li::marker{ content:"✔  "; color:var(--green); }
+.timeline{ display:flex; gap:8px; margin-top:8px; }
+.ph{ flex:1; text-align:center; border-radius:10px; padding:12px 6px; background:var(--soft); border:1px solid var(--line); }
+.ph b{ display:block; font-size:20px; }
+.ph span{ font-size:15px; color:var(--muted); }
+.ph.now{ background:#fff7ec; border-color:var(--accent); }
+.end{ background:linear-gradient(135deg,#123a52 0%,#1f4e6b 60%,#2b7a9e 100%); color:#fff; display:flex; flex-direction:column; justify-content:center; align-items:center; text-align:center; }
+.end h1{ color:#fff; font-size:54px; }
+.end p{ color:#cfe3ef; font-size:24px; }
+
+.slide{ display:flex; flex-direction:column; justify-content:center; padding:60px 80px; }
+h1{ font-size:46px; } .kicker{ font-size:21px; }
+.card h3{ font-size:30px; } .card p, .card li, .big{ font-size:26px !important; line-height:1.8; }
+.arm h3{ font-size:30px; } .arm p{ font-size:25px !important; line-height:1.7; }
+.arm{ padding:22px 24px; }
+.merge, .merge.app{ font-size:26px !important; padding:18px 24px; }
+.callout{ font-size:27px !important; }
+.ph{ padding:20px 6px; } .ph b{ font-size:28px; } .ph span{ font-size:19px; }
+.arrow{ font-size:40px; margin:12px 0; }
+</style>
+</head>
+<body>
+<!-- 1 -->
+<section class="slide"><div class="bar"></div>
+  <h1>مسئله و پرسش</h1>
+  <p class="kicker">«پارادوکس نیکوتین»</p>
+  <div class="row">
+    <div class="col card" style="border-top:6px solid var(--red)"><h3>سیگار</h3><p class="big">عامل خطر قابل‌تغییر دمانس</p></div>
+    <div class="col card" style="border-top:6px solid var(--green)"><h3>نیکوتین</h3><p class="big">اثر بر توجه و حافظه از طریق گیرنده‌های نیکوتینی</p></div>
+  </div>
+  <div class="callout blue" style="margin-top:34px; font-size:24px; line-height:1.8">
+    <b>پرسش:</b> کدام ژن‌ها و مسیرهای مولکولی در <b>آلزایمر</b> و <b>وابستگی به نیکوتین</b> به‌طور مشترک — هم‌جهت یا خلاف‌جهت — تغییر می‌کنند، و کدام‌یک ژن هاب، نشانگر زیستی یا هدف درمانی کاندید هستند؟
+  </div>
+  <div class="foot">ND × AD</div><div class="num">1</div>
+</section>
+
+<!-- 2 -->
+<section class="slide"><div class="bar"></div>
+  <h1>طرح پژوهش</h1>
+  <p class="kicker">بازتحلیل نظام‌مند داده‌های عمومی · دو شاخه + ژنتیک</p>
+  <div class="row" style="gap:18px">
+    <div class="col arm a1"><h3>انسان (اصلی)</h3><p style="font-size:21px;margin:0">مغز و خون بیماران آلزایمر و افراد سیگاری</p></div>
+    <div class="col arm a2"><h3>جونده (پشتیبان)</h3><p style="font-size:21px;margin:0">مدل‌های آلزایمر و مواجهه با نیکوتین</p></div>
+    <div class="col arm a3"><h3>ژنتیک</h3><p style="font-size:21px;margin:0">GWAS آلزایمر و وابستگی به نیکوتین</p></div>
+  </div>
+  <div class="arrow">⬇</div>
+  <div class="merge" style="font-size:23px"><b>تلفیق:</b> ژن‌ها و مسیرهای مشترک ← شبکه ← <b>ژن‌های هاب</b> درجه‌بندی‌شده</div>
+  <div class="arrow">⬇</div>
+  <div class="merge app" style="font-size:23px"><b>کاربرد (فقط انسان):</b> نشانگر زیستی · فرضیهٔ دارویی · زیرگروه‌بندی بیماران</div>
+  <div class="foot">ND × AD</div><div class="num">2</div>
+</section>
+
+<!-- 3 -->
+<section class="slide"><div class="bar"></div>
+  <h1>اصول کلیدی</h1>
+  <div class="row" style="margin-top:14px">
+    <div class="col card"><h3>داده</h3><ul><li>انتخاب نظام‌مند (PRISMA)</li><li>فقط داده‌های آزاد</li><li>هر بافت جداگانه</li></ul></div>
+    <div class="col card"><h3>تحلیل</h3><ul><li>تغییرات جهت‌دار مشترک</li><li>شبکهٔ هم‌بیانی و پروتئینی</li><li>اعتبارسنجی مستقل</li></ul></div>
+    <div class="col card"><h3>شفافیت</h3><ul><li>ثبت پیشین در OSF</li><li>«سیگاری ≠ وابسته»</li><li>گزارش نتایج منفی</li></ul></div>
+  </div>
+  <div class="callout" style="margin-top:30px; font-size:23px">نشانگرها و داروها «کاندید»اند؛ ادعای کاربرد بالینی مطرح نمی‌شود.</div>
+  <div class="foot">ND × AD</div><div class="num">3</div>
+</section>
+
+<!-- 4 -->
+<section class="slide"><div class="bar"></div>
+  <h1>پیشرفت و برنامه</h1>
+  <div class="card" style="margin-top:10px">
+    <h3>انجام‌شده</h3>
+    <p style="font-size:21px;margin:0">پروتکل نهایی · شناسایی دیتاست‌های کلیدی انسان و جونده · کنترل کیفیت اولیه · خط پردازش داده</p>
+  </div>
+  <div class="timeline" style="margin-top:34px">
+    <div class="ph now"><b>۱</b><span>امکان‌سنجی و ثبت</span></div>
+    <div class="ph"><b>۲</b><span>جست‌وجوی نظام‌مند</span></div>
+    <div class="ph"><b>۳</b><span>داده و کنترل کیفیت</span></div>
+    <div class="ph"><b>۴</b><span>تحلیل و ژن‌های هاب</span></div>
+    <div class="ph"><b>۵</b><span>کاربرد</span></div>
+    <div class="ph"><b>۶</b><span>مقاله</span></div>
+  </div>
+  <div class="foot">ND × AD</div><div class="num">4</div>
+</section>
+
+</body>
+</html>
