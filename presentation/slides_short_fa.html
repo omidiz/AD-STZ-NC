@@ -135,6 +135,25 @@ h1{ font-size:46px; } .kicker{ font-size:21px; }
 .ov .tl b{ display:block; font-size:16px; }
 .ov .tl .now{ background:#fff7ec; border-color:var(--accent); }
 .ov .claim{ margin-top:8px; font-size:14.5px; color:#b4570b; }
+
+/* output slides: small text, large figures */
+.out{ justify-content:flex-start !important; padding:24px 30px 0 !important; }
+.out h1{ font-size:24px; margin:0 0 8px; }
+.out .schem{ top:24px; left:30px; font-size:12px; padding:2px 10px; border-radius:12px; }
+.lay{ display:grid; gap:10px; height:592px; }
+.lay.a{ grid-template-columns:430px 1fr; grid-template-rows:225px 1fr; }
+.lay.b{ grid-template-columns:520px 1fr; grid-template-rows:1.35fr 1fr; }
+.lay.c{ grid-template-columns:350px 1fr; }
+.hero{ grid-column:2; grid-row:1 / span 2; }
+.f{ background:#fff; border:1px solid var(--line); border-radius:8px; padding:4px 6px 3px; display:flex; flex-direction:column; min-height:0; }
+.f img{ flex:1; min-height:0; width:100%; object-fit:contain; }
+.f .c{ font-size:13px; color:var(--brand); font-weight:700; text-align:center; line-height:1.5; }
+.f .c span{ font-weight:400; color:var(--muted); font-size:12px; }
+.out .nt{ text-align:center; font-size:12px !important; color:var(--muted); margin:4px 0 0; line-height:1.5 !important; }
+.out .mc{ background:var(--soft); border:1px solid var(--line); border-radius:8px; padding:14px 16px; }
+.out .mc h3{ font-size:17px; color:var(--brand); margin:0 0 8px; }
+.out .mc li{ font-size:14.5px !important; line-height:1.75 !important; margin-bottom:6px; }
+.out .mc p{ font-size:13px !important; color:var(--muted); line-height:1.6 !important; margin:6px 0 0; }
 </style>
 </head>
 <body>
@@ -185,38 +204,46 @@ h1{ font-size:46px; } .kicker{ font-size:21px; }
 </section>
 
 <!-- outputs -->
-<section class="slide" style="justify-content:flex-start; padding-top:46px"><div class="bar"></div>
-  <h1 style="font-size:40px">خروجی‌های مورد انتظار (۱): امضاها و اشتراک</h1>
+<section class="slide out"><div class="bar"></div>
+  <h1>خروجی‌های مورد انتظار (۱): امضاها و اشتراک</h1>
   <div class="schem">نمونهٔ شماتیک — نتیجهٔ واقعی نیست</div>
-  <div class="grid3"><div class="fig3"><img src="schematic_user/volcano.webp"><div class="cap">امضای هر مواجهه</div><div class="sub">Volcano · متاآنالیز</div></div><div class="fig3"><img src="schematic_user/rrho.png"><div class="cap">هم‌پوشانی کلی و جهت‌دار</div><div class="sub">RRHO2 · H1</div></div><div class="fig3"><img src="schematic_user/quadrant.png"><div class="cap">ژن‌های مشترک در چهار جهت</div><div class="sub">پراکنش چهارربعی · F1</div></div></div>
-  <p style="text-align:center; font-size:17px; color:var(--muted); margin:10px 0 0">مثال از شاخهٔ جونده (ICV-STZ در برابر نیکوتین)؛ همین خروجی‌ها برای شاخهٔ انسان (آلزایمر در برابر سیگار) هم تولید می‌شوند.</p>
+  <div class="lay a">
+    <div class="f "><img src="schematic_user/volcano.webp"><div class="c">امضای هر مواجهه <span>· Volcano · متاآنالیز</span></div></div>
+    <div class="f "><img src="schematic_user/rrho.png"><div class="c">هم‌پوشانی کلی و جهت‌دار <span>· RRHO2 · H1</span></div></div>
+    <div class="f hero"><img src="schematic_user/quadrant.png"><div class="c">ژن‌های مشترک در چهار جهت <span>· پراکنش چهارربعی · F1</span></div></div>
+  </div>
+  <p class="nt">مثال از شاخهٔ جونده (ICV-STZ در برابر نیکوتین)؛ همین خروجی‌ها برای شاخهٔ انسان (آلزایمر در برابر سیگار) هم تولید می‌شوند.</p>
   <div class="foot">ND × AD</div><div class="num">2</div>
 </section>
 
-<section class="slide" style="justify-content:flex-start; padding-top:46px"><div class="bar"></div>
-  <h1 style="font-size:40px">خروجی‌های مورد انتظار (۲): مسیرها و ژن‌های هاب</h1>
+<section class="slide out"><div class="bar"></div>
+  <h1>خروجی‌های مورد انتظار (۲): مسیرها و ژن‌های هاب</h1>
   <div class="schem">نمونهٔ شماتیک — نتیجهٔ واقعی نیست</div>
-  <div class="grid3"><div class="fig3"><img src="schematic_user/gsea.png"><div class="cap">محورهای زیستی</div><div class="sub">GSEA · F2</div></div><div class="fig3"><img src="schematic_user/ora.webp"><div class="cap">مسیرهای غنی‌شده</div><div class="sub">ORA · اکتشافی</div></div><div class="fig3"><img src="schematic_user/ppi.png"><div class="cap">ژن‌های هاب</div><div class="sub">شبکهٔ PPI</div></div></div>
-  <p style="text-align:center; font-size:17px; color:var(--muted); margin:10px 0 0">مثال از شاخهٔ جونده (ICV-STZ در برابر نیکوتین)؛ همین خروجی‌ها برای شاخهٔ انسان (آلزایمر در برابر سیگار) هم تولید می‌شوند.</p>
+  <div class="lay b">
+    <div class="f "><img src="schematic_user/gsea.png"><div class="c">محورهای زیستی <span>· GSEA · F2</span></div></div>
+    <div class="f "><img src="schematic_user/ora.webp"><div class="c">مسیرهای غنی‌شده <span>· ORA · اکتشافی</span></div></div>
+    <div class="f hero"><img src="schematic_user/ppi.png"><div class="c">ژن‌های هاب <span>· شبکهٔ PPI</span></div></div>
+  </div>
+  <p class="nt">مثال از شاخهٔ جونده (ICV-STZ در برابر نیکوتین)؛ همین خروجی‌ها برای شاخهٔ انسان (آلزایمر در برابر سیگار) هم تولید می‌شوند.</p>
   <div class="foot">ND × AD</div><div class="num">3</div>
 </section>
 
-<section class="slide" style="justify-content:flex-start; padding-top:46px"><div class="bar"></div>
-  <h1 style="font-size:40px">خروجی‌های مورد انتظار (۳): تنظیم miRNA</h1>
+<section class="slide out"><div class="bar"></div>
+  <h1>خروجی‌های مورد انتظار (۳): تنظیم miRNA</h1>
   <div class="schem">نمونهٔ شماتیک — نتیجهٔ واقعی نیست</div>
-  <div class="row" style="gap:22px; margin-top:16px; align-items:stretch">
-    <div class="fig3" style="flex:1.35"><img src="schematic_user/mirna.png" style="height:430px"><div class="cap">شبکهٔ miRNA–هدف ژن‌های مشترک</div><div class="sub">multiMiR · miRTarBase/TarBase</div></div>
-    <div class="col card" style="flex:1">
+  <div class="lay c">
+    <div class="mc">
       <h3>دو لایه</h3>
-      <ul class="mir">
+      <ul>
         <li><b>شبکهٔ miRNA–هدف:</b> برای همهٔ ژن‌های مشترک و هاب؛ miRNAهایی که بیش از انتظار آن‌ها را هدف می‌گیرند</li>
         <li><b>بیان miRNA</b> (در صورت وجود دادهٔ آزاد): تغییر miRNA در مغز و خون، خلاف‌جهت با هدف‌هایش</li>
         <li><b>miRNA خون:</b> نشانگر محیطی کاندید</li>
       </ul>
-      <p class="mirnote" style="font-size:18px !important; color:var(--muted); margin:6px 0 0">بدون دادهٔ بیان، فقط «فرضیهٔ تنظیمی» است.</p>
+      <p>بدون دادهٔ بیان، فقط «فرضیهٔ تنظیمی» است.</p>
     </div>
+    <div class="f "><img src="schematic_user/mirna.png"><div class="c">شبکهٔ miRNA–هدف ژن‌های مشترک <span>· multiMiR · miRTarBase/TarBase</span></div></div>
   </div>
-  <p style="text-align:center; font-size:17px; color:var(--muted); margin:10px 0 0">مثال از شاخهٔ جونده (mmu)؛ برای انسان (hsa) هم جداگانه ساخته می‌شود.</p>
+  <p class="nt">مثال از شاخهٔ جونده (mmu)؛ برای انسان (hsa) هم جداگانه ساخته می‌شود.</p>
   <div class="foot">ND × AD</div><div class="num">4</div>
 </section>
 
