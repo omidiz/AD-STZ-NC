@@ -37,7 +37,6 @@ SEC = r"secondary|sorted|TRAP|RiboTag|snRNA|scRNA|single-cell|spatial|multiome|c
 def role(dec, cls, tis, tier, note):
     if dec not in ("INC", "UNC", "MIR"): return ""
     if dec == "MIR": return "miRNA stream"
-    if "class decision" in cls: return "Pending class decision (D-23)"
     if tier.startswith("R-3") or "acute" in cls.lower(): return "Exploratory (acute / R-3)"
     if cls.startswith("Smoke") or re.search(SEC, tis + " " + note, re.I): return "Secondary"
     return "Primary-eligible"
@@ -109,7 +108,7 @@ def group(c):
     if re.match(r"(Nicotine|Smoke)", c): return "1 Nicotine / smoke"
     if "ICV-STZ" in c: return "2 ICV-STZ"
     if "Aβ injection" in c: return "3 Aβ injection (D-21)"
-    if "class decision" in c or "seeding" in c: return "4 Tau seeding (pending D-23)"
+    if "seeding" in c: return "4 Tau seeding (D-23)"
     if re.search(r"tau", c, re.I) and not re.search(r"amyloid|combined", c, re.I): return "6 Tau"
     if re.search(r"combined", c, re.I): return "7 Combined"
     if re.search(r"amyloid|APP|5xFAD", c, re.I): return "5 Amyloid"
@@ -120,7 +119,7 @@ g2 = NGR[NGR._dec.isin(["INC", "MIR", "UNC"])].copy()
 C = pd.concat([g1, g2], ignore_index=True).fillna("")
 C["Group"] = C.Class.map(group)
 C["_d"] = C._dec.map({"INC": 0, "MIR": 1, "UNC": 2})
-C["_r"] = C["Role (provisional)"].map({"Primary-eligible": 0, "Secondary": 1, "Exploratory (acute / R-3)": 2, "miRNA stream": 3, "Pending class decision (D-23)": 4})
+C["_r"] = C["Role (provisional)"].map({"Primary-eligible": 0, "Secondary": 1, "Exploratory (acute / R-3)": 2, "miRNA stream": 3})
 C = C.sort_values(["Group", "_d", "_r", "Repository", "Record_ID"])
 C.insert(0, "Cand_ID", [f"NC-{k+1:03d}" for k in range(len(C))])
 C = C[["Cand_ID", "Record_ID", "Repository", "Group", "Screen1_decision", "Role (provisional)", "Class", "Tissue_exact", "ND_tier", "Organism",
@@ -186,7 +185,10 @@ slog.append([f"S-{n}", "EA_catalogue_filter", "Expression Atlas (experiments JSO
              str(len(rd("EA_rodent_hits.tsv"))), "nicotin|tobacco|cigarette|smok|vap…|alzheimer|APP/PS1|5xFAD|3xTg|Tg2576|P301|PS19|rTg4510|tauopath|tau|amyloid|abeta|streptozotocin",
              "other repository: Expression Atlas (curated from GEO/ArrayExpress)"]); n += 1
 slog.append([f"S-{n}", "EPMC_accession_mining", "Europe PMC REST", TODAY, "ACCESSION_TYPE (bioproject/gen/geo/arrayexpress)", "not run (HTTP 503)",
-             "nicotine AND rodent AND brain AND omics AND ACCESSION_TYPE:…", "literature route: to be re-run when the service is available"])
+             "nicotine AND rodent AND brain AND omics AND ACCESSION_TYPE:…", "literature route: to be re-run when the service is available"]); n += 1
+for stream, purpose in [("E5_rodent_tau_seeding", "class recall check: tau seeding (D-23), no brain clause"),
+                        ("H5_ncRNA_rodent_tau_seeding", "class recall check: tau seeding (D-23), ncRNA")]:
+    geo_row(f"S-{n}", stream, purpose); n += 1
 
 # ---------------- write ----------------
 R = R.drop(columns="_dec"); NGR = NGR.drop(columns="_dec")
@@ -211,8 +213,9 @@ sl.delete_rows(2, sl.max_row)
 for row in keep + slog: sl.append(row)
 dl = wb["Decision_Log"]
 have = {dl.cell(r, 1).value: r for r in range(1, dl.max_row + 1)}
+if "D-23 (proposed)" in have: have["D-23"] = have.pop("D-23 (proposed)")
 for row in [("Screen 1", "Done", TODAY, f"Fresh rodent search: GEO ({len(D)} new records; {int(dec.get('V19', 0))} v19 records carry their step-1 decision) and other repositories ({len(ND)} records). Conventions: search/screen1/PROGRESS.md."),
-            ("D-23 (proposed)", "Awaiting researcher", TODAY, "Tau-seeding injection (human AD-brain tau / sarkosyl-insoluble extract or synthetic tau fibrils into WT rodents): own AD-model class 'tau seeding' in a separate cell (like D-21), or exclude (X2)? Records: GSE169686, GSE294261, GSE294331, GSE283155 (fibril arm)."),
+            ("D-23", "Accepted (researcher, 2026-10-28); protocol v1.5", TODAY, "Tau-seeding injection (human AD-brain tau / sarkosyl-insoluble extract or synthetic tau fibrils, intracerebral, into WT rodents) = its own AD-model class 'tau seeding', analysed in a separate cell (like D-21); comparator = control-brain extract, monomer/PBS or sham. Seeding inside a tau-transgenic line = tau class within that line. Records: GSE169686, GSE294261, GSE294331, GSE283155 (fibril arm), GSE169478 (verify). Class recall strings E5/H5 run: 4 new series, all excluded."),
             ("Search amendment", "Done (logged)", TODAY, "Recall supplements added before screening was complete: GEO strings E4/H3/F3/H4/F4 (model names; no brain clause) after an Expression Atlas cross-check found GSE75431 missing; GSA re-run after a paging error (API pages by 'start'); other repositories searched (SRA/ENA/DDBJ, BioProject, ArrayExpress, GSA, CNGBdb, Expression Atlas, OmicsDI). Europe PMC unavailable (HTTP 503) — to re-run.")]:
     if row[0] in have:
         for j, v in enumerate(row, 1): dl.cell(have[row[0]], j).value = v
@@ -220,7 +223,7 @@ for row in [("Screen 1", "Done", TODAY, f"Fresh rodent search: GEO ({len(D)} new
 xc = wb["Exclusion_Codes"]
 for r in range(1, xc.max_row + 1):
     if xc.cell(r, 1).value == "X12": xc.cell(r, 2).value = "Molecule/assay out of scope (protein IHC, behaviour, microbiome, tracing, tsRNA/tRF, circRNA-only, m6A/ac4C-only, Hi-C, ChIP/ATAC-only)"
-fill = {"Primary-eligible": "E2F0D9", "Secondary": "DDEBF7", "Exploratory (acute / R-3)": "FFF2CC", "miRNA stream": "EDE2F6", "Pending class decision (D-23)": "FCE4D6"}
+fill = {"Primary-eligible": "E2F0D9", "Secondary": "DDEBF7", "Exploratory (acute / R-3)": "FFF2CC", "miRNA stream": "EDE2F6"}
 for name in ["New_Candidates", "Screen1_Summary", "Rodent_Screening", "NonGEO_Screening", "Search_Log", "Decision_Log"]:
     ws = wb[name]; ws.freeze_panes = "C2" if name != "Screen1_Summary" else "A2"
     if name != "Screen1_Summary": ws.auto_filter.ref = ws.dimensions

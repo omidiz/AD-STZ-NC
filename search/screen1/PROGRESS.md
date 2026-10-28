@@ -35,5 +35,7 @@ Status:
       Expression Atlas, OmicsDI (no new transcriptomic sources). Decisions: s1_nongeo_*.py. Europe PMC: HTTP 503 — re-run pending.
 - [x] All sources compiled by build_screen1.py → New_Candidates (879 to Screen 2), Screen1_Summary, Rodent_Screening, NonGEO_Screening.
 - NOTE: new rodent nicotine records outside GEO: PRJCA018156 (mouse IVSA, VTA snRNA; R-1), PRJCA024389 (rat chronic nicotine, PVN).
+- [x] D-23 accepted by the researcher (2026-10-28): tau seeding = own AD-model class (protocol v1.5). Class recall strings E5/H5 (GEO)
+      → 4 new series, all excluded (s1_sup_tau.py). Tau-seeding records relabelled 'AD model: tau seeding injection (D-23)'.
 - [ ] SuperSeries expansion check (LINK rows with relevant content)
 - [ ] Human streams (A–D, H1)

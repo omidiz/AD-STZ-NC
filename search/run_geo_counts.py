@@ -33,6 +33,14 @@ Q_SUPP = {
  "H4_ncRNA_rodent_nicotine_any_tissue": f'(nicotine OR nicotinic) AND {RODENT} AND gse[ETYP] AND {NCRNA}',
  "F4_rodent_smoke_any_tissue": f'("cigarette smoke" OR "tobacco smoke" OR "e-cigarette" OR "electronic cigarette" OR vape OR vaping OR "smoke exposure") AND {RODENT} AND gse[ETYP] AND {TYPE}',
 }
+# D-23 (2026-10-28): tau-seeding injection became its own AD-model class; recall check for that class (no brain clause).
+TAUSEED = ('(tau OR "AD-tau" OR "paired helical filament" OR "paired helical filaments" OR tauopathy) AND (seed OR seeds OR seeding OR seeded '
+           'OR fibril* OR inject* OR inocul* OR "brain extract" OR "brain extracts" OR "brain homogenate" OR "brain lysate" OR sarkosyl '
+           'OR propagation OR spreading OR spread)')
+Q_SUPP.update({
+ "E5_rodent_tau_seeding": f'{TAUSEED} AND {RODENT} AND gse[ETYP] AND {TYPE}',
+ "H5_ncRNA_rodent_tau_seeding": f'{TAUSEED} AND {RODENT} AND gse[ETYP] AND {NCRNA}',
+})
 Q.update(Q_SUPP)
 
 def count(term):

@@ -1,7 +1,7 @@
 # Screen 1 — AD-model/other batch 11
 V = "verify WT/control arm at Screen 2"
 SM = "secondary (sorted/single-cell/spatial)"
-SEED = "AD-tau seeding injection — class decision pending (as GSE169686)"
+SEED = "AD model: tau seeding injection (D-23)"
 VCD = "VCD/P4 perimenopause series in 3xTg (as GSE268573); " + V + "."
 D = {
 "GSE279050": ("INC", "", "AD model: combined (APP/Tau transgenic)", "Hippocampus; basolateral amygdala", "", "APP/Tau vs WT at 9 months (region-specific responses)."),
@@ -27,7 +27,7 @@ D = {
 "GSE282166": ("EXCL", "X2", "", "Hippocampus; spinal cord", "", "Multiple sclerosis model."),
 "GSE282329": ("UNC", "", "AD-related model expressing APOE4 (tau; verify)", "Brain (snRNA)", "", "As GSE282130."),
 "GSE282391": ("EXCL", "X2", "", "Brain microglia", "", "SIGLEC-11 humanized; ageing."),
-"GSE283155": ("UNC", "", "AD model: amyloid (5xFAD) and/or tau-fibril LC inoculation", "Locus coeruleus (verify)", "", "Verify which contrast was sequenced; fibril arm = " + SEED + "."),
+"GSE283155": ("UNC", "", "AD model: amyloid (5xFAD) and/or tau seeding (tau-fibril LC inoculation; D-23)", "Locus coeruleus (verify)", "", "Verify which contrast was sequenced; fibril arm = " + SEED + "."),
 "GSE283201": ("EXCL", "X2", "", "Hippocampus; liver", "", "Ethanol feeding in WT."),
 "GSE283678": ("UNC", "", "AD model: amyloid (5xFAD)", "Brain (verify)", "", "Social isolation/EE; " + V + "."),
 "GSE283699": ("EXCL", "X2", "", "Hippocampal neurons", "", "Down syndrome model."),
