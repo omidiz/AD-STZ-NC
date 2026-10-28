@@ -1,0 +1,24 @@
+stream,database,date_run,filters,count,query
+GSA_E_AD_models:Alzheimer,CNCB-NGDC BioProject/GSA (search API),2026-10-28 19:41 UTC,native PRJCA only; rodent species afterwards,234,Alzheimer
+GSA_E_AD_models:Alzheimers,CNCB-NGDC BioProject/GSA (search API),2026-10-28 19:41 UTC,native PRJCA only; rodent species afterwards,69,Alzheimers
+GSA_E_AD_models:alzheimer disease,CNCB-NGDC BioProject/GSA (search API),2026-10-28 19:41 UTC,native PRJCA only; rodent species afterwards,201,alzheimer disease
+GSA_E_AD_models:APP/PS1,CNCB-NGDC BioProject/GSA (search API),2026-10-28 19:41 UTC,native PRJCA only; rodent species afterwards,13,APP/PS1
+GSA_E_AD_models:APPswe,CNCB-NGDC BioProject/GSA (search API),2026-10-28 19:41 UTC,native PRJCA only; rodent species afterwards,49,APPswe
+GSA_E_AD_models:5xFAD,CNCB-NGDC BioProject/GSA (search API),2026-10-28 19:41 UTC,native PRJCA only; rodent species afterwards,231,5xFAD
+GSA_E_AD_models:3xTg,CNCB-NGDC BioProject/GSA (search API),2026-10-28 19:41 UTC,native PRJCA only; rodent species afterwards,70,3xTg
+GSA_E_AD_models:Tg2576,CNCB-NGDC BioProject/GSA (search API),2026-10-28 19:41 UTC,native PRJCA only; rodent species afterwards,23,Tg2576
+GSA_E_AD_models:tauopathy,CNCB-NGDC BioProject/GSA (search API),2026-10-28 19:41 UTC,native PRJCA only; rodent species afterwards,129,tauopathy
+GSA_E_AD_models:P301S,CNCB-NGDC BioProject/GSA (search API),2026-10-28 19:41 UTC,native PRJCA only; rodent species afterwards,63,P301S
+GSA_E_AD_models:P301L,CNCB-NGDC BioProject/GSA (search API),2026-10-28 19:41 UTC,native PRJCA only; rodent species afterwards,22,P301L
+GSA_E_AD_models:PS19,CNCB-NGDC BioProject/GSA (search API),2026-10-28 19:41 UTC,native PRJCA only; rodent species afterwards,43,PS19
+GSA_E_AD_models:tau,CNCB-NGDC BioProject/GSA (search API),2026-10-28 19:41 UTC,native PRJCA only; rodent species afterwards,496,tau
+GSA_E_AD_models:amyloid,CNCB-NGDC BioProject/GSA (search API),2026-10-28 19:41 UTC,native PRJCA only; rodent species afterwards,785,amyloid
+GSA_E_AD_models:Abeta,CNCB-NGDC BioProject/GSA (search API),2026-10-28 19:41 UTC,native PRJCA only; rodent species afterwards,31,Abeta
+GSA_E2_STZ:streptozotocin,CNCB-NGDC BioProject/GSA (search API),2026-10-28 19:41 UTC,native PRJCA only; rodent species afterwards,246,streptozotocin
+GSA_E2_STZ:STZ,CNCB-NGDC BioProject/GSA (search API),2026-10-28 19:41 UTC,native PRJCA only; rodent species afterwards,245,STZ
+GSA_F_nicotine_smoke:nicotine,CNCB-NGDC BioProject/GSA (search API),2026-10-28 19:41 UTC,native PRJCA only; rodent species afterwards,263,nicotine
+GSA_F_nicotine_smoke:tobacco,CNCB-NGDC BioProject/GSA (search API),2026-10-28 19:41 UTC,native PRJCA only; rodent species afterwards,1848,tobacco
+GSA_F_nicotine_smoke:cigarette,CNCB-NGDC BioProject/GSA (search API),2026-10-28 19:41 UTC,native PRJCA only; rodent species afterwards,500,cigarette
+GSA_F_nicotine_smoke:e-cigarette,CNCB-NGDC BioProject/GSA (search API),2026-10-28 19:41 UTC,native PRJCA only; rodent species afterwards,47,e-cigarette
+GSA_F_nicotine_smoke:smoking,CNCB-NGDC BioProject/GSA (search API),2026-10-28 19:41 UTC,native PRJCA only; rodent species afterwards,731,smoking
+GSA_F_nicotine_smoke:vaping,CNCB-NGDC BioProject/GSA (search API),2026-10-28 19:41 UTC,native PRJCA only; rodent species afterwards,20,vaping

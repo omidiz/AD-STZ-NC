@@ -2,7 +2,9 @@
 import re, sys, pandas as pd
 S = "2026-10-28_scoping/"
 parts = [pd.read_csv(S + f, sep="\t", dtype=str) for f in
-         ["E_rodent_AD_models.tsv", "E2_rodent_ICV_STZ_broad.tsv", "E3_rodent_Abeta_injection.tsv", "F_rodent_nicotine.tsv", "F2_rodent_smoke_vapour.tsv", "H2_miRNA_rodent.tsv", "PM_rodent_linked.tsv"]]
+         ["E_rodent_AD_models.tsv", "E2_rodent_ICV_STZ_broad.tsv", "E3_rodent_Abeta_injection.tsv", "F_rodent_nicotine.tsv", "F2_rodent_smoke_vapour.tsv", "H2_miRNA_rodent.tsv", "PM_rodent_linked.tsv",
+          "E4_rodent_AD_model_names.tsv", "H3_ncRNA_rodent_AD_model_names.tsv", "F3_rodent_nicotine_any_tissue.tsv",
+          "H4_ncRNA_rodent_nicotine_any_tissue.tsv", "F4_rodent_smoke_any_tissue.tsv", "PMBP_rodent_GEO_linked.tsv"]]
 d = pd.concat(parts, ignore_index=True).fillna("")
 d = d[d.taxon.str.contains("Mus musculus|Rattus norvegicus")]
 g = d.groupby("GSE").agg({"stream": lambda s: ";".join(sorted(set(s))), **{c: "first" for c in ["title", "taxon", "type", "n_samples", "platform", "pubdate", "pubmed", "summary"]}}).reset_index()

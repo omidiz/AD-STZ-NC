@@ -19,6 +19,21 @@ Q = {
  "E3_rodent_Abeta_injection": f'("amyloid beta" OR "amyloid-beta" OR "beta-amyloid" OR Abeta) AND (intracerebroventricular OR intrahippocampal OR icv OR "i.c.v." OR infusion OR injection OR injected OR oligomer*) AND {RODENT} AND gse[ETYP] AND {TYPE}',
  "F2_rodent_smoke_vapour": f'("cigarette smoke" OR "tobacco smoke" OR "e-cigarette" OR "electronic cigarette" OR vape OR vaping OR aerosol) AND (brain OR hippocamp* OR cortex OR accumbens OR striatum OR "ventral tegmental" OR habenula) AND {RODENT} AND gse[ETYP] AND {TYPE}',
 }
+# Recall supplements (2026-10-28): the Expression Atlas cross-check found GSE75431 (sorted cells, PS2APP) missing —
+# its summary names the model but not "Alzheimer", and says "brains", which the brain clause does not match.
+# These strings drop the brain clause and list model names / exposures explicitly; tissue is judged at screening.
+MODELS = ('(PS2APP OR APP23 OR J20 OR PDAPP OR APPPS1 OR "APP-PS1" OR APPswe OR "APP/PS1dE9" OR "NL-G-F" OR "NL-F" OR AppNL OR "App knock-in" '
+          'OR TgCRND8 OR "Tg-SwDI" OR ArcSwe OR "Tg4-42" OR "5XFAD" OR "5xFAD" OR 3xTg OR "3xTg-AD" OR rTg4510 OR PS19 OR "THY-Tau22" OR "Thy-Tau22" '
+          'OR hTau OR TauPS2APP OR "MAPT P301S" OR "P301S" OR "P301L" OR tauopathy OR amyloidosis OR "amyloid plaque" OR "amyloid plaques" '
+          'OR "beta-amyloid" OR "amyloid-beta" OR "amyloid beta")')
+Q_SUPP = {
+ "E4_rodent_AD_model_names": f'{MODELS} AND {RODENT} AND gse[ETYP] AND {TYPE}',
+ "H3_ncRNA_rodent_AD_model_names": f'{MODELS} AND {RODENT} AND gse[ETYP] AND {NCRNA}',
+ "F3_rodent_nicotine_any_tissue": f'(nicotine OR "nicotine withdrawal" OR "nicotine self-administration" OR nicotinic) AND {RODENT} AND gse[ETYP] AND {TYPE}',
+ "H4_ncRNA_rodent_nicotine_any_tissue": f'(nicotine OR nicotinic) AND {RODENT} AND gse[ETYP] AND {NCRNA}',
+ "F4_rodent_smoke_any_tissue": f'("cigarette smoke" OR "tobacco smoke" OR "e-cigarette" OR "electronic cigarette" OR vape OR vaping OR "smoke exposure") AND {RODENT} AND gse[ETYP] AND {TYPE}',
+}
+Q.update(Q_SUPP)
 
 def count(term):
     url = "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?" + urllib.parse.urlencode({"db": "gds", "term": term, "retmax": 0})

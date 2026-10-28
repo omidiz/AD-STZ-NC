@@ -26,6 +26,14 @@ Status:
 - NOTE: viral tau in rodent locus coeruleus (in scope as viral AAV-tau): GSE272794, GSE306235 (rat htauE14), GSE314950 (mouse P364S).
 - NOTE: GSE302476 = taxon rat but title says mouse; control vs unspecified AD model vs HFD-AD — check for ICV-STZ/Aβ injection.
 - NOTE: human parts of mixed-species records -> human streams: GSE288162, GSE347042 (also GSE147232, GSE233208).
-- [ ] Non-GEO repositories (BioProject/ENA/DDBJ, ArrayExpress, GSA)
+- [x] Recall supplements (GEO): E4/H3 model names, F3/H4 nicotine and F4 smoke without brain clause — after an Expression Atlas
+      cross-check found GSE75431 (PS2APP) missing. 516 new GSE (18 in v19); 498 screened (s1_sup_*.py): INC 14, MIR 5, UNC 31.
+- [x] Literature route: PubMed → BioProject (search/nongeo/pubmed_links.py); 22 GEO series not in the GEO search, 21 rodent (s1_sup_lit.py;
+      ethanol-vapour studies X2; GSE107962 = smoke miRNA incl. brain → MIR).
+- [x] Other repositories (search/nongeo/): SRA (INSDC incl. ENA/DDBJ and GSA mirrors; NOT sra_gds), BioProject text supplement,
+      ArrayExpress (non E-GEOD), GSA native PRJCA (paging via start/length — first run was wrong and was repeated), CNGBdb native CNP,
+      Expression Atlas, OmicsDI (no new transcriptomic sources). Decisions: s1_nongeo_*.py. Europe PMC: HTTP 503 — re-run pending.
+- [x] All sources compiled by build_screen1.py → New_Candidates (879 to Screen 2), Screen1_Summary, Rodent_Screening, NonGEO_Screening.
+- NOTE: new rodent nicotine records outside GEO: PRJCA018156 (mouse IVSA, VTA snRNA; R-1), PRJCA024389 (rat chronic nicotine, PVN).
 - [ ] SuperSeries expansion check (LINK rows with relevant content)
 - [ ] Human streams (A–D, H1)

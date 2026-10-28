@@ -16,8 +16,11 @@ x = get(E + "esearch.fcgi", {"db": "gds", "term": Q[stream], "usehistory": "y", 
 n = int(re.search(r"<Count>(\d+)</Count>", x).group(1))
 we = re.search(r"<WebEnv>(\S+)</WebEnv>", x).group(1); qk = re.search(r"<QueryKey>(\d+)</QueryKey>", x).group(1)
 rows = []
-for start in range(0, n, 400):
-    j = json.loads(get(E + "esummary.fcgi", {"db": "gds", "query_key": qk, "WebEnv": we, "retstart": start, "retmax": 400, "retmode": "json"}))
+for start in range(0, n, 100):
+    for _try in range(4):
+        j = json.loads(get(E + "esummary.fcgi", {"db": "gds", "query_key": qk, "WebEnv": we, "retstart": start, "retmax": 100, "retmode": "json"}))
+        if "result" in j: break
+        time.sleep(3 * (_try + 1))
     for uid in j["result"]["uids"]:
         r = j["result"][uid]
         rows.append({"GSE": "GSE" + r.get("gse", ""), "stream": stream, "title": r.get("title", ""),
