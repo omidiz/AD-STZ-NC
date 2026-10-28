@@ -61,9 +61,9 @@ codes = pd.DataFrame([
  ("Role: Exploratory (acute / R-3)", "Acute class or ND_tier R-3 (protocol 4.2, D-19)")], columns=["term", "meaning"])
 dlog = pd.DataFrame([
  ("D-19", "Accepted (protocol v1.3)", "2026-10-28", "ND_tier labels H-1..H-3 / R-1..R-3; 'dependence' claimed only from H-1/R-1."),
- ("D-20", "Accepted (researcher, 2026-10-28)", "2026-10-28", "Mixtures: nicotine-containing vapour = nicotine (route tag 'vapour'); tobacco smoke in rodents = separate secondary class 'smoke'; nicotine-free vapour = excluded (X2). To be written into protocol v1.4."),
- ("D-21", "PROPOSED — researcher decision needed", "", "Aβ-injection models (ICV or intrahippocampal Aβ oligomers) = their own AD-model class 'Aβ injection', analysed in a separate cell. Affects v19 rows 212, 214 (now 'Unclear')."),
- ("D-22", "PROPOSED — working rule", "", "Nicotine or ICV-STZ inside a non-WT or non-AD disease background (APP/PS1, HIV-1Tg, MAVS-KO, 6-OHDA, MPTP, D-galactose) = secondary cell only; never pooled into a primary signature (extends protocol 4.2)."),
+ ("D-20", "Accepted (researcher, 2026-10-28); protocol v1.4", "2026-10-28", "Mixtures: nicotine-containing vapour = nicotine (route tag 'vapour'); tobacco smoke in rodents = separate secondary class 'smoke'; nicotine-free vapour = excluded (X2)."),
+ ("D-21", "Accepted (researcher, 2026-10-28); protocol v1.4", "2026-10-28", "Aβ-injection models (ICV or intrahippocampal Aβ oligomers) = their own AD-model class 'Aβ injection', analysed in a separate cell. Applied to v19 rows 212, 214 (now Candidate)."),
+ ("D-22", "Accepted (researcher, 2026-10-28); protocol v1.4", "2026-10-28", "Nicotine or ICV-STZ inside a non-WT or non-AD disease background (APP/PS1, HIV-1Tg, MAVS-KO, 6-OHDA, MPTP, D-galactose) = secondary cell only; never pooled into a primary signature (extends protocol 4.2)."),
  ("Rescreen", "Done", "2026-10-28", "All 227 v19 records re-screened under protocol v1.3 at record level (Screen 1 equivalent, reusing v19 verification). Old exclusions for 'non-hippocampal tissue', 'not ICV-STZ (Aβ/transgenic)' and 'human observational' were re-opened.")],
  columns=["Decision", "Status", "Date", "Text"])
 
@@ -101,7 +101,9 @@ for name in ["Prior_Candidates", "Prior_v19_Rescreen", "Rescreen_Summary", "Deci
 order = ["README", "Prior_Candidates", "Prior_v19_Rescreen", "Rescreen_Summary", "Decision_Log", "Decision_Terms", "Exclusion_Codes", "Contact_Log_v19", "Search_Log", "Rodent_Screening"]
 wb._sheets = [wb[s] for s in order]
 rd = wb["README"]
-rd.append(["Prior_Candidates / Prior_v19_Rescreen: step 1 (2026-10-28) — all 227 records of the previous inventory (v19) re-screened under protocol v1.3; candidates listed separately."])
-rd.append(["Rodent_Screening (fresh search) is step 2: records already in v19 are flagged and will not be screened again."])
+_have = {rd.cell(r, 1).value for r in range(1, rd.max_row + 1)}
+for _line in ["Prior_Candidates / Prior_v19_Rescreen: step 1 (2026-10-28) — all 227 records of the previous inventory (v19) re-screened under protocol v1.3 (+ D-20–D-22, v1.4); candidates listed separately.",
+              "Rodent_Screening (fresh search) is step 2: records already in v19 are flagged and will not be screened again."]:
+    if _line not in _have: rd.append([_line])
 wb.save(out)
 print("candidates:", len(C)); print(C.Role.value_counts().to_string()); print(R["Decision_v1.3"].value_counts().to_string())

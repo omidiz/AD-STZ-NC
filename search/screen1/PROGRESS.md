@@ -1,0 +1,31 @@
+# Screen 1 (title/summary) — rodent GEO, fresh search (protocol v1.4)
+
+Input: search/2026-10-28_scoping/rodent_triage.tsv (1,360 unique GSE; 59 already in v19 -> not re-screened).
+New records: 1,301 = 29 nicotine/smoke-flagged (s1_nicotine_smoke.py) + 1,272 AD-model/other in 13 batches of 100
+(sorted by GSE number; batch files exported to the session scratchpad as ad_01..ad_13.txt).
+
+Decision codes: INC (to Screen 2) | UNC (Screen 2 + second reviewer) | MIR (miRNA stream) | EXCL + X-code | LINK (X10 SuperSeries).
+Conventions used:
+- Protocol AD-model classes only: amyloid Tg/KI, tau, combined (3xTg), ICV-STZ, Aβ injection (D-21).
+  Not classes -> X2: SAMP8, CK-p25, AD11 anti-NGF, proNGF, PS cDKO, UBB+1, risk-gene-only (APOE-TR, TREM2/ABCA7/BIN1 KO), ageing only.
+- Treatment-only-within-model with explicit no-WT design -> X11; WT presence unknown -> UNC/INC "verify WT".
+- Sorted cells, TRAP/RiboTag, single-cell/nucleus, choroid plexus, pineal -> INC as secondary cells.
+- Non-WT background (KO x model) -> D-22 secondary.
+- miRNA data of AD model/nicotine in brain -> MIR; circRNA-only / m6A-only -> X12 (or UNC if input RNA-seq may exist).
+- Rodent retina, meninges, blood, spinal cord, peripheral organs -> X9.
+
+Status:
+- [x] s1_nicotine_smoke.py (29)
+- [x] s1_ad_01.py .. s1_ad_09.py (900)
+- [x] s1_ad_10 .. s1_ad_13 (372) — Screen 1 complete: 1,301 decisions
+  (INC 252 | UNC 453 | MIR 15 | SUPP 5 | LINK 87 | EXCL 489).
+- NOTE: ENCODE 5xFAD (Mortazavi) records are single-condition experiments; WT (B6J/CAST) counterparts not captured by the search — fetch ENCODE WT experiments at Screen 2.
+- NOTE for researcher: tau-seeding injections are not a current class — decision needed (analogous to D-21):
+  GSE169686 (AD-brain sarkosyl-insoluble extract into WT), GSE294261/GSE294331 (human AD-tau injection, ACSS2 study),
+  GSE283155 (synthetic tau-fibril LC inoculation arm). Related: GSE329170 (viral circTau6/cTau4R in hMAPT-KI).
+- NOTE: viral tau in rodent locus coeruleus (in scope as viral AAV-tau): GSE272794, GSE306235 (rat htauE14), GSE314950 (mouse P364S).
+- NOTE: GSE302476 = taxon rat but title says mouse; control vs unspecified AD model vs HFD-AD — check for ICV-STZ/Aβ injection.
+- NOTE: human parts of mixed-species records -> human streams: GSE288162, GSE347042 (also GSE147232, GSE233208).
+- [ ] Non-GEO repositories (BioProject/ENA/DDBJ, ArrayExpress, GSA)
+- [ ] SuperSeries expansion check (LINK rows with relevant content)
+- [ ] Human streams (A–D, H1)

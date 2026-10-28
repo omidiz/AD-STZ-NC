@@ -2,7 +2,7 @@
 import re, sys, pandas as pd
 S = "2026-10-28_scoping/"
 parts = [pd.read_csv(S + f, sep="\t", dtype=str) for f in
-         ["E_rodent_AD_models.tsv", "E2_rodent_ICV_STZ_broad.tsv", "F_rodent_nicotine.tsv", "H2_miRNA_rodent.tsv", "PM_rodent_linked.tsv"]]
+         ["E_rodent_AD_models.tsv", "E2_rodent_ICV_STZ_broad.tsv", "E3_rodent_Abeta_injection.tsv", "F_rodent_nicotine.tsv", "F2_rodent_smoke_vapour.tsv", "H2_miRNA_rodent.tsv", "PM_rodent_linked.tsv"]]
 d = pd.concat(parts, ignore_index=True).fillna("")
 d = d[d.taxon.str.contains("Mus musculus|Rattus norvegicus")]
 g = d.groupby("GSE").agg({"stream": lambda s: ";".join(sorted(set(s))), **{c: "first" for c in ["title", "taxon", "type", "n_samples", "platform", "pubdate", "pubmed", "summary"]}}).reset_index()
@@ -28,12 +28,19 @@ for name, dic in [("tissue", TISSUE), ("model", MODEL), ("nicotine", NIC), ("fla
     g["tag_" + name] = [";".join(k for k, p in dic.items() if has(t + " " + s, p)) for t, s in zip(g.title, g.summary)]
 g.loc[g.tag_tissue.str.contains("hippocampus|PFC|entorhinal|NAc|VTA|amygdala|habenula|hypothal|cerebell|whole brain"), "tag_tissue"] = \
     g.tag_tissue.str.replace(r"cortex\(other/unspecified\);?", "", regex=True).where(~g.tag_tissue.str.contains("PFC"), g.tag_tissue.str.replace(r";?cortex\(other/unspecified\)", "", regex=True))
-g["nicotine_record"] = [has(t + " " + s, r"nicotin|tobacco|cigarette|smok") for t, s in zip(g.title, g.summary)]
+g["nicotine_record"] = [has(t + " " + s, r"nicotin|tobacco|cigarette|smok|e-cig|vap(e|ing|our|or)") for t, s in zip(g.title, g.summary)]
 
 old = pd.read_excel("/home/user/M2a_Dataset_Inventory_19.xlsx", sheet_name="Candidate_Datasets")
 old["gse"] = old.GSE_ID.astype(str).str.extract(r"(GSE\d+)")[0]
 om = old.dropna(subset=["gse"]).groupby("gse").Eligibility_Status.first()
 g["old_inventory_v19"] = g.GSE.map(om).fillna("")
+# also match v19 records registered by PMID (publication-level records) through GEO-linked PubMed IDs
+old["pmid"] = old.GSE_ID.astype(str).str.extract(r"PMID:(\d+)")[0]
+pm = old.dropna(subset=["pmid"]).set_index("pmid").GSE_ID
+def by_pmid(s):
+    hits = [pm[x] for x in str(s).split(";") if x in pm.index]
+    return ("v19 " + "; ".join(sorted(set(hits)))) if hits else ""
+g.loc[g.old_inventory_v19 == "", "old_inventory_v19"] = g.loc[g.old_inventory_v19 == "", "pubmed"].map(by_pmid)
 for c in ["Screen1_decision", "Screen1_reason", "Species_verified", "Tissue_exact", "Class", "ND_tier", "N_control", "N_case", "Data_level", "Screen2_decision", "Screen2_reason", "Reviewer_notes"]:
     g[c] = ""
 g = g.sort_values(["nicotine_record", "GSE"], ascending=[False, True])

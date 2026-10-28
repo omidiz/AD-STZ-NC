@@ -16,6 +16,8 @@ Q = {
  "H1_miRNA_human": f'(miRNA OR microRNA OR "small RNA") AND (Alzheimer* OR smok* OR tobacco OR nicotine) AND {HS} AND gse[ETYP] AND {NCRNA}',
  "H2_miRNA_rodent": f'(miRNA OR microRNA OR "small RNA") AND (Alzheimer* OR "APP/PS1" OR 5xFAD OR 3xTg OR "ICV-STZ" OR streptozotocin OR nicotine) AND {RODENT} AND gse[ETYP] AND {NCRNA}',
  "E2_rodent_ICV_STZ_broad": f'streptozotocin AND (intracerebroventricular OR icv OR "i.c.v." OR intracerebral OR "sporadic Alzheimer") AND {RODENT} AND gse[ETYP] AND {TYPE}',
+ "E3_rodent_Abeta_injection": f'("amyloid beta" OR "amyloid-beta" OR "beta-amyloid" OR Abeta) AND (intracerebroventricular OR intrahippocampal OR icv OR "i.c.v." OR infusion OR injection OR injected OR oligomer*) AND {RODENT} AND gse[ETYP] AND {TYPE}',
+ "F2_rodent_smoke_vapour": f'("cigarette smoke" OR "tobacco smoke" OR "e-cigarette" OR "electronic cigarette" OR vape OR vaping OR aerosol) AND (brain OR hippocamp* OR cortex OR accumbens OR striatum OR "ventral tegmental" OR habenula) AND {RODENT} AND gse[ETYP] AND {TYPE}',
 }
 
 def count(term):
