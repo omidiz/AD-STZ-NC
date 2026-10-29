@@ -61,25 +61,37 @@ if __name__ == "__main__":
                      "Screen3_batch": B3[rid], "Next_step": NEXT[d["dec"]]})
     R, C = pd.DataFrame(rows), pd.DataFrame(cells)
     # ---- summary ----
-    flow = [("Input", "Group 1: records with a nicotine or smoke cell after Screen 2", len(R))]
-    for k in DEC3: flow.append(("Screen 3", DEC3[k], int((R.Screen3_decision == DEC3[k]).sum())))
-    for k, v in R["Role (Screen 3)"].value_counts().items(): flow.append(("Role after Screen 3", k, int(v)))
-    for k, v in R.ND_tier.str.extract(r"^(R-\d|Smoke|Unknown)")[0].fillna("other").value_counts().items(): flow.append(("ND_tier (first label)", k, int(v)))
+    GROUPS = {"s3_g1": "Group 1: records with a nicotine or smoke cell after Screen 2",
+              "s3_g2": "Group 2: AD records with a primary cell in a tissue that also has a primary nicotine study"}
+    flow = []
+    for g, lab in GROUPS.items():
+        sub = R[R.Screen3_batch == g]
+        if not len(sub): continue
+        flow.append(("Input", lab, len(sub)))
+        for k in DEC3: flow.append((f"Screen 3 ({g[-2:]})", DEC3[k], int((sub.Screen3_decision == DEC3[k]).sum())))
+    for k, v in R["Role (Screen 3)"].value_counts().items(): flow.append(("Role after Screen 3 (all groups)", k, int(v)))
+    nic_r = R[R.Screen3_batch == "s3_g1"]
+    for k, v in nic_r.ND_tier.str.extract(r"^(R-\d|Smoke|Unknown)")[0].fillna("other").value_counts().items(): flow.append(("ND_tier (group 1, first label)", k, int(v)))
     flow.append(("Tobacco industry", "Records with tobacco-industry affiliation or funding", int((R.Tobacco_industry == "Y").sum())))
     for f in FL:
         n = int(R.Flags.str.split(", ").apply(lambda x: f in x).sum())
         if n: flow.append(("Flags", f"{f}: {FL[f]}", n))
     F = pd.DataFrame(flow, columns=["Stage", "Item", "n"])
-    inc = C[(C.Screen3_decision == DEC3["INCL"]) & (C.Cell_role == "Primary-eligible") & C.Class.str.startswith(NIC)]
-    ad = c2[(c2.Screen2_decision.str.startswith("Eligible")) & (c2.Cell_role == "Primary-eligible") & ~c2.Class.str.startswith(NIC)]
+    INC = C[(C.Screen3_decision == DEC3["INCL"]) & (C.Cell_role == "Primary-eligible")]
+    inc = INC[INC.Class.str.startswith(NIC)]
+    ad3 = INC[~INC.Class.str.startswith(NIC)]
+    screened = set(R.Record_ID)
+    ad2 = c2[(c2.Screen2_decision.str.startswith("Eligible")) & (c2.Cell_role == "Primary-eligible") & ~c2.Class.str.startswith(NIC) & ~c2.Record_ID.isin(screened)]
     keys = ["Species", "Tissue_code"]
     M = inc.groupby(keys + ["Class"]).agg(nicotine_studies=("Study", "nunique"),
                                           nicotine_studies_without_tobacco=("Study", lambda s: s[inc.loc[s.index, "Tobacco_industry"] == "N"].nunique()),
                                           n_control=("n_control", "sum"), n_case=("n_case", "sum")).reset_index()
-    adk = ad.groupby(keys).agg(AD_studies=("Study", "nunique"),
-                               AD_classes=("Class", lambda s: "; ".join(f"{k} {ad.loc[s.index][ad.loc[s.index].Class == k].Study.nunique()}" for k in sorted(set(s))))).reset_index()
-    M = M.merge(adk, how="left", on=keys).rename(columns={"AD_studies": "AD_studies (Screen 2 eligible)", "AD_classes": "AD studies by class"})
-    M["AD_studies (Screen 2 eligible)"] = M["AD_studies (Screen 2 eligible)"].fillna(0).astype(int); M["AD studies by class"] = M["AD studies by class"].fillna("")
+    cls = lambda d: d.groupby(keys).apply(lambda x: "; ".join(f"{k} {x[x.Class == k].Study.nunique()}" for k in sorted(set(x.Class))), include_groups=False)
+    adk = pd.DataFrame({"AD studies passed Screen 3": ad3.groupby(keys).Study.nunique(), "AD classes (Screen 3)": cls(ad3) if len(ad3) else pd.Series(dtype=str),
+                        "AD studies not yet in Screen 3": ad2.groupby(keys).Study.nunique()}).reset_index()
+    M = M.merge(adk, how="left", on=keys)
+    for c_ in ["AD studies passed Screen 3", "AD studies not yet in Screen 3"]: M[c_] = M[c_].fillna(0).astype(int)
+    M["AD classes (Screen 3)"] = M["AD classes (Screen 3)"].fillna("")
     M[["n_control", "n_case"]] = M[["n_control", "n_case"]].fillna(0).astype(int)
     M = M.rename(columns={"n_control": "n_control (sum of cells)", "n_case": "n_case (sum of cells)"})
     M["k rule (protocol 9.2)"] = M.nicotine_studies.map(lambda k: "k=1: single-study signature" if k == 1 else "k=2: cautious estimate" if k == 2 else "k>=3: full meta-analysis")
@@ -91,18 +103,21 @@ if __name__ == "__main__":
         ws = wb.create_sheet(s_, pos + i); ws.append(list(df.columns))
         for r in df.itertuples(index=False): ws.append([None if (isinstance(v, float) and pd.isna(v)) else v for v in r])
     ws = wb.create_sheet("Screen3_Summary", pos + 2)
-    ws.append(["Screen 3 (paper and files), rodent arm — group 1 (nicotine and smoke records); read 2026-10-29; conventions in search/screen3/PROGRESS.md"]); ws.append([])
+    ws.append(["Screen 3 (paper and files), rodent arm — group 1 (nicotine and smoke records) and group 2 (AD records in overlap tissues); read 2026-10-29; conventions in search/screen3/PROGRESS.md"]); ws.append([])
     r1 = ws.max_row + 1; ws.append(list(F.columns))
     for r in F.itertuples(index=False): ws.append(list(r))
-    ws.append([]); ws.append(["Primary nicotine cells that passed Screen 3, by species x exact tissue, with Screen 2-eligible primary AD studies in the same tissue"])
+    ws.append([]); ws.append(["Primary nicotine cells that passed Screen 3, by species x exact tissue, with the primary AD studies in the same tissue (passed Screen 3, and not yet screened)"])
     r2_ = ws.max_row + 1; ws.append(list(M.columns))
     for r in M.itertuples(index=False): ws.append(list(r))
     dl = wb["Decision_Log"]; have = {dl.cell(r, 1).value: r for r in range(1, dl.max_row + 1)}
+    if "Screen 3 (group 1)" in have: dl.delete_rows(have["Screen 3 (group 1)"]); have = {dl.cell(r, 1).value: r for r in range(1, dl.max_row + 1)}
     n = dict(zip(F.Item, F.n))
-    row = ("Screen 3 (group 1)", "Done (rodent nicotine / smoke records)", TODAY,
-           f"{len(R)} records read (papers, repository files, funding, COI): {n[DEC3['INCL']]} include, {n[DEC3['UNC']]} unclear, {n[DEC3['PEND']]} pending; "
-           f"{n['Records with tobacco-industry affiliation or funding']} with tobacco-industry links. GSE115188 upgraded to primary (10-d exposure); "
-           "PMID:41903536 linked to GSE319475. Conventions: search/screen3/PROGRESS.md.")
+    cnt = R.groupby("Screen3_batch").Screen3_decision.value_counts().unstack(fill_value=0)
+    txt = "; ".join(f"{g}: {len(R[R.Screen3_batch == g])} records, " + ", ".join(f"{int(cnt.loc[g].get(DEC3[k], 0))} {k.lower()}" for k in ("INCL", "UNC", "PEND"))
+                    for g in cnt.index)
+    row = ("Screen 3", "In progress (rodent arm; groups 1-2 done)", TODAY,
+           f"{len(R)} records read (papers, repository files, funding, COI) — {txt}. "
+           f"{n['Records with tobacco-industry affiliation or funding']} records with tobacco-industry links. Conventions: search/screen3/PROGRESS.md.")
     if row[0] in have:
         for j, v in enumerate(row, 1): dl.cell(have[row[0]], j).value = v
     else: dl.append(list(row))

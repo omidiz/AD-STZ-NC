@@ -12,7 +12,7 @@ No expression values are opened before OSF registration (P1). Only papers, file 
 
 Decisions: INCL (to the data stage after OSF) | UNC (open issue, second reviewer) | PEND (author reply) | EXCL (+ code) | LINK.
 Files: s3_*.py (decisions; cells=None keeps the Screen 2 cells) -> build_screen3.py -> Screen3_Rodent, Screen3_Cells, Screen3_Summary.
-Tools (caches stay outside the repo): tools/s3_find_papers.py (accession search in Europe PMC and PubMed), tools/s3_fetch_papers.py
+Tools (caches stay outside the repo): tools/s3_find_papers.py (accession search in Europe PMC and PubMed), tools/s3_facts.py (AD fact sheets), tools/s3_fetch_papers.py
 (PubMed XML, Europe PMC metadata and open full text), tools/s3_excerpt.py (methods, funding and COI excerpts).
 
 ## Group 1 — 33 records with a nicotine or smoke cell (2026-10-29)
@@ -32,11 +32,29 @@ Feasibility after group 1 (primary nicotine cells that passed Screen 3; AD = Scr
 - mouse FCX 1 v 10; mouse PFC 1 v 6 (the only nicotine study is tobacco-linked); mouse mPFC 1 v 2; rat HIP 1 v 6;
 - mouse NAc k=2 (repeated and withdrawal) but no primary AD study in mouse NAc.
 
+## Group 2 — 60 AD records with a primary cell in an overlap tissue (2026-10-29)
+Overlap tissues = species x tissue with a primary nicotine study: mouse FCX, PFC, mPFC, whole brain; rat hippocampus.
+Result: 55 include, 4 unclear, 1 pending (PMID:35741643, C-07). No tobacco-industry links.
+- Unclear: GSE149012 (GEO has one WT group of unknown age; paper describes one per age), GSE295460 (RNA from brain sections of
+  unstated region), GSE313022 (GEO design says hippocampus, samples say frontal cortex), PRJDB36643 (AAV-hTau: model class not
+  in the protocol list, region not stated).
+- Tissue recoded from the papers (GEO said 'brain'): GSE109226 and GSE132177 -> cortex; GSE149248 -> cortex + hippocampus;
+  GSE169478, GSE250277 and GSE271286 -> hippocampus. These leave the mouse whole-brain cell.
+- Screen 2 doubts resolved: CNP0006258 (brain, 4 v 4), PRJCA046018 (L/R = hemispheres of the same animal; one per animal),
+  GSE249924 (Tg-SwDI), GSE274459 (PS19), GSE276471 (5XFAD); GSE283678 control limited to group-housed WT (4 v 4).
+- Flags: control not littermates 7, background mismatch 2, pharma/biotech-run 5, < 3 animals per group 2, possible shared
+  animals 2 (GSE129015 / GSE129051, same laboratory and model).
+
+Feasibility after groups 1-2 (primary cells that passed Screen 3):
+- mouse whole brain: nicotine 2 v AD 26 (amyloid 19, combined 5, tau 3);
+- mouse FCX 1 v 9; mouse PFC 1 v 6; mouse mPFC 1 v 2; rat HIP 1 v 6.
+
 ## Open items
 - [ ] Researcher: pre-specified sensitivity analysis without tobacco-industry-linked studies (proposal D-25). It removes the only
       mouse PFC nicotine study and the only rat self-administration (R-1) study.
 - [ ] Researcher: tier rule for (a) < 7 d exposure with precipitated withdrawal (GSE280738) and (b) 5 d/wk schedules
       (PMID:39574597, GSE142400) (proposal D-26). Current labels are conservative.
 - [ ] Contacts: ask the C-05 group about PRJCA024389; optional note to C-18 (GSE319475 found; withdrawal testing of the sequenced mice).
-- [ ] Second reviewer: all group 1 decisions.
-- [ ] Group 2: 55 AD records in tissues that also have a primary nicotine study; group 3: the remaining AD records.
+- [ ] Second reviewer: all group 1 and group 2 decisions.
+- [ ] Researcher: is AAV-mediated human tau overexpression (PRJDB36643) part of the 'Tau' class, a class of its own, or out of scope?
+- [ ] Group 3: the remaining Screen 2-eligible and unclear records (AD records in tissues without a nicotine study, secondary cells).

@@ -5,7 +5,9 @@ C = sys.argv[1]; P = os.path.join(C, "papers"); OUT = os.path.join(C, "excerpts"
 KEY = re.compile(r"nicotin|mg/kg|µg/m|ug/m|mg/l|minipump|osmotic|drinking water|vapou?r|e-cig|smok|self-administ|place preference|CPP|withdraw|mecamylamine|saline|vehicle|"
                  r"sacrific|euthan|decapitat|killed|dissect|punch|harvest|collected|RNA|RIN\b|librar|sequenc|microarray|array|pool|n ?= ?\d|per group|"
                  r"male|female|weeks? old|week-old|postnatal|PND|age|strain|C57|DBA|Sprague|Wistar|Long[- ]Evans|F344|Fischer|purchased|batch|cohort|tobacco|"
-                 r"accession|GEO|GSE|SRA|PRJ|deposit|availab|somatic|anxiety|behavio", re.I)
+                 r"accession|GEO|GSE|SRA|PRJ|deposit|availab|somatic|anxiety|behavio|"
+                 r"transgen|littermate|wild[- ]type|\bWT\b|non-?transgenic|APP|PS1|PSEN|5x?FAD|3xTg|Tg2576|P301|PS19|rTg4510|TgF344|hemizyg|heterozyg|"
+                 r"month|hemisphere|cortex|cortical|hippocamp|prefrontal|whole brain|hemibrain|sham|ICV|i\.c\.v|streptozotocin|STZ|oligomer|amyloid|tau", re.I)
 TOB = re.compile(r"tobacco|philip morris|altria|reynolds|british american|japan tobacco|imperial brands|swedish match|CNTC|CTQTC", re.I)
 def txt(e): return re.sub(r"\s+", " ", "".join(e.itertext())).strip() if e is not None else ""
 def pubmed(pmid):
