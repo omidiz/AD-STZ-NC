@@ -31,7 +31,7 @@ Conventions:
 - Background mismatch (e.g. 3xTg B6;129 vs C57BL/6J) is kept and flagged for a sensitivity analysis.
 - Mirrors (GSA ↔ DDBJ ↔ GEO) → one record kept, the other LINK (X10).
 
-Result (2026-10-29): 497 eligible (P 263, S 205, E 11, M 18) | 67 unclear | 26 pending | 7 supporting | 15 linked | 328 excluded
+Result (2026-10-29): 497 eligible (P 263, S 205, E 11, M 18) | 67 unclear | 25 pending | 7 supporting | 16 linked | 328 excluded
 (X11 178, X2 48, X3 43, X7 32, X6 12, X9 11, X8 2, X4 1, X12 1). 712 cells.
 
 Feasibility (eligible primary cells, same species and exact tissue):
@@ -44,10 +44,11 @@ Feasibility (eligible primary cells, same species and exact tissue):
 Author replies applied (2026-10-29):
 - C-08 PRJNA910147: author confirmed whole brain, C1–C3 control v N1–N3 nicotine → PEND → ELIG (P:WB 3 v 3).
 - C-10 PMID:17234382 / PMID:16814262: first author has no archive; Prof. Fryxell not yet answered → stay PEND.
+- Screen 3 (2026-10-29): PMID:41903536 → LINK to GSE319475 (same authors; data found in GEO).
 
 Open items:
 - [ ] Researcher decision: frontal-cortex family (FCX / PFC / mPFC) as separate exact tissues or one rodent cell (proposal D-24).
-- [ ] Contact_Log (contacts/contact_log.tsv): 26 pending records; 25 have a contact (C-03 to C-22; reminders and new requests sent
+- [ ] Contact_Log (contacts/contact_log.tsv): 25 pending records; 24 have a contact (C-03 to C-22; reminders and new requests sent
       2026-10-29; next check 2026-11-05 to 11-08). PRJCA033262 awaits GSA release (2026-12-05). C-10 follow-up to Prof. Fryxell sent 2026-10-29.
       Screen2_Rodent.Contact_ID links each record to its contact.
 - [ ] Second reviewer: all UNC + random 20 % of exclusions.

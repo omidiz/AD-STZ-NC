@@ -37,7 +37,7 @@ D = {
 "PMID:23939186": ("PEND", "", "S", ["S:SN-LCM|Nic-repeated:nicotine minipump|vehicle|2|2|laser-captured SNc neurons; data unverified"], ""),
 "PMID:39244085": ("PEND", "", "S", [], "VTA snRNA (nicotine SA); accession, control definition and N unresolved."),
 "LIT:Keady-Turner-HIP-snRNAseq": ("PEND", "", "S", [], "HIP snRNA after 14 × 12-h vapour sessions vs air; accession not located (C-12)."),
-"PMID:41903536": ("PEND", "", "S", [], "MHb cholinergic neurons, nicotine withdrawal; accession not located."),
+"PMID:41903536": ("LINK", "X10", "", [], "Data located at Screen 3 (2026-10-29): GEO GSE319475 (same authors; Pum1 / calcium-channel finding in both) — counted under GSE319475."),
 "PMID:42526368": ("PEND", "", "E", [], "CPP + M511 (VTA); RNA arms and data unverified — second reviewer."),
 "PRJNA1521358": ("ELIG", "", "E", [f"E:VTA|Nic-CPP:nicotine CPP (regimen to verify)|saline|5|5|{ZZ}", f"E:NAc|Nic-CPP:nicotine CPP (regimen to verify)|saline|5|5|{ZZ}"],
                  "Cross-region animal overlap to check (C-05)."),
