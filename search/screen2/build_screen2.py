@@ -1,0 +1,121 @@
+"""Screen 2 (sample metadata) of the rodent arm -> sheets Screen2_Rodent, Screen2_Cells, Screen2_Summary in ND-AD_Inventory_v1.xlsx.
+Decision files s2_*.py hold D = {Record_ID: (decision, code, role, [cells], note)}:
+  decision  ELIG (eligible -> Screen 3: paper and files) | UNC (still unclear -> Screen 3 + second reviewer)
+            | PEND (design fits; data or key facts pending: author request / not released) | EXCL (+ X-code) | LINK (X10) | SUPP
+  role      record-level best role: P primary-eligible | S secondary | E exploratory (acute / R-3) | M miRNA stream
+  cell      "role:TISSUE|Class:model or regimen|control|n_control|n_case|details[|species]"  (n = independent animals or pools)
+Cells are never pooled; each cell is one study's contrast in one species x tissue x class (protocol 5.1).
+"""
+import glob, importlib.util, os, re
+import pandas as pd
+from openpyxl import load_workbook
+from openpyxl.styles import Alignment, Font, PatternFill
+from openpyxl.utils import get_column_letter
+
+HERE = os.path.dirname(os.path.abspath(__file__)) + "/"
+OUT = HERE + "../../inventory/ND-AD_Inventory_v1.xlsx"
+TODAY = "2026-10-28"
+ROLE = {"P": "Primary-eligible", "S": "Secondary", "E": "Exploratory (acute / R-3)", "M": "miRNA stream", "": ""}
+DEC = {"ELIG": "Eligible → Screen 3 (paper + files)", "UNC": "Unclear → Screen 3 + second reviewer", "PEND": "Pending (data / author)",
+       "EXCL": "Excluded", "LINK": "Linked record (X10)", "SUPP": "Supporting only"}
+TISSUE = {"HIP": "Hippocampus", "DG": "Dentate gyrus", "CA1": "CA1", "CTX": "Cortex (unspecified / hemicortex)", "FCX": "Frontal cortex",
+          "PFC": "Prefrontal cortex", "mPFC": "Medial prefrontal cortex", "ACC": "Anterior cingulate cortex", "ENT": "Entorhinal cortex",
+          "TCX": "Temporal cortex", "PCX": "Parietal cortex", "VCX": "Visual cortex", "SSCX": "Somatosensory cortex", "MCX": "Motor cortex",
+          "OFC": "Orbitofrontal cortex", "INS": "Insular cortex", "NAc": "Nucleus accumbens", "STR": "Striatum (dorsal / CPu)", "VTA": "Ventral tegmental area",
+          "SN": "Substantia nigra", "MB": "Midbrain", "AMY": "Amygdala", "MHb": "Medial habenula", "HAB": "Habenula", "IPN": "Interpeduncular nucleus",
+          "HYP": "Hypothalamus", "PVN": "Paraventricular nucleus", "THAL": "Thalamus", "CB": "Cerebellum", "BS": "Brainstem", "LC": "Locus coeruleus",
+          "OB": "Olfactory bulb", "CP": "Choroid plexus", "WB": "Whole brain / hemisphere", "FB": "Forebrain", "CC": "Corpus callosum",
+          "SMN": "Supramammillary nucleus", "BV": "Brain vessels", "MEN": "Meninges", "RET": "Retina"}
+
+def load():
+    D, B = {}, {}
+    for f in sorted(glob.glob(HERE + "s2_*.py")):
+        s = importlib.util.spec_from_file_location("m", f); m = importlib.util.module_from_spec(s); s.loader.exec_module(m)
+        dup = set(D) & set(m.D)
+        assert not dup, (f, dup)
+        D.update(m.D); B.update({k: os.path.basename(f)[:-3] for k in m.D})
+    return D, B
+
+def parse_cell(c, species):
+    role, _, rest = c.partition(":")
+    f = rest.split("|") + [""] * 7
+    tis, cls, ctrl, nc, nx, det, sp = f[:7]
+    tbase, _, sub = tis.partition("-")
+    klass, _, model = cls.partition(":")
+    num = lambda x: int(x) if re.fullmatch(r"\d+", x.strip()) else None
+    return {"Cell_role": ROLE[role], "Species": sp or species, "Tissue_code": tis, "Tissue": TISSUE.get(tbase, tbase) + (f" — {sub}" if sub else ""),
+            "Class": klass, "Model / regimen": model, "Control": ctrl, "n_control": num(nc), "n_case": num(nx), "Details": det}
+
+if __name__ == "__main__":
+    D, B = load()
+    inv = pd.ExcelFile(OUT)
+    nc = pd.read_excel(inv, "New_Candidates", dtype=str).fillna("")
+    pc = pd.read_excel(inv, "Prior_Candidates", dtype=str).fillna("")
+    pc = pc[~pc.Species.str.contains("Homo")]
+    base = [{"Cand_ID": r.Cand_ID, "Record_ID": r.Record_ID, "Source": "Fresh search (step 2)", "Repository": r.Repository, "Group": r.Group,
+             "Screen1": r.Screen1_decision, "Class_S1": r.Class, "Tissue_S1": r.Tissue_exact, "ND_tier": r.ND_tier, "Species": r.Organism}
+            for _, r in nc.iterrows()]
+    base += [{"Cand_ID": r.Cand_ID, "Record_ID": r.Record_ID, "Source": "Prior inventory v19 (step 1)", "Repository": "", "Group": "",
+              "Screen1": r["Decision_v1.3"], "Class_S1": r["Class_v1.3"], "Tissue_S1": r.Tissue_exact, "ND_tier": r.ND_tier, "Species": r.Species}
+             for _, r in pc.iterrows()]
+    rows, cells = [], []
+    missing = [b["Record_ID"] for b in base if b["Record_ID"] not in D]
+    assert not missing, f"{len(missing)} records without a Screen 2 decision, e.g. {missing[:10]}"
+    for b in base:
+        dec, code, role, cl, note = D[b["Record_ID"]]
+        sp = "Rattus norvegicus" if re.search(r"Rattus", b["Species"]) and not re.search(r"Mus", b["Species"]) else \
+             "Mus musculus" if re.search(r"Mus", b["Species"]) and not re.search(r"Rattus", b["Species"]) else b["Species"]
+        pcs = [parse_cell(c, sp) for c in cl]
+        for p in pcs: cells.append({"Cand_ID": b["Cand_ID"], "Record_ID": b["Record_ID"], **p, "ND_tier": b["ND_tier"] if p["Class"].startswith(("Nic", "Smoke")) else ""})
+        rows.append({**b, "Screen2_decision": DEC[dec], "Screen2_code": code, "Role (record)": ROLE[role], "N_cells": len(pcs),
+                     "Cells": "; ".join(f"{p['Tissue_code']} {p['Class']}:{p['Model / regimen']} vs {p['Control']} {p['n_control']}v{p['n_case']}" for p in pcs),
+                     "Screen2_note": note, "Screen2_batch": B[b["Record_ID"]],
+                     "Next_step": {"ELIG": "Screen 3: paper + files (counts/raw), independence, confounders", "UNC": "Screen 3 + second reviewer",
+                                   "PEND": "Contact_Log / await release", "EXCL": "—", "LINK": "Counted under source record", "SUPP": "Evidence map only"}[dec]})
+    R, C = pd.DataFrame(rows), pd.DataFrame(cells)
+    # ---- summary: flow, roles, feasibility matrix (cells) ----
+    flow = [("Input", "Records entering Screen 2 (fresh search)", int((R.Source == "Fresh search (step 2)").sum())),
+            ("Input", "Records entering Screen 2 (prior inventory v19, rodent)", int((R.Source != "Fresh search (step 2)").sum()))]
+    for d in ["ELIG", "UNC", "PEND", "SUPP", "LINK", "EXCL"]:
+        flow.append(("Screen 2", DEC[d], int((R.Screen2_decision == DEC[d]).sum())))
+    ex = R[R.Screen2_decision == DEC["EXCL"]].Screen2_code.value_counts()
+    for k in sorted(ex.index, key=lambda x: int(re.sub(r"\D", "", x) or 0)):
+        flow.append(("Screen 2", f"  {k}", int(ex[k])))
+    F = pd.DataFrame(flow, columns=["Stage", "Item", "n"])
+    ok = C.merge(R[["Cand_ID", "Screen2_decision"]], on="Cand_ID")
+    ok = ok[ok.Screen2_decision.isin([DEC["ELIG"], DEC["UNC"], DEC["PEND"]])]
+    ok["n_total"] = ok.n_control.fillna(0) + ok.n_case.fillna(0)
+    M = (ok.groupby(["Cell_role", "Species", "Class", "Tissue"])
+           .agg(studies=("Record_ID", "nunique"), cells=("Record_ID", "size"), n_control=("n_control", "sum"), n_case=("n_case", "sum"),
+                eligible_now=("Screen2_decision", lambda s: int((s == DEC["ELIG"]).sum())))
+           .reset_index().sort_values(["Cell_role", "Species", "Class", "studies"], ascending=[True, True, True, False]))
+    # ---- write ----
+    wb = load_workbook(OUT)
+    for s in ["Screen2_Rodent", "Screen2_Cells", "Screen2_Summary"]:
+        if s in wb.sheetnames: del wb[s]
+    wb.save(OUT)
+    with pd.ExcelWriter(OUT, engine="openpyxl", mode="a", if_sheet_exists="overlay") as w:
+        R.to_excel(w, sheet_name="Screen2_Rodent", index=False)
+        C.to_excel(w, sheet_name="Screen2_Cells", index=False)
+        F.to_excel(w, sheet_name="Screen2_Summary", index=False)
+        M.to_excel(w, sheet_name="Screen2_Summary", index=False, startrow=len(F) + 3)
+    wb = load_workbook(OUT)
+    fill = {"Primary-eligible": "E2F0D9", "Secondary": "DDEBF7", "Exploratory (acute / R-3)": "FFF2CC", "miRNA stream": "EDE2F6"}
+    for name in ["Screen2_Rodent", "Screen2_Cells", "Screen2_Summary"]:
+        ws = wb[name]; ws.freeze_panes = "C2" if name != "Screen2_Summary" else "A2"
+        for c in ws[1]: c.font = Font(bold=True)
+        for col in ws.columns:
+            L = max(len(str(c.value or "")) for c in col[:300])
+            ws.column_dimensions[get_column_letter(col[0].column)].width = min(max(10, L * 0.9), 70)
+        if name != "Screen2_Summary":
+            hdr = [c.value for c in ws[1]]
+            rc = hdr.index("Role (record)" if name == "Screen2_Rodent" else "Cell_role") + 1
+            for r in range(2, ws.max_row + 1):
+                v = ws.cell(r, rc).value
+                if v in fill:
+                    for c in range(1, min(ws.max_column, 6) + 1): ws.cell(r, c).fill = PatternFill("solid", fgColor=fill[v])
+    order = wb.sheetnames
+    for name in ["Screen2_Summary", "Screen2_Cells", "Screen2_Rodent"]:
+        wb.move_sheet(name, offset=order.index("Screen1_Summary") + 1 - wb.sheetnames.index(name))
+    wb.save(OUT)
+    print(F.to_string(index=False)); print(len(C), "cells")
