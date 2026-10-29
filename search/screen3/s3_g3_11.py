@@ -83,3 +83,5 @@ D3['PRJDB38176'].update(dec='EXCL', code='X2')
 D3['PRJDB38176']["note"] += ' Researcher 2026-10-29: excluded: AD line not named and RNA-seq library type follows genotype.'
 D3['PRJDB39384'].update(dec='EXCL', code='X6')
 D3['PRJDB39384']["note"] += ' Researcher 2026-10-29: excluded: no WT control group.'
+D3['GSE302476'].update(dec='EXCL', code='X2')
+D3['GSE302476']["note"] += ' Researcher 2026-10-29 (later): no library access to the paper, so species and model stay unverified: excluded.'
