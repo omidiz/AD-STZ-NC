@@ -48,7 +48,7 @@ Author replies applied (2026-10-29):
 Open items:
 - [ ] Researcher decision: frontal-cortex family (FCX / PFC / mPFC) as separate exact tissues or one rodent cell (proposal D-24).
 - [ ] Contact_Log (contacts/contact_log.tsv): 26 pending records; 25 have a contact (C-03 to C-22; reminders and new requests sent
-      2026-10-29; next check 2026-11-05 to 11-08). PRJCA033262 awaits GSA release (2026-12-05). C-10 follow-up to Prof. Fryxell drafted.
+      2026-10-29; next check 2026-11-05 to 11-08). PRJCA033262 awaits GSA release (2026-12-05). C-10 follow-up to Prof. Fryxell sent 2026-10-29.
       Screen2_Rodent.Contact_ID links each record to its contact.
 - [ ] Second reviewer: all UNC + random 20 % of exclusions.
 - [ ] Screen 3: papers and files (counts/raw), animal-level independence, confounders, regimen tiers (R-1/R-2/R-3).

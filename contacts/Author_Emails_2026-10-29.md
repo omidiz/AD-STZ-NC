@@ -1,7 +1,7 @@
 # Author data requests and reminders, 2026-10-29
 
 Sent by the user from Gmail on 2026-10-29 (user report; times not recorded). Reminders went as Reply / Reply all in the 22-October threads.
-C-08 and C-10 got no reminder: both had already replied (see Contact_Log). Section D holds the follow-ups drafted after those replies.
+C-08 and C-10 got no reminder: both had already replied (see Contact_Log). Section D holds the follow-ups sent after those replies.
 Addresses: PubMed affiliation records or article full text; the source year of each address is in Contact_Log.
 
 ---
@@ -411,7 +411,7 @@ University of Tehran
 
 ---
 
-## D. Follow-ups drafted 2026-10-29 (not sent yet)
+## D. Follow-ups after the replies (sent 2026-10-29, user report)
 
 ### C-10 — reply in Dr. Polesskaya's 27-October message, adding Prof. Fryxell
 
@@ -440,7 +440,7 @@ Best regards,
 Hossein Omidi
 University of Tehran
 
-### C-08 — optional thank-you (Reply in the thread)
+### C-08 — thank-you (Reply in the thread)
 
 Dear Prof. Li,
 
