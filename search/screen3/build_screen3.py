@@ -132,28 +132,29 @@ if __name__ == "__main__":
     if row[0] in have:
         for j, v in enumerate(row, 1): dl.cell(have[row[0]], j).value = v
     else: dl.append(list(row))
-    ACC = "Accepted (researcher, 2026-10-29); protocol v1.6 pending"
+    ACC = "Accepted (researcher, 2026-10-29); protocol v1.6"
     for drow in [
         ("D-24", ACC, "2026-10-29", "Mouse frontal cortex: the exact tissues FCX, PFC and mPFC stay separate cells (protocol 5.1; primary), and a pre-registered "
          "'frontal-cortex family' meta-analysis that combines the three (tissue as moderator, leave-one-tissue-out) is also run and reported as "
          "exploratory. Both analyses go into the OSF registration."),
-        ("D-25", "Decided (researcher, 2026-10-29): not adopted", "2026-10-29", "No sensitivity analysis without tobacco-industry-linked studies: all "
+        ("D-25", "Decided (researcher, 2026-10-29): proposal not adopted; protocol v1.6", "2026-10-29", "No sensitivity analysis without tobacco-industry-linked studies: all "
          "studies are analysed together. Tobacco-industry links (protocol 7) stay recorded and reported (Screen3_Rodent: Tobacco_industry, flag TOB)."),
-        ("D-27", "Accepted (researcher, 2026-10-29); protocol v1.6 pending", "2026-10-29", "Multiplexed single-cell designs in which each genotype has its "
+        ("D-27", "Accepted (researcher, 2026-10-29); protocol v1.6", "2026-10-29", "Multiplexed single-cell designs in which each genotype has its "
          "own lane or library (GSE245391, GSE253581): included for sensitivity analyses only, never in a main signature."),
-        ("Model classes", "Decided (researcher, 2026-10-29)", "2026-10-29", "AAV-mediated human tau overexpression stays in the 'Tau' class (GSE223840, "
+        ("D-29", "Accepted (researcher, 2026-10-29); protocol v1.6", "2026-10-29", "AAV-mediated human tau overexpression stays in the 'Tau' class (GSE223840, "
          "GSE272794, GSE314950, GSE329170). App NL-G-F x hMAPT knock-in (humanised wild-type tau) stays in 'Combined' (GSE221712, GSE171095, "
          "GSE262426, PRJNA1086227). APOE*4/Trem2*R47H knock-in alone is no protocol class."),
-        ("D-26", "Accepted (researcher, 2026-10-29); protocol v1.6 pending", "2026-10-29", "Nicotine tiers: 3-6 d of daily nicotine = R-2 with the "
+        ("D-26", "Accepted (researcher, 2026-10-29); protocol v1.6", "2026-10-29", "Nicotine tiers: 3-6 d of daily nicotine = R-2 with the "
          "BORDER flag (GSE59927 3-d and 5-d arms, PMID:39289039 3-d arm, GSE280272, GSE157726, SUPP:eLife24771-HIP, GSE280738); 5 d/wk schedules stay R-2 "
          "borderline (PMID:39574597, GSE142400); acute exposure only (a single dose or a few doses) = excluded, code X14 (GSE15774, GSE291083, GSE6614, GSE6388)."),
-        ("D-28", "Accepted (researcher, 2026-10-29); protocol v1.6 pending", "2026-10-29", "Nicotine records whose groups may be confounded with "
+        ("D-28", "Accepted (researcher, 2026-10-29); protocol v1.6", "2026-10-29", "Nicotine records whose groups may be confounded with "
          "processing batch are kept with the BATCH flag instead of being excluded: CRA016632 (injections and VTA dissection done batch-wise by group) and "
          "GSE59927 (vehicle and nicotine arrays extracted on different dates). Exception to protocol 6.1."),
         ("Second reviewer", "None available (researcher, 2026-10-29)", "2026-10-29", "Screens 1-3 are single-reviewer so far; to be reported as a "
          "limitation unless a second reviewer checks the decisions later."),
     ]:
         have = {dl.cell(r, 1).value: r for r in range(1, dl.max_row + 1)}
+        if "Model classes" in have: dl.delete_rows(have.pop("Model classes")); have = {dl.cell(r, 1).value: r for r in range(1, dl.max_row + 1)}
         if drow[0] in have:
             for j, v in enumerate(drow, 1): dl.cell(have[drow[0]], j).value = v
         else: dl.append(list(drow))

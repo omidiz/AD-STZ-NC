@@ -1,4 +1,4 @@
-# Screen 3 (paper and files) — rodent arm (protocol v1.5)
+# Screen 3 (paper and files) — rodent arm (protocol v1.5; rules D-24 to D-29 added in v1.6)
 
 What Screen 3 checks for each record (protocol 4.1, 4.3, 6.1, 7, 8.4):
 - the paper and its methods; regimen (dose as free base or salt, route, frequency, duration) and the last-dose-to-tissue interval;
@@ -133,7 +133,8 @@ Totals after Screen 3 (565 records): 525 include, 6 pending, 32 excluded, 2 link
       GSE253581) stay included for sensitivity use only.
 - [x] Researcher 2026-10-29 (D-24): both analyses — FCX, PFC and mPFC as separate cells (primary, protocol 5.1) and a pre-registered
       'frontal-cortex family' meta-analysis of the three together (tissue as moderator; reported as exploratory).
-- [ ] Protocol v1.6: write D-24, D-25 (not adopted), D-26, D-27 and D-28 into the protocol text (4.1 tiers, 5.1, 9.x, exclusion code X14).
+- [x] Protocol v1.6 written (2026-10-29): D-24 to D-29 in 4.1-4.3, 5.1, 6.1, 7, 9.14, 13, 15 and Appendix D; EN and FA HTML + PDF
+      (protocol_ND-AD/make_v1_6.py builds v1.6 from v1.5).
 - [ ] Contacts, if wanted (group 3): Evgen'ev / Bobkova group (PRJNA343313 vs PRJNA482728 genotypes), Amit / Schwartz labs
       (GSE202297 mouse IDs), PRJDB32235 and PRJDB38176 submitters (genotype labels; AD line and library protocol), PRJNA1208104
       authors (WT age), Mook-Jung lab (PRJEB32503 sample sheet).
