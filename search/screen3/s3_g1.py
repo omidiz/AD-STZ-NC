@@ -227,3 +227,9 @@ D3["GSE280738"].update(tier="R-2 (3 d daily + precipitated withdrawal; borderlin
 D3["GSE280738"]["note"] += " D-26: R-2 borderline."
 for k in ["GSE59927", "GSE280272", "GSE157726", "SUPP:eLife24771-HIP"]:
     D3[k]["note"] += " D-26: role exploratory -> primary-eligible (R-2 borderline)."
+
+# D-28 (researcher, 2026-10-29): nicotine records whose groups may be confounded with processing batch are kept, flagged BATCH
+# (CRA016632, GSE59927); an exception to protocol 6.1 to be written into protocol v1.6.
+D3["CRA016632"].update(dec="INCL", code="")
+D3["CRA016632"]["note"] += " D-28: reinstated by the researcher (kept with the BATCH flag); tier stays R-3 (CPP only), secondary cell."
+D3["GSE59927"]["note"] += " D-28: kept by the researcher with the BATCH flag."

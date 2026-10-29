@@ -147,6 +147,9 @@ if __name__ == "__main__":
         ("D-26", "Accepted (researcher, 2026-10-29); protocol v1.6 pending", "2026-10-29", "Nicotine tiers: 3-6 d of daily nicotine = R-2 with the "
          "BORDER flag (GSE59927 3-d and 5-d arms, PMID:39289039 3-d arm, GSE280272, GSE157726, SUPP:eLife24771-HIP, GSE280738); 5 d/wk schedules stay R-2 "
          "borderline (PMID:39574597, GSE142400); acute exposure only (a single dose or a few doses) = excluded, code X14 (GSE15774, GSE291083, GSE6614, GSE6388)."),
+        ("D-28", "Accepted (researcher, 2026-10-29); protocol v1.6 pending", "2026-10-29", "Nicotine records whose groups may be confounded with "
+         "processing batch are kept with the BATCH flag instead of being excluded: CRA016632 (injections and VTA dissection done batch-wise by group) and "
+         "GSE59927 (vehicle and nicotine arrays extracted on different dates). Exception to protocol 6.1."),
         ("Second reviewer", "None available (researcher, 2026-10-29)", "2026-10-29", "Screens 1-3 are single-reviewer so far; to be reported as a "
          "limitation unless a second reviewer checks the decisions later."),
     ]:
