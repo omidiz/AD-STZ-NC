@@ -126,12 +126,31 @@ if __name__ == "__main__":
     txt = "; ".join(f"{g}: {len(R[R.Group == g])} records, " + ", ".join(f"{int(cnt.loc[g].get(DEC3[k], 0))} {k.lower()}" for k in ("INCL", "UNC", "PEND", "EXCL"))
                     for g in cnt.index)
     R = R.drop(columns="Group")
-    row = ("Screen 3", "In progress (rodent arm; groups 1-2 done)", TODAY,
+    row = ("Screen 3", "Done (rodent arm, groups 1-3); researcher decided the unclear records", TODAY,
            f"{len(R)} records read (papers, repository files, funding, COI) — {txt}. "
            f"{n['Records with tobacco-industry affiliation or funding']} records with tobacco-industry links. Conventions: search/screen3/PROGRESS.md.")
     if row[0] in have:
         for j, v in enumerate(row, 1): dl.cell(have[row[0]], j).value = v
     else: dl.append(list(row))
+    ACC = "Accepted (researcher, 2026-10-29); protocol v1.6 pending"
+    for drow in [
+        ("D-24", ACC, "2026-10-29", "Mouse frontal cortex: the exact tissues FCX, PFC and mPFC stay separate cells (protocol 5.1; primary), and a pre-registered "
+         "'frontal-cortex family' meta-analysis that combines the three (tissue as moderator, leave-one-tissue-out) is also run and reported as "
+         "exploratory. Both analyses go into the OSF registration."),
+        ("D-25", "Decided (researcher, 2026-10-29): not adopted", "2026-10-29", "No sensitivity analysis without tobacco-industry-linked studies: all "
+         "studies are analysed together. Tobacco-industry links (protocol 7) stay recorded and reported (Screen3_Rodent: Tobacco_industry, flag TOB)."),
+        ("D-27", "Accepted (researcher, 2026-10-29); protocol v1.6 pending", "2026-10-29", "Multiplexed single-cell designs in which each genotype has its "
+         "own lane or library (GSE245391, GSE253581): included for sensitivity analyses only, never in a main signature."),
+        ("Model classes", "Decided (researcher, 2026-10-29)", "2026-10-29", "AAV-mediated human tau overexpression stays in the 'Tau' class (GSE223840, "
+         "GSE272794, GSE314950, GSE329170). App NL-G-F x hMAPT knock-in (humanised wild-type tau) stays in 'Combined' (GSE221712, GSE171095, "
+         "GSE262426, PRJNA1086227). APOE*4/Trem2*R47H knock-in alone is no protocol class."),
+        ("Second reviewer", "None available (researcher, 2026-10-29)", "2026-10-29", "Screens 1-3 are single-reviewer so far; to be reported as a "
+         "limitation unless a second reviewer checks the decisions later."),
+    ]:
+        have = {dl.cell(r, 1).value: r for r in range(1, dl.max_row + 1)}
+        if drow[0] in have:
+            for j, v in enumerate(drow, 1): dl.cell(have[drow[0]], j).value = v
+        else: dl.append(list(drow))
     rd = wb["README"]
     line = ("Screen3_Rodent / Screen3_Cells / Screen3_Summary: Screen 3 (papers and files) of the rodent arm, started 2026-10-29 with group 1 "
             "(records with a nicotine or smoke cell). One row per record (regimen, ND_tier, units, files, funding, COI, tobacco-industry link, flags); "

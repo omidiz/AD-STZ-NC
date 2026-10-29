@@ -109,8 +109,8 @@ The researcher accepted every proposal (override blocks at the end of the decisi
 Totals after Screen 3 (565 records): 525 include, 6 pending, 32 excluded, 2 linked, 0 unclear. The feasibility table is unchanged.
 
 ## Open items
-- [ ] Researcher: pre-specified sensitivity analysis without tobacco-industry-linked studies (proposal D-25). It removes the only
-      mouse PFC nicotine study and the only rat self-administration (R-1) study.
+- [x] Researcher 2026-10-29 (D-25, not adopted): no sensitivity analysis without tobacco-industry-linked studies; all studies are
+      analysed together. The links stay recorded and reported.
 - [ ] Researcher: tier rule for (a) < 7 d exposure with precipitated withdrawal (GSE280738) and (b) 5 d/wk schedules
       (PMID:39574597, GSE142400) (proposal D-26). Current labels are conservative.
 - [ ] Contacts: ask the C-05 group about PRJCA024389; optional note to C-18 (GSE319475 found; withdrawal testing of the sequenced mice).
@@ -123,8 +123,9 @@ Totals after Screen 3 (565 records): 525 include, 6 pending, 32 excluded, 2 link
       GSE171095, GSE262426, PRJNA1086227). The APOE*4/Trem2*R47H knock-in (part of GSE212606) is no protocol class and is not used.
 - [x] Researcher 2026-10-29 (D-27): multiplexed single-cell designs in which each genotype has its own lane or library (GSE245391,
       GSE253581) stay included for sensitivity use only.
-- [ ] Researcher: D-24 (frontal-cortex family as a pre-registered exploratory analysis; exact tissues stay primary) — explained again
-      2026-10-29, decision pending.
+- [x] Researcher 2026-10-29 (D-24): both analyses — FCX, PFC and mPFC as separate cells (primary, protocol 5.1) and a pre-registered
+      'frontal-cortex family' meta-analysis of the three together (tissue as moderator; reported as exploratory).
+- [ ] Protocol v1.6: write D-24, D-25 (not adopted), D-26 and D-27 into the protocol text after the D-26 decision.
 - [ ] Contacts, if wanted (group 3): Evgen'ev / Bobkova group (PRJNA343313 vs PRJNA482728 genotypes), Amit / Schwartz labs
       (GSE202297 mouse IDs), PRJDB32235 and PRJDB38176 submitters (genotype labels; AD line and library protocol), PRJNA1208104
       authors (WT age), Mook-Jung lab (PRJEB32503 sample sheet).
