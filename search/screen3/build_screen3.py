@@ -30,6 +30,14 @@ def load():
 if __name__ == "__main__":
     D3, B3, FL = load()
     r2 = pd.read_excel(OUT, "Screen2_Rodent", dtype=str).fillna("")
+    AUTO = pd.read_csv(HERE + "g3_auto.tsv", sep="\t", dtype=str).fillna("").set_index("Record_ID") if os.path.exists(HERE + "g3_auto.tsv") else pd.DataFrame()
+    CODE = {v: k for k, v in S2.ROLE.items() if k}
+    for rid, d in D3.items():   # group 3 decision files leave routine fields empty (None): filled from g3_auto.tsv / Screen 2
+        for k in ("paper", "source", "design", "units", "files", "quality", "funding", "coi", "tobacco"):
+            if d.get(k) is None: d[k] = AUTO.loc[rid, k] if rid in AUTO.index and k in AUTO.columns else ""
+        if d.get("role") is None: d["role"] = CODE.get(r2.loc[r2.Record_ID == rid, "Role (record)"].iloc[0], "")
+        d.setdefault("tier", ""); d["tier"] = d["tier"] or ""
+        if not d["tobacco"]: d["tobacco"] = "N"
     c2 = pd.read_excel(OUT, "Screen2_Cells", dtype=str).fillna("")
     missing = set(D3) - set(r2.Record_ID)
     assert not missing, missing
@@ -62,15 +70,17 @@ if __name__ == "__main__":
     R, C = pd.DataFrame(rows), pd.DataFrame(cells)
     # ---- summary ----
     GROUPS = {"s3_g1": "Group 1: records with a nicotine or smoke cell after Screen 2",
-              "s3_g2": "Group 2: AD records with a primary cell in a tissue that also has a primary nicotine study"}
+              "s3_g2": "Group 2: AD records with a primary cell in a tissue that also has a primary nicotine study",
+              "s3_g3": "Group 3: the remaining Screen 2-eligible and unclear records"}
+    R["Group"] = R.Screen3_batch.str.slice(0, 5)
     flow = []
     for g, lab in GROUPS.items():
-        sub = R[R.Screen3_batch == g]
+        sub = R[R.Group == g]
         if not len(sub): continue
         flow.append(("Input", lab, len(sub)))
         for k in DEC3: flow.append((f"Screen 3 ({g[-2:]})", DEC3[k], int((sub.Screen3_decision == DEC3[k]).sum())))
     for k, v in R["Role (Screen 3)"].value_counts().items(): flow.append(("Role after Screen 3 (all groups)", k, int(v)))
-    nic_r = R[R.Screen3_batch == "s3_g1"]
+    nic_r = R[R.Group == "s3_g1"]
     for k, v in nic_r.ND_tier.str.extract(r"^(R-\d|Smoke|Unknown)")[0].fillna("other").value_counts().items(): flow.append(("ND_tier (group 1, first label)", k, int(v)))
     flow.append(("Tobacco industry", "Records with tobacco-industry affiliation or funding", int((R.Tobacco_industry == "Y").sum())))
     for f in FL:
@@ -112,9 +122,10 @@ if __name__ == "__main__":
     dl = wb["Decision_Log"]; have = {dl.cell(r, 1).value: r for r in range(1, dl.max_row + 1)}
     if "Screen 3 (group 1)" in have: dl.delete_rows(have["Screen 3 (group 1)"]); have = {dl.cell(r, 1).value: r for r in range(1, dl.max_row + 1)}
     n = dict(zip(F.Item, F.n))
-    cnt = R.groupby("Screen3_batch").Screen3_decision.value_counts().unstack(fill_value=0)
-    txt = "; ".join(f"{g}: {len(R[R.Screen3_batch == g])} records, " + ", ".join(f"{int(cnt.loc[g].get(DEC3[k], 0))} {k.lower()}" for k in ("INCL", "UNC", "PEND"))
+    cnt = R.groupby("Group").Screen3_decision.value_counts().unstack(fill_value=0)
+    txt = "; ".join(f"{g}: {len(R[R.Group == g])} records, " + ", ".join(f"{int(cnt.loc[g].get(DEC3[k], 0))} {k.lower()}" for k in ("INCL", "UNC", "PEND", "EXCL"))
                     for g in cnt.index)
+    R = R.drop(columns="Group")
     row = ("Screen 3", "In progress (rodent arm; groups 1-2 done)", TODAY,
            f"{len(R)} records read (papers, repository files, funding, COI) — {txt}. "
            f"{n['Records with tobacco-industry affiliation or funding']} records with tobacco-industry links. Conventions: search/screen3/PROGRESS.md.")
