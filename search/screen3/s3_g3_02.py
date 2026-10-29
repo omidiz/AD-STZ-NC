@@ -50,3 +50,11 @@ D3 = {
 "PRJNA1036418": G("INCL", ["BEHAV"], "Anterior cingulate cortex; male 5xFAD vs WT littermates; 3 mo; behaviour tested."),
 "PRJNA1229537": G("UNC", ["LABEL", "NOPAPER"], "Runs titled sample1-12 without group labels (WT / 5XFAD / 5XFAD with Akt deletion)."),
 }
+
+# Researcher decisions on the unclear records, 2026-10-29 (all proposals accepted; see PROGRESS.md).
+D3['GSE219628'].update(dec='EXCL', code='X6')
+D3['GSE219628']["note"] += ' Researcher 2026-10-29: excluded: age- and substrain-unmatched ENCODE control.'
+D3['GSE219799'].update(dec='EXCL', code='X6')
+D3['GSE219799']["note"] += ' Researcher 2026-10-29: excluded: age-unmatched ENCODE control.'
+D3['PRJNA1229537'].update(dec='EXCL', code='X8')
+D3['PRJNA1229537']["note"] += ' Researcher 2026-10-29: excluded: group labels not recoverable.'

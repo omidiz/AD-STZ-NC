@@ -62,3 +62,7 @@ D3 = {
 "GSE262426": G("INCL", ["SEX", "ABS"], "snRNA of cortex + hippocampus, App NL-G-F x hMAPT DKI vs C57BL/6J WT, control-diet arms, 11.5 mo, 2 F + 2 M per group. Class kept as Combined, as for GSE221712 (hMAPT-KI is humanised WT tau: second-reviewer item). HFD arms not used. Paper is a bioRxiv preprint."),
 "GSE137782:MAVSKO": G("INCL", [], "Hippocampus, 3 wk after ICV-STZ vs ICV vehicle on MAVS-KO (4 v 3; two lanes per animal: merge per animal); D-22 background."),
 }
+
+# Researcher decisions on the unclear records, 2026-10-29 (all proposals accepted; see PROGRESS.md).
+D3['PRJEB32503'].update(dec='EXCL', code='X8')
+D3['PRJEB32503']["note"] += ' Researcher 2026-10-29: excluded: libraries cannot be assigned to groups.'

@@ -71,3 +71,7 @@ D3 = {
                paper="PMID 36378959 (Science 2022)", source="PubMed abstract + GEO metadata (PMID 41006292 reuses the young WT atlas)",
                funding="NIA, NICHD, NIDA, NINDS (NIH)", coi="Not in abstract"),
 }
+
+# Researcher decisions on the unclear records, 2026-10-29 (all proposals accepted; see PROGRESS.md).
+D3['PRJNA482728'].update(dec='INCL', code='', cells=["P:HIP|Amyloid:5xFAD|non-Tg littermates|2|3|bulk; male; young placebo arm only (labels agree with PRJNA343313); old arm not used; cohort=Hsp70 5XFAD (PRJNA343313, PRJNA482728)"])
+D3['PRJNA482728']["note"] += ' Researcher 2026-10-29: young NaCl arm only (labels agree in both deposits); old arm not used.'

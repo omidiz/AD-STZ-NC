@@ -73,3 +73,13 @@ D3 = {
                cells=["S:WB|Amyloid:5xFAD|WT C57BL/6 (3 mo)|4|4|EasySci-RNA single-nucleus, 3 mo, 2 M + 2 F per group; one multiplexed GSM, animals from the cell annotation"],
                paper="PMID 38036784 (Nat Genet 2023)", source=FT),
 }
+
+# Researcher decisions on the unclear records, 2026-10-29 (all proposals accepted; see PROGRESS.md).
+D3['PRJNA1275567'].update(dec='EXCL', code='X2')
+D3['PRJNA1275567']["note"] += ' Researcher 2026-10-29: excluded: no verifiable AD model.'
+D3['GSE302476'].update(dec='PEND', code='')
+D3['GSE302476']["note"] += " Researcher 2026-10-29: pending the paper's methods (PMID 41587665, via the university library) for species and model; X2 if unavailable."
+D3['PRJDB38176'].update(dec='EXCL', code='X2')
+D3['PRJDB38176']["note"] += ' Researcher 2026-10-29: excluded: AD line not named and RNA-seq library type follows genotype.'
+D3['PRJDB39384'].update(dec='EXCL', code='X6')
+D3['PRJDB39384']["note"] += ' Researcher 2026-10-29: excluded: no WT control group.'

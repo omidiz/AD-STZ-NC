@@ -52,3 +52,9 @@ D3 = {
 "GSE216081": G("INCL", [], "Cortex; female APP/PS1 vs WT; 8 mo; Sirt3-KO arms not used; SRA runs exist."),
 "GSE217430": G("INCL", ["BEHAV"], "Hippocampus; Tg2576 vs WT littermates; vehicle arms; behaviour tested before tissue."),
 }
+
+# Researcher decisions on the unclear records, 2026-10-29 (all proposals accepted; see PROGRESS.md).
+D3['PRJEB58851'].update(dec='EXCL', code='X11')
+D3['PRJEB58851']["note"] += " Researcher 2026-10-29: the E-MTAB-12515 SDRF gives the labels, but oAβ arms are all male and PBS ('none') arms all female (PVM and microglia RiboTag), so treatment is fully confounded with sex (protocol 6.1): excluded."
+D3['PRJNA604404'].update(dec='EXCL', code='X8')
+D3['PRJNA604404']["note"] += ' Researcher 2026-10-29: excluded: group labels not recoverable.'

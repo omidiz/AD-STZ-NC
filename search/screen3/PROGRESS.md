@@ -97,14 +97,27 @@ Feasibility after groups 1-3 (primary cells that passed Screen 3; no AD record i
 - Most AD cells are hippocampal (242 of the 544 group-3 cells), but mouse hippocampus has only exploratory (acute / R-3) and secondary
   nicotine cells, no primary one.
 
+## Researcher decisions on the 26 unclear records (2026-10-29)
+The researcher accepted every proposal (override blocks at the end of the decision files).
+- Pending (3): PRJCA024389 (C-05 reply), GSE303257 (paper not out), GSE302476 (methods of PMID 41587665 via the university library;
+  X2 if unavailable).
+- Included (3): PRJNA482728 (young placebo arm only, non-Tg 2 v Tg 3); PRJNA1208104 and GSE255004 as sensitivity-only secondary cells.
+- Excluded (20): X11 — CRA016632 (group = processing batch), GSE247390, PRJEB58851 (the E-MTAB-12515 SDRF gives the labels, but every
+  oAβ animal is male and every PBS animal female); X8 — PRJNA604404, PRJNA1229537, PRJDB32235, PRJEB32503 (labels not recoverable),
+  GSE295460, GSE313022, PRJDB36643 (region unknown or conflicting); X7 — GSE202297; X6 — GSE219628, GSE219799, GSE176725, GSE177619,
+  GSE149012, PRJDB39384, PRJEB91430; X2 — PRJNA1275567, PRJDB38176.
+Totals after Screen 3 (565 records): 525 include, 7 pending, 31 excluded, 2 linked, 0 unclear. The feasibility table is unchanged.
+
 ## Open items
 - [ ] Researcher: pre-specified sensitivity analysis without tobacco-industry-linked studies (proposal D-25). It removes the only
       mouse PFC nicotine study and the only rat self-administration (R-1) study.
 - [ ] Researcher: tier rule for (a) < 7 d exposure with precipitated withdrawal (GSE280738) and (b) 5 d/wk schedules
       (PMID:39574597, GSE142400) (proposal D-26). Current labels are conservative.
 - [ ] Contacts: ask the C-05 group about PRJCA024389; optional note to C-18 (GSE319475 found; withdrawal testing of the sequenced mice).
-- [ ] Second reviewer: all decisions of groups 1-3; first the 26 unclear records and the proposals written in their notes.
-- [ ] Researcher: is AAV-mediated human tau overexpression (PRJDB36643) part of the 'Tau' class, a class of its own, or out of scope?
+- [x] Researcher: the 26 unclear records (decided 2026-10-29, see above).
+- [ ] Second reviewer: all decisions of groups 1-3.
+- [ ] Researcher: is AAV-mediated human tau overexpression part of the 'Tau' class or a class of its own? PRJDB36643 is now excluded
+      for its unknown region; the question stays for the included AAV-tau records (GSE223840, GSE272794, GSE314950, GSE329170).
 - [ ] Researcher: App NL-G-F x hMAPT knock-in (humanised wild-type tau) is kept in the 'Combined' class (GSE221712, GSE171095,
       GSE262426, PRJNA1086227): confirm or move it to 'Amyloid'. The APOE*4/Trem2*R47H knock-in (part of GSE212606) is no protocol
       class and is not used.

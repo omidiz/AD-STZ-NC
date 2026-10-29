@@ -64,3 +64,11 @@ D3 = {
 "GSE246244": G("INCL", ["NOPAPER"], "PFA-fixed microdissected regions (Smart-seq2), 5xFAD vs WT, saline arms, 6 mo; 'animal id' links the regions of one mouse. 2E-peptide arms not used."),
 "GSE248245": G("INCL", [], "Hippocampus, female APP/PS1 vs WT littermates, 6 mo. TRE-A2A arms = D-22. One author sits on the SAB of Marvel Biosciences (A2AR antagonist)."),
 }
+
+# Researcher decisions on the unclear records, 2026-10-29 (all proposals accepted; see PROGRESS.md).
+D3['PRJDB32235'].update(dec='EXCL', code='X8')
+D3['PRJDB32235']["note"] += ' Researcher 2026-10-29: excluded: genotype labels not recoverable.'
+D3['GSE176725'].update(dec='EXCL', code='X6')
+D3['GSE176725']["note"] += ' Researcher 2026-10-29: excluded: age- and substrain-unmatched ENCODE control.'
+D3['GSE177619'].update(dec='EXCL', code='X6')
+D3['GSE177619']["note"] += ' Researcher 2026-10-29: excluded: age- and substrain-unmatched ENCODE control.'

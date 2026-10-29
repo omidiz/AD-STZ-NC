@@ -65,3 +65,7 @@ D3 = {
                cells=["P:CTX|Amyloid:APPPS1-21|WT littermates|11|6|vehicle arms; male; NovaSeq (GPL24247) subset only; dorsal cerebral cortex"]),
 "GSE185622": G("INCL", ["AGE", "FPKM"], "Hippocampus, 5xFAD;Apoe fl/fl vs Apoe fl/fl (both Cre-negative), 4 and 12 mo; TPM table + SRA. Csf1r-Cre arms = D-22."),
 }
+
+# Researcher decisions on the unclear records, 2026-10-29 (all proposals accepted; see PROGRESS.md).
+D3['PRJNA1208104'].update(dec='INCL', code='', role="S", cells=["S:HIP|Amyloid:AppNL-G-F|C57BL/6|4|8|SENSITIVITY ONLY: WT age unknown; young + old AppNL-G-F (4 + 4) vs one WT group; male", "S:HYP|Amyloid:AppNL-G-F|C57BL/6|4|8|SENSITIVITY ONLY: same design"])
+D3['PRJNA1208104']["note"] += ' Researcher 2026-10-29: sensitivity contrast only (WT age unknown); not in the main signature.'

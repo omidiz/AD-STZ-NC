@@ -68,3 +68,9 @@ D3 = {
 "GSE299030": G("INCL", ["ABS"], "CD11b+ brain myeloid cells, 5xFAD vs WT, no-stress arms, 3 v 3; the series file is a DESeq2 table: use SRA reads. Stress arms not used.",
                paper="PMID 41421732 (Brain Behav Immun 2026; title match)", source=AB),
 }
+
+# Researcher decisions on the unclear records, 2026-10-29 (all proposals accepted; see PROGRESS.md).
+D3['GSE247390'].update(dec='EXCL', code='X11')
+D3['GSE247390']["note"] += ' Researcher 2026-10-29: excluded: no matched gate or background.'
+D3['GSE255004'].update(dec='INCL', code='', role="S", cells=["S:HIP|Amyloid:5xFAD|WT|15|24|SENSITIVITY ONLY: both genotypes under 20 or 40 Hz flicker 1 h (exposure fixed)", "S:VCX|Amyloid:5xFAD|WT|14|24|SENSITIVITY ONLY: both under flicker"])
+D3['GSE255004']["note"] += ' Researcher 2026-10-29: sensitivity cell with the exposure fixed (both genotypes under the same flicker); not in the main signature.'

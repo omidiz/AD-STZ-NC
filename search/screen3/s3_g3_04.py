@@ -61,3 +61,7 @@ D3 = {
 "GSE329540": G("INCL", [], "Lateral-ventricle choroid plexus, male J20+ vs J20- littermates, 12-14 mo, at ZT6 and ZT18 (time as covariate). Young WT arms not used. One author chairs the SAB of Applied Cognition, Inc."),
 "GSE351037": G("INCL", ["NOPAPER", "SMALLN", "SEX"], "Hippocampus snRNA, 5xFAD vs WT, 6 mo, 1 F + 1 M per group. sEH-KO arms = D-22."),
 }
+
+# Researcher decisions on the unclear records, 2026-10-29 (all proposals accepted; see PROGRESS.md).
+D3['GSE202297'].update(dec='EXCL', code='X7')
+D3['GSE202297']["note"] += ' Researcher 2026-10-29: excluded: animals per group cannot be counted (no mouse ID per well).'

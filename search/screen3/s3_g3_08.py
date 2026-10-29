@@ -63,3 +63,7 @@ D3 = {
 "PRJEB106899": G("INCL", ["NOPAPER", "AGE"], "E-MTAB-16551: hippocampal formation, rTg4510 vs WT littermates at 2 and 4 mo (3 v 3 each)."),
 "PRJNA1293667": G("INCL", ["NOPAPER", "AGE"], "Hippocampus and olfactory bulb, male PS19 vs WT at 3, 6 and 9 mo (5 v 5 each). Olfactory epithelium X9."),
 }
+
+# Researcher decisions on the unclear records, 2026-10-29 (all proposals accepted; see PROGRESS.md).
+D3['PRJEB91430'].update(dec='EXCL', code='X6')
+D3['PRJEB91430']["note"] += ' Researcher 2026-10-29: excluded: the control carries humanised App NL, not WT App.'

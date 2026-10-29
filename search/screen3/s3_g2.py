@@ -174,3 +174,13 @@ D3 = {
 "PRJNA929111": R("INCL", "P", "None found", "BioProject and BioSample metadata", "APP/PS1 and WT, male, 8 mo; water arms; brain", "6 v 6 animals", "FASTQ (SRA)",
     "Not reported", "Not documented", "Not documented", ["NOPAPER", "REGION"], "Blueberry arm not used."),
 }
+
+# Researcher decisions on the unclear records, 2026-10-29 (all proposals accepted; see PROGRESS.md).
+D3['GSE149012'].update(dec='EXCL', code='X6')
+D3['GSE149012']["note"] += ' Researcher 2026-10-29: excluded: the WT group in GEO cannot be matched to any APP/PS1 age.'
+D3['GSE295460'].update(dec='EXCL', code='X8')
+D3['GSE295460']["note"] += ' Researcher 2026-10-29: excluded: region of the brain sections unknown, so the data fit no tissue cell.'
+D3['GSE313022'].update(dec='EXCL', code='X8')
+D3['GSE313022']["note"] += ' Researcher 2026-10-29: excluded: hippocampus vs frontal cortex conflict unresolved.'
+D3['PRJDB36643'].update(dec='EXCL', code='X8')
+D3['PRJDB36643']["note"] += ' Researcher 2026-10-29: excluded: brain region unknown (the AAV-tau class question stays open for the included AAV-tau records).'

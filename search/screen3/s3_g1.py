@@ -193,3 +193,11 @@ D3 = {
     "No competing interests", "N", ["SALT", "BORDER"],
     "Tier conflict: withdrawal precipitated (R-1 element) but exposure only 3 d (R-3). Conservative R-3 until the researcher sets a rule."),
 }
+
+# Researcher decisions on the unclear records, 2026-10-29 (all proposals accepted; see PROGRESS.md).
+D3['PRJCA024389'].update(dec='PEND', code='')
+D3['PRJCA024389']["note"] += ' Researcher 2026-10-29: pending the C-05 reply (paper, regimen, last-dose interval).'
+D3['GSE303257'].update(dec='PEND', code='')
+D3['GSE303257']["note"] += ' Researcher 2026-10-29: pending the paper (regimen undocumented).'
+D3['CRA016632'].update(dec='EXCL', code='X11')
+D3['CRA016632']["note"] += ' Researcher 2026-10-29: excluded: group fully confounded with processing batch (protocol 6.1).'
