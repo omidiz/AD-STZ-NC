@@ -15,7 +15,7 @@ FLAGS = {"TOB": "Tobacco-industry affiliation or funding", "ACUTE": "Tissue take
          "SEIZ": "Seizure-inducing nicotine dose", "PROC": "Processed scale only (no counts or raw reads)", "FPKM": "Repository matrix is FPKM/TPM: reprocess raw reads",
          "BATCH": "Possible group-batch confounding", "ABS": "Full text not accessible: abstract and repository metadata only",
          "NOPAPER": "No linked publication found", "QCN": "Authors removed samples at QC: our own QC at P3 (protocol 8.2)",
-         "NREPORT": "Last-dose-to-tissue interval not reported", "BORDER": "Tier borderline (5 d/wk or tier criteria conflict)",
+         "NREPORT": "Last-dose-to-tissue interval not reported", "BORDER": "Tier borderline (5 d/wk, or 3-6 d of daily nicotine per D-26)",
          "PDF": "Sample-level counts only in a PDF table", "FOOD": "Food restriction during the experiment"}
 RAT = "Rattus norvegicus"
 NIH = "NIH (USA)"
@@ -201,3 +201,29 @@ D3['GSE303257'].update(dec='PEND', code='')
 D3['GSE303257']["note"] += ' Researcher 2026-10-29: pending the paper (regimen undocumented).'
 D3['CRA016632'].update(dec='EXCL', code='X11')
 D3['CRA016632']["note"] += ' Researcher 2026-10-29: excluded: group fully confounded with processing batch (protocol 6.1).'
+
+# D-26 (researcher, 2026-10-29): 3-6 d of daily (repeated) nicotine = R-2 with the BORDER flag; acute exposure (a single dose or a few
+# doses within a day or two) = excluded (X14). The 5 d/wk schedules stay R-2 (borderline).
+B26 = "R-2 (3-6 d daily; borderline, D-26)"
+for k in ["GSE15774", "GSE291083", "GSE6614", "GSE6388"]:
+    D3[k].update(dec="EXCL", code="X14", role="E")
+    D3[k]["note"] += " D-26: acute exposure only (single or few doses), excluded."
+D3["GSE59927"].update(role="P", tier=B26, flags=D3["GSE59927"]["flags"] + ["BORDER", "BATCH"], cells=[
+    f"P:WB|Nic-repeated:nicotine 75 mg/kg/d oral gavage x 3 or 5 d (R-2 borderline, D-26)|time-matched water-gavage vehicle|6|5|DrugMatrix brain, CodeLink GPL5425; 0.25-d and 1-d arms (acute) not used; vehicle arrays extracted on another date than the nicotine arrays (batch)|{RAT}"])
+D3["GSE59927"]["note"] += (" D-26: 3-d and 5-d arms only (nicotine 2 + 3 v water 3 + 3). All water-vehicle arrays were extracted on 2002-03-29 and all"
+                           " nicotine arrays on 2002-04-16/17, so group may be confounded with processing batch (protocol 6.1; as in CRA016632).")
+D3["PMID:39289039"].update(tier="R-2 (18 d) / R-2 borderline (3 d, D-26)", flags=D3["PMID:39289039"]["flags"] + ["BORDER"], cells=[
+    "P:mPFC|Nic-repeated:nicotine tartrate 0.5 mg/kg i.p. daily x 18 d; mPFC 65 min after the last dose|saline|6|6|C57BL/6JJcl 9-11 wk; 3F+3M; PRJDB17923",
+    "S:mPFC|Nic-repeated:nicotine tartrate 0.5 mg/kg i.p. daily x 3 d (R-2 borderline, D-26); mPFC 65 min after the last dose|saline|6|6|same study as the 18-d primary arm (not a second study); 3F+3M"])
+D3["GSE280272"].update(role="P", tier=B26, flags=D3["GSE280272"]["flags"] + ["BORDER"], cells=[
+    "P:NAc|Nic-repeated:nicotine, 4-day exposure (dose per paper; R-2 borderline, D-26)|saline|4|4|C57BL/6 male; animal mapping pending"])
+D3["GSE157726"].update(role="P", tier=B26, flags=D3["GSE157726"]["flags"] + ["BORDER"], cells=[
+    f"P:VTA|Nic-repeated:nicotine 0.4 mg/kg daily x 4 d (R-2 borderline, D-26); tissue 2 wk later|saline|16|16|F1 F344 x BN (reciprocal); 8M+8F|{RAT}",
+    f"P:NAc-core|Nic-repeated:nicotine 0.4 mg/kg daily x 4 d (R-2 borderline, D-26); tissue 2 wk later|saline|16|16|same animals|{RAT}",
+    f"P:NAc-shell|Nic-repeated:nicotine 0.4 mg/kg daily x 4 d (R-2 borderline, D-26); tissue 2 wk later|saline|16|16|same animals|{RAT}"])
+D3["SUPP:eLife24771-HIP"].update(role="P", tier=B26, flags=D3["SUPP:eLife24771-HIP"]["flags"] + ["BORDER"], cells=[
+    "P:HIP|Nic-withdrawal:oral nicotine 6 d (R-2 borderline, D-26) + about 19 h withdrawal|naive|8|7|per-animal ppm (eLife supplementary file 1); male offspring of control (TA) fathers"])
+D3["GSE280738"].update(tier="R-2 (3 d daily + precipitated withdrawal; borderline, D-26)")
+D3["GSE280738"]["note"] += " D-26: R-2 borderline."
+for k in ["GSE59927", "GSE280272", "GSE157726", "SUPP:eLife24771-HIP"]:
+    D3[k]["note"] += " D-26: role exploratory -> primary-eligible (R-2 borderline)."

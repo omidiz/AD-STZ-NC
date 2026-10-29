@@ -89,7 +89,11 @@ GSE296091 is TRDRP, a public tobacco-tax fund).
   3xTg background where the repository says C57BL/6 (GSE214406, PRJEB105554). Tissue codes HIP+CTX (2 cells) and CTX+HIP are the
   same tissue.
 
-Feasibility after groups 1-3 (primary cells that passed Screen 3; no AD record is left unscreened):
+After D-26 (2026-10-29): mouse hippocampus gains a primary nicotine cell — SUPP:eLife24771-HIP (6 d oral nicotine + about 19 h
+withdrawal; R-2 borderline; per-animal ppm table only) v 153 AD studies (amyloid 103, tau 34, combined 16, other 5); mouse NAc
+nicotine k=3 (repeated); rat VTA, NAc core/shell and whole brain gain nicotine cells without AD studies.
+
+Feasibility after groups 1-3 (before D-26; primary cells that passed Screen 3; no AD record is left unscreened):
 - mouse whole brain: nicotine 2 v AD 27 (amyloid 20, combined 5, tau 3);
 - mouse FCX 1 v 9; mouse PFC 1 v 7 (the only nicotine study is tobacco-linked); mouse mPFC 1 v 2; rat HIP 1 v 6
   (Aβ injection 2, amyloid 2, ICV-STZ 2);
@@ -111,8 +115,12 @@ Totals after Screen 3 (565 records): 525 include, 6 pending, 32 excluded, 2 link
 ## Open items
 - [x] Researcher 2026-10-29 (D-25, not adopted): no sensitivity analysis without tobacco-industry-linked studies; all studies are
       analysed together. The links stay recorded and reported.
-- [ ] Researcher: tier rule for (a) < 7 d exposure with precipitated withdrawal (GSE280738) and (b) 5 d/wk schedules
-      (PMID:39574597, GSE142400) (proposal D-26). Current labels are conservative.
+- [x] Researcher 2026-10-29 (D-26): 3-6 d of daily nicotine = R-2 with BORDER (GSE59927 3-d/5-d arms, PMID:39289039 3-d arm, GSE280272,
+      GSE157726, SUPP:eLife24771-HIP, GSE280738); 5 d/wk stays R-2 borderline; acute only (single or few doses) = excluded, new code X14
+      (GSE15774, GSE291083, GSE6614, GSE6388). Group 1 now: 23 include, 5 pending, 5 excluded.
+- [ ] Researcher: GSE59927 — all water-vehicle arrays were extracted on another date than the nicotine arrays (possible batch
+      confounding, as in CRA016632, which was excluded). Keep with the BATCH flag or exclude (X11)? No rat whole-brain AD study exists.
+- [ ] Pending CPP records (PRJNA1521358, PRJNA1533848): set the tier by D-26 once the regimen is known.
 - [ ] Contacts: ask the C-05 group about PRJCA024389; optional note to C-18 (GSE319475 found; withdrawal testing of the sequenced mice).
 - [x] Researcher: the 26 unclear records (decided 2026-10-29, see above).
 - [ ] Second reviewer: none available for now (researcher, 2026-10-29). Screening is single-reviewer so far: report it as a
@@ -125,7 +133,7 @@ Totals after Screen 3 (565 records): 525 include, 6 pending, 32 excluded, 2 link
       GSE253581) stay included for sensitivity use only.
 - [x] Researcher 2026-10-29 (D-24): both analyses — FCX, PFC and mPFC as separate cells (primary, protocol 5.1) and a pre-registered
       'frontal-cortex family' meta-analysis of the three together (tissue as moderator; reported as exploratory).
-- [ ] Protocol v1.6: write D-24, D-25 (not adopted), D-26 and D-27 into the protocol text after the D-26 decision.
+- [ ] Protocol v1.6: write D-24, D-25 (not adopted), D-26 and D-27 into the protocol text (4.1 tiers, 5.1, 9.x, exclusion code X14).
 - [ ] Contacts, if wanted (group 3): Evgen'ev / Bobkova group (PRJNA343313 vs PRJNA482728 genotypes), Amit / Schwartz labs
       (GSE202297 mouse IDs), PRJDB32235 and PRJDB38176 submitters (genotype labels; AD line and library protocol), PRJNA1208104
       authors (WT age), Mook-Jung lab (PRJEB32503 sample sheet).

@@ -144,6 +144,9 @@ if __name__ == "__main__":
         ("Model classes", "Decided (researcher, 2026-10-29)", "2026-10-29", "AAV-mediated human tau overexpression stays in the 'Tau' class (GSE223840, "
          "GSE272794, GSE314950, GSE329170). App NL-G-F x hMAPT knock-in (humanised wild-type tau) stays in 'Combined' (GSE221712, GSE171095, "
          "GSE262426, PRJNA1086227). APOE*4/Trem2*R47H knock-in alone is no protocol class."),
+        ("D-26", "Accepted (researcher, 2026-10-29); protocol v1.6 pending", "2026-10-29", "Nicotine tiers: 3-6 d of daily nicotine = R-2 with the "
+         "BORDER flag (GSE59927 3-d and 5-d arms, PMID:39289039 3-d arm, GSE280272, GSE157726, SUPP:eLife24771-HIP, GSE280738); 5 d/wk schedules stay R-2 "
+         "borderline (PMID:39574597, GSE142400); acute exposure only (a single dose or a few doses) = excluded, code X14 (GSE15774, GSE291083, GSE6614, GSE6388)."),
         ("Second reviewer", "None available (researcher, 2026-10-29)", "2026-10-29", "Screens 1-3 are single-reviewer so far; to be reported as a "
          "limitation unless a second reviewer checks the decisions later."),
     ]:
@@ -151,6 +154,11 @@ if __name__ == "__main__":
         if drow[0] in have:
             for j, v in enumerate(drow, 1): dl.cell(have[drow[0]], j).value = v
         else: dl.append(list(drow))
+    xc = wb["Exclusion_Codes"]; codes = {xc.cell(r, 1).value: r for r in range(1, xc.max_row + 1)}
+    x14 = ("X14", "Acute nicotine exposure only (a single dose or a few doses)", "D-26 (2026-10-29); applied at Screen 3")
+    if "X14" in codes:
+        for j, v in enumerate(x14, 1): xc.cell(codes["X14"], j).value = v
+    else: xc.append(list(x14))
     rd = wb["README"]
     line = ("Screen3_Rodent / Screen3_Cells / Screen3_Summary: Screen 3 (papers and files) of the rodent arm, started 2026-10-29 with group 1 "
             "(records with a nicotine or smoke cell). One row per record (regimen, ND_tier, units, files, funding, COI, tobacco-industry link, flags); "
