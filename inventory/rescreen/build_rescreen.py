@@ -99,7 +99,7 @@ for name in ["Prior_Candidates", "Prior_v19_Rescreen", "Rescreen_Summary", "Deci
             if v in fill:
                 for c in ws[r][:6]: c.fill = PatternFill("solid", fgColor=fill[v])
 order = ["README", "Prior_Candidates", "Prior_v19_Rescreen", "Rescreen_Summary", "Decision_Log", "Decision_Terms", "Exclusion_Codes", "Contact_Log_v19", "Search_Log", "Rodent_Screening"]
-wb._sheets = [wb[s] for s in order]
+wb._sheets = [wb[s] for s in order] + [ws for ws in wb._sheets if ws.title not in order]   # keep later-stage sheets
 rd = wb["README"]
 _have = {rd.cell(r, 1).value for r in range(1, rd.max_row + 1)}
 for _line in ["Prior_Candidates / Prior_v19_Rescreen: step 1 (2026-10-28) — all 227 records of the previous inventory (v19) re-screened under protocol v1.3 (+ D-20–D-22, v1.4); candidates listed separately.",

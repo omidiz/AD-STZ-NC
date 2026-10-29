@@ -31,18 +31,25 @@ Conventions:
 - Background mismatch (e.g. 3xTg B6;129 vs C57BL/6J) is kept and flagged for a sensitivity analysis.
 - Mirrors (GSA ↔ DDBJ ↔ GEO) → one record kept, the other LINK (X10).
 
-Result (2026-10-29): 496 eligible (P 262, S 205, E 11, M 18) | 67 unclear | 27 pending | 7 supporting | 15 linked | 328 excluded
+Result (2026-10-29): 497 eligible (P 263, S 205, E 11, M 18) | 67 unclear | 26 pending | 7 supporting | 15 linked | 328 excluded
 (X11 178, X2 48, X3 43, X7 32, X6 12, X9 11, X8 2, X4 1, X12 1). 712 cells.
 
 Feasibility (eligible primary cells, same species and exact tissue):
 - Nicotine side is the bottleneck: mouse NAc 2 studies; mouse FCX, PFC, mPFC, IPN, MHb 1 each; rat HIP, PFC, STR, PVN, NAc 1 each.
   Mouse hippocampus: no primary nicotine study yet (1 pending author data; 5 exploratory/secondary).
 - AD side: mouse amyloid HIP 97 studies, CTX 38, tau HIP 30, combined HIP 16; rat ICV-STZ HIP 2.
-- Primary overlap cells today: mouse FCX (1 nicotine v 10 AD), mouse PFC (1 v 6), mouse mPFC (1 v 2), rat HIP (1 v 6).
+- Primary overlap cells today: mouse FCX (1 nicotine v 10 AD), mouse PFC (1 v 6), mouse mPFC (1 v 2), rat HIP (1 v 6),
+  mouse whole brain (1 v 31 AD studies: amyloid 22, tau 5, combined 5; one study has two classes).
+
+Author replies applied (2026-10-29):
+- C-08 PRJNA910147: author confirmed whole brain, C1–C3 control v N1–N3 nicotine → PEND → ELIG (P:WB 3 v 3).
+- C-10 PMID:17234382 / PMID:16814262: first author has no archive; Prof. Fryxell not yet answered → stay PEND.
 
 Open items:
 - [ ] Researcher decision: frontal-cortex family (FCX / PFC / mPFC) as separate exact tissues or one rodent cell (proposal D-24).
-- [ ] Contact_Log: 27 pending records (author data requests C-03 … C-12).
+- [ ] Contact_Log (contacts/contact_log.tsv): 26 pending records; 25 have a contact (C-03 to C-22; reminders and new requests sent
+      2026-10-29; next check 2026-11-05 to 11-08). PRJCA033262 awaits GSA release (2026-12-05). C-10 follow-up to Prof. Fryxell drafted.
+      Screen2_Rodent.Contact_ID links each record to its contact.
 - [ ] Second reviewer: all UNC + random 20 % of exclusions.
 - [ ] Screen 3: papers and files (counts/raw), animal-level independence, confounders, regimen tiers (R-1/R-2/R-3).
 - [ ] SuperSeries expansion check; Europe PMC re-run (HTTP 503 at Screen 1).

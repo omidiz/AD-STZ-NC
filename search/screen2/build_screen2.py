@@ -15,6 +15,7 @@ from openpyxl.utils import get_column_letter
 
 HERE = os.path.dirname(os.path.abspath(__file__)) + "/"
 OUT = HERE + "../../inventory/ND-AD_Inventory_v1.xlsx"
+CONTACTS = HERE + "../../contacts/contact_log.tsv"
 TODAY = "2026-10-29"
 ROLE = {"P": "Primary-eligible", "S": "Secondary", "E": "Exploratory (acute / R-3)", "M": "miRNA stream", "": ""}
 DEC = {"ELIG": "Eligible → Screen 3 (paper + files)", "UNC": "Unclear → Screen 3 + second reviewer", "PEND": "Pending (data / author)",
@@ -73,6 +74,10 @@ if __name__ == "__main__":
     assert not missing, f"{len(missing)} records without a Screen 2 decision, e.g. {missing[:10]}"
     extra = set(D) - {b["Record_ID"] for b in base}
     assert not extra, f"decisions for records outside the Screen 2 input: {sorted(extra)[:10]}"
+    cmap = {}   # record ID -> Contact_IDs (contacts/contact_log.tsv)
+    if os.path.exists(CONTACTS):
+        for cid, st in pd.read_csv(CONTACTS, sep="\t", dtype=str).fillna("")[["Contact_ID", "Study (inventory ID)"]].itertuples(index=False):
+            for rid in re.findall(r"(?:PMID:\d+|LIT:[\w-]+|[A-Z]{2,5}\d{5,})", st): cmap.setdefault(rid, []).append(cid)
     rows, cells = [], []
     for b in base:
         dec, code, role, cl, note = D[b["Record_ID"]]
@@ -85,7 +90,7 @@ if __name__ == "__main__":
                           "Study": p["Cohort"] or b["Record_ID"], "ND_tier": b["ND_tier"] if p["Class"].startswith(("Nic", "Smoke")) else ""})
         rows.append({**b, "Screen2_decision": DEC[dec], "Screen2_code": code, "Role (record)": ROLE[role], "N_cells": len(pcs),
                      "Cells": "; ".join(f"{p['Tissue_code']} {p['Class']}:{p['Model / regimen']} vs {p['Control']} {p['n_control']}v{p['n_case']}" for p in pcs),
-                     "Screen2_note": note, "Screen2_batch": B[b["Record_ID"]],
+                     "Screen2_note": note, "Screen2_batch": B[b["Record_ID"]], "Contact_ID": ", ".join(cmap.get(b["Record_ID"], [])),
                      "Next_step": {"ELIG": "Screen 3: paper + files (counts/raw), independence, confounders", "UNC": "Screen 3 + second reviewer",
                                    "PEND": "Contact_Log / await release", "EXCL": "—", "LINK": "Counted under source record", "SUPP": "Evidence map only"}[dec]})
     R, C = pd.DataFrame(rows), pd.DataFrame(cells)
