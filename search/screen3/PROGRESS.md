@@ -49,12 +49,69 @@ Feasibility after groups 1-2 (primary cells that passed Screen 3):
 - mouse whole brain: nicotine 2 v AD 26 (amyloid 19, combined 5, tau 3);
 - mouse FCX 1 v 9; mouse PFC 1 v 6; mouse mPFC 1 v 2; rat HIP 1 v 6.
 
+## Group 3 — 472 remaining records (2026-10-29)
+AD records in tissues without a primary nicotine study, secondary and miRNA cells, and the Screen 2 'unclear' records.
+Decisions: s3_g3_01.py ... s3_g3_12.py (40 records per batch, 32 in batch 12). Sources: linked papers (Europe PMC or NCBI full text where
+open, otherwise the abstract), GEO / ENA / DDBJ / CNGB / NGDC sample labels, SRA and ENA run tables, and design or barcode sheets from
+the repositories (header rows and sample columns only).
+Result: 440 include, 19 unclear, 11 excluded, 2 linked (X10), none pending. Included records by role: P 206, S 218, M 16; 544 cells
+(amyloid 380, tau 114, combined 40, Aβ injection 5, tau seeding 3, ICV-STZ 2). No tobacco-industry links (the 'tobacco' hint in
+GSE296091 is TRDRP, a public tobacco-tax fund).
+- Unclear, labels missing: PRJEB58851 (oAβ / PBS; check the E-MTAB-12515 SDRF), PRJNA604404 (9 runs under one BioSample),
+  PRJNA1229537 (runs named sample1-12), PRJDB32235 (choroid-plexus scRNA without genotype), PRJEB32503 (12 microglia libraries,
+  Baik et al. 2019; X8 if no sample sheet).
+- Unclear, mouse identity or model unknown: GSE202297 (MARS-seq wells without mouse ID), PRJNA1275567 (line and the 'OL' / 'C' arms
+  not defined; X2 if unresolved), GSE302476 (GEO says rat, titles say mouse; injection model not named; probable paper PMID 41587665
+  not open), PRJDB38176 (AD line not named; RNA-seq library type follows genotype, MeRIP input 2 v 2 usable), PRJDB39384 (no WT
+  group code; proposed X6).
+- Unclear, control mismatch: GSE219628, GSE219799, GSE176725, GSE177619 (ENCODE WT donors of another substrain or age; proposed X6),
+  PRJNA1208104 (age of the single WT group), PRJNA482728 (genotypes of 4 old mice conflict with PRJNA343313; proposal: young arm only,
+  Tg 3 v non-Tg 2), GSE247390 (no matched gate or background; proposed X11), GSE255004 (WT only under flicker; proposal: sensitivity
+  cell under the shared exposure), PRJEB91430 (control is App NL, not WT App; secondary cell or X6).
+- Excluded: X7 — GSE127884, GSE209583, GSE300383, GSE287555 (one unit per group), GSE273040 (patch-seq cells without animal identity);
+  X6 — GSE97113 (5XFAD only), GSE294900 (AD arm without a matched WT); X11 — GSE291086, GSE296026 (every mouse carries 5xFAD),
+  PRJDB38435 (projection-defined neuron types, no AD contrast); X2 — GSE291092 (Abca7 KO without an AD model).
+- Linked (X10): PRJNA343313 -> PRJNA482728 and PRJEB105099 -> PRJEB105554 (identical runs re-deposited).
+- Resolved from papers or sheets: model named (GSE236731 APP23; GSE200942 Tg2576, not the Arctic48 of the strain field; GSE164415,
+  GSE290949, CNP0001317, CNP0004099, PRJNA1050005, PRJNA1063634 5xFAD; PRJNA1327335 APP/PS1); animals separated from design or
+  barcode sheets (GSE98969, GSE165306, GSE240950, GSE255965, GSE290076, GSE329430, GSE212606); GSE271074 (both groups carry the
+  Trem2 reporter); GSE278032 and PRJCA016280 (MeRIP input libraries).
+- New flags: PROC (processed scale only), FRACT (sorted sub-fraction), PANEL (targeted panel), INPUT (MeRIP/ChIP input libraries).
+  Most frequent flags (records): abstract only 110, several ages 102, both sexes 88, no paper found 60, < 3 animals per group 50,
+  pharma/biotech-run 49, control not littermates 38, labels inconsistent 32, background mismatch 16, pools 13, shared animals 10.
+- Industry hints cleared as false: 'Roche' = Rochester (University of Rochester, Mayo Clinic Rochester), 'gsk' = Forschungskredit,
+  'Boehringer' = Boehringer Ingelheim Fonds, 'Takeda' = Takeda Science Foundation (but D.H.G. had Takeda research funding:
+  GSE89979, GSE89983, GSE90693), 'Servier' = equipment acknowledgement.
+- Lane follows genotype in two multiplexed scRNA records (GSE245391 at 3 mo, GSE253581): included with BATCH, sensitivity use only.
+- To check at P3 (details in the notes): exact model or control line (GSE93179, GSE261698, PRJDB40931, CNP0004099), WT identity of
+  'Ctrl' / 'W' groups (GSE331294, PRJNA1327335), control ages (GSE226093), whether replicates are animals (GSE224647, GSE93824),
+  bulk vs neurons (GSE140286), acute isolation vs culture (GSE229620), capture areas per animal (GSE233208), age (GSE231604), the
+  3xTg background where the repository says C57BL/6 (GSE214406, PRJEB105554). Tissue codes HIP+CTX (2 cells) and CTX+HIP are the
+  same tissue.
+
+Feasibility after groups 1-3 (primary cells that passed Screen 3; no AD record is left unscreened):
+- mouse whole brain: nicotine 2 v AD 27 (amyloid 20, combined 5, tau 3);
+- mouse FCX 1 v 9; mouse PFC 1 v 7 (the only nicotine study is tobacco-linked); mouse mPFC 1 v 2; rat HIP 1 v 6
+  (Aβ injection 2, amyloid 2, ICV-STZ 2);
+- nicotine without a primary AD study: mouse NAc (k=2), IPN, MHb; rat NAc (self-administration), PFC, striatum.
+- Most AD cells are hippocampal (242 of the 544 group-3 cells), but mouse hippocampus has only exploratory (acute / R-3) and secondary
+  nicotine cells, no primary one.
+
 ## Open items
 - [ ] Researcher: pre-specified sensitivity analysis without tobacco-industry-linked studies (proposal D-25). It removes the only
       mouse PFC nicotine study and the only rat self-administration (R-1) study.
 - [ ] Researcher: tier rule for (a) < 7 d exposure with precipitated withdrawal (GSE280738) and (b) 5 d/wk schedules
       (PMID:39574597, GSE142400) (proposal D-26). Current labels are conservative.
 - [ ] Contacts: ask the C-05 group about PRJCA024389; optional note to C-18 (GSE319475 found; withdrawal testing of the sequenced mice).
-- [ ] Second reviewer: all group 1 and group 2 decisions.
+- [ ] Second reviewer: all decisions of groups 1-3; first the 26 unclear records and the proposals written in their notes.
 - [ ] Researcher: is AAV-mediated human tau overexpression (PRJDB36643) part of the 'Tau' class, a class of its own, or out of scope?
-- [ ] Group 3: the remaining Screen 2-eligible and unclear records (AD records in tissues without a nicotine study, secondary cells).
+- [ ] Researcher: App NL-G-F x hMAPT knock-in (humanised wild-type tau) is kept in the 'Combined' class (GSE221712, GSE171095,
+      GSE262426, PRJNA1086227): confirm or move it to 'Amyloid'. The APOE*4/Trem2*R47H knock-in (part of GSE212606) is no protocol
+      class and is not used.
+- [ ] Researcher: rule for multiplexed single-cell designs in which each genotype has its own lane or library (proposal D-27;
+      GSE245391, GSE253581): sensitivity use only, as now, or exclusion as confounded (protocol 6.1).
+- [ ] Contacts, if wanted (group 3): Evgen'ev / Bobkova group (PRJNA343313 vs PRJNA482728 genotypes), Amit / Schwartz labs
+      (GSE202297 mouse IDs), PRJDB32235 and PRJDB38176 submitters (genotype labels; AD line and library protocol), PRJNA1208104
+      authors (WT age), Mook-Jung lab (PRJEB32503 sample sheet).
+- [x] Group 3: the remaining Screen 2-eligible and unclear records (done 2026-10-29).
+- [ ] Next stages: human arm search and the P0 gate; SuperSeries check; Europe PMC re-run; OSF registration before any DE analysis.
