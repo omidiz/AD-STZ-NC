@@ -1,11 +1,11 @@
 # Screen 2 (sample metadata) — batch s2_01. Format: ID: (decision, code, role, [cells], note); see build_screen2.py.
 D = {
-"GSE107962": ("ELIG", "", "M", ["M:WB|Smoke:mainstream cigarette smoke ≤8 wk|sham|2|2|miRNA array; brain part only"], "Brain 2 v 2 (sexes mixed); other organs/fluids X9."),
+"GSE107962": ("ELIG", "", "M", ["M:WB|Smoke:mainstream cigarette smoke ≤8 wk|sham|2|2|miRNA array; brain part only|Mus musculus"], "Brain 2 v 2 (sexes mixed); other organs/fluids X9."),
 "GSE59927": ("ELIG", "", "E", ["E:WB|Nic-acute:nicotine 75 mg/kg/d oral gavage, 0.25–5 d|water-gavage vehicle|7|10|DrugMatrix brain, CodeLink GPL5425; R-3"],
              "DrugMatrix SuperSeries: use the brain SubSeries (GPL5425); nicotine 0.25 d 2, 1 d 3, 3 d 2, 5 d 3 vs water vehicle 1/3/3 (CMC-vehicle brains also on GPL5425)."),
 "GSE150694": ("EXCL", "X7", "", [], "Olfactory bulb: smoke solution only within methimazole-damage background; one pooled RNA per group run twice (technical) — no independent units; nasal mucosa X9."),
 "GSE129051": ("ELIG", "", "P", ["P:HIP|Abeta-inj:Aβ1-42 (rat)|sham|3|3|mRNA array; male SD"], "SubSeries of GSE129055."),
-"GSE129053": ("ELIG", "", "M", ["M:HIP|Abeta-inj:Aβ1-42 (rat)|sham|3|3|miRNA array"], "Same hippocampi as GSE129051 (miRNA layer)."),
+"GSE129053": ("ELIG", "", "M", ["M:HIP|Abeta-inj:Aβ1-42 (rat)|sham|3|3|miRNA array|Rattus norvegicus"], "Same hippocampi as GSE129051 (miRNA layer)."),
 "GSE206799": ("EXCL", "X3", "", [], "Acute hippocampal slices exposed to Aβ1-42 ex vivo (CSP-TTK21 study) — not an in-vivo model."),
 "GSE269121": ("EXCL", "X11", "", [], "Mouse arms are treatment-only (SM03 vs IgG1 in Aβ-injected hCD22-Tg; sCD22 vs PBS); no Aβ-vs-sham contrast; human cells X3."),
 "GSE169478": ("ELIG", "", "P", ["P:WB|Tau:P301S|WT|6|5|normoxia arms; brain; mixed B6×BALB/c"], "Class corrected: P301S transgenic (tau), not seeding injection; hypoxia arms not used."),

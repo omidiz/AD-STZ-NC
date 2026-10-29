@@ -6,7 +6,7 @@
 -> nongeo_samples.tsv.gz
 Usage: python3 fetch_nongeo_samples.py <cache_dir>
 """
-import csv, gzip, html, io, json, os, re, sys, time, urllib.parse, urllib.request
+import csv, gzip, hashlib, html, io, json, os, re, sys, time, urllib.parse, urllib.request
 import xml.etree.ElementTree as ET
 import pandas as pd
 
@@ -28,6 +28,7 @@ def get(url, binary=False):
             r = urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=120).read()
             return r if binary else r.decode("utf-8", "replace")
         except Exception as e:
+            if getattr(e, "code", None) == 404: raise RuntimeError(f"{url}: 404")
             err = e; time.sleep(2 ** i)
     raise RuntimeError(f"{url}: {err}")
 
@@ -50,6 +51,26 @@ def biosample_attrs(accs):
                                        "attrs": " || ".join(f"{k}: {v}" for k, v in at.items() if v and v.lower() not in
                                                             ("not applicable", "missing", "not collected", "na", "n/a", "none"))}
     return out
+
+def ena_attrs(accs):
+    """BioSamples registered at EBI/DDBJ (SAMEA/SAMD) are not returned by NCBI efetch: read them from the ENA browser API."""
+    def make():
+        out, xml = {}, []
+        for i in range(0, len(accs), 50):
+            try:
+                xml.append(get("https://www.ebi.ac.uk/ena/browser/api/xml/" + ",".join(accs[i:i + 50])))
+            except RuntimeError:   # one unknown accession fails the whole request: retry one by one
+                for a in accs[i:i + 50]:
+                    try: xml.append(get("https://www.ebi.ac.uk/ena/browser/api/xml/" + a))
+                    except RuntimeError: pass
+        for x in xml:
+            for s in ET.fromstring(x).findall("SAMPLE"):
+                bs = next((e.text for e in s.findall(".//EXTERNAL_ID") if e.get("namespace") == "BioSample"), s.get("accession"))
+                at = [f"{a.findtext('TAG')}: {a.findtext('VALUE')}" for a in s.findall(".//SAMPLE_ATTRIBUTE")
+                      if a.findtext("TAG") and a.findtext("VALUE") and not a.findtext("TAG").startswith("ENA-")]
+                out[bs] = {"bs_title": s.findtext("TITLE") or "", "sample_name": s.get("alias") or "", "attrs": " || ".join(at)}
+        return out
+    return cached("ena_attrs_" + hashlib.md5(",".join(accs).encode()).hexdigest()[:12], make) if accs else {}
 
 def insdc(prj):
     def make():
@@ -169,6 +190,10 @@ if __name__ == "__main__":
         except Exception as e:
             print("FAILED", acc, e, file=sys.stderr); rows = []
         if not rows: rows = [{"unit": "", "title": "(no sample-level records returned)"}]
+        miss = sorted({r["unit"] for r in rows if not r.get("attrs") and r.get("unit", "").startswith(("SAMEA", "SAMD", "ERS", "DRS"))})
+        ena = ena_attrs(miss)
+        for r in rows:
+            if not r.get("attrs") and r.get("unit") in ena: r.update(ena[r["unit"]])
         out += [{"record": acc, "repository": repo, **r} for r in rows]
         print(acc, len(rows), file=sys.stderr, flush=True)
     pd.DataFrame(out).to_csv(HERE + "nongeo_samples.tsv.gz", sep="\t", index=False, compression="gzip")

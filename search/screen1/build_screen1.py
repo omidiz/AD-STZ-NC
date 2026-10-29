@@ -209,8 +209,9 @@ with pd.ExcelWriter(OUT, engine="openpyxl", mode="a", if_sheet_exists="overlay")
 wb = load_workbook(OUT)
 sl = wb["Search_Log"]
 keep = [list(r) for r in sl.iter_rows(min_row=2, max_row=13, values_only=True)]      # S-01 … S-12 as logged before
+later = [list(r) for r in sl.iter_rows(min_row=14, values_only=True) if str(r[7] or "").startswith("Screen 2 check")]   # rows added by later stages
 sl.delete_rows(2, sl.max_row)
-for row in keep + slog: sl.append(row)
+for row in keep + slog + later: sl.append(row)
 dl = wb["Decision_Log"]
 have = {dl.cell(r, 1).value: r for r in range(1, dl.max_row + 1)}
 if "D-23 (proposed)" in have: have["D-23"] = have.pop("D-23 (proposed)")
@@ -246,7 +247,7 @@ for r in (r0 + 1, r1 + 1, r2 + 1):
     for c in ss[r]: c.font = Font(bold=True)
 order = ["README", "Prior_Candidates", "New_Candidates", "Screen1_Summary", "Prior_v19_Rescreen", "Rescreen_Summary", "Decision_Log",
          "Decision_Terms", "Exclusion_Codes", "Contact_Log_v19", "Search_Log", "Rodent_Screening", "NonGEO_Screening"]
-wb._sheets = [wb[s] for s in order]
+wb._sheets = [wb[s] for s in order] + [ws for ws in wb._sheets if ws.title not in order]   # keep later-stage sheets (Screen 2 …)
 rd_ = wb["README"]
 have = {rd_.cell(r, 1).value for r in range(1, rd_.max_row + 1)}
 old_line = next((rd_.cell(r, 1) for r in range(1, rd_.max_row + 1) if str(rd_.cell(r, 1).value or "").startswith("New_Candidates / Screen1_Summary / Rodent_Screening")), None)

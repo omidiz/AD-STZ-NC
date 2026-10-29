@@ -88,7 +88,7 @@ def geo_block(s, g, c):
 def nongeo_block(c, g):
     recs, titles = [], []
     for _, r in g.iterrows():
-        d = parse_char(r.attrs) if r.attrs else OrderedDict()
+        d = parse_char(r["attrs"]) if r["attrs"] else OrderedDict()
         for k in ("lib_strategy", "lib_source", "lib_selection", "platform", "organism"):
             if r.get(k): d[k] = r[k]
         recs.append(d); titles.append(r.sample_name or r.title)
