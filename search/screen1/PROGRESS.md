@@ -32,10 +32,19 @@ Status:
       ethanol-vapour studies X2; GSE107962 = smoke miRNA incl. brain → MIR).
 - [x] Other repositories (search/nongeo/): SRA (INSDC incl. ENA/DDBJ and GSA mirrors; NOT sra_gds), BioProject text supplement,
       ArrayExpress (non E-GEOD), GSA native PRJCA (paging via start/length — first run was wrong and was repeated), CNGBdb native CNP,
-      Expression Atlas, OmicsDI (no new transcriptomic sources). Decisions: s1_nongeo_*.py. Europe PMC: HTTP 503 — re-run pending.
+      Expression Atlas, OmicsDI (no new transcriptomic sources). Decisions: s1_nongeo_*.py. Europe PMC: HTTP 503 on 2026-10-28; re-run 2026-10-29 (see below).
 - [x] All sources compiled by build_screen1.py → New_Candidates (879 to Screen 2), Screen1_Summary, Rodent_Screening, NonGEO_Screening.
 - NOTE: new rodent nicotine records outside GEO: PRJCA018156 (mouse IVSA, VTA snRNA; R-1), PRJCA024389 (rat chronic nicotine, PVN).
 - [x] D-23 accepted by the researcher (2026-10-28): tau seeding = own AD-model class (protocol v1.5). Class recall strings E5/H5 (GEO)
       → 4 new series, all excluded (s1_sup_tau.py). Tau-seeding records relabelled 'AD model: tau seeding injection (D-23)'.
-- [ ] SuperSeries expansion check (LINK rows with relevant content)
+- [x] Search completion (2026-10-29). (1) SuperSeries expansion check: GEO headers of all 1,933 inventory GSE and of 32 parent SuperSeries
+      outside the inventory (search/nongeo/geo_superseries.py): 205 SubSeries never screened (s1_sup_ss.py): 1 to Screen 2 (GSE278067,
+      GeoMx PS19 vs WT), 41 human (left to the human streams), the rest off-topic or non-expression. No double counting found among
+      included records (no included record is the SuperSeries or SubSeries of another included record).
+      (2) Europe PMC accession mining re-run (S-74; S-81 to S-83; search/nongeo/epmc_accessions.py): 4 queries (nicotine, smoke/vapour,
+      ICV-STZ in full text; AD models in title/abstract), 3,681 articles, 60,864 accession mentions. New rodent records: 1,120 GEO series
+      (s1_sup_epmc.py; 732 rule-excluded: cited external data without a topic term, 61 of them re-read with extra terms) and 80
+      ArrayExpress/BioProject records (s1_nongeo_epmc.py). To Screen 2: E-MTAB-2067 (J20 hippocampus arrays), GSE121729, GSE174321,
+      GSE224398. 1,853 non-rodent GEO series were not screened here (human streams). Cand_IDs of earlier candidates are kept; the five
+      new candidates are NC-880 to NC-884.
 - [ ] Human streams (A–D, H1)

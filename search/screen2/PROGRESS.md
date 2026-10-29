@@ -54,3 +54,9 @@ Open items:
 - [ ] Second reviewer: all UNC + random 20 % of exclusions.
 - [ ] Screen 3: papers and files (counts/raw), animal-level independence, confounders, regimen tiers (R-1/R-2/R-3).
 - [ ] SuperSeries expansion check; Europe PMC re-run (HTTP 503 at Screen 1).
+
+## Search completion (2026-10-29)
+s2_29.py: the five candidates added by the SuperSeries check and the Europe PMC re-run (NC-880 to NC-884) — all eligible:
+E-MTAB-2067 (J20 vs WT hippocampus arrays, naive 4 v 4 primary + trained 3 v 3), GSE121729 (cortex endothelial cells, App/Psen1 vs WT 3 v 3),
+GSE174321 (Visium, 5XFAD vs WT, 1 per genotype at 3 and 7 mo), GSE224398 (scRNA hippocampus, App NL-G-F vs B6, 1 per genotype at 1, 3, 6 mo),
+GSE278067 (GeoMx WTA, PS19 vs WT 3 v 3 animals, GFAP/Iba1/NeuN segments). Screen 2 now: 945 records, 720 cells.

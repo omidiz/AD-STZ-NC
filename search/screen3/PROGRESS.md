@@ -112,6 +112,12 @@ The researcher accepted every proposal (override blocks at the end of the decisi
   GSE149012, PRJDB39384, PRJEB91430; X2 — PRJNA1275567, PRJDB38176, GSE302476.
 Totals after Screen 3 (565 records): 525 include, 6 pending, 32 excluded, 2 linked, 0 unclear. The feasibility table is unchanged.
 
+## Search completion (2026-10-29)
+The SuperSeries expansion check and the Europe PMC re-run added five records; all passed Screen 3 (s3_g3_13.py): E-MTAB-2067 (J20
+hippocampus, primary; ArrayExpress-only, so the GEO strings could not find it), GSE121729, GSE174321, GSE224398 and GSE278067
+(secondary cells). Totals after Screen 3 (570 records): 527 include, 6 pending, 35 excluded, 2 linked, 0 unclear.
+Feasibility: mouse hippocampus now has 154 primary AD studies against the single (borderline) nicotine study; other cells unchanged.
+
 ## Open items
 - [x] Researcher 2026-10-29 (D-25, not adopted): no sensitivity analysis without tobacco-industry-linked studies; all studies are
       analysed together. The links stay recorded and reported.
@@ -139,4 +145,5 @@ Totals after Screen 3 (565 records): 525 include, 6 pending, 32 excluded, 2 link
       (GSE202297 mouse IDs), PRJDB32235 and PRJDB38176 submitters (genotype labels; AD line and library protocol), PRJNA1208104
       authors (WT age), Mook-Jung lab (PRJEB32503 sample sheet).
 - [x] Group 3: the remaining Screen 2-eligible and unclear records (done 2026-10-29).
-- [ ] Next stages: human arm search and the P0 gate; SuperSeries check; Europe PMC re-run; OSF registration before any DE analysis.
+- [x] Search completion for the rodent arm: SuperSeries check and Europe PMC re-run (2026-10-29).
+- [ ] Next stages: human arm search and the P0 gate; OSF registration before any DE analysis.

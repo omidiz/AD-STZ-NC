@@ -121,7 +121,18 @@ C["Group"] = C.Class.map(group)
 C["_d"] = C._dec.map({"INC": 0, "MIR": 1, "UNC": 2})
 C["_r"] = C["Role (provisional)"].map({"Primary-eligible": 0, "Secondary": 1, "Exploratory (acute / R-3)": 2, "miRNA stream": 3})
 C = C.sort_values(["Group", "_d", "_r", "Repository", "Record_ID"])
-C.insert(0, "Cand_ID", [f"NC-{k+1:03d}" for k in range(len(C))])
+# Cand_IDs are stable: records already in New_Candidates keep their ID; records added later (search completion, 2026-10-29) get the next numbers.
+try:
+    old = pd.read_excel(OUT, sheet_name="New_Candidates", dtype=str).fillna("")
+    keep = dict(zip(old.Record_ID, old.Cand_ID))
+except Exception:
+    keep = {}
+nxt = max([int(v[3:]) for v in keep.values() if re.fullmatch(r"NC-\d+", v)] or [0])
+ids = []
+for rid in C.Record_ID:
+    if rid in keep: ids.append(keep[rid])
+    else: nxt += 1; ids.append(f"NC-{nxt:03d}")
+C.insert(0, "Cand_ID", ids)
 C = C[["Cand_ID", "Record_ID", "Repository", "Group", "Screen1_decision", "Role (provisional)", "Class", "Tissue_exact", "ND_tier", "Organism",
        "Data_type", "N", "Title", "Screen1_note", "Next_step"]]
 
@@ -184,11 +195,21 @@ for f, purpose in [("pm_counts.csv", "literature route: PubMed → BioProject (�
 slog.append([f"S-{n}", "EA_catalogue_filter", "Expression Atlas (experiments JSON)", TODAY, "rodent species + keyword regex on description",
              str(len(rd("EA_rodent_hits.tsv"))), "nicotin|tobacco|cigarette|smok|vap…|alzheimer|APP/PS1|5xFAD|3xTg|Tg2576|P301|PS19|rTg4510|tauopath|tau|amyloid|abeta|streptozotocin",
              "other repository: Expression Atlas (curated from GEO/ArrayExpress)"]); n += 1
-slog.append([f"S-{n}", "EPMC_accession_mining", "Europe PMC REST", TODAY, "ACCESSION_TYPE (bioproject/gen/geo/arrayexpress)", "not run (HTTP 503)",
-             "nicotine AND rodent AND brain AND omics AND ACCESSION_TYPE:…", "literature route: to be re-run when the service is available"]); n += 1
+# S-74 (Europe PMC) failed with HTTP 503 on 2026-10-28; re-run on 2026-10-29 (search completion). The first query keeps S-74; the other
+# queries and the SuperSeries check get the next free numbers after the later-stage rows (see 'extra' below), so earlier IDs stay stable.
+EPMC_PURPOSE = "literature route (re-run 2026-10-29): accession mentions in topical papers; new rodent records screened in s1_sup_epmc.py / s1_nongeo_epmc.py"
+ep = pd.read_csv(S + "epmc_counts.csv", dtype=str).fillna("")
+extra = []
+for k, (_, r) in enumerate(ep.iterrows()):
+    row = [r.stream, r.database, r.date_run, r.filters, r["count"], r.query, EPMC_PURPOSE]
+    if k == 0: slog.append([f"S-{n}"] + row); n += 1
+    else: extra.append(row)
 for stream, purpose in [("E5_rodent_tau_seeding", "class recall check: tau seeding (D-23), no brain clause"),
                         ("H5_ncRNA_rodent_tau_seeding", "class recall check: tau seeding (D-23), ncRNA")]:
     geo_row(f"S-{n}", stream, purpose); n += 1
+ssn = len(pd.read_csv(S + "SS_subseries_check.tsv", sep="\t", dtype=str))
+extra.append(["SS_subseries_check", "GEO (series headers, acc.cgi brief text)", "2026-10-29", "all 1,933 GSE of the rodent inventory + 32 parent SuperSeries outside it",
+              str(ssn), "!Series_relation = SuperSeries of / SubSeries of", "search completion: SubSeries never screened (children of inventory SuperSeries, or siblings via a parent); s1_sup_ss.py"])
 
 # ---------------- write ----------------
 R = R.drop(columns="_dec"); NGR = NGR.drop(columns="_dec")
@@ -210,14 +231,19 @@ wb = load_workbook(OUT)
 sl = wb["Search_Log"]
 keep = [list(r) for r in sl.iter_rows(min_row=2, max_row=13, values_only=True)]      # S-01 … S-12 as logged before
 later = [list(r) for r in sl.iter_rows(min_row=14, values_only=True) if str(r[7] or "").startswith("Screen 2 check")]   # rows added by later stages
+later = [r for r in later if r[1] not in {e[0] for e in extra}]
 sl.delete_rows(2, sl.max_row)
-for row in keep + slog + later: sl.append(row)
+rows_ = keep + slog + later
+top = max(int(str(r[0]).split("-")[1]) for r in rows_ if str(r[0]).startswith("S-"))
+for k, e in enumerate(extra, 1): rows_.append([f"S-{top + k}"] + e)
+for row in rows_: sl.append(row)
 dl = wb["Decision_Log"]
 have = {dl.cell(r, 1).value: r for r in range(1, dl.max_row + 1)}
 if "D-23 (proposed)" in have: have["D-23"] = have.pop("D-23 (proposed)")
 for row in [("Screen 1", "Done", TODAY, f"Fresh rodent search: GEO ({len(D)} new records; {int(dec.get('V19', 0))} v19 records carry their step-1 decision) and other repositories ({len(ND)} records). Conventions: search/screen1/PROGRESS.md."),
             ("D-23", "Accepted (researcher, 2026-10-28); protocol v1.5", TODAY, "Tau-seeding injection (human AD-brain tau / sarkosyl-insoluble extract or synthetic tau fibrils, intracerebral, into WT rodents) = its own AD-model class 'tau seeding', analysed in a separate cell (like D-21); comparator = control-brain extract, monomer/PBS or sham. Seeding inside a tau-transgenic line = tau class within that line. Records: GSE169686, GSE294261, GSE294331, GSE283155 (fibril arm), GSE169478 (verify). Class recall strings E5/H5 run: 4 new series, all excluded."),
-            ("Search amendment", "Done (logged)", TODAY, "Recall supplements added before screening was complete: GEO strings E4/H3/F3/H4/F4 (model names; no brain clause) after an Expression Atlas cross-check found GSE75431 missing; GSA re-run after a paging error (API pages by 'start'); other repositories searched (SRA/ENA/DDBJ, BioProject, ArrayExpress, GSA, CNGBdb, Expression Atlas, OmicsDI). Europe PMC unavailable (HTTP 503) — to re-run.")]:
+            ("Search amendment", "Done (logged)", TODAY, "Recall supplements added before screening was complete: GEO strings E4/H3/F3/H4/F4 (model names; no brain clause) after an Expression Atlas cross-check found GSE75431 missing; GSA re-run after a paging error (API pages by 'start'); other repositories searched (SRA/ENA/DDBJ, BioProject, ArrayExpress, GSA, CNGBdb, Expression Atlas, OmicsDI). Europe PMC unavailable (HTTP 503) on 2026-10-28; re-run on 2026-10-29 (see Search completion)."),
+            ("Search completion", "Done (rodent arm)", "2026-10-29", "GEO SuperSeries expansion check (headers of all 1,933 inventory GSE + 32 parents): 205 SubSeries never screened, 1 to Screen 2 (GSE278067). Europe PMC accession mining re-run (4 queries, 3,681 articles; S-74, S-81 to S-83): 1,120 new rodent GEO series and 80 rodent ArrayExpress/BioProject records screened, 4 to Screen 2 (E-MTAB-2067, GSE121729, GSE174321, GSE224398); human and other-species series left to the human streams. All 5 passed Screens 2-3 (s2_29.py, s3_g3_13.py). Search_Log S-81 to S-84.")]:
     if row[0] in have:
         for j, v in enumerate(row, 1): dl.cell(have[row[0]], j).value = v
     else: dl.append(list(row))
