@@ -222,6 +222,26 @@ Best regards,
 Hossein Omidi
 University of Tehran
 
+#### C-15 follow-up (reply to Prof. Kolb's answer of 2026-10-29; send as "Reply all")
+
+**To:** Richelle.mychasiuk@sydney.edu.au  
+**Cc:** kolb@uleth.ca  
+**Subject:** Re: Data request for a meta-analysis: NAc, mPFC and OFC gene expression after nicotine (Behav Brain Res 2013)
+
+Dear Prof. Kolb,
+
+Thank you very much for your quick reply and for pointing us to Dr. Mychasiuk.
+
+Dear Dr. Mychasiuk,
+
+Following Prof. Kolb's note, may I ask whether any files from this 2013 study are still available to you, even after your moves? Anything at the sample level would help us: raw files or a per-sample expression table for the saline and nicotine groups (NAc, mPFC and OFC), with a short note on which sample belongs to which group, region and animal (or pool). If the original files are no longer available, a short reply saying so would also help us, so that we can record the study correctly in our review.
+
+Thank you very much for your time.
+
+Best regards,
+Hossein Omidi
+University of Tehran
+
 
 ### C-16 — PMID 20230807
 
