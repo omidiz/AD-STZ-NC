@@ -469,3 +469,21 @@ Thank you very much for your quick and clear answer. It fully resolves our quest
 Best regards,
 Hossein Omidi
 University of Tehran
+
+## E. Replies received 2026-10-30 (Gmail screenshots, user report)
+
+### C-19 — Prof. Zhigang Lu (Nanjing University of Chinese Medicine), 2026-10-30 08:16
+
+> Thank you very much for your kind email and for considering our work for your systematic review and meta-analysis. We appreciate your interest in our study *Modified compound 511 reverses nicotine addiction by normalizing the PKA-CREB-GluN2B-CaMKII signaling pathway in the ventral tegmental area*.
+>
+> Unfortunately, we are not able to share the requested raw transcriptomic data and sample metadata at this moment. These sequencing datasets form a core part of our ongoing follow-up studies, and we have not yet completed our planned secondary analyses and subsequent publications based on these data. Our data sharing plan has not been finalized, and we are not authorized to release them externally for independent meta-analysis at this stage.
+>
+> We fully understand the value of your meta-analytic work. You are welcome to extract and use the summary quantitative results already reported within our published manuscript for your review.
+
+Outcome: data declined → PMID:42526368 excluded at Screen 2 with X8 (no sample-level data). No reply needed.
+
+### C-16 — Dr. Mahendra Pratap Singh (CSIR-IITR), 2026-10-30 09:10
+
+> Thank you for your email and interest in the mentioned research article. Please allow me to clarify a few facts regarding your interest. Firstly, the mentioned article is not related to Alzheimer's disease, the topic which you are planning to cover. Second, the work was actually done around 20 years ago. During those days, there was no policy to essentially deposit such data for accession number to a repository. As per the policy, we used to keep such information up to 8–10 years after the publication. There was no defined policy to keep such information indefinitely. Therefore, I doubt that the desired information would be available with us until now. Besides, the microarray scanner and software used for analysis and PCs attached for data storage became obsolete more than 10 years ago. Therefore, there is a remote chance that the desired information is possible to extract now. However, we will check and e-mail you in a day if the desired information can be extracted. In case, you do not get another email in a day, it means the desired information is not possible to extract.
+
+Outcome: PMID:20230807 stays Pending until 2026-10-31; no further email by then → Screen 2 X8.
