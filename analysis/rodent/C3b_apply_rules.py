@@ -33,6 +33,7 @@ def main():
         from C3a_sample_sheet import headers, match_column
     S = pd.read_csv(ROOT + "search/screen2/geo_samples.tsv.gz", sep="\t", dtype=str).fillna("")
     S["F"] = S.title + " || " + S.source + " || " + S.char
+    SM = S.drop_duplicates("GSM").set_index("GSM")  # a GSM can be listed under a SuperSeries and its SubSeries
     C = pd.read_excel(ROOT + "inventory/ND-AD_Inventory_v1.xlsx", "Screen3_Cells", dtype=str).fillna("")
     RS = pd.read_csv(HERE + "C3a_records.tsv", sep="\t", dtype=str).fillna("")
     A = pd.read_csv(HERE + "C3a_samples.tsv", sep="\t", dtype=str).fillna("")
@@ -74,7 +75,7 @@ def main():
                 meta = f"{u[u.Group == 'control'].U.nunique()}v{u[u.Group == 'case'].U.nunique()}"
             else:
                 meta = f"{(sel.Group == 'control').sum()}v{(sel.Group == 'case').sum()}"
-            cols = {}
+            cols, g2c = {}, {}  # data column -> group; GSM -> data column
             if not a.meta_only:
                 Hf = {f: v for f, v in H.items() if not rule or not rule.get("F") or re.search(rule["F"], f, re.I)}
                 if rule and (rule.get("CC") or rule.get("KC")):
@@ -91,14 +92,14 @@ def main():
                         hit = [f"{f}::{col}" for f, v in Hf.items() for col in v if key and
                                (re.sub(r"[^a-z0-9]", "", col.lower()) == key or re.search(rf"(^|[_\-.]){re.escape(m_.group(1))}\"?$", col))]
                         if len(hit) == 1:
-                            cols[hit[0]] = s_.Group
+                            cols[hit[0]] = s_.Group; g2c[s_.GSM] = hit[0]
                 else:
-                    sm = S.set_index("GSM")
                     for s in sel.itertuples():
-                        if s.GSM in sm.index:
-                            m = match_column(sm.loc[s.GSM].to_frame().T.assign(GSM=s.GSM).iloc[0], Hf)[0]
+                        if s.GSM in SM.index:
+                            row = SM.loc[s.GSM].copy(); row["GSM"] = s.GSM
+                            m = match_column(row, Hf)[0]
                             if m:
-                                cols[m] = s.Group
+                                cols[m] = s.Group; g2c[s.GSM] = m
             ncol = f"{sum(v == 'control' for v in cols.values())}v{sum(v == 'case' for v in cols.values())}"
             exp = f"{c.n_control}v{c.n_case}"
             if rule and rule.get("meta") is False:  # groups only in the data columns (e.g. GEO samples are pools)
@@ -111,7 +112,7 @@ def main():
             chk.append({"Record": r.Record, "Cell": k, "Role": c.Cell_role, "Tissue": c.Tissue_code, "Expected": exp, "Meta": meta,
                         "Columns": "" if a.meta_only else ncol, "Status": "OK" if ok_meta and ok_col else "MISMATCH", "Note": note.strip()})
             for s in sel.itertuples():
-                dc = next((k_ for k_, v_ in cols.items() if s.GSM in k_ or k_.endswith("::" + s.Title)), "")
+                dc = g2c.get(s.GSM, "")
                 rows.append({"Record": r.Record, "Cell": k, "Role": c.Cell_role, "Tissue": c.Tissue_code, "Group": s.Group,
                              "GSM": s.GSM, "Title": s.Title, "Data_column": dc, "Source": src})
             if rule and (rule.get("CC") or rule.get("KC")):
