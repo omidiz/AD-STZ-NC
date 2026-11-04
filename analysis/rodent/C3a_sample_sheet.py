@@ -81,8 +81,13 @@ def headers(gse):
                             out[f] = [x.strip('"') for x in ln.rstrip("\n").split("\t")[1:]]; break
             elif re.search(r"\.xlsx?$", f):
                 import openpyxl
-                ws = openpyxl.load_workbook(p, read_only=True).worksheets[0]
-                out[f] = [str(c) for c in next(ws.iter_rows(max_row=1, values_only=True))]
+                wb = openpyxl.load_workbook(p, read_only=True)
+                for ws in wb.worksheets:  # first sheet with a header-like row (>= 3 filled cells) in its first 10 rows
+                    row = next((r for r in ws.iter_rows(max_row=10, values_only=True) if sum(c is not None for c in r) >= 3), None)
+                    if row:
+                        out[f] = [str(c) for c in row]; break
+                else:
+                    out[f] = ["(no header row found)"]
             elif re.search(r"\.(txt|tsv|csv|tab)(\.gz)?$", f):
                 op = gzip.open if f.endswith(".gz") else open
                 with op(p, "rt", errors="replace") as h:
@@ -90,8 +95,12 @@ def headers(gse):
                     while ln.startswith(("#", "!")):  # skip comment lines (e.g. featureCounts command line)
                         ln = h.readline()
                 out[f] = re.split(r"[\t,]", ln.rstrip("\n"))
-            else:
-                out[f] = ["(binary: " + f.rsplit(".", 1)[-1] + ")"]
+            else:  # other names (e.g. '.xls.gz' that is really text): read the first line if it looks like text
+                op = gzip.open if f.endswith(".gz") else open
+                with op(p, "rt", errors="replace") as h:
+                    ln = h.readline(20000)
+                text = ln and sum(ch.isprintable() or ch in "\t\n" for ch in ln) / len(ln) > 0.95 and ("\t" in ln or "," in ln)
+                out[f] = re.split(r"[\t,]", ln.rstrip("\n")) if text else ["(binary: " + f.rsplit(".", 1)[-1] + ")"]
         except Exception as e:
             out[f] = [f"(unreadable: {e.__class__.__name__})"]
     return out
