@@ -1,0 +1,222 @@
+"""C4a - RNA-seq count tables per analysis cell, with basic quality checks (protocol 8: limma-voom on raw counts).
+For every cell that C3b marked OK and whose data are GEO count tables (plans 'GEO counts' and 'manual' in C2a), the
+sample columns listed in C3_samples.tsv are read, put into one gene x sample matrix and checked:
+  raw-count check  - share of integer values (normalised / FPKM tables are flagged, not used)
+  library size     - total counts per sample
+  sex check        - Xist v Y-chromosome genes (Ddx3y, Kdm5d, Uty, Eif2s3y), compared with the sex given in GEO
+  outlier flag     - median correlation of a sample with the others in its cell (log2 CPM, 2,000 most expressed genes),
+                     flagged when below the cell median - 4 MAD; nothing is removed automatically
+Arrays (CEL / series matrix) are handled in C4b.
+
+Run on the server, in the ndad environment, from the repository root:
+    python analysis/rodent/C4a_assemble_counts.py                 # all cells
+    python analysis/rodent/C4a_assemble_counts.py --record GSE107183   # one record (test)
+Outputs: ~/ndad_data/cells/<Record>__c<k>/counts.tsv.gz and samples.tsv (data stay on the server);
+         analysis/rodent/C4a_cells.tsv (one row per cell) and C4a_samples_qc.tsv (one row per sample) - commit these two."""
+import argparse, gzip, io, os, re, sys, tarfile, warnings
+import numpy as np
+import pandas as pd
+
+warnings.filterwarnings("ignore")
+HERE = os.path.dirname(os.path.abspath(__file__)) + "/"
+ROOT = HERE + "../../"
+RAW = os.path.expanduser("~/ndad_data/raw")
+OUT = os.path.expanduser("~/ndad_data/cells")
+sys.path.insert(0, HERE)
+from c3_rules import RULES  # noqa: E402
+
+SEXGENES = {"Xist": ["XIST", "ENSMUSG00000086503"],
+            "Y": ["DDX3Y", "KDM5D", "UTY", "EIF2S3Y", "ENSMUSG00000069045", "ENSMUSG00000056673", "ENSMUSG00000068457", "ENSMUSG00000069049"]}
+_cache = {}
+
+
+def find(acc, rec, fname):
+    for g in [acc] + [r.get("CG") for r in RULES.get(rec, []) if r.get("CG")]:
+        p = os.path.join(RAW, g, fname)
+        if os.path.exists(p):
+            return p
+    return None
+
+
+def best_header_index(rows):
+    filled = [sum(c not in (None, "") and not str(c).startswith("=") for c in r) for r in rows]
+    return int(np.argmax(filled)) if filled else 0
+
+
+def read_table(p):
+    """Whole table of a text / xlsx / old xls file, header row found as in C3a."""
+    if p in _cache:
+        return _cache[p]
+    if re.search(r"\.xlsx$", p):
+        head = pd.read_excel(p, header=None, nrows=15)
+        df = pd.read_excel(p, header=best_header_index(head.values.tolist()))
+    elif re.search(r"\.xls(\.gz)?$", p):
+        op = gzip.open if p.endswith(".gz") else open
+        with op(p, "rb") as h:
+            raw = io.BytesIO(h.read())
+        head = pd.read_excel(raw, header=None, nrows=15, engine="xlrd"); raw.seek(0)
+        df = pd.read_excel(raw, header=best_header_index(head.values.tolist()), engine="xlrd")
+    else:
+        op = gzip.open if p.endswith(".gz") else open
+        with op(p, "rt", errors="replace") as h:
+            lines = h.readlines()
+        skip = 0
+        while skip < len(lines) and lines[skip].lstrip('"').startswith(("#", "!")):
+            skip += 1
+        hl = lines[skip]
+        sep = "\t" if "\t" in hl else "," if "," in hl else r"\s+"
+        df = pd.read_csv(io.StringIO("".join(lines[skip:])), sep=sep, low_memory=False)
+    df.columns = [str(c).strip().strip('"') for c in df.columns]
+    _cache[p] = df
+    return df
+
+
+def gene_index(df, sample_cols):
+    """Gene IDs: the index if pandas used the first column as index, else the first ID-like text column."""
+    if not isinstance(df.index, pd.RangeIndex):
+        return df.index.astype(str)
+    cand = [c for c in df.columns[:8] if c not in sample_cols and df[c].dtype == object]
+    named = [c for c in cand if re.search(r"gene|^id$|ensembl|symbol|feature|tracking|name|^$|unnamed", c, re.I)]
+    for c in named + cand:
+        v = df[c].astype(str)
+        if v.nunique() > 0.8 * len(v):
+            return v
+    return df.iloc[:, 0].astype(str)
+
+
+def from_tar(p, member):
+    """One per-sample file inside a GEO RAW.tar: gene -> count."""
+    with tarfile.open(p) as t:
+        data = t.extractfile(member).read()
+    if member.endswith(".gz"):
+        data = gzip.decompress(data)
+    text = data.decode("utf-8", "replace")
+    lines = [l for l in text.splitlines() if l and not l.startswith(("#", "__", "N_", "!"))]
+    rows = [re.split(r"\t|,", l) for l in lines]
+    df = pd.DataFrame(rows[1:] if not re.match(r"^-?\d", rows[0][-1] or "") else rows)
+    hdr = rows[0] if not re.match(r"^-?\d", rows[0][-1] or "") else None
+    if hdr and len(hdr) == df.shape[1]:
+        df.columns = hdr
+    num = df.apply(pd.to_numeric, errors="coerce")
+    if hdr and any(h in ("expected_count", "NumReads", "est_counts") for h in hdr):
+        col = next(h for h in ("expected_count", "NumReads", "est_counts") if h in hdr)
+    elif df.shape[1] == 4 and num.iloc[:, 1:].notna().all().all():  # STAR ReadsPerGene: unstranded unless clearly stranded
+        s = num.iloc[:, 1:].sum()
+        col = df.columns[2] if s.iloc[1] > 4 * s.iloc[2] else df.columns[3] if s.iloc[2] > 4 * s.iloc[1] else df.columns[1]
+    else:
+        col = [c for c in df.columns if num[c].notna().mean() > 0.95][-1]
+    return pd.Series(pd.to_numeric(df[col], errors="coerce").values, index=df.iloc[:, 0].astype(str).values)
+
+
+def norm_id(g):
+    return re.sub(r"\.\d+$", "", str(g)).upper()
+
+
+def sex_call(counts):
+    lib = counts.sum()
+    ids = pd.Series(counts.index.map(norm_id), index=counts.index)
+    def cpm(names):
+        rows = counts.loc[ids[ids.isin(names)].index]
+        return rows.sum() / lib * 1e6 if len(rows) else None
+    x, y = cpm(SEXGENES["Xist"]), cpm(SEXGENES["Y"])
+    if x is None or y is None:
+        return pd.Series("n/a", index=counts.columns)
+    return pd.Series(np.where((y > 5) & (x < 0.5 * y + 5), "M", np.where((x > 10) & (y < 2), "F", "?")), index=counts.columns)
+
+
+def geo_sex(char):
+    m = re.search(r"\b(sex|gender)\s*:\s*(\w+)", char, re.I)
+    if not m:
+        return ""
+    v = m.group(2).lower()
+    return "M" if v.startswith("m") else "F" if v.startswith("f") else ""
+
+
+def main():
+    ap = argparse.ArgumentParser(); ap.add_argument("--record", default=""); a = ap.parse_args()
+    K = pd.read_csv(HERE + "C3_check.tsv", sep="\t", dtype=str).fillna("")
+    S = pd.read_csv(HERE + "C3_samples.tsv", sep="\t", dtype=str).fillna("")
+    P = pd.read_csv(HERE + "C2a_file_plan.tsv", sep="\t", dtype=str).fillna("").set_index("Record")
+    G = pd.read_csv(ROOT + "search/screen2/geo_samples.tsv.gz", sep="\t", dtype=str).fillna("").drop_duplicates("GSM").set_index("GSM")
+    K = K[(K.Status == "OK") & K.Record.map(P.Plan).isin(["GEO counts", "manual"])]
+    if a.record:
+        K = K[K.Record == a.record]
+    cells, qc = [], []
+    for c in K.itertuples():
+        acc = c.Record.split(":")[0]
+        cid = f"{c.Record.replace(':', '_')}__c{c.Cell}"
+        s = S[(S.Record == c.Record) & (S.Cell == c.Cell) & (S.Data_column != "")].drop_duplicates("Data_column")
+        rule = {r["cell"]: r for r in RULES.get(c.Record, [])}.get(int(c.Cell), {})
+        row = {"Cell_id": cid, "Record": c.Record, "Cell": c.Cell, "Role": c.Role, "Tissue": c.Tissue, "Expected": c.Expected}
+        try:
+            cols = {}
+            for dc in s.itertuples():
+                f, col = dc.Data_column.split("::", 1)
+                p = find(acc, c.Record, f)
+                if f.endswith(".tar"):
+                    cols[dc.Data_column] = from_tar(p, col)
+                else:
+                    df = read_table(p)
+                    if rule.get("transposed"):
+                        df = df.set_index(df.columns[0]).T
+                        cols[dc.Data_column] = pd.to_numeric(df[col], errors="coerce")
+                    else:
+                        if col not in df.columns:
+                            raise KeyError(f"column {col!r} not in {f}")
+                        gi = gene_index(df, set(s.Data_column.str.split("::", n=1).str[1]))
+                        x = df[col]
+                        x = x.iloc[:, 0] if isinstance(x, pd.DataFrame) else x  # repeated names: first block = counts
+                        cols[dc.Data_column] = pd.Series(pd.to_numeric(x, errors="coerce").values, index=gi.values)
+            M = pd.DataFrame({k: v[~v.index.duplicated()] for k, v in cols.items()}).dropna(how="all")
+            M = M[~M.index.str.match(r"^(__|N_)")].fillna(0)
+            if rule.get("lanes"):  # lanes of one animal summed
+                unit = s.set_index("Data_column").Title.str.replace(rule["lanes"], "", regex=True)
+                M = M.T.groupby(unit.reindex(M.columns).values).sum().T
+                grp = s.assign(U=s.Title.str.replace(rule["lanes"], "", regex=True)).drop_duplicates("U").set_index("U").Group
+            else:
+                grp = s.set_index("Data_column").Group
+            grp = grp.reindex(M.columns)
+            integer = float((M.values == np.round(M.values)).mean())
+            raw = integer > 0.99 or (integer > 0.5 and M.values.max() > 1000)  # RSEM expected counts are allowed (rounded later)
+            lib = M.sum()
+            ok = lib > 0
+            logcpm = np.log2(M.loc[:, ok] / lib[ok] * 1e6 + 1)
+            top = logcpm.loc[logcpm.mean(axis=1).sort_values().index[-2000:]]
+            cor = top.corr().where(~np.eye(top.shape[1], dtype=bool)).median()
+            mad = (cor - cor.median()).abs().median()
+            outl = cor < cor.median() - 4 * max(mad, 0.005)
+            sx = sex_call(M.loc[:, ok]) if raw else pd.Series("n/a", index=M.columns)
+            gsm = s.set_index("Data_column").GSM.reindex(M.columns).fillna("")
+            os.makedirs(os.path.join(OUT, cid), exist_ok=True)
+            M.round().astype("int64").to_csv(os.path.join(OUT, cid, "counts.tsv.gz"), sep="\t", compression="gzip") if raw else \
+                M.to_csv(os.path.join(OUT, cid, "values_not_counts.tsv.gz"), sep="\t", compression="gzip")
+            smp = pd.DataFrame({"Sample": M.columns, "Group": grp.values, "GSM": gsm.values,
+                                "GEO_char": [G.char.get(g, "") for g in gsm.values]})
+            smp.to_csv(os.path.join(OUT, cid, "samples.tsv"), sep="\t", index=False)
+            for i, col in enumerate(M.columns):
+                gs = geo_sex(smp.GEO_char.iloc[i])
+                qc.append({"Cell_id": cid, "Sample": col.split("::")[-1], "GSM": gsm.iloc[i], "Group": grp.iloc[i], "Library": int(lib.iloc[i]),
+                           "Median_cor": round(float(cor.get(col, np.nan)), 3), "Outlier_flag": bool(outl.get(col, False)),
+                           "Sex_GEO": gs, "Sex_data": sx.get(col, ""), "Sex_mismatch": bool(gs and sx.get(col, "") in ("M", "F") and gs != sx.get(col))})
+            n = f"{(grp == 'control').sum()}v{(grp == 'case').sum()}"
+            row.update({"Genes": M.shape[0], "N_data": n, "Integer_share": round(integer, 3), "Raw_counts": raw,
+                        "Lib_min": int(lib.min()), "Lib_median": int(lib.median()), "Outliers": int(outl.sum()),
+                        "Sex_mismatch": sum(q["Sex_mismatch"] for q in qc if q["Cell_id"] == cid),
+                        "Status": "ready" if raw and n == c.Expected or (raw and rule.get("expect_cols") == n) or (raw and rule.get("expect") == n)
+                        else "not raw counts" if not raw else f"n differs ({n})"})
+        except Exception as e:
+            row.update({"Status": f"ERROR {e.__class__.__name__}: {str(e)[:150]}"})
+        cells.append(row)
+        print(f"{cid:28s} {row.get('Status')}", flush=True)
+    C = pd.DataFrame(cells)
+    C.to_csv(HERE + "C4a_cells.tsv", sep="\t", index=False)
+    pd.DataFrame(qc).to_csv(HERE + "C4a_samples_qc.tsv", sep="\t", index=False)
+    print(f"\nWritten: {HERE}C4a_cells.tsv and C4a_samples_qc.tsv\n")
+    print(C.Status.str.replace(r"\(.*|:.*", "", regex=True).value_counts().to_string())
+    if len(qc):
+        Q = pd.DataFrame(qc)
+        print(f"\nSamples: {len(Q)}; outlier flags: {Q.Outlier_flag.sum()}; sex mismatches (GEO v data): {Q.Sex_mismatch.sum()}")
+
+
+if __name__ == "__main__":
+    sys.exit(main())
