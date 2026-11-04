@@ -112,10 +112,16 @@ def match_column(s, H):
         for c in cols:
             if s.GSM in c:
                 return f"{f}::{c}", "GSM"
+    keys = re.findall(r"(?:Library name|[Cc]olumn name[^:]*):\s*(.+?)\s*(?=[Cc]olumn name|$)", s.description)
+    for key in keys + [k.split()[0] for k in keys if k.split()]:  # explicit column key in the description (whole value, then its first word)
+        for f, cols in H.items():
+            hit = [c for c in cols if norm(c) == norm(key)]
+            if len(hit) == 1:
+                return f"{f}::{hit[0]}", "key"
     for how, text in (("title", s.title), ("description", s.description)):
         for cand in [text] + re.split(r"[\s\[\]()]+", text):  # whole text, then its words (e.g. a file-column name in the description)
             k = norm(cand)
-            if len(k) < (2 if cand == text else 6):
+            if len(k) < (2 if cand == text else 5):
                 continue
             for f, cols in H.items():
                 hit = [c for c in cols if norm(c) == k] or [c for c in cols if len(k) >= 4 and k in norm(c)]

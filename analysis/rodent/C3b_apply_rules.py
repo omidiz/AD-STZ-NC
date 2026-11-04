@@ -10,6 +10,9 @@ Outputs (commit both):
 
 Rule fields (c3_rules.py): C / K = regex for control / case samples, W = regex every sample must match first,
 CG = other GEO series that holds the controls, lanes = regex removed from titles so that lanes of one animal count once,
+special = True for records that need their own handling (two-colour arrays, ENCODE controls in other series, missing column key),
+colkey = regex whose group 1, cut from the sample title, is the data-column name,
+meta = False when the GEO samples are not the analysis units (groups come from the data columns only),
 assign = 'transgene' when data columns cannot be linked to samples (genotype read from transgene expression in C4), F = regex for the data file, CC / KC = regex for control / case
 data columns (used when the GEO sample cannot be matched to a column by GSM, title or description).
 Regexes are case-insensitive and are searched in 'title || source || characteristics'."""
@@ -41,6 +44,10 @@ def main():
         rules = {x["cell"]: x for x in RULES.get(r.Record, [])}
         for i, c in cells.iterrows():
             k = i + 1; rule = rules.get(k)
+            if rule and rule.get("special"):  # needs its own handling (see note); not counted here
+                chk.append({"Record": r.Record, "Cell": k, "Role": c.Cell_role, "Tissue": c.Tissue_code, "Expected": f"{c.n_control}v{c.n_case}",
+                            "Meta": "", "Columns": "", "Status": "SPECIAL", "Note": rule.get("note", "")})
+                continue
             if rule and rule.get("drop"):
                 chk.append({"Record": r.Record, "Cell": k, "Role": c.Cell_role, "Tissue": c.Tissue_code, "Expected": f"{c.n_control}v{c.n_case}",
                             "Meta": "", "Columns": "", "Status": "DROPPED", "Note": rule.get("note", "")})
@@ -77,6 +84,14 @@ def main():
                                   "case" if rule.get("KC") and re.search(rule["KC"], col, re.I) else None
                             if grp:
                                 cols[f"{f}::{col}"] = grp
+                elif rule and rule.get("colkey"):  # data column = a key cut out of the sample title
+                    for s_ in sel.itertuples():
+                        m_ = re.search(rule["colkey"], s_.Title)
+                        key = re.sub(r"[^a-z0-9]", "", m_.group(1).lower()) if m_ else ""
+                        hit = [f"{f}::{col}" for f, v in Hf.items() for col in v if key and
+                               (re.sub(r"[^a-z0-9]", "", col.lower()) == key or re.search(rf"(^|[_\-.]){re.escape(m_.group(1))}\"?$", col))]
+                        if len(hit) == 1:
+                            cols[hit[0]] = s_.Group
                 else:
                     sm = S.set_index("GSM")
                     for s in sel.itertuples():
@@ -86,7 +101,9 @@ def main():
                                 cols[m] = s.Group
             ncol = f"{sum(v == 'control' for v in cols.values())}v{sum(v == 'case' for v in cols.values())}"
             exp = f"{c.n_control}v{c.n_case}"
-            ok_meta = meta == exp
+            if rule and rule.get("meta") is False:  # groups only in the data columns (e.g. GEO samples are pools)
+                meta = "(columns)"
+            ok_meta = meta == exp or meta == "(columns)"
             ok_col = a.meta_only or ncol == exp
             note = rule.get("note", "") if rule else ""
             if rule and dup.any():
@@ -105,7 +122,7 @@ def main():
     pd.DataFrame(rows).to_csv(HERE + "C3_samples.tsv", sep="\t", index=False)
     print(f"Written: {HERE}C3_samples.tsv and C3_check.tsv\n")
     print(K.Status.value_counts().to_string())
-    bad = K[~K.Status.isin(["OK", "DROPPED"])]
+    bad = K[~K.Status.isin(["OK", "DROPPED", "SPECIAL"])]
     if len(bad):
         print("\nTo fix:\n" + bad[["Record", "Cell", "Expected", "Meta", "Columns", "Status"]].head(60).to_string(index=False))
 
