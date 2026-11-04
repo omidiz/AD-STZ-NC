@@ -4,24 +4,24 @@ GSE181547	1	Primary-eligible	NAc	12v11	12v11	12v11	OK	strain covariate
 GSE181547	2	Primary-eligible	NAc	12v11	12v11	12v11	OK	'slaine' = saline (typo in GEO)
 GSE211983	1	Primary-eligible	PFC	4v4	4v4	4v4	OK	PS1/PS2-DKO arms not used; per-sample files: check content in C4
 GSE115188	1	Primary-eligible	WB	4v4	4v4	4v4	OK	ethanol arms (WE, NE) not used
-GSE117069	1	Primary-eligible	MHb	4v4	4v4	0v0	MISMATCH	GEO holds DE tables only -> counts from FASTQ
-GSE117069	2	Primary-eligible	IPN	5v5	5v5	0v0	MISMATCH	
-GSE117069	3	Primary-eligible	NAc	5v5	5v5	0v0	MISMATCH	
-GSE117069	4	Primary-eligible	MHb	4v4	4v4	0v0	MISMATCH	
-GSE117069	5	Primary-eligible	IPN	5v5	5v5	0v0	MISMATCH	
-GSE117069	6	Primary-eligible	NAc	5v4	5v4	0v0	MISMATCH	
-GSE117069	7	Primary-eligible	MHb	5v5	5v5	0v0	MISMATCH	
-GSE117069	8	Primary-eligible	IPN	3v2	3v2	0v0	MISMATCH	
-GSE117069	9	Primary-eligible	NAc	5v5	5v5	0v0	MISMATCH	
-GSE117069	10	miRNA stream	MHb	5v5	5v5	0v0	MISMATCH	
-GSE117069	11	miRNA stream	IPN	5v5	5v5	0v0	MISMATCH	
-GSE117069	12	miRNA stream	NAc	5v5	5v5	0v0	MISMATCH	
-GSE117069	13	miRNA stream	MHb	5v5	5v5	0v0	MISMATCH	
-GSE117069	14	miRNA stream	IPN	5v5	5v5	0v0	MISMATCH	
-GSE117069	15	miRNA stream	NAc	5v5	5v5	0v0	MISMATCH	
-GSE117069	16	miRNA stream	MHb	5v5	5v5	0v0	MISMATCH	
-GSE117069	17	miRNA stream	IPN	5v5	5v5	0v0	MISMATCH	
-GSE117069	18	miRNA stream	NAc	5v5	5v5	0v0	MISMATCH	
+GSE117069	1	Primary-eligible	MHb	4v4	4v4	0v0	FASTQ	GEO holds DE tables only -> counts from FASTQ
+GSE117069	2	Primary-eligible	IPN	5v5	5v5	0v0	FASTQ	
+GSE117069	3	Primary-eligible	NAc	5v5	5v5	0v0	FASTQ	
+GSE117069	4	Primary-eligible	MHb	4v4	4v4	0v0	FASTQ	
+GSE117069	5	Primary-eligible	IPN	5v5	5v5	0v0	FASTQ	
+GSE117069	6	Primary-eligible	NAc	5v4	5v4	0v0	FASTQ	
+GSE117069	7	Primary-eligible	MHb	5v5	5v5	0v0	FASTQ	
+GSE117069	8	Primary-eligible	IPN	3v2	3v2	0v0	FASTQ	
+GSE117069	9	Primary-eligible	NAc	5v5	5v5	0v0	FASTQ	
+GSE117069	10	miRNA stream	MHb	5v5	5v5	0v0	FASTQ	
+GSE117069	11	miRNA stream	IPN	5v5	5v5	0v0	FASTQ	
+GSE117069	12	miRNA stream	NAc	5v5	5v5	0v0	FASTQ	
+GSE117069	13	miRNA stream	MHb	5v5	5v5	0v0	FASTQ	
+GSE117069	14	miRNA stream	IPN	5v5	5v5	0v0	FASTQ	
+GSE117069	15	miRNA stream	NAc	5v5	5v5	0v0	FASTQ	
+GSE117069	16	miRNA stream	MHb	5v5	5v5	0v0	FASTQ	
+GSE117069	17	miRNA stream	IPN	5v5	5v5	0v0	FASTQ	
+GSE117069	18	miRNA stream	NAc	5v5	5v5	0v0	FASTQ	
 GSE280272	1	Primary-eligible	NAc	4v4	4v4	4v4	OK	caffeine and arecoline arms not used; animal mapping pending (Screen 3)
 GSE157726	1	Primary-eligible	VTA	16v16	16v16	16v16	OK	F1 reciprocal crosses; sex and prep-batch covariates
 GSE157726	2	Primary-eligible	NAc-core	16v16	16v16	16v16	OK	F1 reciprocal crosses; sex and prep-batch covariates
@@ -42,7 +42,7 @@ GSE132177	2	miRNA stream	CTX	6v6	6v6	0v0	MISMATCH
 GSE136861	1	Primary-eligible	WB	34v26	34v26	34v26	OK	retina samples not used
 GSE142633	1	Primary-eligible	FCX	7v6	7v6	7v6	OK	
 GSE149248	1	Primary-eligible	CTX+HIP	4v5	4v5	4v5	OK	CP2 arm not used
-GSE149661	1	Primary-eligible	WB	5v5	5v5	1v0	MISMATCH	anti-CD8 arm not used
+GSE149661	1	Primary-eligible	WB	5v5	5v5	5v5	OK	anti-CD8 arm not used
 GSE164798	1	Primary-eligible	WB	4v4	4v4	0v0	MISMATCH	wheel-running arms not used
 GSE165111	1	Primary-eligible	HIP	3v2	3v2	3v2	OK	females; JHT arms and males not used
 GSE165111	2	Primary-eligible	WB	3v2	3v2	3v2	OK	
@@ -88,8 +88,8 @@ GSE106643	1	Primary-eligible	OB	6v6	6v6	6v6	OK	2 & 6 mo
 GSE111737	1	Primary-eligible	HIP	6v7	6v7	6v7	OK	urolithin arm not used
 GSE113141	1	Primary-eligible	CTX	6v6	6v6	6v6	OK	MSX-3 arms not used
 GSE113141	2	Primary-eligible	HIP	6v6	6v6	6v6	OK	
-GSE115437	1	Primary-eligible	HIP	4v6	4v6	4v6	OK	GEO holds FPKM only -> counts from FASTQ
-GSE119215	1	Primary-eligible	HIP	71v88	71v88	1v0	MISMATCH	Ntg controls in GSE119408; matrices are sample x gene (transposed)
+GSE115437	1	Primary-eligible	HIP	4v6	4v6	4v6	FASTQ	GEO holds FPKM only -> counts from FASTQ
+GSE119215	1	Primary-eligible	HIP	71v88	71v88	0v88	MISMATCH	Ntg controls in GSE119408; matrices are sample x gene (transposed)
 GSE119756	1	Primary-eligible	CTX	6v5	6v5	6v5	OK	DO1 arms not used
 GSE125957	1	Primary-eligible	ENT	32v30	32v30	32v30	OK	6-12 mo; age covariate
 GSE125957	2	Primary-eligible	ENT	30v29	30v29	30v29	OK	2-8 mo
@@ -98,7 +98,7 @@ GSE152539	1	Primary-eligible	HIP	3v3	3v3	3v3	OK	high-fat arms not used
 GSE1556	1	Primary-eligible	HIP	2v2	2v2	2v2	OK	
 GSE157161	1	Primary-eligible	HIP	3v3	3v3	3v3	OK	
 GSE158995	1	Primary-eligible	HIP	3v3	3v3	3v3	OK	
-GSE163878	1	Primary-eligible	HIP	4v4	4v4	0v0	MISMATCH	count columns are Sample1-8 with no key to the GEO samples: genotype from App transgene expression in C4
+GSE163878	1	Primary-eligible	HIP	4v4	4v4	0v0	C4-ASSIGN	count columns are Sample1-8 with no key to the GEO samples: genotype from App transgene expression in C4
 GSE166393	1	Primary-eligible	HIP	3v3	3v3	3v3	OK	'Expression_Summary' files: check in C4 that they hold raw counts
 GSE166393	2	miRNA stream	HIP	3v3	3v3	3v3	OK	
 GSE168137	1	Primary-eligible	CTX	50v46	50v46	50v46	OK	
@@ -161,22 +161,22 @@ GSE184855	1	Primary-eligible	CTX	3v3	3v3	3v3	OK	DTMB arms not used
 GSE184855	2	Primary-eligible	HIP	3v2	3v2	3v2	OK	
 GSE186710	1	Primary-eligible	HIP	4v8	4v8	4v8	OK	
 GSE203554	1	Primary-eligible	DG	5v5	5v5	5v5	OK	BCI-838 and exercise arms not used
-GSE245658	1	Primary-eligible	HIP	4v4	4v4	4v4	OK	light arms, meninges and LEC not used; GEO holds FPKM only -> counts from FASTQ
+GSE245658	1	Primary-eligible	HIP	4v4	4v4	4v4	FASTQ	light arms, meninges and LEC not used; GEO holds FPKM only -> counts from FASTQ
 GSE246244	1	Primary-eligible	CTX	5v6	5v6	5v6	OK	2E-treated arm not used
 GSE246244	2	Primary-eligible	HIP	3v6	3v6	3v6	OK	2E-treated arm not used
 GSE246244	3	Primary-eligible	BS	4v6	4v6	4v6	OK	2E-treated arm not used
 GSE246244	4	Primary-eligible	HIP+CTX	5v5	5v5	5v5	OK	2E-treated arm not used
 GSE248245	1	Primary-eligible	HIP	5v5	5v5	5v5	OK	A2A arms not used
 GSE270100	1	Primary-eligible	CTX	5v5	5v5	5v5	OK	vestitol/salviolone arms not used; background mismatch B6C3 v B6J (flag)
-GSE272744	1	Primary-eligible	HIP	3v3	3v3	0v0	MISMATCH	CG_ = standard libraries (AT_ = A-tailing/RNase R circRNA libraries, not used, as in GSE236683); FPKM only in GEO -> counts from FASTQ
+GSE272744	1	Primary-eligible	HIP	3v3	3v3	0v0	FASTQ	CG_ = standard libraries (AT_ = A-tailing/RNase R circRNA libraries, not used, as in GSE236683); FPKM only in GEO -> counts from FASTQ
 GSE275435	1	Primary-eligible	HIP	3v3	3v3	3v3	OK	Kcnip3-KO arms not used
 GSE278571	1	Primary-eligible	HIP	3v3	3v3	3v3	OK	SynCav1 arms not used
 GSE281343	1	Primary-eligible	HIP	3v3	3v3	0v0	MISMATCH	xlsx: notes above the header; raw counts in columns B-G (edgeR-normalised H-M not used)
 GSE296390	1	Primary-eligible	HIP	3v3	3v3	3v3	OK	p75NTR-KO arms not used
 GSE304521	1	Primary-eligible	HIP	16v16	16v16	16v16	OK	vehicle (batch 1) + untreated (batch 2); batch covariate; C-176, Rela-cKO and poly(I:C) arms not used
 GSE31372	1	Primary-eligible	FB	12v12	12v12	12v12	OK	70/80/150 d; age covariate
-GSE314708	1	Primary-eligible	CTX	3v3	3v3	0v0	MISMATCH	processed csv holds fold changes and group averages: per-sample values only if present further right, else counts from FASTQ; TFEB arms not used
-GSE314708	2	Primary-eligible	HIP	3v3	3v3	0v0	MISMATCH	
+GSE314708	1	Primary-eligible	CTX	3v3	3v3	0v0	FASTQ	processed csv holds fold changes and group averages: per-sample values only if present further right, else counts from FASTQ; TFEB arms not used
+GSE314708	2	Primary-eligible	HIP	3v3	3v3	0v0	FASTQ	
 GSE329819	1	Primary-eligible	HIP	3v3	3v3	6v6	MISMATCH	'all_compare' file: per-sample count columns used; shRNA/OE arms not used
 GSE347042	1	Primary-eligible	HIP	12v10	12v10	12v10	OK	AAV-shScramble arms; human samples and H2A.Z.1-KD arms not used; batch covariate
 GSE77373	1	Primary-eligible	CTX	3v3	3v3	3v3	OK	amylin arm not used
@@ -198,17 +198,17 @@ GSE348644	1	Primary-eligible	CTX	6v5	6v5	6v5	OK	TREM2-R47H arms not used; 'Proce
 GSE103359	1	Primary-eligible	HIP	3v2	3v2	3v2	OK	basal (untrained) arms; S14061 count file
 GSE107183	1	Primary-eligible	HIP	6v5	6v5	6v5	OK	
 GSE114910	1	Primary-eligible	HIP	5v5	5v5	5v5	OK	C3aR-KO arms not used
-GSE118523	1	Primary-eligible	CTX	6v6	6v6	0v0	MISMATCH	3 & 10 mo; GEO holds FPKM only -> counts from FASTQ
+GSE118523	1	Primary-eligible	CTX	6v6	6v6	0v0	FASTQ	3 & 10 mo; GEO holds FPKM only -> counts from FASTQ
 GSE160151	1	Primary-eligible	HIP	7v7	7v7	7v7	OK	Lsd1 and rescue arms not used; cohort covariate
 GSE186414	1	Primary-eligible	HIP	5v4	5v4	5v4	OK	C1q-KO arms not used
-GSE198667	1	Primary-eligible	CTX	9v11	9v11	0v0	MISMATCH	2/4/6 mo; GEO holds DE tables only -> counts from FASTQ
+GSE198667	1	Primary-eligible	CTX	9v11	9v11	0v0	FASTQ	2/4/6 mo; GEO holds DE tables only -> counts from FASTQ
 GSE223840	1	Primary-eligible	CTX	32v32	32v32	32v32	OK	B6 + CAST/PWK/WSB (strain covariate); columns end in the animal number
 GSE226380	1	Primary-eligible	HIP	7v6	7v6	7v6	OK	columns are animal numbers (GEO description cGAS_##); microglia samples not used
 GSE246774	1	Primary-eligible	HIP	4v4			SPECIAL	count columns NSLC434-445 have no key to the GEO samples; needs the key (GEO/authors) before use
-GSE279334	1	Primary-eligible	HIP	4v4	4v4	0v0	MISMATCH	NR arms not used
+GSE279334	1	Primary-eligible	HIP	4v4	4v4	4v4	OK	NR arms not used
 GSE298505	1	Primary-eligible	HIP	4v7	4v7	4v7	OK	high- and low-pathology PS19 combined; CK2a' arms not used
 GSE301092	1	Primary-eligible	HIP	8v10	8v10	8v10	OK	P2rx7-KO arms not used
-GSE333191	1	Primary-eligible	PFC	8v8	8v8	0v0	MISMATCH	GEO holds normalised values ('.norm') -> counts from FASTQ
+GSE333191	1	Primary-eligible	PFC	8v8	8v8	0v0	FASTQ	GEO holds normalised values ('.norm') -> counts from FASTQ
 GSE53480	1	Primary-eligible	HIP	4v4	4v4	4v4	OK	AAV-TFEB arms not used
 GSE56772	1	Primary-eligible	HIP	50v26	50v26	50v26	OK	1.7-10.8 mo; age covariate
 GSE89979	1	Primary-eligible	HIP	20v18	20v18	20v18	OK	3/6/9/12 mo; age covariate
@@ -219,9 +219,9 @@ GSE90693	4	Primary-eligible	BS	34v33	34v33	34v33	OK	FVB/B6/DBA F1 (strain covari
 GSE118628	1	Primary-eligible	CTX	4v4	4v4	4v4	OK	TREM2+/- and -/- arms not used
 GSE121264	1	Primary-eligible	CTX	3v4	3v4	3v4	OK	doxycycline arms not used
 GSE243650	1	Primary-eligible	HIP	4v4	4v4	0v0	MISMATCH	3TC arm not used
-GSE248068	1	Primary-eligible	HIP	3v3	3v3	0v0	MISMATCH	column 'WT_2_' = WT_2
+GSE248068	1	Primary-eligible	HIP	3v3	3v3	3v3	OK	column 'WT_2_' = WT_2
 GSE251888	1	Primary-eligible	HIP	4v4	4v4	4v4	OK	GEO lists littermates under genotype rTg4510 with treatment 'Littermate control'; nanoligomer and young WT arms not used
-GSE263411	1	Primary-eligible	HIP	3v3	3v3	0v0	MISMATCH	ULK1 arms not used
+GSE263411	1	Primary-eligible	HIP	3v3	3v3	3v3	OK	ULK1 arms not used
 GSE314950	1	Primary-eligible	BS	3v4	3v4	3v4	OK	total brainstem (pre-IP)
 GSE314950	2	Secondary	LC-TRAP	3v4	3v4	3v4	OK	LC TRAP (IP)
 GSE198013	1	Primary-eligible	CTX	4v4	4v4	4v4	OK	Ikbkb-KO and CA arms not used
@@ -246,7 +246,7 @@ GSE60460	1	Primary-eligible	SVZ	4v4	4v4	4v4	OK
 GSE214406	1	Primary-eligible	HIP	7v8	7v8	7v8	OK	urolithin and PolB arms not used
 GSE227292	1	Primary-eligible	HIP	3v3	3v3	3v3	OK	LP-10d arm not used
 GSE231332	1	Primary-eligible	HIP	4v8	4v8	4v8	OK	DQ and NAVI arms not used
-GSE286571	1	Primary-eligible	HIP	4v3	4v3	4v3	OK	GEO holds normalised counts only -> counts from FASTQ; ketogenic and MCT arms not used
+GSE286571	1	Primary-eligible	HIP	4v3	4v3	4v3	FASTQ	GEO holds normalised counts only -> counts from FASTQ; ketogenic and MCT arms not used
 GSE83996	1	Primary-eligible	HIP	3v3	3v3	3v3	OK	
 GSE92926	1	Primary-eligible	CTX	3v3	3v3	3v3	OK	
 GSE92926	2	Primary-eligible	CTX	3v3	3v3	3v3	OK	

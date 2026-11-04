@@ -648,7 +648,16 @@ GSE149661	1	Primary-eligible	WB	case	GSM4508485	8359_Brain_APPPS1PBS		rule
 GSE149661	1	Primary-eligible	WB	case	GSM4508487	8502_Brain_APPPS1PBS		rule
 GSE149661	1	Primary-eligible	WB	case	GSM4508489	8357_Brain_APPPS1PBS		rule
 GSE149661	1	Primary-eligible	WB	case	GSM4508491	8541_Brain_APPPS1PBS		rule
-GSE149661	1	Primary-eligible	WB	control			GSE149661_HTSeq_counts_all_samples.txt.gz::Ensemble_ID 8355_APPPS1antiCD8_counts 8356_WTPBS_counts 8357_APPPS1PBS_counts 8359_APPPS1PBS_counts 8361_APPPS1antiCD8_counts 8363_WTPBS_counts 8364_APPPS1PBS_counts 8366_WTPBS_counts 8383_APPPS1antiCD8_counts 8502_APPPS1PBS_counts 8503_WTPBS_counts 8505_WTPBS_counts 8528_APPPS1antiCD8_counts 8538_APPPS1antiCD8_counts 8541_APPPS1PBS_counts	rule-columns
+GSE149661	1	Primary-eligible	WB	control			GSE149661_HTSeq_counts_all_samples.txt.gz::8356_WTPBS_counts	rule-columns
+GSE149661	1	Primary-eligible	WB	case			GSE149661_HTSeq_counts_all_samples.txt.gz::8357_APPPS1PBS_counts	rule-columns
+GSE149661	1	Primary-eligible	WB	case			GSE149661_HTSeq_counts_all_samples.txt.gz::8359_APPPS1PBS_counts	rule-columns
+GSE149661	1	Primary-eligible	WB	control			GSE149661_HTSeq_counts_all_samples.txt.gz::8363_WTPBS_counts	rule-columns
+GSE149661	1	Primary-eligible	WB	case			GSE149661_HTSeq_counts_all_samples.txt.gz::8364_APPPS1PBS_counts	rule-columns
+GSE149661	1	Primary-eligible	WB	control			GSE149661_HTSeq_counts_all_samples.txt.gz::8366_WTPBS_counts	rule-columns
+GSE149661	1	Primary-eligible	WB	case			GSE149661_HTSeq_counts_all_samples.txt.gz::8502_APPPS1PBS_counts	rule-columns
+GSE149661	1	Primary-eligible	WB	control			GSE149661_HTSeq_counts_all_samples.txt.gz::8503_WTPBS_counts	rule-columns
+GSE149661	1	Primary-eligible	WB	control			GSE149661_HTSeq_counts_all_samples.txt.gz::8505_WTPBS_counts	rule-columns
+GSE149661	1	Primary-eligible	WB	case			GSE149661_HTSeq_counts_all_samples.txt.gz::8541_APPPS1PBS_counts	rule-columns
 GSE164798	1	Primary-eligible	WB	control	GSM5019734	Brain WT sedentary - rep 1		rule
 GSE164798	1	Primary-eligible	WB	control	GSM5019735	Brain WT sedentary - rep 2		rule
 GSE164798	1	Primary-eligible	WB	control	GSM5019736	Brain WT sedentary - rep 3		rule
@@ -785,40 +794,40 @@ GSE174314	1	Primary-eligible	FCX	case	GSM5291696	19554_APP_F	GSE174314_Raw_count
 GSE174314	1	Primary-eligible	FCX	case	GSM5291697	19619_APP_M	GSE174314_Raw_counts_matrix.csv.gz::19619_APP_M	rule
 GSE174314	1	Primary-eligible	FCX	case	GSM5291703	19723_APP_F	GSE174314_Raw_counts_matrix.csv.gz::19723_APP_F	rule
 GSE174314	1	Primary-eligible	FCX	case	GSM5291704	19744_APP_M	GSE174314_Raw_counts_matrix.csv.gz::19744_APP_M	rule
-GSE223376	1	Primary-eligible	WB	control	GSM6946748	F1_WT_I	"GSE223376_TMEM_x_MAPT_raw_counts.csv.gz::""F1_WT_I"""	rule
-GSE223376	1	Primary-eligible	WB	control	GSM6946749	F1_WT_O	"GSE223376_TMEM_x_MAPT_raw_counts.csv.gz::""F1_WT_O"""	rule
-GSE223376	1	Primary-eligible	WB	control	GSM6946756	F2_WT_I	"GSE223376_TMEM_x_MAPT_raw_counts.csv.gz::""F2_WT_I"""	rule
-GSE223376	1	Primary-eligible	WB	control	GSM6946764	F3_WT_I	"GSE223376_TMEM_x_MAPT_raw_counts.csv.gz::""F3_WT_I"""	rule
-GSE223376	1	Primary-eligible	WB	control	GSM6946765	F3_WT_O	"GSE223376_TMEM_x_MAPT_raw_counts.csv.gz::""F3_WT_O"""	rule
-GSE223376	1	Primary-eligible	WB	control	GSM6946769	F4_WT_I	"GSE223376_TMEM_x_MAPT_raw_counts.csv.gz::""F4_WT_I"""	rule
-GSE223376	1	Primary-eligible	WB	control	GSM6946773	F5_WT_I	"GSE223376_TMEM_x_MAPT_raw_counts.csv.gz::""F5_WT_I"""	rule
-GSE223376	1	Primary-eligible	WB	control	GSM6946776	F6_WT_I	"GSE223376_TMEM_x_MAPT_raw_counts.csv.gz::""F6_WT_I"""	rule
-GSE223376	1	Primary-eligible	WB	control	GSM6946784	M1_WT_I	"GSE223376_TMEM_x_MAPT_raw_counts.csv.gz::""M1_WT_I"""	rule
-GSE223376	1	Primary-eligible	WB	control	GSM6946785	M1_WT_O	"GSE223376_TMEM_x_MAPT_raw_counts.csv.gz::""M1_WT_O"""	rule
-GSE223376	1	Primary-eligible	WB	control	GSM6946792	M2_WT_I	"GSE223376_TMEM_x_MAPT_raw_counts.csv.gz::""M2_WT_I"""	rule
-GSE223376	1	Primary-eligible	WB	control	GSM6946793	M2_WT_O	"GSE223376_TMEM_x_MAPT_raw_counts.csv.gz::""M2_WT_O"""	rule
-GSE223376	1	Primary-eligible	WB	control	GSM6946800	M3_WT_I	"GSE223376_TMEM_x_MAPT_raw_counts.csv.gz::""M3_WT_I"""	rule
-GSE223376	1	Primary-eligible	WB	control	GSM6946801	M3_WT_O	"GSE223376_TMEM_x_MAPT_raw_counts.csv.gz::""M3_WT_O"""	rule
-GSE223376	1	Primary-eligible	WB	control	GSM6946805	M4_WT_I	"GSE223376_TMEM_x_MAPT_raw_counts.csv.gz::""M4_WT_I"""	rule
-GSE223376	1	Primary-eligible	WB	control	GSM6946809	M5_WT_I	"GSE223376_TMEM_x_MAPT_raw_counts.csv.gz::""M5_WT_I"""	rule
-GSE223376	1	Primary-eligible	WB	control	GSM6946813	M6_WT_I	"GSE223376_TMEM_x_MAPT_raw_counts.csv.gz::""M6_WT_I"""	rule
-GSE223376	1	Primary-eligible	WB	case	GSM6946746	F1_Tau_I	"GSE223376_TMEM_x_MAPT_raw_counts.csv.gz::""F1_Tau_I"""	rule
-GSE223376	1	Primary-eligible	WB	case	GSM6946747	F1_Tau_O	"GSE223376_TMEM_x_MAPT_raw_counts.csv.gz::""F1_Tau_O"""	rule
-GSE223376	1	Primary-eligible	WB	case	GSM6946754	F2_Tau_I	"GSE223376_TMEM_x_MAPT_raw_counts.csv.gz::""F2_Tau_I"""	rule
-GSE223376	1	Primary-eligible	WB	case	GSM6946762	F3_Tau_I	"GSE223376_TMEM_x_MAPT_raw_counts.csv.gz::""F3_Tau_I"""	rule
-GSE223376	1	Primary-eligible	WB	case	GSM6946763	F3_Tau_O	"GSE223376_TMEM_x_MAPT_raw_counts.csv.gz::""F3_Tau_O"""	rule
-GSE223376	1	Primary-eligible	WB	case	GSM6946768	F4_Tau_I	"GSE223376_TMEM_x_MAPT_raw_counts.csv.gz::""F4_Tau_I"""	rule
-GSE223376	1	Primary-eligible	WB	case	GSM6946772	F5_Tau_I	"GSE223376_TMEM_x_MAPT_raw_counts.csv.gz::""F5_Tau_I"""	rule
-GSE223376	1	Primary-eligible	WB	case	GSM6946775	F6_Tau_I	"GSE223376_TMEM_x_MAPT_raw_counts.csv.gz::""F6_Tau_I"""	rule
-GSE223376	1	Primary-eligible	WB	case	GSM6946782	M1_Tau_I	"GSE223376_TMEM_x_MAPT_raw_counts.csv.gz::""M1_Tau_I"""	rule
-GSE223376	1	Primary-eligible	WB	case	GSM6946783	M1_Tau_O	"GSE223376_TMEM_x_MAPT_raw_counts.csv.gz::""M1_Tau_O"""	rule
-GSE223376	1	Primary-eligible	WB	case	GSM6946790	M2_Tau_I	"GSE223376_TMEM_x_MAPT_raw_counts.csv.gz::""M2_Tau_I"""	rule
-GSE223376	1	Primary-eligible	WB	case	GSM6946791	M2_Tau_O	"GSE223376_TMEM_x_MAPT_raw_counts.csv.gz::""M2_Tau_O"""	rule
-GSE223376	1	Primary-eligible	WB	case	GSM6946798	M3_Tau_I	"GSE223376_TMEM_x_MAPT_raw_counts.csv.gz::""M3_Tau_I"""	rule
-GSE223376	1	Primary-eligible	WB	case	GSM6946799	M3_Tau_O	"GSE223376_TMEM_x_MAPT_raw_counts.csv.gz::""M3_Tau_O"""	rule
-GSE223376	1	Primary-eligible	WB	case	GSM6946804	M4_Tau_I	"GSE223376_TMEM_x_MAPT_raw_counts.csv.gz::""M4_Tau_I"""	rule
-GSE223376	1	Primary-eligible	WB	case	GSM6946808	M5_Tau_I	"GSE223376_TMEM_x_MAPT_raw_counts.csv.gz::""M5_Tau_I"""	rule
-GSE223376	1	Primary-eligible	WB	case	GSM6946812	M6_Tau_I	"GSE223376_TMEM_x_MAPT_raw_counts.csv.gz::""M6_Tau_I"""	rule
+GSE223376	1	Primary-eligible	WB	control	GSM6946748	F1_WT_I	GSE223376_TMEM_x_MAPT_raw_counts.csv.gz::F1_WT_I	rule
+GSE223376	1	Primary-eligible	WB	control	GSM6946749	F1_WT_O	GSE223376_TMEM_x_MAPT_raw_counts.csv.gz::F1_WT_O	rule
+GSE223376	1	Primary-eligible	WB	control	GSM6946756	F2_WT_I	GSE223376_TMEM_x_MAPT_raw_counts.csv.gz::F2_WT_I	rule
+GSE223376	1	Primary-eligible	WB	control	GSM6946764	F3_WT_I	GSE223376_TMEM_x_MAPT_raw_counts.csv.gz::F3_WT_I	rule
+GSE223376	1	Primary-eligible	WB	control	GSM6946765	F3_WT_O	GSE223376_TMEM_x_MAPT_raw_counts.csv.gz::F3_WT_O	rule
+GSE223376	1	Primary-eligible	WB	control	GSM6946769	F4_WT_I	GSE223376_TMEM_x_MAPT_raw_counts.csv.gz::F4_WT_I	rule
+GSE223376	1	Primary-eligible	WB	control	GSM6946773	F5_WT_I	GSE223376_TMEM_x_MAPT_raw_counts.csv.gz::F5_WT_I	rule
+GSE223376	1	Primary-eligible	WB	control	GSM6946776	F6_WT_I	GSE223376_TMEM_x_MAPT_raw_counts.csv.gz::F6_WT_I	rule
+GSE223376	1	Primary-eligible	WB	control	GSM6946784	M1_WT_I	GSE223376_TMEM_x_MAPT_raw_counts.csv.gz::M1_WT_I	rule
+GSE223376	1	Primary-eligible	WB	control	GSM6946785	M1_WT_O	GSE223376_TMEM_x_MAPT_raw_counts.csv.gz::M1_WT_O	rule
+GSE223376	1	Primary-eligible	WB	control	GSM6946792	M2_WT_I	GSE223376_TMEM_x_MAPT_raw_counts.csv.gz::M2_WT_I	rule
+GSE223376	1	Primary-eligible	WB	control	GSM6946793	M2_WT_O	GSE223376_TMEM_x_MAPT_raw_counts.csv.gz::M2_WT_O	rule
+GSE223376	1	Primary-eligible	WB	control	GSM6946800	M3_WT_I	GSE223376_TMEM_x_MAPT_raw_counts.csv.gz::M3_WT_I	rule
+GSE223376	1	Primary-eligible	WB	control	GSM6946801	M3_WT_O	GSE223376_TMEM_x_MAPT_raw_counts.csv.gz::M3_WT_O	rule
+GSE223376	1	Primary-eligible	WB	control	GSM6946805	M4_WT_I	GSE223376_TMEM_x_MAPT_raw_counts.csv.gz::M4_WT_I	rule
+GSE223376	1	Primary-eligible	WB	control	GSM6946809	M5_WT_I	GSE223376_TMEM_x_MAPT_raw_counts.csv.gz::M5_WT_I	rule
+GSE223376	1	Primary-eligible	WB	control	GSM6946813	M6_WT_I	GSE223376_TMEM_x_MAPT_raw_counts.csv.gz::M6_WT_I	rule
+GSE223376	1	Primary-eligible	WB	case	GSM6946746	F1_Tau_I	GSE223376_TMEM_x_MAPT_raw_counts.csv.gz::F1_Tau_I	rule
+GSE223376	1	Primary-eligible	WB	case	GSM6946747	F1_Tau_O	GSE223376_TMEM_x_MAPT_raw_counts.csv.gz::F1_Tau_O	rule
+GSE223376	1	Primary-eligible	WB	case	GSM6946754	F2_Tau_I	GSE223376_TMEM_x_MAPT_raw_counts.csv.gz::F2_Tau_I	rule
+GSE223376	1	Primary-eligible	WB	case	GSM6946762	F3_Tau_I	GSE223376_TMEM_x_MAPT_raw_counts.csv.gz::F3_Tau_I	rule
+GSE223376	1	Primary-eligible	WB	case	GSM6946763	F3_Tau_O	GSE223376_TMEM_x_MAPT_raw_counts.csv.gz::F3_Tau_O	rule
+GSE223376	1	Primary-eligible	WB	case	GSM6946768	F4_Tau_I	GSE223376_TMEM_x_MAPT_raw_counts.csv.gz::F4_Tau_I	rule
+GSE223376	1	Primary-eligible	WB	case	GSM6946772	F5_Tau_I	GSE223376_TMEM_x_MAPT_raw_counts.csv.gz::F5_Tau_I	rule
+GSE223376	1	Primary-eligible	WB	case	GSM6946775	F6_Tau_I	GSE223376_TMEM_x_MAPT_raw_counts.csv.gz::F6_Tau_I	rule
+GSE223376	1	Primary-eligible	WB	case	GSM6946782	M1_Tau_I	GSE223376_TMEM_x_MAPT_raw_counts.csv.gz::M1_Tau_I	rule
+GSE223376	1	Primary-eligible	WB	case	GSM6946783	M1_Tau_O	GSE223376_TMEM_x_MAPT_raw_counts.csv.gz::M1_Tau_O	rule
+GSE223376	1	Primary-eligible	WB	case	GSM6946790	M2_Tau_I	GSE223376_TMEM_x_MAPT_raw_counts.csv.gz::M2_Tau_I	rule
+GSE223376	1	Primary-eligible	WB	case	GSM6946791	M2_Tau_O	GSE223376_TMEM_x_MAPT_raw_counts.csv.gz::M2_Tau_O	rule
+GSE223376	1	Primary-eligible	WB	case	GSM6946798	M3_Tau_I	GSE223376_TMEM_x_MAPT_raw_counts.csv.gz::M3_Tau_I	rule
+GSE223376	1	Primary-eligible	WB	case	GSM6946799	M3_Tau_O	GSE223376_TMEM_x_MAPT_raw_counts.csv.gz::M3_Tau_O	rule
+GSE223376	1	Primary-eligible	WB	case	GSM6946804	M4_Tau_I	GSE223376_TMEM_x_MAPT_raw_counts.csv.gz::M4_Tau_I	rule
+GSE223376	1	Primary-eligible	WB	case	GSM6946808	M5_Tau_I	GSE223376_TMEM_x_MAPT_raw_counts.csv.gz::M5_Tau_I	rule
+GSE223376	1	Primary-eligible	WB	case	GSM6946812	M6_Tau_I	GSE223376_TMEM_x_MAPT_raw_counts.csv.gz::M6_Tau_I	rule
 GSE245979	1	Primary-eligible	HIP	control	GSM7852852	WT1	GSE245979_rsem_count_WT_TG.txt.gz::WT1	rule
 GSE245979	1	Primary-eligible	HIP	control	GSM7852853	WT2	GSE245979_rsem_count_WT_TG.txt.gz::WT2	rule
 GSE245979	1	Primary-eligible	HIP	control	GSM7852854	WT3	GSE245979_rsem_count_WT_TG.txt.gz::WT3	rule
@@ -959,17 +968,17 @@ GSE274459	1	Primary-eligible	PFC	case	GSM8449588	hTau, rep3		rule
 GSE274459	1	Primary-eligible	PFC	case	GSM8449589	hTau, rep4		rule
 GSE274459	1	Primary-eligible	PFC	case	GSM8449590	hTau, rep5		rule
 GSE274459	1	Primary-eligible	PFC	case	GSM8449591	hTau, rep6		rule
-GSE274459	1	Primary-eligible	PFC	control			"GSE274459_raw.csv.gz::""WT_1"""	rule-columns
-GSE274459	1	Primary-eligible	PFC	control			"GSE274459_raw.csv.gz::""WT_2"""	rule-columns
-GSE274459	1	Primary-eligible	PFC	control			"GSE274459_raw.csv.gz::""WT_3"""	rule-columns
-GSE274459	1	Primary-eligible	PFC	control			"GSE274459_raw.csv.gz::""WT_4"""	rule-columns
-GSE274459	1	Primary-eligible	PFC	control			"GSE274459_raw.csv.gz::""WT_5"""	rule-columns
-GSE274459	1	Primary-eligible	PFC	case			"GSE274459_raw.csv.gz::""hTau_1"""	rule-columns
-GSE274459	1	Primary-eligible	PFC	case			"GSE274459_raw.csv.gz::""hTau_2"""	rule-columns
-GSE274459	1	Primary-eligible	PFC	case			"GSE274459_raw.csv.gz::""hTau_3"""	rule-columns
-GSE274459	1	Primary-eligible	PFC	case			"GSE274459_raw.csv.gz::""hTau_4"""	rule-columns
-GSE274459	1	Primary-eligible	PFC	case			"GSE274459_raw.csv.gz::""hTau_5"""	rule-columns
-GSE274459	1	Primary-eligible	PFC	case			"GSE274459_raw.csv.gz::""hTau_6"""	rule-columns
+GSE274459	1	Primary-eligible	PFC	control			GSE274459_raw.csv.gz::WT_1	rule-columns
+GSE274459	1	Primary-eligible	PFC	control			GSE274459_raw.csv.gz::WT_2	rule-columns
+GSE274459	1	Primary-eligible	PFC	control			GSE274459_raw.csv.gz::WT_3	rule-columns
+GSE274459	1	Primary-eligible	PFC	control			GSE274459_raw.csv.gz::WT_4	rule-columns
+GSE274459	1	Primary-eligible	PFC	control			GSE274459_raw.csv.gz::WT_5	rule-columns
+GSE274459	1	Primary-eligible	PFC	case			GSE274459_raw.csv.gz::hTau_1	rule-columns
+GSE274459	1	Primary-eligible	PFC	case			GSE274459_raw.csv.gz::hTau_2	rule-columns
+GSE274459	1	Primary-eligible	PFC	case			GSE274459_raw.csv.gz::hTau_3	rule-columns
+GSE274459	1	Primary-eligible	PFC	case			GSE274459_raw.csv.gz::hTau_4	rule-columns
+GSE274459	1	Primary-eligible	PFC	case			GSE274459_raw.csv.gz::hTau_5	rule-columns
+GSE274459	1	Primary-eligible	PFC	case			GSE274459_raw.csv.gz::hTau_6	rule-columns
 GSE281218	1	Primary-eligible	FCX	control	GSM8615070	Brain, WT_1		rule
 GSE281218	1	Primary-eligible	FCX	control	GSM8615071	Brain, WT_2		rule
 GSE281218	1	Primary-eligible	FCX	control	GSM8615072	Brain, WT_3		rule
@@ -1068,14 +1077,14 @@ GSE342347	1	Primary-eligible	WB	case	GSM9928903	Brain, 5xFAD, vehicle, rep1		rul
 GSE342347	1	Primary-eligible	WB	case	GSM9928904	Brain, 5xFAD, vehicle, rep2		rule
 GSE342347	1	Primary-eligible	WB	case	GSM9928905	Brain, 5xFAD, vehicle, rep3		rule
 GSE342347	1	Primary-eligible	WB	case	GSM9928906	Brain, 5xFAD, vehicle, rep4		rule
-GSE342347	1	Primary-eligible	WB	control			"GSE342347_GSE_raw_count_all_samples.csv.gz::""WT_L1"""	rule-columns
-GSE342347	1	Primary-eligible	WB	control			"GSE342347_GSE_raw_count_all_samples.csv.gz::""WT_L1R2"""	rule-columns
-GSE342347	1	Primary-eligible	WB	control			"GSE342347_GSE_raw_count_all_samples.csv.gz::""WT_NO"""	rule-columns
-GSE342347	1	Primary-eligible	WB	control			"GSE342347_GSE_raw_count_all_samples.csv.gz::""WT_R2"""	rule-columns
-GSE342347	1	Primary-eligible	WB	case			"GSE342347_GSE_raw_count_all_samples.csv.gz::""TG_L1"""	rule-columns
-GSE342347	1	Primary-eligible	WB	case			"GSE342347_GSE_raw_count_all_samples.csv.gz::""TG_L2"""	rule-columns
-GSE342347	1	Primary-eligible	WB	case			"GSE342347_GSE_raw_count_all_samples.csv.gz::""TG_L2R1"""	rule-columns
-GSE342347	1	Primary-eligible	WB	case			"GSE342347_GSE_raw_count_all_samples.csv.gz::""TG_R1"""	rule-columns
+GSE342347	1	Primary-eligible	WB	control			GSE342347_GSE_raw_count_all_samples.csv.gz::WT_L1	rule-columns
+GSE342347	1	Primary-eligible	WB	control			GSE342347_GSE_raw_count_all_samples.csv.gz::WT_L1R2	rule-columns
+GSE342347	1	Primary-eligible	WB	control			GSE342347_GSE_raw_count_all_samples.csv.gz::WT_NO	rule-columns
+GSE342347	1	Primary-eligible	WB	control			GSE342347_GSE_raw_count_all_samples.csv.gz::WT_R2	rule-columns
+GSE342347	1	Primary-eligible	WB	case			GSE342347_GSE_raw_count_all_samples.csv.gz::TG_L1	rule-columns
+GSE342347	1	Primary-eligible	WB	case			GSE342347_GSE_raw_count_all_samples.csv.gz::TG_L2	rule-columns
+GSE342347	1	Primary-eligible	WB	case			GSE342347_GSE_raw_count_all_samples.csv.gz::TG_L2R1	rule-columns
+GSE342347	1	Primary-eligible	WB	case			GSE342347_GSE_raw_count_all_samples.csv.gz::TG_R1	rule-columns
 GSE36237	1	Primary-eligible	HIP	control	GSM884898	Hipp Veh Tg-, rep1	GSE36237_RAW.tar::GSM884898_M_HIPP_VEH_TG_-_ID_5.CEL.gz	rule
 GSE36237	1	Primary-eligible	HIP	control	GSM884899	Hipp Veh Tg-, rep2	GSE36237_RAW.tar::GSM884899_M_HIPP_VEH_TG_-_ID_6.CEL.gz	rule
 GSE36237	1	Primary-eligible	HIP	control	GSM884900	Hipp Veh Tg-, rep3	GSE36237_RAW.tar::GSM884900_M_HIPP_VEH_TG_-_ID_69.CEL.gz	rule
@@ -1590,95 +1599,95 @@ GSE119215	1	Primary-eligible	HIP	control	GSM3374345	S301		rule
 GSE119215	1	Primary-eligible	HIP	control	GSM3374346	S302		rule
 GSE119215	1	Primary-eligible	HIP	control	GSM3374347	S304		rule
 GSE119215	1	Primary-eligible	HIP	control	GSM3374348	S7		rule
-GSE119215	1	Primary-eligible	HIP	control	GSM3374349	S285	GSE119215_genesERC_Rd2_GEO_5XFAD.csv.gz::SampleID	rule
-GSE119215	1	Primary-eligible	HIP	case	GSM3360992	S113		rule
-GSE119215	1	Primary-eligible	HIP	case	GSM3360993	S125		rule
-GSE119215	1	Primary-eligible	HIP	case	GSM3360994	S137		rule
-GSE119215	1	Primary-eligible	HIP	case	GSM3360995	S143		rule
-GSE119215	1	Primary-eligible	HIP	case	GSM3360996	S146		rule
-GSE119215	1	Primary-eligible	HIP	case	GSM3360997	S151		rule
-GSE119215	1	Primary-eligible	HIP	case	GSM3360998	S168		rule
-GSE119215	1	Primary-eligible	HIP	case	GSM3360999	S169		rule
-GSE119215	1	Primary-eligible	HIP	case	GSM3361000	S171		rule
-GSE119215	1	Primary-eligible	HIP	case	GSM3361001	S172		rule
-GSE119215	1	Primary-eligible	HIP	case	GSM3361002	S176		rule
-GSE119215	1	Primary-eligible	HIP	case	GSM3361003	S177		rule
-GSE119215	1	Primary-eligible	HIP	case	GSM3361004	S180		rule
-GSE119215	1	Primary-eligible	HIP	case	GSM3361005	S181		rule
-GSE119215	1	Primary-eligible	HIP	case	GSM3361006	S183		rule
-GSE119215	1	Primary-eligible	HIP	case	GSM3361007	S189		rule
-GSE119215	1	Primary-eligible	HIP	case	GSM3361008	S190		rule
-GSE119215	1	Primary-eligible	HIP	case	GSM3361009	S192		rule
-GSE119215	1	Primary-eligible	HIP	case	GSM3361010	S196		rule
-GSE119215	1	Primary-eligible	HIP	case	GSM3361011	S197		rule
-GSE119215	1	Primary-eligible	HIP	case	GSM3361012	S198		rule
-GSE119215	1	Primary-eligible	HIP	case	GSM3361013	S199		rule
-GSE119215	1	Primary-eligible	HIP	case	GSM3361014	S200		rule
-GSE119215	1	Primary-eligible	HIP	case	GSM3361015	S203		rule
-GSE119215	1	Primary-eligible	HIP	case	GSM3361016	S204		rule
-GSE119215	1	Primary-eligible	HIP	case	GSM3361017	S205		rule
-GSE119215	1	Primary-eligible	HIP	case	GSM3361018	S209		rule
-GSE119215	1	Primary-eligible	HIP	case	GSM3361019	S211		rule
-GSE119215	1	Primary-eligible	HIP	case	GSM3361020	S214		rule
-GSE119215	1	Primary-eligible	HIP	case	GSM3361021	S216		rule
-GSE119215	1	Primary-eligible	HIP	case	GSM3361022	S217		rule
-GSE119215	1	Primary-eligible	HIP	case	GSM3361023	S218		rule
-GSE119215	1	Primary-eligible	HIP	case	GSM3361024	S221		rule
-GSE119215	1	Primary-eligible	HIP	case	GSM3361025	S222		rule
-GSE119215	1	Primary-eligible	HIP	case	GSM3361026	S223		rule
-GSE119215	1	Primary-eligible	HIP	case	GSM3361027	S224		rule
-GSE119215	1	Primary-eligible	HIP	case	GSM3361028	S225		rule
-GSE119215	1	Primary-eligible	HIP	case	GSM3361029	S227		rule
-GSE119215	1	Primary-eligible	HIP	case	GSM3361030	S230		rule
-GSE119215	1	Primary-eligible	HIP	case	GSM3361031	S231		rule
-GSE119215	1	Primary-eligible	HIP	case	GSM3361032	S235		rule
-GSE119215	1	Primary-eligible	HIP	case	GSM3361033	S238		rule
-GSE119215	1	Primary-eligible	HIP	case	GSM3361034	S240		rule
-GSE119215	1	Primary-eligible	HIP	case	GSM3361035	S241		rule
-GSE119215	1	Primary-eligible	HIP	case	GSM3361036	S244		rule
-GSE119215	1	Primary-eligible	HIP	case	GSM3361037	S245		rule
-GSE119215	1	Primary-eligible	HIP	case	GSM3361038	S248		rule
-GSE119215	1	Primary-eligible	HIP	case	GSM3361039	S250		rule
-GSE119215	1	Primary-eligible	HIP	case	GSM3361040	S252		rule
-GSE119215	1	Primary-eligible	HIP	case	GSM3361041	S253		rule
-GSE119215	1	Primary-eligible	HIP	case	GSM3361042	S255		rule
-GSE119215	1	Primary-eligible	HIP	case	GSM3361043	S256		rule
-GSE119215	1	Primary-eligible	HIP	case	GSM3361044	S257		rule
-GSE119215	1	Primary-eligible	HIP	case	GSM3361045	S259		rule
-GSE119215	1	Primary-eligible	HIP	case	GSM3361046	S260		rule
-GSE119215	1	Primary-eligible	HIP	case	GSM3361047	S262		rule
-GSE119215	1	Primary-eligible	HIP	case	GSM3361048	S263		rule
-GSE119215	1	Primary-eligible	HIP	case	GSM3361049	S267		rule
-GSE119215	1	Primary-eligible	HIP	case	GSM3361050	S269		rule
-GSE119215	1	Primary-eligible	HIP	case	GSM3361051	S271		rule
-GSE119215	1	Primary-eligible	HIP	case	GSM3361052	S274		rule
-GSE119215	1	Primary-eligible	HIP	case	GSM3361053	S275		rule
-GSE119215	1	Primary-eligible	HIP	case	GSM3361054	S276		rule
-GSE119215	1	Primary-eligible	HIP	case	GSM3361055	S277		rule
-GSE119215	1	Primary-eligible	HIP	case	GSM3361056	S279		rule
-GSE119215	1	Primary-eligible	HIP	case	GSM3361057	S280		rule
-GSE119215	1	Primary-eligible	HIP	case	GSM3361058	S282		rule
-GSE119215	1	Primary-eligible	HIP	case	GSM3361059	S283		rule
-GSE119215	1	Primary-eligible	HIP	case	GSM3361060	S284		rule
-GSE119215	1	Primary-eligible	HIP	case	GSM3361061	S286		rule
-GSE119215	1	Primary-eligible	HIP	case	GSM3361062	S288		rule
-GSE119215	1	Primary-eligible	HIP	case	GSM3361063	S289		rule
-GSE119215	1	Primary-eligible	HIP	case	GSM3361064	S290		rule
-GSE119215	1	Primary-eligible	HIP	case	GSM3361065	S292		rule
-GSE119215	1	Primary-eligible	HIP	case	GSM3361066	S293		rule
-GSE119215	1	Primary-eligible	HIP	case	GSM3361067	S295		rule
-GSE119215	1	Primary-eligible	HIP	case	GSM3361068	S296		rule
-GSE119215	1	Primary-eligible	HIP	case	GSM3361069	S298		rule
-GSE119215	1	Primary-eligible	HIP	case	GSM3361070	S300		rule
-GSE119215	1	Primary-eligible	HIP	case	GSM3361071	S303		rule
-GSE119215	1	Primary-eligible	HIP	case	GSM3361072	S305		rule
-GSE119215	1	Primary-eligible	HIP	case	GSM3361073	S306		rule
-GSE119215	1	Primary-eligible	HIP	case	GSM3361074	S48		rule
-GSE119215	1	Primary-eligible	HIP	case	GSM3361075	S54		rule
-GSE119215	1	Primary-eligible	HIP	case	GSM3361076	S59		rule
-GSE119215	1	Primary-eligible	HIP	case	GSM3361077	S6		rule
-GSE119215	1	Primary-eligible	HIP	case	GSM3361078	S72		rule
-GSE119215	1	Primary-eligible	HIP	case	GSM3361079	S88		rule
+GSE119215	1	Primary-eligible	HIP	control	GSM3374349	S285		rule
+GSE119215	1	Primary-eligible	HIP	case	GSM3360992	S113	GSE119215_genesERC_Rd2_GEO_5XFAD.csv.gz::S113	rule
+GSE119215	1	Primary-eligible	HIP	case	GSM3360993	S125	GSE119215_genesERC_Rd2_GEO_5XFAD.csv.gz::S125	rule
+GSE119215	1	Primary-eligible	HIP	case	GSM3360994	S137	GSE119215_genesERC_Rd2_GEO_5XFAD.csv.gz::S137	rule
+GSE119215	1	Primary-eligible	HIP	case	GSM3360995	S143	GSE119215_genesERC_Rd2_GEO_5XFAD.csv.gz::S143	rule
+GSE119215	1	Primary-eligible	HIP	case	GSM3360996	S146	GSE119215_genesERC_Rd2_GEO_5XFAD.csv.gz::S146	rule
+GSE119215	1	Primary-eligible	HIP	case	GSM3360997	S151	GSE119215_genesERC_Rd2_GEO_5XFAD.csv.gz::S151	rule
+GSE119215	1	Primary-eligible	HIP	case	GSM3360998	S168	GSE119215_genesERC_Rd2_GEO_5XFAD.csv.gz::S168	rule
+GSE119215	1	Primary-eligible	HIP	case	GSM3360999	S169	GSE119215_genesERC_Rd2_GEO_5XFAD.csv.gz::S169	rule
+GSE119215	1	Primary-eligible	HIP	case	GSM3361000	S171	GSE119215_genesERC_Rd2_GEO_5XFAD.csv.gz::S171	rule
+GSE119215	1	Primary-eligible	HIP	case	GSM3361001	S172	GSE119215_genesERC_Rd2_GEO_5XFAD.csv.gz::S172	rule
+GSE119215	1	Primary-eligible	HIP	case	GSM3361002	S176	GSE119215_genesERC_Rd2_GEO_5XFAD.csv.gz::S176	rule
+GSE119215	1	Primary-eligible	HIP	case	GSM3361003	S177	GSE119215_genesERC_Rd2_GEO_5XFAD.csv.gz::S177	rule
+GSE119215	1	Primary-eligible	HIP	case	GSM3361004	S180	GSE119215_genesERC_Rd2_GEO_5XFAD.csv.gz::S180	rule
+GSE119215	1	Primary-eligible	HIP	case	GSM3361005	S181	GSE119215_genesERC_Rd2_GEO_5XFAD.csv.gz::S181	rule
+GSE119215	1	Primary-eligible	HIP	case	GSM3361006	S183	GSE119215_genesERC_Rd2_GEO_5XFAD.csv.gz::S183	rule
+GSE119215	1	Primary-eligible	HIP	case	GSM3361007	S189	GSE119215_genesERC_Rd2_GEO_5XFAD.csv.gz::S189	rule
+GSE119215	1	Primary-eligible	HIP	case	GSM3361008	S190	GSE119215_genesERC_Rd2_GEO_5XFAD.csv.gz::S190	rule
+GSE119215	1	Primary-eligible	HIP	case	GSM3361009	S192	GSE119215_genesERC_Rd2_GEO_5XFAD.csv.gz::S192	rule
+GSE119215	1	Primary-eligible	HIP	case	GSM3361010	S196	GSE119215_genesERC_Rd2_GEO_5XFAD.csv.gz::S196	rule
+GSE119215	1	Primary-eligible	HIP	case	GSM3361011	S197	GSE119215_genesERC_Rd2_GEO_5XFAD.csv.gz::S197	rule
+GSE119215	1	Primary-eligible	HIP	case	GSM3361012	S198	GSE119215_genesERC_Rd2_GEO_5XFAD.csv.gz::S198	rule
+GSE119215	1	Primary-eligible	HIP	case	GSM3361013	S199	GSE119215_genesERC_Rd2_GEO_5XFAD.csv.gz::S199	rule
+GSE119215	1	Primary-eligible	HIP	case	GSM3361014	S200	GSE119215_genesERC_Rd2_GEO_5XFAD.csv.gz::S200	rule
+GSE119215	1	Primary-eligible	HIP	case	GSM3361015	S203	GSE119215_genesERC_Rd2_GEO_5XFAD.csv.gz::S203	rule
+GSE119215	1	Primary-eligible	HIP	case	GSM3361016	S204	GSE119215_genesERC_Rd2_GEO_5XFAD.csv.gz::S204	rule
+GSE119215	1	Primary-eligible	HIP	case	GSM3361017	S205	GSE119215_genesERC_Rd2_GEO_5XFAD.csv.gz::S205	rule
+GSE119215	1	Primary-eligible	HIP	case	GSM3361018	S209	GSE119215_genesERC_Rd2_GEO_5XFAD.csv.gz::S209	rule
+GSE119215	1	Primary-eligible	HIP	case	GSM3361019	S211	GSE119215_genesERC_Rd2_GEO_5XFAD.csv.gz::S211	rule
+GSE119215	1	Primary-eligible	HIP	case	GSM3361020	S214	GSE119215_genesERC_Rd2_GEO_5XFAD.csv.gz::S214	rule
+GSE119215	1	Primary-eligible	HIP	case	GSM3361021	S216	GSE119215_genesERC_Rd2_GEO_5XFAD.csv.gz::S216	rule
+GSE119215	1	Primary-eligible	HIP	case	GSM3361022	S217	GSE119215_genesERC_Rd2_GEO_5XFAD.csv.gz::S217	rule
+GSE119215	1	Primary-eligible	HIP	case	GSM3361023	S218	GSE119215_genesERC_Rd2_GEO_5XFAD.csv.gz::S218	rule
+GSE119215	1	Primary-eligible	HIP	case	GSM3361024	S221	GSE119215_genesERC_Rd2_GEO_5XFAD.csv.gz::S221	rule
+GSE119215	1	Primary-eligible	HIP	case	GSM3361025	S222	GSE119215_genesERC_Rd2_GEO_5XFAD.csv.gz::S222	rule
+GSE119215	1	Primary-eligible	HIP	case	GSM3361026	S223	GSE119215_genesERC_Rd2_GEO_5XFAD.csv.gz::S223	rule
+GSE119215	1	Primary-eligible	HIP	case	GSM3361027	S224	GSE119215_genesERC_Rd2_GEO_5XFAD.csv.gz::S224	rule
+GSE119215	1	Primary-eligible	HIP	case	GSM3361028	S225	GSE119215_genesERC_Rd2_GEO_5XFAD.csv.gz::S225	rule
+GSE119215	1	Primary-eligible	HIP	case	GSM3361029	S227	GSE119215_genesERC_Rd2_GEO_5XFAD.csv.gz::S227	rule
+GSE119215	1	Primary-eligible	HIP	case	GSM3361030	S230	GSE119215_genesERC_Rd2_GEO_5XFAD.csv.gz::S230	rule
+GSE119215	1	Primary-eligible	HIP	case	GSM3361031	S231	GSE119215_genesERC_Rd2_GEO_5XFAD.csv.gz::S231	rule
+GSE119215	1	Primary-eligible	HIP	case	GSM3361032	S235	GSE119215_genesERC_Rd2_GEO_5XFAD.csv.gz::S235	rule
+GSE119215	1	Primary-eligible	HIP	case	GSM3361033	S238	GSE119215_genesERC_Rd2_GEO_5XFAD.csv.gz::S238	rule
+GSE119215	1	Primary-eligible	HIP	case	GSM3361034	S240	GSE119215_genesERC_Rd2_GEO_5XFAD.csv.gz::S240	rule
+GSE119215	1	Primary-eligible	HIP	case	GSM3361035	S241	GSE119215_genesERC_Rd2_GEO_5XFAD.csv.gz::S241	rule
+GSE119215	1	Primary-eligible	HIP	case	GSM3361036	S244	GSE119215_genesERC_Rd2_GEO_5XFAD.csv.gz::S244	rule
+GSE119215	1	Primary-eligible	HIP	case	GSM3361037	S245	GSE119215_genesERC_Rd2_GEO_5XFAD.csv.gz::S245	rule
+GSE119215	1	Primary-eligible	HIP	case	GSM3361038	S248	GSE119215_genesERC_Rd2_GEO_5XFAD.csv.gz::S248	rule
+GSE119215	1	Primary-eligible	HIP	case	GSM3361039	S250	GSE119215_genesERC_Rd2_GEO_5XFAD.csv.gz::S250	rule
+GSE119215	1	Primary-eligible	HIP	case	GSM3361040	S252	GSE119215_genesERC_Rd2_GEO_5XFAD.csv.gz::S252	rule
+GSE119215	1	Primary-eligible	HIP	case	GSM3361041	S253	GSE119215_genesERC_Rd2_GEO_5XFAD.csv.gz::S253	rule
+GSE119215	1	Primary-eligible	HIP	case	GSM3361042	S255	GSE119215_genesERC_Rd2_GEO_5XFAD.csv.gz::S255	rule
+GSE119215	1	Primary-eligible	HIP	case	GSM3361043	S256	GSE119215_genesERC_Rd2_GEO_5XFAD.csv.gz::S256	rule
+GSE119215	1	Primary-eligible	HIP	case	GSM3361044	S257	GSE119215_genesERC_Rd2_GEO_5XFAD.csv.gz::S257	rule
+GSE119215	1	Primary-eligible	HIP	case	GSM3361045	S259	GSE119215_genesERC_Rd2_GEO_5XFAD.csv.gz::S259	rule
+GSE119215	1	Primary-eligible	HIP	case	GSM3361046	S260	GSE119215_genesERC_Rd2_GEO_5XFAD.csv.gz::S260	rule
+GSE119215	1	Primary-eligible	HIP	case	GSM3361047	S262	GSE119215_genesERC_Rd2_GEO_5XFAD.csv.gz::S262	rule
+GSE119215	1	Primary-eligible	HIP	case	GSM3361048	S263	GSE119215_genesERC_Rd2_GEO_5XFAD.csv.gz::S263	rule
+GSE119215	1	Primary-eligible	HIP	case	GSM3361049	S267	GSE119215_genesERC_Rd2_GEO_5XFAD.csv.gz::S267	rule
+GSE119215	1	Primary-eligible	HIP	case	GSM3361050	S269	GSE119215_genesERC_Rd2_GEO_5XFAD.csv.gz::S269	rule
+GSE119215	1	Primary-eligible	HIP	case	GSM3361051	S271	GSE119215_genesERC_Rd2_GEO_5XFAD.csv.gz::S271	rule
+GSE119215	1	Primary-eligible	HIP	case	GSM3361052	S274	GSE119215_genesERC_Rd2_GEO_5XFAD.csv.gz::S274	rule
+GSE119215	1	Primary-eligible	HIP	case	GSM3361053	S275	GSE119215_genesERC_Rd2_GEO_5XFAD.csv.gz::S275	rule
+GSE119215	1	Primary-eligible	HIP	case	GSM3361054	S276	GSE119215_genesERC_Rd2_GEO_5XFAD.csv.gz::S276	rule
+GSE119215	1	Primary-eligible	HIP	case	GSM3361055	S277	GSE119215_genesERC_Rd2_GEO_5XFAD.csv.gz::S277	rule
+GSE119215	1	Primary-eligible	HIP	case	GSM3361056	S279	GSE119215_genesERC_Rd2_GEO_5XFAD.csv.gz::S279	rule
+GSE119215	1	Primary-eligible	HIP	case	GSM3361057	S280	GSE119215_genesERC_Rd2_GEO_5XFAD.csv.gz::S280	rule
+GSE119215	1	Primary-eligible	HIP	case	GSM3361058	S282	GSE119215_genesERC_Rd2_GEO_5XFAD.csv.gz::S282	rule
+GSE119215	1	Primary-eligible	HIP	case	GSM3361059	S283	GSE119215_genesERC_Rd2_GEO_5XFAD.csv.gz::S283	rule
+GSE119215	1	Primary-eligible	HIP	case	GSM3361060	S284	GSE119215_genesERC_Rd2_GEO_5XFAD.csv.gz::S284	rule
+GSE119215	1	Primary-eligible	HIP	case	GSM3361061	S286	GSE119215_genesERC_Rd2_GEO_5XFAD.csv.gz::S286	rule
+GSE119215	1	Primary-eligible	HIP	case	GSM3361062	S288	GSE119215_genesERC_Rd2_GEO_5XFAD.csv.gz::S288	rule
+GSE119215	1	Primary-eligible	HIP	case	GSM3361063	S289	GSE119215_genesERC_Rd2_GEO_5XFAD.csv.gz::S289	rule
+GSE119215	1	Primary-eligible	HIP	case	GSM3361064	S290	GSE119215_genesERC_Rd2_GEO_5XFAD.csv.gz::S290	rule
+GSE119215	1	Primary-eligible	HIP	case	GSM3361065	S292	GSE119215_genesERC_Rd2_GEO_5XFAD.csv.gz::S292	rule
+GSE119215	1	Primary-eligible	HIP	case	GSM3361066	S293	GSE119215_genesERC_Rd2_GEO_5XFAD.csv.gz::S293	rule
+GSE119215	1	Primary-eligible	HIP	case	GSM3361067	S295	GSE119215_genesERC_Rd2_GEO_5XFAD.csv.gz::S295	rule
+GSE119215	1	Primary-eligible	HIP	case	GSM3361068	S296	GSE119215_genesERC_Rd2_GEO_5XFAD.csv.gz::S296	rule
+GSE119215	1	Primary-eligible	HIP	case	GSM3361069	S298	GSE119215_genesERC_Rd2_GEO_5XFAD.csv.gz::S298	rule
+GSE119215	1	Primary-eligible	HIP	case	GSM3361070	S300	GSE119215_genesERC_Rd2_GEO_5XFAD.csv.gz::S300	rule
+GSE119215	1	Primary-eligible	HIP	case	GSM3361071	S303	GSE119215_genesERC_Rd2_GEO_5XFAD.csv.gz::S303	rule
+GSE119215	1	Primary-eligible	HIP	case	GSM3361072	S305	GSE119215_genesERC_Rd2_GEO_5XFAD.csv.gz::S305	rule
+GSE119215	1	Primary-eligible	HIP	case	GSM3361073	S306	GSE119215_genesERC_Rd2_GEO_5XFAD.csv.gz::S306	rule
+GSE119215	1	Primary-eligible	HIP	case	GSM3361074	S48	GSE119215_genesERC_Rd2_GEO_5XFAD.csv.gz::S48	rule
+GSE119215	1	Primary-eligible	HIP	case	GSM3361075	S54	GSE119215_genesERC_Rd2_GEO_5XFAD.csv.gz::S54	rule
+GSE119215	1	Primary-eligible	HIP	case	GSM3361076	S59	GSE119215_genesERC_Rd2_GEO_5XFAD.csv.gz::S59	rule
+GSE119215	1	Primary-eligible	HIP	case	GSM3361077	S6	GSE119215_genesERC_Rd2_GEO_5XFAD.csv.gz::S6	rule
+GSE119215	1	Primary-eligible	HIP	case	GSM3361078	S72	GSE119215_genesERC_Rd2_GEO_5XFAD.csv.gz::S72	rule
+GSE119215	1	Primary-eligible	HIP	case	GSM3361079	S88	GSE119215_genesERC_Rd2_GEO_5XFAD.csv.gz::S88	rule
 GSE119756	1	Primary-eligible	CTX	control	GSM3382379	WN-11-20	GSE119756_RAW.tar::GSM3382379_5665052035_A_Grn.idat.gz	rule
 GSE119756	1	Primary-eligible	CTX	control	GSM3382380	WN-11-21	GSE119756_RAW.tar::GSM3382380_5665052035_B_Grn.idat.gz	rule
 GSE119756	1	Primary-eligible	CTX	control	GSM3382381	WN-11-22	GSE119756_RAW.tar::GSM3382381_5665052035_C_Grn.idat.gz	rule
@@ -2576,11 +2585,11 @@ GSE292277	1	Primary-eligible	FB	control	GSM8855363	NTg, Female, sham, 7d - 1		ru
 GSE292277	1	Primary-eligible	FB	control	GSM8855364	NTg, Female, sham, 7d - 2		rule
 GSE292277	1	Primary-eligible	FB	control	GSM8855365	NTg, Female, sham, 7d - 3		rule
 GSE292277	1	Primary-eligible	FB	control	GSM8855372	NTg, Male, sham, 3 mon - 1		rule
-GSE292277	1	Primary-eligible	FB	control	GSM8855373	NTg, Male, sham, 3 mon - 2	"GSE292277_counts.csv.gz::""LCS9404_N_113022_NTg_M1"""	rule
-GSE292277	1	Primary-eligible	FB	control	GSM8855374	NTg, Male, sham, 3 mon - 3	"GSE292277_counts.csv.gz::""LCS9404_N_113022_NTg_M2"""	rule
-GSE292277	1	Primary-eligible	FB	control	GSM8855375	NTg, Male, sham, 7d - 1	"GSE292277_counts.csv.gz::""LCS9404_CRND8_NM4"""	rule
-GSE292277	1	Primary-eligible	FB	control	GSM8855376	NTg, Male, sham, 7d - 2	"GSE292277_counts.csv.gz::""LCS9404_CRND8_NM5"""	rule
-GSE292277	1	Primary-eligible	FB	control	GSM8855377	NTg, Male, sham, 7d - 3	"GSE292277_counts.csv.gz::""LCS9404_CRND8_NM6"""	rule
+GSE292277	1	Primary-eligible	FB	control	GSM8855373	NTg, Male, sham, 3 mon - 2	GSE292277_counts.csv.gz::LCS9404_N_113022_NTg_M1	rule
+GSE292277	1	Primary-eligible	FB	control	GSM8855374	NTg, Male, sham, 3 mon - 3	GSE292277_counts.csv.gz::LCS9404_N_113022_NTg_M2	rule
+GSE292277	1	Primary-eligible	FB	control	GSM8855375	NTg, Male, sham, 7d - 1	GSE292277_counts.csv.gz::LCS9404_CRND8_NM4	rule
+GSE292277	1	Primary-eligible	FB	control	GSM8855376	NTg, Male, sham, 7d - 2	GSE292277_counts.csv.gz::LCS9404_CRND8_NM5	rule
+GSE292277	1	Primary-eligible	FB	control	GSM8855377	NTg, Male, sham, 7d - 3	GSE292277_counts.csv.gz::LCS9404_CRND8_NM6	rule
 GSE292277	1	Primary-eligible	FB	case	GSM8855384	Tg, Female, sham, 3 mon - 1		rule
 GSE292277	1	Primary-eligible	FB	case	GSM8855385	Tg, Female, sham, 3 mon - 2		rule
 GSE292277	1	Primary-eligible	FB	case	GSM8855386	Tg, Female, sham, 3 mon - 3		rule
@@ -2589,10 +2598,10 @@ GSE292277	1	Primary-eligible	FB	case	GSM8855388	Tg, Female, sham, 7d - 2		rule
 GSE292277	1	Primary-eligible	FB	case	GSM8855389	Tg, Female, sham, 7d - 3		rule
 GSE292277	1	Primary-eligible	FB	case	GSM8855396	Tg, Male, sham, 3 mon - 1		rule
 GSE292277	1	Primary-eligible	FB	case	GSM8855397	Tg, Male, sham, 3 mon - 2		rule
-GSE292277	1	Primary-eligible	FB	case	GSM8855398	Tg, Male, sham, 3 mon - 3	"GSE292277_counts.csv.gz::""LCS9404_N_113022_NTg_M3"""	rule
-GSE292277	1	Primary-eligible	FB	case	GSM8855399	Tg, Male, sham, 7d - 1	"GSE292277_counts.csv.gz::""LCS9404_CRND8_NM2"""	rule
-GSE292277	1	Primary-eligible	FB	case	GSM8855400	Tg, Male, sham, 7d - 2	"GSE292277_counts.csv.gz::""LCS9404_CRND8_NM3"""	rule
-GSE292277	1	Primary-eligible	FB	case	GSM8855401	Tg, Male, sham, 7d - 3	"GSE292277_counts.csv.gz::""LCS9404_CRND8_NM7"""	rule
+GSE292277	1	Primary-eligible	FB	case	GSM8855398	Tg, Male, sham, 3 mon - 3	GSE292277_counts.csv.gz::LCS9404_N_113022_NTg_M3	rule
+GSE292277	1	Primary-eligible	FB	case	GSM8855399	Tg, Male, sham, 7d - 1	GSE292277_counts.csv.gz::LCS9404_CRND8_NM2	rule
+GSE292277	1	Primary-eligible	FB	case	GSM8855400	Tg, Male, sham, 7d - 2	GSE292277_counts.csv.gz::LCS9404_CRND8_NM3	rule
+GSE292277	1	Primary-eligible	FB	case	GSM8855401	Tg, Male, sham, 7d - 3	GSE292277_counts.csv.gz::LCS9404_CRND8_NM7	rule
 GSE300348	1	Primary-eligible	HIP	control	GSM9058828	5 month old mouse brain hippocampus - WT genotype - sample 1	GSE300348_GEO_raw_counts_matrix_S24180_241006.csv.gz::NNHT21	rule
 GSE300348	1	Primary-eligible	HIP	control	GSM9058829	5 month old mouse brain hippocampus - WT genotype - sample 2	GSE300348_GEO_raw_counts_matrix_S24180_241006.csv.gz::NNHT22	rule
 GSE300348	1	Primary-eligible	HIP	control	GSM9058830	5 month old mouse brain hippocampus - WT genotype - sample 3	GSE300348_GEO_raw_counts_matrix_S24180_241006.csv.gz::NNHT23	rule
@@ -2638,14 +2647,14 @@ GSE316829	1	Primary-eligible	CTX	case			GSE316829_raw_counts_AD_study.txt.gz::AD
 GSE316829	1	Primary-eligible	CTX	control			GSE316829_raw_counts_AD_study.txt.gz::CNT_2	rule-columns
 GSE316829	1	Primary-eligible	CTX	control			GSE316829_raw_counts_AD_study.txt.gz::CNT_3	rule-columns
 GSE316829	1	Primary-eligible	CTX	control			GSE316829_raw_counts_AD_study.txt.gz::CNT_4	rule-columns
-GSE318217	1	Primary-eligible	FB	control	GSM9489469	NTg, rep 1	"GSE318217_counts.csv.gz::""1143"""	rule
-GSE318217	1	Primary-eligible	FB	control	GSM9489470	NTg, rep 2	"GSE318217_counts.csv.gz::""1144"""	rule
-GSE318217	1	Primary-eligible	FB	control	GSM9489473	NTg, rep 3	"GSE318217_counts.csv.gz::""1154"""	rule
-GSE318217	1	Primary-eligible	FB	control	GSM9489475	NTg, rep 4	"GSE318217_counts.csv.gz::""1163"""	rule
-GSE318217	1	Primary-eligible	FB	case	GSM9489468	Tg, rep 1	"GSE318217_counts.csv.gz::""1142"""	rule
-GSE318217	1	Primary-eligible	FB	case	GSM9489471	Tg, rep 2	"GSE318217_counts.csv.gz::""1151"""	rule
-GSE318217	1	Primary-eligible	FB	case	GSM9489472	Tg, rep 3	"GSE318217_counts.csv.gz::""1152"""	rule
-GSE318217	1	Primary-eligible	FB	case	GSM9489474	Tg, rep 4	"GSE318217_counts.csv.gz::""1160"""	rule
+GSE318217	1	Primary-eligible	FB	control	GSM9489469	NTg, rep 1	GSE318217_counts.csv.gz::1143	rule
+GSE318217	1	Primary-eligible	FB	control	GSM9489470	NTg, rep 2	GSE318217_counts.csv.gz::1144	rule
+GSE318217	1	Primary-eligible	FB	control	GSM9489473	NTg, rep 3	GSE318217_counts.csv.gz::1154	rule
+GSE318217	1	Primary-eligible	FB	control	GSM9489475	NTg, rep 4	GSE318217_counts.csv.gz::1163	rule
+GSE318217	1	Primary-eligible	FB	case	GSM9489468	Tg, rep 1	GSE318217_counts.csv.gz::1142	rule
+GSE318217	1	Primary-eligible	FB	case	GSM9489471	Tg, rep 2	GSE318217_counts.csv.gz::1151	rule
+GSE318217	1	Primary-eligible	FB	case	GSM9489472	Tg, rep 3	GSE318217_counts.csv.gz::1152	rule
+GSE318217	1	Primary-eligible	FB	case	GSM9489474	Tg, rep 4	GSE318217_counts.csv.gz::1160	rule
 GSE50521	1	Primary-eligible	HIP	control	GSM1220678	Hippocampus wild-type 1	GSE50521_RAW.tar::GSM1220678_01-_768_WT_MoEx-1_0-st-v1_.CEL.gz	rule
 GSE50521	1	Primary-eligible	HIP	control	GSM1220685	Hippocampus wild-type 2	GSE50521_RAW.tar::GSM1220685_08-_789_WT_MoEx-1_0-st-v1_.CEL.gz	rule
 GSE50521	1	Primary-eligible	HIP	control	GSM1220688	Hippocampus wild-type 3	GSE50521_RAW.tar::GSM1220688_11-_788_WT_MoEx-1_0-st-v1_.CEL.gz	rule
@@ -3453,18 +3462,18 @@ GSE184855	2	Primary-eligible	HIP	control	GSM5598268	Hippocampus_WT-V_2	GSE184855
 GSE184855	2	Primary-eligible	HIP	control	GSM5598269	Hippocampus_WT-V_3	GSE184855_RAW.tar::GSM5598269_Hippocampus_WT_V_3_5.genes.results.gz	rule
 GSE184855	2	Primary-eligible	HIP	case	GSM5598273	Hippocampus_TG-V 1	GSE184855_RAW.tar::GSM5598273_Hippocampus_Tg_V_1_2.genes.results.gz	rule
 GSE184855	2	Primary-eligible	HIP	case	GSM5598274	Hippocampus_TG-V 2	GSE184855_RAW.tar::GSM5598274_Hippocampus_Tg_V_1_3.genes.results.gz	rule
-GSE186710	1	Primary-eligible	HIP	case	GSM5659223	AP1_F	"GSE186710_rnacountsmatrix_app-psen1.csv.gz::""AP1_F"""	auto
-GSE186710	1	Primary-eligible	HIP	case	GSM5659224	AP1_M	"GSE186710_rnacountsmatrix_app-psen1.csv.gz::""AP1_M"""	auto
-GSE186710	1	Primary-eligible	HIP	case	GSM5659225	AP2_F	"GSE186710_rnacountsmatrix_app-psen1.csv.gz::""AP2_F"""	auto
-GSE186710	1	Primary-eligible	HIP	case	GSM5659226	AP2_M	"GSE186710_rnacountsmatrix_app-psen1.csv.gz::""AP2_M"""	auto
-GSE186710	1	Primary-eligible	HIP	case	GSM5659227	AP3_F	"GSE186710_rnacountsmatrix_app-psen1.csv.gz::""AP3_F"""	auto
-GSE186710	1	Primary-eligible	HIP	case	GSM5659228	AP3_M	"GSE186710_rnacountsmatrix_app-psen1.csv.gz::""AP3_M"""	auto
-GSE186710	1	Primary-eligible	HIP	case	GSM5659229	AP4_F	"GSE186710_rnacountsmatrix_app-psen1.csv.gz::""AP4_F"""	auto
-GSE186710	1	Primary-eligible	HIP	case	GSM5659230	AP4_M	"GSE186710_rnacountsmatrix_app-psen1.csv.gz::""AP4_M"""	auto
-GSE186710	1	Primary-eligible	HIP	control	GSM5659231	WT1_F	"GSE186710_rnacountsmatrix_app-psen1.csv.gz::""WT1_F"""	auto
-GSE186710	1	Primary-eligible	HIP	control	GSM5659232	WT1_M	"GSE186710_rnacountsmatrix_app-psen1.csv.gz::""WT1_M"""	auto
-GSE186710	1	Primary-eligible	HIP	control	GSM5659233	WT2_F	"GSE186710_rnacountsmatrix_app-psen1.csv.gz::""WT2_F"""	auto
-GSE186710	1	Primary-eligible	HIP	control	GSM5659234	WT2_M	"GSE186710_rnacountsmatrix_app-psen1.csv.gz::""WT2_M"""	auto
+GSE186710	1	Primary-eligible	HIP	case	GSM5659223	AP1_F	GSE186710_rnacountsmatrix_app-psen1.csv.gz::AP1_F	auto
+GSE186710	1	Primary-eligible	HIP	case	GSM5659224	AP1_M	GSE186710_rnacountsmatrix_app-psen1.csv.gz::AP1_M	auto
+GSE186710	1	Primary-eligible	HIP	case	GSM5659225	AP2_F	GSE186710_rnacountsmatrix_app-psen1.csv.gz::AP2_F	auto
+GSE186710	1	Primary-eligible	HIP	case	GSM5659226	AP2_M	GSE186710_rnacountsmatrix_app-psen1.csv.gz::AP2_M	auto
+GSE186710	1	Primary-eligible	HIP	case	GSM5659227	AP3_F	GSE186710_rnacountsmatrix_app-psen1.csv.gz::AP3_F	auto
+GSE186710	1	Primary-eligible	HIP	case	GSM5659228	AP3_M	GSE186710_rnacountsmatrix_app-psen1.csv.gz::AP3_M	auto
+GSE186710	1	Primary-eligible	HIP	case	GSM5659229	AP4_F	GSE186710_rnacountsmatrix_app-psen1.csv.gz::AP4_F	auto
+GSE186710	1	Primary-eligible	HIP	case	GSM5659230	AP4_M	GSE186710_rnacountsmatrix_app-psen1.csv.gz::AP4_M	auto
+GSE186710	1	Primary-eligible	HIP	control	GSM5659231	WT1_F	GSE186710_rnacountsmatrix_app-psen1.csv.gz::WT1_F	auto
+GSE186710	1	Primary-eligible	HIP	control	GSM5659232	WT1_M	GSE186710_rnacountsmatrix_app-psen1.csv.gz::WT1_M	auto
+GSE186710	1	Primary-eligible	HIP	control	GSM5659233	WT2_F	GSE186710_rnacountsmatrix_app-psen1.csv.gz::WT2_F	auto
+GSE186710	1	Primary-eligible	HIP	control	GSM5659234	WT2_M	GSE186710_rnacountsmatrix_app-psen1.csv.gz::WT2_M	auto
 GSE203554	1	Primary-eligible	DG	control	GSM6176251	WT hippocampal dentate gyrus control, 1	GSE203554_borchelt.final.txt.gz::WT_191	rule
 GSE203554	1	Primary-eligible	DG	control	GSM6176252	WT hippocampal dentate gyrus control, 2	GSE203554_borchelt.final.txt.gz::WT_207	rule
 GSE203554	1	Primary-eligible	DG	control	GSM6176253	WT hippocampal dentate gyrus control, 3	GSE203554_borchelt.final.txt.gz::WT_214	rule
@@ -3579,38 +3588,38 @@ GSE296390	1	Primary-eligible	HIP	control	GSM8969570	Hippocampal tissue, WT, biol
 GSE296390	1	Primary-eligible	HIP	case	GSM8969571	Hippocampal tissue, 5xFAD, biol rep1	GSE296390_raw_counts_all_samples.txt.gz::NGS3283	rule
 GSE296390	1	Primary-eligible	HIP	case	GSM8969572	Hippocampal tissue, 5xFAD, biol rep2	GSE296390_raw_counts_all_samples.txt.gz::NGS3284	rule
 GSE296390	1	Primary-eligible	HIP	case	GSM8969573	Hippocampal tissue, 5xFAD, biol rep3	GSE296390_raw_counts_all_samples.txt.gz::NGS3285	rule
-GSE304521	1	Primary-eligible	HIP	control	GSM9151998	Hippocampus, control vehicle female, rep1	"GSE304521_raw_counts_all_samples.csv.gz::""CtrlVeh_1F"""	rule
-GSE304521	1	Primary-eligible	HIP	control	GSM9151999	Hippocampus, control vehicle female, rep2	"GSE304521_raw_counts_all_samples.csv.gz::""CtrlVeh_2F"""	rule
-GSE304521	1	Primary-eligible	HIP	control	GSM9152000	Hippocampus, control vehicle female, rep3	"GSE304521_raw_counts_all_samples.csv.gz::""CtrlVeh_3F"""	rule
-GSE304521	1	Primary-eligible	HIP	control	GSM9152001	Hippocampus, control vehicle female, rep4	"GSE304521_raw_counts_all_samples.csv.gz::""CtrlVeh_4F"""	rule
-GSE304521	1	Primary-eligible	HIP	control	GSM9152002	Hippocampus, control vehicle male, rep1	"GSE304521_raw_counts_all_samples.csv.gz::""CtrlVeh_5M"""	rule
-GSE304521	1	Primary-eligible	HIP	control	GSM9152003	Hippocampus, control vehicle male, rep2	"GSE304521_raw_counts_all_samples.csv.gz::""CtrlVeh_6M"""	rule
-GSE304521	1	Primary-eligible	HIP	control	GSM9152004	Hippocampus, control vehicle male, rep3	"GSE304521_raw_counts_all_samples.csv.gz::""CtrlVeh_7M"""	rule
-GSE304521	1	Primary-eligible	HIP	control	GSM9152005	Hippocampus, control vehicle male, rep4	"GSE304521_raw_counts_all_samples.csv.gz::""CtrlVeh_8M"""	rule
-GSE304521	1	Primary-eligible	HIP	control	GSM9152030	Hippocampus, control female, rep1	"GSE304521_raw_counts_all_samples.csv.gz::""Ctrl_1F"""	rule
-GSE304521	1	Primary-eligible	HIP	control	GSM9152031	Hippocampus, control female, rep2	"GSE304521_raw_counts_all_samples.csv.gz::""Ctrl_2F"""	rule
-GSE304521	1	Primary-eligible	HIP	control	GSM9152032	Hippocampus, control female, rep3	"GSE304521_raw_counts_all_samples.csv.gz::""Ctrl_3F"""	rule
-GSE304521	1	Primary-eligible	HIP	control	GSM9152033	Hippocampus, control female, rep4	"GSE304521_raw_counts_all_samples.csv.gz::""Ctrl_4F"""	rule
-GSE304521	1	Primary-eligible	HIP	control	GSM9152034	Hippocampus, control male, rep1	"GSE304521_raw_counts_all_samples.csv.gz::""Ctrl_5M"""	rule
-GSE304521	1	Primary-eligible	HIP	control	GSM9152035	Hippocampus, control male, rep2	"GSE304521_raw_counts_all_samples.csv.gz::""Ctrl_6M"""	rule
-GSE304521	1	Primary-eligible	HIP	control	GSM9152036	Hippocampus, control male, rep3	"GSE304521_raw_counts_all_samples.csv.gz::""Ctrl_7M"""	rule
-GSE304521	1	Primary-eligible	HIP	control	GSM9152037	Hippocampus, control male, rep4	"GSE304521_raw_counts_all_samples.csv.gz::""Ctrl_8M"""	rule
-GSE304521	1	Primary-eligible	HIP	case	GSM9152006	Hippocampus, Alzheimer vehicle female, rep1	"GSE304521_raw_counts_all_samples.csv.gz::""ADVeh_1F"""	rule
-GSE304521	1	Primary-eligible	HIP	case	GSM9152007	Hippocampus, Alzheimer vehicle female, rep2	"GSE304521_raw_counts_all_samples.csv.gz::""ADVeh_2F"""	rule
-GSE304521	1	Primary-eligible	HIP	case	GSM9152008	Hippocampus, Alzheimer vehicle female, rep3	"GSE304521_raw_counts_all_samples.csv.gz::""ADVeh_3F"""	rule
-GSE304521	1	Primary-eligible	HIP	case	GSM9152009	Hippocampus, Alzheimer vehicle female, rep4	"GSE304521_raw_counts_all_samples.csv.gz::""ADVeh_4F"""	rule
-GSE304521	1	Primary-eligible	HIP	case	GSM9152010	Hippocampus, Alzheimer vehicle male, rep1	"GSE304521_raw_counts_all_samples.csv.gz::""ADVeh_5M"""	rule
-GSE304521	1	Primary-eligible	HIP	case	GSM9152011	Hippocampus, Alzheimer vehicle male, rep2	"GSE304521_raw_counts_all_samples.csv.gz::""ADVeh_6M"""	rule
-GSE304521	1	Primary-eligible	HIP	case	GSM9152012	Hippocampus, Alzheimer vehicle male, rep3	"GSE304521_raw_counts_all_samples.csv.gz::""ADVeh_7M"""	rule
-GSE304521	1	Primary-eligible	HIP	case	GSM9152013	Hippocampus, Alzheimer vehicle male, rep4	"GSE304521_raw_counts_all_samples.csv.gz::""ADVeh_8M"""	rule
-GSE304521	1	Primary-eligible	HIP	case	GSM9152046	Hippocampus, Alzheimer female, rep1	"GSE304521_raw_counts_all_samples.csv.gz::""AD_1F"""	rule
-GSE304521	1	Primary-eligible	HIP	case	GSM9152047	Hippocampus, Alzheimer female, rep2	"GSE304521_raw_counts_all_samples.csv.gz::""AD_2F"""	rule
-GSE304521	1	Primary-eligible	HIP	case	GSM9152048	Hippocampus, Alzheimer female, rep3	"GSE304521_raw_counts_all_samples.csv.gz::""AD_3F"""	rule
-GSE304521	1	Primary-eligible	HIP	case	GSM9152049	Hippocampus, Alzheimer female, rep4	"GSE304521_raw_counts_all_samples.csv.gz::""AD_4F"""	rule
-GSE304521	1	Primary-eligible	HIP	case	GSM9152050	Hippocampus, Alzheimer male, rep1	"GSE304521_raw_counts_all_samples.csv.gz::""AD_5M"""	rule
-GSE304521	1	Primary-eligible	HIP	case	GSM9152051	Hippocampus, Alzheimer male, rep2	"GSE304521_raw_counts_all_samples.csv.gz::""AD_6M"""	rule
-GSE304521	1	Primary-eligible	HIP	case	GSM9152052	Hippocampus, Alzheimer male, rep3	"GSE304521_raw_counts_all_samples.csv.gz::""AD_7M"""	rule
-GSE304521	1	Primary-eligible	HIP	case	GSM9152053	Hippocampus, Alzheimer male, rep4	"GSE304521_raw_counts_all_samples.csv.gz::""AD_8M"""	rule
+GSE304521	1	Primary-eligible	HIP	control	GSM9151998	Hippocampus, control vehicle female, rep1	GSE304521_raw_counts_all_samples.csv.gz::CtrlVeh_1F	rule
+GSE304521	1	Primary-eligible	HIP	control	GSM9151999	Hippocampus, control vehicle female, rep2	GSE304521_raw_counts_all_samples.csv.gz::CtrlVeh_2F	rule
+GSE304521	1	Primary-eligible	HIP	control	GSM9152000	Hippocampus, control vehicle female, rep3	GSE304521_raw_counts_all_samples.csv.gz::CtrlVeh_3F	rule
+GSE304521	1	Primary-eligible	HIP	control	GSM9152001	Hippocampus, control vehicle female, rep4	GSE304521_raw_counts_all_samples.csv.gz::CtrlVeh_4F	rule
+GSE304521	1	Primary-eligible	HIP	control	GSM9152002	Hippocampus, control vehicle male, rep1	GSE304521_raw_counts_all_samples.csv.gz::CtrlVeh_5M	rule
+GSE304521	1	Primary-eligible	HIP	control	GSM9152003	Hippocampus, control vehicle male, rep2	GSE304521_raw_counts_all_samples.csv.gz::CtrlVeh_6M	rule
+GSE304521	1	Primary-eligible	HIP	control	GSM9152004	Hippocampus, control vehicle male, rep3	GSE304521_raw_counts_all_samples.csv.gz::CtrlVeh_7M	rule
+GSE304521	1	Primary-eligible	HIP	control	GSM9152005	Hippocampus, control vehicle male, rep4	GSE304521_raw_counts_all_samples.csv.gz::CtrlVeh_8M	rule
+GSE304521	1	Primary-eligible	HIP	control	GSM9152030	Hippocampus, control female, rep1	GSE304521_raw_counts_all_samples.csv.gz::Ctrl_1F	rule
+GSE304521	1	Primary-eligible	HIP	control	GSM9152031	Hippocampus, control female, rep2	GSE304521_raw_counts_all_samples.csv.gz::Ctrl_2F	rule
+GSE304521	1	Primary-eligible	HIP	control	GSM9152032	Hippocampus, control female, rep3	GSE304521_raw_counts_all_samples.csv.gz::Ctrl_3F	rule
+GSE304521	1	Primary-eligible	HIP	control	GSM9152033	Hippocampus, control female, rep4	GSE304521_raw_counts_all_samples.csv.gz::Ctrl_4F	rule
+GSE304521	1	Primary-eligible	HIP	control	GSM9152034	Hippocampus, control male, rep1	GSE304521_raw_counts_all_samples.csv.gz::Ctrl_5M	rule
+GSE304521	1	Primary-eligible	HIP	control	GSM9152035	Hippocampus, control male, rep2	GSE304521_raw_counts_all_samples.csv.gz::Ctrl_6M	rule
+GSE304521	1	Primary-eligible	HIP	control	GSM9152036	Hippocampus, control male, rep3	GSE304521_raw_counts_all_samples.csv.gz::Ctrl_7M	rule
+GSE304521	1	Primary-eligible	HIP	control	GSM9152037	Hippocampus, control male, rep4	GSE304521_raw_counts_all_samples.csv.gz::Ctrl_8M	rule
+GSE304521	1	Primary-eligible	HIP	case	GSM9152006	Hippocampus, Alzheimer vehicle female, rep1	GSE304521_raw_counts_all_samples.csv.gz::ADVeh_1F	rule
+GSE304521	1	Primary-eligible	HIP	case	GSM9152007	Hippocampus, Alzheimer vehicle female, rep2	GSE304521_raw_counts_all_samples.csv.gz::ADVeh_2F	rule
+GSE304521	1	Primary-eligible	HIP	case	GSM9152008	Hippocampus, Alzheimer vehicle female, rep3	GSE304521_raw_counts_all_samples.csv.gz::ADVeh_3F	rule
+GSE304521	1	Primary-eligible	HIP	case	GSM9152009	Hippocampus, Alzheimer vehicle female, rep4	GSE304521_raw_counts_all_samples.csv.gz::ADVeh_4F	rule
+GSE304521	1	Primary-eligible	HIP	case	GSM9152010	Hippocampus, Alzheimer vehicle male, rep1	GSE304521_raw_counts_all_samples.csv.gz::ADVeh_5M	rule
+GSE304521	1	Primary-eligible	HIP	case	GSM9152011	Hippocampus, Alzheimer vehicle male, rep2	GSE304521_raw_counts_all_samples.csv.gz::ADVeh_6M	rule
+GSE304521	1	Primary-eligible	HIP	case	GSM9152012	Hippocampus, Alzheimer vehicle male, rep3	GSE304521_raw_counts_all_samples.csv.gz::ADVeh_7M	rule
+GSE304521	1	Primary-eligible	HIP	case	GSM9152013	Hippocampus, Alzheimer vehicle male, rep4	GSE304521_raw_counts_all_samples.csv.gz::ADVeh_8M	rule
+GSE304521	1	Primary-eligible	HIP	case	GSM9152046	Hippocampus, Alzheimer female, rep1	GSE304521_raw_counts_all_samples.csv.gz::AD_1F	rule
+GSE304521	1	Primary-eligible	HIP	case	GSM9152047	Hippocampus, Alzheimer female, rep2	GSE304521_raw_counts_all_samples.csv.gz::AD_2F	rule
+GSE304521	1	Primary-eligible	HIP	case	GSM9152048	Hippocampus, Alzheimer female, rep3	GSE304521_raw_counts_all_samples.csv.gz::AD_3F	rule
+GSE304521	1	Primary-eligible	HIP	case	GSM9152049	Hippocampus, Alzheimer female, rep4	GSE304521_raw_counts_all_samples.csv.gz::AD_4F	rule
+GSE304521	1	Primary-eligible	HIP	case	GSM9152050	Hippocampus, Alzheimer male, rep1	GSE304521_raw_counts_all_samples.csv.gz::AD_5M	rule
+GSE304521	1	Primary-eligible	HIP	case	GSM9152051	Hippocampus, Alzheimer male, rep2	GSE304521_raw_counts_all_samples.csv.gz::AD_6M	rule
+GSE304521	1	Primary-eligible	HIP	case	GSM9152052	Hippocampus, Alzheimer male, rep3	GSE304521_raw_counts_all_samples.csv.gz::AD_7M	rule
+GSE304521	1	Primary-eligible	HIP	case	GSM9152053	Hippocampus, Alzheimer male, rep4	GSE304521_raw_counts_all_samples.csv.gz::AD_8M	rule
 GSE31372	1	Primary-eligible	FB	control	GSM777778	Control_Day70_biological_rep1	GSE31372_RAW.tar::GSM777778_CP051020MOT32.CEL.gz	rule
 GSE31372	1	Primary-eligible	FB	control	GSM777780	Control_Day80_biological_rep1	GSE31372_RAW.tar::GSM777780_CP051020MOT34.CEL.gz	rule
 GSE31372	1	Primary-eligible	FB	control	GSM777782	Control_Day150_biological_rep1	GSE31372_RAW.tar::GSM777782_CP051020MOT36.CEL.gz	rule
@@ -3758,15 +3767,15 @@ GSE217885	2	Primary-eligible	HIP	control	GSM6729418	D02	GSE217885_Cherqui-2021-a
 GSE217885	2	Primary-eligible	HIP	case	GSM6729413	G01	GSE217885_Cherqui-2021-ad-mm-expr.txt.gz::G01	rule
 GSE217885	2	Primary-eligible	HIP	case	GSM6729414	H01	GSE217885_Cherqui-2021-ad-mm-expr.txt.gz::H01	rule
 GSE217885	2	Primary-eligible	HIP	case	GSM6729415	A02	GSE217885_Cherqui-2021-ad-mm-expr.txt.gz::A02	rule
-GSE242751	1	Primary-eligible	HIP	control	GSM7770011	WT, Batch 1, rep 1	"GSE242751_rawcounts.csv.gz::""WT_1"""	rule
-GSE242751	1	Primary-eligible	HIP	control	GSM7770012	WT, Batch 1, rep 2	"GSE242751_rawcounts.csv.gz::""WT_2"""	rule
-GSE242751	1	Primary-eligible	HIP	control	GSM7770013	WT, Batch 1, rep 3	"GSE242751_rawcounts.csv.gz::""WT_3"""	rule
-GSE242751	1	Primary-eligible	HIP	control	GSM7770017	WT, Batch 2, rep 1	"GSE242751_rawcounts.csv.gz::""WT_B2_1"""	rule
-GSE242751	1	Primary-eligible	HIP	control	GSM7770018	WT, Batch 2, rep 2	"GSE242751_rawcounts.csv.gz::""WT_B2_2"""	rule
-GSE242751	1	Primary-eligible	HIP	control	GSM7770019	WT, Batch 2, rep 3	"GSE242751_rawcounts.csv.gz::""WT_B2_3"""	rule
-GSE242751	1	Primary-eligible	HIP	case	GSM7770005	APP, Batch 1, rep 1	"GSE242751_rawcounts.csv.gz::""APP_1"""	rule
-GSE242751	1	Primary-eligible	HIP	case	GSM7770006	APP, Batch 1, rep 2	"GSE242751_rawcounts.csv.gz::""APP_2"""	rule
-GSE242751	1	Primary-eligible	HIP	case	GSM7770007	APP, Batch 1, rep 3	"GSE242751_rawcounts.csv.gz::""APP_3"""	rule
+GSE242751	1	Primary-eligible	HIP	control	GSM7770011	WT, Batch 1, rep 1	GSE242751_rawcounts.csv.gz::WT_1	rule
+GSE242751	1	Primary-eligible	HIP	control	GSM7770012	WT, Batch 1, rep 2	GSE242751_rawcounts.csv.gz::WT_2	rule
+GSE242751	1	Primary-eligible	HIP	control	GSM7770013	WT, Batch 1, rep 3	GSE242751_rawcounts.csv.gz::WT_3	rule
+GSE242751	1	Primary-eligible	HIP	control	GSM7770017	WT, Batch 2, rep 1	GSE242751_rawcounts.csv.gz::WT_B2_1	rule
+GSE242751	1	Primary-eligible	HIP	control	GSM7770018	WT, Batch 2, rep 2	GSE242751_rawcounts.csv.gz::WT_B2_2	rule
+GSE242751	1	Primary-eligible	HIP	control	GSM7770019	WT, Batch 2, rep 3	GSE242751_rawcounts.csv.gz::WT_B2_3	rule
+GSE242751	1	Primary-eligible	HIP	case	GSM7770005	APP, Batch 1, rep 1	GSE242751_rawcounts.csv.gz::APP_1	rule
+GSE242751	1	Primary-eligible	HIP	case	GSM7770006	APP, Batch 1, rep 2	GSE242751_rawcounts.csv.gz::APP_2	rule
+GSE242751	1	Primary-eligible	HIP	case	GSM7770007	APP, Batch 1, rep 3	GSE242751_rawcounts.csv.gz::APP_3	rule
 GSE243110	1	Primary-eligible	HIP	control	GSM7779424	BD10_2_1	GSE243110_T41B_BD10_2_RSEM_Quant.genes.counts.txt.gz::BD10_2_1	rule
 GSE243110	1	Primary-eligible	HIP	control	GSM7779433	BD10_2_9	GSE243110_T41B_BD10_2_RSEM_Quant.genes.counts.txt.gz::BD10_2_9	rule
 GSE243110	1	Primary-eligible	HIP	control	GSM7779442	BD10_2_17	GSE243110_T41B_BD10_2_RSEM_Quant.genes.counts.txt.gz::BD10_2_17	rule
@@ -4052,6 +4061,14 @@ GSE279334	1	Primary-eligible	HIP	case	GSM8567460	Tau1		rule
 GSE279334	1	Primary-eligible	HIP	case	GSM8567461	Tau2		rule
 GSE279334	1	Primary-eligible	HIP	case	GSM8567462	Tau3		rule
 GSE279334	1	Primary-eligible	HIP	case	GSM8567463	Tau4		rule
+GSE279334	1	Primary-eligible	HIP	case			GSE279334_mouse_raw_counts.txt.gz::Tau1_count	rule-columns
+GSE279334	1	Primary-eligible	HIP	case			GSE279334_mouse_raw_counts.txt.gz::Tau2_count	rule-columns
+GSE279334	1	Primary-eligible	HIP	case			GSE279334_mouse_raw_counts.txt.gz::Tau3_count	rule-columns
+GSE279334	1	Primary-eligible	HIP	case			GSE279334_mouse_raw_counts.txt.gz::Tau4_count	rule-columns
+GSE279334	1	Primary-eligible	HIP	control			GSE279334_mouse_raw_counts.txt.gz::WT1_count	rule-columns
+GSE279334	1	Primary-eligible	HIP	control			GSE279334_mouse_raw_counts.txt.gz::WT2_count	rule-columns
+GSE279334	1	Primary-eligible	HIP	control			GSE279334_mouse_raw_counts.txt.gz::WT3_count	rule-columns
+GSE279334	1	Primary-eligible	HIP	control			GSE279334_mouse_raw_counts.txt.gz::WT4_count	rule-columns
 GSE298505	1	Primary-eligible	HIP	control	GSM9015775	WT rep 1	GSE298505_subread_counts.txt.gz::WT798_3	rule
 GSE298505	1	Primary-eligible	HIP	control	GSM9015776	WT rep 2	GSE298505_subread_counts.txt.gz::WT716_6	rule
 GSE298505	1	Primary-eligible	HIP	control	GSM9015777	WT rep 3	GSE298505_subread_counts.txt.gz::WT592_2	rule
@@ -4525,6 +4542,12 @@ GSE248068	1	Primary-eligible	HIP	control	GSM7905416	WT_3, 9month		rule
 GSE248068	1	Primary-eligible	HIP	case	GSM7905417	PS19_1, 9month		rule
 GSE248068	1	Primary-eligible	HIP	case	GSM7905418	PS19_2, 9month		rule
 GSE248068	1	Primary-eligible	HIP	case	GSM7905419	PS19_3, 9month		rule
+GSE248068	1	Primary-eligible	HIP	case			GSE248068_lncRNA_merge_counts.txt.gz::PS19_1	rule-columns
+GSE248068	1	Primary-eligible	HIP	case			GSE248068_lncRNA_merge_counts.txt.gz::PS19_2	rule-columns
+GSE248068	1	Primary-eligible	HIP	case			GSE248068_lncRNA_merge_counts.txt.gz::PS19_3	rule-columns
+GSE248068	1	Primary-eligible	HIP	control			GSE248068_lncRNA_merge_counts.txt.gz::WT_1	rule-columns
+GSE248068	1	Primary-eligible	HIP	control			GSE248068_lncRNA_merge_counts.txt.gz::WT_2_	rule-columns
+GSE248068	1	Primary-eligible	HIP	control			GSE248068_lncRNA_merge_counts.txt.gz::WT_3	rule-columns
 GSE251888	1	Primary-eligible	HIP	control	GSM7989521	LMF2	GSE251888_RAW_COUNTS_PROCESSES_FILES.xlsx::LMF2	rule
 GSE251888	1	Primary-eligible	HIP	control	GSM7989522	LMF3	GSE251888_RAW_COUNTS_PROCESSES_FILES.xlsx::LMF3	rule
 GSE251888	1	Primary-eligible	HIP	control	GSM7989523	LMM1	GSE251888_RAW_COUNTS_PROCESSES_FILES.xlsx::LMM1	rule
@@ -4539,6 +4562,12 @@ GSE263411	1	Primary-eligible	HIP	control	GSM8191338	WT_3		rule
 GSE263411	1	Primary-eligible	HIP	case	GSM8191327	FAD_1		rule
 GSE263411	1	Primary-eligible	HIP	case	GSM8191328	FAD_2		rule
 GSE263411	1	Primary-eligible	HIP	case	GSM8191329	FAD_3		rule
+GSE263411	1	Primary-eligible	HIP	case			GSE263411_mouse_count.txt.gz::FAD_1	rule-columns
+GSE263411	1	Primary-eligible	HIP	case			GSE263411_mouse_count.txt.gz::FAD_2	rule-columns
+GSE263411	1	Primary-eligible	HIP	case			GSE263411_mouse_count.txt.gz::FAD_3	rule-columns
+GSE263411	1	Primary-eligible	HIP	control			GSE263411_mouse_count.txt.gz::WT_1	rule-columns
+GSE263411	1	Primary-eligible	HIP	control			GSE263411_mouse_count.txt.gz::WT_2	rule-columns
+GSE263411	1	Primary-eligible	HIP	control			GSE263411_mouse_count.txt.gz::WT_3	rule-columns
 GSE314950	1	Primary-eligible	BS	control	GSM9416857	H_P EYFP_Pre-IP	GSE314950_GEOcounts.txt.gz::A4	rule
 GSE314950	1	Primary-eligible	BS	control	GSM9416858	I_P EYFP_Pre-IP	GSE314950_GEOcounts.txt.gz::A5	rule
 GSE314950	1	Primary-eligible	BS	control	GSM9416863	K_P EYFP_Pre-IP	GSE314950_GEOcounts.txt.gz::A17	rule
@@ -4656,39 +4685,39 @@ GSE144459	1	Primary-eligible	HIP	case	GSM4288669	AD52_Hip_rep5	GSE144459_RAW.tar
 GSE144459	1	Primary-eligible	HIP	case	GSM4288670	AD52_Hip_rep6	GSE144459_RAW.tar::GSM4288670_US82800151_257480915250_S01_GE1_1200_Jun14_2_2.txt.gz	rule
 GSE144459	1	Primary-eligible	HIP	case	GSM4288671	AD52_Hip_rep7	GSE144459_RAW.tar::GSM4288671_US82800151_257480915250_S01_GE1_1200_Jun14_2_3.txt.gz	rule
 GSE144459	1	Primary-eligible	HIP	case	GSM4288672	AD52_Hip_rep8	GSE144459_RAW.tar::GSM4288672_US82800151_257480915250_S01_GE1_1200_Jun14_2_4.txt.gz	rule
-GSE144746	1	Primary-eligible	HIP	control	GSM4295013	AM255	"GSE144746_VsdBatchCorrected_counts_prefiltering10.csv.gz::""AM255"""	rule
-GSE144746	1	Primary-eligible	HIP	control	GSM4295022	PM272	"GSE144746_VsdBatchCorrected_counts_prefiltering10.csv.gz::""PM272"""	rule
-GSE144746	1	Primary-eligible	HIP	control	GSM4295023	PM273	"GSE144746_VsdBatchCorrected_counts_prefiltering10.csv.gz::""PM273"""	rule
-GSE144746	1	Primary-eligible	HIP	control	GSM4295036	AM293	"GSE144746_VsdBatchCorrected_counts_prefiltering10.csv.gz::""AM293"""	rule
-GSE144746	1	Primary-eligible	HIP	control	GSM4295037	AM302	"GSE144746_VsdBatchCorrected_counts_prefiltering10.csv.gz::""AM302"""	rule
-GSE144746	1	Primary-eligible	HIP	control	GSM4295039	AM308	"GSE144746_VsdBatchCorrected_counts_prefiltering10.csv.gz::""AM308"""	rule
-GSE144746	1	Primary-eligible	HIP	case	GSM4295012	AM253	"GSE144746_VsdBatchCorrected_counts_prefiltering10.csv.gz::""AM253"""	rule
-GSE144746	1	Primary-eligible	HIP	case	GSM4295021	PM271	"GSE144746_VsdBatchCorrected_counts_prefiltering10.csv.gz::""PM271"""	rule
-GSE144746	1	Primary-eligible	HIP	case	GSM4295038	AM303	"GSE144746_VsdBatchCorrected_counts_prefiltering10.csv.gz::""AM303"""	rule
-GSE144746	1	Primary-eligible	HIP	case	GSM4295040	AM309	"GSE144746_VsdBatchCorrected_counts_prefiltering10.csv.gz::""AM309"""	rule
-GSE144746	1	Primary-eligible	HIP	case	GSM4295046	PM323	"GSE144746_VsdBatchCorrected_counts_prefiltering10.csv.gz::""PM323"""	rule
-GSE144746	2	Primary-eligible	HIP	control	GSM4295013	AM255	"GSE144746_VsdBatchCorrected_counts_prefiltering10.csv.gz::""AM255"""	rule
-GSE144746	2	Primary-eligible	HIP	control	GSM4295022	PM272	"GSE144746_VsdBatchCorrected_counts_prefiltering10.csv.gz::""PM272"""	rule
-GSE144746	2	Primary-eligible	HIP	control	GSM4295023	PM273	"GSE144746_VsdBatchCorrected_counts_prefiltering10.csv.gz::""PM273"""	rule
-GSE144746	2	Primary-eligible	HIP	control	GSM4295036	AM293	"GSE144746_VsdBatchCorrected_counts_prefiltering10.csv.gz::""AM293"""	rule
-GSE144746	2	Primary-eligible	HIP	control	GSM4295037	AM302	"GSE144746_VsdBatchCorrected_counts_prefiltering10.csv.gz::""AM302"""	rule
-GSE144746	2	Primary-eligible	HIP	control	GSM4295039	AM308	"GSE144746_VsdBatchCorrected_counts_prefiltering10.csv.gz::""AM308"""	rule
-GSE144746	2	Primary-eligible	HIP	case	GSM4295014	AM256	"GSE144746_VsdBatchCorrected_counts_prefiltering10.csv.gz::""AM256"""	rule
-GSE144746	2	Primary-eligible	HIP	case	GSM4295024	PM274	"GSE144746_VsdBatchCorrected_counts_prefiltering10.csv.gz::""PM274"""	rule
-GSE144746	2	Primary-eligible	HIP	case	GSM4295025	PM275	"GSE144746_VsdBatchCorrected_counts_prefiltering10.csv.gz::""PM275"""	rule
-GSE144746	2	Primary-eligible	HIP	case	GSM4295041	AM313	"GSE144746_VsdBatchCorrected_counts_prefiltering10.csv.gz::""AM313"""	rule
-GSE144746	2	Primary-eligible	HIP	case	GSM4295042	AM314	"GSE144746_VsdBatchCorrected_counts_prefiltering10.csv.gz::""AM314"""	rule
-GSE144746	2	Primary-eligible	HIP	case	GSM4295043	AM315	"GSE144746_VsdBatchCorrected_counts_prefiltering10.csv.gz::""AM315"""	rule
-GSE144746	3	Primary-eligible	HIP	control	GSM4295013	AM255	"GSE144746_VsdBatchCorrected_counts_prefiltering10.csv.gz::""AM255"""	rule
-GSE144746	3	Primary-eligible	HIP	control	GSM4295022	PM272	"GSE144746_VsdBatchCorrected_counts_prefiltering10.csv.gz::""PM272"""	rule
-GSE144746	3	Primary-eligible	HIP	control	GSM4295023	PM273	"GSE144746_VsdBatchCorrected_counts_prefiltering10.csv.gz::""PM273"""	rule
-GSE144746	3	Primary-eligible	HIP	control	GSM4295036	AM293	"GSE144746_VsdBatchCorrected_counts_prefiltering10.csv.gz::""AM293"""	rule
-GSE144746	3	Primary-eligible	HIP	control	GSM4295037	AM302	"GSE144746_VsdBatchCorrected_counts_prefiltering10.csv.gz::""AM302"""	rule
-GSE144746	3	Primary-eligible	HIP	control	GSM4295039	AM308	"GSE144746_VsdBatchCorrected_counts_prefiltering10.csv.gz::""AM308"""	rule
-GSE144746	3	Primary-eligible	HIP	case	GSM4295026	AM277	"GSE144746_VsdBatchCorrected_counts_prefiltering10.csv.gz::""AM277"""	rule
-GSE144746	3	Primary-eligible	HIP	case	GSM4295027	AM278	"GSE144746_VsdBatchCorrected_counts_prefiltering10.csv.gz::""AM278"""	rule
-GSE144746	3	Primary-eligible	HIP	case	GSM4295028	AM279	"GSE144746_VsdBatchCorrected_counts_prefiltering10.csv.gz::""AM279"""	rule
-GSE144746	3	Primary-eligible	HIP	case	GSM4295035	PM292	"GSE144746_VsdBatchCorrected_counts_prefiltering10.csv.gz::""PM292"""	rule
+GSE144746	1	Primary-eligible	HIP	control	GSM4295013	AM255	GSE144746_VsdBatchCorrected_counts_prefiltering10.csv.gz::AM255	rule
+GSE144746	1	Primary-eligible	HIP	control	GSM4295022	PM272	GSE144746_VsdBatchCorrected_counts_prefiltering10.csv.gz::PM272	rule
+GSE144746	1	Primary-eligible	HIP	control	GSM4295023	PM273	GSE144746_VsdBatchCorrected_counts_prefiltering10.csv.gz::PM273	rule
+GSE144746	1	Primary-eligible	HIP	control	GSM4295036	AM293	GSE144746_VsdBatchCorrected_counts_prefiltering10.csv.gz::AM293	rule
+GSE144746	1	Primary-eligible	HIP	control	GSM4295037	AM302	GSE144746_VsdBatchCorrected_counts_prefiltering10.csv.gz::AM302	rule
+GSE144746	1	Primary-eligible	HIP	control	GSM4295039	AM308	GSE144746_VsdBatchCorrected_counts_prefiltering10.csv.gz::AM308	rule
+GSE144746	1	Primary-eligible	HIP	case	GSM4295012	AM253	GSE144746_VsdBatchCorrected_counts_prefiltering10.csv.gz::AM253	rule
+GSE144746	1	Primary-eligible	HIP	case	GSM4295021	PM271	GSE144746_VsdBatchCorrected_counts_prefiltering10.csv.gz::PM271	rule
+GSE144746	1	Primary-eligible	HIP	case	GSM4295038	AM303	GSE144746_VsdBatchCorrected_counts_prefiltering10.csv.gz::AM303	rule
+GSE144746	1	Primary-eligible	HIP	case	GSM4295040	AM309	GSE144746_VsdBatchCorrected_counts_prefiltering10.csv.gz::AM309	rule
+GSE144746	1	Primary-eligible	HIP	case	GSM4295046	PM323	GSE144746_VsdBatchCorrected_counts_prefiltering10.csv.gz::PM323	rule
+GSE144746	2	Primary-eligible	HIP	control	GSM4295013	AM255	GSE144746_VsdBatchCorrected_counts_prefiltering10.csv.gz::AM255	rule
+GSE144746	2	Primary-eligible	HIP	control	GSM4295022	PM272	GSE144746_VsdBatchCorrected_counts_prefiltering10.csv.gz::PM272	rule
+GSE144746	2	Primary-eligible	HIP	control	GSM4295023	PM273	GSE144746_VsdBatchCorrected_counts_prefiltering10.csv.gz::PM273	rule
+GSE144746	2	Primary-eligible	HIP	control	GSM4295036	AM293	GSE144746_VsdBatchCorrected_counts_prefiltering10.csv.gz::AM293	rule
+GSE144746	2	Primary-eligible	HIP	control	GSM4295037	AM302	GSE144746_VsdBatchCorrected_counts_prefiltering10.csv.gz::AM302	rule
+GSE144746	2	Primary-eligible	HIP	control	GSM4295039	AM308	GSE144746_VsdBatchCorrected_counts_prefiltering10.csv.gz::AM308	rule
+GSE144746	2	Primary-eligible	HIP	case	GSM4295014	AM256	GSE144746_VsdBatchCorrected_counts_prefiltering10.csv.gz::AM256	rule
+GSE144746	2	Primary-eligible	HIP	case	GSM4295024	PM274	GSE144746_VsdBatchCorrected_counts_prefiltering10.csv.gz::PM274	rule
+GSE144746	2	Primary-eligible	HIP	case	GSM4295025	PM275	GSE144746_VsdBatchCorrected_counts_prefiltering10.csv.gz::PM275	rule
+GSE144746	2	Primary-eligible	HIP	case	GSM4295041	AM313	GSE144746_VsdBatchCorrected_counts_prefiltering10.csv.gz::AM313	rule
+GSE144746	2	Primary-eligible	HIP	case	GSM4295042	AM314	GSE144746_VsdBatchCorrected_counts_prefiltering10.csv.gz::AM314	rule
+GSE144746	2	Primary-eligible	HIP	case	GSM4295043	AM315	GSE144746_VsdBatchCorrected_counts_prefiltering10.csv.gz::AM315	rule
+GSE144746	3	Primary-eligible	HIP	control	GSM4295013	AM255	GSE144746_VsdBatchCorrected_counts_prefiltering10.csv.gz::AM255	rule
+GSE144746	3	Primary-eligible	HIP	control	GSM4295022	PM272	GSE144746_VsdBatchCorrected_counts_prefiltering10.csv.gz::PM272	rule
+GSE144746	3	Primary-eligible	HIP	control	GSM4295023	PM273	GSE144746_VsdBatchCorrected_counts_prefiltering10.csv.gz::PM273	rule
+GSE144746	3	Primary-eligible	HIP	control	GSM4295036	AM293	GSE144746_VsdBatchCorrected_counts_prefiltering10.csv.gz::AM293	rule
+GSE144746	3	Primary-eligible	HIP	control	GSM4295037	AM302	GSE144746_VsdBatchCorrected_counts_prefiltering10.csv.gz::AM302	rule
+GSE144746	3	Primary-eligible	HIP	control	GSM4295039	AM308	GSE144746_VsdBatchCorrected_counts_prefiltering10.csv.gz::AM308	rule
+GSE144746	3	Primary-eligible	HIP	case	GSM4295026	AM277	GSE144746_VsdBatchCorrected_counts_prefiltering10.csv.gz::AM277	rule
+GSE144746	3	Primary-eligible	HIP	case	GSM4295027	AM278	GSE144746_VsdBatchCorrected_counts_prefiltering10.csv.gz::AM278	rule
+GSE144746	3	Primary-eligible	HIP	case	GSM4295028	AM279	GSE144746_VsdBatchCorrected_counts_prefiltering10.csv.gz::AM279	rule
+GSE144746	3	Primary-eligible	HIP	case	GSM4295035	PM292	GSE144746_VsdBatchCorrected_counts_prefiltering10.csv.gz::PM292	rule
 GSE161904	1	Primary-eligible	INS	control	GSM4923221	G3R7_Cortex_WT	GSE161904_Raw_gene_counts_cortex.txt.gz::G3R7_Cortex_WT	rule
 GSE161904	1	Primary-eligible	INS	control	GSM4923222	G3R9_Cortex_WT	GSE161904_Raw_gene_counts_cortex.txt.gz::G3R9_Cortex_WT	rule
 GSE161904	1	Primary-eligible	INS	control	GSM4923226	G1R5_Cortex_WT	GSE161904_Raw_gene_counts_cortex.txt.gz::G1R5_Cortex_WT	rule
@@ -5004,18 +5033,18 @@ GSE277245	1	Primary-eligible	HIP	case	GSM8517059	JZ24113084-WF3		rule
 GSE277245	1	Primary-eligible	HIP	case	GSM8517063	SQ24007030-WF1		rule
 GSE277245	1	Primary-eligible	HIP	case	GSM8517064	SQ24007030-WF2		rule
 GSE277245	1	Primary-eligible	HIP	case	GSM8517065	SQ24007030-WF3		rule
-GSE277245	1	Primary-eligible	HIP	control			"GSE277245_DNF-featurecounts_total.Rmatrix.txt.gz::""WT1"""	rule-columns
-GSE277245	1	Primary-eligible	HIP	control			"GSE277245_DNF-featurecounts_total.Rmatrix.txt.gz::""WT2"""	rule-columns
-GSE277245	1	Primary-eligible	HIP	control			"GSE277245_DNF-featurecounts_total.Rmatrix.txt.gz::""WT3"""	rule-columns
-GSE277245	1	Primary-eligible	HIP	case			"GSE277245_DNF-featurecounts_total.Rmatrix.txt.gz::""WF1"""	rule-columns
-GSE277245	1	Primary-eligible	HIP	case			"GSE277245_DNF-featurecounts_total.Rmatrix.txt.gz::""WF2"""	rule-columns
-GSE277245	1	Primary-eligible	HIP	case			"GSE277245_DNF-featurecounts_total.Rmatrix.txt.gz::""WF3"""	rule-columns
-GSE277245	1	Primary-eligible	HIP	case			"GSE277245_ZF-featurecounts_total.Rmatrix.txt.gz::""WF1"""	rule-columns
-GSE277245	1	Primary-eligible	HIP	case			"GSE277245_ZF-featurecounts_total.Rmatrix.txt.gz::""WF2"""	rule-columns
-GSE277245	1	Primary-eligible	HIP	case			"GSE277245_ZF-featurecounts_total.Rmatrix.txt.gz::""WF3"""	rule-columns
-GSE277245	1	Primary-eligible	HIP	control			"GSE277245_ZF-featurecounts_total.Rmatrix.txt.gz::""WT1"""	rule-columns
-GSE277245	1	Primary-eligible	HIP	control			"GSE277245_ZF-featurecounts_total.Rmatrix.txt.gz::""WT2"""	rule-columns
-GSE277245	1	Primary-eligible	HIP	control			"GSE277245_ZF-featurecounts_total.Rmatrix.txt.gz::""WT3"""	rule-columns
+GSE277245	1	Primary-eligible	HIP	control			GSE277245_DNF-featurecounts_total.Rmatrix.txt.gz::WT1	rule-columns
+GSE277245	1	Primary-eligible	HIP	control			GSE277245_DNF-featurecounts_total.Rmatrix.txt.gz::WT2	rule-columns
+GSE277245	1	Primary-eligible	HIP	control			GSE277245_DNF-featurecounts_total.Rmatrix.txt.gz::WT3	rule-columns
+GSE277245	1	Primary-eligible	HIP	case			GSE277245_DNF-featurecounts_total.Rmatrix.txt.gz::WF1	rule-columns
+GSE277245	1	Primary-eligible	HIP	case			GSE277245_DNF-featurecounts_total.Rmatrix.txt.gz::WF2	rule-columns
+GSE277245	1	Primary-eligible	HIP	case			GSE277245_DNF-featurecounts_total.Rmatrix.txt.gz::WF3	rule-columns
+GSE277245	1	Primary-eligible	HIP	case			GSE277245_ZF-featurecounts_total.Rmatrix.txt.gz::WF1	rule-columns
+GSE277245	1	Primary-eligible	HIP	case			GSE277245_ZF-featurecounts_total.Rmatrix.txt.gz::WF2	rule-columns
+GSE277245	1	Primary-eligible	HIP	case			GSE277245_ZF-featurecounts_total.Rmatrix.txt.gz::WF3	rule-columns
+GSE277245	1	Primary-eligible	HIP	control			GSE277245_ZF-featurecounts_total.Rmatrix.txt.gz::WT1	rule-columns
+GSE277245	1	Primary-eligible	HIP	control			GSE277245_ZF-featurecounts_total.Rmatrix.txt.gz::WT2	rule-columns
+GSE277245	1	Primary-eligible	HIP	control			GSE277245_ZF-featurecounts_total.Rmatrix.txt.gz::WT3	rule-columns
 GSE234109	1	Primary-eligible	CTX	control	GSM7445865	Vehicle_Cortex_01	GSE234109_RAW.tar::GSM7445865_C101.CEL.gz	rule
 GSE234109	1	Primary-eligible	CTX	control	GSM7445866	Vehicle_Cortex_02	GSE234109_RAW.tar::GSM7445866_C102.CEL.gz	rule
 GSE234109	1	Primary-eligible	CTX	control	GSM7445867	Vehicle_Cortex_03	GSE234109_RAW.tar::GSM7445867_C103.CEL.gz	rule
@@ -5054,11 +5083,11 @@ GSE137782	1	Primary-eligible	HIP	control	GSM4087794	WT-C-2_2		rule
 GSE137782	1	Primary-eligible	HIP	case	GSM4087795	WT-STZ-1		rule
 GSE137782	1	Primary-eligible	HIP	case	GSM4087796	WT-STZ-2		rule
 GSE137782	1	Primary-eligible	HIP	case	GSM4087797	WT-STZ-3		rule
-GSE137782	1	Primary-eligible	HIP	control			"GSE137782_wt-veh-vs-stz-protein-coding-gene-counts.csv.gz::""Veh1"""	rule-columns
-GSE137782	1	Primary-eligible	HIP	control			"GSE137782_wt-veh-vs-stz-protein-coding-gene-counts.csv.gz::""Veh2"""	rule-columns
-GSE137782	1	Primary-eligible	HIP	case			"GSE137782_wt-veh-vs-stz-protein-coding-gene-counts.csv.gz::""STZ1"""	rule-columns
-GSE137782	1	Primary-eligible	HIP	case			"GSE137782_wt-veh-vs-stz-protein-coding-gene-counts.csv.gz::""STZ2"""	rule-columns
-GSE137782	1	Primary-eligible	HIP	case			"GSE137782_wt-veh-vs-stz-protein-coding-gene-counts.csv.gz::""STZ3"""	rule-columns
+GSE137782	1	Primary-eligible	HIP	control			GSE137782_wt-veh-vs-stz-protein-coding-gene-counts.csv.gz::Veh1	rule-columns
+GSE137782	1	Primary-eligible	HIP	control			GSE137782_wt-veh-vs-stz-protein-coding-gene-counts.csv.gz::Veh2	rule-columns
+GSE137782	1	Primary-eligible	HIP	case			GSE137782_wt-veh-vs-stz-protein-coding-gene-counts.csv.gz::STZ1	rule-columns
+GSE137782	1	Primary-eligible	HIP	case			GSE137782_wt-veh-vs-stz-protein-coding-gene-counts.csv.gz::STZ2	rule-columns
+GSE137782	1	Primary-eligible	HIP	case			GSE137782_wt-veh-vs-stz-protein-coding-gene-counts.csv.gz::STZ3	rule-columns
 GSE137782:MAVSKO	1	Secondary	HIP	control	GSM4087804	MAVSKO-Veh-1_1		rule
 GSE137782:MAVSKO	1	Secondary	HIP	control	GSM4087805	MAVSKO-Veh-1_2		rule
 GSE137782:MAVSKO	1	Secondary	HIP	control	GSM4087806	MAVSKO-Veh-2_1		rule
@@ -5073,10 +5102,10 @@ GSE137782:MAVSKO	1	Secondary	HIP	case	GSM4087800	MAVSKO-STZ-2_1		rule
 GSE137782:MAVSKO	1	Secondary	HIP	case	GSM4087801	MAVSKO-STZ-2_2		rule
 GSE137782:MAVSKO	1	Secondary	HIP	case	GSM4087802	MAVSKO-STZ-3_1		rule
 GSE137782:MAVSKO	1	Secondary	HIP	case	GSM4087803	MAVSKO-STZ-3_2		rule
-GSE137782:MAVSKO	1	Secondary	HIP	control			"GSE137782_4veh-vs-3stz-mavsko-protein-coding-gene-counts.csv.gz::""Veh1"""	rule-columns
-GSE137782:MAVSKO	1	Secondary	HIP	control			"GSE137782_4veh-vs-3stz-mavsko-protein-coding-gene-counts.csv.gz::""Veh2"""	rule-columns
-GSE137782:MAVSKO	1	Secondary	HIP	control			"GSE137782_4veh-vs-3stz-mavsko-protein-coding-gene-counts.csv.gz::""Veh3"""	rule-columns
-GSE137782:MAVSKO	1	Secondary	HIP	control			"GSE137782_4veh-vs-3stz-mavsko-protein-coding-gene-counts.csv.gz::""Veh4"""	rule-columns
-GSE137782:MAVSKO	1	Secondary	HIP	case			"GSE137782_4veh-vs-3stz-mavsko-protein-coding-gene-counts.csv.gz::""STZ1"""	rule-columns
-GSE137782:MAVSKO	1	Secondary	HIP	case			"GSE137782_4veh-vs-3stz-mavsko-protein-coding-gene-counts.csv.gz::""STZ2"""	rule-columns
-GSE137782:MAVSKO	1	Secondary	HIP	case			"GSE137782_4veh-vs-3stz-mavsko-protein-coding-gene-counts.csv.gz::""STZ3"""	rule-columns
+GSE137782:MAVSKO	1	Secondary	HIP	control			GSE137782_4veh-vs-3stz-mavsko-protein-coding-gene-counts.csv.gz::Veh1	rule-columns
+GSE137782:MAVSKO	1	Secondary	HIP	control			GSE137782_4veh-vs-3stz-mavsko-protein-coding-gene-counts.csv.gz::Veh2	rule-columns
+GSE137782:MAVSKO	1	Secondary	HIP	control			GSE137782_4veh-vs-3stz-mavsko-protein-coding-gene-counts.csv.gz::Veh3	rule-columns
+GSE137782:MAVSKO	1	Secondary	HIP	control			GSE137782_4veh-vs-3stz-mavsko-protein-coding-gene-counts.csv.gz::Veh4	rule-columns
+GSE137782:MAVSKO	1	Secondary	HIP	case			GSE137782_4veh-vs-3stz-mavsko-protein-coding-gene-counts.csv.gz::STZ1	rule-columns
+GSE137782:MAVSKO	1	Secondary	HIP	case			GSE137782_4veh-vs-3stz-mavsko-protein-coding-gene-counts.csv.gz::STZ2	rule-columns
+GSE137782:MAVSKO	1	Secondary	HIP	case			GSE137782_4veh-vs-3stz-mavsko-protein-coding-gene-counts.csv.gz::STZ3	rule-columns

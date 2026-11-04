@@ -1,0 +1,100 @@
+
+##### GSE110741
+--- GSE110741_nm.mRNA.mmu.txt.gz (12.0 MB) 95 columns
+     | TAU_TG_Y_01 | TAU_WT_O_01 | APP_WT_Y_01 | TAU_TG_O_01 | APP_TG_Y_01 | APP_WT_O_01 | APP_TG_O_01 | TAU_WT_Y_01 | APP_WT_O_02 | TAU_WT_O_02 | APP_TG_Y_02 | TAU_TG_O_03 | TAU_TG_Y_02 | TAU_WT_Y_02 | APP_WT_Y_02 | APP_TG_O_02 | APP_TG_Y_03 | TAU_WT_O_04 | APP_WT_O_03 | TAU_TG_O_02 | TAU_TG_Y_03 | APP_WT_Y_03 | TAU_WT_Y_03 | TAU_WT_O_03 | APP_TG_Y_04 | APP_WT_O_04 | TAU_TG_O_04 | TAU_WT_Y_04 | TAU_TG_Y_04 | APP_WT_Y_04 | APP_TG_O_04 | APP_TG_Y_05 | TAU_TG_O_05 | TAU_TG_O_06 | TAU_TG_Y_05 | APP_TG_O_05 | TAU_WT_Y_05 | APP_WT_Y_05 | APP_WT_O_05 | APP_TG_Y_06 | TAU_WT_O_05 | APP_TG_O_06 | TAU_TG_O_13 | APP_WT_Y_07 | APP_WT_O_06 | TAU_TG_Y_06 | TAU_WT_Y_06 | APP_TG_Y_07 | APP_TG_O_07 | TAU_WT_O_06 | APP_WT_O_07 | TAU_WT_Y_07 | APP_WT_Y_08 | TAU_TG_Y_07 | TAU_TG_O_07 | APP_TG_Y_08 | APP_TG_O_08 | APP_WT_O_08 | TAU_WT_O_08 | APP_WT_Y_06 | TAU_TG_O_08 | TAU_TG_Y_08 | TAU_WT_Y_08 | APP_TG_Y_09 | APP_WT_Y_09 | TAU_WT_O_09 | APP_WT_O_09 | TAU_TG_O_09 | TAU_TG_Y_09 | TAU_WT_Y_09 | APP_TG_Y_10 | APP_WT_O_10 | TAU_WT_O_10 | TAU_WT_Y_10 | TAU_TG_O_11 | TAU_TG_Y_10 | APP_WT_Y_10 | APP_TG_O_10 | APP_WT_Y_11 | TAU_TG_O_12 | TAU_TG_Y_11 | TAU_WT_Y_11 | APP_TG_Y_11 | TAU_WT_O_13 | APP_TG_O_11 | APP_WT_O_11 | TAU_TG_Y_12 | APP_WT_O_12 | APP_WT_Y_12 | TAU_WT_O_11 | APP_TG_Y_12 | TAU_WT_O_12 | TAU_WT_Y_12 | APP_TG_O_12
+
+##### GSE119215
+--- GSE119215_genesERC_Rd2_GEO_5XFAD.csv.gz (3.6 MB) 16369 columns
+    SampleID | ENSMUSG00000000001 | ENSMUSG00000000003 | ENSMUSG00000000028 | ENSMUSG00000000031 | ENSMUSG00000000037 | ENSMUSG00000000049 | ENSMUSG00000000056 | ENSMUSG00000000058 | ENSMUSG00000000078 | ENSMUSG00000000085 | ENSMUSG00000000088 | ENSMUSG00000000093 | ENSMUSG00000000094 | ENSMUSG00000000103 | ENSMUSG00000000120 | ENSMUSG00000000125 | ENSMUSG00000000126 | ENSMUSG00000000127 | ENSMUSG00000000131 | ENSMUSG00000000134 | ENSMUSG00000000142 | ENSMUSG00000000148 | ENSMUSG00000000149 | ENSMUSG00000000154 | ENSMUSG00000000157 | ENSMUSG00000000159 | ENSMUSG00000000167 | ENSMUSG00000000168 | ENSMUSG00000000171 | ENSMUSG00000000182 | ENSMUSG00000000183 | ENSMUSG00000000184 | ENSMUSG00000000194 | ENSMUSG00000000197 | ENSMUSG00000000202 | ENSMUSG00000000204 | ENSMUSG00000000214 | ENSMUSG00000000215 | ENSMUSG00000000216 | ENSMUSG00000000223 | ENSMUSG00000000244 | ENSMUSG00000000247 | ENSMUSG00000000248 | ENSMUSG00000000253 | ENSMUSG00000000263 | ENSMUSG00000000266 | ENSMUSG00000000275 | ENSMUSG00000000276 | ENSMUSG00000000278 | ENSMUSG00000000282 | ENSMUSG00000000290 | ENSMUSG00000000295 | ENSMUSG00000000296 | ENSMUSG00000000301 | ENSMUSG00000000303 | ENSMUSG00000000305 | ENSMUSG00000000308 | ENSMUSG00000000317 | ENSMUSG00000000318 | ENSMUSG00000000320 | ENSMUSG00000000325 | ENSMUSG00000000326 | ENSMUSG00000000339 | ENSMUSG00000000340 | ENSMUSG00000000346 | ENSMUSG00000000355 | ENSMUSG00000000359 | ENSMUSG00000000365 | ENSMUSG00000000374 | ENSMUSG00000000378 | ENSMUSG00000000381 | ENSMUSG00000000384 | ENSMUSG00000000385 | ENSMUSG00000000386 | ENSMUSG00000000392 | ENSMUSG00000000394 | ENSMUSG00000000399 | ENSMUSG00000000402 | ENSMUSG00000000409 | ENSMUSG00000000411 | ENSMUSG00000000416 | ENSMUSG00000000420 | ENSMUSG00000000435 | ENSMUSG00000000439 | ENSMUSG00000000440 | ENSMUSG00000000441 | ENSMUSG00000000486 | ENSMUSG00000000489 | ENSMUSG00000000530 | ENSMUSG00000000531 | ENSMUSG00000000532 | ENSMUSG00000000538 | ENSMUSG00000000544 | ENSMUSG00000000552 | ENSMUSG00000000555 | ENSMUSG00000000560 | ENSMUSG00000000561 | ENSMUSG00000000562 | ENSMUSG00000000563 | ENSMUSG00000000567 | ENSMUSG00000000568 | ENSMUSG00000000579 | ENSMUSG00000000581 | ENSMUSG00000000594 | ENSMUSG00000000600 | ENSMUSG00000000605 | ENSMUSG00000000606 | ENSMUSG00000000617 | ENSMUSG00000000627 | ENSMUSG00000000628 | ENSMUSG00000000631 | ENSMUSG00000000632 | ENSMUSG00000000673 | ENSMUSG00000000682 | ENSMUSG00000000686 | ENSMUSG00000000690 | ENSMUSG00000000693 | ENSMUSG00000000701 | ENSMUSG00000000706 | ENSMUSG00000000708 | ENSMUSG00000000711 | ENSMUSG00000000724 | ENSMUSG00000000730 | ENSMUSG00000000731 | ENSMUSG00000000732 | ENSMUSG00000000738 | ENSMUSG00000000739 | ENSMUSG00000000740 | ENSMUSG00000000743 | ENSMUSG00000000751 | ENSMUSG00000000753 | ENSMUSG00000000759 | ENSMUSG00000000766 | ENSMUSG00000000776 | ENSMUSG00000000782 | ENSMUSG00000000787 | ENSMUSG00000000791 | ENSMUSG00000000792 | ENSMUSG00000000794 | ENSMUSG00000000804 | ENSMUSG00000000805 | ENSMUSG00000000811 | ENSMUSG
+
+##### GSE132177
+--- GSE132177_circRNA.methods.pdf (0.4 MB) 1 columns
+    (binary: pdf)
+    > %PDF-1.5
+    > %����
+    > 1 0 obj
+    > <</Type/Catalog/Pages 2 0 R/Lang(zh-CN) /StructTreeRoot 60 0 R/MarkInfo<</Marked true>>>>
+    > endobj
+    > 2 0 obj
+--- GSE132177_circRNA.software.pdf (0.1 MB) 1 columns
+    (binary: pdf)
+    > %PDF-1.4
+    > %����
+    > %PDF-1.4
+    > %����
+    > %PDF-1.4
+    > %����
+--- GSE132177_lncRNA-mRNA.software.pdf (0.2 MB) 1 columns
+    (binary: pdf)
+    > %PDF-1.4
+    > %����
+    > 3 0 obj
+    > <<
+    > /Producer (PDF-XChange Printer 2012 \(5.0 build 265\) [Windows 8 Professional x64 \(Build 9200\)])
+    > /CreationDate (D:20170621145958+08'00')
+--- GSE132177_lncRNA-mRNA_methods.pdf (0.3 MB) 1 columns
+    (binary: pdf)
+    > %PDF-1.5
+    > %����
+    > 1 0 obj
+    > <</Type/Catalog/Pages 2 0 R/Lang(zh-CN) /StructTreeRoot 56 0 R/MarkInfo<</Marked true>>>>
+    > endobj
+    > 2 0 obj
+--- GSE132177_small_RNA.methods.pdf (0.5 MB) 1 columns
+    (binary: pdf)
+    > %PDF-1.5
+    > %����
+    > 1 0 obj
+    > <</Type/Catalog/Pages 2 0 R/Lang(zh-CN) /StructTreeRoot 50 0 R/MarkInfo<</Marked true>>>>
+    > endobj
+    > 2 0 obj
+--- GSE132177_small_RNA.software.pdf (0.3 MB) 1 columns
+    (binary: pdf)
+    > %PDF-1.5
+    > %����
+    > 1 0 obj
+    > <</Type/Catalog/Pages 2 0 R/Lang(zh-CN) /StructTreeRoot 27 0 R/MarkInfo<</Marked true>>>>
+    > endobj
+    > 2 0 obj
+
+##### GSE164798
+--- GSE164798_Raw_gene_counts_matrix.txt.gz (3.0 MB) 30 columns
+    Geneid | Chr | Start | End | Strand | Length | imb_roignant_2018_12_01_wt_A_USC_1643_S1.TwoPass.Aligned.sortedByCoord.out.bam | imb_roignant_2018_12_02_wt_A_USC_1630_S2.TwoPass.Aligned.sortedByCoord.out.bam | imb_roignant_2018_12_03_wt_A_USC_1650_S3.TwoPass.Aligned.sortedByCoord.out.bam | imb_roignant_2018_12_04_wt_A_USC_1482_S4.TwoPass.Aligned.sortedByCoord.out.bam | imb_roignant_2018_12_05_wt_B_USC_1631_S5.TwoPass.Aligned.sortedByCoord.out.bam | imb_roignant_2018_12_06_wt_B_USC_1644_merged.TwoPass.Aligned.sortedByCoord.out.bam | imb_roignant_2018_12_07_wt_B_USC_1634_S7.TwoPass.Aligned.sortedByCoord.out.bam | imb_roignant_2018_12_08_wt_B_USC_1483_S8.TwoPass.Aligned.sortedByCoord.out.bam | imb_roignant_2018_12_09_wt_C_USC_1626_merged.TwoPass.Aligned.sortedByCoord.out.bam | imb_roignant_2018_12_10_wt_C_USC_1490_S10.TwoPass.Aligned.sortedByCoord.out.bam | imb_roignant_2018_12_11_wt_C_USC_1645_S11.TwoPass.Aligned.sortedByCoord.out.bam | imb_roignant_2018_12_12_wt_C_USC_1696_S12.TwoPass.Aligned.sortedByCoord.out.bam | imb_roignant_2018_12_13_tg_A_USC_1724_S13.TwoPass.Aligned.sortedByCoord.out.bam | imb_roignant_2018_12_14_tg_A_USC_1731_merged.TwoPass.Aligned.sortedByCoord.out.bam | imb_roignant_2018_12_15_tg_A_USC_1800_merged.TwoPass.Aligned.sortedByCoord.out.bam | imb_roignant_2018_12_16_tg_A_USC_1764_sub.TwoPass.Aligned.sortedByCoord.out.bam | imb_roignant_2018_12_17_tg_B_USC_1815_S17.TwoPass.Aligned.sortedByCoord.out.bam | imb_roignant_2018_12_18_tg_B_USC_1775_S18.TwoPass.Aligned.sortedByCoord.out.bam | imb_roignant_2018_12_19_tg_B_USC_1801_S19.TwoPass.Aligned.sortedByCoord.out.bam | imb_roignant_2018_12_20_tg_B_USC_1765_S20.TwoPass.Aligned.sortedByCoord.out.bam | imb_roignant_2018_12_21_tg_C_USC_1776_S21.TwoPass.Aligned.sortedByCoord.out.bam | imb_roignant_2018_12_22_tg_C_USC_1802_S22.TwoPass.Aligned.sortedByCoord.out.bam | imb_roignant_2018_12_23_tg_C_USC_1768_merged.TwoPass.Aligned.sortedByCoord.out.bam | imb_roignant_2018_12_24_tg_C_USC_1697_S24.TwoPass.Aligned.sortedByCoord.out.bam
+
+##### GSE167739
+--- GSE167739_CountsTable.txt.gz (8.6 MB) 101 columns
+    # Program:featureCounts v1.5.2; Command:""featureCounts"" ""-T"" ""4"" ""-t"" ""exon"" ""--largestOverlap"" ""-g"" ""gene_name"" ""-a"" ""/samprojects/Dades_affymetrix/RNA_seq/Annot_files_GTF/gencode.vM17.primary_assembly.annotation.gtf"" ""-o"" ""/samscratch/20181004_OlgaValverde/Quantification/CountFiles_star/CountsTable.txt"" ""/samscratch/20181004_OlgaValverde/ReadMapping/STAR_BAM_Merged/201106.bam"" ""/samscratch/20181004_OlgaValverde/ReadMapping/STAR_BAM_Merged/202118.bam"" ""/samscratch/20181004_OlgaValverde/ReadMapping/STAR_BAM_Merged/203130.bam"" ""/samscratch/20181004_OlgaValverde/ReadMapping/STAR_BAM_Merged/204142.bam"" ""/samscratch/20181004_OlgaValverde/ReadMapping/STAR_BAM_Merged/205154.bam"" ""/samscratch/20181004_OlgaValverde/ReadMapping/STAR_BAM_Merged/206166.bam"" ""/samscratch/20181004_OlgaValverde/ReadMapping/STAR_BAM_Merged/207178.bam"" ""/samscratch/20181004_OlgaValverde/ReadMapping/STAR_BAM_Merged/208190.bam"" ""/samscratch/20181004_OlgaValverde/ReadMapping/STAR_BAM_Merged/209107.bam"" ""/samscratch/20181004_OlgaValverde/ReadMapping/STAR_BAM_Merged/210119.bam"" ""/samscratch/20181004_OlgaValverde/ReadMapping/STAR_BAM_Merged/211131.bam"" ""/samscratch/20181004_OlgaValverde/ReadMapping/STAR_BAM_Merged/212143.bam"" ""/samscratch/20181004_OlgaValverde/ReadMapping/STAR_BAM_Merged/213155.bam"" ""/samscratch/20181004_OlgaValverde/ReadMapping/STAR_BAM_Merged/214167.bam"" ""/samscratch/20181004_OlgaValverde/ReadMapping/STAR_BAM_Merged/215179.bam"" ""/samscratch/20181004_OlgaValverde/ReadMapping/STAR_BAM_Merged/216191.bam"" ""/samscratch/20181004_OlgaValverde/ReadMapping/STAR_BAM_Merged/217108.bam"" ""/samscratch/20181004_OlgaValverde/ReadMapping/STAR_BAM_Merged/218120.bam"" ""/samscratch/20181004_OlgaValverde/ReadMapping/STAR_BAM_Merged/219132.bam"" ""/samscratch/20181004_OlgaValverde/ReadMapping/STAR_BAM_Merged/220144.bam"" ""/samscratch/20181004_OlgaValverde/ReadMapping/STAR_BAM_Merged/221156.bam"" ""/samscratch/20181004_OlgaValverde/ReadMapping/STAR_BAM_Merged/222168.bam"" ""/samscratch/20181004_OlgaValverde/ReadMapping/STAR_BAM_Merged/223180.bam"" ""/samscratch/20181004_OlgaValverde/ReadMapping/STAR_BAM_Merged/224192.bam"" ""/samscratch/20181004_OlgaValverde/ReadMapping/STAR_BAM_Merged/225109.bam"" ""/samscratch/20181004_OlgaValverde/ReadMapping/STAR_BAM_Merged/226121.bam"" ""/samscratch/20181004_OlgaValverde/ReadMapping/STAR_BAM_Merged/227133.bam"" ""/samscratch/20181004_OlgaValverde/ReadMapping/STAR_BAM_Merged/228145.bam"" ""/samscratch/20181004_OlgaValverde/ReadMapping/STAR_BAM_Merged/229157.bam"" ""/samscratch/20181004_OlgaValverde/ReadMapping/STAR_BAM_Merged/230169.bam"" ""/samscratch/20181004_OlgaValverde/ReadMapping/STAR_BAM_Merged/231181.bam"" ""/samscratch/20181004_OlgaValverde/ReadMapping/STAR_BAM_Merged/232193.bam"" ""/samscratch/20181004_OlgaValverde/ReadMapping/STAR_BAM_Merged/233110.bam"" ""/samscratch/20181004_OlgaValverde/ReadMapping/STAR_BAM_Merged/234122.bam"" ""/samscratch/20181004_OlgaValverde/ReadMapping/STA
+
+##### GSE168137
+--- GSE168137_countList.txt.gz (9.0 MB) 193 columns
+    gene_id | 5xFAD;BL6_cortex_4mon_Female_430 | 5xFAD;BL6_cortex_4mon_Female_431 | 5xFAD;BL6_cortex_4mon_Female_433 | 5xFAD;BL6_cortex_4mon_Female_434 | 5xFAD;BL6_cortex_4mon_Female_511 | 5xFAD;BL6_cortex_4mon_Male_446 | 5xFAD;BL6_cortex_4mon_Male_450 | 5xFAD;BL6_cortex_4mon_Male_451 | 5xFAD;BL6_cortex_4mon_Male_463 | 5xFAD;BL6_cortex_4mon_Male_464 | BL6_cortex_4mon_Female_330 | BL6_cortex_4mon_Female_331 | BL6_cortex_4mon_Female_432 | BL6_cortex_4mon_Female_507 | BL6_cortex_4mon_Female_518 | BL6_cortex_4mon_Male_525 | BL6_cortex_4mon_Male_526 | BL6_cortex_4mon_Male_445 | BL6_cortex_4mon_Male_465 | BL6_cortex_4mon_Male_466 | 5xFAD;BL6_hippocampus_4mon_Female_430 | 5xFAD;BL6_hippocampus_4mon_Female_431 | 5xFAD;BL6_hippocampus_4mon_Female_433 | 5xFAD;BL6_hippocampus_4mon_Female_434 | 5xFAD;BL6_hippocampus_4mon_Female_511 | 5xFAD;BL6_hippocampus_4mon_Male_446 | 5xFAD;BL6_hippocampus_4mon_Male_450 | 5xFAD;BL6_hippocampus_4mon_Male_451 | 5xFAD;BL6_hippocampus_4mon_Male_463 | 5xFAD;BL6_hippocampus_4mon_Male_464 | BL6_hippocampus_4mon_Female_330 | BL6_hippocampus_4mon_Female_331 | BL6_hippocampus_4mon_Female_432 | BL6_hippocampus_4mon_Female_507 | BL6_hippocampus_4mon_Female_518 | BL6_hippocampus_4mon_Male_525 | BL6_hippocampus_4mon_Male_526 | BL6_hippocampus_4mon_Male_445 | BL6_hippocampus_4mon_Male_465 | BL6_hippocampus_4mon_Male_466 | 5xFAD;BL6_cortex_8mon_Female_295 | 5xFAD;BL6_cortex_8mon_Female_312 | 5xFAD;BL6_cortex_8mon_Female_339 | 5xFAD;BL6_cortex_8mon_Female_341 | 5xFAD;BL6_cortex_8mon_Female_342 | 5xFAD;BL6_cortex_8mon_Male_299 | 5xFAD;BL6_cortex_8mon_Male_300 | 5xFAD;BL6_cortex_8mon_Male_307 | 5xFAD;BL6_cortex_8mon_Male_387 | 5xFAD;BL6_cortex_8mon_Male_390 | BL6_cortex_8mon_Female_322 | BL6_cortex_8mon_Female_338 | BL6_cortex_8mon_Female_340 | BL6_cortex_8mon_Female_348 | BL6_cortex_8mon_Female_351 | BL6_cortex_8mon_Male_389 | BL6_cortex_8mon_Male_396 | BL6_cortex_8mon_Male_399 | BL6_cortex_8mon_Male_410 | BL6_cortex_8mon_Male_412 | 5xFAD;BL6_hippocampus_8mon_Female_295 | 5xFAD;BL6_hippocampus_8mon_Female_312 | 5xFAD;BL6_hippocampus_8mon_Female_339 | 5xFAD;BL6_hippocampus_8mon_Female_341 | 5xFAD;BL6_hippocampus_8mon_Female_342 | BL6_hippocampus_8mon_Male_299 | 5xFAD;BL6_hippocampus_8mon_Male_300 | 5xFAD;BL6_hippocampus_8mon_Male_307 | 5xFAD;BL6_hippocampus_8mon_Male_387 | 5xFAD;BL6_hippocampus_8mon_Male_390 | BL6_hippocampus_8mon_Female_322 | BL6_hippocampus_8mon_Female_338 | BL6_hippocampus_8mon_Female_340 | BL6_hippocampus_8mon_Female_348 | BL6_hippocampus_8mon_Female_351 | BL6_hippocampus_8mon_Male_389 | BL6_hippocampus_8mon_Male_396 | BL6_hippocampus_8mon_Male_399 | BL6_hippocampus_8mon_Male_410 | BL6_hippocampus_8mon_Male_412 | 5xFAD;BL6_cortex_12mon_Female_498 | 5xFAD;BL6_cortex_12mon_Female_499 | 5xFAD;BL6_cortex_12mon_Female_541 | 5xFAD;BL6_cortex_12mon_Female_543 | 5xFAD;BL6_cortex_12mon_Female_544 | 5xFAD;BL6_cortex_12mon_Male_377 | 5xFAD;BL6_cortex_12mon_Male_378 | 5xFAD;BL6_cortex_12mon_Male_379 | 5xFAD;BL6_cortex_12mon_Male_380 | 
+
+##### GSE198013
+--- GSE198013_ReadCount.xlsx (6.5 MB) 33 columns
+    geneID | CW02_39 | CW02_44 | CW02_45 | CW02_48 | CW02_33 | CW02_34 | CW02_35 | CW02_37 | CW02_02 | CW02_06 | CW02_19 | CW02_30 | CW02_07 | CW02_15 | CW02_20 | CW02_25 | CW02_08 | CW02_11 | CW02_27 | CW02_28 | CW02_01 | CW02_05 | CW02_12 | CW02_29 | Gene_name | Chrom | Strand | Start | End | GeneLength | Gene_type | Description
+    > geneID	CW02_39	CW02_44	CW02_45	CW02_48	CW02_33	CW02_34	CW02_35	CW02_37	CW02_02	CW02_06	CW02_19	CW02_30	CW02_07	CW02_15	CW02_20	CW02_25	CW02_08	CW02_11	CW02_27	CW02_28	CW02_01	CW02_05	CW02_12	CW02_29	Gene_name	Chrom	Strand	Start	End
+    > ENSMUSG00000000001	827	690	776	698	770	720	634	718	867	924	686	755	688	912	879	736	905	907	777	720	821	660	747	602	Gnai3	chr3	-	108107280	108146146
+    > ENSMUSG00000000003	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	Pbsn	chrX	-	77837901	77853623
+    > ENSMUSG00000000028	27	23	31	30	41	33	21	25	32	42	19	42	19	38	44	21	27	29	33	44	39	32	22	35	Cdc45	chr16	-	18780447	18811987
+    > ENSMUSG00000000031	21	26	21	41	29	47	14	10	26	20	27	45	15	11	10	29	29	11	16	19	11	13	27	40	H19	chr7	-	142575529	142578143
+    > ENSMUSG00000000037	8	15	10	15	19	12	13	12	12	21	13	13	4	17	13	11	12	24	15	15	15	6	10	15	Scml2	chrX	+	161117193	161258213
+
+##### GSE198226
+--- GSE198226_counts_table.xls.gz (5.9 MB) 1 columns
+    (binary: gz)
+    > ��ࡱ�                ;  ��	            �  ��         ����    ;�     ��  ��  ��  ��  ��  ��  ��  ��  ��  ��  ��  ��  ��  ��  ��  ��  ��  ��  ��  ��  ��  ��  ��  ��  ��  ��  ��  ��  ��  ��  ��  ��  ��  ��  ��  ��  ��  ��  ��  ��  ��  ��  ��  ��  ��  ��  ��  ��  ��  ��  ��  ��  ��  ��  ��  ��  ��
+    > �  �  �  
+    > �  �  	   �
+    > �A      B  �=      \5�08      X�    "    1  �   ��       Arial1  �   ��       Arial1  �   ��       Arial1  �   ��       Arial1  �   ��       Arial1  �   ��       Arial1  �   ��       Arial1  �   ��       Arial1  �   ��       Tahoma1  �    �      Aria
+    >                � � ��� ��� ��� ���  � �� ��� � 8     ��� �    �    � ��  � �  �� �    �    � ��  � �  �� ��� ��� ��� �3f ��� ��� f f ���  f� ���   � � � ��   �� � � �    ��   �  �� ��� ��� ��� ��� ��� ̙� �̙ 3f� 3�� ��  ��  ��  �f  ff� ���  3f 3�f  3  33  �3  �3f 33� 333 �  V
+    >   2_AD_cortex.1  2_AD_hippocampus  2_AD_hippocampus.1  2_AD_hippocampus.2  2_WT_cortex
+
+##### GSE231604
+--- GSE231604_APP_PSEN1_input_fraction_data_matrix.txt.gz (5.6 MB) 46 columns
+    Gene ID | ADF1_Input_S35(raw) | ADF2_Input_S41(raw) | ADF3_Input_S48(raw) | ADF4_Input_S51(raw) | ADM1_Input_S38(raw) | ADM2_Input_S44(raw) | ADM3_Input_S54(raw) | ADM4_Input_S57(raw) | CF1_Input_S53(raw) | CF2_Input_S56(raw) | CF3_Input_S64(raw) | CF4_Input_S66(raw) | CM1_Input_S47(raw) | CM2_Input_S50(raw) | CM3_Input_S60(raw) | CM4_Input_S62(raw) | ADF1_Input_S35(normalized) | ADF2_Input_S41(normalized) | ADF3_Input_S48(normalized) | ADF4_Input_S51(normalized) | ADM1_Input_S38(normalized) | ADM2_Input_S44(normalized) | ADM3_Input_S54(normalized) | ADM4_Input_S57(normalized) | CF1_Input_S53(normalized) | CF2_Input_S56(normalized) | CF3_Input_S64(normalized) | CF4_Input_S66(normalized) | CM1_Input_S47(normalized) | CM2_Input_S50(normalized) | CM3_Input_S60(normalized) | CM4_Input_S62(normalized) | Gene Symbol | Aliases | Entrez ID | Ensembl ID | GO Accession | Chromosome | DBXrefs | Description | End | Gene Type | Paralogs | Start | Strand
+--- GSE231604_APP_PSEN1_pos_fraction_data_matrix.txt.gz (5.0 MB) 42 columns
+    Gene ID | ADF1_Pos_S59(raw) | ADF2_Pos_S63(raw) | ADF3_Pos_S37(raw) | ADF4_Pos_S40(raw) | ADM1_Pos_S61(raw) | ADM2_Pos_S65(raw) | ADM3_Pos_S43(raw) | ADM4_Pos_S46(raw) | CF2_Pos_S45(raw) | CF3_Pos_S55(raw) | CF4_Pos_S58(raw) | CM2_Pos_S39(raw) | CM3_Pos_S49(raw) | CM4_Pos_S52(raw) | ADF1_Pos_S59(normalized) | ADF2_Pos_S63(normalized) | ADF3_Pos_S37(normalized) | ADF4_Pos_S40(normalized) | ADM1_Pos_S61(normalized) | ADM2_Pos_S65(normalized) | ADM3_Pos_S43(normalized) | ADM4_Pos_S46(normalized) | CF2_Pos_S45(normalized) | CF3_Pos_S55(normalized) | CF4_Pos_S58(normalized) | CM2_Pos_S39(normalized) | CM3_Pos_S49(normalized) | CM4_Pos_S52(normalized) | Gene Symbol | Aliases | Entrez ID | Ensembl ID | GO Accession | Chromosome | DBXrefs | Description | End | Gene Type | Paralogs | Start | Strand
+
+##### GSE243650
+--- GSE243650_RawCounts_rTg3TC.xlsx (1.9 MB) 1 columns
+    (no header row found)
