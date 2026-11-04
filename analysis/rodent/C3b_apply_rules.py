@@ -1,0 +1,114 @@
+"""C3b - final sample sheet: applies the hand-written rules (c3_rules.py) to the records C3a marked 'review',
+keeps the C3a groups of 'auto-ok' records, and links every sample to its data column.
+
+Run on the server, in the ndad environment, from the repository root:
+    python analysis/rodent/C3b_apply_rules.py              # full run (needs the downloaded files for the header rows)
+    python analysis/rodent/C3b_apply_rules.py --meta-only  # groups and counts only (no data files needed)
+Outputs (commit both):
+    analysis/rodent/C3_samples.tsv  one row per sample x cell in the analysis (control / case), with its data column
+    analysis/rodent/C3_check.tsv    one row per cell: expected n (inventory) v n found (metadata) v n found (data columns)
+
+Rule fields (c3_rules.py): C / K = regex for control / case samples, W = regex every sample must match first,
+CG = other GEO series that holds the controls, lanes = regex removed from titles so that lanes of one animal count once,
+assign = 'transgene' when data columns cannot be linked to samples (genotype read from transgene expression in C4), F = regex for the data file, CC / KC = regex for control / case
+data columns (used when the GEO sample cannot be matched to a column by GSM, title or description).
+Regexes are case-insensitive and are searched in 'title || source || characteristics'."""
+import argparse, os, re, sys, warnings
+import pandas as pd
+
+warnings.filterwarnings("ignore", "This pattern")
+
+HERE = os.path.dirname(os.path.abspath(__file__)) + "/"
+ROOT = HERE + "../../"
+sys.path.insert(0, HERE)
+from c3_rules import RULES  # noqa: E402
+
+
+def main():
+    ap = argparse.ArgumentParser(); ap.add_argument("--meta-only", action="store_true"); a = ap.parse_args()
+    if not a.meta_only:
+        from C3a_sample_sheet import headers, match_column
+    S = pd.read_csv(ROOT + "search/screen2/geo_samples.tsv.gz", sep="\t", dtype=str).fillna("")
+    S["F"] = S.title + " || " + S.source + " || " + S.char
+    C = pd.read_excel(ROOT + "inventory/ND-AD_Inventory_v1.xlsx", "Screen3_Cells", dtype=str).fillna("")
+    RS = pd.read_csv(HERE + "C3a_records.tsv", sep="\t", dtype=str).fillna("")
+    A = pd.read_csv(HERE + "C3a_samples.tsv", sep="\t", dtype=str).fillna("")
+    rows, chk = [], []
+    for r in RS.itertuples():
+        acc = r.Record.split(":")[0]
+        cells = C[C.Record_ID == r.Record].reset_index(drop=True)
+        H = {} if a.meta_only else headers(acc)
+        rules = {x["cell"]: x for x in RULES.get(r.Record, [])}
+        for i, c in cells.iterrows():
+            k = i + 1; rule = rules.get(k)
+            if rule and rule.get("drop"):
+                chk.append({"Record": r.Record, "Cell": k, "Role": c.Cell_role, "Tissue": c.Tissue_code, "Expected": f"{c.n_control}v{c.n_case}",
+                            "Meta": "", "Columns": "", "Status": "DROPPED", "Note": rule.get("note", "")})
+                continue
+            if rule:
+                src = "rule"
+                pool = S[S.GSE.isin([acc] + ([rule["CG"]] if rule.get("CG") else []))]
+                if rule.get("W"):
+                    pool = pool[pool.F.str.contains(rule["W"], case=False, regex=True)]
+                g = pd.concat([pool[pool.F.str.contains(rule["C"], case=False, regex=True)].assign(Group="control"),
+                               pool[pool.F.str.contains(rule["K"], case=False, regex=True)].assign(Group="case")])
+                dup = g.GSM.duplicated(keep=False)
+                g = g[~dup]  # a sample matching both regexes is left out (reported below)
+                sel = g[["GSM", "title", "Group"]].rename(columns={"title": "Title"})
+            elif r.Status == "auto-ok":
+                src = "auto"; dup = pd.Series([], dtype=bool)
+                sel = A[(A.Record == r.Record) & (A.Cell == str(k)) & A.Group.isin(["control", "case"])][["GSM", "Title", "Group"]]
+            else:
+                chk.append({"Record": r.Record, "Cell": k, "Role": c.Cell_role, "Tissue": c.Tissue_code, "Expected": f"{c.n_control}v{c.n_case}",
+                            "Meta": "", "Columns": "", "Status": "NO RULE", "Note": ""})
+                continue
+            if rule and rule.get("lanes"):  # several sequencing lanes of one animal count as one unit
+                u = sel.assign(U=sel.Title.str.replace(rule["lanes"], "", regex=True))
+                meta = f"{u[u.Group == 'control'].U.nunique()}v{u[u.Group == 'case'].U.nunique()}"
+            else:
+                meta = f"{(sel.Group == 'control').sum()}v{(sel.Group == 'case').sum()}"
+            cols = {}
+            if not a.meta_only:
+                Hf = {f: v for f, v in H.items() if not rule or not rule.get("F") or re.search(rule["F"], f, re.I)}
+                if rule and (rule.get("CC") or rule.get("KC")):
+                    for f, v in Hf.items():
+                        for col in v:
+                            grp = "control" if rule.get("CC") and re.search(rule["CC"], col, re.I) else \
+                                  "case" if rule.get("KC") and re.search(rule["KC"], col, re.I) else None
+                            if grp:
+                                cols[f"{f}::{col}"] = grp
+                else:
+                    sm = S.set_index("GSM")
+                    for s in sel.itertuples():
+                        if s.GSM in sm.index:
+                            m = match_column(sm.loc[s.GSM].to_frame().T.assign(GSM=s.GSM).iloc[0], Hf)[0]
+                            if m:
+                                cols[m] = s.Group
+            ncol = f"{sum(v == 'control' for v in cols.values())}v{sum(v == 'case' for v in cols.values())}"
+            exp = f"{c.n_control}v{c.n_case}"
+            ok_meta = meta == exp
+            ok_col = a.meta_only or ncol == exp
+            note = rule.get("note", "") if rule else ""
+            if rule and dup.any():
+                note += f" {int(dup.sum())} samples matched both regexes (left out)."
+            chk.append({"Record": r.Record, "Cell": k, "Role": c.Cell_role, "Tissue": c.Tissue_code, "Expected": exp, "Meta": meta,
+                        "Columns": "" if a.meta_only else ncol, "Status": "OK" if ok_meta and ok_col else "MISMATCH", "Note": note.strip()})
+            for s in sel.itertuples():
+                dc = next((k_ for k_, v_ in cols.items() if s.GSM in k_ or k_.endswith("::" + s.Title)), "")
+                rows.append({"Record": r.Record, "Cell": k, "Role": c.Cell_role, "Tissue": c.Tissue_code, "Group": s.Group,
+                             "GSM": s.GSM, "Title": s.Title, "Data_column": dc, "Source": src})
+            if rule and (rule.get("CC") or rule.get("KC")):
+                for k_, v_ in cols.items():
+                    rows.append({"Record": r.Record, "Cell": k, "Role": c.Cell_role, "Tissue": c.Tissue_code, "Group": v_,
+                                 "GSM": "", "Title": "", "Data_column": k_, "Source": "rule-columns"})
+    K = pd.DataFrame(chk); K.to_csv(HERE + "C3_check.tsv", sep="\t", index=False)
+    pd.DataFrame(rows).to_csv(HERE + "C3_samples.tsv", sep="\t", index=False)
+    print(f"Written: {HERE}C3_samples.tsv and C3_check.tsv\n")
+    print(K.Status.value_counts().to_string())
+    bad = K[~K.Status.isin(["OK", "DROPPED"])]
+    if len(bad):
+        print("\nTo fix:\n" + bad[["Record", "Cell", "Expected", "Meta", "Columns", "Status"]].head(60).to_string(index=False))
+
+
+if __name__ == "__main__":
+    sys.exit(main())

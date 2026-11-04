@@ -87,6 +87,8 @@ def headers(gse):
                 op = gzip.open if f.endswith(".gz") else open
                 with op(p, "rt", errors="replace") as h:
                     ln = h.readline()
+                    while ln.startswith(("#", "!")):  # skip comment lines (e.g. featureCounts command line)
+                        ln = h.readline()
                 out[f] = re.split(r"[\t,]", ln.rstrip("\n"))
             else:
                 out[f] = ["(binary: " + f.rsplit(".", 1)[-1] + ")"]
@@ -101,14 +103,15 @@ def match_column(s, H):
         for c in cols:
             if s.GSM in c:
                 return f"{f}::{c}", "GSM"
-    keys = [("title", norm(s.title)), ("description", norm(s.description))]
-    for how, k in keys:
-        if len(k) < 2:
-            continue
-        for f, cols in H.items():
-            hit = [c for c in cols if norm(c) == k] or [c for c in cols if len(k) >= 4 and k in norm(c)]
-            if len(hit) == 1:
-                return f"{f}::{hit[0]}", how
+    for how, text in (("title", s.title), ("description", s.description)):
+        for cand in [text] + re.split(r"[\s\[\]()]+", text):  # whole text, then its words (e.g. a file-column name in the description)
+            k = norm(cand)
+            if len(k) < (2 if cand == text else 6):
+                continue
+            for f, cols in H.items():
+                hit = [c for c in cols if norm(c) == k] or [c for c in cols if len(k) >= 4 and k in norm(c)]
+                if len(hit) == 1:
+                    return f"{f}::{hit[0]}", how
     return "", "none"
 
 
