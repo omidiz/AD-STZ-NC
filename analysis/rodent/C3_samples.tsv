@@ -2086,40 +2086,40 @@ GSE168137	2	Primary-eligible	HIP	case	GSM5129759	5xFAD_hippocampus_18mon_male_56
 GSE168137	2	Primary-eligible	HIP	case	GSM5129760	5xFAD_hippocampus_18mon_male_617	GSE168137_countList.txt.gz::5xFAD;BL6_hippocampus_18mon_Male_617	rule
 GSE168137	2	Primary-eligible	HIP	case	GSM5129761	5xFAD_hippocampus_18mon_male_627	GSE168137_countList.txt.gz::5xFAD;BL6_hippocampus_18mon_Male_627	rule
 GSE168137	2	Primary-eligible	HIP	case	GSM5129762	5xFAD_hippocampus_18mon_male_640	GSE168137_countList.txt.gz::5xFAD;BL6_hippocampus_18mon_Male_640	rule
-GSE198226	1	Primary-eligible	CTX	control	GSM5941087	2_WT_cortex		rule
-GSE198226	1	Primary-eligible	CTX	control	GSM5941089	2_WT_cortex.2		rule
-GSE198226	1	Primary-eligible	CTX	control	GSM5941091	2_WT_cortex.1		rule
-GSE198226	1	Primary-eligible	CTX	control	GSM5941098	5_WT_cortex		rule
-GSE198226	1	Primary-eligible	CTX	control	GSM5941100	5_WT_cortex.1		rule
-GSE198226	1	Primary-eligible	CTX	control	GSM5941102	5_WT_cortex.2		rule
-GSE198226	1	Primary-eligible	CTX	control	GSM5941110	8_WT_cortex		rule
-GSE198226	1	Primary-eligible	CTX	control	GSM5941112	8_WT_cortex.1		rule
-GSE198226	1	Primary-eligible	CTX	control	GSM5941114	8_WT_cortex.2		rule
-GSE198226	1	Primary-eligible	CTX	case	GSM5941093	2_AD_cortex		rule
-GSE198226	1	Primary-eligible	CTX	case	GSM5941096	2_AD_cortex.1		rule
-GSE198226	1	Primary-eligible	CTX	case	GSM5941104	5_AD_cortex		rule
-GSE198226	1	Primary-eligible	CTX	case	GSM5941106	5_AD_cortex.1		rule
-GSE198226	1	Primary-eligible	CTX	case	GSM5941108	5_AD_cortex.2		rule
-GSE198226	1	Primary-eligible	CTX	case	GSM5941116	8_AD_cortex		rule
-GSE198226	1	Primary-eligible	CTX	case	GSM5941118	8_AD_cortex.1		rule
-GSE198226	2	Primary-eligible	HIP	control	GSM5941088	2_WT_hippocampus		rule
-GSE198226	2	Primary-eligible	HIP	control	GSM5941090	2_WT_hippocampus.2		rule
-GSE198226	2	Primary-eligible	HIP	control	GSM5941092	2_WT_hippocampus.1		rule
-GSE198226	2	Primary-eligible	HIP	control	GSM5941099	5_WT_hippocampus		rule
-GSE198226	2	Primary-eligible	HIP	control	GSM5941101	5_WT_hippocampus.1		rule
-GSE198226	2	Primary-eligible	HIP	control	GSM5941103	5_WT_hippocampus.2		rule
-GSE198226	2	Primary-eligible	HIP	control	GSM5941111	8_WT_hippocampus		rule
-GSE198226	2	Primary-eligible	HIP	control	GSM5941113	8_WT_hippocampus.1		rule
-GSE198226	2	Primary-eligible	HIP	control	GSM5941115	8_WT_hippocampus.2		rule
-GSE198226	2	Primary-eligible	HIP	case	GSM5941094	2_AD_hippocampus		rule
-GSE198226	2	Primary-eligible	HIP	case	GSM5941095	2_AD_hippocampus.1		rule
-GSE198226	2	Primary-eligible	HIP	case	GSM5941097	2_AD_hippocampus.2		rule
-GSE198226	2	Primary-eligible	HIP	case	GSM5941105	5_AD_hippocampus		rule
-GSE198226	2	Primary-eligible	HIP	case	GSM5941107	5_AD_hippocampus.1		rule
-GSE198226	2	Primary-eligible	HIP	case	GSM5941109	5_AD_hippocampus.2		rule
-GSE198226	2	Primary-eligible	HIP	case	GSM5941117	8_AD_hippocampus		rule
-GSE198226	2	Primary-eligible	HIP	case	GSM5941119	8_AD_hippocampus.1		rule
-GSE198226	2	Primary-eligible	HIP	case	GSM5941120	8_AD_hippocampus.2		rule
+GSE198226	1	Primary-eligible	CTX	control	GSM5941087	2_WT_cortex	GSE198226_counts_table.xls.gz::2_WT_cortex	rule
+GSE198226	1	Primary-eligible	CTX	control	GSM5941089	2_WT_cortex.2	GSE198226_counts_table.xls.gz::2_WT_cortex.2	rule
+GSE198226	1	Primary-eligible	CTX	control	GSM5941091	2_WT_cortex.1	GSE198226_counts_table.xls.gz::2_WT_cortex.1	rule
+GSE198226	1	Primary-eligible	CTX	control	GSM5941098	5_WT_cortex	GSE198226_counts_table.xls.gz::5_WT_cortex	rule
+GSE198226	1	Primary-eligible	CTX	control	GSM5941100	5_WT_cortex.1	GSE198226_counts_table.xls.gz::5_WT_cortex.1	rule
+GSE198226	1	Primary-eligible	CTX	control	GSM5941102	5_WT_cortex.2	GSE198226_counts_table.xls.gz::5_WT_cortex.2	rule
+GSE198226	1	Primary-eligible	CTX	control	GSM5941110	8_WT_cortex	GSE198226_counts_table.xls.gz::8_WT_cortex	rule
+GSE198226	1	Primary-eligible	CTX	control	GSM5941112	8_WT_cortex.1	GSE198226_counts_table.xls.gz::8_WT_cortex.1	rule
+GSE198226	1	Primary-eligible	CTX	control	GSM5941114	8_WT_cortex.2	GSE198226_counts_table.xls.gz::8_WT_cortex.2	rule
+GSE198226	1	Primary-eligible	CTX	case	GSM5941093	2_AD_cortex	GSE198226_counts_table.xls.gz::2_AD_cortex	rule
+GSE198226	1	Primary-eligible	CTX	case	GSM5941096	2_AD_cortex.1	GSE198226_counts_table.xls.gz::2_AD_cortex.1	rule
+GSE198226	1	Primary-eligible	CTX	case	GSM5941104	5_AD_cortex	GSE198226_counts_table.xls.gz::5_AD_cortex	rule
+GSE198226	1	Primary-eligible	CTX	case	GSM5941106	5_AD_cortex.1	GSE198226_counts_table.xls.gz::5_AD_cortex.1	rule
+GSE198226	1	Primary-eligible	CTX	case	GSM5941108	5_AD_cortex.2	GSE198226_counts_table.xls.gz::5_AD_cortex.2	rule
+GSE198226	1	Primary-eligible	CTX	case	GSM5941116	8_AD_cortex	GSE198226_counts_table.xls.gz::8_AD_cortex	rule
+GSE198226	1	Primary-eligible	CTX	case	GSM5941118	8_AD_cortex.1	GSE198226_counts_table.xls.gz::8_AD_cortex.1	rule
+GSE198226	2	Primary-eligible	HIP	control	GSM5941088	2_WT_hippocampus	GSE198226_counts_table.xls.gz::2_WT_hippocampus	rule
+GSE198226	2	Primary-eligible	HIP	control	GSM5941090	2_WT_hippocampus.2	GSE198226_counts_table.xls.gz::2_WT_hippocampus.2	rule
+GSE198226	2	Primary-eligible	HIP	control	GSM5941092	2_WT_hippocampus.1	GSE198226_counts_table.xls.gz::2_WT_hippocampus.1	rule
+GSE198226	2	Primary-eligible	HIP	control	GSM5941099	5_WT_hippocampus	GSE198226_counts_table.xls.gz::5_WT_hippocampus	rule
+GSE198226	2	Primary-eligible	HIP	control	GSM5941101	5_WT_hippocampus.1	GSE198226_counts_table.xls.gz::5_WT_hippocampus.1	rule
+GSE198226	2	Primary-eligible	HIP	control	GSM5941103	5_WT_hippocampus.2	GSE198226_counts_table.xls.gz::5_WT_hippocampus.2	rule
+GSE198226	2	Primary-eligible	HIP	control	GSM5941111	8_WT_hippocampus	GSE198226_counts_table.xls.gz::8_WT_hippocampus	rule
+GSE198226	2	Primary-eligible	HIP	control	GSM5941113	8_WT_hippocampus.1	GSE198226_counts_table.xls.gz::8_WT_hippocampus.1	rule
+GSE198226	2	Primary-eligible	HIP	control	GSM5941115	8_WT_hippocampus.2	GSE198226_counts_table.xls.gz::8_WT_hippocampus.2	rule
+GSE198226	2	Primary-eligible	HIP	case	GSM5941094	2_AD_hippocampus	GSE198226_counts_table.xls.gz::2_AD_hippocampus	rule
+GSE198226	2	Primary-eligible	HIP	case	GSM5941095	2_AD_hippocampus.1	GSE198226_counts_table.xls.gz::2_AD_hippocampus.1	rule
+GSE198226	2	Primary-eligible	HIP	case	GSM5941097	2_AD_hippocampus.2	GSE198226_counts_table.xls.gz::2_AD_hippocampus.2	rule
+GSE198226	2	Primary-eligible	HIP	case	GSM5941105	5_AD_hippocampus	GSE198226_counts_table.xls.gz::5_AD_hippocampus	rule
+GSE198226	2	Primary-eligible	HIP	case	GSM5941107	5_AD_hippocampus.1	GSE198226_counts_table.xls.gz::5_AD_hippocampus.1	rule
+GSE198226	2	Primary-eligible	HIP	case	GSM5941109	5_AD_hippocampus.2	GSE198226_counts_table.xls.gz::5_AD_hippocampus.2	rule
+GSE198226	2	Primary-eligible	HIP	case	GSM5941117	8_AD_hippocampus	GSE198226_counts_table.xls.gz::8_AD_hippocampus	rule
+GSE198226	2	Primary-eligible	HIP	case	GSM5941119	8_AD_hippocampus.1	GSE198226_counts_table.xls.gz::8_AD_hippocampus.1	rule
+GSE198226	2	Primary-eligible	HIP	case	GSM5941120	8_AD_hippocampus.2	GSE198226_counts_table.xls.gz::8_AD_hippocampus.2	rule
 GSE206562	1	Primary-eligible	CTX	control	GSM6256897	Cerebral cortex, 7-month-old WT mice, rep1 [TC_1]		rule
 GSE206562	1	Primary-eligible	CTX	control	GSM6256898	Cerebral cortex, 7-month-old WT mice, rep1 [TC_2]		rule
 GSE206562	1	Primary-eligible	CTX	control	GSM6256899	Cerebral cortex, 7-month-old WT mice, rep1 [TC_3]		rule
@@ -2394,27 +2394,26 @@ GSE290305	1	Primary-eligible	HIP	control			GSE290305_AD_mouse_RNAseq-rawGeneCoun
 GSE290305	1	Primary-eligible	HIP	control			GSE290305_AD_mouse_RNAseq-rawGeneCounts_table.txt.gz::T8_WT_M3	rule-columns
 GSE290305	1	Primary-eligible	HIP	control			GSE290305_AD_mouse_RNAseq-rawGeneCounts_table.txt.gz::T8_WT_M4	rule-columns
 GSE290305	1	Primary-eligible	HIP	control			GSE290305_AD_mouse_RNAseq-rawGeneCounts_table.txt.gz::T8_WT_M5	rule-columns
-GSE292277	1	Primary-eligible	FB	control	GSM8855360	NTg, Female, sham, 3 mon - 1		rule
-GSE292277	1	Primary-eligible	FB	control	GSM8855361	NTg, Female, sham, 3 mon - 2		rule
-GSE292277	1	Primary-eligible	FB	control	GSM8855362	NTg, Female, sham, 3 mon - 3		rule
-GSE292277	1	Primary-eligible	FB	control	GSM8855363	NTg, Female, sham, 7d - 1		rule
-GSE292277	1	Primary-eligible	FB	control	GSM8855364	NTg, Female, sham, 7d - 2		rule
-GSE292277	1	Primary-eligible	FB	control	GSM8855365	NTg, Female, sham, 7d - 3		rule
-GSE292277	1	Primary-eligible	FB	control	GSM8855372	NTg, Male, sham, 3 mon - 1		rule
+GSE292277	1	Primary-eligible	FB	control	GSM8855360	NTg, Female, sham, 3 mon - 1	GSE292277_counts.csv.gz::LCS9904_PC16	rule
+GSE292277	1	Primary-eligible	FB	control	GSM8855361	NTg, Female, sham, 3 mon - 2	GSE292277_counts.csv.gz::LCS9904_PC21	rule
+GSE292277	1	Primary-eligible	FB	control	GSM8855362	NTg, Female, sham, 3 mon - 3	GSE292277_counts.csv.gz::LCS9904_PC22	rule
+GSE292277	1	Primary-eligible	FB	control	GSM8855363	NTg, Female, sham, 7d - 1	GSE292277_counts.csv.gz::LCS9904_PC7	rule
+GSE292277	1	Primary-eligible	FB	control	GSM8855364	NTg, Female, sham, 7d - 2	GSE292277_counts.csv.gz::LCS9904_PC8	rule
+GSE292277	1	Primary-eligible	FB	control	GSM8855365	NTg, Female, sham, 7d - 3	GSE292277_counts.csv.gz::LCS9904_PC9	rule
+GSE292277	1	Primary-eligible	FB	control	GSM8855372	NTg, Male, sham, 3 mon - 1	GSE292277_counts.csv.gz::LCS9904_PC13	rule
 GSE292277	1	Primary-eligible	FB	control	GSM8855373	NTg, Male, sham, 3 mon - 2	GSE292277_counts.csv.gz::LCS9404_N_113022_NTg_M1	rule
 GSE292277	1	Primary-eligible	FB	control	GSM8855374	NTg, Male, sham, 3 mon - 3	GSE292277_counts.csv.gz::LCS9404_N_113022_NTg_M2	rule
 GSE292277	1	Primary-eligible	FB	control	GSM8855375	NTg, Male, sham, 7d - 1	GSE292277_counts.csv.gz::LCS9404_CRND8_NM4	rule
 GSE292277	1	Primary-eligible	FB	control	GSM8855376	NTg, Male, sham, 7d - 2	GSE292277_counts.csv.gz::LCS9404_CRND8_NM5	rule
 GSE292277	1	Primary-eligible	FB	control	GSM8855377	NTg, Male, sham, 7d - 3	GSE292277_counts.csv.gz::LCS9404_CRND8_NM6	rule
-GSE292277	1	Primary-eligible	FB	case	GSM8855384	Tg, Female, sham, 3 mon - 1		rule
-GSE292277	1	Primary-eligible	FB	case	GSM8855385	Tg, Female, sham, 3 mon - 2		rule
-GSE292277	1	Primary-eligible	FB	case	GSM8855386	Tg, Female, sham, 3 mon - 3		rule
-GSE292277	1	Primary-eligible	FB	case	GSM8855387	Tg, Female, sham, 7d - 1		rule
-GSE292277	1	Primary-eligible	FB	case	GSM8855388	Tg, Female, sham, 7d - 2		rule
-GSE292277	1	Primary-eligible	FB	case	GSM8855389	Tg, Female, sham, 7d - 3		rule
-GSE292277	1	Primary-eligible	FB	case	GSM8855396	Tg, Male, sham, 3 mon - 1		rule
-GSE292277	1	Primary-eligible	FB	case	GSM8855397	Tg, Male, sham, 3 mon - 2		rule
-GSE292277	1	Primary-eligible	FB	case	GSM8855398	Tg, Male, sham, 3 mon - 3	GSE292277_counts.csv.gz::LCS9404_N_113022_NTg_M3	rule
+GSE292277	1	Primary-eligible	FB	case	GSM8855384	Tg, Female, sham, 3 mon - 1	GSE292277_counts.csv.gz::LCS9904_PC18	rule
+GSE292277	1	Primary-eligible	FB	case	GSM8855385	Tg, Female, sham, 3 mon - 2	GSE292277_counts.csv.gz::LCS9904_PC12	rule
+GSE292277	1	Primary-eligible	FB	case	GSM8855386	Tg, Female, sham, 3 mon - 3	GSE292277_counts.csv.gz::LCS9904_PC14	rule
+GSE292277	1	Primary-eligible	FB	case	GSM8855387	Tg, Female, sham, 7d - 1	GSE292277_counts.csv.gz::LCS9904_PC10	rule
+GSE292277	1	Primary-eligible	FB	case	GSM8855388	Tg, Female, sham, 7d - 2	GSE292277_counts.csv.gz::LCS9904_PC11	rule
+GSE292277	1	Primary-eligible	FB	case	GSM8855389	Tg, Female, sham, 7d - 3	GSE292277_counts.csv.gz::LCS9904_PC15	rule
+GSE292277	1	Primary-eligible	FB	case	GSM8855396	Tg, Male, sham, 3 mon - 1	GSE292277_counts.csv.gz::LCS9904_PC17	rule
+GSE292277	1	Primary-eligible	FB	case	GSM8855397	Tg, Male, sham, 3 mon - 2	GSE292277_counts.csv.gz::LCS9904_PC19	rule
 GSE292277	1	Primary-eligible	FB	case	GSM8855399	Tg, Male, sham, 7d - 1	GSE292277_counts.csv.gz::LCS9404_CRND8_NM2	rule
 GSE292277	1	Primary-eligible	FB	case	GSM8855400	Tg, Male, sham, 7d - 2	GSE292277_counts.csv.gz::LCS9404_CRND8_NM3	rule
 GSE292277	1	Primary-eligible	FB	case	GSM8855401	Tg, Male, sham, 7d - 3	GSE292277_counts.csv.gz::LCS9404_CRND8_NM7	rule
@@ -3478,12 +3477,6 @@ GSE329819	1	Primary-eligible	HIP	control	GSM9711883	WT_NC_C272_L_H		rule
 GSE329819	1	Primary-eligible	HIP	case	GSM9711884	APP_NC_C131_L_H		rule
 GSE329819	1	Primary-eligible	HIP	case	GSM9711885	APP_NC_C132_L_H		rule
 GSE329819	1	Primary-eligible	HIP	case	GSM9711886	APP_NC_C133_L_H		rule
-GSE329819	1	Primary-eligible	HIP	control			GSE329819_all_compare.txt.gz::WT_NC_C148_L_B_count	rule-columns
-GSE329819	1	Primary-eligible	HIP	control			GSE329819_all_compare.txt.gz::WT_NC_C149_L_B_count	rule-columns
-GSE329819	1	Primary-eligible	HIP	control			GSE329819_all_compare.txt.gz::WT_NC_C272_L_B_count	rule-columns
-GSE329819	1	Primary-eligible	HIP	case			GSE329819_all_compare.txt.gz::APP_NC_C131_L_B_count	rule-columns
-GSE329819	1	Primary-eligible	HIP	case			GSE329819_all_compare.txt.gz::APP_NC_C132_L_B_count	rule-columns
-GSE329819	1	Primary-eligible	HIP	case			GSE329819_all_compare.txt.gz::APP_NC_C133_L_B_count	rule-columns
 GSE329819	1	Primary-eligible	HIP	control			GSE329819_all_compare.txt.gz::WT_NC_C148_L_H_count	rule-columns
 GSE329819	1	Primary-eligible	HIP	control			GSE329819_all_compare.txt.gz::WT_NC_C149_L_H_count	rule-columns
 GSE329819	1	Primary-eligible	HIP	control			GSE329819_all_compare.txt.gz::WT_NC_C272_L_H_count	rule-columns
@@ -3525,7 +3518,6 @@ GSE93678	1	Primary-eligible	HIP	control	GSM2460389	WT_5		rule
 GSE93678	1	Primary-eligible	HIP	case	GSM2460393	AD_1		rule
 GSE93678	1	Primary-eligible	HIP	case	GSM2460394	AD_3		rule
 GSE93678	1	Primary-eligible	HIP	case	GSM2460395	AD_6		rule
-GSE93678	1	Primary-eligible	HIP	control			GSE93678_raw.txt.gz::Transcript/RepeatID (cmd=analyzeRepeats.pl rna mm10 -d tags/AD_031_3 tags/AD_031_5 tags/AD_031_6 tags/AD_1 tags/AD_3 tags/AD_6 tags/WT_031_1 tags/WT_031_2 tags/WT_031_3 tags/WT_1 tags/WT_2 tags/WT_4 tags/WT_5 -raw -count exons -condenseGenes)	rule-columns
 GSE93678	1	Primary-eligible	HIP	case			GSE93678_raw.txt.gz::tags/AD_1 (18417807.0 total)	rule-columns
 GSE93678	1	Primary-eligible	HIP	case			GSE93678_raw.txt.gz::tags/AD_3 (12230591.0 total)	rule-columns
 GSE93678	1	Primary-eligible	HIP	case			GSE93678_raw.txt.gz::tags/AD_6 (13799013.0 total)	rule-columns
@@ -4777,6 +4769,12 @@ GSE290949	1	Primary-eligible	HIP	control	GSM8826190	Hippocampus of WT mouse, rep
 GSE290949	1	Primary-eligible	HIP	case	GSM8826191	Hippocampus of AD mouse, rep1		rule
 GSE290949	1	Primary-eligible	HIP	case	GSM8826192	Hippocampus of AD mouse, rep2		rule
 GSE290949	1	Primary-eligible	HIP	case	GSM8826193	Hippocampus of AD mouse, rep3		rule
+GSE290949	1	Primary-eligible	HIP	case			GSE290949_Genes_ReadCounts.txt.gz::AD1_Aligned.sortedByCoord.out.bam	rule-columns
+GSE290949	1	Primary-eligible	HIP	case			GSE290949_Genes_ReadCounts.txt.gz::AD2_Aligned.sortedByCoord.out.bam	rule-columns
+GSE290949	1	Primary-eligible	HIP	case			GSE290949_Genes_ReadCounts.txt.gz::AD3_Aligned.sortedByCoord.out.bam	rule-columns
+GSE290949	1	Primary-eligible	HIP	control			GSE290949_Genes_ReadCounts.txt.gz::WT1_Aligned.sortedByCoord.out.bam	rule-columns
+GSE290949	1	Primary-eligible	HIP	control			GSE290949_Genes_ReadCounts.txt.gz::WT2_Aligned.sortedByCoord.out.bam	rule-columns
+GSE290949	1	Primary-eligible	HIP	control			GSE290949_Genes_ReadCounts.txt.gz::WT3_Aligned.sortedByCoord.out.bam	rule-columns
 GSE317499	1	Primary-eligible	CA2	control	GSM9473145	7 Month, 5xFAD negative, rep 1		rule
 GSE317499	1	Primary-eligible	CA2	control	GSM9473146	7 Month, 5xFAD negative, rep 2		rule
 GSE317499	1	Primary-eligible	CA2	control	GSM9473147	7 Month, 5xFAD negative, rep 3		rule

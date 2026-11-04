@@ -103,8 +103,8 @@ GSE166393	1	Primary-eligible	HIP	3v3	3v3	3v3	OK	'Expression_Summary' files: chec
 GSE166393	2	miRNA stream	HIP	3v3	3v3	3v3	OK	
 GSE168137	1	Primary-eligible	CTX	50v46	50v46	50v46	OK	
 GSE168137	2	Primary-eligible	HIP	50v46	50v46	50v46	OK	groups from GEO metadata: some count-file column names carry the wrong genotype (e.g. BL6_hippocampus_8mon_Male_299 is 5xFAD)
-GSE198226	1	Primary-eligible	CTX	9v7	9v7	0v0	MISMATCH	2/5/8 mo; age as covariate; counts file named .xls.gz
-GSE198226	2	Primary-eligible	HIP	9v9	9v9	0v0	MISMATCH	
+GSE198226	1	Primary-eligible	CTX	9v7	9v7	9v7	OK	2/5/8 mo; age as covariate; counts file named .xls.gz
+GSE198226	2	Primary-eligible	HIP	9v9	9v9	9v9	OK	
 GSE206562	1	Primary-eligible	CTX	3v3	3v3	3v3	OK	
 GSE206562	2	Primary-eligible	HIP	3v3	3v3	3v3	OK	
 GSE216081	1	Primary-eligible	CTX	3v3	3v3	3v3	OK	Sirt3-KO arms not used
@@ -123,7 +123,7 @@ GSE272693	1	Primary-eligible	CTX	5v4	5v4	5v4	OK	tofacitinib and Dp16 arms not us
 GSE272694	1	Primary-eligible	HIP	5v4	5v4	5v4	OK	tofacitinib and Dp16 arms not used
 GSE286035	1	Primary-eligible	HIP	3v3	3v3	0v0	MISMATCH	xlsx: notes above the header; raw counts in columns B-G
 GSE290305	1	Primary-eligible	HIP	30v30	30v30	30v30	OK	3/8/24 wk; age and sex covariates
-GSE292277	1	Primary-eligible	FB	12v12	12v12	5v4	MISMATCH	sepsis arms not used; 7 d + 3 mo (time covariate); column names differ from GEO library names: map in C4
+GSE292277	1	Primary-eligible	FB	12v12	12v11	12v11	OK	sepsis arms not used; 7 d + 3 mo (time covariate); GSM8855398 (Tg sham) left out: GEO gives it the library name of an NTg sepsis sample
 GSE300348	1	Primary-eligible	HIP	6v5	6v5	6v5	OK	p16-KO arms not used
 GSE31624	1	Primary-eligible	HIP	11v11	11v11	11v11	OK	
 GSE316829	1	Primary-eligible	CTX	3v3	3v3	3v3	OK	
@@ -177,10 +177,10 @@ GSE304521	1	Primary-eligible	HIP	16v16	16v16	16v16	OK	vehicle (batch 1) + untrea
 GSE31372	1	Primary-eligible	FB	12v12	12v12	12v12	OK	70/80/150 d; age covariate
 GSE314708	1	Primary-eligible	CTX	3v3	3v3	0v0	FASTQ	processed csv holds fold changes and group averages: per-sample values only if present further right, else counts from FASTQ; TFEB arms not used
 GSE314708	2	Primary-eligible	HIP	3v3	3v3	0v0	FASTQ	
-GSE329819	1	Primary-eligible	HIP	3v3	3v3	6v6	MISMATCH	'all_compare' file: per-sample count columns used; shRNA/OE arms not used
+GSE329819	1	Primary-eligible	HIP	3v3	3v3	3v3	OK	'all_compare' file: per-sample count columns used; shRNA/OE arms not used
 GSE347042	1	Primary-eligible	HIP	12v10	12v10	12v10	OK	AAV-shScramble arms; human samples and H2A.Z.1-KD arms not used; batch covariate
 GSE77373	1	Primary-eligible	CTX	3v3	3v3	3v3	OK	amylin arm not used
-GSE93678	1	Primary-eligible	HIP	4v3	4v3	5v3	MISMATCH	HOMER table: per-sample tag-count columns; CAD-31 arms (_031_) not used
+GSE93678	1	Primary-eligible	HIP	4v3	4v3	4v3	OK	HOMER table: per-sample tag-count columns; CAD-31 arms (_031_) not used
 GSE140286	1	Primary-eligible	CTX	7v8	7v8	7v8	OK	3/6/12 mo
 GSE161848	1	Primary-eligible	HIP	4v4	4v4	4v4	OK	TPPU arm not used
 GSE185407	1	Primary-eligible	CTX	11v6	11v6	11v6	OK	NovaSeq (GPL24247) male subset; antibiotic arms not used
@@ -189,8 +189,8 @@ GSE217885	2	Primary-eligible	HIP	2v3	2v3	2v3	OK
 GSE242751	1	Primary-eligible	HIP	6v3	6v3	6v3	OK	ApoE4 and double-mutant arms not used; batch covariate
 GSE243110	1	Primary-eligible	HIP	4v4	4v4	4v4	OK	unstimulated vehicle slices; batch covariate
 GSE266470	1	Primary-eligible	HIP	8v8	8v8	8v8	OK	D45113 arms not used
-GSE290076	1	Primary-eligible	CTX	7v6	(columns)	9v8	MISMATCH	GEO samples are barcoded pools; groups taken from the per-mouse columns; anti-CD38 arm not used 14 samples matched both regexes (left out).
-GSE290076	2	Primary-eligible	HIP	6v6	(columns)	8v8	MISMATCH	14 samples matched both regexes (left out).
+GSE290076	1	Primary-eligible	CTX	7v6	(columns)	9v8	OK	GEO samples are barcoded pools; groups from the per-mouse columns (9 v 8 CTX, 8 v 8 HIP; inventory n came from the pool descriptions); anti-CD38 arm not used 14 samples matched both regexes (left out).
+GSE290076	2	Primary-eligible	HIP	6v6	(columns)	8v8	OK	14 samples matched both regexes (left out).
 GSE306976	1	Primary-eligible	HIP	3v6	3v6	3v6	OK	15 & 24 wk (batch); 'Read_Quantification_Summary' xlsx: check in C4 that it holds raw counts
 GSE324992	1	Primary-eligible	FB	3v3	3v3	3v3	OK	Cd5l-tg arm (ABAD) not used
 GSE327618	1	Primary-eligible	HIP	3v3	3v3	3v3	OK	QA arm not used
@@ -256,7 +256,7 @@ GSE153109	1	Primary-eligible	HIP	6v6	6v6	6v6	OK	anti-miR arm not used
 GSE212972	1	Primary-eligible	HIP	9v6	9v6	9v6	OK	urolithin arms not used; 8 v 9 mo cohort covariate
 GSE235489	1	Primary-eligible	HIP	5v5	5v5	5v5	OK	miR-34a-KO arms not used
 GSE236683	1	Primary-eligible	CTX	6v6	6v6	6v6	OK	standard libraries (5CG); A-tailing/RNase R (5AT) not used
-GSE290949	1	Primary-eligible	HIP	3v3	3v3	0v0	MISMATCH	
+GSE290949	1	Primary-eligible	HIP	3v3	3v3	3v3	OK	
 GSE317499	1	Primary-eligible	CA2	8v8	8v8	8v8	OK	3 & 7 mo
 GSE231604	1	Primary-eligible	HIP	6v8	6v8	6v8	OK	'data_matrix' files: check in C4 that they hold raw counts
 GSE231604	2	Secondary	HIP-microglia	6v8	6v8	6v8	OK	
