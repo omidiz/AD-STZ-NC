@@ -666,6 +666,14 @@ GSE164798	1	Primary-eligible	WB	case	GSM5019746	Brain 5xFAD sedentary - rep 1		r
 GSE164798	1	Primary-eligible	WB	case	GSM5019747	Brain 5xFAD sedentary - rep 2		rule
 GSE164798	1	Primary-eligible	WB	case	GSM5019748	Brain 5xFAD sedentary - rep 3		rule
 GSE164798	1	Primary-eligible	WB	case	GSM5019749	Brain 5xFAD sedentary - rep 4		rule
+GSE164798	1	Primary-eligible	WB	control			GSE164798_Raw_gene_counts_matrix.txt.gz::imb_roignant_2018_12_01_wt_A_USC_1643_S1.TwoPass.Aligned.sortedByCoord.out.bam	rule-columns
+GSE164798	1	Primary-eligible	WB	control			GSE164798_Raw_gene_counts_matrix.txt.gz::imb_roignant_2018_12_02_wt_A_USC_1630_S2.TwoPass.Aligned.sortedByCoord.out.bam	rule-columns
+GSE164798	1	Primary-eligible	WB	control			GSE164798_Raw_gene_counts_matrix.txt.gz::imb_roignant_2018_12_03_wt_A_USC_1650_S3.TwoPass.Aligned.sortedByCoord.out.bam	rule-columns
+GSE164798	1	Primary-eligible	WB	control			GSE164798_Raw_gene_counts_matrix.txt.gz::imb_roignant_2018_12_04_wt_A_USC_1482_S4.TwoPass.Aligned.sortedByCoord.out.bam	rule-columns
+GSE164798	1	Primary-eligible	WB	case			GSE164798_Raw_gene_counts_matrix.txt.gz::imb_roignant_2018_12_13_tg_A_USC_1724_S13.TwoPass.Aligned.sortedByCoord.out.bam	rule-columns
+GSE164798	1	Primary-eligible	WB	case			GSE164798_Raw_gene_counts_matrix.txt.gz::imb_roignant_2018_12_14_tg_A_USC_1731_merged.TwoPass.Aligned.sortedByCoord.out.bam	rule-columns
+GSE164798	1	Primary-eligible	WB	case			GSE164798_Raw_gene_counts_matrix.txt.gz::imb_roignant_2018_12_15_tg_A_USC_1800_merged.TwoPass.Aligned.sortedByCoord.out.bam	rule-columns
+GSE164798	1	Primary-eligible	WB	case			GSE164798_Raw_gene_counts_matrix.txt.gz::imb_roignant_2018_12_16_tg_A_USC_1764_sub.TwoPass.Aligned.sortedByCoord.out.bam	rule-columns
 GSE165111	1	Primary-eligible	HIP	control	GSM5026319	HIPP_WT_F_H10	GSE165111_RAW.tar::GSM5026319_2800524095_1_3.txt.gz	rule
 GSE165111	1	Primary-eligible	HIP	control	GSM5026320	HIPP_WT_F_H11	GSE165111_RAW.tar::GSM5026320_2800524095_1_4.txt.gz	rule
 GSE165111	1	Primary-eligible	HIP	control	GSM5026321	HIPP_WT_F_H12	GSE165111_RAW.tar::GSM5026321_2800524095_2_1.txt.gz	rule
@@ -676,101 +684,101 @@ GSE165111	2	Primary-eligible	WB	control	GSM5026335	BRAIN_WT_F_B11	GSE165111_RAW.
 GSE165111	2	Primary-eligible	WB	control	GSM5026336	BRAIN_WT_F_B12	GSE165111_RAW.tar::GSM5026336_2800524097_1_4.txt.gz	rule
 GSE165111	2	Primary-eligible	WB	case	GSM5026325	BRAIN_3XTgAD_F_B1	GSE165111_RAW.tar::GSM5026325_2800524096_1_1.txt.gz	rule
 GSE165111	2	Primary-eligible	WB	case	GSM5026326	BRAIN_3XTgAD_F_B2	GSE165111_RAW.tar::GSM5026326_2800524096_1_2.txt.gz	rule
-GSE167739	1	Primary-eligible	HIP	control	GSM5112086	Sample.282116		rule
-GSE167739	1	Primary-eligible	HIP	control	GSM5112089	Sample.285152		rule
-GSE167739	1	Primary-eligible	HIP	control	GSM5112093	Sample.289105		rule
-GSE167739	1	Primary-eligible	HIP	control	GSM5112097	Sample.293153		rule
-GSE167739	1	Primary-eligible	HIP	control	GSM5112102	Sample.202118		rule
-GSE167739	1	Primary-eligible	HIP	control	GSM5112106	Sample.206166		rule
-GSE167739	1	Primary-eligible	HIP	control	GSM5112134	Sample.234122		rule
-GSE167739	1	Primary-eligible	HIP	control	GSM5112138	Sample.238170		rule
-GSE167739	1	Primary-eligible	HIP	control	GSM5112142	Sample.242123		rule
-GSE167739	1	Primary-eligible	HIP	control	GSM5112146	Sample.246171		rule
-GSE167739	1	Primary-eligible	HIP	control	GSM5112150	Sample.250124		rule
-GSE167739	1	Primary-eligible	HIP	control	GSM5112154	Sample.254172		rule
-GSE167739	1	Primary-eligible	HIP	case	GSM5112064	Sample.260137		rule
-GSE167739	1	Primary-eligible	HIP	case	GSM5112067	Sample.263173		rule
-GSE167739	1	Primary-eligible	HIP	case	GSM5112070	Sample.266114		rule
-GSE167739	1	Primary-eligible	HIP	case	GSM5112074	Sample.270162		rule
-GSE167739	1	Primary-eligible	HIP	case	GSM5112078	Sample.274115		rule
-GSE167739	1	Primary-eligible	HIP	case	GSM5112082	Sample.278163		rule
-GSE167739	1	Primary-eligible	HIP	case	GSM5112110	Sample.210119		rule
-GSE167739	1	Primary-eligible	HIP	case	GSM5112114	Sample.214167		rule
-GSE167739	1	Primary-eligible	HIP	case	GSM5112118	Sample.218120		rule
-GSE167739	1	Primary-eligible	HIP	case	GSM5112122	Sample.222168		rule
-GSE167739	1	Primary-eligible	HIP	case	GSM5112126	Sample.226121		rule
-GSE167739	1	Primary-eligible	HIP	case	GSM5112130	Sample.230169		rule
-GSE167739	2	Primary-eligible	PFC	control	GSM5112084	Sample.280187		rule
-GSE167739	2	Primary-eligible	PFC	control	GSM5112087	Sample.283128		rule
-GSE167739	2	Primary-eligible	PFC	control	GSM5112091	Sample.287176		rule
-GSE167739	2	Primary-eligible	PFC	control	GSM5112095	Sample.291129		rule
-GSE167739	2	Primary-eligible	PFC	control	GSM5112100	Sample.296189		rule
-GSE167739	2	Primary-eligible	PFC	control	GSM5112104	Sample.204142		rule
-GSE167739	2	Primary-eligible	PFC	control	GSM5112132	Sample.232193		rule
-GSE167739	2	Primary-eligible	PFC	control	GSM5112136	Sample.236146		rule
-GSE167739	2	Primary-eligible	PFC	control	GSM5112140	Sample.240194		rule
-GSE167739	2	Primary-eligible	PFC	control	GSM5112144	Sample.244147		rule
-GSE167739	2	Primary-eligible	PFC	control	GSM5112148	Sample.248195		rule
-GSE167739	2	Primary-eligible	PFC	control	GSM5112152	Sample.252148		rule
-GSE167739	2	Primary-eligible	PFC	case	GSM5112061	Sample.257101		rule
-GSE167739	2	Primary-eligible	PFC	case	GSM5112062	Sample.258113		rule
-GSE167739	2	Primary-eligible	PFC	case	GSM5112065	Sample.261149		rule
-GSE167739	2	Primary-eligible	PFC	case	GSM5112072	Sample.268138		rule
-GSE167739	2	Primary-eligible	PFC	case	GSM5112076	Sample.272186		rule
-GSE167739	2	Primary-eligible	PFC	case	GSM5112080	Sample.276139		rule
-GSE167739	2	Primary-eligible	PFC	case	GSM5112108	Sample.208190		rule
-GSE167739	2	Primary-eligible	PFC	case	GSM5112112	Sample.212143		rule
-GSE167739	2	Primary-eligible	PFC	case	GSM5112116	Sample.216191		rule
-GSE167739	2	Primary-eligible	PFC	case	GSM5112120	Sample.220144		rule
-GSE167739	2	Primary-eligible	PFC	case	GSM5112124	Sample.224192		rule
-GSE167739	2	Primary-eligible	PFC	case	GSM5112128	Sample.228145		rule
-GSE167739	3	Primary-eligible	STR	control	GSM5112085	Sample.281104		rule
-GSE167739	3	Primary-eligible	STR	control	GSM5112088	Sample.284140		rule
-GSE167739	3	Primary-eligible	STR	control	GSM5112092	Sample.288188		rule
-GSE167739	3	Primary-eligible	STR	control	GSM5112096	Sample.292141		rule
-GSE167739	3	Primary-eligible	STR	control	GSM5112101	Sample.201106		rule
-GSE167739	3	Primary-eligible	STR	control	GSM5112105	Sample.205154		rule
-GSE167739	3	Primary-eligible	STR	control	GSM5112133	Sample.233110		rule
-GSE167739	3	Primary-eligible	STR	control	GSM5112137	Sample.237158		rule
-GSE167739	3	Primary-eligible	STR	control	GSM5112141	Sample.241111		rule
-GSE167739	3	Primary-eligible	STR	control	GSM5112145	Sample.245159		rule
-GSE167739	3	Primary-eligible	STR	control	GSM5112149	Sample.249112		rule
-GSE167739	3	Primary-eligible	STR	control	GSM5112153	Sample.253160		rule
-GSE167739	3	Primary-eligible	STR	case	GSM5112063	Sample.259125		rule
-GSE167739	3	Primary-eligible	STR	case	GSM5112066	Sample.262161		rule
-GSE167739	3	Primary-eligible	STR	case	GSM5112069	Sample.265102		rule
-GSE167739	3	Primary-eligible	STR	case	GSM5112073	Sample.269150		rule
-GSE167739	3	Primary-eligible	STR	case	GSM5112077	Sample.273103		rule
-GSE167739	3	Primary-eligible	STR	case	GSM5112081	Sample.277151		rule
-GSE167739	3	Primary-eligible	STR	case	GSM5112109	Sample.209107		rule
-GSE167739	3	Primary-eligible	STR	case	GSM5112113	Sample.213155		rule
-GSE167739	3	Primary-eligible	STR	case	GSM5112117	Sample.217108		rule
-GSE167739	3	Primary-eligible	STR	case	GSM5112121	Sample.221156		rule
-GSE167739	3	Primary-eligible	STR	case	GSM5112125	Sample.225109		rule
-GSE167739	3	Primary-eligible	STR	case	GSM5112129	Sample.229157		rule
-GSE167739	4	Primary-eligible	AMY	control	GSM5112090	Sample.286164		rule
-GSE167739	4	Primary-eligible	AMY	control	GSM5112094	Sample.290117		rule
-GSE167739	4	Primary-eligible	AMY	control	GSM5112098	Sample.294165		rule
-GSE167739	4	Primary-eligible	AMY	control	GSM5112099	Sample.295177		rule
-GSE167739	4	Primary-eligible	AMY	control	GSM5112103	Sample.203130		rule
-GSE167739	4	Primary-eligible	AMY	control	GSM5112107	Sample.207178		rule
-GSE167739	4	Primary-eligible	AMY	control	GSM5112135	Sample.235134		rule
-GSE167739	4	Primary-eligible	AMY	control	GSM5112139	Sample.239182		rule
-GSE167739	4	Primary-eligible	AMY	control	GSM5112143	Sample.243135		rule
-GSE167739	4	Primary-eligible	AMY	control	GSM5112147	Sample.247183		rule
-GSE167739	4	Primary-eligible	AMY	control	GSM5112151	Sample.251136		rule
-GSE167739	4	Primary-eligible	AMY	control	GSM5112155	Sample.255184		rule
-GSE167739	4	Primary-eligible	AMY	case	GSM5112068	Sample.264185		rule
-GSE167739	4	Primary-eligible	AMY	case	GSM5112071	Sample.267126		rule
-GSE167739	4	Primary-eligible	AMY	case	GSM5112075	Sample.271174		rule
-GSE167739	4	Primary-eligible	AMY	case	GSM5112079	Sample.275127		rule
-GSE167739	4	Primary-eligible	AMY	case	GSM5112083	Sample.279175		rule
-GSE167739	4	Primary-eligible	AMY	case	GSM5112111	Sample.211131		rule
-GSE167739	4	Primary-eligible	AMY	case	GSM5112115	Sample.215179		rule
-GSE167739	4	Primary-eligible	AMY	case	GSM5112119	Sample.219132		rule
-GSE167739	4	Primary-eligible	AMY	case	GSM5112123	Sample.223180		rule
-GSE167739	4	Primary-eligible	AMY	case	GSM5112127	Sample.227133		rule
-GSE167739	4	Primary-eligible	AMY	case	GSM5112131	Sample.231181		rule
+GSE167739	1	Primary-eligible	HIP	control	GSM5112086	Sample.282116	GSE167739_CountsTable.txt.gz::282116.bam	rule
+GSE167739	1	Primary-eligible	HIP	control	GSM5112089	Sample.285152	GSE167739_CountsTable.txt.gz::285152.bam	rule
+GSE167739	1	Primary-eligible	HIP	control	GSM5112093	Sample.289105	GSE167739_CountsTable.txt.gz::289105.bam	rule
+GSE167739	1	Primary-eligible	HIP	control	GSM5112097	Sample.293153	GSE167739_CountsTable.txt.gz::293153.bam	rule
+GSE167739	1	Primary-eligible	HIP	control	GSM5112102	Sample.202118	GSE167739_CountsTable.txt.gz::202118.bam	rule
+GSE167739	1	Primary-eligible	HIP	control	GSM5112106	Sample.206166	GSE167739_CountsTable.txt.gz::206166.bam	rule
+GSE167739	1	Primary-eligible	HIP	control	GSM5112134	Sample.234122	GSE167739_CountsTable.txt.gz::234122.bam	rule
+GSE167739	1	Primary-eligible	HIP	control	GSM5112138	Sample.238170	GSE167739_CountsTable.txt.gz::238170.bam	rule
+GSE167739	1	Primary-eligible	HIP	control	GSM5112142	Sample.242123	GSE167739_CountsTable.txt.gz::242123.bam	rule
+GSE167739	1	Primary-eligible	HIP	control	GSM5112146	Sample.246171	GSE167739_CountsTable.txt.gz::246171.bam	rule
+GSE167739	1	Primary-eligible	HIP	control	GSM5112150	Sample.250124	GSE167739_CountsTable.txt.gz::250124.bam	rule
+GSE167739	1	Primary-eligible	HIP	control	GSM5112154	Sample.254172	GSE167739_CountsTable.txt.gz::254172.bam	rule
+GSE167739	1	Primary-eligible	HIP	case	GSM5112064	Sample.260137	GSE167739_CountsTable.txt.gz::260137.bam	rule
+GSE167739	1	Primary-eligible	HIP	case	GSM5112067	Sample.263173	GSE167739_CountsTable.txt.gz::263173.bam	rule
+GSE167739	1	Primary-eligible	HIP	case	GSM5112070	Sample.266114	GSE167739_CountsTable.txt.gz::266114.bam	rule
+GSE167739	1	Primary-eligible	HIP	case	GSM5112074	Sample.270162	GSE167739_CountsTable.txt.gz::270162.bam	rule
+GSE167739	1	Primary-eligible	HIP	case	GSM5112078	Sample.274115	GSE167739_CountsTable.txt.gz::274115.bam	rule
+GSE167739	1	Primary-eligible	HIP	case	GSM5112082	Sample.278163	GSE167739_CountsTable.txt.gz::278163.bam	rule
+GSE167739	1	Primary-eligible	HIP	case	GSM5112110	Sample.210119	GSE167739_CountsTable.txt.gz::210119.bam	rule
+GSE167739	1	Primary-eligible	HIP	case	GSM5112114	Sample.214167	GSE167739_CountsTable.txt.gz::214167.bam	rule
+GSE167739	1	Primary-eligible	HIP	case	GSM5112118	Sample.218120	GSE167739_CountsTable.txt.gz::218120.bam	rule
+GSE167739	1	Primary-eligible	HIP	case	GSM5112122	Sample.222168	GSE167739_CountsTable.txt.gz::222168.bam	rule
+GSE167739	1	Primary-eligible	HIP	case	GSM5112126	Sample.226121	GSE167739_CountsTable.txt.gz::226121.bam	rule
+GSE167739	1	Primary-eligible	HIP	case	GSM5112130	Sample.230169	GSE167739_CountsTable.txt.gz::230169.bam	rule
+GSE167739	2	Primary-eligible	PFC	control	GSM5112084	Sample.280187	GSE167739_CountsTable.txt.gz::280187.bam	rule
+GSE167739	2	Primary-eligible	PFC	control	GSM5112087	Sample.283128	GSE167739_CountsTable.txt.gz::283128.bam	rule
+GSE167739	2	Primary-eligible	PFC	control	GSM5112091	Sample.287176	GSE167739_CountsTable.txt.gz::287176.bam	rule
+GSE167739	2	Primary-eligible	PFC	control	GSM5112095	Sample.291129	GSE167739_CountsTable.txt.gz::291129.bam	rule
+GSE167739	2	Primary-eligible	PFC	control	GSM5112100	Sample.296189	GSE167739_CountsTable.txt.gz::296189.bam	rule
+GSE167739	2	Primary-eligible	PFC	control	GSM5112104	Sample.204142	GSE167739_CountsTable.txt.gz::204142.bam	rule
+GSE167739	2	Primary-eligible	PFC	control	GSM5112132	Sample.232193	GSE167739_CountsTable.txt.gz::232193.bam	rule
+GSE167739	2	Primary-eligible	PFC	control	GSM5112136	Sample.236146	GSE167739_CountsTable.txt.gz::236146.bam	rule
+GSE167739	2	Primary-eligible	PFC	control	GSM5112140	Sample.240194	GSE167739_CountsTable.txt.gz::240194.bam	rule
+GSE167739	2	Primary-eligible	PFC	control	GSM5112144	Sample.244147	GSE167739_CountsTable.txt.gz::244147.bam	rule
+GSE167739	2	Primary-eligible	PFC	control	GSM5112148	Sample.248195	GSE167739_CountsTable.txt.gz::248195.bam	rule
+GSE167739	2	Primary-eligible	PFC	control	GSM5112152	Sample.252148	GSE167739_CountsTable.txt.gz::252148.bam	rule
+GSE167739	2	Primary-eligible	PFC	case	GSM5112061	Sample.257101	GSE167739_CountsTable.txt.gz::257101.bam	rule
+GSE167739	2	Primary-eligible	PFC	case	GSM5112062	Sample.258113	GSE167739_CountsTable.txt.gz::258113.bam	rule
+GSE167739	2	Primary-eligible	PFC	case	GSM5112065	Sample.261149	GSE167739_CountsTable.txt.gz::261149.bam	rule
+GSE167739	2	Primary-eligible	PFC	case	GSM5112072	Sample.268138	GSE167739_CountsTable.txt.gz::268138.bam	rule
+GSE167739	2	Primary-eligible	PFC	case	GSM5112076	Sample.272186	GSE167739_CountsTable.txt.gz::272186.bam	rule
+GSE167739	2	Primary-eligible	PFC	case	GSM5112080	Sample.276139	GSE167739_CountsTable.txt.gz::276139.bam	rule
+GSE167739	2	Primary-eligible	PFC	case	GSM5112108	Sample.208190	GSE167739_CountsTable.txt.gz::208190.bam	rule
+GSE167739	2	Primary-eligible	PFC	case	GSM5112112	Sample.212143	GSE167739_CountsTable.txt.gz::212143.bam	rule
+GSE167739	2	Primary-eligible	PFC	case	GSM5112116	Sample.216191	GSE167739_CountsTable.txt.gz::216191.bam	rule
+GSE167739	2	Primary-eligible	PFC	case	GSM5112120	Sample.220144	GSE167739_CountsTable.txt.gz::220144.bam	rule
+GSE167739	2	Primary-eligible	PFC	case	GSM5112124	Sample.224192	GSE167739_CountsTable.txt.gz::224192.bam	rule
+GSE167739	2	Primary-eligible	PFC	case	GSM5112128	Sample.228145	GSE167739_CountsTable.txt.gz::228145.bam	rule
+GSE167739	3	Primary-eligible	STR	control	GSM5112085	Sample.281104	GSE167739_CountsTable.txt.gz::281104.bam	rule
+GSE167739	3	Primary-eligible	STR	control	GSM5112088	Sample.284140	GSE167739_CountsTable.txt.gz::284140.bam	rule
+GSE167739	3	Primary-eligible	STR	control	GSM5112092	Sample.288188	GSE167739_CountsTable.txt.gz::288188.bam	rule
+GSE167739	3	Primary-eligible	STR	control	GSM5112096	Sample.292141	GSE167739_CountsTable.txt.gz::292141.bam	rule
+GSE167739	3	Primary-eligible	STR	control	GSM5112101	Sample.201106	GSE167739_CountsTable.txt.gz::201106.bam	rule
+GSE167739	3	Primary-eligible	STR	control	GSM5112105	Sample.205154	GSE167739_CountsTable.txt.gz::205154.bam	rule
+GSE167739	3	Primary-eligible	STR	control	GSM5112133	Sample.233110	GSE167739_CountsTable.txt.gz::233110.bam	rule
+GSE167739	3	Primary-eligible	STR	control	GSM5112137	Sample.237158	GSE167739_CountsTable.txt.gz::237158.bam	rule
+GSE167739	3	Primary-eligible	STR	control	GSM5112141	Sample.241111	GSE167739_CountsTable.txt.gz::241111.bam	rule
+GSE167739	3	Primary-eligible	STR	control	GSM5112145	Sample.245159	GSE167739_CountsTable.txt.gz::245159.bam	rule
+GSE167739	3	Primary-eligible	STR	control	GSM5112149	Sample.249112	GSE167739_CountsTable.txt.gz::249112.bam	rule
+GSE167739	3	Primary-eligible	STR	control	GSM5112153	Sample.253160	GSE167739_CountsTable.txt.gz::253160.bam	rule
+GSE167739	3	Primary-eligible	STR	case	GSM5112063	Sample.259125	GSE167739_CountsTable.txt.gz::259125.bam	rule
+GSE167739	3	Primary-eligible	STR	case	GSM5112066	Sample.262161	GSE167739_CountsTable.txt.gz::262161.bam	rule
+GSE167739	3	Primary-eligible	STR	case	GSM5112069	Sample.265102	GSE167739_CountsTable.txt.gz::265102.bam	rule
+GSE167739	3	Primary-eligible	STR	case	GSM5112073	Sample.269150	GSE167739_CountsTable.txt.gz::269150.bam	rule
+GSE167739	3	Primary-eligible	STR	case	GSM5112077	Sample.273103	GSE167739_CountsTable.txt.gz::273103.bam	rule
+GSE167739	3	Primary-eligible	STR	case	GSM5112081	Sample.277151	GSE167739_CountsTable.txt.gz::277151.bam	rule
+GSE167739	3	Primary-eligible	STR	case	GSM5112109	Sample.209107	GSE167739_CountsTable.txt.gz::209107.bam	rule
+GSE167739	3	Primary-eligible	STR	case	GSM5112113	Sample.213155	GSE167739_CountsTable.txt.gz::213155.bam	rule
+GSE167739	3	Primary-eligible	STR	case	GSM5112117	Sample.217108	GSE167739_CountsTable.txt.gz::217108.bam	rule
+GSE167739	3	Primary-eligible	STR	case	GSM5112121	Sample.221156	GSE167739_CountsTable.txt.gz::221156.bam	rule
+GSE167739	3	Primary-eligible	STR	case	GSM5112125	Sample.225109	GSE167739_CountsTable.txt.gz::225109.bam	rule
+GSE167739	3	Primary-eligible	STR	case	GSM5112129	Sample.229157	GSE167739_CountsTable.txt.gz::229157.bam	rule
+GSE167739	4	Primary-eligible	AMY	control	GSM5112090	Sample.286164	GSE167739_CountsTable.txt.gz::286164.bam	rule
+GSE167739	4	Primary-eligible	AMY	control	GSM5112094	Sample.290117	GSE167739_CountsTable.txt.gz::290117.bam	rule
+GSE167739	4	Primary-eligible	AMY	control	GSM5112098	Sample.294165	GSE167739_CountsTable.txt.gz::294165.bam	rule
+GSE167739	4	Primary-eligible	AMY	control	GSM5112099	Sample.295177	GSE167739_CountsTable.txt.gz::295177.bam	rule
+GSE167739	4	Primary-eligible	AMY	control	GSM5112103	Sample.203130	GSE167739_CountsTable.txt.gz::203130.bam	rule
+GSE167739	4	Primary-eligible	AMY	control	GSM5112107	Sample.207178	GSE167739_CountsTable.txt.gz::207178.bam	rule
+GSE167739	4	Primary-eligible	AMY	control	GSM5112135	Sample.235134	GSE167739_CountsTable.txt.gz::235134.bam	rule
+GSE167739	4	Primary-eligible	AMY	control	GSM5112139	Sample.239182	GSE167739_CountsTable.txt.gz::239182.bam	rule
+GSE167739	4	Primary-eligible	AMY	control	GSM5112143	Sample.243135	GSE167739_CountsTable.txt.gz::243135.bam	rule
+GSE167739	4	Primary-eligible	AMY	control	GSM5112147	Sample.247183	GSE167739_CountsTable.txt.gz::247183.bam	rule
+GSE167739	4	Primary-eligible	AMY	control	GSM5112151	Sample.251136	GSE167739_CountsTable.txt.gz::251136.bam	rule
+GSE167739	4	Primary-eligible	AMY	control	GSM5112155	Sample.255184	GSE167739_CountsTable.txt.gz::255184.bam	rule
+GSE167739	4	Primary-eligible	AMY	case	GSM5112068	Sample.264185	GSE167739_CountsTable.txt.gz::264185.bam	rule
+GSE167739	4	Primary-eligible	AMY	case	GSM5112071	Sample.267126	GSE167739_CountsTable.txt.gz::267126.bam	rule
+GSE167739	4	Primary-eligible	AMY	case	GSM5112075	Sample.271174	GSE167739_CountsTable.txt.gz::271174.bam	rule
+GSE167739	4	Primary-eligible	AMY	case	GSM5112079	Sample.275127	GSE167739_CountsTable.txt.gz::275127.bam	rule
+GSE167739	4	Primary-eligible	AMY	case	GSM5112083	Sample.279175	GSE167739_CountsTable.txt.gz::279175.bam	rule
+GSE167739	4	Primary-eligible	AMY	case	GSM5112111	Sample.211131	GSE167739_CountsTable.txt.gz::211131.bam	rule
+GSE167739	4	Primary-eligible	AMY	case	GSM5112115	Sample.215179	GSE167739_CountsTable.txt.gz::215179.bam	rule
+GSE167739	4	Primary-eligible	AMY	case	GSM5112119	Sample.219132	GSE167739_CountsTable.txt.gz::219132.bam	rule
+GSE167739	4	Primary-eligible	AMY	case	GSM5112123	Sample.223180	GSE167739_CountsTable.txt.gz::223180.bam	rule
+GSE167739	4	Primary-eligible	AMY	case	GSM5112127	Sample.227133	GSE167739_CountsTable.txt.gz::227133.bam	rule
+GSE167739	4	Primary-eligible	AMY	case	GSM5112131	Sample.231181	GSE167739_CountsTable.txt.gz::231181.bam	rule
 GSE169478	1	Primary-eligible	HIP	control	GSM5206864	WT.N.66.N	GSE169478_RAW.tar::GSM5206864_WT-N-66-N.counts.txt.gz	rule
 GSE169478	1	Primary-eligible	HIP	control	GSM5206865	WT.N.66.R1	GSE169478_RAW.tar::GSM5206865_WT-N-66-R1.counts.txt.gz	rule
 GSE169478	1	Primary-eligible	HIP	control	GSM5206866	WT.N.66.R2	GSE169478_RAW.tar::GSM5206866_WT-N-66-R2.counts.txt.gz	rule
@@ -947,16 +955,16 @@ GSE254970	1	Primary-eligible	WB	case	GSM8061582	AD brain, 6-month-old male biol 
 GSE254970	1	Primary-eligible	WB	case	GSM8061583	AD brain, 18-month-old male biol rep #2	GSE254970_processed_data.csv.gz::B5_232_18M_AD	auto
 GSE254970	1	Primary-eligible	WB	case	GSM8061584	AD brain, 18-month-old male biol rep #3	GSE254970_processed_data.csv.gz::B5_233_18M_AD	auto
 GSE254970	1	Primary-eligible	WB	control	GSM8061585	Control brain, 9-month-old female biol rep #2	GSE254970_processed_data.csv.gz::B5_234_9F_WT	auto
-GSE271286	1	Primary-eligible	HIP	control	GSM8373018	B6WT F1		rule
-GSE271286	1	Primary-eligible	HIP	control	GSM8373019	B6WT F2		rule
-GSE271286	1	Primary-eligible	HIP	control	GSM8373020	B6WT M1		rule
-GSE271286	1	Primary-eligible	HIP	control	GSM8373021	B6WT M2		rule
-GSE271286	1	Primary-eligible	HIP	case	GSM8373007	SwDI PBS F1		rule
-GSE271286	1	Primary-eligible	HIP	case	GSM8373008	SwDI PBS F2		rule
-GSE271286	1	Primary-eligible	HIP	case	GSM8373009	SwDI PBS M1		rule
-GSE271286	1	Primary-eligible	HIP	case	GSM8373010	SwDI PBS M2		rule
-GSE271286	1	Primary-eligible	HIP	case	GSM8373011	SwDI PBS M3		rule
-GSE271286	1	Primary-eligible	HIP	case	GSM8373012	SwDI D4F F1		rule
+GSE271286	1	Primary-eligible	HIP	control	GSM8373018	B6WT F1	GSE271286_Li_005_subread_counts.xlsx::21344_B6WT_F	rule
+GSE271286	1	Primary-eligible	HIP	control	GSM8373019	B6WT F2	GSE271286_Li_005_subread_counts.xlsx::18442_B6WT_F	rule
+GSE271286	1	Primary-eligible	HIP	control	GSM8373020	B6WT M1	GSE271286_Li_005_subread_counts.xlsx::00_B6WT_M	rule
+GSE271286	1	Primary-eligible	HIP	control	GSM8373021	B6WT M2	GSE271286_Li_005_subread_counts.xlsx::21274_B6WT_M	rule
+GSE271286	1	Primary-eligible	HIP	case	GSM8373007	SwDI PBS F1	GSE271286_Li_005_subread_counts.xlsx::16912_SwDI_PBS_F	rule
+GSE271286	1	Primary-eligible	HIP	case	GSM8373008	SwDI PBS F2	GSE271286_Li_005_subread_counts.xlsx::16981_SwDI_PBS_F	rule
+GSE271286	1	Primary-eligible	HIP	case	GSM8373009	SwDI PBS M1	GSE271286_Li_005_subread_counts.xlsx::16908_SwDI_PBS_M	rule
+GSE271286	1	Primary-eligible	HIP	case	GSM8373010	SwDI PBS M2	GSE271286_Li_005_subread_counts.xlsx::16978_SwDI_PBS_M	rule
+GSE271286	1	Primary-eligible	HIP	case	GSM8373011	SwDI PBS M3	GSE271286_Li_005_subread_counts.xlsx::16980_SwDI_PBS_M	rule
+GSE271286	1	Primary-eligible	HIP	case	GSM8373012	SwDI D4F F1	GSE271286_Li_005_subread_counts.xlsx::16911_SwDI_D4F_F	rule
 GSE274459	1	Primary-eligible	PFC	control	GSM8449581	Wild-type, rep1		rule
 GSE274459	1	Primary-eligible	PFC	control	GSM8449582	Wild-type, rep2		rule
 GSE274459	1	Primary-eligible	PFC	control	GSM8449583	Wild-type, rep3		rule
@@ -1529,77 +1537,77 @@ GSE115437	1	Primary-eligible	HIP	case	GSM4430168	RNA-Seq 5XFAD3	GSE115437_RAW.ta
 GSE115437	1	Primary-eligible	HIP	case	GSM4430169	RNA-Seq 5XFAD4	GSE115437_RAW.tar::GSM4430169_FPKM_WT_5XFAD_3.txt.gz	rule
 GSE115437	1	Primary-eligible	HIP	case	GSM4430170	RNA-Seq 5XFAD5	GSE115437_RAW.tar::GSM4430170_FPKM_WT_5XFAD_4.txt.gz	rule
 GSE115437	1	Primary-eligible	HIP	case	GSM4430171	RNA-Seq 5XFAD6	GSE115437_RAW.tar::GSM4430171_FPKM_WT_5XFAD_5.txt.gz	rule
-GSE119215	1	Primary-eligible	HIP	control	GSM3374279	S115		rule
-GSE119215	1	Primary-eligible	HIP	control	GSM3374280	S116		rule
-GSE119215	1	Primary-eligible	HIP	control	GSM3374281	S117		rule
-GSE119215	1	Primary-eligible	HIP	control	GSM3374282	S119		rule
-GSE119215	1	Primary-eligible	HIP	control	GSM3374283	S121		rule
-GSE119215	1	Primary-eligible	HIP	control	GSM3374284	S131		rule
-GSE119215	1	Primary-eligible	HIP	control	GSM3374285	S135		rule
-GSE119215	1	Primary-eligible	HIP	control	GSM3374286	S141		rule
-GSE119215	1	Primary-eligible	HIP	control	GSM3374287	S150		rule
-GSE119215	1	Primary-eligible	HIP	control	GSM3374288	S159		rule
-GSE119215	1	Primary-eligible	HIP	control	GSM3374289	S170		rule
-GSE119215	1	Primary-eligible	HIP	control	GSM3374290	S173		rule
-GSE119215	1	Primary-eligible	HIP	control	GSM3374291	S175		rule
-GSE119215	1	Primary-eligible	HIP	control	GSM3374292	S178		rule
-GSE119215	1	Primary-eligible	HIP	control	GSM3374293	S182		rule
-GSE119215	1	Primary-eligible	HIP	control	GSM3374294	S184		rule
-GSE119215	1	Primary-eligible	HIP	control	GSM3374295	S185		rule
-GSE119215	1	Primary-eligible	HIP	control	GSM3374296	S187		rule
-GSE119215	1	Primary-eligible	HIP	control	GSM3374297	S188		rule
-GSE119215	1	Primary-eligible	HIP	control	GSM3374298	S191		rule
-GSE119215	1	Primary-eligible	HIP	control	GSM3374299	S193		rule
-GSE119215	1	Primary-eligible	HIP	control	GSM3374300	S194		rule
-GSE119215	1	Primary-eligible	HIP	control	GSM3374301	S195		rule
-GSE119215	1	Primary-eligible	HIP	control	GSM3374302	S201		rule
-GSE119215	1	Primary-eligible	HIP	control	GSM3374303	S202		rule
-GSE119215	1	Primary-eligible	HIP	control	GSM3374304	S206		rule
-GSE119215	1	Primary-eligible	HIP	control	GSM3374305	S207		rule
-GSE119215	1	Primary-eligible	HIP	control	GSM3374306	S208		rule
-GSE119215	1	Primary-eligible	HIP	control	GSM3374307	S210		rule
-GSE119215	1	Primary-eligible	HIP	control	GSM3374308	S212		rule
-GSE119215	1	Primary-eligible	HIP	control	GSM3374309	S213		rule
-GSE119215	1	Primary-eligible	HIP	control	GSM3374310	S215		rule
-GSE119215	1	Primary-eligible	HIP	control	GSM3374311	S219		rule
-GSE119215	1	Primary-eligible	HIP	control	GSM3374312	S220		rule
-GSE119215	1	Primary-eligible	HIP	control	GSM3374313	S226		rule
-GSE119215	1	Primary-eligible	HIP	control	GSM3374314	S228		rule
-GSE119215	1	Primary-eligible	HIP	control	GSM3374315	S229		rule
-GSE119215	1	Primary-eligible	HIP	control	GSM3374316	S232		rule
-GSE119215	1	Primary-eligible	HIP	control	GSM3374317	S233		rule
-GSE119215	1	Primary-eligible	HIP	control	GSM3374318	S234		rule
-GSE119215	1	Primary-eligible	HIP	control	GSM3374319	S236		rule
-GSE119215	1	Primary-eligible	HIP	control	GSM3374320	S237		rule
-GSE119215	1	Primary-eligible	HIP	control	GSM3374321	S239		rule
-GSE119215	1	Primary-eligible	HIP	control	GSM3374322	S243		rule
-GSE119215	1	Primary-eligible	HIP	control	GSM3374323	S246		rule
-GSE119215	1	Primary-eligible	HIP	control	GSM3374324	S247		rule
-GSE119215	1	Primary-eligible	HIP	control	GSM3374325	S251		rule
-GSE119215	1	Primary-eligible	HIP	control	GSM3374326	S254		rule
-GSE119215	1	Primary-eligible	HIP	control	GSM3374327	S258		rule
-GSE119215	1	Primary-eligible	HIP	control	GSM3374328	S261		rule
-GSE119215	1	Primary-eligible	HIP	control	GSM3374329	S264		rule
-GSE119215	1	Primary-eligible	HIP	control	GSM3374330	S265		rule
-GSE119215	1	Primary-eligible	HIP	control	GSM3374331	S266		rule
-GSE119215	1	Primary-eligible	HIP	control	GSM3374332	S268		rule
-GSE119215	1	Primary-eligible	HIP	control	GSM3374333	S270		rule
-GSE119215	1	Primary-eligible	HIP	control	GSM3374334	S272		rule
-GSE119215	1	Primary-eligible	HIP	control	GSM3374335	S273		rule
-GSE119215	1	Primary-eligible	HIP	control	GSM3374336	S278		rule
-GSE119215	1	Primary-eligible	HIP	control	GSM3374337	S281		rule
-GSE119215	1	Primary-eligible	HIP	control	GSM3374338	S287		rule
-GSE119215	1	Primary-eligible	HIP	control	GSM3374339	S29		rule
-GSE119215	1	Primary-eligible	HIP	control	GSM3374340	S291		rule
-GSE119215	1	Primary-eligible	HIP	control	GSM3374341	S294		rule
-GSE119215	1	Primary-eligible	HIP	control	GSM3374342	S297		rule
-GSE119215	1	Primary-eligible	HIP	control	GSM3374343	S299		rule
-GSE119215	1	Primary-eligible	HIP	control	GSM3374344	S30		rule
-GSE119215	1	Primary-eligible	HIP	control	GSM3374345	S301		rule
-GSE119215	1	Primary-eligible	HIP	control	GSM3374346	S302		rule
-GSE119215	1	Primary-eligible	HIP	control	GSM3374347	S304		rule
-GSE119215	1	Primary-eligible	HIP	control	GSM3374348	S7		rule
-GSE119215	1	Primary-eligible	HIP	control	GSM3374349	S285		rule
+GSE119215	1	Primary-eligible	HIP	control	GSM3374279	S115	GSE119408_genesERC_Rd2_GEO_Ntg.csv.gz::S115	rule
+GSE119215	1	Primary-eligible	HIP	control	GSM3374280	S116	GSE119408_genesERC_Rd2_GEO_Ntg.csv.gz::S116	rule
+GSE119215	1	Primary-eligible	HIP	control	GSM3374281	S117	GSE119408_genesERC_Rd2_GEO_Ntg.csv.gz::S117	rule
+GSE119215	1	Primary-eligible	HIP	control	GSM3374282	S119	GSE119408_genesERC_Rd2_GEO_Ntg.csv.gz::S119	rule
+GSE119215	1	Primary-eligible	HIP	control	GSM3374283	S121	GSE119408_genesERC_Rd2_GEO_Ntg.csv.gz::S121	rule
+GSE119215	1	Primary-eligible	HIP	control	GSM3374284	S131	GSE119408_genesERC_Rd2_GEO_Ntg.csv.gz::S131	rule
+GSE119215	1	Primary-eligible	HIP	control	GSM3374285	S135	GSE119408_genesERC_Rd2_GEO_Ntg.csv.gz::S135	rule
+GSE119215	1	Primary-eligible	HIP	control	GSM3374286	S141	GSE119408_genesERC_Rd2_GEO_Ntg.csv.gz::S141	rule
+GSE119215	1	Primary-eligible	HIP	control	GSM3374287	S150	GSE119408_genesERC_Rd2_GEO_Ntg.csv.gz::S150	rule
+GSE119215	1	Primary-eligible	HIP	control	GSM3374288	S159	GSE119408_genesERC_Rd2_GEO_Ntg.csv.gz::S159	rule
+GSE119215	1	Primary-eligible	HIP	control	GSM3374289	S170	GSE119408_genesERC_Rd2_GEO_Ntg.csv.gz::S170	rule
+GSE119215	1	Primary-eligible	HIP	control	GSM3374290	S173	GSE119408_genesERC_Rd2_GEO_Ntg.csv.gz::S173	rule
+GSE119215	1	Primary-eligible	HIP	control	GSM3374291	S175	GSE119408_genesERC_Rd2_GEO_Ntg.csv.gz::S175	rule
+GSE119215	1	Primary-eligible	HIP	control	GSM3374292	S178	GSE119408_genesERC_Rd2_GEO_Ntg.csv.gz::S178	rule
+GSE119215	1	Primary-eligible	HIP	control	GSM3374293	S182	GSE119408_genesERC_Rd2_GEO_Ntg.csv.gz::S182	rule
+GSE119215	1	Primary-eligible	HIP	control	GSM3374294	S184	GSE119408_genesERC_Rd2_GEO_Ntg.csv.gz::S184	rule
+GSE119215	1	Primary-eligible	HIP	control	GSM3374295	S185	GSE119408_genesERC_Rd2_GEO_Ntg.csv.gz::S185	rule
+GSE119215	1	Primary-eligible	HIP	control	GSM3374296	S187	GSE119408_genesERC_Rd2_GEO_Ntg.csv.gz::S187	rule
+GSE119215	1	Primary-eligible	HIP	control	GSM3374297	S188	GSE119408_genesERC_Rd2_GEO_Ntg.csv.gz::S188	rule
+GSE119215	1	Primary-eligible	HIP	control	GSM3374298	S191	GSE119408_genesERC_Rd2_GEO_Ntg.csv.gz::S191	rule
+GSE119215	1	Primary-eligible	HIP	control	GSM3374299	S193	GSE119408_genesERC_Rd2_GEO_Ntg.csv.gz::S193	rule
+GSE119215	1	Primary-eligible	HIP	control	GSM3374300	S194	GSE119408_genesERC_Rd2_GEO_Ntg.csv.gz::S194	rule
+GSE119215	1	Primary-eligible	HIP	control	GSM3374301	S195	GSE119408_genesERC_Rd2_GEO_Ntg.csv.gz::S195	rule
+GSE119215	1	Primary-eligible	HIP	control	GSM3374302	S201	GSE119408_genesERC_Rd2_GEO_Ntg.csv.gz::S201	rule
+GSE119215	1	Primary-eligible	HIP	control	GSM3374303	S202	GSE119408_genesERC_Rd2_GEO_Ntg.csv.gz::S202	rule
+GSE119215	1	Primary-eligible	HIP	control	GSM3374304	S206	GSE119408_genesERC_Rd2_GEO_Ntg.csv.gz::S206	rule
+GSE119215	1	Primary-eligible	HIP	control	GSM3374305	S207	GSE119408_genesERC_Rd2_GEO_Ntg.csv.gz::S207	rule
+GSE119215	1	Primary-eligible	HIP	control	GSM3374306	S208	GSE119408_genesERC_Rd2_GEO_Ntg.csv.gz::S208	rule
+GSE119215	1	Primary-eligible	HIP	control	GSM3374307	S210	GSE119408_genesERC_Rd2_GEO_Ntg.csv.gz::S210	rule
+GSE119215	1	Primary-eligible	HIP	control	GSM3374308	S212	GSE119408_genesERC_Rd2_GEO_Ntg.csv.gz::S212	rule
+GSE119215	1	Primary-eligible	HIP	control	GSM3374309	S213	GSE119408_genesERC_Rd2_GEO_Ntg.csv.gz::S213	rule
+GSE119215	1	Primary-eligible	HIP	control	GSM3374310	S215	GSE119408_genesERC_Rd2_GEO_Ntg.csv.gz::S215	rule
+GSE119215	1	Primary-eligible	HIP	control	GSM3374311	S219	GSE119408_genesERC_Rd2_GEO_Ntg.csv.gz::S219	rule
+GSE119215	1	Primary-eligible	HIP	control	GSM3374312	S220	GSE119408_genesERC_Rd2_GEO_Ntg.csv.gz::S220	rule
+GSE119215	1	Primary-eligible	HIP	control	GSM3374313	S226	GSE119408_genesERC_Rd2_GEO_Ntg.csv.gz::S226	rule
+GSE119215	1	Primary-eligible	HIP	control	GSM3374314	S228	GSE119408_genesERC_Rd2_GEO_Ntg.csv.gz::S228	rule
+GSE119215	1	Primary-eligible	HIP	control	GSM3374315	S229	GSE119408_genesERC_Rd2_GEO_Ntg.csv.gz::S229	rule
+GSE119215	1	Primary-eligible	HIP	control	GSM3374316	S232	GSE119408_genesERC_Rd2_GEO_Ntg.csv.gz::S232	rule
+GSE119215	1	Primary-eligible	HIP	control	GSM3374317	S233	GSE119408_genesERC_Rd2_GEO_Ntg.csv.gz::S233	rule
+GSE119215	1	Primary-eligible	HIP	control	GSM3374318	S234	GSE119408_genesERC_Rd2_GEO_Ntg.csv.gz::S234	rule
+GSE119215	1	Primary-eligible	HIP	control	GSM3374319	S236	GSE119408_genesERC_Rd2_GEO_Ntg.csv.gz::S236	rule
+GSE119215	1	Primary-eligible	HIP	control	GSM3374320	S237	GSE119408_genesERC_Rd2_GEO_Ntg.csv.gz::S237	rule
+GSE119215	1	Primary-eligible	HIP	control	GSM3374321	S239	GSE119408_genesERC_Rd2_GEO_Ntg.csv.gz::S239	rule
+GSE119215	1	Primary-eligible	HIP	control	GSM3374322	S243	GSE119408_genesERC_Rd2_GEO_Ntg.csv.gz::S243	rule
+GSE119215	1	Primary-eligible	HIP	control	GSM3374323	S246	GSE119408_genesERC_Rd2_GEO_Ntg.csv.gz::S246	rule
+GSE119215	1	Primary-eligible	HIP	control	GSM3374324	S247	GSE119408_genesERC_Rd2_GEO_Ntg.csv.gz::S247	rule
+GSE119215	1	Primary-eligible	HIP	control	GSM3374325	S251	GSE119408_genesERC_Rd2_GEO_Ntg.csv.gz::S251	rule
+GSE119215	1	Primary-eligible	HIP	control	GSM3374326	S254	GSE119408_genesERC_Rd2_GEO_Ntg.csv.gz::S254	rule
+GSE119215	1	Primary-eligible	HIP	control	GSM3374327	S258	GSE119408_genesERC_Rd2_GEO_Ntg.csv.gz::S258	rule
+GSE119215	1	Primary-eligible	HIP	control	GSM3374328	S261	GSE119408_genesERC_Rd2_GEO_Ntg.csv.gz::S261	rule
+GSE119215	1	Primary-eligible	HIP	control	GSM3374329	S264	GSE119408_genesERC_Rd2_GEO_Ntg.csv.gz::S264	rule
+GSE119215	1	Primary-eligible	HIP	control	GSM3374330	S265	GSE119408_genesERC_Rd2_GEO_Ntg.csv.gz::S265	rule
+GSE119215	1	Primary-eligible	HIP	control	GSM3374331	S266	GSE119408_genesERC_Rd2_GEO_Ntg.csv.gz::S266	rule
+GSE119215	1	Primary-eligible	HIP	control	GSM3374332	S268	GSE119408_genesERC_Rd2_GEO_Ntg.csv.gz::S268	rule
+GSE119215	1	Primary-eligible	HIP	control	GSM3374333	S270	GSE119408_genesERC_Rd2_GEO_Ntg.csv.gz::S270	rule
+GSE119215	1	Primary-eligible	HIP	control	GSM3374334	S272	GSE119408_genesERC_Rd2_GEO_Ntg.csv.gz::S272	rule
+GSE119215	1	Primary-eligible	HIP	control	GSM3374335	S273	GSE119408_genesERC_Rd2_GEO_Ntg.csv.gz::S273	rule
+GSE119215	1	Primary-eligible	HIP	control	GSM3374336	S278	GSE119408_genesERC_Rd2_GEO_Ntg.csv.gz::S278	rule
+GSE119215	1	Primary-eligible	HIP	control	GSM3374337	S281	GSE119408_genesERC_Rd2_GEO_Ntg.csv.gz::S281	rule
+GSE119215	1	Primary-eligible	HIP	control	GSM3374338	S287	GSE119408_genesERC_Rd2_GEO_Ntg.csv.gz::S287	rule
+GSE119215	1	Primary-eligible	HIP	control	GSM3374339	S29	GSE119408_genesERC_Rd2_GEO_Ntg.csv.gz::S29	rule
+GSE119215	1	Primary-eligible	HIP	control	GSM3374340	S291	GSE119408_genesERC_Rd2_GEO_Ntg.csv.gz::S291	rule
+GSE119215	1	Primary-eligible	HIP	control	GSM3374341	S294	GSE119408_genesERC_Rd2_GEO_Ntg.csv.gz::S294	rule
+GSE119215	1	Primary-eligible	HIP	control	GSM3374342	S297	GSE119408_genesERC_Rd2_GEO_Ntg.csv.gz::S297	rule
+GSE119215	1	Primary-eligible	HIP	control	GSM3374343	S299	GSE119408_genesERC_Rd2_GEO_Ntg.csv.gz::S299	rule
+GSE119215	1	Primary-eligible	HIP	control	GSM3374344	S30	GSE119408_genesERC_Rd2_GEO_Ntg.csv.gz::S30	rule
+GSE119215	1	Primary-eligible	HIP	control	GSM3374345	S301	GSE119408_genesERC_Rd2_GEO_Ntg.csv.gz::S301	rule
+GSE119215	1	Primary-eligible	HIP	control	GSM3374346	S302	GSE119408_genesERC_Rd2_GEO_Ntg.csv.gz::S302	rule
+GSE119215	1	Primary-eligible	HIP	control	GSM3374347	S304	GSE119408_genesERC_Rd2_GEO_Ntg.csv.gz::S304	rule
+GSE119215	1	Primary-eligible	HIP	control	GSM3374348	S7	GSE119408_genesERC_Rd2_GEO_Ntg.csv.gz::S7	rule
+GSE119215	1	Primary-eligible	HIP	control	GSM3374349	S285	GSE119408_genesERC_Rd2_GEO_Ntg.csv.gz::S285	rule
 GSE119215	1	Primary-eligible	HIP	case	GSM3360992	S113	GSE119215_genesERC_Rd2_GEO_5XFAD.csv.gz::S113	rule
 GSE119215	1	Primary-eligible	HIP	case	GSM3360993	S125	GSE119215_genesERC_Rd2_GEO_5XFAD.csv.gz::S125	rule
 GSE119215	1	Primary-eligible	HIP	case	GSM3360994	S137	GSE119215_genesERC_Rd2_GEO_5XFAD.csv.gz::S137	rule
@@ -1886,390 +1894,198 @@ GSE166393	2	miRNA stream	HIP	case			GSE166393_MicroRNA_Expression_Summary.txt.gz
 GSE166393	2	miRNA stream	HIP	control			GSE166393_MicroRNA_Expression_Summary.txt.gz::WT1	rule-columns
 GSE166393	2	miRNA stream	HIP	control			GSE166393_MicroRNA_Expression_Summary.txt.gz::WT2	rule-columns
 GSE166393	2	miRNA stream	HIP	control			GSE166393_MicroRNA_Expression_Summary.txt.gz::WT4	rule-columns
-GSE168137	1	Primary-eligible	CTX	control	GSM5129601	BL6_cortex_4mon_female_330		rule
-GSE168137	1	Primary-eligible	CTX	control	GSM5129602	BL6_cortex_4mon_female_331		rule
-GSE168137	1	Primary-eligible	CTX	control	GSM5129603	BL6_cortex_4mon_female_432		rule
-GSE168137	1	Primary-eligible	CTX	control	GSM5129604	BL6_cortex_4mon_female_507		rule
-GSE168137	1	Primary-eligible	CTX	control	GSM5129605	BL6_cortex_4mon_female_518		rule
-GSE168137	1	Primary-eligible	CTX	control	GSM5129606	BL6_cortex_4mon_male_525		rule
-GSE168137	1	Primary-eligible	CTX	control	GSM5129607	BL6_cortex_4mon_male_526		rule
-GSE168137	1	Primary-eligible	CTX	control	GSM5129608	BL6_cortex_4mon_male_445		rule
-GSE168137	1	Primary-eligible	CTX	control	GSM5129609	BL6_cortex_4mon_male_465		rule
-GSE168137	1	Primary-eligible	CTX	control	GSM5129610	BL6_cortex_4mon_male_466		rule
-GSE168137	1	Primary-eligible	CTX	control	GSM5129641	BL6_cortex_8mon_female_322		rule
-GSE168137	1	Primary-eligible	CTX	control	GSM5129642	BL6_cortex_8mon_female_338		rule
-GSE168137	1	Primary-eligible	CTX	control	GSM5129643	BL6_cortex_8mon_female_340		rule
-GSE168137	1	Primary-eligible	CTX	control	GSM5129644	BL6_cortex_8mon_female_348		rule
-GSE168137	1	Primary-eligible	CTX	control	GSM5129645	BL6_cortex_8mon_female_351		rule
-GSE168137	1	Primary-eligible	CTX	control	GSM5129646	BL6_cortex_8mon_male_389		rule
-GSE168137	1	Primary-eligible	CTX	control	GSM5129647	BL6_cortex_8mon_male_396		rule
-GSE168137	1	Primary-eligible	CTX	control	GSM5129648	BL6_cortex_8mon_male_399		rule
-GSE168137	1	Primary-eligible	CTX	control	GSM5129649	BL6_cortex_8mon_male_410		rule
-GSE168137	1	Primary-eligible	CTX	control	GSM5129650	BL6_cortex_8mon_male_412		rule
-GSE168137	1	Primary-eligible	CTX	control	GSM5129681	BL6_cortex_12mon_female_497		rule
-GSE168137	1	Primary-eligible	CTX	control	GSM5129682	BL6_cortex_12mon_female_500		rule
-GSE168137	1	Primary-eligible	CTX	control	GSM5129683	BL6_cortex_12mon_female_542		rule
-GSE168137	1	Primary-eligible	CTX	control	GSM5129684	BL6_cortex_12mon_female_551		rule
-GSE168137	1	Primary-eligible	CTX	control	GSM5129685	BL6_cortex_12mon_female_624		rule
-GSE168137	1	Primary-eligible	CTX	control	GSM5129686	BL6_cortex_12mon_male_305		rule
-GSE168137	1	Primary-eligible	CTX	control	GSM5129687	BL6_cortex_12mon_male_315		rule
-GSE168137	1	Primary-eligible	CTX	control	GSM5129688	BL6_cortex_12mon_male_452		rule
-GSE168137	1	Primary-eligible	CTX	control	GSM5129689	BL6_cortex_12mon_male_456		rule
-GSE168137	1	Primary-eligible	CTX	control	GSM5129690	BL6_cortex_12mon_male_792		rule
-GSE168137	1	Primary-eligible	CTX	control	GSM5129727	BL6_cortex_18mon_female_302		rule
-GSE168137	1	Primary-eligible	CTX	control	GSM5129728	BL6_cortex_18mon_female_304		rule
-GSE168137	1	Primary-eligible	CTX	control	GSM5129729	BL6_cortex_18mon_female_534		rule
-GSE168137	1	Primary-eligible	CTX	control	GSM5129730	BL6_cortex_18mon_female_536		rule
-GSE168137	1	Primary-eligible	CTX	control	GSM5129731	BL6_cortex_18mon_female_537		rule
-GSE168137	1	Primary-eligible	CTX	control	GSM5129732	BL6_cortex_18mon_female_795		rule
-GSE168137	1	Primary-eligible	CTX	control	GSM5129733	BL6_cortex_18mon_female_630		rule
-GSE168137	1	Primary-eligible	CTX	control	GSM5129734	BL6_cortex_18mon_female_639		rule
-GSE168137	1	Primary-eligible	CTX	control	GSM5129735	BL6_cortex_18mon_female_642		rule
-GSE168137	1	Primary-eligible	CTX	control	GSM5129736	BL6_cortex_18mon_female_793		rule
-GSE168137	1	Primary-eligible	CTX	control	GSM5129737	BL6_cortex_18mon_female_762		rule
-GSE168137	1	Primary-eligible	CTX	control	GSM5129738	BL6_cortex_18mon_female_767		rule
-GSE168137	1	Primary-eligible	CTX	control	GSM5129739	BL6_cortex_18mon_female_777		rule
-GSE168137	1	Primary-eligible	CTX	control	GSM5129740	BL6_cortex_18mon_female_788		rule
-GSE168137	1	Primary-eligible	CTX	control	GSM5129741	BL6_cortex_18mon_female_790		rule
-GSE168137	1	Primary-eligible	CTX	control	GSM5129742	BL6_cortex_18mon_male_301		rule
-GSE168137	1	Primary-eligible	CTX	control	GSM5129743	BL6_cortex_18mon_male_566		rule
-GSE168137	1	Primary-eligible	CTX	control	GSM5129744	BL6_cortex_18mon_male_641		rule
-GSE168137	1	Primary-eligible	CTX	control	GSM5129745	BL6_cortex_18mon_male_643		rule
-GSE168137	1	Primary-eligible	CTX	control	GSM5129746	BL6_cortex_18mon_male_785		rule
-GSE168137	1	Primary-eligible	CTX	case	GSM5129591	5xFAD_cortex_4mon_female_430		rule
-GSE168137	1	Primary-eligible	CTX	case	GSM5129592	5xFAD_cortex_4mon_female_431		rule
-GSE168137	1	Primary-eligible	CTX	case	GSM5129593	5xFAD_cortex_4mon_female_433		rule
-GSE168137	1	Primary-eligible	CTX	case	GSM5129594	5xFAD_cortex_4mon_female_434		rule
-GSE168137	1	Primary-eligible	CTX	case	GSM5129595	5xFAD_cortex_4mon_female_511		rule
-GSE168137	1	Primary-eligible	CTX	case	GSM5129596	5xFAD_cortex_4mon_male_446		rule
-GSE168137	1	Primary-eligible	CTX	case	GSM5129597	5xFAD_cortex_4mon_male_450		rule
-GSE168137	1	Primary-eligible	CTX	case	GSM5129598	5xFAD_cortex_4mon_male_451		rule
-GSE168137	1	Primary-eligible	CTX	case	GSM5129599	5xFAD_cortex_4mon_male_463		rule
-GSE168137	1	Primary-eligible	CTX	case	GSM5129600	5xFAD_cortex_4mon_male_464		rule
-GSE168137	1	Primary-eligible	CTX	case	GSM5129631	5xFAD_cortex_8mon_female_295		rule
-GSE168137	1	Primary-eligible	CTX	case	GSM5129632	5xFAD_cortex_8mon_female_312		rule
-GSE168137	1	Primary-eligible	CTX	case	GSM5129633	5xFAD_cortex_8mon_female_339		rule
-GSE168137	1	Primary-eligible	CTX	case	GSM5129634	5xFAD_cortex_8mon_female_341		rule
-GSE168137	1	Primary-eligible	CTX	case	GSM5129635	5xFAD_cortex_8mon_female_342		rule
-GSE168137	1	Primary-eligible	CTX	case	GSM5129636	5xFAD_cortex_8mon_male_299		rule
-GSE168137	1	Primary-eligible	CTX	case	GSM5129637	5xFAD_cortex_8mon_male_300		rule
-GSE168137	1	Primary-eligible	CTX	case	GSM5129638	5xFAD_cortex_8mon_male_307		rule
-GSE168137	1	Primary-eligible	CTX	case	GSM5129639	5xFAD_cortex_8mon_male_387		rule
-GSE168137	1	Primary-eligible	CTX	case	GSM5129640	5xFAD_cortex_8mon_male_390		rule
-GSE168137	1	Primary-eligible	CTX	case	GSM5129671	5xFAD_cortex_12mon_female_498		rule
-GSE168137	1	Primary-eligible	CTX	case	GSM5129672	5xFAD_cortex_12mon_female_499		rule
-GSE168137	1	Primary-eligible	CTX	case	GSM5129673	5xFAD_cortex_12mon_female_541		rule
-GSE168137	1	Primary-eligible	CTX	case	GSM5129674	5xFAD_cortex_12mon_female_543		rule
-GSE168137	1	Primary-eligible	CTX	case	GSM5129675	5xFAD_cortex_12mon_female_544		rule
-GSE168137	1	Primary-eligible	CTX	case	GSM5129676	5xFAD_cortex_12mon_male_377		rule
-GSE168137	1	Primary-eligible	CTX	case	GSM5129677	5xFAD_cortex_12mon_male_378		rule
-GSE168137	1	Primary-eligible	CTX	case	GSM5129678	5xFAD_cortex_12mon_male_379		rule
-GSE168137	1	Primary-eligible	CTX	case	GSM5129679	5xFAD_cortex_12mon_male_380		rule
-GSE168137	1	Primary-eligible	CTX	case	GSM5129680	5xFAD_cortex_12mon_male_634		rule
-GSE168137	1	Primary-eligible	CTX	case	GSM5129711	5xFAD_cortex_18mon_female_535		rule
-GSE168137	1	Primary-eligible	CTX	case	GSM5129712	5xFAD_cortex_18mon_female_768		rule
-GSE168137	1	Primary-eligible	CTX	case	GSM5129713	5xFAD_cortex_18mon_female_776		rule
-GSE168137	1	Primary-eligible	CTX	case	GSM5129714	5xFAD_cortex_18mon_female_787		rule
-GSE168137	1	Primary-eligible	CTX	case	GSM5129715	5xFAD_cortex_18mon_female_791		rule
-GSE168137	1	Primary-eligible	CTX	case	GSM5129716	5xFAD_cortex_18mon_female_794		rule
-GSE168137	1	Primary-eligible	CTX	case	GSM5129717	5xFAD_cortex_18mon_male_298		rule
-GSE168137	1	Primary-eligible	CTX	case	GSM5129718	5xFAD_cortex_18mon_male_317		rule
-GSE168137	1	Primary-eligible	CTX	case	GSM5129719	5xFAD_cortex_18mon_male_513		rule
-GSE168137	1	Primary-eligible	CTX	case	GSM5129720	5xFAD_cortex_18mon_male_561		rule
-GSE168137	1	Primary-eligible	CTX	case	GSM5129721	5xFAD_cortex_18mon_male_565		rule
-GSE168137	1	Primary-eligible	CTX	case	GSM5129722	5xFAD_cortex_18mon_male_786		rule
-GSE168137	1	Primary-eligible	CTX	case	GSM5129723	5xFAD_cortex_18mon_male_567		rule
-GSE168137	1	Primary-eligible	CTX	case	GSM5129724	5xFAD_cortex_18mon_male_617		rule
-GSE168137	1	Primary-eligible	CTX	case	GSM5129725	5xFAD_cortex_18mon_male_627		rule
-GSE168137	1	Primary-eligible	CTX	case	GSM5129726	5xFAD_cortex_18mon_male_640		rule
-GSE168137	1	Primary-eligible	CTX	case			GSE168137_countList.txt.gz::5xFAD;BL6_cortex_4mon_Female_430	rule-columns
-GSE168137	1	Primary-eligible	CTX	case			GSE168137_countList.txt.gz::5xFAD;BL6_cortex_4mon_Female_431	rule-columns
-GSE168137	1	Primary-eligible	CTX	case			GSE168137_countList.txt.gz::5xFAD;BL6_cortex_4mon_Female_433	rule-columns
-GSE168137	1	Primary-eligible	CTX	case			GSE168137_countList.txt.gz::5xFAD;BL6_cortex_4mon_Female_434	rule-columns
-GSE168137	1	Primary-eligible	CTX	case			GSE168137_countList.txt.gz::5xFAD;BL6_cortex_4mon_Female_511	rule-columns
-GSE168137	1	Primary-eligible	CTX	case			GSE168137_countList.txt.gz::5xFAD;BL6_cortex_4mon_Male_446	rule-columns
-GSE168137	1	Primary-eligible	CTX	case			GSE168137_countList.txt.gz::5xFAD;BL6_cortex_4mon_Male_450	rule-columns
-GSE168137	1	Primary-eligible	CTX	case			GSE168137_countList.txt.gz::5xFAD;BL6_cortex_4mon_Male_451	rule-columns
-GSE168137	1	Primary-eligible	CTX	case			GSE168137_countList.txt.gz::5xFAD;BL6_cortex_4mon_Male_463	rule-columns
-GSE168137	1	Primary-eligible	CTX	case			GSE168137_countList.txt.gz::5xFAD;BL6_cortex_4mon_Male_464	rule-columns
-GSE168137	1	Primary-eligible	CTX	control			GSE168137_countList.txt.gz::BL6_cortex_4mon_Female_330	rule-columns
-GSE168137	1	Primary-eligible	CTX	control			GSE168137_countList.txt.gz::BL6_cortex_4mon_Female_331	rule-columns
-GSE168137	1	Primary-eligible	CTX	control			GSE168137_countList.txt.gz::BL6_cortex_4mon_Female_432	rule-columns
-GSE168137	1	Primary-eligible	CTX	control			GSE168137_countList.txt.gz::BL6_cortex_4mon_Female_507	rule-columns
-GSE168137	1	Primary-eligible	CTX	control			GSE168137_countList.txt.gz::BL6_cortex_4mon_Female_518	rule-columns
-GSE168137	1	Primary-eligible	CTX	control			GSE168137_countList.txt.gz::BL6_cortex_4mon_Male_525	rule-columns
-GSE168137	1	Primary-eligible	CTX	control			GSE168137_countList.txt.gz::BL6_cortex_4mon_Male_526	rule-columns
-GSE168137	1	Primary-eligible	CTX	control			GSE168137_countList.txt.gz::BL6_cortex_4mon_Male_445	rule-columns
-GSE168137	1	Primary-eligible	CTX	control			GSE168137_countList.txt.gz::BL6_cortex_4mon_Male_465	rule-columns
-GSE168137	1	Primary-eligible	CTX	control			GSE168137_countList.txt.gz::BL6_cortex_4mon_Male_466	rule-columns
-GSE168137	1	Primary-eligible	CTX	case			GSE168137_countList.txt.gz::5xFAD;BL6_cortex_8mon_Female_295	rule-columns
-GSE168137	1	Primary-eligible	CTX	case			GSE168137_countList.txt.gz::5xFAD;BL6_cortex_8mon_Female_312	rule-columns
-GSE168137	1	Primary-eligible	CTX	case			GSE168137_countList.txt.gz::5xFAD;BL6_cortex_8mon_Female_339	rule-columns
-GSE168137	1	Primary-eligible	CTX	case			GSE168137_countList.txt.gz::5xFAD;BL6_cortex_8mon_Female_341	rule-columns
-GSE168137	1	Primary-eligible	CTX	case			GSE168137_countList.txt.gz::5xFAD;BL6_cortex_8mon_Female_342	rule-columns
-GSE168137	1	Primary-eligible	CTX	case			GSE168137_countList.txt.gz::5xFAD;BL6_cortex_8mon_Male_299	rule-columns
-GSE168137	1	Primary-eligible	CTX	case			GSE168137_countList.txt.gz::5xFAD;BL6_cortex_8mon_Male_300	rule-columns
-GSE168137	1	Primary-eligible	CTX	case			GSE168137_countList.txt.gz::5xFAD;BL6_cortex_8mon_Male_307	rule-columns
-GSE168137	1	Primary-eligible	CTX	case			GSE168137_countList.txt.gz::5xFAD;BL6_cortex_8mon_Male_387	rule-columns
-GSE168137	1	Primary-eligible	CTX	case			GSE168137_countList.txt.gz::5xFAD;BL6_cortex_8mon_Male_390	rule-columns
-GSE168137	1	Primary-eligible	CTX	control			GSE168137_countList.txt.gz::BL6_cortex_8mon_Female_322	rule-columns
-GSE168137	1	Primary-eligible	CTX	control			GSE168137_countList.txt.gz::BL6_cortex_8mon_Female_338	rule-columns
-GSE168137	1	Primary-eligible	CTX	control			GSE168137_countList.txt.gz::BL6_cortex_8mon_Female_340	rule-columns
-GSE168137	1	Primary-eligible	CTX	control			GSE168137_countList.txt.gz::BL6_cortex_8mon_Female_348	rule-columns
-GSE168137	1	Primary-eligible	CTX	control			GSE168137_countList.txt.gz::BL6_cortex_8mon_Female_351	rule-columns
-GSE168137	1	Primary-eligible	CTX	control			GSE168137_countList.txt.gz::BL6_cortex_8mon_Male_389	rule-columns
-GSE168137	1	Primary-eligible	CTX	control			GSE168137_countList.txt.gz::BL6_cortex_8mon_Male_396	rule-columns
-GSE168137	1	Primary-eligible	CTX	control			GSE168137_countList.txt.gz::BL6_cortex_8mon_Male_399	rule-columns
-GSE168137	1	Primary-eligible	CTX	control			GSE168137_countList.txt.gz::BL6_cortex_8mon_Male_410	rule-columns
-GSE168137	1	Primary-eligible	CTX	control			GSE168137_countList.txt.gz::BL6_cortex_8mon_Male_412	rule-columns
-GSE168137	1	Primary-eligible	CTX	case			GSE168137_countList.txt.gz::5xFAD;BL6_cortex_12mon_Female_498	rule-columns
-GSE168137	1	Primary-eligible	CTX	case			GSE168137_countList.txt.gz::5xFAD;BL6_cortex_12mon_Female_499	rule-columns
-GSE168137	1	Primary-eligible	CTX	case			GSE168137_countList.txt.gz::5xFAD;BL6_cortex_12mon_Female_541	rule-columns
-GSE168137	1	Primary-eligible	CTX	case			GSE168137_countList.txt.gz::5xFAD;BL6_cortex_12mon_Female_543	rule-columns
-GSE168137	1	Primary-eligible	CTX	case			GSE168137_countList.txt.gz::5xFAD;BL6_cortex_12mon_Female_544	rule-columns
-GSE168137	1	Primary-eligible	CTX	case			GSE168137_countList.txt.gz::5xFAD;BL6_cortex_12mon_Male_377	rule-columns
-GSE168137	1	Primary-eligible	CTX	case			GSE168137_countList.txt.gz::5xFAD;BL6_cortex_12mon_Male_378	rule-columns
-GSE168137	1	Primary-eligible	CTX	case			GSE168137_countList.txt.gz::5xFAD;BL6_cortex_12mon_Male_379	rule-columns
-GSE168137	1	Primary-eligible	CTX	case			GSE168137_countList.txt.gz::5xFAD;BL6_cortex_12mon_Male_380	rule-columns
-GSE168137	1	Primary-eligible	CTX	case			GSE168137_countList.txt.gz::5xFAD;BL6_cortex_12mon_Male_634	rule-columns
-GSE168137	1	Primary-eligible	CTX	control			GSE168137_countList.txt.gz::BL6_cortex_12mon_Female_497	rule-columns
-GSE168137	1	Primary-eligible	CTX	control			GSE168137_countList.txt.gz::BL6_cortex_12mon_Female_500	rule-columns
-GSE168137	1	Primary-eligible	CTX	control			GSE168137_countList.txt.gz::BL6_cortex_12mon_Female_542	rule-columns
-GSE168137	1	Primary-eligible	CTX	control			GSE168137_countList.txt.gz::BL6_cortex_12mon_Female_551	rule-columns
-GSE168137	1	Primary-eligible	CTX	control			GSE168137_countList.txt.gz::BL6_cortex_12mon_Female_624	rule-columns
-GSE168137	1	Primary-eligible	CTX	control			GSE168137_countList.txt.gz::BL6_cortex_12mon_Male_305	rule-columns
-GSE168137	1	Primary-eligible	CTX	control			GSE168137_countList.txt.gz::BL6_cortex_12mon_Male_315	rule-columns
-GSE168137	1	Primary-eligible	CTX	control			GSE168137_countList.txt.gz::BL6_cortex_12mon_Male_452	rule-columns
-GSE168137	1	Primary-eligible	CTX	control			GSE168137_countList.txt.gz::BL6_cortex_12mon_Male_456	rule-columns
-GSE168137	1	Primary-eligible	CTX	control			GSE168137_countList.txt.gz::BL6_cortex_12mon_Male_792	rule-columns
-GSE168137	1	Primary-eligible	CTX	case			GSE168137_countList.txt.gz::5xFAD;BL6_cortex_18mon_Male_298	rule-columns
-GSE168137	1	Primary-eligible	CTX	control			GSE168137_countList.txt.gz::BL6_cortex_18mon_Male_301	rule-columns
-GSE168137	1	Primary-eligible	CTX	control			GSE168137_countList.txt.gz::BL6_cortex_18mon_Female_302	rule-columns
-GSE168137	1	Primary-eligible	CTX	control			GSE168137_countList.txt.gz::BL6_cortex_18mon_Female_304	rule-columns
-GSE168137	1	Primary-eligible	CTX	case			GSE168137_countList.txt.gz::5xFAD;BL6_cortex_18mon_Male_317	rule-columns
-GSE168137	1	Primary-eligible	CTX	case			GSE168137_countList.txt.gz::5xFAD;BL6_cortex_18mon_Male_513	rule-columns
-GSE168137	1	Primary-eligible	CTX	control			GSE168137_countList.txt.gz::BL6_cortex_18mon_Female_534	rule-columns
-GSE168137	1	Primary-eligible	CTX	case			GSE168137_countList.txt.gz::5xFAD;BL6_cortex_18mon_Female_535	rule-columns
-GSE168137	1	Primary-eligible	CTX	control			GSE168137_countList.txt.gz::BL6_cortex_18mon_Female_536	rule-columns
-GSE168137	1	Primary-eligible	CTX	control			GSE168137_countList.txt.gz::BL6_cortex_18mon_Female_537	rule-columns
-GSE168137	1	Primary-eligible	CTX	case			GSE168137_countList.txt.gz::5xFAD;BL6_cortex_18mon_Male_561	rule-columns
-GSE168137	1	Primary-eligible	CTX	case			GSE168137_countList.txt.gz::5xFAD;BL6_cortex_18mon_Male_565	rule-columns
-GSE168137	1	Primary-eligible	CTX	control			GSE168137_countList.txt.gz::BL6_cortex_18mon_Male_566	rule-columns
-GSE168137	1	Primary-eligible	CTX	case			GSE168137_countList.txt.gz::5xFAD;BL6_cortex_18mon_Male_567	rule-columns
-GSE168137	1	Primary-eligible	CTX	case			GSE168137_countList.txt.gz::5xFAD;BL6_cortex_18mon_Male_617	rule-columns
-GSE168137	1	Primary-eligible	CTX	case			GSE168137_countList.txt.gz::5xFAD;BL6_cortex_18mon_Male_627	rule-columns
-GSE168137	1	Primary-eligible	CTX	control			GSE168137_countList.txt.gz::BL6_cortex_18mon_Female_630	rule-columns
-GSE168137	1	Primary-eligible	CTX	control			GSE168137_countList.txt.gz::BL6_cortex_18mon_Female_639	rule-columns
-GSE168137	1	Primary-eligible	CTX	case			GSE168137_countList.txt.gz::5xFAD;BL6_cortex_18mon_Male_640	rule-columns
-GSE168137	1	Primary-eligible	CTX	control			GSE168137_countList.txt.gz::BL6_cortex_18mon_Male_641	rule-columns
-GSE168137	1	Primary-eligible	CTX	control			GSE168137_countList.txt.gz::BL6_cortex_18mon_Female_642	rule-columns
-GSE168137	1	Primary-eligible	CTX	control			GSE168137_countList.txt.gz::BL6_cortex_18mon_Male_643	rule-columns
-GSE168137	1	Primary-eligible	CTX	control			GSE168137_countList.txt.gz::BL6_cortex_18mon_Female_762	rule-columns
-GSE168137	1	Primary-eligible	CTX	control			GSE168137_countList.txt.gz::BL6_cortex_18mon_Female_767	rule-columns
-GSE168137	1	Primary-eligible	CTX	case			GSE168137_countList.txt.gz::5xFAD;BL6_cortex_18mon_Female_768	rule-columns
-GSE168137	1	Primary-eligible	CTX	case			GSE168137_countList.txt.gz::5xFAD;BL6_cortex_18mon_Female_776	rule-columns
-GSE168137	1	Primary-eligible	CTX	control			GSE168137_countList.txt.gz::BL6_cortex_18mon_Female_777	rule-columns
-GSE168137	1	Primary-eligible	CTX	control			GSE168137_countList.txt.gz::BL6_cortex_18mon_Male_785	rule-columns
-GSE168137	1	Primary-eligible	CTX	case			GSE168137_countList.txt.gz::5xFAD;BL6_cortex_18mon_Male_786	rule-columns
-GSE168137	1	Primary-eligible	CTX	case			GSE168137_countList.txt.gz::5xFAD;BL6_cortex_18mon_Female_787	rule-columns
-GSE168137	1	Primary-eligible	CTX	control			GSE168137_countList.txt.gz::BL6_cortex_18mon_Female_788	rule-columns
-GSE168137	1	Primary-eligible	CTX	control			GSE168137_countList.txt.gz::BL6_cortex_18mon_Female_790	rule-columns
-GSE168137	1	Primary-eligible	CTX	case			GSE168137_countList.txt.gz::5xFAD;BL6_cortex_18mon_Female_791	rule-columns
-GSE168137	1	Primary-eligible	CTX	control			GSE168137_countList.txt.gz::BL6_cortex_18mon_Female_793	rule-columns
-GSE168137	1	Primary-eligible	CTX	case			GSE168137_countList.txt.gz::5xFAD;BL6_cortex_18mon_Female_794	rule-columns
-GSE168137	1	Primary-eligible	CTX	control			GSE168137_countList.txt.gz::BL6_cortex_18mon_Female_795	rule-columns
-GSE168137	2	Primary-eligible	HIP	control	GSM5129621	BL6_hippocampus_4mon_female_330		rule
-GSE168137	2	Primary-eligible	HIP	control	GSM5129622	BL6_hippocampus_4mon_female_331		rule
-GSE168137	2	Primary-eligible	HIP	control	GSM5129623	BL6_hippocampus_4mon_female_432		rule
-GSE168137	2	Primary-eligible	HIP	control	GSM5129624	BL6_hippocampus_4mon_female_507		rule
-GSE168137	2	Primary-eligible	HIP	control	GSM5129625	BL6_hippocampus_4mon_female_518		rule
-GSE168137	2	Primary-eligible	HIP	control	GSM5129626	BL6_hippocampus_4mon_male_445		rule
-GSE168137	2	Primary-eligible	HIP	control	GSM5129627	BL6_hippocampus_4mon_male_466		rule
-GSE168137	2	Primary-eligible	HIP	control	GSM5129628	BL6_hippocampus_4mon_male_525		rule
-GSE168137	2	Primary-eligible	HIP	control	GSM5129629	BL6_hippocampus_4mon_male_526		rule
-GSE168137	2	Primary-eligible	HIP	control	GSM5129630	BL6_hippocampus_4mon_male_465		rule
-GSE168137	2	Primary-eligible	HIP	control	GSM5129661	BL6_hippocampus_8mon_female_322		rule
-GSE168137	2	Primary-eligible	HIP	control	GSM5129662	BL6_hippocampus_8mon_female_338		rule
-GSE168137	2	Primary-eligible	HIP	control	GSM5129663	BL6_hippocampus_8mon_female_340		rule
-GSE168137	2	Primary-eligible	HIP	control	GSM5129664	BL6_hippocampus_8mon_female_348		rule
-GSE168137	2	Primary-eligible	HIP	control	GSM5129665	BL6_hippocampus_8mon_female_351		rule
-GSE168137	2	Primary-eligible	HIP	control	GSM5129666	BL6_hippocampus_8mon_male_389		rule
-GSE168137	2	Primary-eligible	HIP	control	GSM5129667	BL6_hippocampus_8mon_male_396		rule
-GSE168137	2	Primary-eligible	HIP	control	GSM5129668	BL6_hippocampus_8mon_male_399		rule
-GSE168137	2	Primary-eligible	HIP	control	GSM5129669	BL6_hippocampus_8mon_male_410		rule
-GSE168137	2	Primary-eligible	HIP	control	GSM5129670	BL6_hippocampus_8mon_male_412		rule
-GSE168137	2	Primary-eligible	HIP	control	GSM5129701	BL6_hippocampus_12mon_female_497		rule
-GSE168137	2	Primary-eligible	HIP	control	GSM5129702	BL6_hippocampus_12mon_female_500		rule
-GSE168137	2	Primary-eligible	HIP	control	GSM5129703	BL6_hippocampus_12mon_female_542		rule
-GSE168137	2	Primary-eligible	HIP	control	GSM5129704	BL6_hippocampus_12mon_female_551		rule
-GSE168137	2	Primary-eligible	HIP	control	GSM5129705	BL6_hippocampus_12mon_female_624		rule
-GSE168137	2	Primary-eligible	HIP	control	GSM5129706	BL6_hippocampus_12mon_male_305		rule
-GSE168137	2	Primary-eligible	HIP	control	GSM5129707	BL6_hippocampus_12mon_male_315		rule
-GSE168137	2	Primary-eligible	HIP	control	GSM5129708	BL6_hippocampus_12mon_male_452		rule
-GSE168137	2	Primary-eligible	HIP	control	GSM5129709	BL6_hippocampus_12mon_male_456		rule
-GSE168137	2	Primary-eligible	HIP	control	GSM5129710	BL6_hippocampus_12mon_male_792		rule
-GSE168137	2	Primary-eligible	HIP	control	GSM5129763	BL6_hippocampus_18mon_female_302		rule
-GSE168137	2	Primary-eligible	HIP	control	GSM5129764	BL6_hippocampus_18mon_female_304		rule
-GSE168137	2	Primary-eligible	HIP	control	GSM5129765	BL6_hippocampus_18mon_female_534		rule
-GSE168137	2	Primary-eligible	HIP	control	GSM5129766	BL6_hippocampus_18mon_female_536		rule
-GSE168137	2	Primary-eligible	HIP	control	GSM5129767	BL6_hippocampus_18mon_female_537		rule
-GSE168137	2	Primary-eligible	HIP	control	GSM5129768	BL6_hippocampus_18mon_female_795		rule
-GSE168137	2	Primary-eligible	HIP	control	GSM5129769	BL6_hippocampus_18mon_female_630		rule
-GSE168137	2	Primary-eligible	HIP	control	GSM5129770	BL6_hippocampus_18mon_female_639		rule
-GSE168137	2	Primary-eligible	HIP	control	GSM5129771	BL6_hippocampus_18mon_female_642		rule
-GSE168137	2	Primary-eligible	HIP	control	GSM5129772	BL6_hippocampus_18mon_female_793		rule
-GSE168137	2	Primary-eligible	HIP	control	GSM5129773	BL6_hippocampus_18mon_female_762		rule
-GSE168137	2	Primary-eligible	HIP	control	GSM5129774	BL6_hippocampus_18mon_female_767		rule
-GSE168137	2	Primary-eligible	HIP	control	GSM5129775	BL6_hippocampus_18mon_female_777		rule
-GSE168137	2	Primary-eligible	HIP	control	GSM5129776	BL6_hippocampus_18mon_female_788		rule
-GSE168137	2	Primary-eligible	HIP	control	GSM5129777	BL6_hippocampus_18mon_female_790		rule
-GSE168137	2	Primary-eligible	HIP	control	GSM5129778	BL6_hippocampus_18mon_male_301		rule
-GSE168137	2	Primary-eligible	HIP	control	GSM5129779	BL6_hippocampus_18mon_male_566		rule
-GSE168137	2	Primary-eligible	HIP	control	GSM5129780	BL6_hippocampus_18mon_male_641		rule
-GSE168137	2	Primary-eligible	HIP	control	GSM5129781	BL6_hippocampus_18mon_male_643		rule
-GSE168137	2	Primary-eligible	HIP	control	GSM5129782	BL6_hippocampus_18mon_male_785		rule
-GSE168137	2	Primary-eligible	HIP	case	GSM5129611	5xFAD_hippocampus_4mon_female_430		rule
-GSE168137	2	Primary-eligible	HIP	case	GSM5129612	5xFAD_hippocampus_4mon_female_431		rule
-GSE168137	2	Primary-eligible	HIP	case	GSM5129613	5xFAD_hippocampus_4mon_female_433		rule
-GSE168137	2	Primary-eligible	HIP	case	GSM5129614	5xFAD_hippocampus_4mon_female_434		rule
-GSE168137	2	Primary-eligible	HIP	case	GSM5129615	5xFAD_hippocampus_4mon_female_511		rule
-GSE168137	2	Primary-eligible	HIP	case	GSM5129616	5xFAD_hippocampus_4mon_male_446		rule
-GSE168137	2	Primary-eligible	HIP	case	GSM5129617	5xFAD_hippocampus_4mon_male_450		rule
-GSE168137	2	Primary-eligible	HIP	case	GSM5129618	5xFAD_hippocampus_4mon_male_451		rule
-GSE168137	2	Primary-eligible	HIP	case	GSM5129619	5xFAD_hippocampus_4mon_male_463		rule
-GSE168137	2	Primary-eligible	HIP	case	GSM5129620	5xFAD_hippocampus_4mon_male_464		rule
-GSE168137	2	Primary-eligible	HIP	case	GSM5129651	5xFAD_hippocampus_8mon_female_295		rule
-GSE168137	2	Primary-eligible	HIP	case	GSM5129652	5xFAD_hippocampus_8mon_female_312		rule
-GSE168137	2	Primary-eligible	HIP	case	GSM5129653	5xFAD_hippocampus_8mon_female_339		rule
-GSE168137	2	Primary-eligible	HIP	case	GSM5129654	5xFAD_hippocampus_8mon_female_341		rule
-GSE168137	2	Primary-eligible	HIP	case	GSM5129655	5xFAD_hippocampus_8mon_female_342		rule
-GSE168137	2	Primary-eligible	HIP	case	GSM5129656	5xFAD_hippocampus_8mon_male_299		rule
-GSE168137	2	Primary-eligible	HIP	case	GSM5129657	5xFAD_hippocampus_8mon_male_300		rule
-GSE168137	2	Primary-eligible	HIP	case	GSM5129658	5xFAD_hippocampus_8mon_male_307		rule
-GSE168137	2	Primary-eligible	HIP	case	GSM5129659	5xFAD_hippocampus_8mon_male_387		rule
-GSE168137	2	Primary-eligible	HIP	case	GSM5129660	5xFAD_hippocampus_8mon_male_390		rule
-GSE168137	2	Primary-eligible	HIP	case	GSM5129691	5xFAD_hippocampus_12mon_female_498		rule
-GSE168137	2	Primary-eligible	HIP	case	GSM5129692	5xFAD_hippocampus_12mon_female_499		rule
-GSE168137	2	Primary-eligible	HIP	case	GSM5129693	5xFAD_hippocampus_12mon_female_541		rule
-GSE168137	2	Primary-eligible	HIP	case	GSM5129694	5xFAD_hippocampus_12mon_female_543		rule
-GSE168137	2	Primary-eligible	HIP	case	GSM5129695	5xFAD_hippocampus_12mon_female_544		rule
-GSE168137	2	Primary-eligible	HIP	case	GSM5129696	5xFAD_hippocampus_12mon_male_377		rule
-GSE168137	2	Primary-eligible	HIP	case	GSM5129697	5xFAD_hippocampus_12mon_male_378		rule
-GSE168137	2	Primary-eligible	HIP	case	GSM5129698	5xFAD_hippocampus_12mon_male_379		rule
-GSE168137	2	Primary-eligible	HIP	case	GSM5129699	5xFAD_hippocampus_12mon_male_380		rule
-GSE168137	2	Primary-eligible	HIP	case	GSM5129700	5xFAD_hippocampus_12mon_male_634		rule
-GSE168137	2	Primary-eligible	HIP	case	GSM5129747	5xFAD_hippocampus_18mon_female_535		rule
-GSE168137	2	Primary-eligible	HIP	case	GSM5129748	5xFAD_hippocampus_18mon_female_768		rule
-GSE168137	2	Primary-eligible	HIP	case	GSM5129749	5xFAD_hippocampus_18mon_female_776		rule
-GSE168137	2	Primary-eligible	HIP	case	GSM5129750	5xFAD_hippocampus_18mon_female_787		rule
-GSE168137	2	Primary-eligible	HIP	case	GSM5129751	5xFAD_hippocampus_18mon_female_791		rule
-GSE168137	2	Primary-eligible	HIP	case	GSM5129752	5xFAD_hippocampus_18mon_female_794		rule
-GSE168137	2	Primary-eligible	HIP	case	GSM5129753	5xFAD_hippocampus_18mon_male_298		rule
-GSE168137	2	Primary-eligible	HIP	case	GSM5129754	5xFAD_hippocampus_18mon_male_317		rule
-GSE168137	2	Primary-eligible	HIP	case	GSM5129755	5xFAD_hippocampus_18mon_male_513		rule
-GSE168137	2	Primary-eligible	HIP	case	GSM5129756	5xFAD_hippocampus_18mon_male_561		rule
-GSE168137	2	Primary-eligible	HIP	case	GSM5129757	5xFAD_hippocampus_18mon_male_565		rule
-GSE168137	2	Primary-eligible	HIP	case	GSM5129758	5xFAD_hippocampus_18mon_male_786		rule
-GSE168137	2	Primary-eligible	HIP	case	GSM5129759	5xFAD_hippocampus_18mon_male_567		rule
-GSE168137	2	Primary-eligible	HIP	case	GSM5129760	5xFAD_hippocampus_18mon_male_617		rule
-GSE168137	2	Primary-eligible	HIP	case	GSM5129761	5xFAD_hippocampus_18mon_male_627		rule
-GSE168137	2	Primary-eligible	HIP	case	GSM5129762	5xFAD_hippocampus_18mon_male_640		rule
-GSE168137	2	Primary-eligible	HIP	case			GSE168137_countList.txt.gz::5xFAD;BL6_hippocampus_4mon_Female_430	rule-columns
-GSE168137	2	Primary-eligible	HIP	case			GSE168137_countList.txt.gz::5xFAD;BL6_hippocampus_4mon_Female_431	rule-columns
-GSE168137	2	Primary-eligible	HIP	case			GSE168137_countList.txt.gz::5xFAD;BL6_hippocampus_4mon_Female_433	rule-columns
-GSE168137	2	Primary-eligible	HIP	case			GSE168137_countList.txt.gz::5xFAD;BL6_hippocampus_4mon_Female_434	rule-columns
-GSE168137	2	Primary-eligible	HIP	case			GSE168137_countList.txt.gz::5xFAD;BL6_hippocampus_4mon_Female_511	rule-columns
-GSE168137	2	Primary-eligible	HIP	case			GSE168137_countList.txt.gz::5xFAD;BL6_hippocampus_4mon_Male_446	rule-columns
-GSE168137	2	Primary-eligible	HIP	case			GSE168137_countList.txt.gz::5xFAD;BL6_hippocampus_4mon_Male_450	rule-columns
-GSE168137	2	Primary-eligible	HIP	case			GSE168137_countList.txt.gz::5xFAD;BL6_hippocampus_4mon_Male_451	rule-columns
-GSE168137	2	Primary-eligible	HIP	case			GSE168137_countList.txt.gz::5xFAD;BL6_hippocampus_4mon_Male_463	rule-columns
-GSE168137	2	Primary-eligible	HIP	case			GSE168137_countList.txt.gz::5xFAD;BL6_hippocampus_4mon_Male_464	rule-columns
-GSE168137	2	Primary-eligible	HIP	control			GSE168137_countList.txt.gz::BL6_hippocampus_4mon_Female_330	rule-columns
-GSE168137	2	Primary-eligible	HIP	control			GSE168137_countList.txt.gz::BL6_hippocampus_4mon_Female_331	rule-columns
-GSE168137	2	Primary-eligible	HIP	control			GSE168137_countList.txt.gz::BL6_hippocampus_4mon_Female_432	rule-columns
-GSE168137	2	Primary-eligible	HIP	control			GSE168137_countList.txt.gz::BL6_hippocampus_4mon_Female_507	rule-columns
-GSE168137	2	Primary-eligible	HIP	control			GSE168137_countList.txt.gz::BL6_hippocampus_4mon_Female_518	rule-columns
-GSE168137	2	Primary-eligible	HIP	control			GSE168137_countList.txt.gz::BL6_hippocampus_4mon_Male_525	rule-columns
-GSE168137	2	Primary-eligible	HIP	control			GSE168137_countList.txt.gz::BL6_hippocampus_4mon_Male_526	rule-columns
-GSE168137	2	Primary-eligible	HIP	control			GSE168137_countList.txt.gz::BL6_hippocampus_4mon_Male_445	rule-columns
-GSE168137	2	Primary-eligible	HIP	control			GSE168137_countList.txt.gz::BL6_hippocampus_4mon_Male_465	rule-columns
-GSE168137	2	Primary-eligible	HIP	control			GSE168137_countList.txt.gz::BL6_hippocampus_4mon_Male_466	rule-columns
-GSE168137	2	Primary-eligible	HIP	case			GSE168137_countList.txt.gz::5xFAD;BL6_hippocampus_8mon_Female_295	rule-columns
-GSE168137	2	Primary-eligible	HIP	case			GSE168137_countList.txt.gz::5xFAD;BL6_hippocampus_8mon_Female_312	rule-columns
-GSE168137	2	Primary-eligible	HIP	case			GSE168137_countList.txt.gz::5xFAD;BL6_hippocampus_8mon_Female_339	rule-columns
-GSE168137	2	Primary-eligible	HIP	case			GSE168137_countList.txt.gz::5xFAD;BL6_hippocampus_8mon_Female_341	rule-columns
-GSE168137	2	Primary-eligible	HIP	case			GSE168137_countList.txt.gz::5xFAD;BL6_hippocampus_8mon_Female_342	rule-columns
-GSE168137	2	Primary-eligible	HIP	control			GSE168137_countList.txt.gz::BL6_hippocampus_8mon_Male_299	rule-columns
-GSE168137	2	Primary-eligible	HIP	case			GSE168137_countList.txt.gz::5xFAD;BL6_hippocampus_8mon_Male_300	rule-columns
-GSE168137	2	Primary-eligible	HIP	case			GSE168137_countList.txt.gz::5xFAD;BL6_hippocampus_8mon_Male_307	rule-columns
-GSE168137	2	Primary-eligible	HIP	case			GSE168137_countList.txt.gz::5xFAD;BL6_hippocampus_8mon_Male_387	rule-columns
-GSE168137	2	Primary-eligible	HIP	case			GSE168137_countList.txt.gz::5xFAD;BL6_hippocampus_8mon_Male_390	rule-columns
-GSE168137	2	Primary-eligible	HIP	control			GSE168137_countList.txt.gz::BL6_hippocampus_8mon_Female_322	rule-columns
-GSE168137	2	Primary-eligible	HIP	control			GSE168137_countList.txt.gz::BL6_hippocampus_8mon_Female_338	rule-columns
-GSE168137	2	Primary-eligible	HIP	control			GSE168137_countList.txt.gz::BL6_hippocampus_8mon_Female_340	rule-columns
-GSE168137	2	Primary-eligible	HIP	control			GSE168137_countList.txt.gz::BL6_hippocampus_8mon_Female_348	rule-columns
-GSE168137	2	Primary-eligible	HIP	control			GSE168137_countList.txt.gz::BL6_hippocampus_8mon_Female_351	rule-columns
-GSE168137	2	Primary-eligible	HIP	control			GSE168137_countList.txt.gz::BL6_hippocampus_8mon_Male_389	rule-columns
-GSE168137	2	Primary-eligible	HIP	control			GSE168137_countList.txt.gz::BL6_hippocampus_8mon_Male_396	rule-columns
-GSE168137	2	Primary-eligible	HIP	control			GSE168137_countList.txt.gz::BL6_hippocampus_8mon_Male_399	rule-columns
-GSE168137	2	Primary-eligible	HIP	control			GSE168137_countList.txt.gz::BL6_hippocampus_8mon_Male_410	rule-columns
-GSE168137	2	Primary-eligible	HIP	control			GSE168137_countList.txt.gz::BL6_hippocampus_8mon_Male_412	rule-columns
-GSE168137	2	Primary-eligible	HIP	case			GSE168137_countList.txt.gz::5xFAD;BL6_hippocampus_12mon_Female_498	rule-columns
-GSE168137	2	Primary-eligible	HIP	case			GSE168137_countList.txt.gz::5xFAD;BL6_hippocampus_12mon_Female_499	rule-columns
-GSE168137	2	Primary-eligible	HIP	case			GSE168137_countList.txt.gz::5xFAD;BL6_hippocampus_12mon_Female_541	rule-columns
-GSE168137	2	Primary-eligible	HIP	case			GSE168137_countList.txt.gz::5xFAD;BL6_hippocampus_12mon_Female_543	rule-columns
-GSE168137	2	Primary-eligible	HIP	case			GSE168137_countList.txt.gz::5xFAD;BL6_hippocampus_12mon_Female_544	rule-columns
-GSE168137	2	Primary-eligible	HIP	control			GSE168137_countList.txt.gz::BL6_hippocampus_12mon_Male_377	rule-columns
-GSE168137	2	Primary-eligible	HIP	case			GSE168137_countList.txt.gz::5xFAD;BL6_hippocampus_12mon_Male_378	rule-columns
-GSE168137	2	Primary-eligible	HIP	case			GSE168137_countList.txt.gz::5xFAD;BL6_hippocampus_12mon_Male_379	rule-columns
-GSE168137	2	Primary-eligible	HIP	case			GSE168137_countList.txt.gz::5xFAD;BL6_hippocampus_12mon_Male_380	rule-columns
-GSE168137	2	Primary-eligible	HIP	case			GSE168137_countList.txt.gz::5xFAD;BL6_hippocampus_12mon_Male_634	rule-columns
-GSE168137	2	Primary-eligible	HIP	control			GSE168137_countList.txt.gz::BL6_hippocampus_12mon_Female_497	rule-columns
-GSE168137	2	Primary-eligible	HIP	control			GSE168137_countList.txt.gz::BL6_hippocampus_12mon_Female_500	rule-columns
-GSE168137	2	Primary-eligible	HIP	control			GSE168137_countList.txt.gz::BL6_hippocampus_12mon_Female_542	rule-columns
-GSE168137	2	Primary-eligible	HIP	control			GSE168137_countList.txt.gz::BL6_hippocampus_12mon_Female_551	rule-columns
-GSE168137	2	Primary-eligible	HIP	control			GSE168137_countList.txt.gz::BL6_hippocampus_12mon_Female_624	rule-columns
-GSE168137	2	Primary-eligible	HIP	control			GSE168137_countList.txt.gz::BL6_hippocampus_12mon_Male_305	rule-columns
-GSE168137	2	Primary-eligible	HIP	control			GSE168137_countList.txt.gz::BL6_hippocampus_12mon_Male_315	rule-columns
-GSE168137	2	Primary-eligible	HIP	control			GSE168137_countList.txt.gz::BL6_hippocampus_12mon_Male_452	rule-columns
-GSE168137	2	Primary-eligible	HIP	control			GSE168137_countList.txt.gz::BL6_hippocampus_12mon_Male_456	rule-columns
-GSE168137	2	Primary-eligible	HIP	control			GSE168137_countList.txt.gz::BL6_hippocampus_12mon_Male_792	rule-columns
-GSE168137	2	Primary-eligible	HIP	case			GSE168137_countList.txt.gz::5xFAD;BL6_hippocampus_18mon_Male_298	rule-columns
-GSE168137	2	Primary-eligible	HIP	control			GSE168137_countList.txt.gz::BL6_hippocampus_18mon_Male_301	rule-columns
-GSE168137	2	Primary-eligible	HIP	control			GSE168137_countList.txt.gz::BL6_hippocampus_18mon_Female_302	rule-columns
-GSE168137	2	Primary-eligible	HIP	control			GSE168137_countList.txt.gz::BL6_hippocampus_18mon_Female_304	rule-columns
-GSE168137	2	Primary-eligible	HIP	case			GSE168137_countList.txt.gz::5xFAD;BL6_hippocampus_18mon_Male_317	rule-columns
-GSE168137	2	Primary-eligible	HIP	case			GSE168137_countList.txt.gz::5xFAD;BL6_hippocampus_18mon_Male_513	rule-columns
-GSE168137	2	Primary-eligible	HIP	control			GSE168137_countList.txt.gz::BL6_hippocampus_18mon_Female_534	rule-columns
-GSE168137	2	Primary-eligible	HIP	case			GSE168137_countList.txt.gz::5xFAD;BL6_hippocampus_18mon_Female_535	rule-columns
-GSE168137	2	Primary-eligible	HIP	control			GSE168137_countList.txt.gz::BL6_hippocampus_18mon_Female_536	rule-columns
-GSE168137	2	Primary-eligible	HIP	control			GSE168137_countList.txt.gz::BL6_hippocampus_18mon_Female_537	rule-columns
-GSE168137	2	Primary-eligible	HIP	case			GSE168137_countList.txt.gz::5xFAD;BL6_hippocampus_18mon_Male_561	rule-columns
-GSE168137	2	Primary-eligible	HIP	case			GSE168137_countList.txt.gz::5xFAD;BL6_hippocampus_18mon_Male_565	rule-columns
-GSE168137	2	Primary-eligible	HIP	control			GSE168137_countList.txt.gz::BL6_hippocampus_18mon_Male_566	rule-columns
-GSE168137	2	Primary-eligible	HIP	case			GSE168137_countList.txt.gz::5xFAD;BL6_hippocampus_18mon_Male_567	rule-columns
-GSE168137	2	Primary-eligible	HIP	case			GSE168137_countList.txt.gz::5xFAD;BL6_hippocampus_18mon_Male_617	rule-columns
-GSE168137	2	Primary-eligible	HIP	case			GSE168137_countList.txt.gz::5xFAD;BL6_hippocampus_18mon_Male_627	rule-columns
-GSE168137	2	Primary-eligible	HIP	control			GSE168137_countList.txt.gz::BL6_hippocampus_18mon_Female_630	rule-columns
-GSE168137	2	Primary-eligible	HIP	control			GSE168137_countList.txt.gz::BL6_hippocampus_18mon_Female_639	rule-columns
-GSE168137	2	Primary-eligible	HIP	case			GSE168137_countList.txt.gz::5xFAD;BL6_hippocampus_18mon_Male_640	rule-columns
-GSE168137	2	Primary-eligible	HIP	control			GSE168137_countList.txt.gz::BL6_hippocampus_18mon_Male_641	rule-columns
-GSE168137	2	Primary-eligible	HIP	control			GSE168137_countList.txt.gz::BL6_hippocampus_18mon_Female_642	rule-columns
-GSE168137	2	Primary-eligible	HIP	control			GSE168137_countList.txt.gz::BL6_hippocampus_18mon_Male_643	rule-columns
-GSE168137	2	Primary-eligible	HIP	control			GSE168137_countList.txt.gz::BL6_hippocampus_18mon_Female_762	rule-columns
-GSE168137	2	Primary-eligible	HIP	control			GSE168137_countList.txt.gz::BL6_hippocampus_18mon_Female_767	rule-columns
-GSE168137	2	Primary-eligible	HIP	case			GSE168137_countList.txt.gz::5xFAD;BL6_hippocampus_18mon_Female_768	rule-columns
-GSE168137	2	Primary-eligible	HIP	case			GSE168137_countList.txt.gz::5xFAD;BL6_hippocampus_18mon_Female_776	rule-columns
-GSE168137	2	Primary-eligible	HIP	control			GSE168137_countList.txt.gz::BL6_hippocampus_18mon_Female_777	rule-columns
-GSE168137	2	Primary-eligible	HIP	control			GSE168137_countList.txt.gz::BL6_hippocampus_18mon_Male_785	rule-columns
-GSE168137	2	Primary-eligible	HIP	case			GSE168137_countList.txt.gz::5xFAD;BL6_hippocampus_18mon_Male_786	rule-columns
-GSE168137	2	Primary-eligible	HIP	case			GSE168137_countList.txt.gz::5xFAD;BL6_hippocampus_18mon_Female_787	rule-columns
-GSE168137	2	Primary-eligible	HIP	control			GSE168137_countList.txt.gz::BL6_hippocampus_18mon_Female_788	rule-columns
-GSE168137	2	Primary-eligible	HIP	control			GSE168137_countList.txt.gz::BL6_hippocampus_18mon_Female_790	rule-columns
-GSE168137	2	Primary-eligible	HIP	case			GSE168137_countList.txt.gz::5xFAD;BL6_hippocampus_18mon_Female_791	rule-columns
-GSE168137	2	Primary-eligible	HIP	control			GSE168137_countList.txt.gz::BL6_hippocampus_18mon_Female_793	rule-columns
-GSE168137	2	Primary-eligible	HIP	case			GSE168137_countList.txt.gz::5xFAD;BL6_hippocampus_18mon_Female_794	rule-columns
-GSE168137	2	Primary-eligible	HIP	control			GSE168137_countList.txt.gz::BL6_hippocampus_18mon_Female_795	rule-columns
+GSE168137	1	Primary-eligible	CTX	control	GSM5129601	BL6_cortex_4mon_female_330	GSE168137_countList.txt.gz::BL6_cortex_4mon_Female_330	rule
+GSE168137	1	Primary-eligible	CTX	control	GSM5129602	BL6_cortex_4mon_female_331	GSE168137_countList.txt.gz::BL6_cortex_4mon_Female_331	rule
+GSE168137	1	Primary-eligible	CTX	control	GSM5129603	BL6_cortex_4mon_female_432	GSE168137_countList.txt.gz::BL6_cortex_4mon_Female_432	rule
+GSE168137	1	Primary-eligible	CTX	control	GSM5129604	BL6_cortex_4mon_female_507	GSE168137_countList.txt.gz::BL6_cortex_4mon_Female_507	rule
+GSE168137	1	Primary-eligible	CTX	control	GSM5129605	BL6_cortex_4mon_female_518	GSE168137_countList.txt.gz::BL6_cortex_4mon_Female_518	rule
+GSE168137	1	Primary-eligible	CTX	control	GSM5129606	BL6_cortex_4mon_male_525	GSE168137_countList.txt.gz::BL6_cortex_4mon_Male_525	rule
+GSE168137	1	Primary-eligible	CTX	control	GSM5129607	BL6_cortex_4mon_male_526	GSE168137_countList.txt.gz::BL6_cortex_4mon_Male_526	rule
+GSE168137	1	Primary-eligible	CTX	control	GSM5129608	BL6_cortex_4mon_male_445	GSE168137_countList.txt.gz::BL6_cortex_4mon_Male_445	rule
+GSE168137	1	Primary-eligible	CTX	control	GSM5129609	BL6_cortex_4mon_male_465	GSE168137_countList.txt.gz::BL6_cortex_4mon_Male_465	rule
+GSE168137	1	Primary-eligible	CTX	control	GSM5129610	BL6_cortex_4mon_male_466	GSE168137_countList.txt.gz::BL6_cortex_4mon_Male_466	rule
+GSE168137	1	Primary-eligible	CTX	control	GSM5129641	BL6_cortex_8mon_female_322	GSE168137_countList.txt.gz::BL6_cortex_8mon_Female_322	rule
+GSE168137	1	Primary-eligible	CTX	control	GSM5129642	BL6_cortex_8mon_female_338	GSE168137_countList.txt.gz::BL6_cortex_8mon_Female_338	rule
+GSE168137	1	Primary-eligible	CTX	control	GSM5129643	BL6_cortex_8mon_female_340	GSE168137_countList.txt.gz::BL6_cortex_8mon_Female_340	rule
+GSE168137	1	Primary-eligible	CTX	control	GSM5129644	BL6_cortex_8mon_female_348	GSE168137_countList.txt.gz::BL6_cortex_8mon_Female_348	rule
+GSE168137	1	Primary-eligible	CTX	control	GSM5129645	BL6_cortex_8mon_female_351	GSE168137_countList.txt.gz::BL6_cortex_8mon_Female_351	rule
+GSE168137	1	Primary-eligible	CTX	control	GSM5129646	BL6_cortex_8mon_male_389	GSE168137_countList.txt.gz::BL6_cortex_8mon_Male_389	rule
+GSE168137	1	Primary-eligible	CTX	control	GSM5129647	BL6_cortex_8mon_male_396	GSE168137_countList.txt.gz::BL6_cortex_8mon_Male_396	rule
+GSE168137	1	Primary-eligible	CTX	control	GSM5129648	BL6_cortex_8mon_male_399	GSE168137_countList.txt.gz::BL6_cortex_8mon_Male_399	rule
+GSE168137	1	Primary-eligible	CTX	control	GSM5129649	BL6_cortex_8mon_male_410	GSE168137_countList.txt.gz::BL6_cortex_8mon_Male_410	rule
+GSE168137	1	Primary-eligible	CTX	control	GSM5129650	BL6_cortex_8mon_male_412	GSE168137_countList.txt.gz::BL6_cortex_8mon_Male_412	rule
+GSE168137	1	Primary-eligible	CTX	control	GSM5129681	BL6_cortex_12mon_female_497	GSE168137_countList.txt.gz::BL6_cortex_12mon_Female_497	rule
+GSE168137	1	Primary-eligible	CTX	control	GSM5129682	BL6_cortex_12mon_female_500	GSE168137_countList.txt.gz::BL6_cortex_12mon_Female_500	rule
+GSE168137	1	Primary-eligible	CTX	control	GSM5129683	BL6_cortex_12mon_female_542	GSE168137_countList.txt.gz::BL6_cortex_12mon_Female_542	rule
+GSE168137	1	Primary-eligible	CTX	control	GSM5129684	BL6_cortex_12mon_female_551	GSE168137_countList.txt.gz::BL6_cortex_12mon_Female_551	rule
+GSE168137	1	Primary-eligible	CTX	control	GSM5129685	BL6_cortex_12mon_female_624	GSE168137_countList.txt.gz::BL6_cortex_12mon_Female_624	rule
+GSE168137	1	Primary-eligible	CTX	control	GSM5129686	BL6_cortex_12mon_male_305	GSE168137_countList.txt.gz::BL6_cortex_12mon_Male_305	rule
+GSE168137	1	Primary-eligible	CTX	control	GSM5129687	BL6_cortex_12mon_male_315	GSE168137_countList.txt.gz::BL6_cortex_12mon_Male_315	rule
+GSE168137	1	Primary-eligible	CTX	control	GSM5129688	BL6_cortex_12mon_male_452	GSE168137_countList.txt.gz::BL6_cortex_12mon_Male_452	rule
+GSE168137	1	Primary-eligible	CTX	control	GSM5129689	BL6_cortex_12mon_male_456	GSE168137_countList.txt.gz::BL6_cortex_12mon_Male_456	rule
+GSE168137	1	Primary-eligible	CTX	control	GSM5129690	BL6_cortex_12mon_male_792	GSE168137_countList.txt.gz::BL6_cortex_12mon_Male_792	rule
+GSE168137	1	Primary-eligible	CTX	control	GSM5129727	BL6_cortex_18mon_female_302	GSE168137_countList.txt.gz::BL6_cortex_18mon_Female_302	rule
+GSE168137	1	Primary-eligible	CTX	control	GSM5129728	BL6_cortex_18mon_female_304	GSE168137_countList.txt.gz::BL6_cortex_18mon_Female_304	rule
+GSE168137	1	Primary-eligible	CTX	control	GSM5129729	BL6_cortex_18mon_female_534	GSE168137_countList.txt.gz::BL6_cortex_18mon_Female_534	rule
+GSE168137	1	Primary-eligible	CTX	control	GSM5129730	BL6_cortex_18mon_female_536	GSE168137_countList.txt.gz::BL6_cortex_18mon_Female_536	rule
+GSE168137	1	Primary-eligible	CTX	control	GSM5129731	BL6_cortex_18mon_female_537	GSE168137_countList.txt.gz::BL6_cortex_18mon_Female_537	rule
+GSE168137	1	Primary-eligible	CTX	control	GSM5129732	BL6_cortex_18mon_female_795	GSE168137_countList.txt.gz::BL6_cortex_18mon_Female_795	rule
+GSE168137	1	Primary-eligible	CTX	control	GSM5129733	BL6_cortex_18mon_female_630	GSE168137_countList.txt.gz::BL6_cortex_18mon_Female_630	rule
+GSE168137	1	Primary-eligible	CTX	control	GSM5129734	BL6_cortex_18mon_female_639	GSE168137_countList.txt.gz::BL6_cortex_18mon_Female_639	rule
+GSE168137	1	Primary-eligible	CTX	control	GSM5129735	BL6_cortex_18mon_female_642	GSE168137_countList.txt.gz::BL6_cortex_18mon_Female_642	rule
+GSE168137	1	Primary-eligible	CTX	control	GSM5129736	BL6_cortex_18mon_female_793	GSE168137_countList.txt.gz::BL6_cortex_18mon_Female_793	rule
+GSE168137	1	Primary-eligible	CTX	control	GSM5129737	BL6_cortex_18mon_female_762	GSE168137_countList.txt.gz::BL6_cortex_18mon_Female_762	rule
+GSE168137	1	Primary-eligible	CTX	control	GSM5129738	BL6_cortex_18mon_female_767	GSE168137_countList.txt.gz::BL6_cortex_18mon_Female_767	rule
+GSE168137	1	Primary-eligible	CTX	control	GSM5129739	BL6_cortex_18mon_female_777	GSE168137_countList.txt.gz::BL6_cortex_18mon_Female_777	rule
+GSE168137	1	Primary-eligible	CTX	control	GSM5129740	BL6_cortex_18mon_female_788	GSE168137_countList.txt.gz::BL6_cortex_18mon_Female_788	rule
+GSE168137	1	Primary-eligible	CTX	control	GSM5129741	BL6_cortex_18mon_female_790	GSE168137_countList.txt.gz::BL6_cortex_18mon_Female_790	rule
+GSE168137	1	Primary-eligible	CTX	control	GSM5129742	BL6_cortex_18mon_male_301	GSE168137_countList.txt.gz::BL6_cortex_18mon_Male_301	rule
+GSE168137	1	Primary-eligible	CTX	control	GSM5129743	BL6_cortex_18mon_male_566	GSE168137_countList.txt.gz::BL6_cortex_18mon_Male_566	rule
+GSE168137	1	Primary-eligible	CTX	control	GSM5129744	BL6_cortex_18mon_male_641	GSE168137_countList.txt.gz::BL6_cortex_18mon_Male_641	rule
+GSE168137	1	Primary-eligible	CTX	control	GSM5129745	BL6_cortex_18mon_male_643	GSE168137_countList.txt.gz::BL6_cortex_18mon_Male_643	rule
+GSE168137	1	Primary-eligible	CTX	control	GSM5129746	BL6_cortex_18mon_male_785	GSE168137_countList.txt.gz::BL6_cortex_18mon_Male_785	rule
+GSE168137	1	Primary-eligible	CTX	case	GSM5129591	5xFAD_cortex_4mon_female_430	GSE168137_countList.txt.gz::5xFAD;BL6_cortex_4mon_Female_430	rule
+GSE168137	1	Primary-eligible	CTX	case	GSM5129592	5xFAD_cortex_4mon_female_431	GSE168137_countList.txt.gz::5xFAD;BL6_cortex_4mon_Female_431	rule
+GSE168137	1	Primary-eligible	CTX	case	GSM5129593	5xFAD_cortex_4mon_female_433	GSE168137_countList.txt.gz::5xFAD;BL6_cortex_4mon_Female_433	rule
+GSE168137	1	Primary-eligible	CTX	case	GSM5129594	5xFAD_cortex_4mon_female_434	GSE168137_countList.txt.gz::5xFAD;BL6_cortex_4mon_Female_434	rule
+GSE168137	1	Primary-eligible	CTX	case	GSM5129595	5xFAD_cortex_4mon_female_511	GSE168137_countList.txt.gz::5xFAD;BL6_cortex_4mon_Female_511	rule
+GSE168137	1	Primary-eligible	CTX	case	GSM5129596	5xFAD_cortex_4mon_male_446	GSE168137_countList.txt.gz::5xFAD;BL6_cortex_4mon_Male_446	rule
+GSE168137	1	Primary-eligible	CTX	case	GSM5129597	5xFAD_cortex_4mon_male_450	GSE168137_countList.txt.gz::5xFAD;BL6_cortex_4mon_Male_450	rule
+GSE168137	1	Primary-eligible	CTX	case	GSM5129598	5xFAD_cortex_4mon_male_451	GSE168137_countList.txt.gz::5xFAD;BL6_cortex_4mon_Male_451	rule
+GSE168137	1	Primary-eligible	CTX	case	GSM5129599	5xFAD_cortex_4mon_male_463	GSE168137_countList.txt.gz::5xFAD;BL6_cortex_4mon_Male_463	rule
+GSE168137	1	Primary-eligible	CTX	case	GSM5129600	5xFAD_cortex_4mon_male_464	GSE168137_countList.txt.gz::5xFAD;BL6_cortex_4mon_Male_464	rule
+GSE168137	1	Primary-eligible	CTX	case	GSM5129631	5xFAD_cortex_8mon_female_295	GSE168137_countList.txt.gz::5xFAD;BL6_cortex_8mon_Female_295	rule
+GSE168137	1	Primary-eligible	CTX	case	GSM5129632	5xFAD_cortex_8mon_female_312	GSE168137_countList.txt.gz::5xFAD;BL6_cortex_8mon_Female_312	rule
+GSE168137	1	Primary-eligible	CTX	case	GSM5129633	5xFAD_cortex_8mon_female_339	GSE168137_countList.txt.gz::5xFAD;BL6_cortex_8mon_Female_339	rule
+GSE168137	1	Primary-eligible	CTX	case	GSM5129634	5xFAD_cortex_8mon_female_341	GSE168137_countList.txt.gz::5xFAD;BL6_cortex_8mon_Female_341	rule
+GSE168137	1	Primary-eligible	CTX	case	GSM5129635	5xFAD_cortex_8mon_female_342	GSE168137_countList.txt.gz::5xFAD;BL6_cortex_8mon_Female_342	rule
+GSE168137	1	Primary-eligible	CTX	case	GSM5129636	5xFAD_cortex_8mon_male_299	GSE168137_countList.txt.gz::5xFAD;BL6_cortex_8mon_Male_299	rule
+GSE168137	1	Primary-eligible	CTX	case	GSM5129637	5xFAD_cortex_8mon_male_300	GSE168137_countList.txt.gz::5xFAD;BL6_cortex_8mon_Male_300	rule
+GSE168137	1	Primary-eligible	CTX	case	GSM5129638	5xFAD_cortex_8mon_male_307	GSE168137_countList.txt.gz::5xFAD;BL6_cortex_8mon_Male_307	rule
+GSE168137	1	Primary-eligible	CTX	case	GSM5129639	5xFAD_cortex_8mon_male_387	GSE168137_countList.txt.gz::5xFAD;BL6_cortex_8mon_Male_387	rule
+GSE168137	1	Primary-eligible	CTX	case	GSM5129640	5xFAD_cortex_8mon_male_390	GSE168137_countList.txt.gz::5xFAD;BL6_cortex_8mon_Male_390	rule
+GSE168137	1	Primary-eligible	CTX	case	GSM5129671	5xFAD_cortex_12mon_female_498	GSE168137_countList.txt.gz::5xFAD;BL6_cortex_12mon_Female_498	rule
+GSE168137	1	Primary-eligible	CTX	case	GSM5129672	5xFAD_cortex_12mon_female_499	GSE168137_countList.txt.gz::5xFAD;BL6_cortex_12mon_Female_499	rule
+GSE168137	1	Primary-eligible	CTX	case	GSM5129673	5xFAD_cortex_12mon_female_541	GSE168137_countList.txt.gz::5xFAD;BL6_cortex_12mon_Female_541	rule
+GSE168137	1	Primary-eligible	CTX	case	GSM5129674	5xFAD_cortex_12mon_female_543	GSE168137_countList.txt.gz::5xFAD;BL6_cortex_12mon_Female_543	rule
+GSE168137	1	Primary-eligible	CTX	case	GSM5129675	5xFAD_cortex_12mon_female_544	GSE168137_countList.txt.gz::5xFAD;BL6_cortex_12mon_Female_544	rule
+GSE168137	1	Primary-eligible	CTX	case	GSM5129676	5xFAD_cortex_12mon_male_377	GSE168137_countList.txt.gz::5xFAD;BL6_cortex_12mon_Male_377	rule
+GSE168137	1	Primary-eligible	CTX	case	GSM5129677	5xFAD_cortex_12mon_male_378	GSE168137_countList.txt.gz::5xFAD;BL6_cortex_12mon_Male_378	rule
+GSE168137	1	Primary-eligible	CTX	case	GSM5129678	5xFAD_cortex_12mon_male_379	GSE168137_countList.txt.gz::5xFAD;BL6_cortex_12mon_Male_379	rule
+GSE168137	1	Primary-eligible	CTX	case	GSM5129679	5xFAD_cortex_12mon_male_380	GSE168137_countList.txt.gz::5xFAD;BL6_cortex_12mon_Male_380	rule
+GSE168137	1	Primary-eligible	CTX	case	GSM5129680	5xFAD_cortex_12mon_male_634	GSE168137_countList.txt.gz::5xFAD;BL6_cortex_12mon_Male_634	rule
+GSE168137	1	Primary-eligible	CTX	case	GSM5129711	5xFAD_cortex_18mon_female_535	GSE168137_countList.txt.gz::5xFAD;BL6_cortex_18mon_Female_535	rule
+GSE168137	1	Primary-eligible	CTX	case	GSM5129712	5xFAD_cortex_18mon_female_768	GSE168137_countList.txt.gz::5xFAD;BL6_cortex_18mon_Female_768	rule
+GSE168137	1	Primary-eligible	CTX	case	GSM5129713	5xFAD_cortex_18mon_female_776	GSE168137_countList.txt.gz::5xFAD;BL6_cortex_18mon_Female_776	rule
+GSE168137	1	Primary-eligible	CTX	case	GSM5129714	5xFAD_cortex_18mon_female_787	GSE168137_countList.txt.gz::5xFAD;BL6_cortex_18mon_Female_787	rule
+GSE168137	1	Primary-eligible	CTX	case	GSM5129715	5xFAD_cortex_18mon_female_791	GSE168137_countList.txt.gz::5xFAD;BL6_cortex_18mon_Female_791	rule
+GSE168137	1	Primary-eligible	CTX	case	GSM5129716	5xFAD_cortex_18mon_female_794	GSE168137_countList.txt.gz::5xFAD;BL6_cortex_18mon_Female_794	rule
+GSE168137	1	Primary-eligible	CTX	case	GSM5129717	5xFAD_cortex_18mon_male_298	GSE168137_countList.txt.gz::5xFAD;BL6_cortex_18mon_Male_298	rule
+GSE168137	1	Primary-eligible	CTX	case	GSM5129718	5xFAD_cortex_18mon_male_317	GSE168137_countList.txt.gz::5xFAD;BL6_cortex_18mon_Male_317	rule
+GSE168137	1	Primary-eligible	CTX	case	GSM5129719	5xFAD_cortex_18mon_male_513	GSE168137_countList.txt.gz::5xFAD;BL6_cortex_18mon_Male_513	rule
+GSE168137	1	Primary-eligible	CTX	case	GSM5129720	5xFAD_cortex_18mon_male_561	GSE168137_countList.txt.gz::5xFAD;BL6_cortex_18mon_Male_561	rule
+GSE168137	1	Primary-eligible	CTX	case	GSM5129721	5xFAD_cortex_18mon_male_565	GSE168137_countList.txt.gz::5xFAD;BL6_cortex_18mon_Male_565	rule
+GSE168137	1	Primary-eligible	CTX	case	GSM5129722	5xFAD_cortex_18mon_male_786	GSE168137_countList.txt.gz::5xFAD;BL6_cortex_18mon_Male_786	rule
+GSE168137	1	Primary-eligible	CTX	case	GSM5129723	5xFAD_cortex_18mon_male_567	GSE168137_countList.txt.gz::5xFAD;BL6_cortex_18mon_Male_567	rule
+GSE168137	1	Primary-eligible	CTX	case	GSM5129724	5xFAD_cortex_18mon_male_617	GSE168137_countList.txt.gz::5xFAD;BL6_cortex_18mon_Male_617	rule
+GSE168137	1	Primary-eligible	CTX	case	GSM5129725	5xFAD_cortex_18mon_male_627	GSE168137_countList.txt.gz::5xFAD;BL6_cortex_18mon_Male_627	rule
+GSE168137	1	Primary-eligible	CTX	case	GSM5129726	5xFAD_cortex_18mon_male_640	GSE168137_countList.txt.gz::5xFAD;BL6_cortex_18mon_Male_640	rule
+GSE168137	2	Primary-eligible	HIP	control	GSM5129621	BL6_hippocampus_4mon_female_330	GSE168137_countList.txt.gz::BL6_hippocampus_4mon_Female_330	rule
+GSE168137	2	Primary-eligible	HIP	control	GSM5129622	BL6_hippocampus_4mon_female_331	GSE168137_countList.txt.gz::BL6_hippocampus_4mon_Female_331	rule
+GSE168137	2	Primary-eligible	HIP	control	GSM5129623	BL6_hippocampus_4mon_female_432	GSE168137_countList.txt.gz::BL6_hippocampus_4mon_Female_432	rule
+GSE168137	2	Primary-eligible	HIP	control	GSM5129624	BL6_hippocampus_4mon_female_507	GSE168137_countList.txt.gz::BL6_hippocampus_4mon_Female_507	rule
+GSE168137	2	Primary-eligible	HIP	control	GSM5129625	BL6_hippocampus_4mon_female_518	GSE168137_countList.txt.gz::BL6_hippocampus_4mon_Female_518	rule
+GSE168137	2	Primary-eligible	HIP	control	GSM5129626	BL6_hippocampus_4mon_male_445	GSE168137_countList.txt.gz::BL6_hippocampus_4mon_Male_445	rule
+GSE168137	2	Primary-eligible	HIP	control	GSM5129627	BL6_hippocampus_4mon_male_466	GSE168137_countList.txt.gz::BL6_hippocampus_4mon_Male_466	rule
+GSE168137	2	Primary-eligible	HIP	control	GSM5129628	BL6_hippocampus_4mon_male_525	GSE168137_countList.txt.gz::BL6_hippocampus_4mon_Male_525	rule
+GSE168137	2	Primary-eligible	HIP	control	GSM5129629	BL6_hippocampus_4mon_male_526	GSE168137_countList.txt.gz::BL6_hippocampus_4mon_Male_526	rule
+GSE168137	2	Primary-eligible	HIP	control	GSM5129630	BL6_hippocampus_4mon_male_465	GSE168137_countList.txt.gz::BL6_hippocampus_4mon_Male_465	rule
+GSE168137	2	Primary-eligible	HIP	control	GSM5129661	BL6_hippocampus_8mon_female_322	GSE168137_countList.txt.gz::BL6_hippocampus_8mon_Female_322	rule
+GSE168137	2	Primary-eligible	HIP	control	GSM5129662	BL6_hippocampus_8mon_female_338	GSE168137_countList.txt.gz::BL6_hippocampus_8mon_Female_338	rule
+GSE168137	2	Primary-eligible	HIP	control	GSM5129663	BL6_hippocampus_8mon_female_340	GSE168137_countList.txt.gz::BL6_hippocampus_8mon_Female_340	rule
+GSE168137	2	Primary-eligible	HIP	control	GSM5129664	BL6_hippocampus_8mon_female_348	GSE168137_countList.txt.gz::BL6_hippocampus_8mon_Female_348	rule
+GSE168137	2	Primary-eligible	HIP	control	GSM5129665	BL6_hippocampus_8mon_female_351	GSE168137_countList.txt.gz::BL6_hippocampus_8mon_Female_351	rule
+GSE168137	2	Primary-eligible	HIP	control	GSM5129666	BL6_hippocampus_8mon_male_389	GSE168137_countList.txt.gz::BL6_hippocampus_8mon_Male_389	rule
+GSE168137	2	Primary-eligible	HIP	control	GSM5129667	BL6_hippocampus_8mon_male_396	GSE168137_countList.txt.gz::BL6_hippocampus_8mon_Male_396	rule
+GSE168137	2	Primary-eligible	HIP	control	GSM5129668	BL6_hippocampus_8mon_male_399	GSE168137_countList.txt.gz::BL6_hippocampus_8mon_Male_399	rule
+GSE168137	2	Primary-eligible	HIP	control	GSM5129669	BL6_hippocampus_8mon_male_410	GSE168137_countList.txt.gz::BL6_hippocampus_8mon_Male_410	rule
+GSE168137	2	Primary-eligible	HIP	control	GSM5129670	BL6_hippocampus_8mon_male_412	GSE168137_countList.txt.gz::BL6_hippocampus_8mon_Male_412	rule
+GSE168137	2	Primary-eligible	HIP	control	GSM5129701	BL6_hippocampus_12mon_female_497	GSE168137_countList.txt.gz::BL6_hippocampus_12mon_Female_497	rule
+GSE168137	2	Primary-eligible	HIP	control	GSM5129702	BL6_hippocampus_12mon_female_500	GSE168137_countList.txt.gz::BL6_hippocampus_12mon_Female_500	rule
+GSE168137	2	Primary-eligible	HIP	control	GSM5129703	BL6_hippocampus_12mon_female_542	GSE168137_countList.txt.gz::BL6_hippocampus_12mon_Female_542	rule
+GSE168137	2	Primary-eligible	HIP	control	GSM5129704	BL6_hippocampus_12mon_female_551	GSE168137_countList.txt.gz::BL6_hippocampus_12mon_Female_551	rule
+GSE168137	2	Primary-eligible	HIP	control	GSM5129705	BL6_hippocampus_12mon_female_624	GSE168137_countList.txt.gz::BL6_hippocampus_12mon_Female_624	rule
+GSE168137	2	Primary-eligible	HIP	control	GSM5129706	BL6_hippocampus_12mon_male_305	GSE168137_countList.txt.gz::BL6_hippocampus_12mon_Male_305	rule
+GSE168137	2	Primary-eligible	HIP	control	GSM5129707	BL6_hippocampus_12mon_male_315	GSE168137_countList.txt.gz::BL6_hippocampus_12mon_Male_315	rule
+GSE168137	2	Primary-eligible	HIP	control	GSM5129708	BL6_hippocampus_12mon_male_452	GSE168137_countList.txt.gz::BL6_hippocampus_12mon_Male_452	rule
+GSE168137	2	Primary-eligible	HIP	control	GSM5129709	BL6_hippocampus_12mon_male_456	GSE168137_countList.txt.gz::BL6_hippocampus_12mon_Male_456	rule
+GSE168137	2	Primary-eligible	HIP	control	GSM5129710	BL6_hippocampus_12mon_male_792	GSE168137_countList.txt.gz::BL6_hippocampus_12mon_Male_792	rule
+GSE168137	2	Primary-eligible	HIP	control	GSM5129763	BL6_hippocampus_18mon_female_302	GSE168137_countList.txt.gz::BL6_hippocampus_18mon_Female_302	rule
+GSE168137	2	Primary-eligible	HIP	control	GSM5129764	BL6_hippocampus_18mon_female_304	GSE168137_countList.txt.gz::BL6_hippocampus_18mon_Female_304	rule
+GSE168137	2	Primary-eligible	HIP	control	GSM5129765	BL6_hippocampus_18mon_female_534	GSE168137_countList.txt.gz::BL6_hippocampus_18mon_Female_534	rule
+GSE168137	2	Primary-eligible	HIP	control	GSM5129766	BL6_hippocampus_18mon_female_536	GSE168137_countList.txt.gz::BL6_hippocampus_18mon_Female_536	rule
+GSE168137	2	Primary-eligible	HIP	control	GSM5129767	BL6_hippocampus_18mon_female_537	GSE168137_countList.txt.gz::BL6_hippocampus_18mon_Female_537	rule
+GSE168137	2	Primary-eligible	HIP	control	GSM5129768	BL6_hippocampus_18mon_female_795	GSE168137_countList.txt.gz::BL6_hippocampus_18mon_Female_795	rule
+GSE168137	2	Primary-eligible	HIP	control	GSM5129769	BL6_hippocampus_18mon_female_630	GSE168137_countList.txt.gz::BL6_hippocampus_18mon_Female_630	rule
+GSE168137	2	Primary-eligible	HIP	control	GSM5129770	BL6_hippocampus_18mon_female_639	GSE168137_countList.txt.gz::BL6_hippocampus_18mon_Female_639	rule
+GSE168137	2	Primary-eligible	HIP	control	GSM5129771	BL6_hippocampus_18mon_female_642	GSE168137_countList.txt.gz::BL6_hippocampus_18mon_Female_642	rule
+GSE168137	2	Primary-eligible	HIP	control	GSM5129772	BL6_hippocampus_18mon_female_793	GSE168137_countList.txt.gz::BL6_hippocampus_18mon_Female_793	rule
+GSE168137	2	Primary-eligible	HIP	control	GSM5129773	BL6_hippocampus_18mon_female_762	GSE168137_countList.txt.gz::BL6_hippocampus_18mon_Female_762	rule
+GSE168137	2	Primary-eligible	HIP	control	GSM5129774	BL6_hippocampus_18mon_female_767	GSE168137_countList.txt.gz::BL6_hippocampus_18mon_Female_767	rule
+GSE168137	2	Primary-eligible	HIP	control	GSM5129775	BL6_hippocampus_18mon_female_777	GSE168137_countList.txt.gz::BL6_hippocampus_18mon_Female_777	rule
+GSE168137	2	Primary-eligible	HIP	control	GSM5129776	BL6_hippocampus_18mon_female_788	GSE168137_countList.txt.gz::BL6_hippocampus_18mon_Female_788	rule
+GSE168137	2	Primary-eligible	HIP	control	GSM5129777	BL6_hippocampus_18mon_female_790	GSE168137_countList.txt.gz::BL6_hippocampus_18mon_Female_790	rule
+GSE168137	2	Primary-eligible	HIP	control	GSM5129778	BL6_hippocampus_18mon_male_301	GSE168137_countList.txt.gz::BL6_hippocampus_18mon_Male_301	rule
+GSE168137	2	Primary-eligible	HIP	control	GSM5129779	BL6_hippocampus_18mon_male_566	GSE168137_countList.txt.gz::BL6_hippocampus_18mon_Male_566	rule
+GSE168137	2	Primary-eligible	HIP	control	GSM5129780	BL6_hippocampus_18mon_male_641	GSE168137_countList.txt.gz::BL6_hippocampus_18mon_Male_641	rule
+GSE168137	2	Primary-eligible	HIP	control	GSM5129781	BL6_hippocampus_18mon_male_643	GSE168137_countList.txt.gz::BL6_hippocampus_18mon_Male_643	rule
+GSE168137	2	Primary-eligible	HIP	control	GSM5129782	BL6_hippocampus_18mon_male_785	GSE168137_countList.txt.gz::BL6_hippocampus_18mon_Male_785	rule
+GSE168137	2	Primary-eligible	HIP	case	GSM5129611	5xFAD_hippocampus_4mon_female_430	GSE168137_countList.txt.gz::5xFAD;BL6_hippocampus_4mon_Female_430	rule
+GSE168137	2	Primary-eligible	HIP	case	GSM5129612	5xFAD_hippocampus_4mon_female_431	GSE168137_countList.txt.gz::5xFAD;BL6_hippocampus_4mon_Female_431	rule
+GSE168137	2	Primary-eligible	HIP	case	GSM5129613	5xFAD_hippocampus_4mon_female_433	GSE168137_countList.txt.gz::5xFAD;BL6_hippocampus_4mon_Female_433	rule
+GSE168137	2	Primary-eligible	HIP	case	GSM5129614	5xFAD_hippocampus_4mon_female_434	GSE168137_countList.txt.gz::5xFAD;BL6_hippocampus_4mon_Female_434	rule
+GSE168137	2	Primary-eligible	HIP	case	GSM5129615	5xFAD_hippocampus_4mon_female_511	GSE168137_countList.txt.gz::5xFAD;BL6_hippocampus_4mon_Female_511	rule
+GSE168137	2	Primary-eligible	HIP	case	GSM5129616	5xFAD_hippocampus_4mon_male_446	GSE168137_countList.txt.gz::5xFAD;BL6_hippocampus_4mon_Male_446	rule
+GSE168137	2	Primary-eligible	HIP	case	GSM5129617	5xFAD_hippocampus_4mon_male_450	GSE168137_countList.txt.gz::5xFAD;BL6_hippocampus_4mon_Male_450	rule
+GSE168137	2	Primary-eligible	HIP	case	GSM5129618	5xFAD_hippocampus_4mon_male_451	GSE168137_countList.txt.gz::5xFAD;BL6_hippocampus_4mon_Male_451	rule
+GSE168137	2	Primary-eligible	HIP	case	GSM5129619	5xFAD_hippocampus_4mon_male_463	GSE168137_countList.txt.gz::5xFAD;BL6_hippocampus_4mon_Male_463	rule
+GSE168137	2	Primary-eligible	HIP	case	GSM5129620	5xFAD_hippocampus_4mon_male_464	GSE168137_countList.txt.gz::5xFAD;BL6_hippocampus_4mon_Male_464	rule
+GSE168137	2	Primary-eligible	HIP	case	GSM5129651	5xFAD_hippocampus_8mon_female_295	GSE168137_countList.txt.gz::5xFAD;BL6_hippocampus_8mon_Female_295	rule
+GSE168137	2	Primary-eligible	HIP	case	GSM5129652	5xFAD_hippocampus_8mon_female_312	GSE168137_countList.txt.gz::5xFAD;BL6_hippocampus_8mon_Female_312	rule
+GSE168137	2	Primary-eligible	HIP	case	GSM5129653	5xFAD_hippocampus_8mon_female_339	GSE168137_countList.txt.gz::5xFAD;BL6_hippocampus_8mon_Female_339	rule
+GSE168137	2	Primary-eligible	HIP	case	GSM5129654	5xFAD_hippocampus_8mon_female_341	GSE168137_countList.txt.gz::5xFAD;BL6_hippocampus_8mon_Female_341	rule
+GSE168137	2	Primary-eligible	HIP	case	GSM5129655	5xFAD_hippocampus_8mon_female_342	GSE168137_countList.txt.gz::5xFAD;BL6_hippocampus_8mon_Female_342	rule
+GSE168137	2	Primary-eligible	HIP	case	GSM5129656	5xFAD_hippocampus_8mon_male_299	GSE168137_countList.txt.gz::BL6_hippocampus_8mon_Male_299	rule
+GSE168137	2	Primary-eligible	HIP	case	GSM5129657	5xFAD_hippocampus_8mon_male_300	GSE168137_countList.txt.gz::5xFAD;BL6_hippocampus_8mon_Male_300	rule
+GSE168137	2	Primary-eligible	HIP	case	GSM5129658	5xFAD_hippocampus_8mon_male_307	GSE168137_countList.txt.gz::5xFAD;BL6_hippocampus_8mon_Male_307	rule
+GSE168137	2	Primary-eligible	HIP	case	GSM5129659	5xFAD_hippocampus_8mon_male_387	GSE168137_countList.txt.gz::5xFAD;BL6_hippocampus_8mon_Male_387	rule
+GSE168137	2	Primary-eligible	HIP	case	GSM5129660	5xFAD_hippocampus_8mon_male_390	GSE168137_countList.txt.gz::5xFAD;BL6_hippocampus_8mon_Male_390	rule
+GSE168137	2	Primary-eligible	HIP	case	GSM5129691	5xFAD_hippocampus_12mon_female_498	GSE168137_countList.txt.gz::5xFAD;BL6_hippocampus_12mon_Female_498	rule
+GSE168137	2	Primary-eligible	HIP	case	GSM5129692	5xFAD_hippocampus_12mon_female_499	GSE168137_countList.txt.gz::5xFAD;BL6_hippocampus_12mon_Female_499	rule
+GSE168137	2	Primary-eligible	HIP	case	GSM5129693	5xFAD_hippocampus_12mon_female_541	GSE168137_countList.txt.gz::5xFAD;BL6_hippocampus_12mon_Female_541	rule
+GSE168137	2	Primary-eligible	HIP	case	GSM5129694	5xFAD_hippocampus_12mon_female_543	GSE168137_countList.txt.gz::5xFAD;BL6_hippocampus_12mon_Female_543	rule
+GSE168137	2	Primary-eligible	HIP	case	GSM5129695	5xFAD_hippocampus_12mon_female_544	GSE168137_countList.txt.gz::5xFAD;BL6_hippocampus_12mon_Female_544	rule
+GSE168137	2	Primary-eligible	HIP	case	GSM5129696	5xFAD_hippocampus_12mon_male_377	GSE168137_countList.txt.gz::BL6_hippocampus_12mon_Male_377	rule
+GSE168137	2	Primary-eligible	HIP	case	GSM5129697	5xFAD_hippocampus_12mon_male_378	GSE168137_countList.txt.gz::5xFAD;BL6_hippocampus_12mon_Male_378	rule
+GSE168137	2	Primary-eligible	HIP	case	GSM5129698	5xFAD_hippocampus_12mon_male_379	GSE168137_countList.txt.gz::5xFAD;BL6_hippocampus_12mon_Male_379	rule
+GSE168137	2	Primary-eligible	HIP	case	GSM5129699	5xFAD_hippocampus_12mon_male_380	GSE168137_countList.txt.gz::5xFAD;BL6_hippocampus_12mon_Male_380	rule
+GSE168137	2	Primary-eligible	HIP	case	GSM5129700	5xFAD_hippocampus_12mon_male_634	GSE168137_countList.txt.gz::5xFAD;BL6_hippocampus_12mon_Male_634	rule
+GSE168137	2	Primary-eligible	HIP	case	GSM5129747	5xFAD_hippocampus_18mon_female_535	GSE168137_countList.txt.gz::5xFAD;BL6_hippocampus_18mon_Female_535	rule
+GSE168137	2	Primary-eligible	HIP	case	GSM5129748	5xFAD_hippocampus_18mon_female_768	GSE168137_countList.txt.gz::5xFAD;BL6_hippocampus_18mon_Female_768	rule
+GSE168137	2	Primary-eligible	HIP	case	GSM5129749	5xFAD_hippocampus_18mon_female_776	GSE168137_countList.txt.gz::5xFAD;BL6_hippocampus_18mon_Female_776	rule
+GSE168137	2	Primary-eligible	HIP	case	GSM5129750	5xFAD_hippocampus_18mon_female_787	GSE168137_countList.txt.gz::5xFAD;BL6_hippocampus_18mon_Female_787	rule
+GSE168137	2	Primary-eligible	HIP	case	GSM5129751	5xFAD_hippocampus_18mon_female_791	GSE168137_countList.txt.gz::5xFAD;BL6_hippocampus_18mon_Female_791	rule
+GSE168137	2	Primary-eligible	HIP	case	GSM5129752	5xFAD_hippocampus_18mon_female_794	GSE168137_countList.txt.gz::5xFAD;BL6_hippocampus_18mon_Female_794	rule
+GSE168137	2	Primary-eligible	HIP	case	GSM5129753	5xFAD_hippocampus_18mon_male_298	GSE168137_countList.txt.gz::5xFAD;BL6_hippocampus_18mon_Male_298	rule
+GSE168137	2	Primary-eligible	HIP	case	GSM5129754	5xFAD_hippocampus_18mon_male_317	GSE168137_countList.txt.gz::5xFAD;BL6_hippocampus_18mon_Male_317	rule
+GSE168137	2	Primary-eligible	HIP	case	GSM5129755	5xFAD_hippocampus_18mon_male_513	GSE168137_countList.txt.gz::5xFAD;BL6_hippocampus_18mon_Male_513	rule
+GSE168137	2	Primary-eligible	HIP	case	GSM5129756	5xFAD_hippocampus_18mon_male_561	GSE168137_countList.txt.gz::5xFAD;BL6_hippocampus_18mon_Male_561	rule
+GSE168137	2	Primary-eligible	HIP	case	GSM5129757	5xFAD_hippocampus_18mon_male_565	GSE168137_countList.txt.gz::5xFAD;BL6_hippocampus_18mon_Male_565	rule
+GSE168137	2	Primary-eligible	HIP	case	GSM5129758	5xFAD_hippocampus_18mon_male_786	GSE168137_countList.txt.gz::5xFAD;BL6_hippocampus_18mon_Male_786	rule
+GSE168137	2	Primary-eligible	HIP	case	GSM5129759	5xFAD_hippocampus_18mon_male_567	GSE168137_countList.txt.gz::5xFAD;BL6_hippocampus_18mon_Male_567	rule
+GSE168137	2	Primary-eligible	HIP	case	GSM5129760	5xFAD_hippocampus_18mon_male_617	GSE168137_countList.txt.gz::5xFAD;BL6_hippocampus_18mon_Male_617	rule
+GSE168137	2	Primary-eligible	HIP	case	GSM5129761	5xFAD_hippocampus_18mon_male_627	GSE168137_countList.txt.gz::5xFAD;BL6_hippocampus_18mon_Male_627	rule
+GSE168137	2	Primary-eligible	HIP	case	GSM5129762	5xFAD_hippocampus_18mon_male_640	GSE168137_countList.txt.gz::5xFAD;BL6_hippocampus_18mon_Male_640	rule
 GSE198226	1	Primary-eligible	CTX	control	GSM5941087	2_WT_cortex		rule
 GSE198226	1	Primary-eligible	CTX	control	GSM5941089	2_WT_cortex.2		rule
 GSE198226	1	Primary-eligible	CTX	control	GSM5941091	2_WT_cortex.1		rule
@@ -5007,6 +4823,20 @@ GSE231604	1	Primary-eligible	HIP	case	GSM7291536	ADM1Input		rule
 GSE231604	1	Primary-eligible	HIP	case	GSM7291538	ADM2Input		rule
 GSE231604	1	Primary-eligible	HIP	case	GSM7291540	ADM3Input		rule
 GSE231604	1	Primary-eligible	HIP	case	GSM7291542	ADM4Input		rule
+GSE231604	1	Primary-eligible	HIP	case			GSE231604_APP_PSEN1_input_fraction_data_matrix.txt.gz::ADF1_Input_S35(raw)	rule-columns
+GSE231604	1	Primary-eligible	HIP	case			GSE231604_APP_PSEN1_input_fraction_data_matrix.txt.gz::ADF2_Input_S41(raw)	rule-columns
+GSE231604	1	Primary-eligible	HIP	case			GSE231604_APP_PSEN1_input_fraction_data_matrix.txt.gz::ADF3_Input_S48(raw)	rule-columns
+GSE231604	1	Primary-eligible	HIP	case			GSE231604_APP_PSEN1_input_fraction_data_matrix.txt.gz::ADF4_Input_S51(raw)	rule-columns
+GSE231604	1	Primary-eligible	HIP	case			GSE231604_APP_PSEN1_input_fraction_data_matrix.txt.gz::ADM1_Input_S38(raw)	rule-columns
+GSE231604	1	Primary-eligible	HIP	case			GSE231604_APP_PSEN1_input_fraction_data_matrix.txt.gz::ADM2_Input_S44(raw)	rule-columns
+GSE231604	1	Primary-eligible	HIP	case			GSE231604_APP_PSEN1_input_fraction_data_matrix.txt.gz::ADM3_Input_S54(raw)	rule-columns
+GSE231604	1	Primary-eligible	HIP	case			GSE231604_APP_PSEN1_input_fraction_data_matrix.txt.gz::ADM4_Input_S57(raw)	rule-columns
+GSE231604	1	Primary-eligible	HIP	control			GSE231604_APP_PSEN1_input_fraction_data_matrix.txt.gz::CF2_Input_S56(raw)	rule-columns
+GSE231604	1	Primary-eligible	HIP	control			GSE231604_APP_PSEN1_input_fraction_data_matrix.txt.gz::CF3_Input_S64(raw)	rule-columns
+GSE231604	1	Primary-eligible	HIP	control			GSE231604_APP_PSEN1_input_fraction_data_matrix.txt.gz::CF4_Input_S66(raw)	rule-columns
+GSE231604	1	Primary-eligible	HIP	control			GSE231604_APP_PSEN1_input_fraction_data_matrix.txt.gz::CM2_Input_S50(raw)	rule-columns
+GSE231604	1	Primary-eligible	HIP	control			GSE231604_APP_PSEN1_input_fraction_data_matrix.txt.gz::CM3_Input_S60(raw)	rule-columns
+GSE231604	1	Primary-eligible	HIP	control			GSE231604_APP_PSEN1_input_fraction_data_matrix.txt.gz::CM4_Input_S62(raw)	rule-columns
 GSE231604	2	Secondary	HIP-microglia	control	GSM7291545	CF2Pos		rule
 GSE231604	2	Secondary	HIP-microglia	control	GSM7291547	CF3Pos		rule
 GSE231604	2	Secondary	HIP-microglia	control	GSM7291549	CF4Pos		rule
@@ -5021,6 +4851,20 @@ GSE231604	2	Secondary	HIP-microglia	case	GSM7291537	ADM1Pos		rule
 GSE231604	2	Secondary	HIP-microglia	case	GSM7291539	ADM2Pos		rule
 GSE231604	2	Secondary	HIP-microglia	case	GSM7291541	ADM3Pos		rule
 GSE231604	2	Secondary	HIP-microglia	case	GSM7291543	ADM4Pos		rule
+GSE231604	2	Secondary	HIP-microglia	case			GSE231604_APP_PSEN1_pos_fraction_data_matrix.txt.gz::ADF1_Pos_S59(raw)	rule-columns
+GSE231604	2	Secondary	HIP-microglia	case			GSE231604_APP_PSEN1_pos_fraction_data_matrix.txt.gz::ADF2_Pos_S63(raw)	rule-columns
+GSE231604	2	Secondary	HIP-microglia	case			GSE231604_APP_PSEN1_pos_fraction_data_matrix.txt.gz::ADF3_Pos_S37(raw)	rule-columns
+GSE231604	2	Secondary	HIP-microglia	case			GSE231604_APP_PSEN1_pos_fraction_data_matrix.txt.gz::ADF4_Pos_S40(raw)	rule-columns
+GSE231604	2	Secondary	HIP-microglia	case			GSE231604_APP_PSEN1_pos_fraction_data_matrix.txt.gz::ADM1_Pos_S61(raw)	rule-columns
+GSE231604	2	Secondary	HIP-microglia	case			GSE231604_APP_PSEN1_pos_fraction_data_matrix.txt.gz::ADM2_Pos_S65(raw)	rule-columns
+GSE231604	2	Secondary	HIP-microglia	case			GSE231604_APP_PSEN1_pos_fraction_data_matrix.txt.gz::ADM3_Pos_S43(raw)	rule-columns
+GSE231604	2	Secondary	HIP-microglia	case			GSE231604_APP_PSEN1_pos_fraction_data_matrix.txt.gz::ADM4_Pos_S46(raw)	rule-columns
+GSE231604	2	Secondary	HIP-microglia	control			GSE231604_APP_PSEN1_pos_fraction_data_matrix.txt.gz::CF2_Pos_S45(raw)	rule-columns
+GSE231604	2	Secondary	HIP-microglia	control			GSE231604_APP_PSEN1_pos_fraction_data_matrix.txt.gz::CF3_Pos_S55(raw)	rule-columns
+GSE231604	2	Secondary	HIP-microglia	control			GSE231604_APP_PSEN1_pos_fraction_data_matrix.txt.gz::CF4_Pos_S58(raw)	rule-columns
+GSE231604	2	Secondary	HIP-microglia	control			GSE231604_APP_PSEN1_pos_fraction_data_matrix.txt.gz::CM2_Pos_S39(raw)	rule-columns
+GSE231604	2	Secondary	HIP-microglia	control			GSE231604_APP_PSEN1_pos_fraction_data_matrix.txt.gz::CM3_Pos_S49(raw)	rule-columns
+GSE231604	2	Secondary	HIP-microglia	control			GSE231604_APP_PSEN1_pos_fraction_data_matrix.txt.gz::CM4_Pos_S52(raw)	rule-columns
 GSE277245	1	Primary-eligible	HIP	control	GSM8517060	JZ24113084-WT1		rule
 GSE277245	1	Primary-eligible	HIP	control	GSM8517061	JZ24113084-WT2		rule
 GSE277245	1	Primary-eligible	HIP	control	GSM8517062	JZ24113084-WT3		rule

@@ -37,19 +37,19 @@ GSE109479	1	Primary-eligible	WB	3v3	3v3	3v3	OK
 GSE129015	1	Primary-eligible	HIP	3v3	3v3	3v3	OK	
 GSE129051	1	Primary-eligible	HIP	3v3	3v3	3v3	OK	
 GSE131659	1	Primary-eligible	WB	47v46	47v46	47v46	OK	
-GSE132177	1	Primary-eligible	CTX	6v6	6v6	0v0	MISMATCH	6 & 9 mo; circRNA libraries not used
-GSE132177	2	miRNA stream	CTX	6v6	6v6	0v0	MISMATCH	
+GSE132177	1	Primary-eligible	CTX	6v6	6v6	0v0	FASTQ	6 & 9 mo; circRNA libraries not used
+GSE132177	2	miRNA stream	CTX	6v6	6v6	0v0	FASTQ	
 GSE136861	1	Primary-eligible	WB	34v26	34v26	34v26	OK	retina samples not used
 GSE142633	1	Primary-eligible	FCX	7v6	7v6	7v6	OK	
 GSE149248	1	Primary-eligible	CTX+HIP	4v5	4v5	4v5	OK	CP2 arm not used
 GSE149661	1	Primary-eligible	WB	5v5	5v5	5v5	OK	anti-CD8 arm not used
-GSE164798	1	Primary-eligible	WB	4v4	4v4	0v0	MISMATCH	wheel-running arms not used
+GSE164798	1	Primary-eligible	WB	4v4	4v4	4v4	OK	wheel-running arms not used; sedentary = group A in the column names (GEO description)
 GSE165111	1	Primary-eligible	HIP	3v2	3v2	3v2	OK	females; JHT arms and males not used
 GSE165111	2	Primary-eligible	WB	3v2	3v2	3v2	OK	
-GSE167739	1	Primary-eligible	HIP	12v12	12v12	0v0	MISMATCH	young + old; age as covariate
-GSE167739	2	Primary-eligible	PFC	12v12	12v12	0v0	MISMATCH	young + old; age as covariate
-GSE167739	3	Primary-eligible	STR	12v12	12v12	0v0	MISMATCH	young + old; age as covariate
-GSE167739	4	Primary-eligible	AMY	12v11	12v11	0v0	MISMATCH	young + old; age as covariate
+GSE167739	1	Primary-eligible	HIP	12v12	12v12	12v12	OK	young + old; age as covariate
+GSE167739	2	Primary-eligible	PFC	12v12	12v12	12v12	OK	young + old; age as covariate
+GSE167739	3	Primary-eligible	STR	12v12	12v12	12v12	OK	young + old; age as covariate
+GSE167739	4	Primary-eligible	AMY	12v11	12v11	12v11	OK	young + old; age as covariate
 GSE169478	1	Primary-eligible	HIP	6v5	6v5	6v5	OK	hypoxia arms not used
 GSE174314	1	Primary-eligible	FCX	6v6	6v6	6v6	OK	FTnKO (APPFCre) arm not used
 GSE223376	1	Primary-eligible	WB	17v17	17v17	17v17	OK	TMEM106B KI/KO arms not used; batch covariate
@@ -58,7 +58,7 @@ GSE249924	1	Primary-eligible	WB	2v2	2v2	2v2	OK	restraint-stress arms not used
 GSE250277	1	Primary-eligible	HIP	4v4	4v4	4v4	OK	Ch25h-KO arms not used
 GSE254650	1	Primary-eligible	HIP	8v8	8v8	8v8	OK	western-diet arms not used; sex and cohort covariates
 GSE254970	1	Primary-eligible	WB	35v42	35v42	35v42	OK	
-GSE271286	1	Primary-eligible	HIP	4v6	4v6	0v0	MISMATCH	D4F arms not used; xlsx has a library-size row above the header (read the second row in C4)
+GSE271286	1	Primary-eligible	HIP	4v6	4v6	4v6	OK	D4F arms not used; xlsx has a library-size row above the header (read the second row in C4)
 GSE274459	1	Primary-eligible	PFC	5v6	5v6	5v6	OK	CgA-KO arm not used
 GSE281218	1	Primary-eligible	FCX	3v3	3v3	3v3	OK	Tia1-cKO arms not used
 GSE281803	1	Primary-eligible	HIP	3v3	3v3	3v3	OK	rat; intranasal DFO arm not used
@@ -89,7 +89,7 @@ GSE111737	1	Primary-eligible	HIP	6v7	6v7	6v7	OK	urolithin arm not used
 GSE113141	1	Primary-eligible	CTX	6v6	6v6	6v6	OK	MSX-3 arms not used
 GSE113141	2	Primary-eligible	HIP	6v6	6v6	6v6	OK	
 GSE115437	1	Primary-eligible	HIP	4v6	4v6	4v6	FASTQ	GEO holds FPKM only -> counts from FASTQ
-GSE119215	1	Primary-eligible	HIP	71v88	71v88	0v88	MISMATCH	Ntg controls in GSE119408; matrices are sample x gene (transposed)
+GSE119215	1	Primary-eligible	HIP	71v88	71v88	71v88	OK	Ntg controls in GSE119408 (its matrix must be downloaded too); matrices are sample x gene (transposed)
 GSE119756	1	Primary-eligible	CTX	6v5	6v5	6v5	OK	DO1 arms not used
 GSE125957	1	Primary-eligible	ENT	32v30	32v30	32v30	OK	6-12 mo; age covariate
 GSE125957	2	Primary-eligible	ENT	30v29	30v29	30v29	OK	2-8 mo
@@ -102,7 +102,7 @@ GSE163878	1	Primary-eligible	HIP	4v4	4v4	0v0	C4-ASSIGN	count columns are Sample1
 GSE166393	1	Primary-eligible	HIP	3v3	3v3	3v3	OK	'Expression_Summary' files: check in C4 that they hold raw counts
 GSE166393	2	miRNA stream	HIP	3v3	3v3	3v3	OK	
 GSE168137	1	Primary-eligible	CTX	50v46	50v46	50v46	OK	
-GSE168137	2	Primary-eligible	HIP	50v46	50v46	52v44	MISMATCH	
+GSE168137	2	Primary-eligible	HIP	50v46	50v46	50v46	OK	groups from GEO metadata: some count-file column names carry the wrong genotype (e.g. BL6_hippocampus_8mon_Male_299 is 5xFAD)
 GSE198226	1	Primary-eligible	CTX	9v7	9v7	0v0	MISMATCH	2/5/8 mo; age as covariate; counts file named .xls.gz
 GSE198226	2	Primary-eligible	HIP	9v9	9v9	0v0	MISMATCH	
 GSE206562	1	Primary-eligible	CTX	3v3	3v3	3v3	OK	
@@ -142,7 +142,7 @@ GSE74995	1	Primary-eligible	CTX	15v15	15v15	15v15	OK	3/7/13 mo
 GSE75357	1	Primary-eligible	CTX	11v13	11v13	11v13	OK	7 & 13 mo
 GSE80465	1	Primary-eligible	FB	12v12	12v12	12v12	OK	
 GSE87550	1	Primary-eligible	CTX	2v2	2v2	2v2	OK	
-GSE110741	1	Primary-eligible	HIP	24v24	24v24	24v22	MISMATCH	
+GSE110741	1	Primary-eligible	HIP	24v24	24v24	24v22	OK	count file lacks 2 APP-TG samples (24 v 22 analysable)
 GSE110741	2	Primary-eligible	HIP	24v24	24v24	24v24	OK	
 GSE135999	1	Primary-eligible	CTX	6v7	6v7	6v7	OK	nicotinamide riboside arms not used
 GSE135999	2	Primary-eligible	HIP	6v7	6v7	6v7	OK	
@@ -225,7 +225,7 @@ GSE263411	1	Primary-eligible	HIP	3v3	3v3	3v3	OK	ULK1 arms not used
 GSE314950	1	Primary-eligible	BS	3v4	3v4	3v4	OK	total brainstem (pre-IP)
 GSE314950	2	Secondary	LC-TRAP	3v4	3v4	3v4	OK	LC TRAP (IP)
 GSE198013	1	Primary-eligible	CTX	4v4	4v4	4v4	OK	Ikbkb-KO and CA arms not used
-GSE198013	2	Secondary	WB-microglia	4v4	4v4	0v0	MISMATCH	
+GSE198013	2	Secondary	WB-microglia	4v4	4v4	0v0	FASTQ	
 GSE218728	1	Primary-eligible	HIP	11v10	11v10	11v10	OK	snRNA-seq and CLEAR arms not used
 GSE255975	1	Primary-eligible	HIP	5v5	5v5	5v5	OK	Rev-erb-alpha KO arms not used
 GSE294816	1	Primary-eligible	HIP	4v4	4v4	4v4	OK	p16-KO arms not used
@@ -258,8 +258,8 @@ GSE235489	1	Primary-eligible	HIP	5v5	5v5	5v5	OK	miR-34a-KO arms not used
 GSE236683	1	Primary-eligible	CTX	6v6	6v6	6v6	OK	standard libraries (5CG); A-tailing/RNase R (5AT) not used
 GSE290949	1	Primary-eligible	HIP	3v3	3v3	0v0	MISMATCH	
 GSE317499	1	Primary-eligible	CA2	8v8	8v8	8v8	OK	3 & 7 mo
-GSE231604	1	Primary-eligible	HIP	6v8	6v8	0v0	MISMATCH	'data_matrix' files: check in C4 that they hold raw counts
-GSE231604	2	Secondary	HIP-microglia	6v8	6v8	0v0	MISMATCH	
+GSE231604	1	Primary-eligible	HIP	6v8	6v8	6v8	OK	'data_matrix' files: check in C4 that they hold raw counts
+GSE231604	2	Secondary	HIP-microglia	6v8	6v8	6v8	OK	
 GSE277245	1	Primary-eligible	HIP	6v6	6v6	6v6	OK	two experiments with own count files (experiment covariate); Ripk1, Zbp1 and RIP arms not used
 GSE234109	1	Primary-eligible	CTX	8v8	8v8	8v8	OK	propolis arms not used
 GSE234109	2	Primary-eligible	HIP	8v8	8v8	8v8	OK	
