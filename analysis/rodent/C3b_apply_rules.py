@@ -10,6 +10,7 @@ Outputs (commit both):
 
 Rule fields (c3_rules.py): C / K = regex for control / case samples, W = regex every sample must match first,
 CG = other GEO series that holds the controls, lanes = regex removed from titles so that lanes of one animal count once,
+expect_cols = 'NvN' when the data file holds fewer samples than GEO (accepted, noted),
 fastq = True when GEO has no per-sample raw counts (counts will come from FASTQ), transposed = True for sample x gene tables,
 special = True for records that need their own handling (two-colour arrays, ENCODE controls in other series, missing column key),
 colkey = regex whose group 1, cut from the sample title, is the data-column name,
@@ -43,6 +44,9 @@ def main():
         acc = r.Record.split(":")[0]
         cells = C[C.Record_ID == r.Record].reset_index(drop=True)
         H = {} if a.meta_only else headers(acc)
+        for r_ in RULES.get(r.Record, []):  # controls held in another GEO series (CG): read that series' files too
+            if r_.get("CG") and not a.meta_only:
+                H.update(headers(r_["CG"]))
         rules = {x["cell"]: x for x in RULES.get(r.Record, [])}
         for i, c in cells.iterrows():
             k = i + 1; rule = rules.get(k)
@@ -51,7 +55,9 @@ def main():
                 for f in list(H):
                     if re.search(r"\.(txt|tsv|csv)(\.gz)?$", f):
                         op = gzip.open if f.endswith(".gz") else open
-                        with op(os.path.join(os.path.expanduser("~/ndad_data/raw"), acc, f), "rt", errors="replace") as h:
+                        src = next((g for g in [acc] + [x.get("CG") for x in RULES.get(r.Record, []) if x.get("CG")]
+                                    if os.path.exists(os.path.join(os.path.expanduser("~/ndad_data/raw"), g, f))), acc)
+                        with op(os.path.join(os.path.expanduser("~/ndad_data/raw"), src, f), "rt", errors="replace") as h:
                             H[f] = [ln.split("\t" if "\t" in ln else ",")[0].strip().strip('"') for ln in h][1:]
             if rule and rule.get("special"):  # needs its own handling (see note); not counted here
                 chk.append({"Record": r.Record, "Cell": k, "Role": c.Cell_role, "Tissue": c.Tissue_code, "Expected": f"{c.n_control}v{c.n_case}",
@@ -96,9 +102,10 @@ def main():
                 elif rule and rule.get("colkey"):  # data column = a key cut out of the sample title
                     for s_ in sel.itertuples():
                         m_ = re.search(rule["colkey"], s_.Title)
-                        key = re.sub(r"[^a-z0-9]", "", m_.group(1).lower()) if m_ else ""
-                        hit = [f"{f}::{col}" for f, v in Hf.items() for col in v if key and
-                               (re.sub(r"[^a-z0-9]", "", col.lower()) == key or re.search(rf"(^|[_\-.]){re.escape(m_.group(1))}\"?$", col))]
+                        key = m_.group(1) if m_ else ""
+                        hit = [f"{f}::{col}" for f, v in Hf.items() for col in v if key and  # key = whole column, or a whole token in it
+                               (re.sub(r"[^a-z0-9]", "", col.lower()) == re.sub(r"[^a-z0-9]", "", key.lower()) or
+                                re.search(rf"(^|[^0-9A-Za-z]){re.escape(key)}([^0-9A-Za-z]|$)", col, re.I))]
                         if len(hit) == 1:
                             cols[hit[0]] = s_.Group; g2c[s_.GSM] = hit[0]
                 else:
@@ -113,7 +120,7 @@ def main():
             if rule and rule.get("meta") is False:  # groups only in the data columns (e.g. GEO samples are pools)
                 meta = "(columns)"
             ok_meta = meta == exp or meta == "(columns)"
-            ok_col = a.meta_only or ncol == exp
+            ok_col = a.meta_only or ncol == exp or (rule and ncol == rule.get("expect_cols"))  # expect_cols: the data file holds fewer samples
             later = rule and (rule.get("fastq") or rule.get("assign"))  # groups fixed now; data columns come later (FASTQ / C4)
             note = rule.get("note", "") if rule else ""
             if rule and dup.any():

@@ -15,9 +15,16 @@ from C3a_sample_sheet import headers  # noqa: E402
 
 def first_rows(p, n=6):
     """First rows of a file, cut to 300 characters each."""
+    try:
+        return _first_rows(p, n)
+    except Exception as e:
+        return [f"(unreadable: {e.__class__.__name__}: {str(e)[:100]})"]
+
+
+def _first_rows(p, n):
     if re.search(r"\.xlsx?$", p):
         import openpyxl
-        ws = openpyxl.load_workbook(p, read_only=True).worksheets[0]
+        ws = openpyxl.load_workbook(p).worksheets[0]
         return ["\t".join("" if c is None else str(c) for c in r[:30])[:300] for r in ws.iter_rows(max_row=n, values_only=True)]
     if p.endswith(".tar"):
         with tarfile.open(p) as t:
@@ -39,7 +46,11 @@ def main():
             d = os.path.join(RAW, acc)
             if not os.path.isdir(d):
                 out.write("(no download folder)\n"); continue
-            for f, cols in headers(acc).items():
+            try:
+                H = headers(acc)
+            except Exception as e:
+                out.write(f"(headers failed: {e})\n"); continue
+            for f, cols in H.items():
                 size = os.path.getsize(os.path.join(d, f)) / 1e6
                 out.write(f"--- {f} ({size:.1f} MB) {len(cols)} columns\n    " + " | ".join(map(str, cols))[:3000] + "\n")
                 if re.search(r"\.xlsx?$|\.tar$", f) or len(cols) < 4:

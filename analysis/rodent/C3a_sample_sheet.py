@@ -88,20 +88,27 @@ def headers(gse):
                             out[f] = [x.strip('"') for x in ln.rstrip("\n").split("\t")[1:]]; break
             elif re.search(r"\.xlsx?$", f):
                 import openpyxl
-                wb = openpyxl.load_workbook(p, read_only=True)
-                for ws in wb.worksheets:  # first sheet with a header-like row (>= 3 filled cells) in its first 10 rows
-                    row = next((r for r in ws.iter_rows(max_row=10, values_only=True) if sum(c is not None for c in r) >= 3), None)
-                    if row:
+                out[f] = ["(no header row found)"]
+                for ro in (True, False):  # read-only mode misses rows in some files: retry with a full load
+                    wb = openpyxl.load_workbook(p, read_only=ro)
+                    row = next((r for ws in wb.worksheets for r in ws.iter_rows(max_row=15, values_only=True)
+                                if sum(c is not None for c in r) >= 3 and not str(r[0] or "").startswith("Library Size")), None)
+                    if row:  # first header-like row (>= 3 filled cells) in the first 15 rows of a sheet
                         out[f] = [str(c) for c in row]; break
-                else:
-                    out[f] = ["(no header row found)"]
             elif re.search(r"\.(txt|tsv|csv|tab)(\.gz)?$", f):
                 op = gzip.open if f.endswith(".gz") else open
                 with op(p, "rt", errors="replace") as h:
                     ln = h.readline()
-                    while ln.startswith(("#", "!")):  # skip comment lines (e.g. featureCounts command line)
+                    while ln.lstrip('"').startswith(("#", "!")):  # skip comment lines (e.g. featureCounts command line)
                         ln = h.readline()
                 out[f] = split_header(ln)
+            elif re.search(r"\.xls(\.gz)?$", f) and (gzip.open if f.endswith(".gz") else open)(p, "rb").read(4) == b"\xd0\xcf\x11\xe0":
+                op = gzip.open if f.endswith(".gz") else open  # old binary Excel (needs the xlrd package)
+                try:
+                    with op(p, "rb") as h:
+                        out[f] = [str(c) for c in pd.read_excel(h, engine="xlrd", nrows=0).columns]
+                except ImportError:
+                    out[f] = ["(old .xls: run 'pip install xlrd' in the ndad environment)"]
             else:  # other names (e.g. '.xls.gz' that is really text): read the first line if it looks like text
                 op = gzip.open if f.endswith(".gz") else open
                 with op(p, "rt", errors="replace") as h:
