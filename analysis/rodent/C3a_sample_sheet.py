@@ -63,6 +63,13 @@ def model_tokens(model, cls):
     return [re.compile(re.escape(t) if not t.startswith("\\") else t, re.I) for t in dict.fromkeys(toks)]
 
 
+def split_header(ln):
+    """Column names of a header line: tab-, else comma-, else space-separated; surrounding quotes removed."""
+    ln = ln.rstrip("\r\n")
+    parts = ln.split("\t") if "\t" in ln else ln.split(",") if "," in ln else ln.split()
+    return [x.strip().strip('"') for x in parts]
+
+
 def headers(gse):
     """Column names of each downloaded file (first line only; per-sample file names for RAW.tar)."""
     d = os.path.join(RAW, gse); out = {}
@@ -94,13 +101,13 @@ def headers(gse):
                     ln = h.readline()
                     while ln.startswith(("#", "!")):  # skip comment lines (e.g. featureCounts command line)
                         ln = h.readline()
-                out[f] = re.split(r"[\t,]", ln.rstrip("\n"))
+                out[f] = split_header(ln)
             else:  # other names (e.g. '.xls.gz' that is really text): read the first line if it looks like text
                 op = gzip.open if f.endswith(".gz") else open
                 with op(p, "rt", errors="replace") as h:
                     ln = h.readline(20000)
                 text = ln and sum(ch.isprintable() or ch in "\t\n" for ch in ln) / len(ln) > 0.95 and ("\t" in ln or "," in ln)
-                out[f] = re.split(r"[\t,]", ln.rstrip("\n")) if text else ["(binary: " + f.rsplit(".", 1)[-1] + ")"]
+                out[f] = split_header(ln) if text else ["(binary: " + f.rsplit(".", 1)[-1] + ")"]
         except Exception as e:
             out[f] = [f"(unreadable: {e.__class__.__name__})"]
     return out

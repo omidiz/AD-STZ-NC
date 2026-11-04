@@ -10,6 +10,7 @@ Outputs (commit both):
 
 Rule fields (c3_rules.py): C / K = regex for control / case samples, W = regex every sample must match first,
 CG = other GEO series that holds the controls, lanes = regex removed from titles so that lanes of one animal count once,
+fastq = True when GEO has no per-sample raw counts (counts will come from FASTQ), transposed = True for sample x gene tables,
 special = True for records that need their own handling (two-colour arrays, ENCODE controls in other series, missing column key),
 colkey = regex whose group 1, cut from the sample title, is the data-column name,
 meta = False when the GEO samples are not the analysis units (groups come from the data columns only),
@@ -45,6 +46,13 @@ def main():
         rules = {x["cell"]: x for x in RULES.get(r.Record, [])}
         for i, c in cells.iterrows():
             k = i + 1; rule = rules.get(k)
+            if rule and rule.get("transposed") and not a.meta_only:  # samples are rows: column names = first field of every line
+                import gzip
+                for f in list(H):
+                    if re.search(r"\.(txt|tsv|csv)(\.gz)?$", f):
+                        op = gzip.open if f.endswith(".gz") else open
+                        with op(os.path.join(os.path.expanduser("~/ndad_data/raw"), acc, f), "rt", errors="replace") as h:
+                            H[f] = [ln.split("\t" if "\t" in ln else ",")[0].strip().strip('"') for ln in h][1:]
             if rule and rule.get("special"):  # needs its own handling (see note); not counted here
                 chk.append({"Record": r.Record, "Cell": k, "Role": c.Cell_role, "Tissue": c.Tissue_code, "Expected": f"{c.n_control}v{c.n_case}",
                             "Meta": "", "Columns": "", "Status": "SPECIAL", "Note": rule.get("note", "")})
@@ -106,11 +114,14 @@ def main():
                 meta = "(columns)"
             ok_meta = meta == exp or meta == "(columns)"
             ok_col = a.meta_only or ncol == exp
+            later = rule and (rule.get("fastq") or rule.get("assign"))  # groups fixed now; data columns come later (FASTQ / C4)
             note = rule.get("note", "") if rule else ""
             if rule and dup.any():
                 note += f" {int(dup.sum())} samples matched both regexes (left out)."
             chk.append({"Record": r.Record, "Cell": k, "Role": c.Cell_role, "Tissue": c.Tissue_code, "Expected": exp, "Meta": meta,
-                        "Columns": "" if a.meta_only else ncol, "Status": "OK" if ok_meta and ok_col else "MISMATCH", "Note": note.strip()})
+                        "Columns": "" if a.meta_only else ncol,
+                        "Status": ("FASTQ" if rule.get("fastq") else "C4-ASSIGN") if later and ok_meta else "OK" if ok_meta and ok_col else "MISMATCH",
+                        "Note": note.strip()})
             for s in sel.itertuples():
                 dc = g2c.get(s.GSM, "")
                 rows.append({"Record": r.Record, "Cell": k, "Role": c.Cell_role, "Tissue": c.Tissue_code, "Group": s.Group,
@@ -123,7 +134,7 @@ def main():
     pd.DataFrame(rows).to_csv(HERE + "C3_samples.tsv", sep="\t", index=False)
     print(f"Written: {HERE}C3_samples.tsv and C3_check.tsv\n")
     print(K.Status.value_counts().to_string())
-    bad = K[~K.Status.isin(["OK", "DROPPED", "SPECIAL"])]
+    bad = K[~K.Status.isin(["OK", "DROPPED", "SPECIAL", "FASTQ", "C4-ASSIGN"])]
     if len(bad):
         print("\nTo fix:\n" + bad[["Record", "Cell", "Expected", "Meta", "Columns", "Status"]].head(60).to_string(index=False))
 

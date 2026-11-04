@@ -28,8 +28,8 @@ R("GSE113141", 1, C=r"^\d+C_WT_Water", K=r"^\d+C_APP_Water", note="MSX-3 arms no
 R("GSE113141", 2, C=r"^\d+H_WT_Water", K=r"^\d+H_APP_Water")
 R("GSE114910", 1, C=r"genotype: WT$", K=r"genotype: PS19$", note="C3aR-KO arms not used")
 R("GSE115188", 1, C=r"group: WW", K=r"group: NW", note="ethanol arms (WE, NE) not used")
-R("GSE115437", 1, C=r"^RNA-Seq WT", K=r"^RNA-Seq 5XFAD", note="GEO holds FPKM only -> counts from FASTQ")
-R("GSE119215", 1, C=r"genotype[^:]*: Ntg", K=r"genotype[^:]*: 5XFAD", CG="GSE119408",
+R("GSE115437", 1, fastq=True, C=r"^RNA-Seq WT", K=r"^RNA-Seq 5XFAD", note="GEO holds FPKM only -> counts from FASTQ")
+R("GSE119215", 1, transposed=True, C=r"genotype[^:]*: Ntg", K=r"genotype[^:]*: 5XFAD", CG="GSE119408",
   note="Ntg controls in GSE119408; matrices are sample x gene (transposed)")
 R("GSE129015", 1, C=r"^Control", K=r"^AD\b")
 R("GSE129051", 1, C=r"^Sham", K=r"^AD\b")
@@ -110,7 +110,7 @@ R("GSE242902", 2, C=r"^C57_\d+M", K=r"^P301S_\d+M")
 R("GSE243110", 1, C=r"^(?=.*genotype: WT)(?=.*\bnoSTIM\b)(?=.*treatment: VEH)", K=r"^(?=.*genotype: T41B)(?=.*\bnoSTIM\b)(?=.*treatment: VEH)",
   note="unstimulated vehicle slices; batch covariate")
 R("GSE243650", 1, C=r"^Littermate Controls", K=r"^rTg4510\s+\[", CC=r"^LM[FM]\d", KC=r"^C[FM]\d", note="3TC arm not used")
-R("GSE245658", 1, C=r"^WT_HP", K=r"^5xFAD_HP", note="light arms, meninges and LEC not used; GEO holds FPKM only -> counts from FASTQ")
+R("GSE245658", 1, fastq=True, C=r"^WT_HP", K=r"^5xFAD_HP", note="light arms, meninges and LEC not used; GEO holds FPKM only -> counts from FASTQ")
 R("GSE245979", 1, C=r"^WT\d", K=r"^Tg\d", F="WT_TG", note="DZ/DIB file not used")
 for k, t in ((1, "Cortex"), (2, "Hippocampus"), (3, "Brain_stem"), (4, "Hippocampus_Cortex")):
     R("GSE246244", k, W=rf"tissue: {t} \|\|", C=r"genotype: WT \|\| treatment: saline", K=r"genotype: 5xFAD \|\| treatment: saline", note="2E-treated arm not used")
@@ -133,7 +133,7 @@ R("GSE271286", 1, C=r"genotype: Wild-type", K=r"^(?=.*Tg-SwDI)(?=.*treatment: PB
 R("GSE272663", 1, C=r"^Wild-type; Hippocampus", K=r"^5xFAD; Hippocampus", note="Dp16 arms not used")
 R("GSE272691", 1, C=r"\|\| Wild-type; sample", K=r"\|\| 5xFAD; sample", note="Dp16 arms not used")
 R("GSE272694", 1, C=r"^HP_WT_Sham", K=r"^HP_5xFAD_Sham", note="tofacitinib and Dp16 arms not used")
-R("GSE272744", 1, C=r"^CG_WT", K=r"^CG_FAD", note="CG_ = standard libraries (AT_ = A-tailing/RNase R circRNA libraries, not used, as in GSE236683); FPKM only in GEO -> counts from FASTQ")
+R("GSE272744", 1, fastq=True, C=r"^CG_WT", K=r"^CG_FAD", note="CG_ = standard libraries (AT_ = A-tailing/RNase R circRNA libraries, not used, as in GSE236683); FPKM only in GEO -> counts from FASTQ")
 R("GSE274459", 1, C=r"treatment: WT", K=r"treatment: hTau$", CC=r'^"?WT_\d"?$', KC=r'^"?hTau_\d"?$', note="CgA-KO arm not used")
 R("GSE275435", 1, C=r"genotype: WT$", K=r"genotype: 5xFAD$", CC=r"^WT_[abc]$", KC=r"^5xFAD_[abc]$", note="Kcnip3-KO arms not used")
 R("GSE277245", 1, C=r"^(JZ|SQ)\d+-WT\d", K=r"^(JZ|SQ)\d+-WF\d", CC=r'^"?WT\d"?$', KC=r'^"?WF\d"?$',
@@ -146,7 +146,7 @@ R("GSE281803", 1, C=r"_Sham_", K=r"_STZSal_", CC=r"_Sham_", KC=r"_STZSal_", note
 R("GSE283678", 1, C=r"^GH_WT", K=r"^GH_Co", note="group-housed only; social-isolation and enriched-environment arms not used")
 R("GSE283790", 1, C=r"WT-mCherry", K=r"5xFAD-mCherry", note="columns are library letters (GEO description 'Library name'); i-betaARK arms not used")
 R("GSE286035", 1, C=r"^6m-WT", K=r"^6m-5xFAD", note="xlsx: notes above the header; raw counts in columns B-G")
-R("GSE286571", 1, C=r"WT, Control diet", K=r"3xTG, Control diet", note="GEO holds normalised counts only -> counts from FASTQ; ketogenic and MCT arms not used")
+R("GSE286571", 1, fastq=True, C=r"WT, Control diet", K=r"3xTG, Control diet", note="GEO holds normalised counts only -> counts from FASTQ; ketogenic and MCT arms not used")
 R("GSE290076", 1, meta=False, CC=r"_WT_CTX_PBS", KC=r"_FAD_CTX_IgG", note="GEO samples are barcoded pools; groups taken from the per-mouse columns; anti-CD38 arm not used")
 R("GSE290076", 2, meta=False, CC=r"_WT_HIPP_PBS", KC=r"_FAD_HIPP_IgG")
 R("GSE290305", 1, C=r"^Hippocampus_WT_W\d+_RNAseq", K=r"^Hippocampus_NLGF_W\d+_RNAseq", CC=r"^T\d+_WT_[FM]\d", KC=r"^T\d+_NLGF_[FM]\d",
@@ -166,12 +166,12 @@ R("GSE304521", 1, C=r"^Hippocampus, control (vehicle )?(female|male)", K=r"^Hipp
 R("GSE305471", 1, C=r"^NTg_[fm]", K=r"^PS19_[fm]", note="PS19 x Cx3cr1 arm not used")
 R("GSE306976", 1, C=r"genotype: WT", K=r"genotype: hAPP-J20", note="15 & 24 wk (batch); 'Read_Quantification_Summary' xlsx: check in C4 that it holds raw counts")
 R("GSE309404", 1, C=r"^NTg, Non-inj", K=r"^Tg, Non-inj", note="sIL10ra and sIL4r arms not used")
-R("GSE314708", 1, C=r"^WT_CX", K=r"^5xFAD_CX", note="processed csv holds fold changes and group averages: per-sample values only if present further right, else counts from FASTQ; TFEB arms not used")
-R("GSE314708", 2, C=r"^WT_HP", K=r"^5xFAD_HP")
+R("GSE314708", 1, fastq=True, C=r"^WT_CX", K=r"^5xFAD_CX", note="processed csv holds fold changes and group averages: per-sample values only if present further right, else counts from FASTQ; TFEB arms not used")
+R("GSE314708", 2, fastq=True, C=r"^WT_HP", K=r"^5xFAD_HP")
 R("GSE327618", 1, C=r"vehicle-injected WT", K=r"vehicle-injected 5xFAD", CC=r"^WT_Veh_\d", KC=r"^5xFAD_Veh_\d", note="QA arm not used")
 R("GSE329819", 1, C=r"^WT_NC_", K=r"^APP_NC_", CC=r"^WT_NC_C\d+_L_\w_count$", KC=r"^APP_NC_C\d+_L_\w_count$",
   note="'all_compare' file: per-sample count columns used; shRNA/OE arms not used")
-R("GSE333191", 1, C=r"genotype: WT", K=r"genotype: PS19\+/-", note="GEO holds normalised values ('.norm') -> counts from FASTQ")
+R("GSE333191", 1, fastq=True, C=r"genotype: WT", K=r"genotype: PS19\+/-", note="GEO holds normalised values ('.norm') -> counts from FASTQ")
 R("GSE342347", 1, C=r"^Brain, WT, vehicle", K=r"^Brain, 5xFAD, vehicle", CC=r'^"?WT_', KC=r'^"?TG_', note="itaconate arm (ITA_) not used")
 R("GSE347042", 1, C=r", HPC, WT, shScr,", K=r", HPC, 5xFAD, shScr,", note="AAV-shScramble arms; human samples and H2A.Z.1-KD arms not used; batch covariate")
 R("GSE36237", 1, C=r"^(?=.*tissue: Hippocampus)(?=.*genotype[^:]*: Tg-)(?=.*Vehicle)", K=r"^(?=.*tissue: Hippocampus)(?=.*genotype[^:]*: Tg\+)(?=.*Vehicle)", note="PDE9-inhibitor arms not used")
@@ -201,9 +201,9 @@ R("GSE106643", 1, C=r"^OB_WT_", K=r"^OB_TG", note="2 & 6 mo")
 R("GSE109226", 1, C=r"genotype[^:]*: wildtype", K=r"genotype[^:]*: P301S mouse", note="TIA1-het arms not used")
 for k, (t, case, ctl, lib) in enumerate([(t, c, ctl, lib) for lib in ("mRNA", "miRNA") for c, ctl in (("Nic", "TA"), ("NAWD", "TA"), ("NLWD", "TAL"))
                                          for t in ("MHb", "IPN", "NAc")], 1):
-    R("GSE117069", k, C=rf"^{t}_{lib}_{ctl}\d", K=rf"^{t}_{lib}_{case}\d",
+    R("GSE117069", k, fastq=True, C=rf"^{t}_{lib}_{ctl}\d", K=rf"^{t}_{lib}_{case}\d",
       note="GEO holds DE tables only -> counts from FASTQ" if k == 1 else "")
-R("GSE118523", 1, C=r"genotype: non-transgenic", K=r"genotype: transgenic \(TAU58/2\)", note="3 & 10 mo; GEO holds FPKM only -> counts from FASTQ")
+R("GSE118523", 1, fastq=True, C=r"genotype: non-transgenic", K=r"genotype: transgenic \(TAU58/2\)", note="3 & 10 mo; GEO holds FPKM only -> counts from FASTQ")
 R("GSE118628", 1, C=r"^FS\d+_TREM2\+/\+", K=r"^FS\d+_P301S\+ TREM2\+/\+", note="TREM2+/- and -/- arms not used")
 R("GSE119756", 1, C=r"^(?=.*genotype[^:]*: wild type)(?=.*treatment: untreated)", K=r"^(?=.*genotype[^:]*: transgenic)(?=.*treatment: untreated)", note="DO1 arms not used")
 R("GSE121264", 1, C=r"^Cortex-Non-Veh", K=r"^Cortex-rTg\d+-Veh", note="doxycycline arms not used")
@@ -226,7 +226,7 @@ R("GSE181547", 2, C=r"withdrawal (saline|slaine)", K=r"withdrawal nicotine", not
 R("GSE185407", 1, C=r"^Male_NonTg_Vehicle", K=r"^Male_Tg_Vehicle", note="NovaSeq (GPL24247) male subset; antibiotic arms not used")
 R("GSE198013", 1, W=r"cell type: na", C=r"genotype: ikbkb\+/\+$", K=r"genotype: ikbkb\+/\+;P301S\+$", note="Ikbkb-KO and CA arms not used")
 R("GSE198013", 2, C=r"^(?=.*adult microglia)(?=.*genotype: (WT|NTG))", K=r"^(?=.*adult microglia)(?=.*genotype: P301S\+$)")
-R("GSE198667", 1, C=r"genotype: nontransgenic", K=r"genotype: By line of tau SPAM", note="2/4/6 mo; GEO holds DE tables only -> counts from FASTQ")
+R("GSE198667", 1, fastq=True, C=r"genotype: nontransgenic", K=r"genotype: By line of tau SPAM", note="2/4/6 mo; GEO holds DE tables only -> counts from FASTQ")
 # ---- records that need their own handling ----
 R("GSE219384", 1, special=True, note="ENCODE (Wold lab): 5xFAD x CAST F1 here, B6CASTF1/J controls in GSE219551; map by ENCODE donor/biosample in C4")
 R("GSE220012", 1, special=True, note="ENCODE (Wold lab): controls in GSE219462; map by ENCODE donor/biosample in C4")
