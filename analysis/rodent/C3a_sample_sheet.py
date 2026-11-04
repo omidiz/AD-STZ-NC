@@ -70,6 +70,42 @@ def split_header(ln):
     return [x.strip().strip('"') for x in parts]
 
 
+def best_row(rows):
+    """Header row of a sheet: among its first 15 rows, the one with the most filled cells (formula rows skipped)."""
+    rows = [r for r in rows if not any(str(c).startswith("=") for c in r if c is not None)]
+    return max(rows, key=lambda r: sum(c not in (None, "") for c in r), default=None)
+
+
+def xlsx_header(p):
+    import openpyxl
+    for ro in (True, False):  # read-only mode misses rows in some files: retry with a full load
+        try:
+            wb = openpyxl.load_workbook(p, read_only=ro)
+            row = best_row([list(r) for r in wb.worksheets[0].iter_rows(max_row=15, values_only=True)])
+            if row and sum(c is not None for c in row) >= 3:
+                return [str(c) for c in row]
+        except Exception:
+            pass
+    import zipfile, xml.etree.ElementTree as ET  # last resort: read the sheet XML directly
+    ns = "{http://schemas.openxmlformats.org/spreadsheetml/2006/main}"
+    with zipfile.ZipFile(p) as z:
+        ss = [("".join(t.text or "" for t in si.iter(ns + "t"))) for si in ET.fromstring(z.read("xl/sharedStrings.xml")).iter(ns + "si")] \
+            if "xl/sharedStrings.xml" in z.namelist() else []
+        sheet = sorted(n for n in z.namelist() if n.startswith("xl/worksheets/sheet"))[0]
+        rows = []
+        for r in ET.fromstring(z.read(sheet)).iter(ns + "row"):
+            vals = []
+            for c in r.iter(ns + "c"):
+                v = c.find(ns + "v"); t = c.get("t")
+                vals.append(ss[int(v.text)] if t == "s" and v is not None else (v.text if v is not None else
+                            "".join(x.text or "" for x in c.iter(ns + "t")) or None))
+            rows.append(vals)
+            if len(rows) >= 15:
+                break
+    row = best_row(rows)
+    return [str(c) for c in row] if row else ["(no header row found)"]
+
+
 def headers(gse):
     """Column names of each downloaded file (first line only; per-sample file names for RAW.tar)."""
     d = os.path.join(RAW, gse); out = {}
@@ -88,13 +124,7 @@ def headers(gse):
                             out[f] = [x.strip('"') for x in ln.rstrip("\n").split("\t")[1:]]; break
             elif re.search(r"\.xlsx?$", f):
                 import openpyxl
-                out[f] = ["(no header row found)"]
-                for ro in (True, False):  # read-only mode misses rows in some files: retry with a full load
-                    wb = openpyxl.load_workbook(p, read_only=ro)
-                    row = next((r for ws in wb.worksheets for r in ws.iter_rows(max_row=15, values_only=True)
-                                if sum(c is not None for c in r) >= 3 and not str(r[0] or "").startswith("Library Size")), None)
-                    if row:  # first header-like row (>= 3 filled cells) in the first 15 rows of a sheet
-                        out[f] = [str(c) for c in row]; break
+                out[f] = xlsx_header(p)
             elif re.search(r"\.(txt|tsv|csv|tab)(\.gz)?$", f):
                 op = gzip.open if f.endswith(".gz") else open
                 with op(p, "rt", errors="replace") as h:
@@ -129,7 +159,7 @@ def match_column(s, H):
     keys = re.findall(r"(?:Library name|[Cc]olumn name[^:]*):\s*(.+?)\s*(?=[Cc]olumn name|$)", s.description)
     for key in keys + [k.split()[0] for k in keys if k.split()]:  # explicit column key in the description (whole value, then its first word)
         for f, cols in H.items():
-            hit = [c for c in cols if norm(c) == norm(key)]
+            hit = [c for c in cols if norm(c) == norm(key) or re.search(rf"(^|[^0-9A-Za-z]){re.escape(key)}$", c)]
             if len(hit) == 1:
                 return f"{f}::{hit[0]}", "key"
     for how, text in (("title", s.title), ("description", s.description)):

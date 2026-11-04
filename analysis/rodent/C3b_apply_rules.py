@@ -10,6 +10,7 @@ Outputs (commit both):
 
 Rule fields (c3_rules.py): C / K = regex for control / case samples, W = regex every sample must match first,
 CG = other GEO series that holds the controls, lanes = regex removed from titles so that lanes of one animal count once,
+exclude = list of GSMs left out, expect = 'NvN' accepted after such exclusions,
 expect_cols = 'NvN' when the data file holds fewer samples than GEO (accepted, noted),
 fastq = True when GEO has no per-sample raw counts (counts will come from FASTQ), transposed = True for sample x gene tables,
 special = True for records that need their own handling (two-colour arrays, ENCODE controls in other series, missing column key),
@@ -70,6 +71,8 @@ def main():
             if rule:
                 src = "rule"
                 pool = S[S.GSE.isin([acc] + ([rule["CG"]] if rule.get("CG") else []))]
+                if rule.get("exclude"):  # single samples left out (e.g. contradictory GEO metadata)
+                    pool = pool[~pool.GSM.isin(rule["exclude"])]
                 if rule.get("W"):
                     pool = pool[pool.F.str.contains(rule["W"], case=False, regex=True)]
                 g = pd.concat([pool[pool.F.str.contains(rule["C"], case=False, regex=True)].assign(Group="control"),
@@ -119,8 +122,8 @@ def main():
             exp = f"{c.n_control}v{c.n_case}"
             if rule and rule.get("meta") is False:  # groups only in the data columns (e.g. GEO samples are pools)
                 meta = "(columns)"
-            ok_meta = meta == exp or meta == "(columns)"
-            ok_col = a.meta_only or ncol == exp or (rule and ncol == rule.get("expect_cols"))  # expect_cols: the data file holds fewer samples
+            ok_meta = meta == exp or meta == "(columns)" or (rule and meta == rule.get("expect"))  # expect: accepted n after exclusions
+            ok_col = a.meta_only or ncol == exp or (rule and ncol in (rule.get("expect_cols"), rule.get("expect")))  # expect_cols: the data file holds fewer samples
             later = rule and (rule.get("fastq") or rule.get("assign"))  # groups fixed now; data columns come later (FASTQ / C4)
             note = rule.get("note", "") if rule else ""
             if rule and dup.any():

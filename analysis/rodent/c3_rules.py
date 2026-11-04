@@ -149,11 +149,11 @@ R("GSE283678", 1, C=r"^GH_WT", K=r"^GH_Co", note="group-housed only; social-isol
 R("GSE283790", 1, C=r"WT-mCherry", K=r"5xFAD-mCherry", note="columns are library letters (GEO description 'Library name'); i-betaARK arms not used")
 R("GSE286035", 1, C=r"^6m-WT", K=r"^6m-5xFAD", note="xlsx: notes above the header; raw counts in columns B-G")
 R("GSE286571", 1, fastq=True, C=r"WT, Control diet", K=r"3xTG, Control diet", note="GEO holds normalised counts only -> counts from FASTQ; ketogenic and MCT arms not used")
-R("GSE290076", 1, meta=False, CC=r"_WT_CTX_PBS", KC=r"_FAD_CTX_IgG", note="GEO samples are barcoded pools; groups taken from the per-mouse columns; anti-CD38 arm not used")
-R("GSE290076", 2, meta=False, CC=r"_WT_HIPP_PBS", KC=r"_FAD_HIPP_IgG")
+R("GSE290076", 1, meta=False, CC=r"_WT_CTX_PBS", KC=r"_FAD_CTX_IgG", expect_cols="9v8", note="GEO samples are barcoded pools; groups from the per-mouse columns (9 v 8 CTX, 8 v 8 HIP; inventory n came from the pool descriptions); anti-CD38 arm not used")
+R("GSE290076", 2, meta=False, CC=r"_WT_HIPP_PBS", KC=r"_FAD_HIPP_IgG", expect_cols="8v8")
 R("GSE290305", 1, C=r"^Hippocampus_WT_W\d+_RNAseq", K=r"^Hippocampus_NLGF_W\d+_RNAseq", CC=r"^T\d+_WT_[FM]\d", KC=r"^T\d+_NLGF_[FM]\d",
   note="3/8/24 wk; age and sex covariates")
-R("GSE290949", 1, C=r"^Hippocampus of WT mouse", K=r"^Hippocampus of AD mouse")
+R("GSE290949", 1, C=r"^Hippocampus of WT mouse", K=r"^Hippocampus of AD mouse", CC=r"^WT\d_Aligned", KC=r"^AD\d_Aligned")
 R("GSE294261", 1, C=r"^male-WT-PBS", K=r"^male-WT-Tau", note="ACSS2-KO arms and females not used")
 R("GSE294331", 1, C=r"^PBS injected control diet", K=r"^Tau injected control diet", note="acetate-diet arms not used")
 R("GSE294816", 1, C=r"^(?=.*p16 ge\w*: wildtype)(?=.*ps19 ge\w*: wildtype)", K=r"^(?=.*p16 ge\w*: wildtype)(?=.*ps19 ge\w*: PS19)", note="p16-KO arms not used")
@@ -171,7 +171,7 @@ R("GSE309404", 1, C=r"^NTg, Non-inj", K=r"^Tg, Non-inj", note="sIL10ra and sIL4r
 R("GSE314708", 1, fastq=True, C=r"^WT_CX", K=r"^5xFAD_CX", note="processed csv holds fold changes and group averages: per-sample values only if present further right, else counts from FASTQ; TFEB arms not used")
 R("GSE314708", 2, fastq=True, C=r"^WT_HP", K=r"^5xFAD_HP")
 R("GSE327618", 1, C=r"vehicle-injected WT", K=r"vehicle-injected 5xFAD", CC=r"^WT_Veh_\d", KC=r"^5xFAD_Veh_\d", note="QA arm not used")
-R("GSE329819", 1, C=r"^WT_NC_", K=r"^APP_NC_", CC=r"^WT_NC_C\d+_L_\w_count$", KC=r"^APP_NC_C\d+_L_\w_count$",
+R("GSE329819", 1, C=r"^WT_NC_", K=r"^APP_NC_", CC=r"^WT_NC_C\d+_L_H_count$", KC=r"^APP_NC_C\d+_L_H_count$",
   note="'all_compare' file: per-sample count columns used; shRNA/OE arms not used")
 R("GSE333191", 1, fastq=True, C=r"genotype: WT", K=r"genotype: PS19\+/-", note="GEO holds normalised values ('.norm') -> counts from FASTQ")
 R("GSE342347", 1, C=r"^Brain, WT, vehicle", K=r"^Brain, 5xFAD, vehicle", CC=r'^"?WT_', KC=r'^"?TG_', note="itaconate arm (ITA_) not used")
@@ -196,7 +196,7 @@ R("GSE77574", 1, C=r"genotype: WT_WT", K=r"genotype: WT_5xfAD", note="Rag2-KO ar
 R("GSE89979", 1, C=r"^Mouse WT \(PS19\)", K=r"^Mouse Tau Tg \(PS19\)", note="3/6/9/12 mo; age covariate")
 for k, t in ((1, "hippocampus"), (2, "cortex"), (3, "cerebellum"), (4, "stem")):
     R("GSE90693", k, W=rf"tissue: {t}", C=r"transgenic: Wt", K=r"transgenic: Tg", note="FVB/B6/DBA F1 (strain covariate); 3 & 6 mo")
-R("GSE93678", 1, C=r"Hippocampus, WT, vehicle", K=r"Hippocampus, AD, vehicle", CC=r"tags/WT_\d\b", KC=r"tags/AD_\d\b",
+R("GSE93678", 1, C=r"Hippocampus, WT, vehicle", K=r"Hippocampus, AD, vehicle", CC=r"^tags/WT_\d \(", KC=r"^tags/AD_\d \(",
   note="HOMER table: per-sample tag-count columns; CAD-31 arms (_031_) not used")
 R("GSE104775", 1, C=r"genotype: WT", K=r"genotype: 5xFAD( \|\||$)", note="BAC-TREM2 arms not used; age and sex covariates")
 R("GSE106643", 1, C=r"^OB_WT_", K=r"^OB_TG", note="2 & 6 mo")
@@ -249,8 +249,8 @@ R("GSE272662", 1, C=r"^Wild-type; Cortex", K=r"^5xFAD; Cortex", note="Dp16 arms 
 R("GSE272690", 1, C=r"\|\| Wild-type; sample", K=r"\|\| 5xFAD; sample", note="Dp16 arms not used")
 R("GSE272693", 1, C=r"^CX_WT_Sham", K=r"^CX_5xFAD_Sham", note="tofacitinib and Dp16 arms not used")
 R("GSE280272", 1, C=r"C57BL/6, saline", K=r"C57BL/6, nicotine", note="caffeine and arecoline arms not used; animal mapping pending (Screen 3)")
-R("GSE292277", 1, C=r"^(?=.*genotype: NTG)(?=.*treatment: sham)", K=r"^(?=.*genotype: TG)(?=.*treatment: sham)",
-  note="sepsis arms not used; 7 d + 3 mo (time covariate); column names differ from GEO library names: map in C4")
+R("GSE292277", 1, C=r"^(?=.*genotype: NTG)(?=.*treatment: sham)", K=r"^(?=.*genotype: TG)(?=.*treatment: sham)", exclude=["GSM8855398"], expect="12v11",
+  note="sepsis arms not used; 7 d + 3 mo (time covariate); GSM8855398 (Tg sham) left out: GEO gives it the library name of an NTg sepsis sample")
 R("GSE31372", 1, C=r"^Control_Day", K=r"^TgCRND8_Day", note="70/80/150 d; age covariate")
 R("GSE314950", 1, C=r"^(?=.*Pre-IP)(?=.*treatment: EYFP)", K=r"^(?=.*Pre-IP)(?=.*treatment: Tau)", note="total brainstem (pre-IP)")
 R("GSE314950", 2, C=r"^(?=.*Immunoprecipitate)(?=.*treatment: EYFP)", K=r"^(?=.*Immunoprecipitate)(?=.*treatment: Tau)", note="LC TRAP (IP)")
