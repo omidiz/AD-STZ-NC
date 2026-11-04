@@ -84,10 +84,16 @@ def gene_index(df, sample_cols):
     return df.iloc[:, 0].astype(str)
 
 
+_tars = {}
+
+
 def from_tar(p, member):
-    """One per-sample file inside a GEO RAW.tar: gene -> count."""
-    with tarfile.open(p) as t:
-        data = t.extractfile(member).read()
+    """One per-sample file inside a GEO RAW.tar: gene -> count. The archive is indexed once (no re-scan per sample)."""
+    if p not in _tars:
+        t = tarfile.open(p)
+        _tars[p] = (t, {m.name: m for m in t.getmembers()})
+    t, idx = _tars[p]
+    data = t.extractfile(idx[member]).read()
     if member.endswith(".gz"):
         data = gzip.decompress(data)
     text = data.decode("utf-8", "replace")
@@ -144,6 +150,7 @@ def main():
     cells, qc = [], []
     for c in K.itertuples():
         acc = c.Record.split(":")[0]
+        print(f"{c.Record}__c{c.Cell} ...", end="\r", flush=True)  # shows which cell is being read
         cid = f"{c.Record.replace(':', '_')}__c{c.Cell}"
         s = S[(S.Record == c.Record) & (S.Cell == c.Cell) & (S.Data_column != "")].drop_duplicates("Data_column")
         rule = {r["cell"]: r for r in RULES.get(c.Record, [])}.get(int(c.Cell), {})
@@ -208,6 +215,8 @@ def main():
             row.update({"Status": f"ERROR {e.__class__.__name__}: {str(e)[:150]}"})
         cells.append(row)
         print(f"{cid:28s} {row.get('Status')}", flush=True)
+        if len(_cache) > 20:  # keep memory bounded
+            _cache.clear()
     C = pd.DataFrame(cells)
     C.to_csv(HERE + "C4a_cells.tsv", sep="\t", index=False)
     pd.DataFrame(qc).to_csv(HERE + "C4a_samples_qc.tsv", sep="\t", index=False)
