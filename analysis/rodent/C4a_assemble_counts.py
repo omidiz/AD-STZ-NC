@@ -127,8 +127,11 @@ def from_tar(p, member):
     elif df.shape[1] == 4 and len(numeric) == 3:  # STAR ReadsPerGene: unstranded unless clearly stranded
         s = df[numeric].sum()
         col = numeric[1] if s.iloc[1] > 4 * s.iloc[2] else numeric[2] if s.iloc[2] > 4 * s.iloc[1] else numeric[0]
-    else:
-        col = numeric[-1]  # htseq / featureCounts per sample: the last numeric column holds the counts
+    else:  # a column named like counts, else the integer-valued numeric column with the largest total (not FPKM / TPM / length)
+        named = [c for c in numeric if re.search(r"count|reads", str(c), re.I) and not re.search(r"fpkm|tpm|rpkm|norm", str(c), re.I)]
+        ints = [c for c in numeric if (df[c].dropna() == df[c].dropna().round()).mean() > 0.99
+                and not re.search(r"length|start|end|^len$|width", str(c), re.I)]
+        col = named[0] if named else max(ints, key=lambda c: df[c].sum()) if ints else numeric[-1]
     return pd.Series(pd.to_numeric(df[col], errors="coerce").values, index=df.iloc[:, 0].astype(str).values)
 
 

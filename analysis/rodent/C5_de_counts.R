@@ -56,6 +56,8 @@ one_cell <- function(cid) {
     X <- read.delim(gzfile(file.path(d, "counts.tsv.gz")), row.names = 1, check.names = FALSE)
     S <- read.delim(file.path(d, "samples.tsv"), colClasses = "character")
     S <- S[match(colnames(X), S$Sample), ]
+    empty <- colSums(X) == 0  # a sample whose column is empty in the author file cannot be analysed
+    X <- X[, !empty, drop = FALSE]; S <- S[!empty, ]
     group <- factor(S$Group, levels = c("control", "case"))
     note <- tolower(if (is.na(note_of[cid])) "" else note_of[cid])
     cand <- c(sex = "^(sex|gender)$")
@@ -87,7 +89,8 @@ one_cell <- function(cid) {
     write.table(tab, gzfile(out), sep = "\t", quote = FALSE, row.names = FALSE)
     n0 <- sum(group == "control"); n1 <- sum(group == "case")
     data.frame(Cell_id = cid, n_control = n0, n_case = n1, N_eff = round(4 / (1 / n0 + 1 / n1), 2),
-               Genes_tested = nrow(tab), Covariates = paste(used, collapse = ";"), Dropped = paste(dropped, collapse = ";"),
+               Genes_tested = nrow(tab), Covariates = paste(used, collapse = ";"),
+               Dropped = paste(c(dropped, if (any(empty)) paste0("samples with empty column:", sum(empty))), collapse = ";"),
                FDR05 = sum(tab$FDR < 0.05), pi0 = round(propTrueNull(tab$P), 3), Status = "done")
   }, error = function(e) data.frame(Cell_id = cid, n_control = NA, n_case = NA, N_eff = NA, Genes_tested = NA,
                                     Covariates = "", Dropped = "", FDR05 = NA, pi0 = NA, Status = paste("ERROR", conditionMessage(e))))
