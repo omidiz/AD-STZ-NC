@@ -57,7 +57,7 @@ R("GSE149661", 1, C=r"_WTPBS", K=r"_APPPS1PBS", CC=r"_WTPBS_counts", KC=r"_APPPS
 R("GSE152539", 1, C=r"^wild-type mouse fed with control diet", K=r"^App\[NL-F/NL-F\] mouse fed with control diet", note="high-fat arms not used")
 R("GSE153109", 1, C=r"WT control", K=r"^APP control", note="anti-miR arm not used")
 R("GSE160151", 1, C=r"treatment: (HA )?control$", K=r"treatment: PS19 (transgene|control)$", note="Lsd1 and rescue arms not used; cohort covariate")
-R("GSE161848", 1, C=r"^N-Tg Vehicle", K=r"^Tg Vehicle", note="TPPU arm not used")
+R("GSE161848", 1, drop=True, C=r"^N-Tg Vehicle", K=r"^Tg Vehicle", note="NanoString nCounter panel (GPL28383): targeted panel, not genome-wide -> supporting only (PANEL), not in the DE meta-analysis")
 R("GSE163878", 1, C=r"^WT_\d", K=r"^TG_\d", assign="transgene",
   note="count columns are Sample1-8 with no key to the GEO samples: genotype from App transgene expression in C4")
 R("GSE164798", 1, C=r"^Brain WT sedentary", K=r"^Brain 5xFAD sedentary", CC=r"_wt_A_", KC=r"_tg_A_",
