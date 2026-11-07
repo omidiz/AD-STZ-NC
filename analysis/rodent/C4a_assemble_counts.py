@@ -36,6 +36,7 @@ SEXGENES = {"Xist": ["XIST", "ENSMUSG00000086503"],
 _cache = {}
 S = G = None
 RESUME = False
+REDO = set()
 
 
 def find(acc, rec, fname):
@@ -51,23 +52,28 @@ def best_header_index(rows):
     return int(np.argmax(filled)) if filled else 0
 
 
-def read_table(p):
-    """Whole table of a text / xlsx / old xls file, header row found as in C3a."""
-    if p in _cache:
-        return _cache[p]
-    if re.search(r"\.xlsx$", p):
-        try:
-            head = pd.read_excel(p, header=None, nrows=15)
-            df = pd.read_excel(p, header=best_header_index(head.values.tolist()))
-        except Exception:  # some files only open with the calamine reader (pip install python-calamine)
-            head = pd.read_excel(p, header=None, nrows=15, engine="calamine")
-            df = pd.read_excel(p, header=best_header_index(head.values.tolist()), engine="calamine")
-    elif re.search(r"\.xls(\.gz)?$", p):
-        op = gzip.open if p.endswith(".gz") else open
-        with op(p, "rb") as h:
-            raw = io.BytesIO(h.read())
-        head = pd.read_excel(raw, header=None, nrows=15, engine="xlrd"); raw.seek(0)
-        df = pd.read_excel(raw, header=best_header_index(head.values.tolist()), engine="xlrd")
+def read_table(p, want=()):
+    """Whole table of a text / xlsx / old xls file. For Excel, the header row is the row (of the first 15) that holds the
+    wanted sample columns (pandas reads formula cells as numbers, so a 'library size' row can look like a header)."""
+    key = (p, tuple(sorted(want)))
+    if key in _cache:
+        return _cache[key]
+    if re.search(r"\.xlsx$|\.xls(\.gz)?$", p):
+        if p.endswith(".xlsx"):
+            src, kw = p, {}
+            try:
+                head = pd.read_excel(src, header=None, nrows=15)
+            except Exception:  # some files only open with the calamine reader (pip install python-calamine)
+                kw = {"engine": "calamine"}; head = pd.read_excel(src, header=None, nrows=15, **kw)
+        else:
+            op = gzip.open if p.endswith(".gz") else open
+            with op(p, "rb") as h:
+                src = io.BytesIO(h.read())
+            kw = {"engine": "xlrd"}; head = pd.read_excel(src, header=None, nrows=15, **kw); src.seek(0)
+        rows = head.astype(object).where(head.notna(), None).values.tolist()
+        hits = [sum(str(c).strip() in want for c in r) for r in rows]
+        hrow = int(np.argmax(hits)) if want and max(hits) > 0 else best_header_index(rows)
+        df = pd.read_excel(src, header=hrow, **kw)
     else:
         op = gzip.open if p.endswith(".gz") else open
         with op(p, "rt", errors="replace") as h:
@@ -79,7 +85,7 @@ def read_table(p):
         sep = "\t" if "\t" in hl else "," if "," in hl else r"\s+"
         df = pd.read_csv(io.StringIO("".join(lines[skip:])), sep=sep, low_memory=False)
     df.columns = [str(c).strip().strip('"') for c in df.columns]
-    _cache[p] = df
+    _cache[key] = df
     return df
 
 
@@ -166,7 +172,7 @@ def do_cell(c):
             if f.endswith(".tar"):
                 cols[dc.Data_column] = from_tar(p, col)
             else:
-                df = read_table(p)
+                df = read_table(p, set(s.Data_column.str.split("::", n=1).str[1]))
                 if rule.get("transposed"):
                     df = df.set_index(df.columns[0]).T
                     cols[dc.Data_column] = pd.to_numeric(df[col], errors="coerce")
@@ -179,7 +185,7 @@ def do_cell(c):
                     cols[dc.Data_column] = pd.Series(pd.to_numeric(x, errors="coerce").values, index=gi.values)
         M = pd.DataFrame({k: v[~v.index.duplicated()] for k, v in cols.items()}).dropna(how="all")
         M = M[~M.index.str.match(r"^(__|N_)")].fillna(0)
-        if rule.get("lanes"):  # lanes of one animal summed
+        if rule.get("lanes") and (s.GSM != "").all():  # lanes of one animal summed (author files: one column per animal already)
             unit = s.set_index("Data_column").Title.str.replace(rule["lanes"], "", regex=True)
             M = M.T.groupby(unit.reindex(M.columns).values).sum().T
             grp = s.assign(U=s.Title.str.replace(rule["lanes"], "", regex=True)).drop_duplicates("U").set_index("U").Group
@@ -187,8 +193,10 @@ def do_cell(c):
             grp = s.set_index("Data_column").Group
         grp = grp.reindex(M.columns)
         integer = float((M.values == np.round(M.values)).mean())
-        raw = integer > 0.99 or (integer > 0.5 and M.values.max() > 1000)  # RSEM expected counts are allowed (rounded later)
         lib = M.sum()
+        tpm_like = bool(np.allclose(lib[lib > 0], 1e6, rtol=0.02))  # every sample sums to one million: TPM, not counts
+        raw = (integer > 0.99 or (lib.median() > 2e6 and not tpm_like and float((M.values < 0).mean()) == 0)) \
+            and M.values.max() > 50  # integers, or expected counts (RSEM / salmon, rounded later); log or FPKM values fail
         ok = lib > 0
         logcpm = np.log2(M.loc[:, ok] / lib[ok] * 1e6 + 1)
         top = logcpm.loc[logcpm.mean(axis=1).sort_values().index[-2000:]]
@@ -209,7 +217,7 @@ def do_cell(c):
                        "Median_cor": round(float(cor.get(col, np.nan)), 3), "Outlier_flag": bool(outl.get(col, False)),
                        "Sex_GEO": gs, "Sex_data": sx.get(col, ""), "Sex_mismatch": bool(gs and sx.get(col, "") in ("M", "F") and gs != sx.get(col))})
         n = f"{(grp == 'control').sum()}v{(grp == 'case').sum()}"
-        row.update({"Genes": M.shape[0], "N_data": n, "Integer_share": round(integer, 3), "Raw_counts": raw,
+        row.update({"Genes": M.shape[0], "N_data": n, "Integer_share": round(integer, 3), "Raw_counts": raw, "TPM_like": tpm_like,
                     "Lib_min": int(lib.min()), "Lib_median": int(lib.median()), "Outliers": int(outl.sum()),
                     "Sex_mismatch": sum(q["Sex_mismatch"] for q in qc if q["Cell_id"] == cid),
                     "Status": "ready" if raw and n == c.Expected or (raw and rule.get("expect_cols") == n) or (raw and rule.get("expect") == n)
@@ -227,7 +235,7 @@ def do_record(cs):
     for c in cs:
         cid = f"{c.Record.replace(':', '_')}__c{c.Cell}"
         rep = os.path.join(OUT, cid, "report.json")
-        if RESUME and os.path.exists(rep):
+        if RESUME and os.path.exists(rep) and c.Record not in REDO:
             with open(rep) as h:
                 d = json.load(h)
             out.append((d["row"], d["qc"]))
@@ -244,7 +252,9 @@ def main():
     ap.add_argument("--jobs", type=int, default=os.cpu_count() or 1, help="parallel workers (default: all CPU cores)")
     ap.add_argument("--resume", action="store_true", help="keep cells already done (report.json present)")
     ap.add_argument("--skip", default="", help="comma list of records to leave out of this run")
+    ap.add_argument("--redo", default="", help="comma list of records to recompute even with --resume")
     a = ap.parse_args(); RESUME = a.resume
+    REDO.update(x for x in a.redo.split(",") if x)
     K = pd.read_csv(HERE + "C3_check.tsv", sep="\t", dtype=str).fillna("")
     S = pd.read_csv(HERE + "C3_samples.tsv", sep="\t", dtype=str).fillna("")
     P = pd.read_csv(HERE + "C2a_file_plan.tsv", sep="\t", dtype=str).fillna("").set_index("Record")
