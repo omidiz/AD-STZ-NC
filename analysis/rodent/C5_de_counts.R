@@ -1,5 +1,5 @@
 # C5 - differential expression per analysis cell, RNA-seq counts (protocol 8: limma-voom primary; DESeq2 sensitivity later).
-# Input: the cells C4a marked 'ready' (~/ndad_data/cells/<cell>/counts.tsv.gz + samples.tsv).
+# Input: the cells C4a / C4c marked 'ready' (~/ndad_data/cells/<cell>/counts.tsv.gz + samples.tsv).
 # Per cell: filterByExpr -> TMM -> voom -> lmFit -> eBayes; contrast case v control.
 # Stored per gene: logFC, SE, t, df, two-sided p, both one-sided p (up / down), BH FDR, mean log-CPM.
 #
@@ -26,7 +26,11 @@ cells_dir <- path.expand("~/ndad_data/cells")
 
 C4 <- read.delim(file.path(here, "C4a_cells.tsv"), colClasses = "character")
 C3 <- read.delim(file.path(here, "C3_check.tsv"), colClasses = "character")
-C4 <- C4[C4$Status == "ready", ]
+C4 <- C4[C4$Status == "ready", "Cell_id", drop = FALSE]
+if (file.exists(file.path(here, "C4c_cells.tsv"))) {  # cells built from sources outside GEO (C4c)
+  C4x <- read.delim(file.path(here, "C4c_cells.tsv"), colClasses = "character")
+  C4 <- rbind(C4, C4x[C4x$Status == "ready", "Cell_id", drop = FALSE])
+}
 if (one != "") C4 <- C4[C4$Cell_id == one, ]
 C3$Cell_id <- paste0(gsub(":", "_", C3$Record), "__c", C3$Cell)
 note_of <- setNames(C3$Note, C3$Cell_id)
