@@ -99,7 +99,8 @@ def main():
     old = HERE + "C4c_cells.tsv"
     if os.path.exists(old):  # keep rows written by C4c_smokingMouse.R
         O = pd.read_csv(old, sep="\t", dtype=str)
-        C = pd.concat([O[~O.Cell_id.isin(C.Cell_id)], C.astype(str)])
+        O = O[~O.Cell_id.isin(C.Cell_id) & ~O.Status.str.startswith("ERROR")]  # old error rows are not kept
+        C = pd.concat([O, C.astype(str)])
     C.to_csv(old, sep="\t", index=False)
     print(C.to_string(index=False))
 
