@@ -89,17 +89,36 @@ def read_table(p, want=()):
     return df
 
 
+GENEID = re.compile(r"^(ENS[A-Z]*[GT]\d+|[A-Za-z][\w\-.:|()/]*)$")
+
+
+def id_score(v):
+    """How much a column looks like gene IDs: share of unique values x share of values with a letter in ID form."""
+    v = pd.Series(v).astype(str).str.strip()
+    if not len(v):
+        return 0.0
+    return v.nunique() / len(v) * v.str.match(GENEID).mean() * (v.str.contains(r"[A-Za-z]").mean())
+
+
 def gene_index(df, sample_cols):
-    """Gene IDs: the index if pandas used the first column as index, else the first ID-like text column."""
-    if not isinstance(df.index, pd.RangeIndex):
-        return df.index.astype(str)
-    cand = [c for c in df.columns[:8] if c not in sample_cols and df[c].dtype == object]
-    named = [c for c in cand if re.search(r"gene|^id$|ensembl|symbol|feature|tracking|name|^$|unnamed", c, re.I)]
-    for c in named + cand:
-        v = df[c].astype(str)
-        if v.nunique() > 0.8 * len(v):
-            return v
-    return df.iloc[:, 0].astype(str)
+    """Gene IDs: the index or the non-sample column that looks most like gene IDs (unique, text, ID form).
+    A table without such a column raises an error, so a count column is never taken for the gene IDs."""
+    cands = [("__index__", df.index)] if not isinstance(df.index, pd.RangeIndex) else []
+    cands += [(c, df[c]) for c in df.columns if c not in sample_cols and not pd.api.types.is_float_dtype(df[c])]
+    named = lambda c: bool(re.search(r"gene|^id$|ensembl|symbol|feature|tracking|name|unnamed|^$", str(c), re.I))
+    scored = sorted(((id_score(v) + 0.05 * named(c), c, v) for c, v in cands), key=lambda x: -x[0])
+    if not scored or scored[0][0] < 0.5:
+        raise ValueError("no gene-ID column found in the table")
+    return pd.Index(scored[0][2]).astype(str)
+
+
+def gene_key(ids):
+    """One gene per row: exon IDs (GENE:001) and transcript strings holding a gene ID (ENSMUST..|ENSMUSG..|...) map to the gene."""
+    ids = pd.Series(ids, dtype=str)
+    ens = ids.str.extract(r"(ENS[A-Z]*G\d+)", expand=False)
+    exon = ids.str.extract(r"^(.+?)[:]\d+$", expand=False)
+    key = ens.where(ens.notna() & ids.str.contains(r"\||ENS[A-Z]*T\d+|:\d+$"), exon.where(exon.notna(), ids))
+    return key.str.replace(r"\.\d+$", "", regex=True).values
 
 
 _tars = {}
@@ -186,8 +205,12 @@ def do_cell(c):
                     x = df[col]
                     x = x.iloc[:, 0] if isinstance(x, pd.DataFrame) else x  # repeated names: first block = counts
                     cols[dc.Data_column] = pd.Series(pd.to_numeric(x, errors="coerce").values, index=gi.values)
-        M = pd.DataFrame({k: v[~v.index.duplicated()] for k, v in cols.items()}).dropna(how="all")
-        M = M[~M.index.str.match(r"^(__|N_)")].fillna(0)
+        nfiles = len({k.split("::")[0] if not k.split("::")[0].endswith(".tar") else "tar" for k in cols})
+        cols = {k: v.groupby(gene_key(v.index)).sum(min_count=1) for k, v in cols.items()}  # exons / transcripts -> genes
+        M = pd.DataFrame(cols)
+        M = M.dropna(how="any") if nfiles > 1 else M.dropna(how="all").fillna(0)  # several files: genes present in all of them
+        M = M[~M.index.str.match(r"^(__|N_)")]
+        nfeat = sum(len(v) for v in cols.values()) // max(len(cols), 1)
         if rule.get("lanes") and (s.GSM != "").all():  # lanes of one animal summed (author files: one column per animal already)
             unit = s.set_index("Data_column").Title.str.replace(rule["lanes"], "", regex=True)
             M = M.T.groupby(unit.reindex(M.columns).values).sum().T
@@ -220,7 +243,7 @@ def do_cell(c):
                        "Median_cor": round(float(cor.get(col, np.nan)), 3), "Outlier_flag": bool(outl.get(col, False)),
                        "Sex_GEO": gs, "Sex_data": sx.get(col, ""), "Sex_mismatch": bool(gs and sx.get(col, "") in ("M", "F") and gs != sx.get(col))})
         n = f"{(grp == 'control').sum()}v{(grp == 'case').sum()}"
-        row.update({"Genes": M.shape[0], "N_data": n, "Integer_share": round(integer, 3), "Raw_counts": raw, "TPM_like": tpm_like,
+        row.update({"Genes": M.shape[0], "Example_IDs": ";".join(map(str, M.index[:3])), "Files": nfiles, "N_data": n, "Integer_share": round(integer, 3), "Raw_counts": raw, "TPM_like": tpm_like,
                     "Lib_min": int(lib.min()), "Lib_median": int(lib.median()), "Outliers": int(outl.sum()),
                     "Sex_mismatch": sum(q["Sex_mismatch"] for q in qc if q["Cell_id"] == cid),
                     "Status": "ready" if raw and n == c.Expected or (raw and rule.get("expect_cols") == n) or (raw and rule.get("expect") == n)
