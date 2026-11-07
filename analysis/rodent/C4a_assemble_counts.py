@@ -9,11 +9,17 @@ sample columns listed in C3_samples.tsv are read, put into one gene x sample mat
 Arrays (CEL / series matrix) are handled in C4b.
 
 Run on the server, in the ndad environment, from the repository root:
-    python analysis/rodent/C4a_assemble_counts.py                 # all cells
+    python analysis/rodent/C4a_assemble_counts.py                 # all cells, all CPU cores
+    python analysis/rodent/C4a_assemble_counts.py --resume        # keep cells already done (after an interruption)
     python analysis/rodent/C4a_assemble_counts.py --record GSE107183   # one record (test)
+In the background (the notebook cell returns at once; follow the log):
+    nohup python analysis/rodent/C4a_assemble_counts.py --resume > ~/c4a.log 2>&1 &
 Outputs: ~/ndad_data/cells/<Record>__c<k>/counts.tsv.gz and samples.tsv (data stay on the server);
          analysis/rodent/C4a_cells.tsv (one row per cell) and C4a_samples_qc.tsv (one row per sample) - commit these two."""
-import argparse, gzip, io, os, re, sys, tarfile, warnings
+import argparse, gzip, io, json, os, re, sys, tarfile, warnings
+import multiprocessing
+from concurrent.futures import ProcessPoolExecutor, as_completed
+from types import SimpleNamespace
 import numpy as np
 import pandas as pd
 
@@ -28,6 +34,8 @@ from c3_rules import RULES  # noqa: E402
 SEXGENES = {"Xist": ["XIST", "ENSMUSG00000086503"],
             "Y": ["DDX3Y", "KDM5D", "UTY", "EIF2S3Y", "ENSMUSG00000069045", "ENSMUSG00000056673", "ENSMUSG00000068457", "ENSMUSG00000069049"]}
 _cache = {}
+S = G = None
+RESUME = False
 
 
 def find(acc, rec, fname):
@@ -138,8 +146,100 @@ def geo_sex(char):
     return "M" if v.startswith("m") else "F" if v.startswith("f") else ""
 
 
+def do_cell(c):
+    """One analysis cell -> (report row, per-sample QC rows). Uses the tables loaded in main (S, G)."""
+    qc = []
+    acc = c.Record.split(":")[0]
+    cid = f"{c.Record.replace(':', '_')}__c{c.Cell}"
+    s = S[(S.Record == c.Record) & (S.Cell == c.Cell) & (S.Data_column != "")].drop_duplicates("Data_column")
+    rule = {r["cell"]: r for r in RULES.get(c.Record, [])}.get(int(c.Cell), {})
+    row = {"Cell_id": cid, "Record": c.Record, "Cell": c.Cell, "Role": c.Role, "Tissue": c.Tissue, "Expected": c.Expected}
+    try:
+        cols = {}
+        for dc in s.itertuples():
+            f, col = dc.Data_column.split("::", 1)
+            p = find(acc, c.Record, f)
+            if f.endswith(".tar"):
+                cols[dc.Data_column] = from_tar(p, col)
+            else:
+                df = read_table(p)
+                if rule.get("transposed"):
+                    df = df.set_index(df.columns[0]).T
+                    cols[dc.Data_column] = pd.to_numeric(df[col], errors="coerce")
+                else:
+                    if col not in df.columns:
+                        raise KeyError(f"column {col!r} not in {f}")
+                    gi = gene_index(df, set(s.Data_column.str.split("::", n=1).str[1]))
+                    x = df[col]
+                    x = x.iloc[:, 0] if isinstance(x, pd.DataFrame) else x  # repeated names: first block = counts
+                    cols[dc.Data_column] = pd.Series(pd.to_numeric(x, errors="coerce").values, index=gi.values)
+        M = pd.DataFrame({k: v[~v.index.duplicated()] for k, v in cols.items()}).dropna(how="all")
+        M = M[~M.index.str.match(r"^(__|N_)")].fillna(0)
+        if rule.get("lanes"):  # lanes of one animal summed
+            unit = s.set_index("Data_column").Title.str.replace(rule["lanes"], "", regex=True)
+            M = M.T.groupby(unit.reindex(M.columns).values).sum().T
+            grp = s.assign(U=s.Title.str.replace(rule["lanes"], "", regex=True)).drop_duplicates("U").set_index("U").Group
+        else:
+            grp = s.set_index("Data_column").Group
+        grp = grp.reindex(M.columns)
+        integer = float((M.values == np.round(M.values)).mean())
+        raw = integer > 0.99 or (integer > 0.5 and M.values.max() > 1000)  # RSEM expected counts are allowed (rounded later)
+        lib = M.sum()
+        ok = lib > 0
+        logcpm = np.log2(M.loc[:, ok] / lib[ok] * 1e6 + 1)
+        top = logcpm.loc[logcpm.mean(axis=1).sort_values().index[-2000:]]
+        cor = top.corr().where(~np.eye(top.shape[1], dtype=bool)).median()
+        mad = (cor - cor.median()).abs().median()
+        outl = cor < cor.median() - 4 * max(mad, 0.005)
+        sx = sex_call(M.loc[:, ok]) if raw else pd.Series("n/a", index=M.columns)
+        gsm = s.set_index("Data_column").GSM.reindex(M.columns).fillna("")
+        os.makedirs(os.path.join(OUT, cid), exist_ok=True)
+        M.round().astype("int64").to_csv(os.path.join(OUT, cid, "counts.tsv.gz"), sep="\t", compression="gzip") if raw else \
+            M.to_csv(os.path.join(OUT, cid, "values_not_counts.tsv.gz"), sep="\t", compression="gzip")
+        smp = pd.DataFrame({"Sample": M.columns, "Group": grp.values, "GSM": gsm.values,
+                            "GEO_char": [G.char.get(g, "") for g in gsm.values]})
+        smp.to_csv(os.path.join(OUT, cid, "samples.tsv"), sep="\t", index=False)
+        for i, col in enumerate(M.columns):
+            gs = geo_sex(smp.GEO_char.iloc[i])
+            qc.append({"Cell_id": cid, "Sample": col.split("::")[-1], "GSM": gsm.iloc[i], "Group": grp.iloc[i], "Library": int(lib.iloc[i]),
+                       "Median_cor": round(float(cor.get(col, np.nan)), 3), "Outlier_flag": bool(outl.get(col, False)),
+                       "Sex_GEO": gs, "Sex_data": sx.get(col, ""), "Sex_mismatch": bool(gs and sx.get(col, "") in ("M", "F") and gs != sx.get(col))})
+        n = f"{(grp == 'control').sum()}v{(grp == 'case').sum()}"
+        row.update({"Genes": M.shape[0], "N_data": n, "Integer_share": round(integer, 3), "Raw_counts": raw,
+                    "Lib_min": int(lib.min()), "Lib_median": int(lib.median()), "Outliers": int(outl.sum()),
+                    "Sex_mismatch": sum(q["Sex_mismatch"] for q in qc if q["Cell_id"] == cid),
+                    "Status": "ready" if raw and n == c.Expected or (raw and rule.get("expect_cols") == n) or (raw and rule.get("expect") == n)
+                    else "not raw counts" if not raw else f"n differs ({n})"})
+    except Exception as e:
+        row.update({"Status": f"ERROR {e.__class__.__name__}: {str(e)[:150]}"})
+    with open(os.path.join(OUT, cid, "report.json") if os.path.isdir(os.path.join(OUT, cid)) else os.devnull, "w") as h:
+        json.dump({"row": row, "qc": qc}, h, default=str)
+    return row, qc
+
+
+def do_record(cs):
+    """All cells of one record in one worker, so its files are read once."""
+    out = []
+    for c in cs:
+        cid = f"{c.Record.replace(':', '_')}__c{c.Cell}"
+        rep = os.path.join(OUT, cid, "report.json")
+        if RESUME and os.path.exists(rep):
+            with open(rep) as h:
+                d = json.load(h)
+            out.append((d["row"], d["qc"]))
+        else:
+            out.append(do_cell(c))
+    _cache.clear(); _tars.clear()
+    return out
+
+
 def main():
-    ap = argparse.ArgumentParser(); ap.add_argument("--record", default=""); a = ap.parse_args()
+    global S, G, RESUME
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--record", default="")
+    ap.add_argument("--jobs", type=int, default=os.cpu_count() or 1, help="parallel workers (default: all CPU cores)")
+    ap.add_argument("--resume", action="store_true", help="keep cells already done (report.json present)")
+    a = ap.parse_args(); RESUME = a.resume
     K = pd.read_csv(HERE + "C3_check.tsv", sep="\t", dtype=str).fillna("")
     S = pd.read_csv(HERE + "C3_samples.tsv", sep="\t", dtype=str).fillna("")
     P = pd.read_csv(HERE + "C2a_file_plan.tsv", sep="\t", dtype=str).fillna("").set_index("Record")
@@ -147,76 +247,15 @@ def main():
     K = K[(K.Status == "OK") & K.Record.map(P.Plan).isin(["GEO counts", "manual"])]
     if a.record:
         K = K[K.Record == a.record]
-    cells, qc = [], []
-    for c in K.itertuples():
-        acc = c.Record.split(":")[0]
-        print(f"{c.Record}__c{c.Cell} ...", end="\r", flush=True)  # shows which cell is being read
-        cid = f"{c.Record.replace(':', '_')}__c{c.Cell}"
-        s = S[(S.Record == c.Record) & (S.Cell == c.Cell) & (S.Data_column != "")].drop_duplicates("Data_column")
-        rule = {r["cell"]: r for r in RULES.get(c.Record, [])}.get(int(c.Cell), {})
-        row = {"Cell_id": cid, "Record": c.Record, "Cell": c.Cell, "Role": c.Role, "Tissue": c.Tissue, "Expected": c.Expected}
-        try:
-            cols = {}
-            for dc in s.itertuples():
-                f, col = dc.Data_column.split("::", 1)
-                p = find(acc, c.Record, f)
-                if f.endswith(".tar"):
-                    cols[dc.Data_column] = from_tar(p, col)
-                else:
-                    df = read_table(p)
-                    if rule.get("transposed"):
-                        df = df.set_index(df.columns[0]).T
-                        cols[dc.Data_column] = pd.to_numeric(df[col], errors="coerce")
-                    else:
-                        if col not in df.columns:
-                            raise KeyError(f"column {col!r} not in {f}")
-                        gi = gene_index(df, set(s.Data_column.str.split("::", n=1).str[1]))
-                        x = df[col]
-                        x = x.iloc[:, 0] if isinstance(x, pd.DataFrame) else x  # repeated names: first block = counts
-                        cols[dc.Data_column] = pd.Series(pd.to_numeric(x, errors="coerce").values, index=gi.values)
-            M = pd.DataFrame({k: v[~v.index.duplicated()] for k, v in cols.items()}).dropna(how="all")
-            M = M[~M.index.str.match(r"^(__|N_)")].fillna(0)
-            if rule.get("lanes"):  # lanes of one animal summed
-                unit = s.set_index("Data_column").Title.str.replace(rule["lanes"], "", regex=True)
-                M = M.T.groupby(unit.reindex(M.columns).values).sum().T
-                grp = s.assign(U=s.Title.str.replace(rule["lanes"], "", regex=True)).drop_duplicates("U").set_index("U").Group
-            else:
-                grp = s.set_index("Data_column").Group
-            grp = grp.reindex(M.columns)
-            integer = float((M.values == np.round(M.values)).mean())
-            raw = integer > 0.99 or (integer > 0.5 and M.values.max() > 1000)  # RSEM expected counts are allowed (rounded later)
-            lib = M.sum()
-            ok = lib > 0
-            logcpm = np.log2(M.loc[:, ok] / lib[ok] * 1e6 + 1)
-            top = logcpm.loc[logcpm.mean(axis=1).sort_values().index[-2000:]]
-            cor = top.corr().where(~np.eye(top.shape[1], dtype=bool)).median()
-            mad = (cor - cor.median()).abs().median()
-            outl = cor < cor.median() - 4 * max(mad, 0.005)
-            sx = sex_call(M.loc[:, ok]) if raw else pd.Series("n/a", index=M.columns)
-            gsm = s.set_index("Data_column").GSM.reindex(M.columns).fillna("")
-            os.makedirs(os.path.join(OUT, cid), exist_ok=True)
-            M.round().astype("int64").to_csv(os.path.join(OUT, cid, "counts.tsv.gz"), sep="\t", compression="gzip") if raw else \
-                M.to_csv(os.path.join(OUT, cid, "values_not_counts.tsv.gz"), sep="\t", compression="gzip")
-            smp = pd.DataFrame({"Sample": M.columns, "Group": grp.values, "GSM": gsm.values,
-                                "GEO_char": [G.char.get(g, "") for g in gsm.values]})
-            smp.to_csv(os.path.join(OUT, cid, "samples.tsv"), sep="\t", index=False)
-            for i, col in enumerate(M.columns):
-                gs = geo_sex(smp.GEO_char.iloc[i])
-                qc.append({"Cell_id": cid, "Sample": col.split("::")[-1], "GSM": gsm.iloc[i], "Group": grp.iloc[i], "Library": int(lib.iloc[i]),
-                           "Median_cor": round(float(cor.get(col, np.nan)), 3), "Outlier_flag": bool(outl.get(col, False)),
-                           "Sex_GEO": gs, "Sex_data": sx.get(col, ""), "Sex_mismatch": bool(gs and sx.get(col, "") in ("M", "F") and gs != sx.get(col))})
-            n = f"{(grp == 'control').sum()}v{(grp == 'case').sum()}"
-            row.update({"Genes": M.shape[0], "N_data": n, "Integer_share": round(integer, 3), "Raw_counts": raw,
-                        "Lib_min": int(lib.min()), "Lib_median": int(lib.median()), "Outliers": int(outl.sum()),
-                        "Sex_mismatch": sum(q["Sex_mismatch"] for q in qc if q["Cell_id"] == cid),
-                        "Status": "ready" if raw and n == c.Expected or (raw and rule.get("expect_cols") == n) or (raw and rule.get("expect") == n)
-                        else "not raw counts" if not raw else f"n differs ({n})"})
-        except Exception as e:
-            row.update({"Status": f"ERROR {e.__class__.__name__}: {str(e)[:150]}"})
-        cells.append(row)
-        print(f"{cid:28s} {row.get('Status')}", flush=True)
-        if len(_cache) > 20:  # keep memory bounded
-            _cache.clear()
+    groups = [[SimpleNamespace(**r) for r in g.to_dict("records")] for _, g in K.groupby("Record", sort=False)]
+    groups.sort(key=lambda g: -float(P.Size_MB.get(g[0].Record, 0) or 0))  # biggest records first, so no worker is left with one at the end
+    print(f"{len(K)} cells in {len(groups)} records; {a.jobs} workers", flush=True)
+    cells, qc, done = [], [], 0
+    with ProcessPoolExecutor(a.jobs, mp_context=multiprocessing.get_context("fork")) as ex:  # fork: workers share the loaded tables
+        for fut in as_completed([ex.submit(do_record, g) for g in groups]):
+            for row, q in fut.result():
+                cells.append(row); qc += q; done += 1
+                print(f"[{done}/{len(K)}] {row['Cell_id']:28s} {row.get('Status')}", flush=True)
     C = pd.DataFrame(cells)
     C.to_csv(HERE + "C4a_cells.tsv", sep="\t", index=False)
     pd.DataFrame(qc).to_csv(HERE + "C4a_samples_qc.tsv", sep="\t", index=False)
