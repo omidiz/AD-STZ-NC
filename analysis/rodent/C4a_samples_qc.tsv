@@ -1,24 +1,4 @@
 Cell_id	Sample	GSM	Group	Library	Median_cor	Outlier_flag	Sex_GEO	Sex_data	Sex_mismatch
-GSE63943__c1	GSM1561032_CA1_Wtveh_1_ExonCounts.txt.gz	GSM1561032	control	29606583	0.977	False		n/a	False
-GSE63943__c1	GSM1561033_CA1_Wtveh_2_ExonCounts.txt.gz	GSM1561033	control	38029488	0.98	False		n/a	False
-GSE63943__c1	GSM1561034_CA1_Wtveh_3_ExonCounts.txt.gz	GSM1561034	control	29351843	0.98	False		n/a	False
-GSE63943__c1	GSM1561035_CA1_Wtveh_4_ExonCounts.txt.gz	GSM1561035	control	35789406	0.982	False		n/a	False
-GSE63943__c1	GSM1561036_CA1_Wtveh_5_ExonCounts.txt.gz	GSM1561036	control	36678716	0.981	False		n/a	False
-GSE63943__c1	GSM1561037_CA1_Wtveh_6_ExonCounts.txt.gz	GSM1561037	control	39135544	0.975	False		n/a	False
-GSE63943__c1	GSM1561038_CA1_Wtveh_7_ExonCounts.txt.gz	GSM1561038	control	45203431	0.984	False		n/a	False
-GSE63943__c1	GSM1561039_CA1_Wtveh_8_ExonCounts.txt.gz	GSM1561039	control	38188732	0.98	False		n/a	False
-GSE63943__c1	GSM1561040_CA1_Wtveh_9_ExonCounts.txt.gz	GSM1561040	control	34094508	0.981	False		n/a	False
-GSE63943__c1	GSM1561041_CA1_Wtveh_10_ExonCounts.txt.gz	GSM1561041	control	34918471	0.978	False		n/a	False
-GSE63943__c1	GSM1561042_CA1_Wtveh_11_ExonCounts.txt.gz	GSM1561042	control	33017147	0.975	False		n/a	False
-GSE63943__c1	GSM1561043_CA1_APPveh_1_ExonCounts.txt.gz	GSM1561043	case	35663363	0.944	True		n/a	False
-GSE63943__c1	GSM1561044_CA1_APPveh_2_ExonCounts.txt.gz	GSM1561044	case	39118089	0.927	True		n/a	False
-GSE63943__c1	GSM1561045_CA1_APPveh_3_ExonCounts.txt.gz	GSM1561045	case	27793264	0.949	False		n/a	False
-GSE63943__c1	GSM1561046_CA1_APPveh_4_ExonCounts.txt.gz	GSM1561046	case	48855696	0.97	False		n/a	False
-GSE63943__c1	GSM1561047_CA1_APPveh_5_ExonCounts.txt.gz	GSM1561047	case	33990925	0.95	False		n/a	False
-GSE63943__c1	GSM1561048_CA1_APPveh_6_ExonCounts.txt.gz	GSM1561048	case	31116301	0.944	True		n/a	False
-GSE63943__c1	GSM1561049_CA1_APPveh_7_ExonCounts.txt.gz	GSM1561049	case	30624043	0.951	False		n/a	False
-GSE63943__c1	GSM1561050_CA1_APPveh_8_ExonCounts.txt.gz	GSM1561050	case	48698334	0.966	False		n/a	False
-GSE63943__c1	GSM1561051_CA1_APPveh_9_ExonCounts.txt.gz	GSM1561051	case	30091139	0.95	False		n/a	False
 GSE218728__c1	GSM6757590_WT_9m_1.count.txt.gz	GSM6757590	control	13729811	0.981	False		M	False
 GSE218728__c1	GSM6757591_WT_9m_2.count.txt.gz	GSM6757591	control	11989895	0.984	False		M	False
 GSE218728__c1	GSM6757592_WT_9m_3.count.txt.gz	GSM6757592	control	17182605	0.966	False		M	False
@@ -40,24 +20,26 @@ GSE218728__c1	GSM6757608_PS19_4m_3.count.txt.gz	GSM6757608	case	11741289	0.98	Fa
 GSE218728__c1	GSM6757609_PS19_4m_4.count.txt.gz	GSM6757609	case	13968479	0.982	False		M	False
 GSE218728__c1	GSM6757610_PS19_4m_5.count.txt.gz	GSM6757610	case	13875357	0.963	False		M	False
 GSE218728__c1	GSM6757611_PS19_4m_6.count.txt.gz	GSM6757611	case	15739547	0.982	False		M	False
-GSE217430__c1	GSM6718750_WV07_s1_V300079372_L01.counts.txt.gz	GSM6718750	control	46596489	0.964	False		F	False
-GSE217430__c1	GSM6718751_WV08_s2_V300079372_L01.counts.txt.gz	GSM6718751	control	21538455	0.958	False		F	False
-GSE217430__c1	GSM6718752_WV12_s3_V300079372_L01.counts.txt.gz	GSM6718752	control	29065354	0.967	False		F	False
-GSE217430__c1	GSM6718753_WV54_s4_V300079372_L01.counts.txt.gz	GSM6718753	control	33765831	0.967	False		F	False
-GSE217430__c1	GSM6718742_TV33_s12_V300079372_L01.counts.txt.gz	GSM6718742	case	17372864	0.951	False		F	False
-GSE217430__c1	GSM6718743_TV72_s9_V300079372_L01.counts.txt.gz	GSM6718743	case	30152880	0.965	False		F	False
-GSE217430__c1	GSM6718744_TV90_s10_V300079372_L01.counts.txt.gz	GSM6718744	case	23173788	0.968	False		F	False
-GSE217430__c1	GSM6718745_TV92_s11_V300079372_L01.counts.txt.gz	GSM6718745	case	24461521	0.944	True		F	False
-GSE255975__c1	GSM8083584_1a.AATTGGCACA-CTTGGAGCGA.gene_counts.txt.gz	GSM8083584	control	353258	0.945	False		n/a	False
-GSE255975__c1	GSM8083585_1b.CGACGTACAC-TTACGTTCTC.gene_counts.txt.gz	GSM8083585	control	354988	0.951	False		n/a	False
-GSE255975__c1	GSM8083586_1c.GTATGGCTAA-GCCAGCTATC.gene_counts.txt.gz	GSM8083586	control	364549	0.951	False		n/a	False
-GSE255975__c1	GSM8083587_1d.CAGTTCATGG-CTTGGACCTG.gene_counts.txt.gz	GSM8083587	control	346190	0.92	False		n/a	False
-GSE255975__c1	GSM8083588_1e.CCGTGAACTG-TATGCAACTC.gene_counts.txt.gz	GSM8083588	control	354044	0.953	False		n/a	False
-GSE255975__c1	GSM8083593_3a.CCGGATCCAA-ATGCGAATAG.gene_counts.txt.gz	GSM8083593	case	357387	0.955	False		n/a	False
-GSE255975__c1	GSM8083594_3b.CGAGGTTGTC-TATGCGTAGC.gene_counts.txt.gz	GSM8083594	case	354275	0.927	False		n/a	False
-GSE255975__c1	GSM8083595_3c.GTCGGTTCAC-ATCCTCGAGT.gene_counts.txt.gz	GSM8083595	case	359761	0.938	False		n/a	False
-GSE255975__c1	GSM8083596_3d.TGCACTAGGC-ACCAGAAGTA.gene_counts.txt.gz	GSM8083596	case	367829	0.889	True		n/a	False
-GSE255975__c1	GSM8083597_3e.CGAATGGTAA-GCCGTTGAAG.gene_counts.txt.gz	GSM8083597	case	361336	0.919	False		n/a	False
+GSE63943__c1	GSM1561032_CA1_Wtveh_1_ExonCounts.txt.gz	GSM1561032	control	29606583	0.977	False		n/a	False
+GSE63943__c1	GSM1561033_CA1_Wtveh_2_ExonCounts.txt.gz	GSM1561033	control	38029488	0.98	False		n/a	False
+GSE63943__c1	GSM1561034_CA1_Wtveh_3_ExonCounts.txt.gz	GSM1561034	control	29351843	0.98	False		n/a	False
+GSE63943__c1	GSM1561035_CA1_Wtveh_4_ExonCounts.txt.gz	GSM1561035	control	35789406	0.982	False		n/a	False
+GSE63943__c1	GSM1561036_CA1_Wtveh_5_ExonCounts.txt.gz	GSM1561036	control	36678716	0.981	False		n/a	False
+GSE63943__c1	GSM1561037_CA1_Wtveh_6_ExonCounts.txt.gz	GSM1561037	control	39135544	0.975	False		n/a	False
+GSE63943__c1	GSM1561038_CA1_Wtveh_7_ExonCounts.txt.gz	GSM1561038	control	45203431	0.984	False		n/a	False
+GSE63943__c1	GSM1561039_CA1_Wtveh_8_ExonCounts.txt.gz	GSM1561039	control	38188732	0.98	False		n/a	False
+GSE63943__c1	GSM1561040_CA1_Wtveh_9_ExonCounts.txt.gz	GSM1561040	control	34094508	0.981	False		n/a	False
+GSE63943__c1	GSM1561041_CA1_Wtveh_10_ExonCounts.txt.gz	GSM1561041	control	34918471	0.978	False		n/a	False
+GSE63943__c1	GSM1561042_CA1_Wtveh_11_ExonCounts.txt.gz	GSM1561042	control	33017147	0.975	False		n/a	False
+GSE63943__c1	GSM1561043_CA1_APPveh_1_ExonCounts.txt.gz	GSM1561043	case	35663363	0.944	True		n/a	False
+GSE63943__c1	GSM1561044_CA1_APPveh_2_ExonCounts.txt.gz	GSM1561044	case	39118089	0.927	True		n/a	False
+GSE63943__c1	GSM1561045_CA1_APPveh_3_ExonCounts.txt.gz	GSM1561045	case	27793264	0.949	False		n/a	False
+GSE63943__c1	GSM1561046_CA1_APPveh_4_ExonCounts.txt.gz	GSM1561046	case	48855696	0.97	False		n/a	False
+GSE63943__c1	GSM1561047_CA1_APPveh_5_ExonCounts.txt.gz	GSM1561047	case	33990925	0.95	False		n/a	False
+GSE63943__c1	GSM1561048_CA1_APPveh_6_ExonCounts.txt.gz	GSM1561048	case	31116301	0.944	True		n/a	False
+GSE63943__c1	GSM1561049_CA1_APPveh_7_ExonCounts.txt.gz	GSM1561049	case	30624043	0.951	False		n/a	False
+GSE63943__c1	GSM1561050_CA1_APPveh_8_ExonCounts.txt.gz	GSM1561050	case	48698334	0.966	False		n/a	False
+GSE63943__c1	GSM1561051_CA1_APPveh_9_ExonCounts.txt.gz	GSM1561051	case	30091139	0.95	False		n/a	False
 GSE197591__c1	GSM5922976_map_T2.0.2_rsem_mm10.genes.results.gz	GSM5922976	control	12312934	0.902	False	M	M	False
 GSE197591__c1	GSM5922988_map_T2.A.2_rsem_mm10.genes.results.gz	GSM5922988	control	8329751	0.884	False	M	M	False
 GSE197591__c1	GSM5922990_map_T2.A.4_rsem_mm10.genes.results.gz	GSM5922990	control	9520902	0.918	False	F	F	False
@@ -188,12 +170,6 @@ GSE197591__c2	GSM5923304_map_T10.B.5_rsem_mm10.genes.results.gz	GSM5923304	case	
 GSE197591__c2	GSM5923306_map_T10.B.7_rsem_mm10.genes.results.gz	GSM5923306	case	10324341	0.761	False	F	F	False
 GSE197591__c2	GSM5923328_map_T10.C.5_rsem_mm10.genes.results.gz	GSM5923328	case	29756613	0.845	False	M	M	False
 GSE197591__c2	GSM5923330_map_T10.C.7_rsem_mm10.genes.results.gz	GSM5923330	case	23911404	0.841	False	F	F	False
-GSE278571__c1	GSM8549443_GE26.M32.S63.salmon.txt.gz	GSM8549443	control	19091337	0.961	False		n/a	False
-GSE278571__c1	GSM8549444_GE26.M32.S64.salmon.txt.gz	GSM8549444	control	21296170	0.95	False		n/a	False
-GSE278571__c1	GSM8549445_GE26.M32.S72.salmon.txt.gz	GSM8549445	control	17359322	0.935	False		n/a	False
-GSE278571__c1	GSM8549450_GE26.M32.S66.salmon.txt.gz	GSM8549450	case	19110354	0.95	False		n/a	False
-GSE278571__c1	GSM8549451_GE26.M32.S67.salmon.txt.gz	GSM8549451	case	21674657	0.954	False		n/a	False
-GSE278571__c1	GSM8549452_GE26.M32.S75.salmon.txt.gz	GSM8549452	case	17316280	0.876	True		n/a	False
 GSE184855__c1	GSM5598278_Cortex_WT_V_3_1.genes.results.gz	GSM5598278	control	23196412	0.969	False		F	False
 GSE184855__c1	GSM5598279_Cortex_WT_V_3_3.genes.results.gz	GSM5598279	control	23348321	0.956	False		F	False
 GSE184855__c1	GSM5598280_Cortex_WT_V_3_5.genes.results.gz	GSM5598280	control	23834597	0.973	False		F	False
@@ -205,14 +181,20 @@ GSE184855__c2	GSM5598268_Hippocampus_WT_V_3_3.genes.results.gz	GSM5598268	contro
 GSE184855__c2	GSM5598269_Hippocampus_WT_V_3_5.genes.results.gz	GSM5598269	control	25113383	0.981	False		F	False
 GSE184855__c2	GSM5598273_Hippocampus_Tg_V_1_2.genes.results.gz	GSM5598273	case	20879540	0.967	False		F	False
 GSE184855__c2	GSM5598274_Hippocampus_Tg_V_1_3.genes.results.gz	GSM5598274	case	22603654	0.977	False		F	False
-GSE211983__c1	GSM6506766_WT-B-1.txt.gz	GSM6506766	control	301577	0.996	False		n/a	False
-GSE211983__c1	GSM6506767_WT-B-2.txt.gz	GSM6506767	control	305216	0.995	False		n/a	False
-GSE211983__c1	GSM6506768_WT-B-3.txt.gz	GSM6506768	control	300415	0.995	False		n/a	False
-GSE211983__c1	GSM6506769_WT-B-4.txt.gz	GSM6506769	control	295683	0.995	False		n/a	False
-GSE211983__c1	GSM6506762_WT-N-1.txt.gz	GSM6506762	case	296017	0.993	False		n/a	False
-GSE211983__c1	GSM6506763_WT-N-2.txt.gz	GSM6506763	case	305624	0.994	False		n/a	False
-GSE211983__c1	GSM6506764_WT-N-3.txt.gz	GSM6506764	case	300844	0.996	False		n/a	False
-GSE211983__c1	GSM6506765_WT-N-4.txt.gz	GSM6506765	case	297345	0.994	False		n/a	False
+GSE217430__c1	GSM6718750_WV07_s1_V300079372_L01.counts.txt.gz	GSM6718750	control	46596489	0.964	False		F	False
+GSE217430__c1	GSM6718751_WV08_s2_V300079372_L01.counts.txt.gz	GSM6718751	control	21538455	0.958	False		F	False
+GSE217430__c1	GSM6718752_WV12_s3_V300079372_L01.counts.txt.gz	GSM6718752	control	29065354	0.967	False		F	False
+GSE217430__c1	GSM6718753_WV54_s4_V300079372_L01.counts.txt.gz	GSM6718753	control	33765831	0.967	False		F	False
+GSE217430__c1	GSM6718742_TV33_s12_V300079372_L01.counts.txt.gz	GSM6718742	case	17372864	0.951	False		F	False
+GSE217430__c1	GSM6718743_TV72_s9_V300079372_L01.counts.txt.gz	GSM6718743	case	30152880	0.965	False		F	False
+GSE217430__c1	GSM6718744_TV90_s10_V300079372_L01.counts.txt.gz	GSM6718744	case	23173788	0.968	False		F	False
+GSE217430__c1	GSM6718745_TV92_s11_V300079372_L01.counts.txt.gz	GSM6718745	case	24461521	0.944	True		F	False
+GSE278571__c1	GSM8549443_GE26.M32.S63.salmon.txt.gz	GSM8549443	control	19091337	0.961	False		n/a	False
+GSE278571__c1	GSM8549444_GE26.M32.S64.salmon.txt.gz	GSM8549444	control	21296170	0.95	False		n/a	False
+GSE278571__c1	GSM8549445_GE26.M32.S72.salmon.txt.gz	GSM8549445	control	17359322	0.935	False		n/a	False
+GSE278571__c1	GSM8549450_GE26.M32.S66.salmon.txt.gz	GSM8549450	case	19110354	0.95	False		n/a	False
+GSE278571__c1	GSM8549451_GE26.M32.S67.salmon.txt.gz	GSM8549451	case	21674657	0.954	False		n/a	False
+GSE278571__c1	GSM8549452_GE26.M32.S75.salmon.txt.gz	GSM8549452	case	17316280	0.876	True		n/a	False
 GSE306976__c1	n1841	GSM9213270	control	16110279	0.955	False		M	False
 GSE306976__c1	n1751	GSM9213271	control	20126802	0.982	False		M	False
 GSE306976__c1	n1582	GSM9213272	control	16089966	0.974	False		F	False
@@ -228,40 +210,6 @@ GSE248068__c1	PS19_3		case	1081501	0.861	False		n/a	False
 GSE248068__c1	WT_1		control	1102934	0.846	False		n/a	False
 GSE248068__c1	WT_2_		control	1063616	0.868	False		n/a	False
 GSE248068__c1	WT_3		control	1103071	0.867	False		n/a	False
-GSE149243__c1	GSM4494818_gene_abund_Ctrl-3m-LR_1.tab.gz	GSM4494818	control	999775	0.912	False		n/a	False
-GSE149243__c1	GSM4494819_gene_abund_Ctrl-3m-LR_2.tab.gz	GSM4494819	control	999784	0.907	False		n/a	False
-GSE149243__c1	GSM4494820_gene_abund_Ctrl-6m-LR_1.tab.gz	GSM4494820	control	999856	0.907	False		n/a	False
-GSE149243__c1	GSM4494821_gene_abund_Ctrl-6m-LR_2.tab.gz	GSM4494821	control	999653	0.913	False		n/a	False
-GSE149243__c1	GSM4494822_gene_abund_Ctrl-6m-LR_3.tab.gz	GSM4494822	control	999832	0.908	False		n/a	False
-GSE149243__c1	GSM4494823_gene_abund_Ctrl-12m-LR_1.tab.gz	GSM4494823	control	999789	0.919	False		n/a	False
-GSE149243__c1	GSM4494824_gene_abund_Ctrl-12m-LR_2.tab.gz	GSM4494824	control	999840	0.923	False		n/a	False
-GSE149243__c1	GSM4494825_gene_abund_Ctrl-12m-LR_3.tab.gz	GSM4494825	control	999728	0.925	False		n/a	False
-GSE149243__c1	GSM4494809_gene_abund_APP-3m-LR_1.tab.gz	GSM4494809	case	999782	0.891	False		n/a	False
-GSE149243__c1	GSM4494810_gene_abund_APP-3m-LR_2.tab.gz	GSM4494810	case	999813	0.908	False		n/a	False
-GSE149243__c1	GSM4494811_gene_abund_APP-3m-LR_3.tab.gz	GSM4494811	case	999775	0.915	False		n/a	False
-GSE149243__c1	GSM4494812_gene_abund_APP-6m-LR_1.tab.gz	GSM4494812	case	999506	0.898	False		n/a	False
-GSE149243__c1	GSM4494813_gene_abund_APP-6m-LR_2.tab.gz	GSM4494813	case	999717	0.897	False		n/a	False
-GSE149243__c1	GSM4494814_gene_abund_APP-6m-LR_3.tab.gz	GSM4494814	case	999723	0.829	True		n/a	False
-GSE149243__c1	GSM4494815_gene_abund_APP-12m-LR_1.tab.gz	GSM4494815	case	999750	0.919	False		n/a	False
-GSE149243__c1	GSM4494816_gene_abund_APP-12m-LR_2.tab.gz	GSM4494816	case	999788	0.919	False		n/a	False
-GSE149243__c1	GSM4494817_gene_abund_APP-12m-LR_3.tab.gz	GSM4494817	case	999799	0.925	False		n/a	False
-GSE149243__c2	GSM4494801_B2_count_Ctrl-3m-sR_1.csv.gz	GSM4494801	control	1099	0.311	False		n/a	False
-GSE149243__c2	GSM4494802_B2_count_Ctrl-3m-sR_2.csv.gz	GSM4494802	control	1115	0.36	False		n/a	False
-GSE149243__c2	GSM4494803_B2_count_Ctrl-6m-sR_1.csv.gz	GSM4494803	control	491	0.261	False		n/a	False
-GSE149243__c2	GSM4494804_B2_count_Ctrl-6m-sR_2.csv.gz	GSM4494804	control	693	0.295	False		n/a	False
-GSE149243__c2	GSM4494805_B2_count_Ctrl-6m-sR_3.csv.gz	GSM4494805	control	1179	0.333	False		n/a	False
-GSE149243__c2	GSM4494806_B2_count_Ctrl-12m-sR_1.csv.gz	GSM4494806	control	1025	0.293	False		n/a	False
-GSE149243__c2	GSM4494807_B2_count_Ctrl-12m-sR_2.csv.gz	GSM4494807	control	690	0.319	False		n/a	False
-GSE149243__c2	GSM4494808_B2_count_Ctrl-12m-sR_3.csv.gz	GSM4494808	control	1199	0.25	False		n/a	False
-GSE149243__c2	GSM4494792_B2_count_APP-3m-sR_1.csv.gz	GSM4494792	case	1673	0.418	False		n/a	False
-GSE149243__c2	GSM4494793_B2_count_APP-3m-sR_2.csv.gz	GSM4494793	case	2355	0.433	False		n/a	False
-GSE149243__c2	GSM4494794_B2_count_APP-3m-sR_3.csv.gz	GSM4494794	case	924	0.409	False		n/a	False
-GSE149243__c2	GSM4494795_B2_count_APP-6m-sR_1.csv.gz	GSM4494795	case	1436	0.424	False		n/a	False
-GSE149243__c2	GSM4494796_B2_count_APP-6m-sR_2.csv.gz	GSM4494796	case	1095	0.293	False		n/a	False
-GSE149243__c2	GSM4494797_B2_count_APP-6m-sR_3.csv.gz	GSM4494797	case	1511	0.407	False		n/a	False
-GSE149243__c2	GSM4494798_B2_count_APP-12m-sR_1.csv.gz	GSM4494798	case	1061	0.29	False		n/a	False
-GSE149243__c2	GSM4494799_B2_count_APP-12m-sR_2.csv.gz	GSM4494799	case	435	0.295	False		n/a	False
-GSE149243__c2	GSM4494800_B2_count_APP-12m-sR_3.csv.gz	GSM4494800	case	432	0.315	False		n/a	False
 GSE107183__c1	GSM2862294_THB6-R_S9_mm10_Aligned.sortedByCoord.out.bam.counts.txt.gz	GSM2862294	control	50688550	0.925	False		M	False
 GSE107183__c1	GSM2862295_THB6-2LR_S7_mm10_Aligned.sortedByCoord.out.bam.counts.txt.gz	GSM2862295	control	36616069	0.962	False		M	False
 GSE107183__c1	GSM2862296_THB1-L_S8_mm10_Aligned.sortedByCoord.out.bam.counts.txt.gz	GSM2862296	control	44921241	0.9	True		M	False
@@ -290,6 +238,12 @@ GSE169478__c1	GSM5206877_P-N-61.counts.txt.gz	GSM5206877	case	23114132	0.972	Fal
 GSE169478__c1	GSM5206878_P-N-62.counts.txt.gz	GSM5206878	case	23562457	0.98	False		M	False
 GSE169478__c1	GSM5206879_P-N-64.counts.txt.gz	GSM5206879	case	25407140	0.977	False		M	False
 GSE169478__c1	GSM5206880_P-N-65.counts.txt.gz	GSM5206880	case	25391989	0.97	False		M	False
+GSE216081__c1	WT_1_readcount		control	17918122	0.959	False		F	False
+GSE216081__c1	WT_2_readcount		control	15310104	0.971	False		F	False
+GSE216081__c1	WT_4_readcount		control	16046016	0.96	False		M	False
+GSE216081__c1	AP_1_readcount		case	18644376	0.967	False		F	False
+GSE216081__c1	AP_2_readcount		case	15251720	0.971	False		F	False
+GSE216081__c1	AP_4_readcount		case	17219478	0.975	False		M	False
 GSE131659__c1	GSM3791911_17788-B6-WT-F_GT17-02685_AGTTCC_STARAligned.out_sorted_htseq_count.txt.gz	GSM3791911	control	61323192	0.972	False	F	F	False
 GSE131659__c1	GSM3791912_17796-B6-WT-F_GT17-02654_ACTTGA_STARAligned.out_sorted_htseq_count.txt.gz	GSM3791912	control	64347607	0.971	False	F	F	False
 GSE131659__c1	GSM3791913_17868-B6-WT-F_GT17-02634_CTTGTA_STARAligned.out_sorted_htseq_count.txt.gz	GSM3791913	control	67615692	0.97	False	F	F	False
@@ -383,12 +337,6 @@ GSE131659__c1	GSM3792000_16520-2-APBCAST-APP-M_GT17-00910_CCGTCC_STARAligned.out
 GSE131659__c1	GSM3792001_17119-9-APBCAST-APP-M_GT17-00955_AGTCAA_STARAligned.out_sorted_htseq_count.txt.gz	GSM3792001	case	56036411	0.975	False	M	M	False
 GSE131659__c1	GSM3792002_17120-12-APBCAST-APP-M_GT17-00975_GATCAG_STARAligned.out_sorted_htseq_count.txt.gz	GSM3792002	case	57655327	0.972	False	M	M	False
 GSE131659__c1	GSM3792003_17157-4-APBCAST-APP-M_GT17-00956_AGTTCC_STARAligned.out_sorted_htseq_count.txt.gz	GSM3792003	case	57261226	0.975	False	M	M	False
-GSE216081__c1	WT_1_readcount		control	17918122	0.959	False		F	False
-GSE216081__c1	WT_2_readcount		control	15310104	0.971	False		F	False
-GSE216081__c1	WT_4_readcount		control	16046016	0.96	False		M	False
-GSE216081__c1	AP_1_readcount		case	18644376	0.967	False		F	False
-GSE216081__c1	AP_2_readcount		case	15251720	0.971	False		F	False
-GSE216081__c1	AP_4_readcount		case	17219478	0.975	False		M	False
 GSE136861__c1	GSM4059765_3234_GES14_00524_ACAGTG_LaneALL_STARAligned.out_sorted_htseq_count.txt.gz	GSM4059765	control	61876589	0.99	False	F	F	False
 GSE136861__c1	GSM4059766_3235_GES14_00525_GCCAAT_LaneALL_STARAligned.out_sorted_htseq_count.txt.gz	GSM4059766	control	56615570	0.988	False	F	F	False
 GSE136861__c1	GSM4059767_3239_GES14_00520_ATCACG_LaneALL_STARAligned.out_sorted_htseq_count.txt.gz	GSM4059767	control	56574689	0.976	False	F	F	False
@@ -462,23 +410,6 @@ GSE142633__c1	GSM4233224_TG_970_6M_FC.genes.results.txt.gz	GSM4233224	case	26216
 GSE142633__c1	GSM4233228_TG_180_11M_FC.genes.results.txt.gz	GSM4233228	case	24584476	0.953	False		F	False
 GSE142633__c1	GSM4233229_TG_183_11M_FC.genes.results.txt.gz	GSM4233229	case	25407181	0.957	False		M	False
 GSE142633__c1	GSM4233230_TG_795_11M_FC.genes.results.txt.gz	GSM4233230	case	26615776	0.938	False		F	False
-GSE185407__c1	GSM5614334_merged_SS-HBD16_S14.txt.gz	GSM5614334	control	26384992	0.982	False	M	M	False
-GSE185407__c1	GSM5614335_merged_SS-HBD17_S15.txt.gz	GSM5614335	control	25413466	0.984	False	M	M	False
-GSE185407__c1	GSM5614336_merged_SS-HBD18_S16.txt.gz	GSM5614336	control	26115146	0.985	False	M	M	False
-GSE185407__c1	GSM5614337_merged_SS-HBD19_S17.txt.gz	GSM5614337	control	25391564	0.977	False	M	M	False
-GSE185407__c1	GSM5614338_merged_SS-HBD20_S18.txt.gz	GSM5614338	control	24603577	0.98	False	M	M	False
-GSE185407__c1	GSM5614345_merged_SS-HBD29_S25.txt.gz	GSM5614345	control	24263825	0.984	False	M	M	False
-GSE185407__c1	GSM5614346_merged_SS-HBD30_S26.txt.gz	GSM5614346	control	25074376	0.985	False	M	M	False
-GSE185407__c1	GSM5614347_merged_SS-HBD31_S27.txt.gz	GSM5614347	control	25223764	0.985	False	M	M	False
-GSE185407__c1	GSM5614348_merged_SS-HBD32_S28.txt.gz	GSM5614348	control	26245386	0.985	False	M	M	False
-GSE185407__c1	GSM5614349_merged_SS-HBD33_S29.txt.gz	GSM5614349	control	24612076	0.982	False	M	M	False
-GSE185407__c1	GSM5614350_merged_SS-HBD34_S30.txt.gz	GSM5614350	control	26098893	0.981	False	M	M	False
-GSE185407__c1	GSM5614363_merged_SS-HBD57_S49.txt.gz	GSM5614363	case	23904975	0.986	False	M	M	False
-GSE185407__c1	GSM5614364_merged_SS-HBD58_S50.txt.gz	GSM5614364	case	25208146	0.983	False	M	M	False
-GSE185407__c1	GSM5614365_merged_SS-HBD59_S51.txt.gz	GSM5614365	case	23477027	0.984	False	M	M	False
-GSE185407__c1	GSM5614366_merged_SS-HBD60_S52.txt.gz	GSM5614366	case	23375828	0.985	False	M	M	False
-GSE185407__c1	GSM5614367_merged_SS-HBD61_S53.txt.gz	GSM5614367	case	24511008	0.983	False	M	M	False
-GSE185407__c1	GSM5614368_merged_SS-HBD62_S54.txt.gz	GSM5614368	case	23740192	0.984	False	M	M	False
 GSE223840__c1	Box1-10_B6_F_7253	GSM6997663	control	25977266	-0.329	False	F	F	False
 GSE223840__c1	Box1-11_B6_F_7254	GSM6997664	control	25953511	-0.329	False	F	F	False
 GSE223840__c1	Box1-12_B6_F_7255	GSM6997665	control	26815466	-0.329	False	F	F	False
@@ -543,100 +474,31 @@ GSE223840__c1	Box2-6_B6_M_5450	GSM6997723	case	24762177	-0.329	False	M	M	False
 GSE223840__c1	Box2-7_B6_F_5451	GSM6997724	case	26337871	-0.329	False	F	F	False
 GSE223840__c1	Box2-8_B6_F_5452	GSM6997725	case	22550657	-0.329	False	F	F	False
 GSE223840__c1	Box2-9_B6_F_5453	GSM6997726	case	25403083	-0.329	False	F	F	False
-GSE110741__c1	APP_WT_O_01	GSM3015660	control	63184	0.991	False		n/a	False
-GSE110741__c1	APP_WT_O_02	GSM3015661	control	62712	0.993	False		n/a	False
-GSE110741__c1	APP_WT_O_03	GSM3015662	control	63109	0.994	False		n/a	False
-GSE110741__c1	APP_WT_O_04	GSM3015663	control	63329	0.993	False		n/a	False
-GSE110741__c1	APP_WT_O_05	GSM3015664	control	63151	0.992	False		n/a	False
-GSE110741__c1	APP_WT_O_06	GSM3015665	control	63536	0.993	False		n/a	False
-GSE110741__c1	APP_WT_O_07	GSM3015666	control	63367	0.994	False		n/a	False
-GSE110741__c1	APP_WT_O_08	GSM3015667	control	63013	0.993	False		n/a	False
-GSE110741__c1	APP_WT_O_09	GSM3015668	control	63167	0.993	False		n/a	False
-GSE110741__c1	APP_WT_O_10	GSM3015669	control	63174	0.992	False		n/a	False
-GSE110741__c1	APP_WT_O_11	GSM3015670	control	63047	0.991	False		n/a	False
-GSE110741__c1	APP_WT_O_12	GSM3015671	control	63205	0.992	False		n/a	False
-GSE110741__c1	APP_WT_Y_01	GSM3015672	control	63183	0.99	False		n/a	False
-GSE110741__c1	APP_WT_Y_02	GSM3015673	control	63168	0.993	False		n/a	False
-GSE110741__c1	APP_WT_Y_03	GSM3015674	control	63278	0.99	False		n/a	False
-GSE110741__c1	APP_WT_Y_04	GSM3015675	control	62918	0.991	False		n/a	False
-GSE110741__c1	APP_WT_Y_05	GSM3015676	control	63047	0.992	False		n/a	False
-GSE110741__c1	APP_WT_Y_06	GSM3015677	control	63002	0.994	False		n/a	False
-GSE110741__c1	APP_WT_Y_07	GSM3015678	control	62838	0.99	False		n/a	False
-GSE110741__c1	APP_WT_Y_08	GSM3015679	control	63190	0.992	False		n/a	False
-GSE110741__c1	APP_WT_Y_09	GSM3015680	control	62760	0.992	False		n/a	False
-GSE110741__c1	APP_WT_Y_10	GSM3015681	control	63033	0.992	False		n/a	False
-GSE110741__c1	APP_WT_Y_11	GSM3015682	control	63046	0.994	False		n/a	False
-GSE110741__c1	APP_WT_Y_12	GSM3015683	control	63104	0.993	False		n/a	False
-GSE110741__c1	APP_TG_O_01	GSM3015636	case	63867	0.987	False		n/a	False
-GSE110741__c1	APP_TG_O_02	GSM3015637	case	64115	0.986	False		n/a	False
-GSE110741__c1	APP_TG_O_04	GSM3015639	case	63739	0.988	False		n/a	False
-GSE110741__c1	APP_TG_O_05	GSM3015640	case	64365	0.984	False		n/a	False
-GSE110741__c1	APP_TG_O_06	GSM3015641	case	63982	0.988	False		n/a	False
-GSE110741__c1	APP_TG_O_07	GSM3015642	case	64003	0.987	False		n/a	False
-GSE110741__c1	APP_TG_O_08	GSM3015643	case	64216	0.982	False		n/a	False
-GSE110741__c1	APP_TG_O_10	GSM3015645	case	64162	0.984	False		n/a	False
-GSE110741__c1	APP_TG_O_11	GSM3015646	case	64372	0.983	False		n/a	False
-GSE110741__c1	APP_TG_O_12	GSM3015647	case	64465	0.979	False		n/a	False
-GSE110741__c1	APP_TG_Y_01	GSM3015648	case	63166	0.993	False		n/a	False
-GSE110741__c1	APP_TG_Y_02	GSM3015649	case	63342	0.993	False		n/a	False
-GSE110741__c1	APP_TG_Y_03	GSM3015650	case	63102	0.992	False		n/a	False
-GSE110741__c1	APP_TG_Y_04	GSM3015651	case	63395	0.993	False		n/a	False
-GSE110741__c1	APP_TG_Y_05	GSM3015652	case	63428	0.992	False		n/a	False
-GSE110741__c1	APP_TG_Y_06	GSM3015653	case	63334	0.992	False		n/a	False
-GSE110741__c1	APP_TG_Y_07	GSM3015654	case	63402	0.992	False		n/a	False
-GSE110741__c1	APP_TG_Y_08	GSM3015655	case	63454	0.992	False		n/a	False
-GSE110741__c1	APP_TG_Y_09	GSM3015656	case	63631	0.99	False		n/a	False
-GSE110741__c1	APP_TG_Y_10	GSM3015657	case	63212	0.993	False		n/a	False
-GSE110741__c1	APP_TG_Y_11	GSM3015658	case	63369	0.993	False		n/a	False
-GSE110741__c1	APP_TG_Y_12	GSM3015659	case	63475	0.993	False		n/a	False
-GSE110741__c2	TAU_WT_O_01	GSM3015708	control	63276	0.992	False		n/a	False
-GSE110741__c2	TAU_WT_O_02	GSM3015709	control	63140	0.993	False		n/a	False
-GSE110741__c2	TAU_WT_O_03	GSM3015710	control	63396	0.992	False		n/a	False
-GSE110741__c2	TAU_WT_O_04	GSM3015711	control	62831	0.991	False		n/a	False
-GSE110741__c2	TAU_WT_O_05	GSM3015712	control	63247	0.993	False		n/a	False
-GSE110741__c2	TAU_WT_O_06	GSM3015713	control	62959	0.992	False		n/a	False
-GSE110741__c2	TAU_WT_O_08	GSM3015714	control	63123	0.994	False		n/a	False
-GSE110741__c2	TAU_WT_O_09	GSM3015715	control	63365	0.994	False		n/a	False
-GSE110741__c2	TAU_WT_O_10	GSM3015716	control	63005	0.99	False		n/a	False
-GSE110741__c2	TAU_WT_O_11	GSM3015717	control	62837	0.992	False		n/a	False
-GSE110741__c2	TAU_WT_O_12	GSM3015718	control	63281	0.993	False		n/a	False
-GSE110741__c2	TAU_WT_O_13	GSM3015719	control	63175	0.994	False		n/a	False
-GSE110741__c2	TAU_WT_Y_01	GSM3015720	control	63275	0.994	False		n/a	False
-GSE110741__c2	TAU_WT_Y_02	GSM3015721	control	63116	0.994	False		n/a	False
-GSE110741__c2	TAU_WT_Y_03	GSM3015722	control	63385	0.991	False		n/a	False
-GSE110741__c2	TAU_WT_Y_04	GSM3015723	control	63195	0.991	False		n/a	False
-GSE110741__c2	TAU_WT_Y_05	GSM3015724	control	62864	0.993	False		n/a	False
-GSE110741__c2	TAU_WT_Y_06	GSM3015725	control	63132	0.992	False		n/a	False
-GSE110741__c2	TAU_WT_Y_07	GSM3015726	control	63032	0.991	False		n/a	False
-GSE110741__c2	TAU_WT_Y_08	GSM3015727	control	62811	0.993	False		n/a	False
-GSE110741__c2	TAU_WT_Y_09	GSM3015728	control	63044	0.992	False		n/a	False
-GSE110741__c2	TAU_WT_Y_10	GSM3015729	control	63166	0.994	False		n/a	False
-GSE110741__c2	TAU_WT_Y_11	GSM3015730	control	62913	0.992	False		n/a	False
-GSE110741__c2	TAU_WT_Y_12	GSM3015731	control	62782	0.988	False		n/a	False
-GSE110741__c2	TAU_TG_O_01	GSM3015684	case	63696	0.991	False		n/a	False
-GSE110741__c2	TAU_TG_O_02	GSM3015685	case	63668	0.991	False		n/a	False
-GSE110741__c2	TAU_TG_O_03	GSM3015686	case	63549	0.987	False		n/a	False
-GSE110741__c2	TAU_TG_O_04	GSM3015687	case	63629	0.993	False		n/a	False
-GSE110741__c2	TAU_TG_O_05	GSM3015688	case	63498	0.991	False		n/a	False
-GSE110741__c2	TAU_TG_O_06	GSM3015689	case	63443	0.992	False		n/a	False
-GSE110741__c2	TAU_TG_O_07	GSM3015690	case	63391	0.992	False		n/a	False
-GSE110741__c2	TAU_TG_O_08	GSM3015691	case	63530	0.993	False		n/a	False
-GSE110741__c2	TAU_TG_O_09	GSM3015692	case	63690	0.989	False		n/a	False
-GSE110741__c2	TAU_TG_O_11	GSM3015693	case	63323	0.993	False		n/a	False
-GSE110741__c2	TAU_TG_O_12	GSM3015694	case	63655	0.992	False		n/a	False
-GSE110741__c2	TAU_TG_O_13	GSM3015695	case	63052	0.992	False		n/a	False
-GSE110741__c2	TAU_TG_Y_01	GSM3015696	case	63029	0.991	False		n/a	False
-GSE110741__c2	TAU_TG_Y_02	GSM3015697	case	63534	0.992	False		n/a	False
-GSE110741__c2	TAU_TG_Y_03	GSM3015698	case	63174	0.993	False		n/a	False
-GSE110741__c2	TAU_TG_Y_04	GSM3015699	case	63075	0.991	False		n/a	False
-GSE110741__c2	TAU_TG_Y_05	GSM3015700	case	63253	0.994	False		n/a	False
-GSE110741__c2	TAU_TG_Y_06	GSM3015701	case	63555	0.992	False		n/a	False
-GSE110741__c2	TAU_TG_Y_07	GSM3015702	case	63331	0.994	False		n/a	False
-GSE110741__c2	TAU_TG_Y_08	GSM3015703	case	63528	0.994	False		n/a	False
-GSE110741__c2	TAU_TG_Y_09	GSM3015704	case	62891	0.993	False		n/a	False
-GSE110741__c2	TAU_TG_Y_10	GSM3015705	case	63599	0.992	False		n/a	False
-GSE110741__c2	TAU_TG_Y_11	GSM3015706	case	63099	0.994	False		n/a	False
-GSE110741__c2	TAU_TG_Y_12	GSM3015707	case	63152	0.993	False		n/a	False
+GSE211983__c1	GSM6506766_WT-B-1.txt.gz	GSM6506766	control	301577	0.996	False		n/a	False
+GSE211983__c1	GSM6506767_WT-B-2.txt.gz	GSM6506767	control	305216	0.995	False		n/a	False
+GSE211983__c1	GSM6506768_WT-B-3.txt.gz	GSM6506768	control	300415	0.995	False		n/a	False
+GSE211983__c1	GSM6506769_WT-B-4.txt.gz	GSM6506769	control	295683	0.995	False		n/a	False
+GSE211983__c1	GSM6506762_WT-N-1.txt.gz	GSM6506762	case	296017	0.993	False		n/a	False
+GSE211983__c1	GSM6506763_WT-N-2.txt.gz	GSM6506763	case	305624	0.994	False		n/a	False
+GSE211983__c1	GSM6506764_WT-N-3.txt.gz	GSM6506764	case	300844	0.996	False		n/a	False
+GSE211983__c1	GSM6506765_WT-N-4.txt.gz	GSM6506765	case	297345	0.994	False		n/a	False
+GSE185407__c1	GSM5614334_merged_SS-HBD16_S14.txt.gz	GSM5614334	control	26384992	0.982	False	M	M	False
+GSE185407__c1	GSM5614335_merged_SS-HBD17_S15.txt.gz	GSM5614335	control	25413466	0.984	False	M	M	False
+GSE185407__c1	GSM5614336_merged_SS-HBD18_S16.txt.gz	GSM5614336	control	26115146	0.985	False	M	M	False
+GSE185407__c1	GSM5614337_merged_SS-HBD19_S17.txt.gz	GSM5614337	control	25391564	0.977	False	M	M	False
+GSE185407__c1	GSM5614338_merged_SS-HBD20_S18.txt.gz	GSM5614338	control	24603577	0.98	False	M	M	False
+GSE185407__c1	GSM5614345_merged_SS-HBD29_S25.txt.gz	GSM5614345	control	24263825	0.984	False	M	M	False
+GSE185407__c1	GSM5614346_merged_SS-HBD30_S26.txt.gz	GSM5614346	control	25074376	0.985	False	M	M	False
+GSE185407__c1	GSM5614347_merged_SS-HBD31_S27.txt.gz	GSM5614347	control	25223764	0.985	False	M	M	False
+GSE185407__c1	GSM5614348_merged_SS-HBD32_S28.txt.gz	GSM5614348	control	26245386	0.985	False	M	M	False
+GSE185407__c1	GSM5614349_merged_SS-HBD33_S29.txt.gz	GSM5614349	control	24612076	0.982	False	M	M	False
+GSE185407__c1	GSM5614350_merged_SS-HBD34_S30.txt.gz	GSM5614350	control	26098893	0.981	False	M	M	False
+GSE185407__c1	GSM5614363_merged_SS-HBD57_S49.txt.gz	GSM5614363	case	23904975	0.986	False	M	M	False
+GSE185407__c1	GSM5614364_merged_SS-HBD58_S50.txt.gz	GSM5614364	case	25208146	0.983	False	M	M	False
+GSE185407__c1	GSM5614365_merged_SS-HBD59_S51.txt.gz	GSM5614365	case	23477027	0.984	False	M	M	False
+GSE185407__c1	GSM5614366_merged_SS-HBD60_S52.txt.gz	GSM5614366	case	23375828	0.985	False	M	M	False
+GSE185407__c1	GSM5614367_merged_SS-HBD61_S53.txt.gz	GSM5614367	case	24511008	0.983	False	M	M	False
+GSE185407__c1	GSM5614368_merged_SS-HBD62_S54.txt.gz	GSM5614368	case	23740192	0.984	False	M	M	False
 GSE104775__c1	GSM2807612_2m_79_1.txt.gz	GSM2807612	control	319783	0.986	False	M	n/a	False
 GSE104775__c1	GSM2807613_2m_79_2.txt.gz	GSM2807613	control	318954	0.99	False	M	n/a	False
 GSE104775__c1	GSM2807616_2m_80_3.txt.gz	GSM2807616	control	320782	0.989	False	F	n/a	False
@@ -673,6 +535,40 @@ GSE104775__c1	GSM2807663_7m_41_3.txt.gz	GSM2807663	case	329448	0.975	False	M	n/a
 GSE104775__c1	GSM2807667_7m_42_5.txt.gz	GSM2807667	case	330296	0.978	False	F	n/a	False
 GSE104775__c1	GSM2807668_7m_44_1.txt.gz	GSM2807668	case	325423	0.985	False	F	n/a	False
 GSE104775__c1	GSM2807675_7m_51_2.txt.gz	GSM2807675	case	324694	0.988	False	M	n/a	False
+GSE149243__c1	GSM4494818_gene_abund_Ctrl-3m-LR_1.tab.gz	GSM4494818	control	999775	0.912	False		n/a	False
+GSE149243__c1	GSM4494819_gene_abund_Ctrl-3m-LR_2.tab.gz	GSM4494819	control	999784	0.907	False		n/a	False
+GSE149243__c1	GSM4494820_gene_abund_Ctrl-6m-LR_1.tab.gz	GSM4494820	control	999856	0.907	False		n/a	False
+GSE149243__c1	GSM4494821_gene_abund_Ctrl-6m-LR_2.tab.gz	GSM4494821	control	999653	0.913	False		n/a	False
+GSE149243__c1	GSM4494822_gene_abund_Ctrl-6m-LR_3.tab.gz	GSM4494822	control	999832	0.908	False		n/a	False
+GSE149243__c1	GSM4494823_gene_abund_Ctrl-12m-LR_1.tab.gz	GSM4494823	control	999789	0.919	False		n/a	False
+GSE149243__c1	GSM4494824_gene_abund_Ctrl-12m-LR_2.tab.gz	GSM4494824	control	999840	0.923	False		n/a	False
+GSE149243__c1	GSM4494825_gene_abund_Ctrl-12m-LR_3.tab.gz	GSM4494825	control	999728	0.925	False		n/a	False
+GSE149243__c1	GSM4494809_gene_abund_APP-3m-LR_1.tab.gz	GSM4494809	case	999782	0.891	False		n/a	False
+GSE149243__c1	GSM4494810_gene_abund_APP-3m-LR_2.tab.gz	GSM4494810	case	999813	0.908	False		n/a	False
+GSE149243__c1	GSM4494811_gene_abund_APP-3m-LR_3.tab.gz	GSM4494811	case	999775	0.915	False		n/a	False
+GSE149243__c1	GSM4494812_gene_abund_APP-6m-LR_1.tab.gz	GSM4494812	case	999506	0.898	False		n/a	False
+GSE149243__c1	GSM4494813_gene_abund_APP-6m-LR_2.tab.gz	GSM4494813	case	999717	0.897	False		n/a	False
+GSE149243__c1	GSM4494814_gene_abund_APP-6m-LR_3.tab.gz	GSM4494814	case	999723	0.829	True		n/a	False
+GSE149243__c1	GSM4494815_gene_abund_APP-12m-LR_1.tab.gz	GSM4494815	case	999750	0.919	False		n/a	False
+GSE149243__c1	GSM4494816_gene_abund_APP-12m-LR_2.tab.gz	GSM4494816	case	999788	0.919	False		n/a	False
+GSE149243__c1	GSM4494817_gene_abund_APP-12m-LR_3.tab.gz	GSM4494817	case	999799	0.925	False		n/a	False
+GSE149243__c2	GSM4494801_B2_count_Ctrl-3m-sR_1.csv.gz	GSM4494801	control	1099	0.311	False		n/a	False
+GSE149243__c2	GSM4494802_B2_count_Ctrl-3m-sR_2.csv.gz	GSM4494802	control	1115	0.36	False		n/a	False
+GSE149243__c2	GSM4494803_B2_count_Ctrl-6m-sR_1.csv.gz	GSM4494803	control	491	0.261	False		n/a	False
+GSE149243__c2	GSM4494804_B2_count_Ctrl-6m-sR_2.csv.gz	GSM4494804	control	693	0.295	False		n/a	False
+GSE149243__c2	GSM4494805_B2_count_Ctrl-6m-sR_3.csv.gz	GSM4494805	control	1179	0.333	False		n/a	False
+GSE149243__c2	GSM4494806_B2_count_Ctrl-12m-sR_1.csv.gz	GSM4494806	control	1025	0.293	False		n/a	False
+GSE149243__c2	GSM4494807_B2_count_Ctrl-12m-sR_2.csv.gz	GSM4494807	control	690	0.319	False		n/a	False
+GSE149243__c2	GSM4494808_B2_count_Ctrl-12m-sR_3.csv.gz	GSM4494808	control	1199	0.25	False		n/a	False
+GSE149243__c2	GSM4494792_B2_count_APP-3m-sR_1.csv.gz	GSM4494792	case	1673	0.418	False		n/a	False
+GSE149243__c2	GSM4494793_B2_count_APP-3m-sR_2.csv.gz	GSM4494793	case	2355	0.433	False		n/a	False
+GSE149243__c2	GSM4494794_B2_count_APP-3m-sR_3.csv.gz	GSM4494794	case	924	0.409	False		n/a	False
+GSE149243__c2	GSM4494795_B2_count_APP-6m-sR_1.csv.gz	GSM4494795	case	1436	0.424	False		n/a	False
+GSE149243__c2	GSM4494796_B2_count_APP-6m-sR_2.csv.gz	GSM4494796	case	1095	0.293	False		n/a	False
+GSE149243__c2	GSM4494797_B2_count_APP-6m-sR_3.csv.gz	GSM4494797	case	1511	0.407	False		n/a	False
+GSE149243__c2	GSM4494798_B2_count_APP-12m-sR_1.csv.gz	GSM4494798	case	1061	0.29	False		n/a	False
+GSE149243__c2	GSM4494799_B2_count_APP-12m-sR_2.csv.gz	GSM4494799	case	435	0.295	False		n/a	False
+GSE149243__c2	GSM4494800_B2_count_APP-12m-sR_3.csv.gz	GSM4494800	case	432	0.315	False		n/a	False
 GSE248245__c1	DDBM168 (raw)	GSM7908965	control	32782781	0.961	False		F	False
 GSE248245__c1	DDBM169 (raw)	GSM7908966	control	39152438	0.968	False		F	False
 GSE248245__c1	DDBM170 (raw)	GSM7908967	control	29281243	0.968	False		F	False
@@ -699,100 +595,6 @@ GSE266470__c1	CH341H	GSM8247719	case	22305067	0.922	False		M	False
 GSE266470__c1	CH342H	GSM8247720	case	16536173	0.93	False		M	False
 GSE266470__c1	CH343H	GSM8247721	case	24192776	0.918	False		M	False
 GSE266470__c1	CH344H	GSM8247722	case	28270061	0.889	False		M	False
-GSE231604__c1	ADF1_Input_S35(raw)		case	38706747	0.927	False		n/a	False
-GSE231604__c1	ADF2_Input_S41(raw)		case	31926712	0.886	False		n/a	False
-GSE231604__c1	ADF3_Input_S48(raw)		case	47625901	0.805	True		n/a	False
-GSE231604__c1	ADF4_Input_S51(raw)		case	30852615	0.897	False		n/a	False
-GSE231604__c1	ADM1_Input_S38(raw)		case	33875560	0.92	False		n/a	False
-GSE231604__c1	ADM2_Input_S44(raw)		case	23371176	0.92	False		n/a	False
-GSE231604__c1	ADM3_Input_S54(raw)		case	42641657	0.909	False		n/a	False
-GSE231604__c1	ADM4_Input_S57(raw)		case	25812503	0.885	False		n/a	False
-GSE231604__c1	CF2_Input_S56(raw)		control	33561055	0.879	False		n/a	False
-GSE231604__c1	CF3_Input_S64(raw)		control	20794403	0.897	False		n/a	False
-GSE231604__c1	CF4_Input_S66(raw)		control	15460800	0.886	False		n/a	False
-GSE231604__c1	CM2_Input_S50(raw)		control	24649090	0.869	False		n/a	False
-GSE231604__c1	CM3_Input_S60(raw)		control	19604516	0.856	False		n/a	False
-GSE231604__c1	CM4_Input_S62(raw)		control	21804121	0.882	False		n/a	False
-GSE231604__c2	ADF1_Pos_S59(raw)		case	37737362	0.967	False		n/a	False
-GSE231604__c2	ADF2_Pos_S63(raw)		case	39752547	0.967	False		n/a	False
-GSE231604__c2	ADF3_Pos_S37(raw)		case	46510177	0.951	False		n/a	False
-GSE231604__c2	ADF4_Pos_S40(raw)		case	29465239	0.97	False		n/a	False
-GSE231604__c2	ADM1_Pos_S61(raw)		case	33900525	0.962	False		n/a	False
-GSE231604__c2	ADM2_Pos_S65(raw)		case	29154335	0.95	False		n/a	False
-GSE231604__c2	ADM3_Pos_S43(raw)		case	47758703	0.95	False		n/a	False
-GSE231604__c2	ADM4_Pos_S46(raw)		case	20281139	0.964	False		n/a	False
-GSE231604__c2	CF2_Pos_S45(raw)		control	12717193	0.878	False		n/a	False
-GSE231604__c2	CF3_Pos_S55(raw)		control	16601323	0.889	False		n/a	False
-GSE231604__c2	CF4_Pos_S58(raw)		control	13111292	0.893	False		n/a	False
-GSE231604__c2	CM2_Pos_S39(raw)		control	7325213	0.859	True		n/a	False
-GSE231604__c2	CM3_Pos_S49(raw)		control	14774475	0.876	False		n/a	False
-GSE231604__c2	CM4_Pos_S52(raw)		control	14072280	0.874	True		n/a	False
-GSE169686__c1	X5585.1mpi.neg		control	1018526	0.979	False		M	False
-GSE169686__c1	X5590.1mpi.neg		control	990824	0.985	False		F	False
-GSE169686__c1	X5596.1mpi.neg		control	1004662	0.984	False		F	False
-GSE169686__c1	X5616.1mpi.neg		control	1038861	0.977	False		M	False
-GSE169686__c1	X5572.1mpi.neg		control	991689	0.982	False		?	False
-GSE169686__c1	X5570.1mpi.pos		case	978680	0.982	False		F	False
-GSE169686__c1	X5574.1mpi.pos		case	1008785	0.967	False		M	False
-GSE169686__c1	X5584.1mpi.pos		case	992472	0.98	False		M	False
-GSE169686__c1	X5589.1mpi.pos		case	983975	0.982	False		F	False
-GSE169686__c1	X5595.1mpi.pos		case	976455	0.974	False		F	False
-GSE169686__c1	X5618.1mpi.pos		case	996147	0.979	False		M	False
-GSE169686__c1	X5581.3mpi.neg		control	1001937	0.98	False		M	False
-GSE169686__c1	X5594.3mpi.neg		control	1005856	0.979	False		M	False
-GSE169686__c1	X5599.3mpi.neg		control	1020618	0.979	False		F	False
-GSE169686__c1	X5601.3mpi.neg		control	972136	0.98	False		M	False
-GSE169686__c1	X5603.3mpi.neg		control	991805	0.981	False		?	False
-GSE169686__c1	X5614.3mpi.neg		control	1003621	0.978	False		F	False
-GSE169686__c1	X5573.3mpi.pos		case	987951	0.981	False		M	False
-GSE169686__c1	X5579.3mpi.pos		case	1007280	0.979	False		?	False
-GSE169686__c1	X5593.3mpi.pos		case	980885	0.976	False		M	False
-GSE169686__c1	X5600.3mpi.pos		case	983885	0.983	False		M	False
-GSE169686__c1	X5602.3mpi.pos		case	1003344	0.98	False		F	False
-GSE169686__c1	X5613.3mpi.pos		case	989521	0.979	False		F	False
-GSE169686__c1	X5575.5mpi.neg		control	988596	0.984	False		M	False
-GSE169686__c1	X5580.5mpi.neg		control	1002187	0.972	False		F	False
-GSE169686__c1	X5592.5mpi.neg		control	1013475	0.987	False		F	False
-GSE169686__c1	X5598.5mpi.neg		control	1010901	0.987	False		F	False
-GSE169686__c1	X5609.5mpi.neg		control	1038007	0.974	False		F	False
-GSE169686__c1	X5612.5mpi.neg		control	1002785	0.974	False		M	False
-GSE169686__c1	X5617.5mpi.neg		control	1022096	0.976	False		M	False
-GSE169686__c1	X5591.5mpi.pos		case	1018296	0.978	False		F	False
-GSE169686__c1	X5597.5mpi.pos		case	1001742	0.983	False		F	False
-GSE169686__c1	X5604.5mpi.pos		case	1003555	0.987	False		M	False
-GSE169686__c1	X5607.5mpi.pos		case	983926	0.982	False		F	False
-GSE169686__c1	X5608.5mpi.pos		case	1006697	0.977	False		F	False
-GSE169686__c1	X5610.5mpi.pos		case	968725	0.978	False		M	False
-GSE169686__c1	X5615.5mpi.pos		case	1009035	0.979	False		M	False
-GSE169686__c1	X6073.1mpi.minus		control	1013128	0.97	False		M	False
-GSE169686__c1	X6077.1mpi.minus		control	1016594	0.981	False		F	False
-GSE169686__c1	X6080.1mpi.minus		control	1032499	0.957	True		M	False
-GSE169686__c1	X6087.1mpi.minus		control	977917	0.98	False		M	False
-GSE169686__c1	X6094.1mpi.minus		control	972970	0.981	False		M	False
-GSE169686__c1	X6075.1mpi.plus		case	959153	0.972	False		F	False
-GSE169686__c1	X6079.1mpi.plus		case	1015094	0.981	False		M	False
-GSE169686__c1	X6085.1mpi.plus		case	1002258	0.955	True		F	False
-GSE169686__c1	X6086.1mpi.plus		case	1007836	0.979	False		M	False
-GSE169686__c1	X6089.1mpi.plus		case	983634	0.982	False		F	False
-GSE169686__c1	X6093.1mpi.plus		case	1044766	0.961	False		M	False
-GSE169686__c1	X6074.3mpi.minus		control	990409	0.983	False		M	False
-GSE169686__c1	X6081.3mpi.minus		control	998657	0.979	False		M	False
-GSE169686__c1	X6097.3mpi.minus		control	986578	0.981	False		F	False
-GSE169686__c1	X6100.3mpi.minus		control	1024768	0.978	False		M	False
-GSE169686__c1	X6106.3mpi.minus		control	996002	0.982	False		M	False
-GSE169686__c1	X6076.3mpi.plus		case	979496	0.983	False		F	False
-GSE169686__c1	X6082.3mpi.plus		case	989116	0.983	False		M	False
-GSE169686__c1	X6095.3mpi.plus		case	992439	0.982	False		F	False
-GSE169686__c1	X6099.3mpi.plus		case	971824	0.984	False		M	False
-GSE169686__c1	X6105.3mpi.plus		case	991210	0.983	False		M	False
-GSE169686__c1	X6078.5mpi.minus		control	992429	0.985	False		F	False
-GSE169686__c1	X6083.5mpi.minus		control	993233	0.981	False		M	False
-GSE169686__c1	X6084.5mpi.minus		control	997399	0.978	False		M	False
-GSE169686__c1	X6092.5mpi.minus		control	992084	0.971	False		F	False
-GSE169686__c1	X6108.5mpi.minus		control	997827	0.975	False		M	False
-GSE169686__c1	X6101.5mpi.plus		case	1018830	0.967	False		M	False
-GSE169686__c1	X6102.5mpi.plus		case	985676	0.964	False		F	False
-GSE169686__c1	X6107.5mpi.plus		case	1032259	0.976	False		M	False
 GSE261698__c1	WT37_2am_Male_batch1	GSM8149016	control	17923597	-0.738	True	M	n/a	False
 GSE261698__c1	WT47_4am_Female_batch1	GSM8149017	control	14121018	-0.738	True	F	n/a	False
 GSE261698__c1	WT55_6am_Male_batch1	GSM8149018	control	7525420	-0.739	True	M	n/a	False
@@ -934,28 +736,100 @@ GSE261698__c3	APP60_6pm_Female_batch2	GSM8148941	case	10688524	0.968	False	F	n/a
 GSE261698__c3	APP45_8pm_Male_batch2	GSM8148942	case	17454570	0.954	False	M	n/a	False
 GSE261698__c3	APP64_10pm_Female_batch2	GSM8148943	case	18626401	0.962	False	F	n/a	False
 GSE261698__c3	APP46_12am_Male_batch2	GSM8148944	case	12406010	0.953	False	M	n/a	False
-GSE236683__c1	5CG7	GSM7567508	control	572712	0.939	False		n/a	False
-GSE236683__c1	5CG8	GSM7567509	control	430559	0.951	False		n/a	False
-GSE236683__c1	5CG9	GSM7567510	control	421375	0.952	False		n/a	False
-GSE236683__c1	5CG13	GSM7567514	control	429795	0.933	False		n/a	False
-GSE236683__c1	5CG14	GSM7567515	control	436241	0.931	False		n/a	False
-GSE236683__c1	5CG15	GSM7567516	control	426653	0.941	False		n/a	False
-GSE236683__c1	5CG10	GSM7567511	case	392839	0.942	False		n/a	False
-GSE236683__c1	5CG11	GSM7567512	case	398019	0.945	False		n/a	False
-GSE236683__c1	5CG12	GSM7567513	case	382920	0.939	False		n/a	False
-GSE236683__c1	5CG16	GSM7567517	case	403615	0.931	False		n/a	False
-GSE236683__c1	5CG17	GSM7567518	case	415732	0.927	False		n/a	False
-GSE236683__c1	5CG18	GSM7567519	case	424518	0.937	False		n/a	False
-GSE104424__c1	GSM2797749_Sample_AnleAPPPS1postPlqwtPlaA52_mm_rna_sr_Ana_A_1_S15_L003_R1_001_geneCounts.txt.gz	GSM2797749	control	15847985	0.931	True		F	False
-GSE104424__c1	GSM2797750_Sample_AnleAPPPS1postPlqwtPlaA53_mm_rna_sr_Ana_A_2_S16_L003_R1_001_geneCounts.txt.gz	GSM2797750	control	25260016	0.983	False		M	False
-GSE104424__c1	GSM2797751_Sample_AnleAPPPS1postPlqwtPlaA54_mm_rna_sr_Ana_A_3_S17_L003_R1_001_geneCounts.txt.gz	GSM2797751	control	27273116	0.987	False		F	False
-GSE104424__c1	GSM2797752_Sample_AnleAPPPS1postPlqwtPlaA55_mm_rna_sr_Ana_A_4_S18_L003_R1_001_geneCounts.txt.gz	GSM2797752	control	23251794	0.928	True		F	False
-GSE104424__c1	GSM2797753_Sample_AnleAPPPS1postPlqwtPlaA56_mm_rna_sr_Ana_A_5_S19_L004_R1_001_geneCounts.txt.gz	GSM2797753	control	24119429	0.983	False		M	False
-GSE104424__c1	GSM2797739_Sample_AnleAPPPS1postPlqTgPlaA100_mm_rna_sr_Ana_C_5_S29_L005_R1_001_geneCounts.txt.gz	GSM2797739	case	24483969	0.985	False		M	False
-GSE104424__c1	GSM2797740_Sample_AnleAPPPS1postPlqTgPlaA57_mm_rna_sr_Ana_C_1_S25_L005_R1_001_geneCounts.txt.gz	GSM2797740	case	26907473	0.913	True		M	False
-GSE104424__c1	GSM2797741_Sample_AnleAPPPS1postPlqTgPlaA86_mm_rna_sr_Ana_C_2_S26_L005_R1_001_geneCounts.txt.gz	GSM2797741	case	24500287	0.941	True		M	False
-GSE104424__c1	GSM2797742_Sample_AnleAPPPS1postPlqTgPlaA87_mm_rna_sr_Ana_C_3_S27_L005_R1_001_geneCounts.txt.gz	GSM2797742	case	21605731	0.983	False		M	False
-GSE104424__c1	GSM2797743_Sample_AnleAPPPS1postPlqTgPlaA91_mm_rna_sr_Ana_C_4_S28_L005_R1_001_geneCounts.txt.gz	GSM2797743	case	25226935	0.987	False		M	False
+GSE169686__c1	X5585.1mpi.neg		control	1018526	0.979	False		M	False
+GSE169686__c1	X5590.1mpi.neg		control	990824	0.985	False		F	False
+GSE169686__c1	X5596.1mpi.neg		control	1004662	0.984	False		F	False
+GSE169686__c1	X5616.1mpi.neg		control	1038861	0.977	False		M	False
+GSE169686__c1	X5572.1mpi.neg		control	991689	0.982	False		?	False
+GSE169686__c1	X5570.1mpi.pos		case	978680	0.982	False		F	False
+GSE169686__c1	X5574.1mpi.pos		case	1008785	0.967	False		M	False
+GSE169686__c1	X5584.1mpi.pos		case	992472	0.98	False		M	False
+GSE169686__c1	X5589.1mpi.pos		case	983975	0.982	False		F	False
+GSE169686__c1	X5595.1mpi.pos		case	976455	0.974	False		F	False
+GSE169686__c1	X5618.1mpi.pos		case	996147	0.979	False		M	False
+GSE169686__c1	X5581.3mpi.neg		control	1001937	0.98	False		M	False
+GSE169686__c1	X5594.3mpi.neg		control	1005856	0.979	False		M	False
+GSE169686__c1	X5599.3mpi.neg		control	1020618	0.979	False		F	False
+GSE169686__c1	X5601.3mpi.neg		control	972136	0.98	False		M	False
+GSE169686__c1	X5603.3mpi.neg		control	991805	0.981	False		?	False
+GSE169686__c1	X5614.3mpi.neg		control	1003621	0.978	False		F	False
+GSE169686__c1	X5573.3mpi.pos		case	987951	0.981	False		M	False
+GSE169686__c1	X5579.3mpi.pos		case	1007280	0.979	False		?	False
+GSE169686__c1	X5593.3mpi.pos		case	980885	0.976	False		M	False
+GSE169686__c1	X5600.3mpi.pos		case	983885	0.983	False		M	False
+GSE169686__c1	X5602.3mpi.pos		case	1003344	0.98	False		F	False
+GSE169686__c1	X5613.3mpi.pos		case	989521	0.979	False		F	False
+GSE169686__c1	X5575.5mpi.neg		control	988596	0.984	False		M	False
+GSE169686__c1	X5580.5mpi.neg		control	1002187	0.972	False		F	False
+GSE169686__c1	X5592.5mpi.neg		control	1013475	0.987	False		F	False
+GSE169686__c1	X5598.5mpi.neg		control	1010901	0.987	False		F	False
+GSE169686__c1	X5609.5mpi.neg		control	1038007	0.974	False		F	False
+GSE169686__c1	X5612.5mpi.neg		control	1002785	0.974	False		M	False
+GSE169686__c1	X5617.5mpi.neg		control	1022096	0.976	False		M	False
+GSE169686__c1	X5591.5mpi.pos		case	1018296	0.978	False		F	False
+GSE169686__c1	X5597.5mpi.pos		case	1001742	0.983	False		F	False
+GSE169686__c1	X5604.5mpi.pos		case	1003555	0.987	False		M	False
+GSE169686__c1	X5607.5mpi.pos		case	983926	0.982	False		F	False
+GSE169686__c1	X5608.5mpi.pos		case	1006697	0.977	False		F	False
+GSE169686__c1	X5610.5mpi.pos		case	968725	0.978	False		M	False
+GSE169686__c1	X5615.5mpi.pos		case	1009035	0.979	False		M	False
+GSE169686__c1	X6073.1mpi.minus		control	1013128	0.97	False		M	False
+GSE169686__c1	X6077.1mpi.minus		control	1016594	0.981	False		F	False
+GSE169686__c1	X6080.1mpi.minus		control	1032499	0.957	True		M	False
+GSE169686__c1	X6087.1mpi.minus		control	977917	0.98	False		M	False
+GSE169686__c1	X6094.1mpi.minus		control	972970	0.981	False		M	False
+GSE169686__c1	X6075.1mpi.plus		case	959153	0.972	False		F	False
+GSE169686__c1	X6079.1mpi.plus		case	1015094	0.981	False		M	False
+GSE169686__c1	X6085.1mpi.plus		case	1002258	0.955	True		F	False
+GSE169686__c1	X6086.1mpi.plus		case	1007836	0.979	False		M	False
+GSE169686__c1	X6089.1mpi.plus		case	983634	0.982	False		F	False
+GSE169686__c1	X6093.1mpi.plus		case	1044766	0.961	False		M	False
+GSE169686__c1	X6074.3mpi.minus		control	990409	0.983	False		M	False
+GSE169686__c1	X6081.3mpi.minus		control	998657	0.979	False		M	False
+GSE169686__c1	X6097.3mpi.minus		control	986578	0.981	False		F	False
+GSE169686__c1	X6100.3mpi.minus		control	1024768	0.978	False		M	False
+GSE169686__c1	X6106.3mpi.minus		control	996002	0.982	False		M	False
+GSE169686__c1	X6076.3mpi.plus		case	979496	0.983	False		F	False
+GSE169686__c1	X6082.3mpi.plus		case	989116	0.983	False		M	False
+GSE169686__c1	X6095.3mpi.plus		case	992439	0.982	False		F	False
+GSE169686__c1	X6099.3mpi.plus		case	971824	0.984	False		M	False
+GSE169686__c1	X6105.3mpi.plus		case	991210	0.983	False		M	False
+GSE169686__c1	X6078.5mpi.minus		control	992429	0.985	False		F	False
+GSE169686__c1	X6083.5mpi.minus		control	993233	0.981	False		M	False
+GSE169686__c1	X6084.5mpi.minus		control	997399	0.978	False		M	False
+GSE169686__c1	X6092.5mpi.minus		control	992084	0.971	False		F	False
+GSE169686__c1	X6108.5mpi.minus		control	997827	0.975	False		M	False
+GSE169686__c1	X6101.5mpi.plus		case	1018830	0.967	False		M	False
+GSE169686__c1	X6102.5mpi.plus		case	985676	0.964	False		F	False
+GSE169686__c1	X6107.5mpi.plus		case	1032259	0.976	False		M	False
+GSE231604__c1	ADF1_Input_S35(raw)		case	38706747	0.927	False		n/a	False
+GSE231604__c1	ADF2_Input_S41(raw)		case	31926712	0.886	False		n/a	False
+GSE231604__c1	ADF3_Input_S48(raw)		case	47625901	0.805	True		n/a	False
+GSE231604__c1	ADF4_Input_S51(raw)		case	30852615	0.897	False		n/a	False
+GSE231604__c1	ADM1_Input_S38(raw)		case	33875560	0.92	False		n/a	False
+GSE231604__c1	ADM2_Input_S44(raw)		case	23371176	0.92	False		n/a	False
+GSE231604__c1	ADM3_Input_S54(raw)		case	42641657	0.909	False		n/a	False
+GSE231604__c1	ADM4_Input_S57(raw)		case	25812503	0.885	False		n/a	False
+GSE231604__c1	CF2_Input_S56(raw)		control	33561055	0.879	False		n/a	False
+GSE231604__c1	CF3_Input_S64(raw)		control	20794403	0.897	False		n/a	False
+GSE231604__c1	CF4_Input_S66(raw)		control	15460800	0.886	False		n/a	False
+GSE231604__c1	CM2_Input_S50(raw)		control	24649090	0.869	False		n/a	False
+GSE231604__c1	CM3_Input_S60(raw)		control	19604516	0.856	False		n/a	False
+GSE231604__c1	CM4_Input_S62(raw)		control	21804121	0.882	False		n/a	False
+GSE231604__c2	ADF1_Pos_S59(raw)		case	37737362	0.967	False		n/a	False
+GSE231604__c2	ADF2_Pos_S63(raw)		case	39752547	0.967	False		n/a	False
+GSE231604__c2	ADF3_Pos_S37(raw)		case	46510177	0.951	False		n/a	False
+GSE231604__c2	ADF4_Pos_S40(raw)		case	29465239	0.97	False		n/a	False
+GSE231604__c2	ADM1_Pos_S61(raw)		case	33900525	0.962	False		n/a	False
+GSE231604__c2	ADM2_Pos_S65(raw)		case	29154335	0.95	False		n/a	False
+GSE231604__c2	ADM3_Pos_S43(raw)		case	47758703	0.95	False		n/a	False
+GSE231604__c2	ADM4_Pos_S46(raw)		case	20281139	0.964	False		n/a	False
+GSE231604__c2	CF2_Pos_S45(raw)		control	12717193	0.878	False		n/a	False
+GSE231604__c2	CF3_Pos_S55(raw)		control	16601323	0.889	False		n/a	False
+GSE231604__c2	CF4_Pos_S58(raw)		control	13111292	0.893	False		n/a	False
+GSE231604__c2	CM2_Pos_S39(raw)		control	7325213	0.859	True		n/a	False
+GSE231604__c2	CM3_Pos_S49(raw)		control	14774475	0.876	False		n/a	False
+GSE231604__c2	CM4_Pos_S52(raw)		control	14072280	0.874	True		n/a	False
 GSE168137__c1	BL6_cortex_4mon_Female_330	GSM5129601	control	18432029	0.904	False	F	F	False
 GSE168137__c1	BL6_cortex_4mon_Female_331	GSM5129602	control	12683116	0.929	False	F	F	False
 GSE168137__c1	BL6_cortex_4mon_Female_432	GSM5129603	control	16362817	0.924	False	F	F	False
@@ -1148,30 +1022,18 @@ GSE168137__c2	5xFAD;BL6_hippocampus_18mon_Male_567	GSM5129759	case	12596813	0.91
 GSE168137__c2	5xFAD;BL6_hippocampus_18mon_Male_617	GSM5129760	case	11013072	0.919	False	M	M	False
 GSE168137__c2	5xFAD;BL6_hippocampus_18mon_Male_627	GSM5129761	case	9098225	0.925	False	M	M	False
 GSE168137__c2	5xFAD;BL6_hippocampus_18mon_Male_640	GSM5129762	case	13221321	0.923	False	M	M	False
-GSE75357__c1	GSM1953870_sample2.tsv.gz	GSM1953870	control	26726238	0.971	False		n/a	False
-GSE75357__c1	GSM1953875_sample7.tsv.gz	GSM1953875	control	29499467	0.971	False		n/a	False
-GSE75357__c1	GSM1953879_sample11.tsv.gz	GSM1953879	control	18940772	0.976	False		n/a	False
-GSE75357__c1	GSM1953880_sample12.tsv.gz	GSM1953880	control	20147463	0.932	True		n/a	False
-GSE75357__c1	GSM1953882_sample14.tsv.gz	GSM1953882	control	27427438	0.968	False		n/a	False
-GSE75357__c1	GSM1953883_sample15.tsv.gz	GSM1953883	control	24471448	0.977	False		n/a	False
-GSE75357__c1	GSM1953884_sample16.tsv.gz	GSM1953884	control	25588701	0.977	False		n/a	False
-GSE75357__c1	GSM1953886_sample18.tsv.gz	GSM1953886	control	22001143	0.975	False		n/a	False
-GSE75357__c1	GSM1953887_sample19.tsv.gz	GSM1953887	control	22750973	0.961	False		n/a	False
-GSE75357__c1	GSM1953890_sample22.tsv.gz	GSM1953890	control	23579095	0.974	False		n/a	False
-GSE75357__c1	GSM1953891_sample23.tsv.gz	GSM1953891	control	23284568	0.971	False		n/a	False
-GSE75357__c1	GSM1953869_sample1.tsv.gz	GSM1953869	case	28799517	0.974	False		n/a	False
-GSE75357__c1	GSM1953871_sample3.tsv.gz	GSM1953871	case	24860536	0.977	False		n/a	False
-GSE75357__c1	GSM1953872_sample4.tsv.gz	GSM1953872	case	21184154	0.98	False		n/a	False
-GSE75357__c1	GSM1953873_sample5.tsv.gz	GSM1953873	case	22231134	0.977	False		n/a	False
-GSE75357__c1	GSM1953874_sample6.tsv.gz	GSM1953874	case	22389209	0.97	False		n/a	False
-GSE75357__c1	GSM1953876_sample8.tsv.gz	GSM1953876	case	20234036	0.971	False		n/a	False
-GSE75357__c1	GSM1953877_sample9.tsv.gz	GSM1953877	case	23767530	0.964	False		n/a	False
-GSE75357__c1	GSM1953878_sample10.tsv.gz	GSM1953878	case	21488976	0.978	False		n/a	False
-GSE75357__c1	GSM1953881_sample13.tsv.gz	GSM1953881	case	20013642	0.971	False		n/a	False
-GSE75357__c1	GSM1953885_sample17.tsv.gz	GSM1953885	case	21883966	0.973	False		n/a	False
-GSE75357__c1	GSM1953888_sample20.tsv.gz	GSM1953888	case	23740850	0.982	False		n/a	False
-GSE75357__c1	GSM1953889_sample21.tsv.gz	GSM1953889	case	22552909	0.974	False		n/a	False
-GSE75357__c1	GSM1953892_sample24.tsv.gz	GSM1953892	case	21600267	0.959	False		n/a	False
+GSE236683__c1	5CG7	GSM7567508	control	572712	0.939	False		n/a	False
+GSE236683__c1	5CG8	GSM7567509	control	430559	0.951	False		n/a	False
+GSE236683__c1	5CG9	GSM7567510	control	421375	0.952	False		n/a	False
+GSE236683__c1	5CG13	GSM7567514	control	429795	0.933	False		n/a	False
+GSE236683__c1	5CG14	GSM7567515	control	436241	0.931	False		n/a	False
+GSE236683__c1	5CG15	GSM7567516	control	426653	0.941	False		n/a	False
+GSE236683__c1	5CG10	GSM7567511	case	392839	0.942	False		n/a	False
+GSE236683__c1	5CG11	GSM7567512	case	398019	0.945	False		n/a	False
+GSE236683__c1	5CG12	GSM7567513	case	382920	0.939	False		n/a	False
+GSE236683__c1	5CG16	GSM7567517	case	403615	0.931	False		n/a	False
+GSE236683__c1	5CG17	GSM7567518	case	415732	0.927	False		n/a	False
+GSE236683__c1	5CG18	GSM7567519	case	424518	0.937	False		n/a	False
 GSE167739__c1	282116.bam	GSM5112086	control	49827629	0.98	False		M	False
 GSE167739__c1	285152.bam	GSM5112089	control	52129597	0.983	False		M	False
 GSE167739__c1	289105.bam	GSM5112093	control	48049533	0.975	False		M	False
@@ -1267,6 +1129,16 @@ GSE167739__c4	219132.bam	GSM5112119	case	48713392	0.988	False		M	False
 GSE167739__c4	223180.bam	GSM5112123	case	49776926	0.985	False		M	False
 GSE167739__c4	227133.bam	GSM5112127	case	49970296	0.986	False		M	False
 GSE167739__c4	231181.bam	GSM5112131	case	47724392	0.987	False		M	False
+GSE104424__c1	GSM2797749_Sample_AnleAPPPS1postPlqwtPlaA52_mm_rna_sr_Ana_A_1_S15_L003_R1_001_geneCounts.txt.gz	GSM2797749	control	15847985	0.931	True		F	False
+GSE104424__c1	GSM2797750_Sample_AnleAPPPS1postPlqwtPlaA53_mm_rna_sr_Ana_A_2_S16_L003_R1_001_geneCounts.txt.gz	GSM2797750	control	25260016	0.983	False		M	False
+GSE104424__c1	GSM2797751_Sample_AnleAPPPS1postPlqwtPlaA54_mm_rna_sr_Ana_A_3_S17_L003_R1_001_geneCounts.txt.gz	GSM2797751	control	27273116	0.987	False		F	False
+GSE104424__c1	GSM2797752_Sample_AnleAPPPS1postPlqwtPlaA55_mm_rna_sr_Ana_A_4_S18_L003_R1_001_geneCounts.txt.gz	GSM2797752	control	23251794	0.928	True		F	False
+GSE104424__c1	GSM2797753_Sample_AnleAPPPS1postPlqwtPlaA56_mm_rna_sr_Ana_A_5_S19_L004_R1_001_geneCounts.txt.gz	GSM2797753	control	24119429	0.983	False		M	False
+GSE104424__c1	GSM2797739_Sample_AnleAPPPS1postPlqTgPlaA100_mm_rna_sr_Ana_C_5_S29_L005_R1_001_geneCounts.txt.gz	GSM2797739	case	24483969	0.985	False		M	False
+GSE104424__c1	GSM2797740_Sample_AnleAPPPS1postPlqTgPlaA57_mm_rna_sr_Ana_C_1_S25_L005_R1_001_geneCounts.txt.gz	GSM2797740	case	26907473	0.913	True		M	False
+GSE104424__c1	GSM2797741_Sample_AnleAPPPS1postPlqTgPlaA86_mm_rna_sr_Ana_C_2_S26_L005_R1_001_geneCounts.txt.gz	GSM2797741	case	24500287	0.941	True		M	False
+GSE104424__c1	GSM2797742_Sample_AnleAPPPS1postPlqTgPlaA87_mm_rna_sr_Ana_C_3_S27_L005_R1_001_geneCounts.txt.gz	GSM2797742	case	21605731	0.983	False		M	False
+GSE104424__c1	GSM2797743_Sample_AnleAPPPS1postPlqTgPlaA91_mm_rna_sr_Ana_C_4_S28_L005_R1_001_geneCounts.txt.gz	GSM2797743	case	25226935	0.987	False		M	False
 GSE90693__c1	301012	GSM2410645	control	46315076	0.918	False		n/a	False
 GSE90693__c1	301022	GSM2410646	control	46314749	0.926	False		n/a	False
 GSE90693__c1	301032	GSM2410647	control	46314743	0.923	False		n/a	False
@@ -1544,6 +1416,30 @@ GSE90693__c4	611034	GSM2410779	case	42293427	0.861	True		n/a	False
 GSE90693__c4	611044	GSM2410780	case	42293717	0.857	True		n/a	False
 GSE90693__c4	611054	GSM2410781	case	42293656	0.859	True		n/a	False
 GSE90693__c4	611064	GSM2410782	case	42293026	0.863	True		n/a	False
+GSE75357__c1	GSM1953870_sample2.tsv.gz	GSM1953870	control	26726238	0.971	False		n/a	False
+GSE75357__c1	GSM1953875_sample7.tsv.gz	GSM1953875	control	29499467	0.971	False		n/a	False
+GSE75357__c1	GSM1953879_sample11.tsv.gz	GSM1953879	control	18940772	0.976	False		n/a	False
+GSE75357__c1	GSM1953880_sample12.tsv.gz	GSM1953880	control	20147463	0.932	True		n/a	False
+GSE75357__c1	GSM1953882_sample14.tsv.gz	GSM1953882	control	27427438	0.968	False		n/a	False
+GSE75357__c1	GSM1953883_sample15.tsv.gz	GSM1953883	control	24471448	0.977	False		n/a	False
+GSE75357__c1	GSM1953884_sample16.tsv.gz	GSM1953884	control	25588701	0.977	False		n/a	False
+GSE75357__c1	GSM1953886_sample18.tsv.gz	GSM1953886	control	22001143	0.975	False		n/a	False
+GSE75357__c1	GSM1953887_sample19.tsv.gz	GSM1953887	control	22750973	0.961	False		n/a	False
+GSE75357__c1	GSM1953890_sample22.tsv.gz	GSM1953890	control	23579095	0.974	False		n/a	False
+GSE75357__c1	GSM1953891_sample23.tsv.gz	GSM1953891	control	23284568	0.971	False		n/a	False
+GSE75357__c1	GSM1953869_sample1.tsv.gz	GSM1953869	case	28799517	0.974	False		n/a	False
+GSE75357__c1	GSM1953871_sample3.tsv.gz	GSM1953871	case	24860536	0.977	False		n/a	False
+GSE75357__c1	GSM1953872_sample4.tsv.gz	GSM1953872	case	21184154	0.98	False		n/a	False
+GSE75357__c1	GSM1953873_sample5.tsv.gz	GSM1953873	case	22231134	0.977	False		n/a	False
+GSE75357__c1	GSM1953874_sample6.tsv.gz	GSM1953874	case	22389209	0.97	False		n/a	False
+GSE75357__c1	GSM1953876_sample8.tsv.gz	GSM1953876	case	20234036	0.971	False		n/a	False
+GSE75357__c1	GSM1953877_sample9.tsv.gz	GSM1953877	case	23767530	0.964	False		n/a	False
+GSE75357__c1	GSM1953878_sample10.tsv.gz	GSM1953878	case	21488976	0.978	False		n/a	False
+GSE75357__c1	GSM1953881_sample13.tsv.gz	GSM1953881	case	20013642	0.971	False		n/a	False
+GSE75357__c1	GSM1953885_sample17.tsv.gz	GSM1953885	case	21883966	0.973	False		n/a	False
+GSE75357__c1	GSM1953888_sample20.tsv.gz	GSM1953888	case	23740850	0.982	False		n/a	False
+GSE75357__c1	GSM1953889_sample21.tsv.gz	GSM1953889	case	22552909	0.974	False		n/a	False
+GSE75357__c1	GSM1953892_sample24.tsv.gz	GSM1953892	case	21600267	0.959	False		n/a	False
 GSE304521__c1	CtrlVeh_1F	GSM9151998	control	136204977	0.967	False		F	False
 GSE304521__c1	CtrlVeh_2F	GSM9151999	control	147662193	0.967	False		F	False
 GSE304521__c1	CtrlVeh_3F	GSM9152000	control	173069772	0.966	False		F	False
@@ -1576,14 +1472,110 @@ GSE304521__c1	AD_5M	GSM9152050	case	141598825	0.932	True		M	False
 GSE304521__c1	AD_6M	GSM9152051	case	123181798	0.95	False		M	False
 GSE304521__c1	AD_7M	GSM9152052	case	117826366	0.97	False		M	False
 GSE304521__c1	AD_8M	GSM9152053	case	129526083	0.966	False		M	False
-GSE280272__c1	Ctrl1_NAc_fpkm	GSM8593733	control	540104	0.965	False		n/a	False
-GSE280272__c1	Ctrl2_NAc_fpkm	GSM8593734	control	496151	0.966	False		n/a	False
-GSE280272__c1	Ctrl3_NAc_fpkm	GSM8593735	control	480003	0.907	True		n/a	False
-GSE280272__c1	Ctrl4_NAc_fpkm	GSM8593736	control	488915	0.961	False		n/a	False
-GSE280272__c1	NIC1_NAc_fpkm	GSM8593745	case	519104	0.964	False		n/a	False
-GSE280272__c1	NIC2_NAc_fpkm	GSM8593746	case	502723	0.964	False		n/a	False
-GSE280272__c1	NIC3_NAc_fpkm	GSM8593747	case	493750	0.972	False		n/a	False
-GSE280272__c1	NIC4_NAc_fpkm	GSM8593748	case	489643	0.966	False		n/a	False
+GSE255975__c1	GSM8083584_1a.AATTGGCACA-CTTGGAGCGA.gene_counts.txt.gz	GSM8083584	control	353258	0.945	False		n/a	False
+GSE255975__c1	GSM8083585_1b.CGACGTACAC-TTACGTTCTC.gene_counts.txt.gz	GSM8083585	control	354988	0.951	False		n/a	False
+GSE255975__c1	GSM8083586_1c.GTATGGCTAA-GCCAGCTATC.gene_counts.txt.gz	GSM8083586	control	364549	0.951	False		n/a	False
+GSE255975__c1	GSM8083587_1d.CAGTTCATGG-CTTGGACCTG.gene_counts.txt.gz	GSM8083587	control	346190	0.92	False		n/a	False
+GSE255975__c1	GSM8083588_1e.CCGTGAACTG-TATGCAACTC.gene_counts.txt.gz	GSM8083588	control	354044	0.953	False		n/a	False
+GSE255975__c1	GSM8083593_3a.CCGGATCCAA-ATGCGAATAG.gene_counts.txt.gz	GSM8083593	case	357387	0.955	False		n/a	False
+GSE255975__c1	GSM8083594_3b.CGAGGTTGTC-TATGCGTAGC.gene_counts.txt.gz	GSM8083594	case	354275	0.927	False		n/a	False
+GSE255975__c1	GSM8083595_3c.GTCGGTTCAC-ATCCTCGAGT.gene_counts.txt.gz	GSM8083595	case	359761	0.938	False		n/a	False
+GSE255975__c1	GSM8083596_3d.TGCACTAGGC-ACCAGAAGTA.gene_counts.txt.gz	GSM8083596	case	367829	0.889	True		n/a	False
+GSE255975__c1	GSM8083597_3e.CGAATGGTAA-GCCGTTGAAG.gene_counts.txt.gz	GSM8083597	case	361336	0.919	False		n/a	False
+GSE110741__c1	APP_WT_O_01	GSM3015660	control	63184	0.991	False		n/a	False
+GSE110741__c1	APP_WT_O_02	GSM3015661	control	62712	0.993	False		n/a	False
+GSE110741__c1	APP_WT_O_03	GSM3015662	control	63109	0.994	False		n/a	False
+GSE110741__c1	APP_WT_O_04	GSM3015663	control	63329	0.993	False		n/a	False
+GSE110741__c1	APP_WT_O_05	GSM3015664	control	63151	0.992	False		n/a	False
+GSE110741__c1	APP_WT_O_06	GSM3015665	control	63536	0.993	False		n/a	False
+GSE110741__c1	APP_WT_O_07	GSM3015666	control	63367	0.994	False		n/a	False
+GSE110741__c1	APP_WT_O_08	GSM3015667	control	63013	0.993	False		n/a	False
+GSE110741__c1	APP_WT_O_09	GSM3015668	control	63167	0.993	False		n/a	False
+GSE110741__c1	APP_WT_O_10	GSM3015669	control	63174	0.992	False		n/a	False
+GSE110741__c1	APP_WT_O_11	GSM3015670	control	63047	0.991	False		n/a	False
+GSE110741__c1	APP_WT_O_12	GSM3015671	control	63205	0.992	False		n/a	False
+GSE110741__c1	APP_WT_Y_01	GSM3015672	control	63183	0.99	False		n/a	False
+GSE110741__c1	APP_WT_Y_02	GSM3015673	control	63168	0.993	False		n/a	False
+GSE110741__c1	APP_WT_Y_03	GSM3015674	control	63278	0.99	False		n/a	False
+GSE110741__c1	APP_WT_Y_04	GSM3015675	control	62918	0.991	False		n/a	False
+GSE110741__c1	APP_WT_Y_05	GSM3015676	control	63047	0.992	False		n/a	False
+GSE110741__c1	APP_WT_Y_06	GSM3015677	control	63002	0.994	False		n/a	False
+GSE110741__c1	APP_WT_Y_07	GSM3015678	control	62838	0.99	False		n/a	False
+GSE110741__c1	APP_WT_Y_08	GSM3015679	control	63190	0.992	False		n/a	False
+GSE110741__c1	APP_WT_Y_09	GSM3015680	control	62760	0.992	False		n/a	False
+GSE110741__c1	APP_WT_Y_10	GSM3015681	control	63033	0.992	False		n/a	False
+GSE110741__c1	APP_WT_Y_11	GSM3015682	control	63046	0.994	False		n/a	False
+GSE110741__c1	APP_WT_Y_12	GSM3015683	control	63104	0.993	False		n/a	False
+GSE110741__c1	APP_TG_O_01	GSM3015636	case	63867	0.987	False		n/a	False
+GSE110741__c1	APP_TG_O_02	GSM3015637	case	64115	0.986	False		n/a	False
+GSE110741__c1	APP_TG_O_04	GSM3015639	case	63739	0.988	False		n/a	False
+GSE110741__c1	APP_TG_O_05	GSM3015640	case	64365	0.984	False		n/a	False
+GSE110741__c1	APP_TG_O_06	GSM3015641	case	63982	0.988	False		n/a	False
+GSE110741__c1	APP_TG_O_07	GSM3015642	case	64003	0.987	False		n/a	False
+GSE110741__c1	APP_TG_O_08	GSM3015643	case	64216	0.982	False		n/a	False
+GSE110741__c1	APP_TG_O_10	GSM3015645	case	64162	0.984	False		n/a	False
+GSE110741__c1	APP_TG_O_11	GSM3015646	case	64372	0.983	False		n/a	False
+GSE110741__c1	APP_TG_O_12	GSM3015647	case	64465	0.979	False		n/a	False
+GSE110741__c1	APP_TG_Y_01	GSM3015648	case	63166	0.993	False		n/a	False
+GSE110741__c1	APP_TG_Y_02	GSM3015649	case	63342	0.993	False		n/a	False
+GSE110741__c1	APP_TG_Y_03	GSM3015650	case	63102	0.992	False		n/a	False
+GSE110741__c1	APP_TG_Y_04	GSM3015651	case	63395	0.993	False		n/a	False
+GSE110741__c1	APP_TG_Y_05	GSM3015652	case	63428	0.992	False		n/a	False
+GSE110741__c1	APP_TG_Y_06	GSM3015653	case	63334	0.992	False		n/a	False
+GSE110741__c1	APP_TG_Y_07	GSM3015654	case	63402	0.992	False		n/a	False
+GSE110741__c1	APP_TG_Y_08	GSM3015655	case	63454	0.992	False		n/a	False
+GSE110741__c1	APP_TG_Y_09	GSM3015656	case	63631	0.99	False		n/a	False
+GSE110741__c1	APP_TG_Y_10	GSM3015657	case	63212	0.993	False		n/a	False
+GSE110741__c1	APP_TG_Y_11	GSM3015658	case	63369	0.993	False		n/a	False
+GSE110741__c1	APP_TG_Y_12	GSM3015659	case	63475	0.993	False		n/a	False
+GSE110741__c2	TAU_WT_O_01	GSM3015708	control	63276	0.992	False		n/a	False
+GSE110741__c2	TAU_WT_O_02	GSM3015709	control	63140	0.993	False		n/a	False
+GSE110741__c2	TAU_WT_O_03	GSM3015710	control	63396	0.992	False		n/a	False
+GSE110741__c2	TAU_WT_O_04	GSM3015711	control	62831	0.991	False		n/a	False
+GSE110741__c2	TAU_WT_O_05	GSM3015712	control	63247	0.993	False		n/a	False
+GSE110741__c2	TAU_WT_O_06	GSM3015713	control	62959	0.992	False		n/a	False
+GSE110741__c2	TAU_WT_O_08	GSM3015714	control	63123	0.994	False		n/a	False
+GSE110741__c2	TAU_WT_O_09	GSM3015715	control	63365	0.994	False		n/a	False
+GSE110741__c2	TAU_WT_O_10	GSM3015716	control	63005	0.99	False		n/a	False
+GSE110741__c2	TAU_WT_O_11	GSM3015717	control	62837	0.992	False		n/a	False
+GSE110741__c2	TAU_WT_O_12	GSM3015718	control	63281	0.993	False		n/a	False
+GSE110741__c2	TAU_WT_O_13	GSM3015719	control	63175	0.994	False		n/a	False
+GSE110741__c2	TAU_WT_Y_01	GSM3015720	control	63275	0.994	False		n/a	False
+GSE110741__c2	TAU_WT_Y_02	GSM3015721	control	63116	0.994	False		n/a	False
+GSE110741__c2	TAU_WT_Y_03	GSM3015722	control	63385	0.991	False		n/a	False
+GSE110741__c2	TAU_WT_Y_04	GSM3015723	control	63195	0.991	False		n/a	False
+GSE110741__c2	TAU_WT_Y_05	GSM3015724	control	62864	0.993	False		n/a	False
+GSE110741__c2	TAU_WT_Y_06	GSM3015725	control	63132	0.992	False		n/a	False
+GSE110741__c2	TAU_WT_Y_07	GSM3015726	control	63032	0.991	False		n/a	False
+GSE110741__c2	TAU_WT_Y_08	GSM3015727	control	62811	0.993	False		n/a	False
+GSE110741__c2	TAU_WT_Y_09	GSM3015728	control	63044	0.992	False		n/a	False
+GSE110741__c2	TAU_WT_Y_10	GSM3015729	control	63166	0.994	False		n/a	False
+GSE110741__c2	TAU_WT_Y_11	GSM3015730	control	62913	0.992	False		n/a	False
+GSE110741__c2	TAU_WT_Y_12	GSM3015731	control	62782	0.988	False		n/a	False
+GSE110741__c2	TAU_TG_O_01	GSM3015684	case	63696	0.991	False		n/a	False
+GSE110741__c2	TAU_TG_O_02	GSM3015685	case	63668	0.991	False		n/a	False
+GSE110741__c2	TAU_TG_O_03	GSM3015686	case	63549	0.987	False		n/a	False
+GSE110741__c2	TAU_TG_O_04	GSM3015687	case	63629	0.993	False		n/a	False
+GSE110741__c2	TAU_TG_O_05	GSM3015688	case	63498	0.991	False		n/a	False
+GSE110741__c2	TAU_TG_O_06	GSM3015689	case	63443	0.992	False		n/a	False
+GSE110741__c2	TAU_TG_O_07	GSM3015690	case	63391	0.992	False		n/a	False
+GSE110741__c2	TAU_TG_O_08	GSM3015691	case	63530	0.993	False		n/a	False
+GSE110741__c2	TAU_TG_O_09	GSM3015692	case	63690	0.989	False		n/a	False
+GSE110741__c2	TAU_TG_O_11	GSM3015693	case	63323	0.993	False		n/a	False
+GSE110741__c2	TAU_TG_O_12	GSM3015694	case	63655	0.992	False		n/a	False
+GSE110741__c2	TAU_TG_O_13	GSM3015695	case	63052	0.992	False		n/a	False
+GSE110741__c2	TAU_TG_Y_01	GSM3015696	case	63029	0.991	False		n/a	False
+GSE110741__c2	TAU_TG_Y_02	GSM3015697	case	63534	0.992	False		n/a	False
+GSE110741__c2	TAU_TG_Y_03	GSM3015698	case	63174	0.993	False		n/a	False
+GSE110741__c2	TAU_TG_Y_04	GSM3015699	case	63075	0.991	False		n/a	False
+GSE110741__c2	TAU_TG_Y_05	GSM3015700	case	63253	0.994	False		n/a	False
+GSE110741__c2	TAU_TG_Y_06	GSM3015701	case	63555	0.992	False		n/a	False
+GSE110741__c2	TAU_TG_Y_07	GSM3015702	case	63331	0.994	False		n/a	False
+GSE110741__c2	TAU_TG_Y_08	GSM3015703	case	63528	0.994	False		n/a	False
+GSE110741__c2	TAU_TG_Y_09	GSM3015704	case	62891	0.993	False		n/a	False
+GSE110741__c2	TAU_TG_Y_10	GSM3015705	case	63599	0.992	False		n/a	False
+GSE110741__c2	TAU_TG_Y_11	GSM3015706	case	63099	0.994	False		n/a	False
+GSE110741__c2	TAU_TG_Y_12	GSM3015707	case	63152	0.993	False		n/a	False
 GSE198013__c1	CW02_07	GSM5935833	control	22017641	0.981	False	M	M	False
 GSE198013__c1	CW02_15	GSM5935834	control	25697506	0.985	False	M	M	False
 GSE198013__c1	CW02_20	GSM5935835	control	28832579	0.984	False	M	M	False
@@ -1635,6 +1627,12 @@ GSE198226__c2	5_AD_hippocampus.2	GSM5941109	case	16844770	0.939	False		M	False
 GSE198226__c2	8_AD_hippocampus	GSM5941117	case	15682689	0.962	False		M	False
 GSE198226__c2	8_AD_hippocampus.1	GSM5941119	case	19819055	0.917	False		M	False
 GSE198226__c2	8_AD_hippocampus.2	GSM5941120	case	13920143	0.961	False		M	False
+GSE286035__c1	WT-6M-1		control	12102506	0.983	False		n/a	False
+GSE286035__c1	WT-6M-2		control	11932360	0.981	False		n/a	False
+GSE286035__c1	WT-6M-3		control	8696392	0.793	True		n/a	False
+GSE286035__c1	5xFAD-6M-1		case	8450009	0.986	False		n/a	False
+GSE286035__c1	5xFAD-6M-2		case	8617365	0.983	False		n/a	False
+GSE286035__c1	5xFAD-6M-3		case	12577839	0.982	False		n/a	False
 GSE144746__c1	AM255	GSM4295013	control	132295	0.946	False	F	n/a	False
 GSE144746__c1	PM272	GSM4295022	control	131606	0.896	False	F	n/a	False
 GSE144746__c1	PM273	GSM4295023	control	131731	0.956	False	F	n/a	False
@@ -1859,16 +1857,12 @@ GSE153109__c1	GSM4634386_apps1inhibitorcocktail_mm_rna_sr_islamr_B_x3.txt.gz	GSM
 GSE153109__c1	GSM4634387_apps1inhibitorcocktail_mm_rna_sr_islamr_B_x4.txt.gz	GSM4634387	case	29824032	0.974	False		M	False
 GSE153109__c1	GSM4634388_apps1inhibitorcocktail_mm_rna_sr_islamr_B_x5.txt.gz	GSM4634388	case	30742047	0.968	False		M	False
 GSE153109__c1	GSM4634389_apps1inhibitorcocktail_mm_rna_sr_islamr_B_x6.txt.gz	GSM4634389	case	31830517	0.962	False		M	False
-GSE217885__c1	G03	GSM6729429	control	57470	0.953	False		n/a	False
-GSE217885__c1	H03	GSM6729430	control	58233	0.942	False		n/a	False
-GSE217885__c1	C03	GSM6729425	case	54561	0.941	False		n/a	False
-GSE217885__c1	D03	GSM6729426	case	60369	0.897	True		n/a	False
-GSE217885__c1	E03	GSM6729427	case	55844	0.946	False		n/a	False
-GSE217885__c2	C02	GSM6729417	control	60261	0.945	False		n/a	False
-GSE217885__c2	D02	GSM6729418	control	60037	0.943	False		n/a	False
-GSE217885__c2	G01	GSM6729413	case	63149	0.944	False		n/a	False
-GSE217885__c2	H01	GSM6729414	case	63074	0.921	True		n/a	False
-GSE217885__c2	A02	GSM6729415	case	61745	0.944	False		n/a	False
+GSE281343__c1	WT1		control	22132716	0.987	False		n/a	False
+GSE281343__c1	WT2		control	21440700	0.98	False		n/a	False
+GSE281343__c1	WT3		control	21547538	0.989	False		n/a	False
+GSE281343__c1	5xFAD1		case	21387867	0.971	False		n/a	False
+GSE281343__c1	5xFAD2		case	18997677	0.893	True		n/a	False
+GSE281343__c1	5xFAD3		case	23873280	0.98	False		n/a	False
 GSE246670__c1	GSM7874408_R-3XTG-B2-CON-1-RHI-23-7.txt.gz	GSM7874408	control	995401	0.855	True		F	False
 GSE246670__c1	GSM7874409_R-3XTG-B2-CON-2-RHI-23-7.txt.gz	GSM7874409	control	994423	0.928	False		F	False
 GSE246670__c1	GSM7874410_R-3XTG-B2-CON-3-RHI-23-7.txt.gz	GSM7874410	control	994955	0.908	False		F	False
@@ -2381,8 +2375,19 @@ GSE167601__c1	WT_DMSO_IVO383_HPP		control	17575615	0.988	False		F	False
 GSE167601__c1	WT_DMSO_IVO387_HPP		control	14901528	0.99	False		F	False
 GSE167601__c1	WT_DMSO_IVO391_HPP		control	15199326	0.985	False		F	False
 GSE167601__c1	WT_DMSO_IVO395_HPP		control	16062272	0.983	False		F	False
-GSE137782__c1			control	420242401		False		M	False
-GSE137782_MAVSKO__c1			control	139370498		False		M	False
+GSE280272__c1	Ctrl1_NAc_fpkm	GSM8593733	control	540104	0.965	False		n/a	False
+GSE280272__c1	Ctrl2_NAc_fpkm	GSM8593734	control	496151	0.966	False		n/a	False
+GSE280272__c1	Ctrl3_NAc_fpkm	GSM8593735	control	480003	0.907	True		n/a	False
+GSE280272__c1	Ctrl4_NAc_fpkm	GSM8593736	control	488915	0.961	False		n/a	False
+GSE280272__c1	NIC1_NAc_fpkm	GSM8593745	case	519104	0.964	False		n/a	False
+GSE280272__c1	NIC2_NAc_fpkm	GSM8593746	case	502723	0.964	False		n/a	False
+GSE280272__c1	NIC3_NAc_fpkm	GSM8593747	case	493750	0.972	False		n/a	False
+GSE280272__c1	NIC4_NAc_fpkm	GSM8593748	case	489643	0.966	False		n/a	False
+GSE137782__c1	Veh1		control	84368058	0.981	False		M	False
+GSE137782__c1	Veh2		control	80038881	0.976	False		M	False
+GSE137782__c1	STZ1		case	89671312	0.984	False		M	False
+GSE137782__c1	STZ2		case	82514724	0.979	False		M	False
+GSE137782__c1	STZ3		case	83649426	0.986	False		M	False
 GSE250277__c1	S01_wt1	GSM7976660	control	30908526	0.915	False	F	F	False
 GSE250277__c1	S02_wt2	GSM7976661	control	34348283	0.943	False	F	F	False
 GSE250277__c1	S04_wt4	GSM7976662	control	28878645	0.935	False	F	F	False
@@ -3082,3 +3087,30 @@ GSE327618__c1	5xFAD_Veh_1		case	11104410	0.913	False		n/a	False
 GSE327618__c1	WT_Veh_1		control	11278377	0.913	False		n/a	False
 GSE327618__c1	WT_Veh_2		control	11384170	0.919	False		n/a	False
 GSE327618__c1	WT_Veh_3		control	11403037	0.924	False		n/a	False
+GSE217885__c1	G03	GSM6729429	control	57470	0.953	False		n/a	False
+GSE217885__c1	H03	GSM6729430	control	58233	0.942	False		n/a	False
+GSE217885__c1	C03	GSM6729425	case	54561	0.941	False		n/a	False
+GSE217885__c1	D03	GSM6729426	case	60369	0.897	True		n/a	False
+GSE217885__c1	E03	GSM6729427	case	55844	0.946	False		n/a	False
+GSE217885__c2	C02	GSM6729417	control	60261	0.945	False		n/a	False
+GSE217885__c2	D02	GSM6729418	control	60037	0.943	False		n/a	False
+GSE217885__c2	G01	GSM6729413	case	63149	0.944	False		n/a	False
+GSE217885__c2	H01	GSM6729414	case	63074	0.921	True		n/a	False
+GSE217885__c2	A02	GSM6729415	case	61745	0.944	False		n/a	False
+GSE137782_MAVSKO__c1	Veh1		control	20283761	0.989	False		M	False
+GSE137782_MAVSKO__c1	Veh2		control	18673363	0.992	False		M	False
+GSE137782_MAVSKO__c1	Veh3		control	19376526	0.991	False		M	False
+GSE137782_MAVSKO__c1	Veh4		control	18002278	0.991	False		M	False
+GSE137782_MAVSKO__c1	STZ1		case	20676621	0.991	False		M	False
+GSE137782_MAVSKO__c1	STZ2		case	18387226	0.991	False		M	False
+GSE137782_MAVSKO__c1	STZ3		case	23970723	0.991	False		M	False
+GSE271286__c1	21344_B6WT_F	GSM8373018	control	32048550	0.898	True	F	F	False
+GSE271286__c1	18442_B6WT_F	GSM8373019	control	30501398	0.953	False	F	F	False
+GSE271286__c1	00_B6WT_M	GSM8373020	control	25618248	0.967	False	M	M	False
+GSE271286__c1	21274_B6WT_M	GSM8373021	control	32711189	0.935	True	M	M	False
+GSE271286__c1	16912_SwDI_PBS_F	GSM8373007	case	32218547	0.962	False	F	F	False
+GSE271286__c1	16981_SwDI_PBS_F	GSM8373008	case	27256821	0.969	False	F	F	False
+GSE271286__c1	16908_SwDI_PBS_M	GSM8373009	case	36333318	0.962	False	M	M	False
+GSE271286__c1	16978_SwDI_PBS_M	GSM8373010	case	30148629	0.972	False	M	M	False
+GSE271286__c1	16980_SwDI_PBS_M	GSM8373011	case	32237227	0.974	False	M	M	False
+GSE271286__c1	16911_SwDI_D4F_F	GSM8373012	case	35567424	0.966	False	F	F	False
