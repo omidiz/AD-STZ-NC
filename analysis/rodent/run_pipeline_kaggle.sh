@@ -1,0 +1,62 @@
+#!/bin/bash
+# Whole rodent-arm pipeline in one go, for a Kaggle "Save & Run All (Commit)" run (no browser needed; up to 12 h).
+# Steps: environment -> C2b download -> C3b -> C4a / C4c / C4b -> C5 -> C7 -> C8 -> git push of the reports.
+# Every step writes its log to /kaggle/working/logs (saved with the notebook version) and the run goes on after a failed step.
+# Usage (from a notebook cell, after cloning the repository into /kaggle/temp/AD-STZ-NC):
+#   !bash /kaggle/temp/AD-STZ-NC/analysis/rodent/run_pipeline_kaggle.sh
+set -u
+cd "$(dirname "$0")/../.."
+LOG=/kaggle/working/logs; mkdir -p "$LOG"
+step() { echo; echo "=== $(date '+%H:%M') $1"; }
+
+step "setup"
+mkdir -p /kaggle/temp/ndad_data /kaggle/working/ndad_cells
+ln -sfn /kaggle/temp/ndad_data ~/ndad_data
+ln -sfn /kaggle/working/ndad_cells /kaggle/temp/ndad_data/cells
+pip install -q xlrd python-calamine
+if [ ! -x /kaggle/temp/renv/bin/Rscript ]; then
+  (cd /kaggle/temp && curl -Ls https://micro.mamba.pm/api/micromamba/linux-64/latest | tar -xj bin/micromamba)
+  /kaggle/temp/bin/micromamba create -y -q -p /kaggle/temp/renv -c conda-forge -c bioconda r-base=4.3 \
+    bioconductor-limma bioconductor-edger bioconductor-oligo bioconductor-experimenthub bioconductor-summarizedexperiment \
+    r-data.table r-r.utils r-biocmanager > "$LOG/r_install.log" 2>&1
+fi
+RS=/kaggle/temp/renv/bin/Rscript
+$RS -e 'library(limma); library(edgeR); library(oligo); cat("R OK\n")' 2>&1 | tail -1
+
+step "C2b download (primary records)"
+python analysis/rodent/C2b_download.py --roles Primary --go > "$LOG/c2b.log" 2>&1; tail -3 "$LOG/c2b.log"
+mkdir -p ~/ndad_data/raw/GSE119408
+curl -sS -L -C - --retry 5 -o ~/ndad_data/raw/GSE119408/GSE119408_genesERC_Rd2_GEO_Ntg.csv.gz \
+  https://ftp.ncbi.nlm.nih.gov/geo/series/GSE119nnn/GSE119408/suppl/GSE119408_genesERC_Rd2_GEO_Ntg.csv.gz
+du -sh ~/ndad_data/raw
+
+step "C3b sample sheet"
+python analysis/rodent/C3b_apply_rules.py > "$LOG/c3b.log" 2>&1; tail -8 "$LOG/c3b.log"
+
+step "C4a RNA-seq count tables"
+python analysis/rodent/C4a_assemble_counts.py --resume --skip GSE171095 > "$LOG/c4a.log" 2>&1; tail -8 "$LOG/c4a.log"
+
+step "C4c nicotine cells outside GEO"
+python analysis/rodent/C4c_extra_sources.py > "$LOG/c4c.log" 2>&1; tail -5 "$LOG/c4c.log"
+$RS analysis/rodent/C4c_smokingMouse.R > "$LOG/c4c_smokingMouse.log" 2>&1; tail -4 "$LOG/c4c_smokingMouse.log"
+
+step "C4b arrays"
+$RS analysis/rodent/C4b_arrays.R --resume > "$LOG/c4b.log" 2>&1; tail -10 "$LOG/c4b.log"
+
+step "C5 differential expression"
+$RS analysis/rodent/C5_de_counts.R --resume > "$LOG/c5.log" 2>&1; tail -10 "$LOG/c5.log"
+
+step "C7 signatures"
+python analysis/rodent/C7_signatures.py > "$LOG/c7.log" 2>&1; tail -3 "$LOG/c7.log"
+
+step "C8 overlap (F1)"
+python analysis/rodent/C8_overlap.py > "$LOG/c8.log" 2>&1; tail -25 "$LOG/c8.log"
+
+step "push reports"
+git checkout -- analysis/rodent/C2b_download_log.tsv 2>/dev/null
+git add analysis/rodent/C3_check.tsv analysis/rodent/C3_samples.tsv analysis/rodent/C4a_cells.tsv analysis/rodent/C4a_samples_qc.tsv \
+  analysis/rodent/C4b_cells.tsv analysis/rodent/C4c_cells.tsv analysis/rodent/C5_summary.tsv \
+  analysis/rodent/C7_signatures.tsv analysis/rodent/C8_overlap.tsv analysis/rodent/C8_E1_genes.tsv 2>/dev/null
+git commit -qm "Rodent pipeline run (Kaggle commit): C3b-C8" && git pull -q --rebase origin protocol-nd-ad-v1 && \
+  git push -q origin protocol-nd-ad-v1 && git log --oneline -1
+step "done"
