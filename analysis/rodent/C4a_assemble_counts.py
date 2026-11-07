@@ -56,8 +56,12 @@ def read_table(p):
     if p in _cache:
         return _cache[p]
     if re.search(r"\.xlsx$", p):
-        head = pd.read_excel(p, header=None, nrows=15)
-        df = pd.read_excel(p, header=best_header_index(head.values.tolist()))
+        try:
+            head = pd.read_excel(p, header=None, nrows=15)
+            df = pd.read_excel(p, header=best_header_index(head.values.tolist()))
+        except Exception:  # some files only open with the calamine reader (pip install python-calamine)
+            head = pd.read_excel(p, header=None, nrows=15, engine="calamine")
+            df = pd.read_excel(p, header=best_header_index(head.values.tolist()), engine="calamine")
     elif re.search(r"\.xls(\.gz)?$", p):
         op = gzip.open if p.endswith(".gz") else open
         with op(p, "rb") as h:

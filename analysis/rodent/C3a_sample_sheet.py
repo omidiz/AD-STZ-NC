@@ -86,6 +86,13 @@ def xlsx_header(p):
                 return [str(c) for c in row]
         except Exception:
             pass
+    try:  # second reader (pip install python-calamine): opens some files openpyxl cannot
+        head = pd.read_excel(p, header=None, nrows=15, engine="calamine")
+        row = best_row(head.where(head.notna(), None).values.tolist())
+        if row and sum(c is not None for c in row) >= 3:
+            return [str(c) for c in row]
+    except Exception:
+        pass
     import zipfile, xml.etree.ElementTree as ET  # last resort: read the sheet XML directly
     ns = "{http://schemas.openxmlformats.org/spreadsheetml/2006/main}"
     with zipfile.ZipFile(p) as z:
