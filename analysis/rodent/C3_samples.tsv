@@ -2274,6 +2274,12 @@ GSE286035	1	Primary-eligible	HIP	control	GSM8715388	6m-WT,replicate 3		rule
 GSE286035	1	Primary-eligible	HIP	case	GSM8715383	6m-5xFAD,replicate 1		rule
 GSE286035	1	Primary-eligible	HIP	case	GSM8715384	6m-5xFAD,replicate 2		rule
 GSE286035	1	Primary-eligible	HIP	case	GSM8715385	6m-5xFAD,replicate 3		rule
+GSE286035	1	Primary-eligible	HIP	control			GSE286035_Gene_Expression_Profiling.xlsx::WT-6M-1	rule-columns
+GSE286035	1	Primary-eligible	HIP	control			GSE286035_Gene_Expression_Profiling.xlsx::WT-6M-2	rule-columns
+GSE286035	1	Primary-eligible	HIP	control			GSE286035_Gene_Expression_Profiling.xlsx::WT-6M-3	rule-columns
+GSE286035	1	Primary-eligible	HIP	case			GSE286035_Gene_Expression_Profiling.xlsx::5xFAD-6M-1	rule-columns
+GSE286035	1	Primary-eligible	HIP	case			GSE286035_Gene_Expression_Profiling.xlsx::5xFAD-6M-2	rule-columns
+GSE286035	1	Primary-eligible	HIP	case			GSE286035_Gene_Expression_Profiling.xlsx::5xFAD-6M-3	rule-columns
 GSE290305	1	Primary-eligible	HIP	control	GSM8810167	Hippocampus_WT_W24_RNAseq_Male5		rule
 GSE290305	1	Primary-eligible	HIP	control	GSM8810168	Hippocampus_WT_W24_RNAseq_Male4		rule
 GSE290305	1	Primary-eligible	HIP	control	GSM8810169	Hippocampus_WT_W24_RNAseq_Male3		rule
@@ -3397,6 +3403,12 @@ GSE281343	1	Primary-eligible	HIP	control	GSM8619048	Hippocampus, WT, replicate 3
 GSE281343	1	Primary-eligible	HIP	case	GSM8619043	Hippocampus, 5xFAD, replicate 1		rule
 GSE281343	1	Primary-eligible	HIP	case	GSM8619044	Hippocampus, 5xFAD, replicate 2		rule
 GSE281343	1	Primary-eligible	HIP	case	GSM8619045	Hippocampus, 5xFAD, replicate 3		rule
+GSE281343	1	Primary-eligible	HIP	control			GSE281343_Gene_Expression_Profiling.xlsx::WT1	rule-columns
+GSE281343	1	Primary-eligible	HIP	control			GSE281343_Gene_Expression_Profiling.xlsx::WT2	rule-columns
+GSE281343	1	Primary-eligible	HIP	control			GSE281343_Gene_Expression_Profiling.xlsx::WT3	rule-columns
+GSE281343	1	Primary-eligible	HIP	case			GSE281343_Gene_Expression_Profiling.xlsx::5xFAD1	rule-columns
+GSE281343	1	Primary-eligible	HIP	case			GSE281343_Gene_Expression_Profiling.xlsx::5xFAD2	rule-columns
+GSE281343	1	Primary-eligible	HIP	case			GSE281343_Gene_Expression_Profiling.xlsx::5xFAD3	rule-columns
 GSE296390	1	Primary-eligible	HIP	control	GSM8969568	Hippocampal tissue, WT, biol rep1	GSE296390_raw_counts_all_samples.txt.gz::NGS3280	rule
 GSE296390	1	Primary-eligible	HIP	control	GSM8969569	Hippocampal tissue, WT, biol rep2	GSE296390_raw_counts_all_samples.txt.gz::NGS3281	rule
 GSE296390	1	Primary-eligible	HIP	control	GSM8969570	Hippocampal tissue, WT, biol rep3	GSE296390_raw_counts_all_samples.txt.gz::NGS3282	rule

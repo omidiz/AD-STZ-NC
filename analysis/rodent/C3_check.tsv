@@ -121,7 +121,7 @@ GSE272690	1	Primary-eligible	CTX	4v4	4v4	4v4	OK	Dp16 arms not used
 GSE272691	1	Primary-eligible	HIP	4v4	4v4	4v4	OK	Dp16 arms not used
 GSE272693	1	Primary-eligible	CTX	5v4	5v4	5v4	OK	tofacitinib and Dp16 arms not used
 GSE272694	1	Primary-eligible	HIP	5v4	5v4	5v4	OK	tofacitinib and Dp16 arms not used
-GSE286035	1	Primary-eligible	HIP	3v3	3v3	0v0	MISMATCH	xlsx: notes above the header; raw counts in columns B-G
+GSE286035	1	Primary-eligible	HIP	3v3	3v3	3v3	OK	xlsx: notes above the header; raw counts in columns B-G
 GSE290305	1	Primary-eligible	HIP	30v30	30v30	30v30	OK	3/8/24 wk; age and sex covariates
 GSE292277	1	Primary-eligible	FB	12v12	12v11	12v11	OK	sepsis arms not used; 7 d + 3 mo (time covariate); GSM8855398 (Tg sham) left out: GEO gives it the library name of an NTg sepsis sample
 GSE300348	1	Primary-eligible	HIP	6v5	6v5	6v5	OK	p16-KO arms not used
@@ -171,7 +171,7 @@ GSE270100	1	Primary-eligible	CTX	5v5	5v5	5v5	OK	vestitol/salviolone arms not use
 GSE272744	1	Primary-eligible	HIP	3v3	3v3	0v0	FASTQ	CG_ = standard libraries (AT_ = A-tailing/RNase R circRNA libraries, not used, as in GSE236683); FPKM only in GEO -> counts from FASTQ
 GSE275435	1	Primary-eligible	HIP	3v3	3v3	3v3	OK	Kcnip3-KO arms not used
 GSE278571	1	Primary-eligible	HIP	3v3	3v3	3v3	OK	SynCav1 arms not used
-GSE281343	1	Primary-eligible	HIP	3v3	3v3	0v0	MISMATCH	xlsx: notes above the header; raw counts in columns B-G (edgeR-normalised H-M not used)
+GSE281343	1	Primary-eligible	HIP	3v3	3v3	3v3	OK	xlsx: notes above the header; raw counts in columns B-G (edgeR-normalised H-M not used)
 GSE296390	1	Primary-eligible	HIP	3v3	3v3	3v3	OK	p75NTR-KO arms not used
 GSE304521	1	Primary-eligible	HIP	16v16	16v16	16v16	OK	vehicle (batch 1) + untreated (batch 2); batch covariate; C-176, Rela-cKO and poly(I:C) arms not used
 GSE31372	1	Primary-eligible	FB	12v12	12v12	12v12	OK	70/80/150 d; age covariate
