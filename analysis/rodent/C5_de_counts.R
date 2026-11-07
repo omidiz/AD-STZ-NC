@@ -4,7 +4,7 @@
 # Stored per gene: logFC, SE, t, df, two-sided p, both one-sided p (up / down), BH FDR, mean log-CPM.
 #
 # Covariates (fixed here, before any result is seen; protocol 8: confounding reasoning and estimability, no stepwise choice):
-#   candidates  = sex (when GEO gives it) + the covariates named in the cell's C3 note (age/time, batch/cohort/experiment/prep, strain)
+#   candidates  = sex and pregnancy (when the sample sheet gives them) + the covariates named in the cell's C3 note (age/time, batch/cohort/experiment/prep, strain)
 #   a candidate is used only if it has >= 2 levels, is not identical to the group, keeps the design full rank
 #   and leaves >= 2 residual degrees of freedom; otherwise it is dropped and the reason is written to the summary.
 # Outlier flags from C4a are not used to drop samples here (sensitivity analysis later).
@@ -64,14 +64,14 @@ one_cell <- function(cid) {
     X <- X[, !empty, drop = FALSE]; S <- S[!empty, ]
     group <- factor(S$Group, levels = c("control", "case"))
     note <- tolower(if (is.na(note_of[cid])) "" else note_of[cid])
-    cand <- c(sex = "^(sex|gender)$")
+    cand <- c(sex = "^(sex|gender)$", pregnancy = "^pregnan")  # pregnancy: smokingMouse dams (Screen 3 note)
     if (grepl("\\bage\\b|time|month|mo\\b|wk\\b|mpi", note)) cand <- c(cand, age = "^(age|time)")
     if (grepl("batch|cohort|experiment|prep", note)) cand <- c(cand, batch = "batch|cohort|experiment|prep")
     if (grepl("strain|background|f1|cross", note)) cand <- c(cand, strain = "strain|background")
     design <- model.matrix(~ group); used <- c(); dropped <- c()
     for (nm in names(cand)) {
       f <- if (all(S$GEO_char == "")) NULL else covariate(S$GEO_char, cand[[nm]])
-      if (is.null(f)) { if (nm != "sex") dropped <- c(dropped, paste0(nm, ":not in GEO")); next }
+      if (is.null(f)) { if (!nm %in% c("sex", "pregnancy")) dropped <- c(dropped, paste0(nm, ":not in GEO")); next }
       if (nlevels(f) < 2) next
       if (all(table(f, group) %in% c(0, as.vector(table(group))))) { dropped <- c(dropped, paste0(nm, ":same as group")); next }
       d2 <- cbind(design, model.matrix(~ f)[, -1, drop = FALSE])
