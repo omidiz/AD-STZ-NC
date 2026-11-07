@@ -108,21 +108,21 @@ def from_tar(p, member):
     data = t.extractfile(idx[member]).read()
     if member.endswith(".gz"):
         data = gzip.decompress(data)
-    text = data.decode("utf-8", "replace")
-    lines = [l for l in text.splitlines() if l and not l.startswith(("#", "__", "N_", "!"))]
-    rows = [re.split(r"\t|,", l) for l in lines]
-    df = pd.DataFrame(rows[1:] if not re.match(r"^-?\d", rows[0][-1] or "") else rows)
-    hdr = rows[0] if not re.match(r"^-?\d", rows[0][-1] or "") else None
-    if hdr and len(hdr) == df.shape[1]:
-        df.columns = hdr
-    num = df.apply(pd.to_numeric, errors="coerce")
+    first = data[:20000].decode("utf-8", "replace").splitlines()
+    first = [l for l in first if l and not l.startswith(("#", "!"))]
+    sep = "\t" if "\t" in first[0] else "," if "," in first[0] else r"\s+"
+    has_header = not re.match(r"^-?[\d.]+(e[+-]?\d+)?$", re.split(sep if sep != r"\s+" else r"\s+", first[0].strip())[-1].strip('"'), re.I)
+    df = pd.read_csv(io.BytesIO(data), sep=sep, header=0 if has_header else None, comment=None, low_memory=False)  # fast C parser
+    df = df[~df.iloc[:, 0].astype(str).str.match(r"^(#|__|N_|!)")]
+    hdr = [str(c) for c in df.columns] if has_header else None
+    numeric = [c for c in df.columns if pd.api.types.is_numeric_dtype(df[c])]
     if hdr and any(h in ("expected_count", "NumReads", "est_counts") for h in hdr):
         col = next(h for h in ("expected_count", "NumReads", "est_counts") if h in hdr)
-    elif df.shape[1] == 4 and num.iloc[:, 1:].notna().all().all():  # STAR ReadsPerGene: unstranded unless clearly stranded
-        s = num.iloc[:, 1:].sum()
-        col = df.columns[2] if s.iloc[1] > 4 * s.iloc[2] else df.columns[3] if s.iloc[2] > 4 * s.iloc[1] else df.columns[1]
+    elif df.shape[1] == 4 and len(numeric) == 3:  # STAR ReadsPerGene: unstranded unless clearly stranded
+        s = df[numeric].sum()
+        col = numeric[1] if s.iloc[1] > 4 * s.iloc[2] else numeric[2] if s.iloc[2] > 4 * s.iloc[1] else numeric[0]
     else:
-        col = [c for c in df.columns if num[c].notna().mean() > 0.95][-1]
+        col = numeric[-1]  # htseq / featureCounts per sample: the last numeric column holds the counts
     return pd.Series(pd.to_numeric(df[col], errors="coerce").values, index=df.iloc[:, 0].astype(str).values)
 
 
@@ -243,6 +243,7 @@ def main():
     ap.add_argument("--record", default="")
     ap.add_argument("--jobs", type=int, default=os.cpu_count() or 1, help="parallel workers (default: all CPU cores)")
     ap.add_argument("--resume", action="store_true", help="keep cells already done (report.json present)")
+    ap.add_argument("--skip", default="", help="comma list of records to leave out of this run")
     a = ap.parse_args(); RESUME = a.resume
     K = pd.read_csv(HERE + "C3_check.tsv", sep="\t", dtype=str).fillna("")
     S = pd.read_csv(HERE + "C3_samples.tsv", sep="\t", dtype=str).fillna("")
@@ -251,6 +252,8 @@ def main():
     K = K[(K.Status == "OK") & K.Record.map(P.Plan).isin(["GEO counts", "manual"])]
     if a.record:
         K = K[K.Record == a.record]
+    if a.skip:
+        K = K[~K.Record.isin(a.skip.split(","))]
     groups = [[SimpleNamespace(**r) for r in g.to_dict("records")] for _, g in K.groupby("Record", sort=False)]
     groups.sort(key=lambda g: -float(P.Size_MB.get(g[0].Record, 0) or 0))  # biggest records first, so no worker is left with one at the end
     print(f"{len(K)} cells in {len(groups)} records; {a.jobs} workers", flush=True)
