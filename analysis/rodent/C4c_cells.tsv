@@ -1,3 +1,0 @@
-Cell_id	Status	Genes	Example_IDs	N_data	Kind	Lib_median
-ddbj	ERROR CalledProcessError: Command '['curl', '-sS', '-L', '--retry', '5', '-o', '/root/ndad_data/raw/E-GEAD-693/E-GEAD-693.processed.zip', 'https://ddbj.nig.ac.jp/public/ddbj_da					
-SUPP_eLife24771-HIP__c1	ready-values	22497.0	0610005C13Rik;0610007N19Rik;0610007P14Rik	8v7	values	993593.0

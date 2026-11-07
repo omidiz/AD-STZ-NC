@@ -28,7 +28,8 @@ rows <- list()
 for (k in 1:2) {
   e <- c("nic", "smo")[k]
   keep <- brain & adult & grepl(e, expt)
-  X <- assay(rse, "counts")[, keep]
+  X <- as.matrix(assay(rse, "counts")[, keep])
+  colnames(X) <- if (!is.null(colnames(rse))) colnames(rse)[keep] else as.character(cd[[col("^sample_id$")]])[keep]
   g <- ifelse(grepl("exper|treat|nic|smo", grp[keep]), "case", "control")
   preg <- if (!is.na(col("^pregnan"))) as.character(cd[[col("^pregnan")]])[keep] else rep("", sum(keep))
   sex <- if (!is.na(col("^sex$"))) as.character(cd[[col("^sex$")]])[keep] else rep("F", sum(keep))

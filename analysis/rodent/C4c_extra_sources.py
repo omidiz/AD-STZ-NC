@@ -11,7 +11,7 @@ The smokingMouse cells (PMID:39574597, FCX) are built by C4c_smokingMouse.R.
 
 Run (Kaggle / server), from the repository root:   python analysis/rodent/C4c_extra_sources.py
 Output: analysis/rodent/C4c_cells.tsv (commit it); downloads go to ~/ndad_data/raw/<source>/."""
-import io, os, re, subprocess, sys, zipfile
+import io, os, re, subprocess, sys, time, zipfile
 import numpy as np
 import pandas as pd
 
@@ -24,8 +24,17 @@ ELIFE = "https://cdn.elifesciences.org/articles/24771/elife-24771-supp1-v2.xlsx"
 
 def fetch(url, dest):
     os.makedirs(os.path.dirname(dest), exist_ok=True)
-    if not os.path.exists(dest) or os.path.getsize(dest) == 0:
-        subprocess.run(["curl", "-sS", "-L", "--retry", "5", "-o", dest, url], check=True)
+    for i in range(8):  # DDBJ often resets connections: retry, resuming the partial file
+        if os.path.exists(dest) and os.path.getsize(dest) > 0 and \
+                subprocess.run(["curl", "-sS", "-L", "-I", url], capture_output=True, text=True).stdout.lower().count(
+                    f"content-length: {os.path.getsize(dest)}") > 0:
+            break
+        r = subprocess.run(["curl", "-sS", "-L", "-C", "-", "--retry", "5", "--retry-all-errors", "-o", dest, url])
+        if r.returncode in (0, 33):
+            break
+        time.sleep(10 * (i + 1))
+    else:
+        raise RuntimeError(f"download failed after retries: {url}")
     return dest
 
 

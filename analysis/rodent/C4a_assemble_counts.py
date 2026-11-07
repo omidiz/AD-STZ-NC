@@ -52,6 +52,25 @@ def best_header_index(rows):
     return int(np.argmax(filled)) if filled else 0
 
 
+def table_start(lines):
+    """Index of the header (or first data) line and the separator: comment lines and any preamble are skipped by taking the
+    first line whose field count matches the usual field count of the lines below it."""
+    lines = [l.rstrip("\r\n") for l in lines[:80]]
+    def sep_of(l):
+        return "\t" if "\t" in l else "," if "," in l else r"\s+"
+    def nf(l):
+        return len(re.split(sep_of(l), l.strip())) if l.strip() and not l.lstrip('"').startswith(("#", "!")) else 0
+    counts = [nf(l) for l in lines]
+    body = [c for c in counts if c >= 2]
+    if not body:
+        return 0, "\t"
+    mode = max(set(body), key=body.count)
+    for i, c in enumerate(counts):
+        if c in (mode, mode - 1) and c >= 2 and (i + 1 >= len(counts) or counts[i + 1] == mode):
+            return i, sep_of(lines[i])
+    return 0, sep_of(lines[0])
+
+
 def read_table(p, want=()):
     """Whole table of a text / xlsx / old xls file. For Excel, the header row is the row (of the first 15) that holds the
     wanted sample columns (pandas reads formula cells as numbers, so a 'library size' row can look like a header)."""
@@ -78,11 +97,7 @@ def read_table(p, want=()):
         op = gzip.open if p.endswith(".gz") else open
         with op(p, "rt", errors="replace") as h:
             lines = h.readlines()
-        skip = 0
-        while skip < len(lines) and lines[skip].lstrip('"').startswith(("#", "!")):
-            skip += 1
-        hl = lines[skip]
-        sep = "\t" if "\t" in hl else "," if "," in hl else r"\s+"
+        skip, sep = table_start(lines)
         df = pd.read_csv(io.StringIO("".join(lines[skip:])), sep=sep, low_memory=False)
     df.columns = [str(c).strip().strip('"') for c in df.columns]
     _cache[key] = df
@@ -106,7 +121,13 @@ def gene_index(df, sample_cols):
     cands = [("__index__", df.index)] if not isinstance(df.index, pd.RangeIndex) else []
     cands += [(c, df[c]) for c in df.columns if c not in sample_cols and not pd.api.types.is_float_dtype(df[c])]
     named = lambda c: bool(re.search(r"gene|^id$|ensembl|symbol|feature|tracking|name|unnamed|^$", str(c), re.I))
-    scored = sorted(((id_score(v) + 0.05 * named(c), c, v) for c, v in cands), key=lambda x: -x[0])
+    def score(c, v):
+        sc = id_score(v) + 0.05 * named(c)
+        if sc < 0.5 and named(c) and c != "__index__" and pd.Series(v).astype(str).str.fullmatch(r"\d+").mean() > 0.99 \
+                and pd.Series(v).nunique() == len(v):
+            sc = 0.6  # numeric Entrez gene IDs in a column named like a gene-ID column
+        return sc
+    scored = sorted(((score(c, v), c, v) for c, v in cands), key=lambda x: -x[0])
     if not scored or scored[0][0] < 0.5:
         raise ValueError("no gene-ID column found in the table")
     return pd.Index(scored[0][2]).astype(str)
@@ -133,12 +154,17 @@ def from_tar(p, member):
     data = t.extractfile(idx[member]).read()
     if member.endswith(".gz"):
         data = gzip.decompress(data)
-    first = data[:20000].decode("utf-8", "replace").splitlines()
-    first = [l for l in first if l and not l.startswith(("#", "!"))]
-    sep = "\t" if "\t" in first[0] else "," if "," in first[0] else r"\s+"
-    has_header = not re.match(r"^-?[\d.]+(e[+-]?\d+)?$", re.split(sep if sep != r"\s+" else r"\s+", first[0].strip())[-1].strip('"'), re.I)
-    df = pd.read_csv(io.BytesIO(data), sep=sep, header=0 if has_header else None, comment=None, low_memory=False)  # fast C parser
+    first = data[:40000].decode("utf-8", "replace").splitlines()
+    skip, sep = table_start(first)
+    last = re.split(sep, first[skip].strip())[-1].strip('"') if first else ""
+    has_header = not re.match(r"^-?[\d.]+(e[+-]?\d+)?$", last, re.I)
+    df = pd.read_csv(io.BytesIO(data), sep=sep, header=0 if has_header else None, skiprows=skip, low_memory=False)  # fast C parser
     df = df[~df.iloc[:, 0].astype(str).str.match(r"^(#|__|N_|!)")]
+    for c in df.columns[1:]:  # columns read as text because of a stray value: numeric if >= 95 % of values are numbers
+        if not pd.api.types.is_numeric_dtype(df[c]):
+            x = pd.to_numeric(df[c], errors="coerce")
+            if x.notna().mean() >= 0.95:
+                df[c] = x
     hdr = [str(c) for c in df.columns] if has_header else None
     numeric = [c for c in df.columns if pd.api.types.is_numeric_dtype(df[c])]
     if hdr and any(h in ("expected_count", "NumReads", "est_counts") for h in hdr):
