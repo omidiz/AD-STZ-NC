@@ -111,7 +111,7 @@ GSE216081	1	Primary-eligible	CTX	3v3	3v3	3v3	OK	Sirt3-KO arms not used
 GSE217430	1	Primary-eligible	HIP	4v4	4v4	4v4	OK	DHA arms not used
 GSE219384	1	Primary-eligible	HIP	4v4			SPECIAL	ENCODE (Wold lab): 5xFAD x CAST F1 here, B6CASTF1/J controls in GSE219551; map by ENCODE donor/biosample in C4
 GSE220012	1	Primary-eligible	CTX	4v4			SPECIAL	ENCODE (Wold lab): controls in GSE219462; map by ENCODE donor/biosample in C4
-GSE223417	1	Primary-eligible	HIP+CTX	5v7	5v7	5v7	OK	
+GSE223417	1	Primary-eligible	HIP+CTX	5v7	5v7	5v7	FASTQ	GEO count matrix has no gene IDs (rows unlabelled) -> counts from FASTQ
 GSE226053	1	Primary-eligible	CTX	4v2	4v2	4v2	OK	Tet1+/- arms not used
 GSE242902	1	Primary-eligible	HIP	9v9	9v9	9v9	OK	3/6/12 mo; age covariate
 GSE242902	2	Primary-eligible	HIP	9v9	9v9	9v9	OK	
@@ -200,7 +200,7 @@ GSE107183	1	Primary-eligible	HIP	6v5	6v5	6v5	OK
 GSE114910	1	Primary-eligible	HIP	5v5	5v5	5v5	OK	C3aR-KO arms not used
 GSE118523	1	Primary-eligible	CTX	6v6	6v6	0v0	FASTQ	3 & 10 mo; GEO holds FPKM only -> counts from FASTQ
 GSE160151	1	Primary-eligible	HIP	7v7	7v7	7v7	OK	Lsd1 and rescue arms not used; cohort covariate
-GSE186414	1	Primary-eligible	HIP	5v4	5v4	5v4	OK	C1q-KO arms not used
+GSE186414	1	Primary-eligible	HIP	5v4	5v4	5v4	FASTQ	GEO count matrix has no gene IDs (rows unlabelled) -> counts from FASTQ; C1q-KO arms not used
 GSE198667	1	Primary-eligible	CTX	9v11	9v11	0v0	FASTQ	2/4/6 mo; GEO holds DE tables only -> counts from FASTQ
 GSE223840	1	Primary-eligible	CTX	32v32	32v32	32v32	OK	B6 + CAST/PWK/WSB (strain covariate); columns end in the animal number
 GSE226380	1	Primary-eligible	HIP	7v6	7v6	7v6	OK	columns are animal numbers (GEO description cGAS_##); microglia samples not used
@@ -219,7 +219,7 @@ GSE90693	4	Primary-eligible	BS	34v33	34v33	34v33	OK	FVB/B6/DBA F1 (strain covari
 GSE118628	1	Primary-eligible	CTX	4v4	4v4	4v4	OK	TREM2+/- and -/- arms not used
 GSE121264	1	Primary-eligible	CTX	3v4	3v4	3v4	OK	doxycycline arms not used
 GSE243650	1	Primary-eligible	HIP	4v4	4v4	0v0	MISMATCH	3TC arm not used
-GSE248068	1	Primary-eligible	HIP	3v3	3v3	3v3	OK	column 'WT_2_' = WT_2
+GSE248068	1	Primary-eligible	HIP	3v3	3v3	3v3	FASTQ	GEO table holds lncRNA/repeat features only (lncRNA-seq) -> gene counts from FASTQ; column 'WT_2_' = WT_2
 GSE251888	1	Primary-eligible	HIP	4v4	4v4	4v4	OK	GEO lists littermates under genotype rTg4510 with treatment 'Littermate control'; nanoligomer and young WT arms not used
 GSE263411	1	Primary-eligible	HIP	3v3	3v3	3v3	OK	ULK1 arms not used
 GSE314950	1	Primary-eligible	BS	3v4	3v4	3v4	OK	total brainstem (pre-IP)
