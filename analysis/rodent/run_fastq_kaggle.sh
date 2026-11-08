@@ -13,11 +13,25 @@ if [ ! -x /kaggle/temp/fenv/bin/salmon ]; then
   [ -x /kaggle/temp/bin/micromamba ] || (mkdir -p /kaggle/temp && cd /kaggle/temp && curl -Ls https://micro.mamba.pm/api/micromamba/linux-64/latest | tar -xj bin/micromamba)
   /kaggle/temp/bin/micromamba create -y -q -p /kaggle/temp/fenv -c conda-forge -c bioconda salmon=1.10.3 aria2 sra-tools > "$LOG/fastq_install.log" 2>&1
 fi
-/kaggle/temp/fenv/bin/salmon --version; /kaggle/temp/fenv/bin/aria2c --version | head -1
+# the bioconda salmon 1.10.3 crashed here (segmentation fault, 2026-11-08 run): the official release binary is tried first
+if [ ! -x /kaggle/temp/salmon_bin/bin/salmon ]; then
+  mkdir -p /kaggle/temp/salmon_bin && curl -sSL --retry 5 \
+    https://github.com/COMBINE-lab/salmon/releases/download/v1.10.0/salmon-1.10.0_linux_x86_64.tar.gz | tar -xz -C /kaggle/temp/salmon_bin --strip-components=1
+fi
+SALMON=""
+for s_ in /kaggle/temp/salmon_bin/bin/salmon /kaggle/temp/fenv/bin/salmon; do
+  if [ -x "$s_" ] && "$s_" --version > /dev/null 2>&1; then SALMON=$s_; break; fi
+done
+echo "salmon: ${SALMON:-NONE WORKS}"; [ -n "$SALMON" ] && "$SALMON" --version
+/kaggle/temp/fenv/bin/aria2c --version | head -1
 df -h /kaggle/temp | tail -1
 
 step "F2 salmon quantification (priority ${PRIORITY:-1}, ${HOURS:-10} h budget)"
-PATH=/kaggle/temp/fenv/bin:$PATH $PY analysis/rodent/F2_fastq_quant.py --priority "${PRIORITY:-1}" --hours "${HOURS:-10}" > "$LOG/f2.log" 2>&1
+if [ -n "$SALMON" ]; then
+  SALMON=$SALMON PATH=/kaggle/temp/fenv/bin:$PATH $PY analysis/rodent/F2_fastq_quant.py --priority "${PRIORITY:-1}" --hours "${HOURS:-10}" > "$LOG/f2.log" 2>&1
+else
+  echo "no working salmon binary: FASTQ stage skipped" > "$LOG/f2.log"
+fi
 tail -30 "$LOG/f2.log"
 
 step "push log"

@@ -14,6 +14,8 @@ from datetime import date
 import pandas as pd
 
 HERE = os.path.dirname(os.path.abspath(__file__)) + "/"
+SALMON = os.environ.get("SALMON", "salmon")  # run_fastq_kaggle.sh sets the binary that passed 'salmon --version'
+STOP = threading.Event()
 ROOT = os.path.abspath(HERE + "../..") + "/"
 ENS = {"Mus musculus": ("mus_musculus", "Mus_musculus.GRCm39", "mouse"),
        "Rattus norvegicus": ("rattus_norvegicus", "Rattus_norvegicus.mRatBN7.2", "rat")}
@@ -82,7 +84,7 @@ def _ensure_ref(sp, base, short):
         pd.DataFrame(rows, columns=["tx", "gene", "symbol"]).to_csv(t2g, sep="\t", index=False)
     if not os.path.exists(os.path.join(idx, "versionInfo.json")):
         log("building salmon index", short)
-        run(["salmon", "index", "-t", fa, "-i", idx, "-k", "31", "-p", str(a.threads)], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+        run([SALMON, "index", "-t", fa, "-i", idx, "-k", "31", "-p", str(a.threads)], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
         log("index ready", short)
     if short not in _t2g:
         m = pd.read_csv(t2g, sep="\t", dtype=str)
@@ -116,6 +118,16 @@ def fetch(url, dest, md5):
 def download(key, runs):
     """All FASTQ files of one sample -> (paired, [R1...], [R2...]) or (False, [files], [])."""
     r1, r2, single = [], [], []
+    try:
+        return _download(runs, r1, r2, single)
+    except Exception:
+        for f in r1 + r2 + single:  # a failed sample leaves nothing on disk
+            if os.path.exists(f):
+                os.remove(f)
+        raise
+
+
+def _download(runs, r1, r2, single):
     for r in runs.itertuples():
         urls, md5s = r.URLs.split(","), (r.MD5.split(",") if r.MD5 else [])
         if not r.URLs:  # no ENA FASTQ: SRA toolkit
@@ -125,7 +137,8 @@ def download(key, runs):
         else:
             fs = []
             for i, u in enumerate(urls):
-                f = os.path.join(DL, os.path.basename(u)); fetch(u, f, md5s[i] if i < len(md5s) else ""); fs.append(f)
+                f = os.path.join(DL, os.path.basename(u)); single.append(f)  # tracked for clean-up until sorted below
+                fetch(u, f, md5s[i] if i < len(md5s) else ""); fs.append(f); single.remove(f)
         if r.Layout == "PAIRED" and len(fs) == 2:
             r1.append(fs[0]); r2.append(fs[1])
         else:
@@ -138,10 +151,14 @@ def quant(key, species, files):
     idx, _ = ensure_ref(species)
     paired, x1, x2 = files
     out = os.path.join(a.work, "q", safe(key))
-    cmd = ["salmon", "quant", "-i", idx, "-l", "A", "-p", str(a.threads), "--validateMappings", "-o", out]
+    cmd = [SALMON, "quant", "-i", idx, "-l", "A", "-p", str(a.threads), "--validateMappings", "-o", out]
     cmd += (["-1", *x1, "-2", *x2] if paired else ["-r", *x1])
     t = time.time()
-    run(cmd, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+    try:
+        run(cmd, stdout=subprocess.DEVNULL, stderr=subprocess.PIPE)
+    except subprocess.CalledProcessError as e:
+        shutil.rmtree(out, ignore_errors=True)
+        raise RuntimeError(f"salmon exit {e.returncode}: {(e.stderr or b'').decode(errors='replace')[-300:]}") from None
     meta = json.load(open(os.path.join(out, "aux_info", "meta_info.json")))
     dest = os.path.join(a.quant, safe(key) + ".sf.gz")
     with open(os.path.join(out, "quant.sf"), "rb") as h, gzip.open(dest, "wb") as o:
@@ -195,6 +212,10 @@ def push(msg):
 
 
 def main():
+    v = subprocess.run([SALMON, "--version"], capture_output=True, text=True)
+    if v.returncode != 0:
+        log(f"salmon does not run ({SALMON}, exit {v.returncode}): nothing is downloaded"); return 2
+    log((v.stdout or v.stderr).strip())
     R = pd.read_csv(a.runs, sep="\t", dtype=str).fillna("")
     R["key"] = R.Record + "::" + R.Sample
     want = [c for c in a.cells.split(",") if c]
@@ -220,6 +241,10 @@ def main():
         for k in keys:
             if k in done:
                 continue
+            while not STOP.is_set() and sum(os.path.getsize(os.path.join(dp, f)) for dp, _, fs in os.walk(DL) for f in fs) > 40e9:
+                time.sleep(30)  # disk guard: at most ~40 GB of FASTQ on disk
+            if STOP.is_set():
+                break
             if time.time() - T0 > a.hours * 3600:
                 log("time budget reached: no new downloads"); break
             try:
@@ -229,6 +254,7 @@ def main():
         Q.put(None)
 
     threading.Thread(target=downloader, daemon=True).start()
+    fails = 0
     while True:
         item = Q.get()
         if item is None:
@@ -239,6 +265,11 @@ def main():
                 qc[k] = quant(k, sp_of[k], files); done[k] = os.path.join(a.quant, safe(k) + ".sf.gz")
             except Exception as e:  # noqa: BLE001
                 err = str(e)
+            finally:
+                for f in files[1] + files[2]:  # FASTQ never stays on disk, whatever salmon did
+                    if os.path.exists(f):
+                        os.remove(f)
+        fails = fails + 1 if err else 0
         if err:
             qc[k] = {"Status": "ERROR " + err[:200]}
         log(f"{k:40s} {qc[k].get('Status')} mapped {qc[k].get('Percent_mapped', '')}% "
@@ -246,6 +277,8 @@ def main():
         x = R[R.key == k].iloc[0]
         merge_tsv(OUT + "F2_fastq_qc.tsv", [{"Record": x.Record, "Sample": x.Sample, "Species": x.Species, "Runs": ";".join(R[R.key == k].Run.unique()),
                                              "Layout": x.Layout, **qc[k], "Date": str(date.today())}], ["Record", "Sample"])
+        if fails >= 3:
+            log("3 samples failed in a row: stopping (see the errors in F2_fastq_qc.tsv)"); STOP.set(); break
         for c in list(pending):  # cells whose samples are all quantified -> gene counts, pushed at once
             s = R[R.Cell_id == c].drop_duplicates("key")
             if not s.key.isin(list(done)).all():
