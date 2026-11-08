@@ -1,0 +1,9 @@
+Sample	Group	GSM	GEO_char	Runs	Percent_mapped
+GSM8593745	case	GSM8593745	tissue: nucleus accumbens	SRR31110153	74.35
+GSM8593746	case	GSM8593746	tissue: nucleus accumbens	SRR31110152	39.72
+GSM8593747	case	GSM8593747	tissue: nucleus accumbens	SRR31110151	79.48
+GSM8593748	case	GSM8593748	tissue: nucleus accumbens	SRR31110150	55.1
+GSM8593733	control	GSM8593733	tissue: nucleus accumbens	SRR31110165	73.0
+GSM8593734	control	GSM8593734	tissue: nucleus accumbens	SRR31110164	66.42
+GSM8593735	control	GSM8593735	tissue: nucleus accumbens	SRR31110163	73.04
+GSM8593736	control	GSM8593736	tissue: nucleus accumbens	SRR31110162	70.22
