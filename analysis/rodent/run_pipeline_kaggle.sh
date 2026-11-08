@@ -35,10 +35,13 @@ RS=/kaggle/temp/renv/bin/Rscript
 $RS -e 'quit(status = !requireNamespace("DESeq2", quietly = TRUE))' 2>/dev/null || \
   /kaggle/temp/bin/micromamba install -y -q -p /kaggle/temp/renv -c conda-forge -c bioconda bioconductor-deseq2 >> "$LOG/r_install.log" 2>&1
 # preprocessCore (used by RMA) built with threads fails in this container ('pthread_create() is 22'): rebuild it without threads
+# (the env's conda compiler cannot link here, 2026-11-08 run: build with the system gcc through a user Makevars file)
 if [ ! -f /kaggle/temp/renv/.pc_nothreads ]; then
-  $RS -e 'BiocManager::install("preprocessCore", configure.args = "--disable-threading", force = TRUE, update = FALSE, ask = FALSE, type = "source")' \
-    >> "$LOG/r_install.log" 2>&1 && touch /kaggle/temp/renv/.pc_nothreads
+  printf 'CC=gcc\nCXX=g++\nCXX11=g++\nCXX14=g++\nCXX17=g++\nFC=gfortran\nF77=gfortran\n' > /kaggle/temp/Makevars.sysgcc
+  R_MAKEVARS_USER=/kaggle/temp/Makevars.sysgcc $RS -e 'BiocManager::install("preprocessCore", configure.args = "--disable-threading", force = TRUE, update = FALSE, ask = FALSE, type = "source")' \
+    >> "$LOG/r_install.log" 2>&1 && grep -q "DONE (preprocessCore)" "$LOG/r_install.log" && touch /kaggle/temp/renv/.pc_nothreads
 fi
+[ -f /kaggle/temp/renv/.pc_nothreads ] && echo "preprocessCore rebuilt without threads" || echo "preprocessCore rebuild FAILED (RMA falls back to series matrix)"
 $RS -e 'x <- preprocessCore::normalize.quantiles(matrix(runif(20), 10)); cat("preprocessCore OK\n")' 2>&1 | tail -1
 $RS -e 'library(limma); library(edgeR); library(oligo); library(DESeq2); cat("R OK\n")' 2>&1 | tail -1
 
