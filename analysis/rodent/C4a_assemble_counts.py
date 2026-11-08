@@ -98,6 +98,15 @@ def read_table(p, want=()):
         with op(p, "rt", errors="replace") as h:
             lines = h.readlines()
         skip, sep = table_start(lines)
+        split = (lambda l: re.split(sep, l.rstrip("\r\n"))) if sep != r"\s+" else (lambda l: l.split())
+        if skip > 0 and not lines[skip - 1].lstrip('"').startswith(("#", "!")):
+            # a header line with spurious empty names (e.g. 'gene_id<TAB><TAB><TAB>A10...') has another field count than the data,
+            # so table_start passes over it: take it back when its non-empty names fit the first data line
+            prev, cur = split(lines[skip - 1]), split(lines[skip])
+            names = [x for x in prev[1:] if x.strip().strip('"')]
+            num = lambda x: re.fullmatch(r"-?[\d.]+([eE][-+]?\d+)?", x.strip().strip('"')) is not None
+            if names and len(names) == len(cur) - 1 and not all(num(x) for x in names) and all(num(x) for x in cur[1:] if x.strip()):
+                skip -= 1
         hdr = re.split(sep, lines[skip].rstrip("\r\n")) if sep != r"\s+" else lines[skip].split()
         nxt = re.split(sep, lines[skip + 1].rstrip("\r\n")) if sep != r"\s+" else lines[skip + 1].split()
         if len(hdr) > len(nxt) and any(h.strip().strip('"') == "" for h in hdr[1:]):

@@ -29,7 +29,10 @@ G <- G[!duplicated(G$GSM)]
 K <- K[Status == "OK" & Record %in% P[Plan %in% c("GEO CEL", "series matrix")]$Record]
 if (only != "") K <- K[Record == only]
 
-ftp <- function(id, kind) sprintf("https://ftp.ncbi.nlm.nih.gov/geo/%s/%snnn/%s/", kind, substr(id, 1, nchar(id) - 3), id)
+ftp <- function(id, kind) {  # GEO FTP folder: GSE10908 -> GSE10nnn, GPL81 -> GPLnnn (three digits or fewer)
+  n <- sub("^[A-Z]+", "", id)
+  sprintf("https://ftp.ncbi.nlm.nih.gov/geo/%s/%snnn/%s/", kind, if (nchar(n) <= 3) sub("[0-9]+$", "", id) else substr(id, 1, nchar(id) - 3), id)
+}
 fetch <- function(url, dest) {
   if (!file.exists(dest) || file.size(dest) == 0) for (i in 1:5) {
     if (system2("curl", c("-sS", "-L", "-f", "--retry", "5", "-o", shQuote(dest), shQuote(url))) == 0) break
@@ -103,7 +106,7 @@ affy <- function(files) {
   pd <- oligo:::cleanPlatformName(hdr$cdfName)
   if (!requireNamespace(pd, quietly = TRUE)) BiocManager::install(pd, update = FALSE, ask = FALSE)
   raw_ <- read.celfiles(files, pkgname = pd, verbose = FALSE)
-  st <- grepl("gene|exon|clariom|mta|hta|transcriptome", pd, ignore.case = TRUE)
+  st <- is(raw_, "GeneFeatureSet") || is(raw_, "ExonFeatureSet")  # gene / exon ST, Clariom, MTA: core transcript clusters
   eset <- if (st) rma(raw_, target = "core") else rma(raw_)
   E <- exprs(eset); colnames(E) <- sub("^(GSM\\d+).*", "\\1", basename(files))
   list(E = E, source = paste0("CEL, oligo RMA (", pd, ")"))

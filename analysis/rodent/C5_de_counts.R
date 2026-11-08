@@ -88,11 +88,14 @@ one_cell <- function(cid) {
       y <- calcNormFactors(y[keep, , keep.lib.sizes = FALSE])
       fit <- eBayes(lmFit(voom(y, design), design)); method <- "voom"
     } else {
-      E <- as.matrix(X)
-      if (max(E) > 50) E <- log2(pmax(E, 0) + 1)  # RNA-seq ppm/FPKM tables: log2(x + 1)
+      E <- as.matrix(X); method <- "limma-trend"
+      if (max(E) > 50) {  # RNA-seq ppm/FPKM tables: log2(x + 1) and quantile normalisation between samples (no TMM for non-counts;
+        # without it the 2026-11-08 run showed a global shift of the eLife HIP statistics)
+        E <- normalizeBetweenArrays(log2(pmax(E, 0) + 1), method = "quantile"); method <- "limma-trend (quantile)"
+      }
       lowest <- min(table(group))
       E <- E[rowSums(E > quantile(E, 0.25)) >= lowest, , drop = FALSE]  # expressed above the lowest quartile in >= one group size
-      fit <- eBayes(lmFit(E, design), trend = TRUE); method <- "limma-trend"
+      fit <- eBayes(lmFit(E, design), trend = TRUE)
     }
     j <- "groupcase"
     t <- fit$t[, j]; df <- fit$df.total
