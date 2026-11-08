@@ -4,7 +4,7 @@ FASTA headers. Per sample: the FASTQ files of all its runs are downloaded from E
 with 'salmon quant -l A' (library type detected), and deleted; quant.sf is kept (gzip) in the notebook output.
 Per cell, once all its samples are quantified: gene counts as tximport 'lengthScaledTPM' (gene TPM x mean gene length over the
 cell's samples, scaled to the sample's mapped read count), rounded; written to analysis/rodent/fastq/cells/<cell>/counts.tsv.gz with
-samples.tsv (group, GSM, GEO characteristics, runs, mapping rate), listed in C4d_fastq_cells.tsv, and pushed to GitHub at once,
+samples.tsv (group, GSM, GEO characteristics, runs, mapping rate) and cell.tsv (one-row summary), and pushed to GitHub at once,
 so a run stopped by the 12-h limit keeps every finished cell. Cells already in fastq/cells/ are skipped (resume across runs).
 Downloads run one sample ahead of salmon (network and CPU overlap). No new sample is started after --hours.
 Run (Kaggle, via run_fastq_kaggle.sh):  python analysis/rodent/F2_fastq_quant.py --priority 1 --hours 10
@@ -20,7 +20,8 @@ ROOT = os.path.abspath(HERE + "../..") + "/"
 ENS = {"Mus musculus": ("mus_musculus", "Mus_musculus.GRCm39", "mouse"),
        "Rattus norvegicus": ("rattus_norvegicus", "Rattus_norvegicus.mRatBN7.2", "rat")}
 p = argparse.ArgumentParser()
-p.add_argument("--priority", type=int, default=1, help="quantify cells of this priority and below (F1: 1 nicotine x AD tissue, 2 nicotine, 3 AD)")
+p.add_argument("--priority", default="1", help="priorities to quantify, e.g. 1 or 2,3 (F1: 1 nicotine x AD tissue, 2 nicotine, 3 AD)")
+p.add_argument("--shard", default="", help="i/n: only the cells whose stable hash falls in share i of n (parallel notebooks)")
 p.add_argument("--cells", default="", help="comma-separated cell IDs (default: all pending cells of the priority)")
 p.add_argument("--hours", type=float, default=10.0, help="no new sample is started after this many hours")
 p.add_argument("--threads", type=int, default=os.cpu_count() or 4)
@@ -31,6 +32,7 @@ a = p.parse_args()
 T0 = time.time()
 OUT = os.path.join(a.outdir, "")
 FQ = OUT + "fastq/cells/"
+QC = OUT + "fastq/F2_fastq_qc_p" + a.priority.replace(",", "") + (("_s" + a.shard.replace("/", "of")) if a.shard else "") + ".tsv"
 DL = os.path.join(a.work, "dl")
 for d in (DL, a.quant, a.ref, FQ):
     os.makedirs(d, exist_ok=True)
@@ -203,12 +205,15 @@ def merge_tsv(path, rows, keys):
 def push(msg):
     if a.no_push:
         return
-    try:
-        run(f"cd {ROOT} && git add analysis/rodent/fastq analysis/rodent/C4d_fastq_cells.tsv analysis/rodent/F2_fastq_qc.tsv && "
-            f"git commit -qm '{msg}' && git pull -q --rebase origin protocol-nd-ad-v1 && git push -q origin protocol-nd-ad-v1")
-        log("pushed:", msg)
-    except subprocess.CalledProcessError as e:
-        log("push failed (kept locally):", e)
+    # every notebook writes only its own files (its cells' folders and its own QC table), so parallel notebooks never conflict
+    subprocess.run(f"cd {ROOT} && git add analysis/rodent/fastq {os.path.relpath(QC, ROOT)} && git commit -qm '{msg}'", shell=True)
+    for i in range(4):
+        r = subprocess.run(f"cd {ROOT} && git pull -q --rebase origin protocol-nd-ad-v1 && git push -q origin protocol-nd-ad-v1", shell=True)
+        if r.returncode == 0:
+            log("pushed:", msg); return
+        subprocess.run(f"cd {ROOT} && git rebase --abort", shell=True, stderr=subprocess.DEVNULL)
+        time.sleep(15 * (i + 1))
+    log("push failed (kept locally; the next push sends it):", msg)
 
 
 def main():
@@ -219,7 +224,11 @@ def main():
     R = pd.read_csv(a.runs, sep="\t", dtype=str).fillna("")
     R["key"] = R.Record + "::" + R.Sample
     want = [c for c in a.cells.split(",") if c]
-    cells = R[(R.Priority.astype(int) <= a.priority) if not want else R.Cell_id.isin(want)]
+    cells = R[R.Priority.isin(a.priority.split(",")) if not want else R.Cell_id.isin(want)]
+    if a.shard:
+        import hashlib
+        i, n = (int(x) for x in a.shard.split("/"))
+        cells = cells[cells.Cell_id.map(lambda c: int(hashlib.md5(c.encode()).hexdigest(), 16) % n == i)]
     gb = cells.drop_duplicates(["Cell_id", "Run"]).assign(B=lambda x: pd.to_numeric(x.Bytes, errors="coerce").fillna(0)) \
         .groupby("Cell_id").agg(P=("Priority", "first"), B=("B", "sum"))
     order = list(gb.sort_values(["P", "B"]).index)  # by priority, then smallest download first (more cells finished per run)
@@ -275,10 +284,10 @@ def main():
         log(f"{k:40s} {qc[k].get('Status')} mapped {qc[k].get('Percent_mapped', '')}% "
             f"{qc[k].get('Seconds', '')} s  [{len(done)}/{len(keys)} samples, {(time.time() - T0) / 3600:.1f} h]")
         x = R[R.key == k].iloc[0]
-        merge_tsv(OUT + "F2_fastq_qc.tsv", [{"Record": x.Record, "Sample": x.Sample, "Species": x.Species, "Runs": ";".join(R[R.key == k].Run.unique()),
+        merge_tsv(QC, [{"Record": x.Record, "Sample": x.Sample, "Species": x.Species, "Runs": ";".join(R[R.key == k].Run.unique()),
                                              "Layout": x.Layout, **qc[k], "Date": str(date.today())}], ["Record", "Sample"])
         if fails >= 3:
-            log("3 samples failed in a row: stopping (see the errors in F2_fastq_qc.tsv)"); STOP.set(); break
+            log("3 samples failed in a row: stopping (see the errors in the QC table)"); STOP.set(); break
         for c in list(pending):  # cells whose samples are all quantified -> gene counts, pushed at once
             s = R[R.Cell_id == c].drop_duplicates("key")
             if not s.key.isin(list(done)).all():
@@ -287,19 +296,20 @@ def main():
             M = gene_counts({r.Sample: done[r.key] for r in s.itertuples()}, t2g)
             os.makedirs(os.path.join(FQ, c), exist_ok=True)
             M.index.name = "gene"; M.to_csv(os.path.join(FQ, c, "counts.tsv.gz"), sep="\t", compression="gzip")
-            Q_ = pd.read_csv(OUT + "F2_fastq_qc.tsv", sep="\t", dtype=str).fillna("")
+            Q_ = pd.read_csv(QC, sep="\t", dtype=str).fillna("")
             Q_ = Q_[Q_.Record == s.Record.iloc[0]].set_index("Sample")
             sh = pd.DataFrame({"Sample": s.Sample, "Group": s.Group, "GSM": s.GSM, "GEO_char": s.GSM.map(char).fillna(""),
                                "Runs": [";".join(R[R.key == k_].Run.unique()) for k_ in s.key],
                                "Percent_mapped": s.Sample.map(Q_.Percent_mapped).values})
             sh.to_csv(os.path.join(FQ, c, "samples.tsv"), sep="\t", index=False)
             pm = pd.to_numeric(sh.Percent_mapped, errors="coerce")
-            merge_tsv(OUT + "C4d_fastq_cells.tsv", [{"Cell_id": c, "Record": s.Record.iloc[0], "Species": s.Species.iloc[0], "Tissue": s.Tissue.iloc[0],
+            pd.DataFrame([{"Cell_id": c, "Record": s.Record.iloc[0], "Species": s.Species.iloc[0], "Tissue": s.Tissue.iloc[0],
                                                        "Class": s.Class.iloc[0], "n_control": int((s.Group == "control").sum()),
                                                        "n_case": int((s.Group == "case").sum()), "Genes": len(M),
                                                        "Mapped_median": round(pm.median(), 1), "Mapped_min": round(pm.min(), 1),
                                                        "Source": "FASTQ (ENA), salmon 1.10 + Ensembl 112, lengthScaledTPM",
-                                                       "Status": "ready", "Date": str(date.today())}], ["Cell_id"])
+                                                       "Status": "ready", "Date": str(date.today())}]).to_csv(
+                os.path.join(FQ, c, "cell.tsv"), sep="\t", index=False)
             pending.remove(c)
             log("cell ready:", c, f"{M.shape[1]} samples x {M.shape[0]} genes")
             push(f"FASTQ cell {c} (salmon gene counts, Kaggle)")

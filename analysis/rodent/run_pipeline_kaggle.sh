@@ -71,7 +71,7 @@ for d in analysis/rodent/fastq/cells/*/; do
   [ -f "$d/counts.tsv.gz" ] || continue
   c=$(basename "$d"); mkdir -p ~/ndad_data/cells/"$c"; cp "$d/counts.tsv.gz" "$d/samples.tsv" ~/ndad_data/cells/"$c"/
 done
-ls analysis/rodent/fastq/cells 2>/dev/null | wc -l
+python analysis/rodent/F3_fastq_cells.py 2>&1 | tail -1
 
 step "C4b arrays"
 $RS analysis/rodent/C4b_arrays.R --resume > "$LOG/c4b.log" 2>&1; tail -10 "$LOG/c4b.log"
@@ -102,7 +102,7 @@ for f in "$LOG"/*.log; do tail -n 300 "$f" > "analysis/rodent/logs/$(basename "$
 git add analysis/rodent/logs
 git add -A analysis/rodent/report 2>/dev/null
 git checkout -- analysis/rodent/C2b_download_log.tsv 2>/dev/null
-for f in C3_check.tsv C3_samples.tsv C4a_cells.tsv C4a_samples_qc.tsv C4b_cells.tsv C4c_cells.tsv C5_summary.tsv C7_signatures.tsv \
+for f in C4d_fastq_cells.tsv C3_check.tsv C3_samples.tsv C4a_cells.tsv C4a_samples_qc.tsv C4b_cells.tsv C4c_cells.tsv C5_summary.tsv C7_signatures.tsv \
          C8_overlap.tsv C8_E1_genes.tsv C5b_deseq2_summary.tsv C7_signatures_deseq2.tsv C8_overlap_deseq2.tsv C8_E1_genes_deseq2.tsv; do
   [ -e "analysis/rodent/$f" ] && git add "analysis/rodent/$f"  # one by one: a missing file must not stop the others
 done
