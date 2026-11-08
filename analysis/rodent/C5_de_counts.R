@@ -28,10 +28,11 @@ cells_dir <- path.expand("~/ndad_data/cells")
 C4 <- read.delim(file.path(here, "C4a_cells.tsv"), colClasses = "character")
 C3 <- read.delim(file.path(here, "C3_check.tsv"), colClasses = "character")
 C4 <- C4[C4$Status == "ready", "Cell_id", drop = FALSE]
-for (f in c("C4c_cells.tsv", "C4b_cells.tsv")) if (file.exists(file.path(here, f))) {  # outside GEO (C4c), arrays (C4b)
+for (f in c("C4c_cells.tsv", "C4b_cells.tsv", "C4d_fastq_cells.tsv")) if (file.exists(file.path(here, f))) {  # outside GEO (C4c), arrays (C4b), FASTQ (C4d)
   C4x <- read.delim(file.path(here, f), colClasses = "character")
   C4 <- rbind(C4, C4x[C4x$Status %in% c("ready", "ready-values"), "Cell_id", drop = FALSE])
 }
+C4 <- C4[!duplicated(C4$Cell_id), , drop = FALSE]
 if (one != "") C4 <- C4[C4$Cell_id == one, , drop = FALSE]
 C3$Cell_id <- paste0(gsub(":", "_", C3$Record), "__c", C3$Cell)
 note_of <- setNames(C3$Note, C3$Cell_id)

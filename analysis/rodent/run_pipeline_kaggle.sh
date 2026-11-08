@@ -7,6 +7,10 @@
 #   !bash /kaggle/temp/AD-STZ-NC/analysis/rodent/run_pipeline_kaggle.sh
 set -u
 cd "$(dirname "$0")/../.."
+# What this run does is set in analysis/rodent/NEXT_RUN (committed with the code): 'pipeline' (this script) or 'fastq <priority>'
+# (FASTQ stage, run_fastq_kaggle.sh). The notebook cell stays the same.
+read -r MODE PRI < analysis/rodent/NEXT_RUN 2>/dev/null || MODE=pipeline
+if [ "${MODE:-pipeline}" = "fastq" ]; then PRIORITY="${PRI:-1}" exec bash analysis/rodent/run_fastq_kaggle.sh; fi
 LOG=/kaggle/working/logs; mkdir -p "$LOG"
 step() { echo; echo "=== $(date '+%H:%M') $1"; }
 
@@ -61,6 +65,13 @@ python analysis/rodent/C4a_assemble_counts.py --resume --skip GSE171095 > "$LOG/
 step "C4c nicotine cells outside GEO"
 python analysis/rodent/C4c_extra_sources.py > "$LOG/c4c.log" 2>&1; tail -5 "$LOG/c4c.log"
 $RS analysis/rodent/C4c_smokingMouse.R > "$LOG/c4c_smokingMouse.log" 2>&1; tail -4 "$LOG/c4c_smokingMouse.log"
+
+step "C4d FASTQ cells (salmon gene counts from the FASTQ stage, in analysis/rodent/fastq)"
+for d in analysis/rodent/fastq/cells/*/; do
+  [ -f "$d/counts.tsv.gz" ] || continue
+  c=$(basename "$d"); mkdir -p ~/ndad_data/cells/"$c"; cp "$d/counts.tsv.gz" "$d/samples.tsv" ~/ndad_data/cells/"$c"/
+done
+ls analysis/rodent/fastq/cells 2>/dev/null | wc -l
 
 step "C4b arrays"
 $RS analysis/rodent/C4b_arrays.R --resume > "$LOG/c4b.log" 2>&1; tail -10 "$LOG/c4b.log"
