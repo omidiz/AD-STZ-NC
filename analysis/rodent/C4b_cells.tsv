@@ -20,7 +20,7 @@ GSE74437__c1	13158	0610007P14Rik;0610009B22Rik;0610009O20Rik	11v8	11v8	series ma
 GSE74437__c2	13158	0610007P14Rik;0610009B22Rik;0610009O20Rik	11v8	11v8	series matrix (submitter-processed)	GPL6885	3.2-14.9	ready-values
 GSE74438__c1	12521	0610007P14Rik;0610009B22Rik;0610009O20Rik	12v9	12v9	series matrix (submitter-processed)	GPL6885	3.2-15	ready-values
 GSE74438__c2	12521	0610007P14Rik;0610009B22Rik;0610009O20Rik	12v9	12v9	series matrix (submitter-processed)	GPL6885	3.3-14.9	ready-values
-GSE77574__c1	23182	0610005C13Rik;0610007P14Rik;0610009B22Rik	4v4	4v4	series matrix (submitter-processed)	GPL20775	2-13.6	ready-values
+GSE77574__c1	24016	0610005C13Rik;0610007P14Rik;0610009B22Rik	4v4	4v4	series matrix (submitter-processed)	GPL20775	2-13.9	ready-values
 GSE85162__c1	17856	100009600;100012;100017	14v14	14v14	series matrix (submitter-processed)	GPL21382	2.3-13.4	ready-values
 GSE85162__c2	17856	100009600;100012;100017	15v15	15v15	series matrix (submitter-processed)	GPL21382	2.3-13.6	ready-values
 GSE103835__c1	22189	--- // --- // ERCC (External RNA Controls Consortium) step control // --- // --- // --- // --- // --- // ---;--- // --- // Exonic normalization control (Positive Control) // --- // --- // --- // --- // --- // ---;--- // --- // Intronic normalization control (Negative Control) // --- // --- // --- // --- // --- // ---	3v3	3v3	series matrix (submitter-processed)	GPL23038	3.3-14.5	ready-values
@@ -30,7 +30,7 @@ GSE113141__c1	27306	0610005C13Rik;0610006L08Rik;0610007P14Rik	6v6	6v6	series mat
 GSE113141__c2	27306	0610005C13Rik;0610006L08Rik;0610007P14Rik	6v6	6v6	series matrix (submitter-processed)	GPL21810	1.8-19.5	ready-values
 GSE119756__c1	30854	0610005C13RIK;0610005I04;0610006I08RIK	6v5	6v5	series matrix (submitter-processed)	GPL17543	5.5-15.7	ready-values
 GSE152539__c1	24647	0610005C13Rik;0610007C21Rik;0610007L01Rik	3v3	3v3	series matrix (submitter-processed)	GPL16570	0.8-13.6	ready-values
-GSE1556__c1		""	""	2v2	""	""	""	ERROR no probe-to-gene annotation for GPL81
+GSE1556__c1	9104	0610005C13Rik;0610007P14Rik;0610010K14Rik	2v2	2v2	series matrix (submitter-processed)	GPL81	2-17.4	ready-values
 GSE157161__c1	24647	0610005C13Rik;0610007C21Rik;0610007L01Rik	3v3	3v3	series matrix (submitter-processed)	GPL16570	1-13.8	ready-values
 GSE242902__c1	145548	A_51_P100034;A_51_P100174;A_51_P100208	9v9	9v9	Agilent FE, normexp + quantile	GPL25663	4-18.7	ready-values
 GSE242902__c2	145548	A_51_P100034;A_51_P100174;A_51_P100208	9v9	9v9	Agilent FE, normexp + quantile	GPL25663	4-18.7	ready-values

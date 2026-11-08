@@ -1,35 +1,8 @@
-+ IFS=
-+ read -r value
-++ yq '."pd.mg.u74av2-3.12.0".urls[]' /kaggle/temp/renv/bin/../share/bioconductor-data-packages/dataURLs.json
-+ URLS+=($value)
-+ IFS=
-+ read -r value
-+ URLS+=($value)
-+ IFS=
-+ read -r value
-+ URLS+=($value)
-+ IFS=
-+ read -r value
-+ URLS+=($value)
-+ IFS=
-+ read -r value
-++ yq '."pd.mg.u74av2-3.12.0".md5' /kaggle/temp/renv/bin/../share/bioconductor-data-packages/dataURLs.json
-+ MD5='"01c6e4da9c2ad0f1939482284dd5b421"'
-+ STAGING=/kaggle/temp/renv/share/pd.mg.u74av2-3.12.0
-+ mkdir -p /kaggle/temp/renv/share/pd.mg.u74av2-3.12.0
-+ TARBALL='/kaggle/temp/renv/share/pd.mg.u74av2-3.12.0/"pd.mg.u74av2_3.12.0.tar.gz"'
-+ SUCCESS=0
-+ for URL in ${URLS[@]}
-++ echo '"https://bioconductor.org/packages/3.22/data/annotation/src/contrib/pd.mg.u74av2_3.12.0.tar.gz"'
-++ tr -d '"'
-+ URL=https://bioconductor.org/packages/3.22/data/annotation/src/contrib/pd.mg.u74av2_3.12.0.tar.gz
-++ echo '"01c6e4da9c2ad0f1939482284dd5b421"'
-++ tr -d '"'
 + MD5=01c6e4da9c2ad0f1939482284dd5b421
 + curl -L https://bioconductor.org/packages/3.22/data/annotation/src/contrib/pd.mg.u74av2_3.12.0.tar.gz
   % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
                                  Dload  Upload  Total   Spent   Left   Speed
-  0      0   0      0   0      0      0      0                              0100  7.30M 100  7.30M   0      0  8.63M      0                              0100  7.30M 100  7.30M   0      0  8.63M      0                              0100  7.30M 100  7.30M   0      0  8.63M      0                              0
+  0      0   0      0   0      0      0      0                              0100  7.30M 100  7.30M   0      0 92.42M      0                              0100  7.30M 100  7.30M   0      0 92.18M      0                              0100  7.30M 100  7.30M   0      0 91.97M      0                              0
 + [[ 0 == 0 ]]
 ++ uname -s
 + [[ Linux == \L\i\n\u\x ]]
@@ -90,7 +63,7 @@
 + curl -L https://bioconductor.org/packages/3.22/data/annotation/src/contrib/pd.mouse430a.2_3.12.0.tar.gz
   % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
                                  Dload  Upload  Total   Spent   Left   Speed
-  0      0   0      0   0      0      0      0                              0100  9.48M 100  9.48M   0      0 16.97M      0                              0100  9.48M 100  9.48M   0      0 16.96M      0                              0100  9.48M 100  9.48M   0      0 16.96M      0                              0
+  0      0   0      0   0      0      0      0                              0100  9.48M 100  9.48M   0      0 94.17M      0                              0100  9.48M 100  9.48M   0      0 94.01M      0                              0100  9.48M 100  9.48M   0      0 93.88M      0                              0
 + [[ 0 == 0 ]]
 ++ uname -s
 + [[ Linux == \L\i\n\u\x ]]
@@ -151,7 +124,7 @@
 + curl -L https://bioconductor.org/packages/3.22/data/annotation/src/contrib/pd.ragene.1.0.st.v1_3.14.1.tar.gz
   % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
                                  Dload  Upload  Total   Spent   Left   Speed
-  0      0   0      0   0      0      0      0                              0100 49.70M 100 49.70M   0      0 72.38M      0                              0100 49.70M 100 49.70M   0      0 72.36M      0                              0100 49.70M 100 49.70M   0      0 72.33M      0                              0
+  0      0   0      0   0      0      0      0                              0100 49.70M 100 49.70M   0      0 74.08M      0                              0100 49.70M 100 49.70M   0      0 74.06M      0                              0100 49.70M 100 49.70M   0      0 74.03M      0                              0
 + [[ 0 == 0 ]]
 ++ uname -s
 + [[ Linux == \L\i\n\u\x ]]
@@ -212,7 +185,7 @@
 + curl -L https://bioconductor.org/packages/3.22/data/annotation/src/contrib/pd.rat230.2_3.12.0.tar.gz
   % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
                                  Dload  Upload  Total   Spent   Left   Speed
-  0      0   0      0   0      0      0      0                              0100 13.02M 100 13.02M   0      0 30.05M      0                              0100 13.02M 100 13.02M   0      0 30.03M      0                              0100 13.02M 100 13.02M   0      0 30.02M      0                              0
+  0      0   0      0   0      0      0      0                              0100 13.02M 100 13.02M   0      0 115.6M      0                              0100 13.02M 100 13.02M   0      0 115.4M      0                              0100 13.02M 100 13.02M   0      0 115.2M      0                              0
 + [[ 0 == 0 ]]
 ++ uname -s
 + [[ Linux == \L\i\n\u\x ]]
@@ -273,7 +246,7 @@
 + curl -L https://bioconductor.org/packages/3.22/data/annotation/src/contrib/pd.mogene.1.1.st.v1_3.14.1.tar.gz
   % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
                                  Dload  Upload  Total   Spent   Left   Speed
-  0      0   0      0   0      0      0      0                              0 26 68.89M  26 18.43M   0      0 17.33M      0   00:03   00:01   00:02 18.38M100 68.89M 100 68.89M   0      0 39.07M      0   00:01   00:01         18.38M100 68.89M 100 68.89M   0      0 39.07M      0   00:01   00:01         18.38M100 68.89M 100 68.89M   0      0 39.07M      0   00:01   00:01         18.38M
+  0      0   0      0   0      0      0      0                              0100 68.89M 100 68.89M   0      0 89.83M      0                              0100 68.89M 100 68.89M   0      0 89.81M      0                              0100 68.89M 100 68.89M   0      0 89.79M      0                              0
 + [[ 0 == 0 ]]
 ++ uname -s
 + [[ Linux == \L\i\n\u\x ]]
@@ -298,3 +271,30 @@
 * DONE (pd.mogene.1.1.st.v1)
 + rm '/kaggle/temp/renv/share/pd.mogene.1.1.st.v1-3.14.1/"pd.mogene.1.1.st.v1_3.14.1.tar.gz"'
 + rmdir /kaggle/temp/renv/share/pd.mogene.1.1.st.v1-3.14.1
+Bioconductor version 3.20 (BiocManager 1.30.27), R 4.4.3 (2025-02-28)
+Installing package(s) 'preprocessCore'
+trying URL 'https://bioconductor.org/packages/3.20/bioc/src/contrib/preprocessCore_1.68.0.tar.gz'
+Content type 'application/gzip' length 127397 bytes (124 KB)
+==================================================
+downloaded 124 KB
+
+* installing *source* package ‘preprocessCore’ ...
+** package ‘preprocessCore’ successfully unpacked and MD5 sums checked
+** using staged installation
+'config' variable 'CPP' is defunct
+checking for gcc... x86_64-conda-linux-gnu-cc
+checking whether the C compiler works... no
+configure: error: in `/tmp/RtmpETo6ha/R.INSTALL17fa6757961c/preprocessCore':
+configure: error: C compiler cannot create executables
+See `config.log' for more details
+ERROR: configuration failed for package ‘preprocessCore’
+* removing ‘/kaggle/temp/renv/lib/R/library/preprocessCore’
+* restoring previous ‘/kaggle/temp/renv/lib/R/library/preprocessCore’
+
+The downloaded source packages are in
+	‘/tmp/RtmpXkmbT6/downloaded_packages’
+Updating HTML index of packages in '.Library'
+Making 'packages.html' ... done
+Warning message:
+In install.packages(...) :
+  installation of package ‘preprocessCore’ had non-zero exit status

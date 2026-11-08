@@ -1,14 +1,14 @@
 mouse__FCX__NIC__Nic-repeated__x__Amyloid                              shared= 13118  E1=   0  rho=-0.261
 mouse__FCX__NIC__Nic-repeated__x__Tau                                  shared= 14111  E1=   0  rho=-0.171
-mouse__HIP__NIC__Nic-withdrawal__x__Abeta-inj                          shared= 12943  E1=   0  rho=0.003
-mouse__HIP__NIC__Nic-withdrawal__x__Amyloid                            shared= 14621  E1=   2  rho=0.210
-mouse__HIP__NIC__Nic-withdrawal__x__Combined                           shared= 14863  E1=   1  rho=0.126
-mouse__HIP__NIC__Nic-withdrawal__x__ICV-STZ                            shared= 15616  E1=   0  rho=0.036
-mouse__HIP__NIC__Nic-withdrawal__x__Tau                                shared= 14733  E1=   5  rho=0.228
-mouse__HIP__NIC__Nic-withdrawal__x__Tau-seed                           shared= 14600  E1=   0  rho=0.001
-mouse__WB__NIC__Nic-repeated__x__Amyloid                               shared= 14740  E1=   0  rho=-0.099
+mouse__HIP__NIC__Nic-withdrawal__x__Abeta-inj                          shared= 12891  E1=   0  rho=0.012
+mouse__HIP__NIC__Nic-withdrawal__x__Amyloid                            shared= 14604  E1=   2  rho=0.023
+mouse__HIP__NIC__Nic-withdrawal__x__Combined                           shared= 14811  E1=   1  rho=0.042
+mouse__HIP__NIC__Nic-withdrawal__x__ICV-STZ                            shared= 15510  E1=   0  rho=0.054
+mouse__HIP__NIC__Nic-withdrawal__x__Tau                                shared= 14703  E1=   4  rho=0.077
+mouse__HIP__NIC__Nic-withdrawal__x__Tau-seed                           shared= 14586  E1=   0  rho=0.028
+mouse__WB__NIC__Nic-repeated__x__Amyloid                               shared= 14744  E1=   0  rho=-0.098
 mouse__WB__NIC__Nic-repeated__x__Combined                              shared= 14224  E1=   0  rho=0.036
 mouse__WB__NIC__Nic-repeated__x__Tau                                   shared= 15056  E1=   0  rho=0.147
 mouse__mPFC__NIC__Nic-repeated__x__Amyloid                             shared= 14577  E1=   0  rho=-0.192
 
-Written: /kaggle/temp/AD-STZ-NC/analysis/rodent/C8_overlap.tsv (12 pairs) and C8_E1_genes.tsv (8 gene rows; DE = voom)
+Written: /kaggle/temp/AD-STZ-NC/analysis/rodent/C8_overlap.tsv (12 pairs) and C8_E1_genes.tsv (7 gene rows; DE = voom)
