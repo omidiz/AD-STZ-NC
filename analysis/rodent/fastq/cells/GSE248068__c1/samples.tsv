@@ -1,0 +1,7 @@
+Sample	Group	GSM	GEO_char	Runs	Percent_mapped
+GSM7905417	case	GSM7905417	tissue: Hippocampus || age: 9-month-old || strain: C57BL/6 || genotype: PS19	SRR26858073	0.19
+GSM7905418	case	GSM7905418	tissue: Hippocampus || age: 9-month-old || strain: C57BL/6 || genotype: PS19	SRR26858072	0.04
+GSM7905419	case	GSM7905419	tissue: Hippocampus || age: 9-month-old || strain: C57BL/6 || genotype: PS19	SRR26858071	0.22
+GSM7905414	control	GSM7905414	tissue: Hippocampus || age: 9-month-old || strain: C57BL/6 || genotype: WT	SRR26858076	0.1
+GSM7905415	control	GSM7905415	tissue: Hippocampus || age: 9-month-old || strain: C57BL/6 || genotype: WT	SRR26858075	0.16
+GSM7905416	control	GSM7905416	tissue: Hippocampus || age: 9-month-old || strain: C57BL/6 || genotype: WT	SRR26858074	0.2
