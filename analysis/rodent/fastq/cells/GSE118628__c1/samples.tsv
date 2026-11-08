@@ -1,0 +1,9 @@
+Sample	Group	GSM	GEO_char	Runs	Percent_mapped
+GSM3335716	case	GSM3335716	strain: C57BL/6; C3 || genotype: +; +/+ || gender: F || age: 8- to 9-months || tissue: cortical brain tissue	SRR7702318	90.5
+GSM3335717	case	GSM3335717	strain: C57BL/6; C3 || genotype: +; +/+ || gender: F || age: 8- to 9-months || tissue: cortical brain tissue	SRR7702319	91.09
+GSM3335718	case	GSM3335718	strain: C57BL/6; C3 || genotype: +; +/+ || gender: M || age: 8- to 9-months || tissue: cortical brain tissue	SRR7702320	89.46
+GSM3335719	case	GSM3335719	strain: C57BL/6; C3 || genotype: +; +/+ || gender: M || age: 8- to 9-months || tissue: cortical brain tissue	SRR7702321	90.95
+GSM3335728	control	GSM3335728	strain: C57BL/6; C3 || genotype: +/+ || gender: M || age: 8- to 9-months || tissue: cortical brain tissue	SRR7702330	92.04
+GSM3335729	control	GSM3335729	strain: C57BL/6; C3 || genotype: +/+ || gender: F || age: 8- to 9-months || tissue: cortical brain tissue	SRR7702331	90.56
+GSM3335730	control	GSM3335730	strain: C57BL/6; C3 || genotype: +/+ || gender: F || age: 8- to 9-months || tissue: cortical brain tissue	SRR7702332	83.42
+GSM3335731	control	GSM3335731	strain: C57BL/6; C3 || genotype: +/+ || gender: M || age: 8- to 9-months || tissue: cortical brain tissue	SRR7702333	87.04
