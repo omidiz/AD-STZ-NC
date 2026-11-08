@@ -1,7 +1,7 @@
 #!/bin/bash
 # Whole rodent-arm pipeline in one go, for a Kaggle "Save & Run All (Commit)" run (no browser needed; up to 12 h).
 # Steps: environment -> C2b download -> C3b -> C4a / C4c / C4b -> C5 (voom) -> C5b (DESeq2 sensitivity) -> C7 -> C8 (voom, then DESeq2)
-# -> git push of the reports.
+# -> C9 figures -> git push of the reports and figures.
 # Every step writes its log to /kaggle/working/logs (saved with the notebook version) and the run goes on after a failed step.
 # Usage (from a notebook cell, after cloning the repository into /kaggle/temp/AD-STZ-NC):
 #   !bash /kaggle/temp/AD-STZ-NC/analysis/rodent/run_pipeline_kaggle.sh
@@ -72,16 +72,21 @@ step "C7 + C8 with DESeq2 (sensitivity)"
 python analysis/rodent/C7_signatures.py --de deseq2 > "$LOG/c7_deseq2.log" 2>&1; tail -2 "$LOG/c7_deseq2.log"
 python analysis/rodent/C8_overlap.py --de deseq2 > "$LOG/c8_deseq2.log" 2>&1; tail -14 "$LOG/c8_deseq2.log"
 
+step "C9 figures (report)"
+python analysis/rodent/C9_report.py > "$LOG/c9.log" 2>&1; tail -3 "$LOG/c9.log"
+rm -rf /kaggle/working/report; cp -r analysis/rodent/report /kaggle/working/report 2>/dev/null
+
 step "push reports"
 mkdir -p analysis/rodent/logs
 for f in "$LOG"/*.log; do tail -n 300 "$f" > "analysis/rodent/logs/$(basename "$f")"; done  # last 300 lines of each log
 git add analysis/rodent/logs
+git add -A analysis/rodent/report 2>/dev/null
 git checkout -- analysis/rodent/C2b_download_log.tsv 2>/dev/null
 git add analysis/rodent/C3_check.tsv analysis/rodent/C3_samples.tsv analysis/rodent/C4a_cells.tsv analysis/rodent/C4a_samples_qc.tsv \
   analysis/rodent/C4b_cells.tsv analysis/rodent/C4c_cells.tsv analysis/rodent/C5_summary.tsv \
   analysis/rodent/C7_signatures.tsv analysis/rodent/C8_overlap.tsv analysis/rodent/C8_E1_genes.tsv \
   analysis/rodent/C5b_deseq2_summary.tsv analysis/rodent/C7_signatures_deseq2.tsv analysis/rodent/C8_overlap_deseq2.tsv \
   analysis/rodent/C8_E1_genes_deseq2.tsv 2>/dev/null
-git commit -qm "Rodent pipeline run (Kaggle commit): C3b-C8, DESeq2 sensitivity" && git pull -q --rebase origin protocol-nd-ad-v1 && \
+git commit -qm "Rodent pipeline run (Kaggle commit): C3b-C9, DESeq2 sensitivity, figures" && git pull -q --rebase origin protocol-nd-ad-v1 && \
   git push -q origin protocol-nd-ad-v1 && git log --oneline -1
 step "done"
