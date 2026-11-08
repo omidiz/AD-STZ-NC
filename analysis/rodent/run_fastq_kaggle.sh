@@ -23,7 +23,9 @@ tail -30 "$LOG/f2.log"
 step "push log"
 mkdir -p analysis/rodent/logs
 tail -n 300 "$LOG/f2.log" > analysis/rodent/logs/f2.log; [ -f "$LOG/fastq_install.log" ] && tail -n 100 "$LOG/fastq_install.log" > analysis/rodent/logs/fastq_install.log
-git add analysis/rodent/logs analysis/rodent/fastq analysis/rodent/C4d_fastq_cells.tsv analysis/rodent/F2_fastq_qc.tsv 2>/dev/null
+for f in analysis/rodent/logs analysis/rodent/fastq analysis/rodent/C4d_fastq_cells.tsv analysis/rodent/F2_fastq_qc.tsv; do
+  [ -e "$f" ] && git add "$f"  # one by one: a missing path must not stop the others (git add is all-or-nothing)
+done
 git commit -qm "FASTQ stage run (Kaggle commit): salmon gene counts and log" && git pull -q --rebase origin protocol-nd-ad-v1 && \
   git push -q origin protocol-nd-ad-v1 && git log --oneline -1
 step "done"

@@ -102,11 +102,10 @@ for f in "$LOG"/*.log; do tail -n 300 "$f" > "analysis/rodent/logs/$(basename "$
 git add analysis/rodent/logs
 git add -A analysis/rodent/report 2>/dev/null
 git checkout -- analysis/rodent/C2b_download_log.tsv 2>/dev/null
-git add analysis/rodent/C3_check.tsv analysis/rodent/C3_samples.tsv analysis/rodent/C4a_cells.tsv analysis/rodent/C4a_samples_qc.tsv \
-  analysis/rodent/C4b_cells.tsv analysis/rodent/C4c_cells.tsv analysis/rodent/C5_summary.tsv \
-  analysis/rodent/C7_signatures.tsv analysis/rodent/C8_overlap.tsv analysis/rodent/C8_E1_genes.tsv \
-  analysis/rodent/C5b_deseq2_summary.tsv analysis/rodent/C7_signatures_deseq2.tsv analysis/rodent/C8_overlap_deseq2.tsv \
-  analysis/rodent/C8_E1_genes_deseq2.tsv 2>/dev/null
+for f in C3_check.tsv C3_samples.tsv C4a_cells.tsv C4a_samples_qc.tsv C4b_cells.tsv C4c_cells.tsv C5_summary.tsv C7_signatures.tsv \
+         C8_overlap.tsv C8_E1_genes.tsv C5b_deseq2_summary.tsv C7_signatures_deseq2.tsv C8_overlap_deseq2.tsv C8_E1_genes_deseq2.tsv; do
+  [ -e "analysis/rodent/$f" ] && git add "analysis/rodent/$f"  # one by one: a missing file must not stop the others
+done
 git commit -qm "Rodent pipeline run (Kaggle commit): C3b-C9, DESeq2 sensitivity, figures" && git pull -q --rebase origin protocol-nd-ad-v1 && \
   git push -q origin protocol-nd-ad-v1 && git log --oneline -1
 step "done"
