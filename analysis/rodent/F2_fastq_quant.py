@@ -21,7 +21,7 @@ ENS = {"Mus musculus": ("mus_musculus", "Mus_musculus.GRCm39", "mouse"),
        "Rattus norvegicus": ("rattus_norvegicus", "Rattus_norvegicus.mRatBN7.2", "rat")}
 p = argparse.ArgumentParser()
 p.add_argument("--priority", default="1", help="priorities to quantify, e.g. 1 or 2,3 (F1: 1 nicotine x AD tissue, 2 nicotine, 3 AD)")
-p.add_argument("--shard", default="", help="i/n: only the cells whose stable hash falls in share i of n (parallel notebooks)")
+p.add_argument("--shard", default="", help="i/n: share i of n of the selected cells, split by FASTQ size (parallel notebooks)")
 p.add_argument("--cells", default="", help="comma-separated cell IDs (default: all pending cells of the priority)")
 p.add_argument("--hours", type=float, default=10.0, help="no new sample is started after this many hours")
 p.add_argument("--threads", type=int, default=os.cpu_count() or 4)
@@ -225,10 +225,18 @@ def main():
     R["key"] = R.Record + "::" + R.Sample
     want = [c for c in a.cells.split(",") if c]
     cells = R[R.Priority.isin(a.priority.split(",")) if not want else R.Cell_id.isin(want)]
-    if a.shard:
-        import hashlib
+    if a.shard:  # fixed split for parallel notebooks: (record, tissue) units, largest first, into the lightest share (by FASTQ bytes);
+        # a unit keeps samples shared by several cells (common controls) in one notebook; the split depends only on F1, not on progress
         i, n = (int(x) for x in a.shard.split("/"))
-        cells = cells[cells.Cell_id.map(lambda c: int(hashlib.md5(c.encode()).hexdigest(), 16) % n == i)]
+        u = cells.drop_duplicates(["Record", "Tissue", "Run"]).assign(B=lambda x: pd.to_numeric(x.Bytes, errors="coerce").fillna(0)) \
+            .groupby(["Record", "Tissue"]).B.sum().reset_index().sort_values(["B", "Record", "Tissue"], ascending=[False, True, True])
+        load, mine = [0.0] * n, set()
+        for r in u.itertuples():
+            j = min(range(n), key=lambda x: (load[x], x)); load[j] += r.B
+            if j == i:
+                mine.add((r.Record, r.Tissue))
+        cells = cells[[(x, y) in mine for x, y in zip(cells.Record, cells.Tissue)]]
+        log(f"shard {a.shard}: {', '.join(f'{x}:{y}' for x, y in sorted(mine))} ({load[i] / 1e9:.0f} GB)")
     gb = cells.drop_duplicates(["Cell_id", "Run"]).assign(B=lambda x: pd.to_numeric(x.Bytes, errors="coerce").fillna(0)) \
         .groupby("Cell_id").agg(P=("Priority", "first"), B=("B", "sum"))
     order = list(gb.sort_values(["P", "B"]).index)  # by priority, then smallest download first (more cells finished per run)
