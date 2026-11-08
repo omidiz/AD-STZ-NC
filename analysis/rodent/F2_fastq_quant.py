@@ -9,7 +9,7 @@ so a run stopped by the 12-h limit keeps every finished cell. Cells already in f
 Downloads run one sample ahead of salmon (network and CPU overlap). No new sample is started after --hours.
 Run (Kaggle, via run_fastq_kaggle.sh):  python analysis/rodent/F2_fastq_quant.py --priority 1 --hours 10
 Local test:  --work DIR --quant DIR --ref DIR --no-push --cells CELL_ID"""
-import argparse, gzip, json, os, queue, re, shutil, subprocess, sys, threading, time
+import argparse, gzip, json, os, queue, random, re, shutil, subprocess, sys, threading, time
 from datetime import date
 import pandas as pd
 
@@ -207,12 +207,12 @@ def push(msg):
         return
     # every notebook writes only its own files (its cells' folders and its own QC table), so parallel notebooks never conflict
     subprocess.run(f"cd {ROOT} && git add analysis/rodent/fastq {os.path.relpath(QC, ROOT)} && git commit -qm '{msg}'", shell=True)
-    for i in range(4):
+    for i in range(8):  # another notebook may push at the same moment: fetch its commits and try again after a random wait
         r = subprocess.run(f"cd {ROOT} && git pull -q --rebase origin protocol-nd-ad-v1 && git push -q origin protocol-nd-ad-v1", shell=True)
         if r.returncode == 0:
             log("pushed:", msg); return
         subprocess.run(f"cd {ROOT} && git rebase --abort", shell=True, stderr=subprocess.DEVNULL)
-        time.sleep(15 * (i + 1))
+        time.sleep(random.uniform(5, 20) * (i + 1))
     log("push failed (kept locally; the next push sends it):", msg)
 
 

@@ -46,9 +46,9 @@ for f in analysis/rodent/logs/f2_$TAG.log analysis/rodent/logs/fastq_install_$TA
   [ -e "$f" ] && git add "$f"  # one by one: a missing path must not stop the others (git add is all-or-nothing)
 done
 git commit -qm "FASTQ stage run ($TAG, Kaggle commit): salmon gene counts and log"
-for i in 1 2 3 4; do
+for i in 1 2 3 4 5 6 7 8; do  # parallel notebooks: retry with a random wait
   git pull -q --rebase origin protocol-nd-ad-v1 && git push -q origin protocol-nd-ad-v1 && break
-  git rebase --abort 2>/dev/null; sleep $((15 * i))
+  git rebase --abort 2>/dev/null; sleep $((RANDOM % 20 + 10 * i))
 done
 git log --oneline -1
 step "done"
