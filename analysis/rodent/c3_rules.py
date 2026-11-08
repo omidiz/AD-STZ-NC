@@ -90,7 +90,7 @@ R("GSE206562", 2, C=r"\[TH_\d\]", K=r"\[5H_\d\]", CC=r"^TH_\d$", KC=r"^5H_\d$")
 R("GSE211983", 1, C=r"^(?=.*wildtype)(?=.*treatment: water)", K=r"^(?=.*wildtype)(?=.*treatment: nicotine)",
   note="PS1/PS2-DKO arms not used; per-sample files: check content in C4")
 R("GSE212972", 1, C=r"^WT_(CTR|WASHOUT)", K=r"^APP-PS1_(CTR|WASHOUT)", note="urolithin arms not used; 8 v 9 mo cohort covariate")
-R("GSE214406", 1, C=r"^WT_[FM]_VEH", K=r"^3xTgAD_[FM]_VEH", note="urolithin and PolB arms not used")
+R("GSE214406", 1, drop=True, C=r"^WT_[FM]_VEH", K=r"^3xTgAD_[FM]_VEH", note="NanoString nCounter panel (GPL32670): targeted panel -> supporting only (PANEL)")
 R("GSE217430", 1, C=r"^(?=.*Tg2576 -/-)(?=.*treatment: vehicle)", K=r"^(?=.*Tg2576 \+/\+)(?=.*treatment: vehicle)", note="DHA arms not used")
 R("GSE217885", 1, C=r"^(?=.*genotype: WT)(?=.*tissue: Cortex)(?=.*treatment: N/A)", K=r"^(?=.*genotype: 5xFAD)(?=.*tissue: Cortex)(?=.*treatment: N/A)",
   note="non-transplanted arms only")

@@ -20,6 +20,11 @@ if [ ! -x /kaggle/temp/renv/bin/Rscript ]; then
     bioconductor-limma bioconductor-edger bioconductor-oligo bioconductor-experimenthub bioconductor-summarizedexperiment \
     r-data.table r-r.utils r-biocmanager > "$LOG/r_install.log" 2>&1
 fi
+for pd in pd.mouse430.2 pd.mogene.1.0.st.v1 pd.mogene.2.0.st pd.clariom.s.mouse pd.moex.1.0.st.v1 pd.mg.u74av2 pd.mouse430a.2 \
+          pd.ragene.1.0.st.v1 pd.rat230.2 pd.mogene.1.1.st.v1; do  # Affymetrix design packages (missing ones are skipped)
+  /kaggle/temp/bin/micromamba install -y -q -p /kaggle/temp/renv -c conda-forge -c bioconda "bioconductor-$pd" >> "$LOG/r_install.log" 2>&1 \
+    || echo "no conda package for $pd" >> "$LOG/r_install.log"
+done
 RS=/kaggle/temp/renv/bin/Rscript
 $RS -e 'library(limma); library(edgeR); library(oligo); cat("R OK\n")' 2>&1 | tail -1
 
@@ -53,6 +58,9 @@ step "C8 overlap (F1)"
 python analysis/rodent/C8_overlap.py > "$LOG/c8.log" 2>&1; tail -25 "$LOG/c8.log"
 
 step "push reports"
+mkdir -p analysis/rodent/logs
+for f in "$LOG"/*.log; do tail -n 300 "$f" > "analysis/rodent/logs/$(basename "$f")"; done  # last 300 lines of each log
+git add analysis/rodent/logs
 git checkout -- analysis/rodent/C2b_download_log.tsv 2>/dev/null
 git add analysis/rodent/C3_check.tsv analysis/rodent/C3_samples.tsv analysis/rodent/C4a_cells.tsv analysis/rodent/C4a_samples_qc.tsv \
   analysis/rodent/C4b_cells.tsv analysis/rodent/C4c_cells.tsv analysis/rodent/C5_summary.tsv \

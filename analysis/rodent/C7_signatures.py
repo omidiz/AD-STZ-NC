@@ -46,7 +46,7 @@ def gene_map(sp):
 def load_de(cid, sp):
     d = pd.read_csv(os.path.join(CELLS, cid, "de.tsv.gz"), sep="\t")
     key2sym, sym2hs = gene_map(sp)
-    k = d.gene.astype(str).str.replace(r"^(ENS[A-Z]*G\d+)\.\d+$", r"\1", regex=True).str.upper()
+    k = d.gene.astype(str).str.replace(r"^([A-Z]{2,}_?\d+)\.\d+$", r"\1", regex=True).str.upper()  # ENSMUSG..1 / NM_..2 -> no version
     d["symbol"] = k.map(key2sym)
     d = d.dropna(subset=["symbol"]).sort_values("AveExpr", ascending=False).drop_duplicates("symbol")
     d["human"] = d.symbol.map(sym2hs).fillna("")

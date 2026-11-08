@@ -98,7 +98,14 @@ def read_table(p, want=()):
         with op(p, "rt", errors="replace") as h:
             lines = h.readlines()
         skip, sep = table_start(lines)
-        df = pd.read_csv(io.StringIO("".join(lines[skip:])), sep=sep, low_memory=False)
+        hdr = re.split(sep, lines[skip].rstrip("\r\n")) if sep != r"\s+" else lines[skip].split()
+        nxt = re.split(sep, lines[skip + 1].rstrip("\r\n")) if sep != r"\s+" else lines[skip + 1].split()
+        if len(hdr) > len(nxt) and any(h.strip().strip('"') == "" for h in hdr[1:]):
+            hdr = [hdr[0]] + [h for h in hdr[1:] if h.strip().strip('"') != ""]  # spurious empty names in the header line
+            df = pd.read_csv(io.StringIO("".join(lines[skip + 1:])), sep=sep, header=None, names=[h.strip().strip('"') for h in hdr],
+                             low_memory=False)
+        else:
+            df = pd.read_csv(io.StringIO("".join(lines[skip:])), sep=sep, low_memory=False)
     df.columns = [str(c).strip().strip('"') for c in df.columns]
     _cache[key] = df
     return df

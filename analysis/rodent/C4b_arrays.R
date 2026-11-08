@@ -38,21 +38,30 @@ fetch <- function(url, dest) {
   file.exists(dest) && file.size(dest) > 0
 }
 
-gpl_map <- function(gpl) {  # probe ID -> gene symbol, from the GEO platform annotation
+gpl_map <- function(gpl) {  # probe ID -> gene label (symbol, else Entrez ID or nucleotide accession; C7 maps these to symbols)
   dir.create(file.path(raw, "GPL"), showWarnings = FALSE)
   for (src in c("annot", "soft")) {
-    f <- file.path(raw, "GPL", if (src == "annot") paste0(gpl, ".annot.gz") else paste0(gpl, "_family.soft.gz"))
-    url <- paste0(ftp(gpl, "platforms"), src, "/", basename(f))
-    if (!fetch(url, f)) next
-    L <- readLines(gzfile(f))
-    b <- grep("^!platform_table_begin", L); e <- grep("^!platform_table_end", L)
-    if (!length(b)) next
-    tab <- fread(text = paste(L[(b + 1):(e - 1)], collapse = "\n"), sep = "\t", quote = "", fill = TRUE, colClasses = "character")
-    sc <- grep("^(gene symbol|gene_symbol|symbol|ilmn_gene|genename|gene_name)$", names(tab), ignore.case = TRUE, value = TRUE)
-    if (length(sc)) sym <- tab[[sc[1]]]
-    else if ("gene_assignment" %in% names(tab)) sym <- trimws(sapply(strsplit(tab$gene_assignment, "//"), `[`, 2))
-    else next
-    sym <- sub("///.*", "", sym); sym <- trimws(sym)
+    # only the platform table is read: the family SOFT file can hold every sample of the platform (GBs), so the download is
+    # streamed and stopped at '!platform_table_end' (the platform section comes first)
+    f <- file.path(raw, "GPL", paste0(gpl, "_", src, "_table.tsv"))
+    url <- paste0(ftp(gpl, "platforms"), src, "/", if (src == "annot") paste0(gpl, ".annot.gz") else paste0(gpl, "_family.soft.gz"))
+    if (!file.exists(f) || file.size(f) == 0)
+      system(sprintf("curl -sS -L -f --retry 3 %s 2>/dev/null | gzip -dc 2>/dev/null | awk '/^!platform_table_begin/{t=1;next} /^!platform_table_end/{exit} t' > %s",
+                     shQuote(url), shQuote(f)))
+    if (!file.exists(f) || file.size(f) == 0) next
+    tab <- fread(f, sep = "\t", quote = "", fill = TRUE, colClasses = "character")
+    nm <- names(tab); pick <- function(pat) grep(pat, nm, ignore.case = TRUE, value = TRUE)[1]
+    first_acc <- function(x) sub("^\\s*([A-Z]{1,2}_?[0-9]+(\\.[0-9]+)?).*$", "\\1", x)
+    sym <- if (!is.na(c <- pick("^(gene symbol|gene_symbol|symbol|ilmn_gene|genename|gene_name|orf)$"))) tab[[c]]
+      else if (!is.na(c <- pick("^entrez_gene_id$|^entrez_id$|^gene_id$|^entrez$"))) tab[[c]]
+      else if (!is.na(c <- pick("^gene_assignment$"))) trimws(sapply(strsplit(tab[[c]], "//"), `[`, 2))
+      else if (!is.na(c <- pick("^mrna_assignment$"))) first_acc(tab[[c]])
+      else if (!is.na(c <- pick("^mirna_id$|^mirna$"))) tab[[c]]
+      else if (!is.na(c <- pick("^(gb_acc|gb_list|refseq|accession)$"))) first_acc(sub("[,; ].*", "", tab[[c]]))
+      else if (mean(grepl("^[0-9]+_(at|st)$", tab$ID)) > 0.8) sub("_(at|st)$", "", tab$ID)  # Entrez-based custom CDF
+      else if (mean(grepl("[A-Za-z]", tab$ID) & !grepl("^[0-9]+$", tab$ID)) > 0.8 && !any(grepl("_at$|^ILMN_|^A_5", head(tab$ID, 50)))) tab$ID
+      else next  # the IDs themselves are gene symbols (e.g. ORF-only tables)
+    sym <- trimws(sub("///.*", "", sym))
     ok <- !is.na(sym) & sym != "" & sym != "---"
     return(setNames(sym[ok], tab$ID[ok]))
   }
@@ -65,9 +74,9 @@ collapse <- function(E, map) {  # probes -> genes (MaxMean)
   E <- E[!duplicated(g), , drop = FALSE]; rownames(E) <- g[!duplicated(g)]; E
 }
 
-series_matrix <- function(acc, gsms) {  # submitter-processed values for the given samples
+series_matrix <- function(acc, gsms) {  # submitter-processed values: one block per platform file
   fs <- list.files(file.path(raw, acc), pattern = "_series_matrix\\.txt\\.gz$", full.names = TRUE)
-  res <- NULL; gpl <- NULL
+  blocks <- list()
   for (f in fs) {
     L <- readLines(gzfile(f), n = 400)
     b <- grep("^!series_matrix_table_begin", L)
@@ -77,12 +86,15 @@ series_matrix <- function(acc, gsms) {  # submitter-processed values for the giv
     X <- fread(f, skip = b, select = c(hdr[1], keep), colClasses = list(character = hdr[1]), fill = TRUE)
     X <- X[!grepl("^!", X[[1]])]
     m <- as.matrix(X[, -1]); rownames(m) <- X[[1]]; storage.mode(m) <- "double"
-    res <- if (is.null(res)) m else cbind(res[intersect(rownames(res), rownames(m)), ], m[intersect(rownames(res), rownames(m)), ])
-    gpl <- sub(".*-(GPL\\d+)_series.*", "\\1", basename(f)); if (!grepl("^GPL", gpl)) gpl <- G[GSM == keep[1]]$platform
+    m <- m[rowSums(is.na(m)) < ncol(m), , drop = FALSE]
+    if (!nrow(m)) next  # matrix without values (raw data only in the CEL files)
+    if (max(m, na.rm = TRUE) > 100) m <- log2(pmax(m, 0) + 1)  # not yet on log scale
+    gpl <- regmatches(basename(f), regexpr("GPL[0-9]+", basename(f)))
+    if (!length(gpl)) gpl <- G[GSM == keep[1]]$platform
+    blocks[[length(blocks) + 1]] <- list(E = m, gpl = gpl, source = "series matrix (submitter-processed)")
   }
-  if (is.null(res)) stop("samples not in the series matrix")
-  if (max(res, na.rm = TRUE) > 100) res <- log2(pmax(res, 0) + 1)  # not yet on log scale
-  list(E = res, gpl = gpl, source = "series matrix (submitter-processed)")
+  if (!length(blocks)) stop("no values for these samples in the series matrix")
+  blocks
 }
 
 affy <- function(files) {
@@ -135,13 +147,15 @@ do_record <- function(rec) {
       }
       unlink(d, recursive = TRUE)
     }
-    if (is.null(got)) got <- series_matrix(acc, gsms)
-    gpl <- if (!is.null(got$gpl)) got$gpl else G[GSM == gsms[1]]$platform
-    map <- if (!is.null(got$map)) got$map else gpl_map(sub(";.*", "", gpl))
-    if (is.null(map)) stop("no probe-to-gene annotation for ", gpl)
+    blocks <- if (is.null(got)) series_matrix(acc, gsms) else list(got)
     lapply(cells$Cell, function(k) {
       cid <- paste0(gsub(":", "_", rec), "__c", k)
-      s <- ss[Cell == k]; s <- s[GSM %in% colnames(got$E)]
+      s <- ss[Cell == k]
+      got <- blocks[[which.max(sapply(blocks, function(b) sum(s$GSM %in% colnames(b$E))))]]  # the platform of this cell
+      gpl <- if (!is.null(got$gpl)) got$gpl else G[GSM == s$GSM[1]]$platform
+      map <- if (!is.null(got$map)) got$map else gpl_map(sub(";.*", "", gpl))
+      if (is.null(map)) stop("no probe-to-gene annotation for ", gpl)
+      s <- s[GSM %in% colnames(got$E)]
       E <- collapse(got$E[, s$GSM, drop = FALSE], map)
       d <- file.path(out, cid); dir.create(d, showWarnings = FALSE, recursive = TRUE)
       fwrite(data.table(gene = rownames(E), E), file.path(d, "values.tsv.gz"), sep = "\t")
