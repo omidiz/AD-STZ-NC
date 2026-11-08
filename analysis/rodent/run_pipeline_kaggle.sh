@@ -14,6 +14,11 @@ step "setup"
 mkdir -p /kaggle/temp/ndad_data /kaggle/working/ndad_cells
 ln -sfn /kaggle/temp/ndad_data ~/ndad_data
 ln -sfn /kaggle/working/ndad_cells /kaggle/temp/ndad_data/cells
+for d in meta meta_deseq2 overlap overlap_deseq2; do  # gene-level signature and overlap tables: kept in the version output too
+  mkdir -p /kaggle/working/ndad_results/$d
+  [ -L /kaggle/temp/ndad_data/$d ] || rm -rf /kaggle/temp/ndad_data/$d
+  ln -sfn /kaggle/working/ndad_results/$d /kaggle/temp/ndad_data/$d
+done
 pip install -q xlrd python-calamine
 if [ ! -x /kaggle/temp/renv/bin/Rscript ]; then
   (cd /kaggle/temp && curl -Ls https://micro.mamba.pm/api/micromamba/linux-64/latest | tar -xj bin/micromamba)
