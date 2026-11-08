@@ -1,0 +1,2 @@
+Cell_id	Record	Species	Tissue	Class	n_control	n_case	Genes	Mapped_median	Mapped_min	Source	Status	Date
+GSE117069__c6	GSE117069	Mus musculus	NAc	Nic-withdrawal	5	4	29108	92.6	90.4	FASTQ (ENA), salmon 1.10 + Ensembl 112, lengthScaledTPM	ready	2026-11-08
