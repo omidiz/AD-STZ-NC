@@ -3552,14 +3552,6 @@ GSE140286	1	Primary-eligible	CTX	case	GSM4158895	5XFAD_6mo_3	GSE140286_FAD_time_
 GSE140286	1	Primary-eligible	CTX	case	GSM4158898	5XFAD_12mo_1	GSE140286_FAD_time_series_rnaseq_raw_count.txt.gz::SJMMALZ058780_G1	rule
 GSE140286	1	Primary-eligible	CTX	case	GSM4158899	5XFAD_12mo_2	GSE140286_FAD_time_series_rnaseq_raw_count.txt.gz::SJMMALZ058781_G1	rule
 GSE140286	1	Primary-eligible	CTX	case	GSM4158900	5XFAD_12mo_3	GSE140286_FAD_time_series_rnaseq_raw_count.txt.gz::SJMMALZ058779_G1	rule
-GSE161848	1	Primary-eligible	HIP	control	GSM4915910	N-Tg Vehicle-1	GSE161848_series_matrix.txt.gz::GSM4915910	rule
-GSE161848	1	Primary-eligible	HIP	control	GSM4915911	N-Tg Vehicle-2	GSE161848_series_matrix.txt.gz::GSM4915911	rule
-GSE161848	1	Primary-eligible	HIP	control	GSM4915912	N-Tg Vehicle-3	GSE161848_series_matrix.txt.gz::GSM4915912	rule
-GSE161848	1	Primary-eligible	HIP	control	GSM4915913	N-Tg Vehicle-4	GSE161848_series_matrix.txt.gz::GSM4915913	rule
-GSE161848	1	Primary-eligible	HIP	case	GSM4915914	Tg Vehicle-1	GSE161848_series_matrix.txt.gz::GSM4915914	rule
-GSE161848	1	Primary-eligible	HIP	case	GSM4915915	Tg Vehicle-2	GSE161848_series_matrix.txt.gz::GSM4915915	rule
-GSE161848	1	Primary-eligible	HIP	case	GSM4915916	Tg Vehicle-3	GSE161848_series_matrix.txt.gz::GSM4915916	rule
-GSE161848	1	Primary-eligible	HIP	case	GSM4915917	Tg Vehicle-4	GSE161848_series_matrix.txt.gz::GSM4915917	rule
 GSE185407	1	Primary-eligible	CTX	control	GSM5614334	Male_NonTg_Vehicle (merged_SS-HBD16_S14)	GSE185407_RAW.tar::GSM5614334_merged_SS-HBD16_S14.txt.gz	rule
 GSE185407	1	Primary-eligible	CTX	control	GSM5614335	Male_NonTg_Vehicle (merged_SS-HBD17_S15)	GSE185407_RAW.tar::GSM5614335_merged_SS-HBD17_S15.txt.gz	rule
 GSE185407	1	Primary-eligible	CTX	control	GSM5614336	Male_NonTg_Vehicle (merged_SS-HBD18_S16)	GSE185407_RAW.tar::GSM5614336_merged_SS-HBD18_S16.txt.gz	rule

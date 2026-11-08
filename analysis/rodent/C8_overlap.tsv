@@ -1,0 +1,12 @@
+Pair	Species	Tissue	Nicotine	AD_class	k_nic	k_ad	Shared_genes	E1_BH	E1_concordant	E1_discordant	E1_BY	Spearman_Z	Fallback_module_level
+mouse__FCX__NIC__Nic-repeated__x__Amyloid	mouse	FCX	Nic-repeated	Amyloid	1	4	15324	0	0	0	0	-0.265	True
+mouse__FCX__NIC__Nic-repeated__x__Tau	mouse	FCX	Nic-repeated	Tau	1	1	14111	0	0	0	0	-0.171	True
+mouse__HIP__NIC__Nic-withdrawal__x__Amyloid	mouse	HIP	Nic-withdrawal	Amyloid	1	49	14538	2	0	2	2	0.204	True
+mouse__HIP__NIC__Nic-withdrawal__x__Combined	mouse	HIP	Nic-withdrawal	Combined	1	7	14915	0	0	0	0	0.1	True
+mouse__HIP__NIC__Nic-withdrawal__x__ICV-STZ	mouse	HIP	Nic-withdrawal	ICV-STZ	1	1	15617	0	0	0	0	0.036	True
+mouse__HIP__NIC__Nic-withdrawal__x__Tau	mouse	HIP	Nic-withdrawal	Tau	1	19	14720	5	0	5	4	0.226	True
+mouse__HIP__NIC__Nic-withdrawal__x__Tau-seed	mouse	HIP	Nic-withdrawal	Tau-seed	1	2	14602	0	0	0	0	0.001	True
+mouse__WB__NIC__Nic-repeated__x__Amyloid	mouse	WB	Nic-repeated	Amyloid	1	8	14920	0	0	0	0	-0.122	True
+mouse__WB__NIC__Nic-repeated__x__Combined	mouse	WB	Nic-repeated	Combined	1	2	14603	0	0	0	0	0.032	True
+mouse__WB__NIC__Nic-repeated__x__Tau	mouse	WB	Nic-repeated	Tau	1	2	15056	0	0	0	0	0.147	True
+mouse__mPFC__NIC__Nic-repeated__x__Amyloid	mouse	mPFC	Nic-repeated	Amyloid	1	2	14577	0	0	0	0	-0.192	True

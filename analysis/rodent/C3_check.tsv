@@ -182,7 +182,7 @@ GSE347042	1	Primary-eligible	HIP	12v10	12v10	12v10	OK	AAV-shScramble arms; human
 GSE77373	1	Primary-eligible	CTX	3v3	3v3	3v3	OK	amylin arm not used
 GSE93678	1	Primary-eligible	HIP	4v3	4v3	4v3	OK	HOMER table: per-sample tag-count columns; CAD-31 arms (_031_) not used
 GSE140286	1	Primary-eligible	CTX	7v8	7v8	7v8	OK	3/6/12 mo
-GSE161848	1	Primary-eligible	HIP	4v4	4v4	4v4	OK	TPPU arm not used
+GSE161848	1	Primary-eligible	HIP	4v4			DROPPED	NanoString nCounter panel (GPL28383): targeted panel, not genome-wide -> supporting only (PANEL), not in the DE meta-analysis
 GSE185407	1	Primary-eligible	CTX	11v6	11v6	11v6	OK	NovaSeq (GPL24247) male subset; antibiotic arms not used
 GSE217885	1	Primary-eligible	CTX	2v3	2v3	2v3	OK	non-transplanted arms only
 GSE217885	2	Primary-eligible	HIP	2v3	2v3	2v3	OK	

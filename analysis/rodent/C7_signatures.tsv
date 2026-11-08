@@ -1,0 +1,42 @@
+Signature	Species	Tissue	Arm	Class	k	k_label	Cells	Left_out_same_study	N_eff_total	Genes	FDR05	FDR05_up	FDR05_down	FDR05_stable_LOO
+mouse__AMY__AD__Amyloid	mouse	AMY	AD	Amyloid	1	single-study	GSE167739__c4		23.0	15321	1868	956	912	
+mouse__BS__AD__Amyloid	mouse	BS	AD	Amyloid	1	single-study	GSE246244__c3		9.6	10504	22	18	4	
+mouse__BS__AD__Tau	mouse	BS	AD	Tau	1	single-study	GSE90693__c4		67.0	15091	4244	2288	1956	
+mouse__CA1__AD__Amyloid	mouse	CA1	AD	Amyloid	1	single-study	GSE63943__c1		19.8	15715	6474	3220	3254	
+mouse__CA2__AD__Amyloid	mouse	CA2	AD	Amyloid	1	single-study	GSE317499__c1		16.0	24717	10	9	1	
+mouse__CB__AD__Tau	mouse	CB	AD	Tau	1	single-study	GSE90693__c3		69.0	14899	1830	875	955	
+mouse__CTX__AD__Amyloid	mouse	CTX	AD	Amyloid	20	k>=3	GSE168137__c1;GSE197591__c2;GSE261698__c1;GSE75357__c1;GSE290076__c1;GSE198226__c1;GSE185407__c1;GSE140286__c1;GSE348644__c1;GSE246244__c1;GSE119756__c1;GSE270100__c1;GSE272693__c1;GSE206562__c1;GSE216081__c1;GSE77373__c1;GSE316829__c1;GSE184855__c1;GSE226053__c1;GSE87550__c1	GSE272690__c1;GSE272662__c1	385.7	14863	4205	1911	2294	3636
+mouse__CTX__AD__Tau	mouse	CTX	AD	Tau	3	k>=3	GSE90693__c2;GSE198013__c1;GSE109226__c1		84.0	14808	5552	2797	2755	876
+mouse__CTX+HIP__AD__Amyloid	mouse	CTX+HIP	AD	Amyloid	1	single-study	GSE149248__c1		8.9	21286	948	736	212	
+mouse__DG__AD__Amyloid	mouse	DG	AD	Amyloid	1	single-study	GSE203554__c1		10.0	17006	2	2	0	
+mouse__ENT__AD__Amyloid	mouse	ENT	AD	Amyloid	2	cautious (k=2)	GSE125957__c1;GSE14499__c1		70.8	17343	164	58	106	
+mouse__ENT__AD__Tau	mouse	ENT	AD	Tau	1	single-study	GSE125957__c2		59.0	14275	5145	2616	2529	
+mouse__FB__AD__Amyloid	mouse	FB	AD	Amyloid	5	k>=3	GSE31372__c1;GSE80465__c1;GSE292277__c1;GSE318217__c1;GSE324992__c1		85.0	15297	283	186	97	273
+mouse__FCX__AD__Amyloid	mouse	FCX	AD	Amyloid	4	k>=3	GSE74438__c1;GSE74437__c1;GSE142633__c1;GSE174314__c1		64.0	15939	2660	1472	1188	1729
+mouse__FCX__AD__Tau	mouse	FCX	AD	Tau	1	single-study	GSE281218__c1		6.0	15332	0	0	0	
+mouse__FCX__NIC__Nic-repeated	mouse	FCX	NIC	Nic-repeated	1	single-study	PMID_39574597__c1		23.0	16754	0	0	0	
+mouse__HIP__AD__Amyloid	mouse	HIP	AD	Amyloid	49	k>=3	GSE119215__c1;GSE168137__c2;GSE197591__c1;GSE290305__c1;GSE304521__c1;GSE167739__c1;GSE31624__c1;GSE347042__c1;GSE74438__c2;GSE74437__c2;GSE242902__c1;GSE198226__c2;GSE266470__c1;GSE290076__c2;GSE36237__c1;GSE212972__c1;GSE231604__c1;GSE277245__c1;GSE153109__c1;GSE300348__c1;GSE186710__c1;GSE104424__c1;GSE248245__c1;GSE235489__c1;GSE271286__c1;GSE14499__c2;GSE67306__c1;GSE272694__c1;GSE217430__c1;GSE246244__c2;GSE52022__c1;GSE306976__c1;GSE243110__c1;GSE242751__c1;GSE93678__c1;GSE166393__c1;GSE158995__c1;GSE206562__c2;GSE263411__c1;GSE278571__c1;GSE275435__c1;GSE286035__c1;GSE145907__c1;GSE281343__c1;GSE296390__c1;GSE329819__c1;GSE290949__c1;GSE327618__c1;GSE184855__c2	GSE272663__c1;GSE272691__c1	878.5	15058	8869	3773	5096	7199
+mouse__HIP__AD__Combined	mouse	HIP	AD	Combined	7	k>=3	GSE144459__c1;GSE167601__c1;GSE231332__c1;GSE246671__c1;GSE36981__c1;GSE227292__c1;GSE83996__c1	GSE189693__c1;GSE246670__c1	84.7	15588	5378	3528	1850	2387
+mouse__HIP__AD__ICV-STZ	mouse	HIP	AD	ICV-STZ	1	single-study	GSE137782__c1		4.8	20242	127	0	127	
+mouse__HIP__AD__Tau	mouse	HIP	AD	Tau	19	k>=3	GSE90693__c1;GSE56772__c1;GSE89979__c1;GSE218728__c1;GSE242902__c2;GSE301092__c1;GSE160151__c1;GSE226380__c1;GSE107183__c1;GSE169478__c1;GSE298505__c1;GSE114910__c1;GSE255975__c1;GSE279334__c1;GSE53480__c1;GSE250277__c1;GSE294816__c1;GSE251888__c1;GSE103359__c1		357.8	15356	9462	3874	5588	7410
+mouse__HIP__AD__Tau-seed	mouse	HIP	AD	Tau-seed	2	cautious (k=2)	GSE294331__c1;GSE294261__c1		12.0	14924	0	0	0	
+mouse__HIP__NIC__Nic-withdrawal	mouse	HIP	NIC	Nic-withdrawal	1	single-study	SUPP_eLife24771-HIP__c1		14.9	16398	18	8	10	
+mouse__HIP+CTX__AD__Amyloid	mouse	HIP+CTX	AD	Amyloid	1	single-study	GSE246244__c4		10.0	10257	12	10	2	
+mouse__INS__AD__Combined	mouse	INS	AD	Combined	1	single-study	GSE161904__c1		30.0	20744	2061	1100	961	
+mouse__PFC__AD__Amyloid	mouse	PFC	AD	Amyloid	2	cautious (k=2)	GSE167739__c2;GSE36237__c2		40.0	18208	103	77	26	
+mouse__PFC__AD__Combined	mouse	PFC	AD	Combined	1	single-study	GSE60911__c1		10.9	12897	2	2	0	
+mouse__PFC__AD__Tau	mouse	PFC	AD	Tau	1	single-study	GSE274459__c1		10.9	21567	3139	1519	1620	
+mouse__STR__AD__Amyloid	mouse	STR	AD	Amyloid	1	single-study	GSE167739__c3		24.0	15290	60	32	28	
+mouse__WB__AD__Amyloid	mouse	WB	AD	Amyloid	8	k>=3	GSE131659__c1;GSE136861__c1;GSE309404__c1;GSE149661__c1;GSE342347__c1;GSE164798__c1;GSE104249__c1;GSE249924__c1		199.9	16458	1040	614	426	906
+mouse__WB__AD__Combined	mouse	WB	AD	Combined	2	cautious (k=2)	GSE254970__c1;GSE304212__c1		86.4	18314	6382	3296	3086	
+mouse__WB__AD__Tau	mouse	WB	AD	Tau	2	cautious (k=2)	GSE223376__c1;GSE305471__c1		51.8	17913	1226	624	602	
+mouse__WB__NIC__Nic-repeated	mouse	WB	NIC	Nic-repeated	1	single-study	GSE115188__c1		8.0	15280	0	0	0	
+mouse__mPFC__AD__Amyloid	mouse	mPFC	AD	Amyloid	2	cautious (k=2)	GSE283790__c1;GSE283678__c1		26.0	20019	1007	785	222	
+mouse__mPFC__NIC__Nic-repeated	mouse	mPFC	NIC	Nic-repeated	1	single-study	PMID_39289039__c1		12.0	14934	0	0	0	
+rat__HIP__AD__Abeta-inj	rat	HIP	AD	Abeta-inj	1	single-study	GSE129051__c1		6.0	13921	2866	1054	1812	
+rat__HIP__AD__Amyloid	rat	HIP	AD	Amyloid	2	cautious (k=2)	GSE254650__c1;GSE245979__c1		26.0	12427	73	42	31	
+rat__HIP__AD__ICV-STZ	rat	HIP	AD	ICV-STZ	1	single-study	GSE281803__c1		6.0	13084	0	0	0	
+rat__NAc-core__NIC__Nic-repeated	rat	NAc-core	NIC	Nic-repeated	1	single-study	GSE157726__c2		32.0	14342	1	1	0	
+rat__NAc-shell__NIC__Nic-repeated	rat	NAc-shell	NIC	Nic-repeated	1	single-study	GSE157726__c3		32.0	14463	0	0	0	
+rat__VTA__NIC__Nic-repeated	rat	VTA	NIC	Nic-repeated	1	single-study	GSE157726__c1		32.0	14523	0	0	0	
+rat__WB__NIC__Nic-repeated	rat	WB	NIC	Nic-repeated	1	single-study	GSE59927__c1		10.9	3197	893	367	526	

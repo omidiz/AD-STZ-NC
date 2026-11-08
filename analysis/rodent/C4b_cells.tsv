@@ -1,0 +1,47 @@
+Cell_id	Genes	Example_IDs	N_data	Expected	Source	Platform	Range	Status
+GSE59927__c1	5775	A2m;Aaas_predicted;Aacs	6v5	6v5	series matrix (submitter-processed)	GPL5425	0-14.9	ready-values
+GSE104249__c1	21712	0610007P14Rik;0610009B22Rik;0610009L18Rik	3v3	3v3	series matrix (submitter-processed)	GPL6246	2.7-14	ready-values
+GSE104514__c1		""	""	6v6	""	""	""	ERROR no probe-to-gene annotation for GPL16759
+GSE104514__c2		""	""	6v6	""	""	""	ERROR no probe-to-gene annotation for GPL16759
+GSE104514__c3		""	""	6v6	""	""	""	ERROR no probe-to-gene annotation for GPL16759
+GSE104514__c4		""	""	6v6	""	""	""	ERROR no probe-to-gene annotation for GPL16759
+GSE10908__c1	0	""	3v3	3v3	series matrix (submitter-processed)	GPL1261	Inf--Inf	ready-values
+GSE109479__c1		""	""	3v3	""	""	""	ERROR no probe-to-gene annotation for GPL19115
+GSE129015__c1		""	""	3v3	""	""	""	ERROR no probe-to-gene annotation for GPL15690
+GSE129051__c1	19297	A1bg;A1cf;A1i3	3v3	3v3	series matrix (submitter-processed)	GPL14746	2.3-17	ready-values
+GSE36237__c1	21510	0610005C13Rik;0610006L08Rik;0610007P14Rik	8v8	8v8	series matrix (submitter-processed)	GPL1261	2.8-15.1	ready-values
+GSE36237__c2	21510	0610005C13Rik;0610006L08Rik;0610007P14Rik	8v8	8v8	series matrix (submitter-processed)	GPL1261	2.9-14.7	ready-values
+GSE60911__c1	17127	0610007P14Rik;0610009B22Rik;0610009O20Rik	5v6	5v6	series matrix (submitter-processed)	GPL6885	-1.2-4.5	ready-values
+GSE74437__c1	13158	0610007P14Rik;0610009B22Rik;0610009O20Rik	11v8	11v8	series matrix (submitter-processed)	GPL6885	3.3-14.9	ready-values
+GSE74437__c2	13158	0610007P14Rik;0610009B22Rik;0610009O20Rik	11v8	11v8	series matrix (submitter-processed)	GPL6885	3.2-14.9	ready-values
+GSE74438__c1	12521	0610007P14Rik;0610009B22Rik;0610009O20Rik	12v9	12v9	series matrix (submitter-processed)	GPL6885	3.2-15	ready-values
+GSE74438__c2	12521	0610007P14Rik;0610009B22Rik;0610009O20Rik	12v9	12v9	series matrix (submitter-processed)	GPL6885	3.3-14.9	ready-values
+GSE85162__c1		""	""	14v14	""	""	""	ERROR no probe-to-gene annotation for GPL21382
+GSE85162__c2		""	""	15v15	""	""	""	ERROR no probe-to-gene annotation for GPL21382
+GSE119756__c1	30854	0610005C13RIK;0610005I04;0610006I08RIK	6v5	6v5	series matrix (submitter-processed)	GPL17543	5.5-15.7	ready-values
+GSE1556__c1		""	""	2v2	""	""	""	ERROR no probe-to-gene annotation for GPL81
+GSE242902__c1	145548	A_51_P100034;A_51_P100174;A_51_P100208	9v9	9v9	Agilent FE, normexp + quantile	GPL25663	4-18.7	ready-values
+GSE242902__c2	145548	A_51_P100034;A_51_P100174;A_51_P100208	9v9	9v9	Agilent FE, normexp + quantile	GPL25663	4-18.7	ready-values
+GSE31624__c1	21510	0610005C13Rik;0610006L08Rik;0610007P14Rik	11v11	11v11	series matrix (submitter-processed)	GPL1261	0-12.9	ready-values
+GSE52022__c1	21510	0610005C13Rik;0610006L08Rik;0610007P14Rik	4v4	4v4	series matrix (submitter-processed)	GPL1261	1-12.8	ready-values
+GSE64398__c1		""	""	25v16	""	""	""	ERROR no probe-to-gene annotation for GPL19575
+GSE64398__c2		""	""	13v15	""	""	""	ERROR no probe-to-gene annotation for GPL19575
+GSE64398__c3		""	""	25v16	""	""	""	ERROR no probe-to-gene annotation for GPL19575
+GSE64398__c4		""	""	13v15	""	""	""	ERROR no probe-to-gene annotation for GPL19575
+GSE64398__c5		""	""	25v15	""	""	""	ERROR no probe-to-gene annotation for GPL19575
+GSE64398__c6		""	""	13v15	""	""	""	ERROR no probe-to-gene annotation for GPL19575
+GSE67306__c1	21712	0610007P14Rik;0610009B22Rik;0610009L18Rik	4v5	4v5	series matrix (submitter-processed)	GPL6246	3.7-14.8	ready-values
+GSE14499__c1	21510	0610005C13Rik;0610006L08Rik;0610007P14Rik	5v4	5v4	series matrix (submitter-processed)	GPL1261	2.3-14	ready-values
+GSE14499__c2	21510	0610005C13Rik;0610006L08Rik;0610007P14Rik	5v4	5v4	series matrix (submitter-processed)	GPL1261	2.3-14	ready-values
+GSE31372__c1	21510	0610005C13Rik;0610006L08Rik;0610007P14Rik	12v12	12v12	series matrix (submitter-processed)	GPL1261	2.1-13.7	ready-values
+GSE77373__c1	21712	0610007P14Rik;0610009B22Rik;0610009L18Rik	3v3	3v3	series matrix (submitter-processed)	GPL6246	2-13.3	ready-values
+GSE53480__c1	21510	0610005C13Rik;0610006L08Rik;0610007P14Rik	4v4	4v4	series matrix (submitter-processed)	GPL1261	2.7-14.7	ready-values
+GSE56772__c1	12546	0610005C13Rik;0610009B22Rik;0610009O20Rik	50v26	50v26	series matrix (submitter-processed)	GPL8759	2.2-13.3	ready-values
+GSE89979__c1	14611	0610007P14Rik;0610009B22Rik;0610009L18Rik	20v18	20v18	series matrix (submitter-processed)	GPL1261	0.1-13.2	ready-values
+GSE144459__c1	36870	0610005C13Rik;0610006L08Rik;0610009B22Rik	16v16	16v16	Agilent FE, normexp + quantile	GPL21163	4-19.1	ready-values
+GSE36981__c1	21712	0610007P14Rik;0610009B22Rik;0610009L18Rik	3v3	3v3	series matrix (submitter-processed)	GPL6246	1.7-14.8	ready-values
+GSE214406__c1		""	""	7v8	""	""	""	ERROR no probe-to-gene annotation for GPL32670
+GSE83996__c1	21712	0610007P14Rik;0610009B22Rik;0610009L18Rik	3v3	3v3	series matrix (submitter-processed)	GPL6246	1.5-14.4	ready-values
+GSE212972__c1	27306	0610005C13Rik;0610006L08Rik;0610007P14Rik	9v6	9v6	series matrix (submitter-processed)	GPL21810	-1.4-2.8	ready-values
+GSE234109__c1		""	""	8v8	""	""	""	ERROR no probe-to-gene annotation for GPL23038
+GSE234109__c2		""	""	8v8	""	""	""	ERROR no probe-to-gene annotation for GPL23038
