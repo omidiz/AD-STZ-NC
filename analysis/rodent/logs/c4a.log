@@ -1,0 +1,165 @@
+155 cells in 127 records; 4 workers
+[1/155] GSE218728__c1                ready
+[2/155] GSE255975__c1                ready
+[3/155] GSE184855__c1                ready
+[4/155] GSE184855__c2                ready
+[5/155] GSE217430__c1                ready
+[6/155] GSE278571__c1                ready
+[7/155] GSE211983__c1                not raw counts
+[8/155] GSE149243__c1                not raw counts
+[9/155] GSE149243__c2                ready
+[10/155] GSE63943__c1                 ready
+[11/155] GSE107183__c1                ready
+[12/155] GSE306976__c1                ready
+[13/155] GSE169478__c1                ready
+[14/155] GSE329819__c1                ready
+[15/155] GSE197591__c1                ready
+[16/155] GSE197591__c2                ready
+[17/155] GSE131659__c1                ready
+[18/155] GSE216081__c1                ready
+[19/155] GSE142633__c1                ready
+[20/155] GSE104775__c1                not raw counts
+[21/155] GSE185407__c1                ready
+[22/155] GSE136861__c1                ready
+[23/155] GSE110741__c1                not raw counts
+[24/155] GSE110741__c2                not raw counts
+[25/155] GSE271286__c1                ready
+[26/155] GSE223840__c1                not raw counts
+[27/155] GSE248245__c1                ready
+[28/155] GSE231604__c1                ready
+[29/155] GSE231604__c2                ready
+[30/155] GSE169686__c1                not raw counts
+[31/155] GSE236683__c1                not raw counts
+[32/155] GSE266470__c1                ready
+[33/155] GSE104424__c1                ready
+[34/155] GSE261698__c1                ready
+[35/155] GSE261698__c2                ready
+[36/155] GSE261698__c3                ready
+[37/155] GSE75357__c1                 ready
+[38/155] GSE168137__c1                ready
+[39/155] GSE168137__c2                ready
+[40/155] GSE286035__c1                ready
+[41/155] GSE280272__c1                not raw counts
+[42/155] GSE198013__c1                ready
+[43/155] GSE246671__c1                ready
+[44/155] GSE304521__c1                ready
+[45/155] GSE281343__c1                ready
+[46/155] GSE144746__c1                not raw counts
+[47/155] GSE144746__c2                not raw counts
+[48/155] GSE144746__c3                not raw counts
+[49/155] GSE198226__c1                ready
+[50/155] GSE198226__c2                ready
+[51/155] GSE160151__c1                ready
+[52/155] GSE348644__c1                ready
+[53/155] GSE298505__c1                ready
+[54/155] GSE347042__c1                ready
+[55/155] GSE153109__c1                ready
+[56/155] GSE217885__c1                not raw counts
+[57/155] GSE217885__c2                not raw counts
+[58/155] GSE246670__c1                ready
+[59/155] GSE149248__c1                ready
+[60/155] GSE80465__c1                 ready
+[61/155] GSE119215__c1                ready
+[62/155] GSE290949__c1                ready
+[63/155] GSE223376__c1                ready
+[64/155] GSE145907__c1                ready
+[65/155] GSE125957__c1                ready
+[66/155] GSE125957__c2                ready
+[67/155] GSE251888__c1                ready
+[68/155] GSE103359__c1                ready
+[69/155] GSE118628__c1                not raw counts
+[70/155] GSE164798__c1                ready
+[71/155] GSE115188__c1                ready
+[72/155] GSE87550__c1                 ready
+[73/155] GSE304212__c1                ready
+[74/155] GSE226053__c1                ready
+[75/155] GSE301092__c1                ready
+[76/155] GSE249924__c1                ready
+[77/155] GSE290305__c1                ready
+[78/155] GSE300348__c1                ready
+[79/155] GSE167739__c1                ready
+[80/155] GSE167739__c2                ready
+[81/155] GSE167739__c3                ready
+[82/155] GSE167739__c4                ready
+[83/155] GSE324992__c1                ready
+[84/155] GSE137782__c1                ready
+[85/155] GSE137782_MAVSKO__c1         ready
+[86/155] GSE250277__c1                ready
+[87/155] GSE167601__c1                ready
+[88/155] GSE114910__c1                ready
+[89/155] GSE254970__c1                ready
+[90/155] GSE189693__c1                ready
+[91/155] GSE277245__c1                ready
+[92/155] GSE243110__c1                ready
+[93/155] GSE157726__c1                ready
+[94/155] GSE157726__c2                ready
+[95/155] GSE157726__c3                ready
+[96/155] GSE93678__c1                 ready
+[97/155] GSE226380__c1                ready
+[98/155] GSE272693__c1                ready
+[99/155] GSE272694__c1                ready
+[100/155] GSE174314__c1                ready
+[101/155] GSE274459__c1                ready
+[102/155] GSE129586__c1                not raw counts
+[103/155] GSE161904__c1                ready
+[104/155] GSE292277__c1                ready
+[105/155] GSE283790__c1                ready
+[106/155] GSE270100__c1                ready
+[107/155] GSE283678__c1                ready
+[108/155] GSE279334__c1                ready
+[109/155] GSE272662__c1                ready
+[110/155] GSE272663__c1                ready
+[111/155] GSE272690__c1                ready
+[112/155] GSE317499__c1                ready
+[113/155] GSE272691__c1                ready
+[114/155] GSE158995__c1                ready
+[115/155] GSE246244__c1                ready
+[116/155] GSE246244__c2                ready
+[117/155] GSE246244__c3                ready
+[118/155] GSE246244__c4                ready
+[119/155] GSE305471__c1                ready
+[120/155] GSE203554__c1                ready
+[121/155] GSE314950__c1                ERROR KeyError: "column 'A4' not in GSE314950_GEOcounts.txt.gz"
+[122/155] GSE314950__c2                ERROR KeyError: "column 'A10' not in GSE314950_GEOcounts.txt.gz"
+[123/155] GSE231332__c1                ready
+[124/155] GSE235489__c1                ready
+[125/155] GSE254650__c1                ready
+[126/155] GSE309404__c1                ready
+[127/155] GSE140286__c1                ready
+[128/155] GSE242751__c1                ready
+[129/155] GSE294816__c1                ready
+[130/155] GSE90693__c1                 ready
+[131/155] GSE90693__c2                 ready
+[132/155] GSE90693__c3                 ready
+[133/155] GSE90693__c4                 ready
+[134/155] GSE149661__c1                ready
+[135/155] GSE245979__c1                ready
+[136/155] GSE290076__c1                ready
+[137/155] GSE290076__c2                ready
+[138/155] GSE186710__c1                ready
+[139/155] GSE294261__c1                ready
+[140/155] GSE342347__c1                ready
+[141/155] GSE318217__c1                ready
+[142/155] GSE206562__c1                ready
+[143/155] GSE206562__c2                ready
+[144/155] GSE109226__c1                ready
+[145/155] GSE275435__c1                ready
+[146/155] GSE263411__c1                ready
+[147/155] GSE227292__c1                ready
+[148/155] GSE281218__c1                ready
+[149/155] GSE166393__c1                ready
+[150/155] GSE166393__c2                ready
+[151/155] GSE294331__c1                ready
+[152/155] GSE316829__c1                ready
+[153/155] GSE296390__c1                ready
+[154/155] GSE281803__c1                ready
+[155/155] GSE327618__c1                ready
+
+Written: /kaggle/temp/AD-STZ-NC/analysis/rodent/C4a_cells.tsv and C4a_samples_qc.tsv
+
+Status
+ready             137
+not raw counts     16
+ERROR KeyError      2
+
+Samples: 3074; outlier flags: 227; sex mismatches (GEO v data): 6

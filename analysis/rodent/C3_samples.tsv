@@ -4629,21 +4629,6 @@ GSE60460	1	Primary-eligible	SVZ	control	GSM1480359	WT SVZ Replicate 1	GSE60460_s
 GSE60460	1	Primary-eligible	SVZ	control	GSM1480360	WT SVZ Replicate 2	GSE60460_series_matrix.txt.gz::GSM1480360	auto
 GSE60460	1	Primary-eligible	SVZ	control	GSM1480361	WT SVZ Replicate 3	GSE60460_series_matrix.txt.gz::GSM1480361	auto
 GSE60460	1	Primary-eligible	SVZ	control	GSM1480362	WT SVZ Replicate 4	GSE60460_series_matrix.txt.gz::GSM1480362	auto
-GSE214406	1	Primary-eligible	HIP	control	GSM6605368	WT_M_VEH_1	GSE214406_series_matrix.txt.gz::GSM6605368	rule
-GSE214406	1	Primary-eligible	HIP	control	GSM6605369	WT_M_VEH_2	GSE214406_series_matrix.txt.gz::GSM6605369	rule
-GSE214406	1	Primary-eligible	HIP	control	GSM6605370	WT_M_VEH_3	GSE214406_series_matrix.txt.gz::GSM6605370	rule
-GSE214406	1	Primary-eligible	HIP	control	GSM6605371	WT_F_VEH_1	GSE214406_series_matrix.txt.gz::GSM6605371	rule
-GSE214406	1	Primary-eligible	HIP	control	GSM6605372	WT_F_VEH_2	GSE214406_series_matrix.txt.gz::GSM6605372	rule
-GSE214406	1	Primary-eligible	HIP	control	GSM6605373	WT_F_VEH_3	GSE214406_series_matrix.txt.gz::GSM6605373	rule
-GSE214406	1	Primary-eligible	HIP	control	GSM6605374	WT_F_VEH_4	GSE214406_series_matrix.txt.gz::GSM6605374	rule
-GSE214406	1	Primary-eligible	HIP	case	GSM6605375	3xTgAD_M_VEH_1	GSE214406_series_matrix.txt.gz::GSM6605375	rule
-GSE214406	1	Primary-eligible	HIP	case	GSM6605376	3xTgAD_M_VEH_2	GSE214406_series_matrix.txt.gz::GSM6605376	rule
-GSE214406	1	Primary-eligible	HIP	case	GSM6605377	3xTgAD_M_VEH_3	GSE214406_series_matrix.txt.gz::GSM6605377	rule
-GSE214406	1	Primary-eligible	HIP	case	GSM6605378	3xTgAD_M_VEH_4	GSE214406_series_matrix.txt.gz::GSM6605378	rule
-GSE214406	1	Primary-eligible	HIP	case	GSM6605379	3xTgAD_F_VEH_1	GSE214406_series_matrix.txt.gz::GSM6605379	rule
-GSE214406	1	Primary-eligible	HIP	case	GSM6605380	3xTgAD_F_VEH_2	GSE214406_series_matrix.txt.gz::GSM6605380	rule
-GSE214406	1	Primary-eligible	HIP	case	GSM6605381	3xTgAD_F_VEH_3	GSE214406_series_matrix.txt.gz::GSM6605381	rule
-GSE214406	1	Primary-eligible	HIP	case	GSM6605382	3xTgAD_F_VEH_4	GSE214406_series_matrix.txt.gz::GSM6605382	rule
 GSE227292	1	Primary-eligible	HIP	control	GSM7094440	RNA-seq of WT mice [Control1]		rule
 GSE227292	1	Primary-eligible	HIP	control	GSM7094441	RNA-seq of WT mice [Control2]		rule
 GSE227292	1	Primary-eligible	HIP	control	GSM7094442	RNA-seq of WT mice [Control3]		rule

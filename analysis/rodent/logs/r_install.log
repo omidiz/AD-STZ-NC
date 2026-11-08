@@ -1,0 +1,300 @@
++ IFS=
++ read -r value
+++ yq '."pd.mg.u74av2-3.12.0".urls[]' /kaggle/temp/renv/bin/../share/bioconductor-data-packages/dataURLs.json
++ URLS+=($value)
++ IFS=
++ read -r value
++ URLS+=($value)
++ IFS=
++ read -r value
++ URLS+=($value)
++ IFS=
++ read -r value
++ URLS+=($value)
++ IFS=
++ read -r value
+++ yq '."pd.mg.u74av2-3.12.0".md5' /kaggle/temp/renv/bin/../share/bioconductor-data-packages/dataURLs.json
++ MD5='"01c6e4da9c2ad0f1939482284dd5b421"'
++ STAGING=/kaggle/temp/renv/share/pd.mg.u74av2-3.12.0
++ mkdir -p /kaggle/temp/renv/share/pd.mg.u74av2-3.12.0
++ TARBALL='/kaggle/temp/renv/share/pd.mg.u74av2-3.12.0/"pd.mg.u74av2_3.12.0.tar.gz"'
++ SUCCESS=0
++ for URL in ${URLS[@]}
+++ echo '"https://bioconductor.org/packages/3.22/data/annotation/src/contrib/pd.mg.u74av2_3.12.0.tar.gz"'
+++ tr -d '"'
++ URL=https://bioconductor.org/packages/3.22/data/annotation/src/contrib/pd.mg.u74av2_3.12.0.tar.gz
+++ echo '"01c6e4da9c2ad0f1939482284dd5b421"'
+++ tr -d '"'
++ MD5=01c6e4da9c2ad0f1939482284dd5b421
++ curl -L https://bioconductor.org/packages/3.22/data/annotation/src/contrib/pd.mg.u74av2_3.12.0.tar.gz
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0100  7.30M 100  7.30M   0      0  8.63M      0                              0100  7.30M 100  7.30M   0      0  8.63M      0                              0100  7.30M 100  7.30M   0      0  8.63M      0                              0
++ [[ 0 == 0 ]]
+++ uname -s
++ [[ Linux == \L\i\n\u\x ]]
++ md5sum -c
+/kaggle/temp/renv/share/pd.mg.u74av2-3.12.0/"pd.mg.u74av2_3.12.0.tar.gz": OK
++ SUCCESS=1
++ break
++ [[ 1 != 1 ]]
++ R CMD INSTALL --library=/kaggle/temp/renv/lib/R/library '/kaggle/temp/renv/share/pd.mg.u74av2-3.12.0/"pd.mg.u74av2_3.12.0.tar.gz"'
+* installing *source* package ‘pd.mg.u74av2’ ...
+** using staged installation
+** R
+** data
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* DONE (pd.mg.u74av2)
++ rm '/kaggle/temp/renv/share/pd.mg.u74av2-3.12.0/"pd.mg.u74av2_3.12.0.tar.gz"'
++ rmdir /kaggle/temp/renv/share/pd.mg.u74av2-3.12.0
+++ dirname -- /kaggle/temp/renv/bin/installBiocDataPackage.sh
++ SCRIPT_DIR=/kaggle/temp/renv/bin/../share/bioconductor-data-packages
++ json=/kaggle/temp/renv/bin/../share/bioconductor-data-packages/dataURLs.json
+++ yq '."pd.mouse430a.2-3.12.0".fn' /kaggle/temp/renv/bin/../share/bioconductor-data-packages/dataURLs.json
++ FN='"pd.mouse430a.2_3.12.0.tar.gz"'
++ IFS=
++ read -r value
+++ yq '."pd.mouse430a.2-3.12.0".urls[]' /kaggle/temp/renv/bin/../share/bioconductor-data-packages/dataURLs.json
++ URLS+=($value)
++ IFS=
++ read -r value
++ URLS+=($value)
++ IFS=
++ read -r value
++ URLS+=($value)
++ IFS=
++ read -r value
++ URLS+=($value)
++ IFS=
++ read -r value
+++ yq '."pd.mouse430a.2-3.12.0".md5' /kaggle/temp/renv/bin/../share/bioconductor-data-packages/dataURLs.json
++ MD5='"0c28f564a1fa23f59c936d42c156796d"'
++ STAGING=/kaggle/temp/renv/share/pd.mouse430a.2-3.12.0
++ mkdir -p /kaggle/temp/renv/share/pd.mouse430a.2-3.12.0
++ TARBALL='/kaggle/temp/renv/share/pd.mouse430a.2-3.12.0/"pd.mouse430a.2_3.12.0.tar.gz"'
++ SUCCESS=0
++ for URL in ${URLS[@]}
+++ echo '"https://bioconductor.org/packages/3.22/data/annotation/src/contrib/pd.mouse430a.2_3.12.0.tar.gz"'
+++ tr -d '"'
++ URL=https://bioconductor.org/packages/3.22/data/annotation/src/contrib/pd.mouse430a.2_3.12.0.tar.gz
+++ echo '"0c28f564a1fa23f59c936d42c156796d"'
+++ tr -d '"'
++ MD5=0c28f564a1fa23f59c936d42c156796d
++ curl -L https://bioconductor.org/packages/3.22/data/annotation/src/contrib/pd.mouse430a.2_3.12.0.tar.gz
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0100  9.48M 100  9.48M   0      0 16.97M      0                              0100  9.48M 100  9.48M   0      0 16.96M      0                              0100  9.48M 100  9.48M   0      0 16.96M      0                              0
++ [[ 0 == 0 ]]
+++ uname -s
++ [[ Linux == \L\i\n\u\x ]]
++ md5sum -c
+/kaggle/temp/renv/share/pd.mouse430a.2-3.12.0/"pd.mouse430a.2_3.12.0.tar.gz": OK
++ SUCCESS=1
++ break
++ [[ 1 != 1 ]]
++ R CMD INSTALL --library=/kaggle/temp/renv/lib/R/library '/kaggle/temp/renv/share/pd.mouse430a.2-3.12.0/"pd.mouse430a.2_3.12.0.tar.gz"'
+* installing *source* package ‘pd.mouse430a.2’ ...
+** using staged installation
+** R
+** data
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* DONE (pd.mouse430a.2)
++ rm '/kaggle/temp/renv/share/pd.mouse430a.2-3.12.0/"pd.mouse430a.2_3.12.0.tar.gz"'
++ rmdir /kaggle/temp/renv/share/pd.mouse430a.2-3.12.0
+++ dirname -- /kaggle/temp/renv/bin/installBiocDataPackage.sh
++ SCRIPT_DIR=/kaggle/temp/renv/bin/../share/bioconductor-data-packages
++ json=/kaggle/temp/renv/bin/../share/bioconductor-data-packages/dataURLs.json
+++ yq '."pd.ragene.1.0.st.v1-3.14.1".fn' /kaggle/temp/renv/bin/../share/bioconductor-data-packages/dataURLs.json
++ FN='"pd.ragene.1.0.st.v1_3.14.1.tar.gz"'
++ IFS=
++ read -r value
+++ yq '."pd.ragene.1.0.st.v1-3.14.1".urls[]' /kaggle/temp/renv/bin/../share/bioconductor-data-packages/dataURLs.json
++ URLS+=($value)
++ IFS=
++ read -r value
++ URLS+=($value)
++ IFS=
++ read -r value
++ URLS+=($value)
++ IFS=
++ read -r value
++ URLS+=($value)
++ IFS=
++ read -r value
+++ yq '."pd.ragene.1.0.st.v1-3.14.1".md5' /kaggle/temp/renv/bin/../share/bioconductor-data-packages/dataURLs.json
++ MD5='"122cb69603e705218d01d70f48e90cad"'
++ STAGING=/kaggle/temp/renv/share/pd.ragene.1.0.st.v1-3.14.1
++ mkdir -p /kaggle/temp/renv/share/pd.ragene.1.0.st.v1-3.14.1
++ TARBALL='/kaggle/temp/renv/share/pd.ragene.1.0.st.v1-3.14.1/"pd.ragene.1.0.st.v1_3.14.1.tar.gz"'
++ SUCCESS=0
++ for URL in ${URLS[@]}
+++ echo '"https://bioconductor.org/packages/3.22/data/annotation/src/contrib/pd.ragene.1.0.st.v1_3.14.1.tar.gz"'
+++ tr -d '"'
++ URL=https://bioconductor.org/packages/3.22/data/annotation/src/contrib/pd.ragene.1.0.st.v1_3.14.1.tar.gz
+++ echo '"122cb69603e705218d01d70f48e90cad"'
+++ tr -d '"'
++ MD5=122cb69603e705218d01d70f48e90cad
++ curl -L https://bioconductor.org/packages/3.22/data/annotation/src/contrib/pd.ragene.1.0.st.v1_3.14.1.tar.gz
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0100 49.70M 100 49.70M   0      0 72.38M      0                              0100 49.70M 100 49.70M   0      0 72.36M      0                              0100 49.70M 100 49.70M   0      0 72.33M      0                              0
++ [[ 0 == 0 ]]
+++ uname -s
++ [[ Linux == \L\i\n\u\x ]]
++ md5sum -c
+/kaggle/temp/renv/share/pd.ragene.1.0.st.v1-3.14.1/"pd.ragene.1.0.st.v1_3.14.1.tar.gz": OK
++ SUCCESS=1
++ break
++ [[ 1 != 1 ]]
++ R CMD INSTALL --library=/kaggle/temp/renv/lib/R/library '/kaggle/temp/renv/share/pd.ragene.1.0.st.v1-3.14.1/"pd.ragene.1.0.st.v1_3.14.1.tar.gz"'
+* installing *source* package ‘pd.ragene.1.0.st.v1’ ...
+** using staged installation
+** R
+** data
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* DONE (pd.ragene.1.0.st.v1)
++ rm '/kaggle/temp/renv/share/pd.ragene.1.0.st.v1-3.14.1/"pd.ragene.1.0.st.v1_3.14.1.tar.gz"'
++ rmdir /kaggle/temp/renv/share/pd.ragene.1.0.st.v1-3.14.1
+++ dirname -- /kaggle/temp/renv/bin/installBiocDataPackage.sh
++ SCRIPT_DIR=/kaggle/temp/renv/bin/../share/bioconductor-data-packages
++ json=/kaggle/temp/renv/bin/../share/bioconductor-data-packages/dataURLs.json
+++ yq '."pd.rat230.2-3.12.0".fn' /kaggle/temp/renv/bin/../share/bioconductor-data-packages/dataURLs.json
++ FN='"pd.rat230.2_3.12.0.tar.gz"'
++ IFS=
++ read -r value
+++ yq '."pd.rat230.2-3.12.0".urls[]' /kaggle/temp/renv/bin/../share/bioconductor-data-packages/dataURLs.json
++ URLS+=($value)
++ IFS=
++ read -r value
++ URLS+=($value)
++ IFS=
++ read -r value
++ URLS+=($value)
++ IFS=
++ read -r value
++ URLS+=($value)
++ IFS=
++ read -r value
+++ yq '."pd.rat230.2-3.12.0".md5' /kaggle/temp/renv/bin/../share/bioconductor-data-packages/dataURLs.json
++ MD5='"286b1a7868ef6c795ebeb6dd8a5d5920"'
++ STAGING=/kaggle/temp/renv/share/pd.rat230.2-3.12.0
++ mkdir -p /kaggle/temp/renv/share/pd.rat230.2-3.12.0
++ TARBALL='/kaggle/temp/renv/share/pd.rat230.2-3.12.0/"pd.rat230.2_3.12.0.tar.gz"'
++ SUCCESS=0
++ for URL in ${URLS[@]}
+++ echo '"https://bioconductor.org/packages/3.22/data/annotation/src/contrib/pd.rat230.2_3.12.0.tar.gz"'
+++ tr -d '"'
++ URL=https://bioconductor.org/packages/3.22/data/annotation/src/contrib/pd.rat230.2_3.12.0.tar.gz
+++ echo '"286b1a7868ef6c795ebeb6dd8a5d5920"'
+++ tr -d '"'
++ MD5=286b1a7868ef6c795ebeb6dd8a5d5920
++ curl -L https://bioconductor.org/packages/3.22/data/annotation/src/contrib/pd.rat230.2_3.12.0.tar.gz
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0100 13.02M 100 13.02M   0      0 30.05M      0                              0100 13.02M 100 13.02M   0      0 30.03M      0                              0100 13.02M 100 13.02M   0      0 30.02M      0                              0
++ [[ 0 == 0 ]]
+++ uname -s
++ [[ Linux == \L\i\n\u\x ]]
++ md5sum -c
+/kaggle/temp/renv/share/pd.rat230.2-3.12.0/"pd.rat230.2_3.12.0.tar.gz": OK
++ SUCCESS=1
++ break
++ [[ 1 != 1 ]]
++ R CMD INSTALL --library=/kaggle/temp/renv/lib/R/library '/kaggle/temp/renv/share/pd.rat230.2-3.12.0/"pd.rat230.2_3.12.0.tar.gz"'
+* installing *source* package ‘pd.rat230.2’ ...
+** using staged installation
+** R
+** data
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* DONE (pd.rat230.2)
++ rm '/kaggle/temp/renv/share/pd.rat230.2-3.12.0/"pd.rat230.2_3.12.0.tar.gz"'
++ rmdir /kaggle/temp/renv/share/pd.rat230.2-3.12.0
+++ dirname -- /kaggle/temp/renv/bin/installBiocDataPackage.sh
++ SCRIPT_DIR=/kaggle/temp/renv/bin/../share/bioconductor-data-packages
++ json=/kaggle/temp/renv/bin/../share/bioconductor-data-packages/dataURLs.json
+++ yq '."pd.mogene.1.1.st.v1-3.14.1".fn' /kaggle/temp/renv/bin/../share/bioconductor-data-packages/dataURLs.json
++ FN='"pd.mogene.1.1.st.v1_3.14.1.tar.gz"'
++ IFS=
++ read -r value
+++ yq '."pd.mogene.1.1.st.v1-3.14.1".urls[]' /kaggle/temp/renv/bin/../share/bioconductor-data-packages/dataURLs.json
++ URLS+=($value)
++ IFS=
++ read -r value
++ URLS+=($value)
++ IFS=
++ read -r value
++ URLS+=($value)
++ IFS=
++ read -r value
++ URLS+=($value)
++ IFS=
++ read -r value
+++ yq '."pd.mogene.1.1.st.v1-3.14.1".md5' /kaggle/temp/renv/bin/../share/bioconductor-data-packages/dataURLs.json
++ MD5='"3d6c5d29e4d8a0b0152e109b68f82c37"'
++ STAGING=/kaggle/temp/renv/share/pd.mogene.1.1.st.v1-3.14.1
++ mkdir -p /kaggle/temp/renv/share/pd.mogene.1.1.st.v1-3.14.1
++ TARBALL='/kaggle/temp/renv/share/pd.mogene.1.1.st.v1-3.14.1/"pd.mogene.1.1.st.v1_3.14.1.tar.gz"'
++ SUCCESS=0
++ for URL in ${URLS[@]}
+++ echo '"https://bioconductor.org/packages/3.22/data/annotation/src/contrib/pd.mogene.1.1.st.v1_3.14.1.tar.gz"'
+++ tr -d '"'
++ URL=https://bioconductor.org/packages/3.22/data/annotation/src/contrib/pd.mogene.1.1.st.v1_3.14.1.tar.gz
+++ echo '"3d6c5d29e4d8a0b0152e109b68f82c37"'
+++ tr -d '"'
++ MD5=3d6c5d29e4d8a0b0152e109b68f82c37
++ curl -L https://bioconductor.org/packages/3.22/data/annotation/src/contrib/pd.mogene.1.1.st.v1_3.14.1.tar.gz
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0 26 68.89M  26 18.43M   0      0 17.33M      0   00:03   00:01   00:02 18.38M100 68.89M 100 68.89M   0      0 39.07M      0   00:01   00:01         18.38M100 68.89M 100 68.89M   0      0 39.07M      0   00:01   00:01         18.38M100 68.89M 100 68.89M   0      0 39.07M      0   00:01   00:01         18.38M
++ [[ 0 == 0 ]]
+++ uname -s
++ [[ Linux == \L\i\n\u\x ]]
++ md5sum -c
+/kaggle/temp/renv/share/pd.mogene.1.1.st.v1-3.14.1/"pd.mogene.1.1.st.v1_3.14.1.tar.gz": OK
++ SUCCESS=1
++ break
++ [[ 1 != 1 ]]
++ R CMD INSTALL --library=/kaggle/temp/renv/lib/R/library '/kaggle/temp/renv/share/pd.mogene.1.1.st.v1-3.14.1/"pd.mogene.1.1.st.v1_3.14.1.tar.gz"'
+* installing *source* package ‘pd.mogene.1.1.st.v1’ ...
+** using staged installation
+** R
+** data
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* DONE (pd.mogene.1.1.st.v1)
++ rm '/kaggle/temp/renv/share/pd.mogene.1.1.st.v1-3.14.1/"pd.mogene.1.1.st.v1_3.14.1.tar.gz"'
++ rmdir /kaggle/temp/renv/share/pd.mogene.1.1.st.v1-3.14.1

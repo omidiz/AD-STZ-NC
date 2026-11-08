@@ -1,0 +1,12 @@
+Pair	symbol	human	Z_nic	Z_ad	FDR_conj	FDR_conj_BY	pattern
+mouse__HIP__NIC__Nic-withdrawal__x__Amyloid	Atxn7l1	ATXN7L1	6.229	-4.548	0.026360967738335482	0.2680097632086284	up/down
+mouse__HIP__NIC__Nic-withdrawal__x__Amyloid	Dynlt1f	DYNLT1	-5.997	6.85	1.4657861331701754e-05	0.00014902525520492718	down/up
+mouse__HIP__NIC__Nic-withdrawal__x__Amyloid	Mcl1	MCL1	-4.388	9.875	0.03339067850950091	0.3394802470659162	down/up
+mouse__HIP__NIC__Nic-withdrawal__x__Amyloid	Rnaset2b	RNASET2	-8.21	8.039	1.3218853101295973e-11	1.3439497839132364e-10	down/up
+mouse__HIP__NIC__Nic-withdrawal__x__Amyloid	Syne1	SYNE1	6.886	-4.46	0.029908669941301414	0.3040789559935692	up/down
+mouse__HIP__NIC__Nic-withdrawal__x__Combined	4933409K07Rik		10.064	-12.348	1.182504752968073e-19	1.2042247200372332e-18	up/down
+mouse__HIP__NIC__Nic-withdrawal__x__Tau	Atxn7l1	ATXN7L1	6.229	-6.781	2.307770001346577e-06	2.348068174028976e-05	up/down
+mouse__HIP__NIC__Nic-withdrawal__x__Tau	Marchf1	MARCHF1	8.699	-5.718	3.9721396892178636e-05	0.0004041501008162694	up/down
+mouse__HIP__NIC__Nic-withdrawal__x__Tau	Mcl1	MCL1	-4.388	11.884	0.0336488833046541	0.3423645854360322	down/up
+mouse__HIP__NIC__Nic-withdrawal__x__Tau	Rnaset2b	RNASET2	-8.21	7.735	1.5268379050058705e-10	1.5534994776574158e-09	down/up
+mouse__HIP__NIC__Nic-withdrawal__x__Tau	Syne1	SYNE1	6.886	-7.849	4.218777675144305e-08	4.2924457751553176e-07	up/down

@@ -243,7 +243,7 @@ GSE246671	1	Primary-eligible	HIP	6v3	6v3	6v3	OK
 GSE35210	1	Primary-eligible	HIP	4v4			SPECIAL	two-colour direct-design arrays (sample v sample): analyse with limma two-colour model in C4, not as control v case columns
 GSE36981	1	Primary-eligible	HIP	3v3	3v3	3v3	OK	heterozygous arm not used
 GSE60460	1	Primary-eligible	SVZ	4v4	4v4	4v4	OK	
-GSE214406	1	Primary-eligible	HIP	7v8	7v8	7v8	OK	urolithin and PolB arms not used
+GSE214406	1	Primary-eligible	HIP	7v8			DROPPED	NanoString nCounter panel (GPL32670): targeted panel -> supporting only (PANEL)
 GSE227292	1	Primary-eligible	HIP	3v3	3v3	3v3	OK	LP-10d arm not used
 GSE231332	1	Primary-eligible	HIP	4v8	4v8	4v8	OK	DQ and NAVI arms not used
 GSE286571	1	Primary-eligible	HIP	4v3	4v3	4v3	FASTQ	GEO holds normalised counts only -> counts from FASTQ; ketogenic and MCT arms not used
