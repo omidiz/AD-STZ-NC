@@ -1,6 +1,7 @@
 #!/bin/bash
 # Whole rodent-arm pipeline in one go, for a Kaggle "Save & Run All (Commit)" run (no browser needed; up to 12 h).
-# Steps: environment -> C2b download -> C3b -> C4a / C4c / C4b -> C5 -> C7 -> C8 -> git push of the reports.
+# Steps: environment -> C2b download -> C3b -> C4a / C4c / C4b -> C5 (voom) -> C5b (DESeq2 sensitivity) -> C7 -> C8 (voom, then DESeq2)
+# -> git push of the reports.
 # Every step writes its log to /kaggle/working/logs (saved with the notebook version) and the run goes on after a failed step.
 # Usage (from a notebook cell, after cloning the repository into /kaggle/temp/AD-STZ-NC):
 #   !bash /kaggle/temp/AD-STZ-NC/analysis/rodent/run_pipeline_kaggle.sh
@@ -26,7 +27,9 @@ for pd in pd.mouse430.2 pd.mogene.1.0.st.v1 pd.mogene.2.0.st pd.clariom.s.mouse 
     || echo "no conda package for $pd" >> "$LOG/r_install.log"
 done
 RS=/kaggle/temp/renv/bin/Rscript
-$RS -e 'library(limma); library(edgeR); library(oligo); cat("R OK\n")' 2>&1 | tail -1
+$RS -e 'quit(status = !requireNamespace("DESeq2", quietly = TRUE))' 2>/dev/null || \
+  /kaggle/temp/bin/micromamba install -y -q -p /kaggle/temp/renv -c conda-forge -c bioconda bioconductor-deseq2 >> "$LOG/r_install.log" 2>&1
+$RS -e 'library(limma); library(edgeR); library(oligo); library(DESeq2); cat("R OK\n")' 2>&1 | tail -1
 
 step "C2b download (primary records)"
 python analysis/rodent/C2b_download.py --roles Primary --go > "$LOG/c2b.log" 2>&1; tail -3 "$LOG/c2b.log"
@@ -51,11 +54,18 @@ $RS analysis/rodent/C4b_arrays.R --resume > "$LOG/c4b.log" 2>&1; tail -10 "$LOG/
 step "C5 differential expression"
 $RS analysis/rodent/C5_de_counts.R --resume > "$LOG/c5.log" 2>&1; tail -10 "$LOG/c5.log"
 
+step "C5b DESeq2 sensitivity (count cells)"
+$RS analysis/rodent/C5b_deseq2.R --resume > "$LOG/c5b.log" 2>&1; tail -6 "$LOG/c5b.log"
+
 step "C7 signatures"
 python analysis/rodent/C7_signatures.py > "$LOG/c7.log" 2>&1; tail -3 "$LOG/c7.log"
 
 step "C8 overlap (F1)"
 python analysis/rodent/C8_overlap.py > "$LOG/c8.log" 2>&1; tail -25 "$LOG/c8.log"
+
+step "C7 + C8 with DESeq2 (sensitivity)"
+python analysis/rodent/C7_signatures.py --de deseq2 > "$LOG/c7_deseq2.log" 2>&1; tail -2 "$LOG/c7_deseq2.log"
+python analysis/rodent/C8_overlap.py --de deseq2 > "$LOG/c8_deseq2.log" 2>&1; tail -14 "$LOG/c8_deseq2.log"
 
 step "push reports"
 mkdir -p analysis/rodent/logs
@@ -64,7 +74,9 @@ git add analysis/rodent/logs
 git checkout -- analysis/rodent/C2b_download_log.tsv 2>/dev/null
 git add analysis/rodent/C3_check.tsv analysis/rodent/C3_samples.tsv analysis/rodent/C4a_cells.tsv analysis/rodent/C4a_samples_qc.tsv \
   analysis/rodent/C4b_cells.tsv analysis/rodent/C4c_cells.tsv analysis/rodent/C5_summary.tsv \
-  analysis/rodent/C7_signatures.tsv analysis/rodent/C8_overlap.tsv analysis/rodent/C8_E1_genes.tsv 2>/dev/null
-git commit -qm "Rodent pipeline run (Kaggle commit): C3b-C8" && git pull -q --rebase origin protocol-nd-ad-v1 && \
+  analysis/rodent/C7_signatures.tsv analysis/rodent/C8_overlap.tsv analysis/rodent/C8_E1_genes.tsv \
+  analysis/rodent/C5b_deseq2_summary.tsv analysis/rodent/C7_signatures_deseq2.tsv analysis/rodent/C8_overlap_deseq2.tsv \
+  analysis/rodent/C8_E1_genes_deseq2.tsv 2>/dev/null
+git commit -qm "Rodent pipeline run (Kaggle commit): C3b-C8, DESeq2 sensitivity" && git pull -q --rebase origin protocol-nd-ad-v1 && \
   git push -q origin protocol-nd-ad-v1 && git log --oneline -1
 step "done"

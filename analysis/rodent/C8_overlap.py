@@ -6,20 +6,24 @@ For each pair (nicotine paradigm signature x AD model-class signature, same spec
   Spearman correlation of the two combined Z over all shared genes (descriptive).
   Fewer than about 10 E1 genes -> the pair is marked for the pre-specified module-level fallback (WGCNA, later step).
 Run (Kaggle / server), from the repository root:   python analysis/rodent/C8_overlap.py
-Outputs: ~/ndad_data/overlap/<pair>.tsv.gz ; analysis/rodent/C8_overlap.tsv and C8_E1_genes.tsv (commit both)."""
+Outputs: ~/ndad_data/overlap/<pair>.tsv.gz ; analysis/rodent/C8_overlap.tsv and C8_E1_genes.tsv (commit both).
+DESeq2 sensitivity (after C7 --de deseq2):           python analysis/rodent/C8_overlap.py --de deseq2
+  -> analysis/rodent/C8_overlap_deseq2.tsv and C8_E1_genes_deseq2.tsv."""
 import os, sys
 import numpy as np
 import pandas as pd
 from scipy import stats
 
 HERE = os.path.dirname(os.path.abspath(__file__)) + "/"
-META = os.path.expanduser("~/ndad_data/meta")
-OUT = os.path.expanduser("~/ndad_data/overlap")
+DE = sys.argv[sys.argv.index("--de") + 1] if "--de" in sys.argv else "voom"  # voom (primary) | deseq2 (sensitivity)
+SFX = "" if DE == "voom" else "_" + DE
+META = os.path.expanduser("~/ndad_data/meta" + SFX)
+OUT = os.path.expanduser("~/ndad_data/overlap" + SFX)
 
 
 def main():
     os.makedirs(OUT, exist_ok=True)
-    S = pd.read_csv(HERE + "C7_signatures.tsv", sep="\t", dtype=str).fillna("")
+    S = pd.read_csv(HERE + f"C7_signatures{SFX}.tsv", sep="\t", dtype=str).fillna("")
     rows, e1 = [], []
     for (sp, tis), g in S.groupby(["Species", "Tissue"]):
         for n in g[g.Arm == "NIC"].itertuples():
@@ -49,9 +53,9 @@ def main():
                     e1.append({"Pair": pair, "symbol": r.symbol, "human": r.human, "Z_nic": round(r.Z_nic, 3), "Z_ad": round(r.Z_ad, 3),
                                "FDR_conj": r.FDR_conj, "FDR_conj_BY": r.FDR_conj_BY, "pattern": r.pattern})
                 print(f"{pair:70s} shared={len(M):6d}  E1={len(hit):4d}  rho={rho:.3f}", flush=True)
-    pd.DataFrame(rows).to_csv(HERE + "C8_overlap.tsv", sep="\t", index=False)
-    pd.DataFrame(e1).to_csv(HERE + "C8_E1_genes.tsv", sep="\t", index=False)
-    print(f"\nWritten: {HERE}C8_overlap.tsv ({len(rows)} pairs) and C8_E1_genes.tsv ({len(e1)} gene rows)")
+    pd.DataFrame(rows).to_csv(HERE + f"C8_overlap{SFX}.tsv", sep="\t", index=False)
+    pd.DataFrame(e1).to_csv(HERE + f"C8_E1_genes{SFX}.tsv", sep="\t", index=False)
+    print(f"\nWritten: {HERE}C8_overlap{SFX}.tsv ({len(rows)} pairs) and C8_E1_genes{SFX}.tsv ({len(e1)} gene rows; DE = {DE})")
 
 
 if __name__ == "__main__":

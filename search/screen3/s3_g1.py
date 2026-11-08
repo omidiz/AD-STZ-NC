@@ -233,3 +233,32 @@ for k in ["GSE59927", "GSE280272", "GSE157726", "SUPP:eLife24771-HIP"]:
 D3["CRA016632"].update(dec="INCL", code="")
 D3["CRA016632"]["note"] += " D-28: reinstated by the researcher (kept with the BATCH flag); tier stays R-3 (CPP only), secondary cell."
 D3["GSE59927"]["note"] += " D-28: kept by the researcher with the BATCH flag."
+
+# D-30 (researcher, 2026-11-08): a nicotine record whose regimen details (dose, route, schedule, withdrawal length) are not reported, and
+# whose authors have not replied, is included instead of kept pending when the depositors' own description rules out acute exposure.
+# Class and ND_tier take the most conservative reading of the documented design, the flag NOREG is set, and the result is named by that
+# tier; the pre-specified sensitivity analysis restricted to R-1/R-2 (protocol 4.1) removes these cells. Contact C-05 is no longer needed
+# for inclusion. GSE303257 stays pending: its description ('nicotine vs no nicotine') does not rule out acute exposure.
+FLAGS["NOREG"] = "Dose, route, schedule or withdrawal length not reported: conservative class and tier, removed by the R-1/R-2 sensitivity analysis (D-30)"
+Z30 = "cohort=Zhengzhou nicotine CPP (PRJNA1521358, PRJNA1533848)"
+T30 = "R-3 (CPP paradigm; dose, route, schedule and withdrawal length not reported; D-30)"
+CPP30 = "chronic nicotine in a CPP paradigm, tissue after CPP completion (dose, route and schedule not reported)"
+WD30 = "withdrawal after chronic nicotine in a CPP paradigm (withdrawal length not reported)"
+D3["PRJNA1533848"].update(dec="INCL", role="P", tier=T30, flags=D3["PRJNA1533848"]["flags"] + ["NOREG"],
+    design="C57BL/6 mice (sex and age not reported); chronic nicotine exposure in a conditioned place preference (CPP) paradigm vs saline, tissue after "
+           "CPP completion (N v S: HIP, PFC, SN, CPU; the VTA and NAc of the same animals are PRJNA1521358); withdrawal groups after CPP (NW v SW, six "
+           "regions); samples collected 2021-04-06 at CTQTC Zhengzhou; dose, route, schedule and withdrawal length not reported (BioProject descriptions)",
+    units="N v S 5 v 5 per region; NW v SW 5 v 6 per region; same animals across regions (one region per cell)",
+    note="D-30: included without the C-05 reply (BioProject: chronic nicotine in a CPP paradigm, with withdrawal groups, so not acute); conservative "
+         "class (Nic-CPP; Nic-withdrawal) and tier R-3; flag NOREG. Hippocampus: check the choroid-plexus panel (pilot run N1_HIP: Ttr 2,408 CPM).",
+    cells=[f"P:HIP|Nic-CPP:{CPP30}|saline|5|5|{Z30}", f"P:PFC|Nic-CPP:{CPP30}|saline|5|5|{Z30}", f"P:SN|Nic-CPP:{CPP30}|saline|5|5|{Z30}",
+           f"P:STR|Nic-CPP:{CPP30}|saline|5|5|caudate-putamen; {Z30}"]
+          + [f"P:{t}|Nic-withdrawal:{WD30}|saline withdrawal|6|5|{'caudate-putamen; ' if t == 'STR' else ''}{Z30}" for t in ("HIP", "PFC", "SN", "STR", "NAc", "VTA")])
+D3["PRJNA1521358"].update(dec="INCL", role="P", tier=T30, flags=D3["PRJNA1521358"]["flags"] + ["NOREG"],
+    design="Same experiment as PRJNA1533848 (animals N1-N5 and S1-S5, collected 2021-04-06): VTA and NAc after completion of a CPP paradigm with chronic "
+           "nicotine vs saline; dose, route and schedule not reported (BioProject description)",
+    note="D-30: included without the C-05 reply; companion of PRJNA1533848 (same animals, other regions); conservative class Nic-CPP and tier R-3; flag NOREG.",
+    cells=[f"P:VTA|Nic-CPP:{CPP30}|saline|5|5|{Z30}", f"P:NAc|Nic-CPP:{CPP30}|saline|5|5|{Z30}"])
+D3["PRJCA024389"].update(dec="INCL", tier="R-3 (chronic per the depositors; dose, route and duration not reported; D-30)",
+                         flags=D3["PRJCA024389"]["flags"] + ["NOREG"])
+D3["PRJCA024389"]["note"] += " D-30 (2026-11-08): included without the C-05 reply; conservative tier R-3; flag NOREG."

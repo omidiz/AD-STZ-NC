@@ -10,7 +10,10 @@ several rows of one gene -> the row with the highest mean expression; the human 
 One cell per study in a signature (a study's second cell in the same group is left out and listed).
 
 Run (Kaggle / server), from the repository root:   python analysis/rodent/C7_signatures.py
-Outputs: ~/ndad_data/meta/<signature>.tsv.gz ; analysis/rodent/C7_signatures.tsv (commit)."""
+Outputs: ~/ndad_data/meta/<signature>.tsv.gz ; analysis/rodent/C7_signatures.tsv (commit).
+DESeq2 sensitivity (protocol 9.1; after C5b):        python analysis/rodent/C7_signatures.py --de deseq2
+  the voom cells are read from de_deseq2.tsv.gz (array / value cells keep de.tsv.gz); outputs ~/ndad_data/meta_deseq2/ and
+  analysis/rodent/C7_signatures_deseq2.tsv."""
 import os, re, sys
 import numpy as np
 import pandas as pd
@@ -19,7 +22,9 @@ from scipy import stats
 HERE = os.path.dirname(os.path.abspath(__file__)) + "/"
 ROOT = HERE + "../../"
 CELLS = os.path.expanduser("~/ndad_data/cells")
-OUT = os.path.expanduser("~/ndad_data/meta")
+DE = sys.argv[sys.argv.index("--de") + 1] if "--de" in sys.argv else "voom"  # voom (primary) | deseq2 (sensitivity)
+SFX = "" if DE == "voom" else "_" + DE
+OUT = os.path.expanduser("~/ndad_data/meta" + SFX)
 
 
 def cell_table():
@@ -43,8 +48,10 @@ def gene_map(sp):
     return _maps[sp]
 
 
-def load_de(cid, sp):
-    d = pd.read_csv(os.path.join(CELLS, cid, "de.tsv.gz"), sep="\t")
+def load_de(cid, sp, method="voom"):
+    f = os.path.join(CELLS, cid, "de_deseq2.tsv.gz")
+    use = DE == "deseq2" and method == "voom" and os.path.exists(f)
+    d = pd.read_csv(f if use else os.path.join(CELLS, cid, "de.tsv.gz"), sep="\t")
     key2sym, sym2hs = gene_map(sp)
     k = d.gene.astype(str).str.replace(r"^([A-Z]{2,}_?\d+)\.\d+$", r"\1", regex=True).str.upper()  # ENSMUSG..1 / NM_..2 -> no version
     d["symbol"] = k.map(key2sym)
@@ -94,7 +101,7 @@ def main():
         g = g.sort_values("N_eff", key=lambda x: -x.astype(float))
         left = g[g.duplicated("StudyKey")]; g = g.drop_duplicates("StudyKey")
         name = f"{sp}__{tis}__{arm}__{cls}".replace("/", "-")
-        D = {r.Cell_id: load_de(r.Cell_id, sp) for r in g.itertuples()}
+        D = {r.Cell_id: load_de(r.Cell_id, sp, r.Method) for r in g.itertuples()}
         genes = sorted(set().union(*[d.index for d in D.values()]))
         cols = list(D)
         P_up = pd.DataFrame({c: D[c].P_up for c in cols}).reindex(genes)
@@ -132,8 +139,8 @@ def main():
                      if k >= 3 else ""})
         print(f"{name:45s} k={k:3d}  genes={int(use.sum()):6d}  FDR<0.05: {rows[-1]['FDR05']}", flush=True)
     S = pd.DataFrame(rows)
-    S.to_csv(HERE + "C7_signatures.tsv", sep="\t", index=False)
-    print(f"\nWritten: {HERE}C7_signatures.tsv ({len(S)} signatures)")
+    S.to_csv(HERE + f"C7_signatures{SFX}.tsv", sep="\t", index=False)
+    print(f"\nWritten: {HERE}C7_signatures{SFX}.tsv ({len(S)} signatures; DE = {DE})")
 
 
 if __name__ == "__main__":

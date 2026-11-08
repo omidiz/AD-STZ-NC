@@ -150,6 +150,16 @@ if __name__ == "__main__":
         ("D-28", "Accepted (researcher, 2026-10-29); protocol v1.6", "2026-10-29", "Nicotine records whose groups may be confounded with "
          "processing batch are kept with the BATCH flag instead of being excluded: CRA016632 (injections and VTA dissection done batch-wise by group) and "
          "GSE59927 (vehicle and nicotine arrays extracted on different dates). Exception to protocol 6.1."),
+        ("D-30", "Accepted (researcher, 2026-11-08)", "2026-11-08", "Nicotine records whose regimen details (dose, route, schedule, withdrawal "
+         "length) are not reported and whose authors have not replied are included instead of kept pending, when the depositors' own description "
+         "rules out acute exposure: class and ND_tier take the most conservative reading of the documented design, flag NOREG, and the pre-specified "
+         "R-1/R-2-only sensitivity analysis removes them. Applied to PRJNA1533848 and its companion PRJNA1521358 (same animals; chronic nicotine in a "
+         "CPP paradigm with withdrawal groups: Nic-CPP and Nic-withdrawal cells, R-3, primary-eligible) and PRJCA024389 (chronic nicotine, R-3). "
+         "GSE303257 stays pending (acute exposure not ruled out)."),
+        ("Registration timing", "Recorded (researcher, 2026-11-08)", "2026-11-08", "By the researcher's decision, OSF registration (P1) is deferred "
+         "and the rodent-arm analyses (C3-C8: DE, signatures, F1 overlap) were run on Kaggle from 2026-11-07, before registration and before the SAP "
+         "is locked (protocol 9; P1 and P3). This order is to be stated in the registration and in the paper; protocol text that says no DE has been "
+         "run is to be updated in the next version."),
         ("Second reviewer", "None available (researcher, 2026-10-29)", "2026-10-29", "Screens 1-3 are single-reviewer so far; to be reported as a "
          "limitation unless a second reviewer checks the decisions later."),
     ]:

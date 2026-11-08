@@ -1,4 +1,4 @@
-# C5 - differential expression per analysis cell, RNA-seq counts (protocol 8: limma-voom primary; DESeq2 sensitivity later).
+# C5 - differential expression per analysis cell, RNA-seq counts (protocol 9.1: limma-voom primary; DESeq2 sensitivity in C5b_deseq2.R).
 # Input: the cells C4a / C4c marked 'ready' (~/ndad_data/cells/<cell>/counts.tsv.gz + samples.tsv).
 # Per cell: counts -> filterByExpr -> TMM -> voom -> lmFit -> eBayes; log-scale values (arrays, ppm tables; C4b/C4c) -> limma-trend.
 # Contrast case v control.
