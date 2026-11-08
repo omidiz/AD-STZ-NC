@@ -1,0 +1,12 @@
+Sample	Group	GSM	GEO_char	Runs	Percent_mapped
+GSM4295012	case	GSM4295012	tissue: Hippocampus || strain: C57Bl/6J || gender: female || genotype: APP/PS1 transgenic (A+Tw) || diet: standard diet || batch: 1	SRR11015638;SRR11015639	91.97
+GSM4295021	case	GSM4295021	tissue: Hippocampus || strain: C57Bl/6J || gender: female || genotype: APP/PS1 transgenic (A+Tw) || diet: standard diet || batch: 1	SRR11015656;SRR11015657	94.48
+GSM4295038	case	GSM4295038	tissue: Hippocampus || strain: C57Bl/6J || gender: female || genotype: APP/PS1 transgenic (A+Tw) || diet: standard diet || batch: 1	SRR11015692;SRR11015691	92.14
+GSM4295040	case	GSM4295040	tissue: Hippocampus || strain: C57Bl/6J || gender: female || genotype: APP/PS1 transgenic (A+Tw) || diet: standard diet || batch: 0	SRR11015696;SRR11015695	92.17
+GSM4295046	case	GSM4295046	tissue: Hippocampus || strain: C57Bl/6J || gender: female || genotype: APP/PS1 transgenic (A+Tw) || diet: standard diet || batch: 1	SRR11015708;SRR11015707	94.45
+GSM4295013	control	GSM4295013	tissue: Hippocampus || strain: C57Bl/6J || gender: female || genotype: wild type || diet: standard diet || batch: 1	SRR11015640;SRR11015641	91.84
+GSM4295022	control	GSM4295022	tissue: Hippocampus || strain: C57Bl/6J || gender: female || genotype: wild type || diet: standard diet || batch: 0	SRR11015658;SRR11015659	93.78
+GSM4295023	control	GSM4295023	tissue: Hippocampus || strain: C57Bl/6J || gender: female || genotype: wild type || diet: standard diet || batch: 1	SRR11015660;SRR11015661	92.53
+GSM4295036	control	GSM4295036	tissue: Hippocampus || strain: C57Bl/6J || gender: female || genotype: wild type || diet: standard diet || batch: 1	SRR11015688;SRR11015687	91.29
+GSM4295037	control	GSM4295037	tissue: Hippocampus || strain: C57Bl/6J || gender: female || genotype: wild type || diet: standard diet || batch: 1	SRR11015690;SRR11015689	92.16
+GSM4295039	control	GSM4295039	tissue: Hippocampus || strain: C57Bl/6J || gender: female || genotype: wild type || diet: standard diet || batch: 0	SRR11015693;SRR11015694	93.99
