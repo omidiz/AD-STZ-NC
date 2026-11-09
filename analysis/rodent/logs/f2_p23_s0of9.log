@@ -1,0 +1,35 @@
+17:07:28 salmon 1.10.0
+17:07:28 shard 0/9: GSE169686:HIP (634 GB)
+17:07:28 1 cells selected, 0 already done, 1 to quantify
+17:07:33 building salmon index mouse
+17:11:05 index ready mouse
+17:40:40 GSE169686::GSM5212255                    done mapped 91.19% 1495 s  [1/66 samples, 0.6 h]
+18:03:22 GSE169686::GSM5212256                    done mapped 92.29% 1362 s  [2/66 samples, 0.9 h]
+18:26:07 GSE169686::GSM5212257                    done mapped 91.27% 1365 s  [3/66 samples, 1.3 h]
+18:51:25 GSE169686::GSM5212258                    done mapped 92.1% 1518 s  [4/66 samples, 1.7 h]
+19:16:55 GSE169686::GSM5212259                    done mapped 90.75% 1529 s  [5/66 samples, 2.2 h]
+19:48:15 GSE169686::GSM5212260                    done mapped 93.23% 1879 s  [6/66 samples, 2.7 h]
+20:12:24 GSE169686::GSM5212266                    done mapped 91.19% 1449 s  [7/66 samples, 3.1 h]
+20:40:36 GSE169686::GSM5212267                    done mapped 91.1% 1691 s  [8/66 samples, 3.6 h]
+21:06:21 GSE169686::GSM5212268                    done mapped 91.35% 1545 s  [9/66 samples, 4.0 h]
+21:28:55 GSE169686::GSM5212269                    done mapped 91.27% 1353 s  [10/66 samples, 4.4 h]
+21:57:08 GSE169686::GSM5212270                    done mapped 91.25% 1693 s  [11/66 samples, 4.8 h]
+22:20:21 GSE169686::GSM5212276                    done mapped 91.39% 1392 s  [12/66 samples, 5.2 h]
+22:47:30 GSE169686::GSM5212277                    done mapped 90.93% 1628 s  [13/66 samples, 5.7 h]
+23:12:04 GSE169686::GSM5212278                    done mapped 92.15% 1474 s  [14/66 samples, 6.1 h]
+23:37:15 GSE169686::GSM5212284                    done mapped 91.41% 1511 s  [15/66 samples, 6.5 h]
+00:00:39 GSE169686::GSM5212285                    done mapped 91.75% 1404 s  [16/66 samples, 6.9 h]
+00:23:59 GSE169686::GSM5212286                    done mapped 92.2% 1399 s  [17/66 samples, 7.3 h]
+00:50:11 GSE169686::GSM5212287                    done mapped 91.68% 1571 s  [18/66 samples, 7.7 h]
+01:12:59 GSE169686::GSM5212288                    done mapped 91.02% 1368 s  [19/66 samples, 8.1 h]
+01:40:19 GSE169686::GSM5212289                    done mapped 91.88% 1639 s  [20/66 samples, 8.5 h]
+02:02:02 GSE169686::GSM5212296                    done mapped 90.56% 1303 s  [21/66 samples, 8.9 h]
+02:25:38 GSE169686::GSM5212297                    done mapped 91.58% 1415 s  [22/66 samples, 9.3 h]
+02:49:21 GSE169686::GSM5212298                    done mapped 90.29% 1422 s  [23/66 samples, 9.7 h]
+02:50:55 download retry SRR14076231_2.fastq.gz Command '['/kaggle/temp/fenv/bin/aria2c', '-q', '-x', '8', '-s', '8', '-c', '--file-allocation=none', '--max-tries=10', '--retry-wait=10', '-d', '/kaggle/temp/fastq_work/dl', '-o', 'SRR14076231_2.fastq.gz', 'https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR140/031/SRR14076231/SRR14076231_2.fastq.gz']' returned non-zero exit status 22.
+03:12:14 GSE169686::GSM5212299                    done mapped 90.95% 1373 s  [24/66 samples, 10.1 h]
+03:12:14 time budget reached: no new downloads
+03:37:04 GSE169686::GSM5212300                    done mapped 91.11% 1489 s  [25/66 samples, 10.5 h]
+03:59:05 GSE169686::GSM5212301                    done mapped 88.14% 1321 s  [26/66 samples, 10.9 h]
+03:59:05 finished: 0 of 1 cells done; still pending: GSE169686__c1
+03:59:10 pushed: FASTQ stage QC (Kaggle)
