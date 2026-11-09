@@ -1,0 +1,2 @@
+Cell_id	Record	Species	Tissue	Class	n_control	n_case	Genes	Mapped_median	Mapped_min	Source	Status	Date
+PRJNA1533848__c3	PRJNA1533848	Mus musculus	SN	Nic-CPP	5	5	30806	89.9	88.7	FASTQ (ENA), salmon 1.10 + Ensembl 112, lengthScaledTPM	ready	2026-11-09
