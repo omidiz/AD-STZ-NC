@@ -2,3 +2,4 @@ Cell_id	Record	Species	Tissue	Class	n_control	n_case	Genes	Mapped_median	Mapped_
 GSE211983__c1	GSE211983	Mus musculus	PFC	Nic-repeated	4	4	27431	90.8	89.7	FASTQ (ENA), salmon 1.10 + Ensembl 112, lengthScaledTPM	ready	2026-11-08
 PRJNA910147__c1	PRJNA910147	Mus musculus	WB	Nic-repeated	3	3	31723	86.0	84.7	FASTQ (ENA), salmon 1.10 + Ensembl 112, lengthScaledTPM	ready	2026-11-08
 GSE47474__c1	GSE47474	Rattus norvegicus	HIP	Nic-repeated	12	12	25259	70.7	59.4	FASTQ (ENA), salmon 1.10 + Ensembl 112, lengthScaledTPM	ready	2026-11-08
+PRJNA1533848__c1	PRJNA1533848	Mus musculus	HIP	Nic-CPP	5	5	30027	88.9	88.3	FASTQ (ENA), salmon 1.10 + Ensembl 112, lengthScaledTPM	ready	2026-11-09
