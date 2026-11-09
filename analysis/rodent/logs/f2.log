@@ -1,0 +1,92 @@
+16:33:07 salmon 1.10.0
+16:33:07 9 cells selected, 0 already done, 9 to quantify
+16:33:13 building salmon index rat
+16:33:18 building salmon index mouse
+16:37:52 index ready rat
+16:39:14 index ready mouse
+16:48:56 GSE211983::GSM6506762                    done mapped 89.7% 582 s  [1/101 samples, 0.3 h]
+16:57:29 GSE211983::GSM6506763                    done mapped 89.98% 512 s  [2/101 samples, 0.4 h]
+17:01:01 download retry SRR21187851_1.fastq.gz MD5 mismatch SRR21187851_1.fastq.gz
+17:01:26 download retry SRR21187851_1.fastq.gz MD5 mismatch SRR21187851_1.fastq.gz
+17:06:37 GSE211983::GSM6506764                    done mapped 90.56% 548 s  [3/101 samples, 0.6 h]
+17:15:25 GSE211983::GSM6506765                    done mapped 91.47% 527 s  [4/101 samples, 0.7 h]
+17:25:17 GSE211983::GSM6506766                    done mapped 91.11% 592 s  [5/101 samples, 0.9 h]
+17:34:08 GSE211983::GSM6506767                    done mapped 91.03% 530 s  [6/101 samples, 1.0 h]
+17:43:06 GSE211983::GSM6506768                    done mapped 91.89% 537 s  [7/101 samples, 1.2 h]
+17:52:01 GSE211983::GSM6506769                    done mapped 90.02% 534 s  [8/101 samples, 1.3 h]
+17:52:05 cell ready: GSE211983__c1 8 samples x 27431 genes
+17:52:08 pushed: FASTQ cell GSE211983__c1 (salmon gene counts, Kaggle)
+18:09:28 PRJNA910147::C3                          done mapped 84.7% 1039 s  [9/101 samples, 1.6 h]
+18:26:59 PRJNA910147::N3                          done mapped 86.25% 1050 s  [10/101 samples, 1.9 h]
+18:44:19 PRJNA910147::N2                          done mapped 86.29% 1040 s  [11/101 samples, 2.2 h]
+18:45:20 download retry SRR22576532.fastq.gz MD5 mismatch SRR22576532.fastq.gz
+18:45:57 download retry SRR22576532.fastq.gz MD5 mismatch SRR22576532.fastq.gz
+19:24:11 PRJNA910147::C2                          done mapped 85.6% 1075 s  [12/101 samples, 2.9 h]
+19:42:06 PRJNA910147::C1                          done mapped 86.81% 974 s  [13/101 samples, 3.1 h]
+20:01:42 PRJNA910147::N1                          done mapped 85.69% 1001 s  [14/101 samples, 3.5 h]
+20:01:46 cell ready: PRJNA910147__c1 6 samples x 31723 genes
+20:01:48 pushed: FASTQ cell PRJNA910147__c1 (salmon gene counts, Kaggle)
+20:05:48 GSE47474::GSM1150762                     done mapped 65.3% 240 s  [15/101 samples, 3.5 h]
+20:10:10 GSE47474::GSM1150763                     done mapped 63.67% 261 s  [16/101 samples, 3.6 h]
+20:14:40 GSE47474::GSM1150770                     done mapped 73.74% 270 s  [17/101 samples, 3.7 h]
+20:19:40 GSE47474::GSM1150771                     done mapped 68.11% 299 s  [18/101 samples, 3.8 h]
+20:24:54 GSE47474::GSM1150772                     done mapped 73.56% 246 s  [19/101 samples, 3.9 h]
+20:29:23 GSE47474::GSM1150773                     done mapped 73.76% 245 s  [20/101 samples, 3.9 h]
+20:33:13 download retry SRR869021_1.fastq.gz MD5 mismatch SRR869021_1.fastq.gz
+20:33:32 GSE47474::GSM1150774                     done mapped 70.49% 244 s  [21/101 samples, 4.0 h]
+20:33:38 download retry SRR869021_1.fastq.gz MD5 mismatch SRR869021_1.fastq.gz
+20:45:33 GSE47474::GSM1150775                     done mapped 70.98% 318 s  [22/101 samples, 4.2 h]
+20:51:50 GSE47474::GSM1150776                     done mapped 73.14% 309 s  [23/101 samples, 4.3 h]
+20:56:38 GSE47474::GSM1150777                     done mapped 68.74% 272 s  [24/101 samples, 4.4 h]
+21:02:43 GSE47474::GSM1150778                     done mapped 69.49% 265 s  [25/101 samples, 4.5 h]
+21:08:08 GSE47474::GSM1150779                     done mapped 71.86% 263 s  [26/101 samples, 4.6 h]
+21:13:59 GSE47474::GSM1150764                     done mapped 60.88% 241 s  [27/101 samples, 4.7 h]
+21:19:16 GSE47474::GSM1150765                     done mapped 59.4% 225 s  [28/101 samples, 4.8 h]
+21:24:37 GSE47474::GSM1150766                     done mapped 59.79% 210 s  [29/101 samples, 4.9 h]
+21:26:06 download retry SRR869013_2.fastq.gz MD5 mismatch SRR869013_2.fastq.gz
+21:26:36 download retry SRR869013_2.fastq.gz MD5 mismatch SRR869013_2.fastq.gz
+21:33:37 GSE47474::GSM1150767                     done mapped 61.06% 229 s  [30/101 samples, 5.0 h]
+21:38:39 GSE47474::GSM1150768                     done mapped 61.36% 208 s  [31/101 samples, 5.1 h]
+21:45:01 GSE47474::GSM1150769                     done mapped 70.86% 246 s  [32/101 samples, 5.2 h]
+21:49:25 GSE47474::GSM1150782                     done mapped 72.03% 212 s  [33/101 samples, 5.3 h]
+21:53:19 GSE47474::GSM1150783                     done mapped 70.52% 193 s  [34/101 samples, 5.3 h]
+21:59:36 GSE47474::GSM1150780                     done mapped 71.86% 257 s  [35/101 samples, 5.4 h]
+22:03:32 GSE47474::GSM1150781                     done mapped 73.56% 236 s  [36/101 samples, 5.5 h]
+22:07:18 GSE47474::GSM1150784                     done mapped 73.23% 225 s  [37/101 samples, 5.6 h]
+22:11:07 GSE47474::GSM1150785                     done mapped 74.22% 224 s  [38/101 samples, 5.6 h]
+22:11:13 cell ready: GSE47474__c1 24 samples x 25259 genes
+22:11:16 pushed: FASTQ cell GSE47474__c1 (salmon gene counts, Kaggle)
+22:33:32 PRJNA1533848::SRR40811301                done mapped 88.84% 738 s  [39/101 samples, 6.0 h]
+22:48:59 PRJNA1533848::SRR40811345                done mapped 88.64% 779 s  [40/101 samples, 6.3 h]
+23:03:19 PRJNA1533848::SRR40811339                done mapped 89.4% 783 s  [41/101 samples, 6.5 h]
+23:17:54 PRJNA1533848::SRR40811343                done mapped 89.01% 788 s  [42/101 samples, 6.7 h]
+23:24:31 download retry SRR40811385_1.fastq.gz MD5 mismatch SRR40811385_1.fastq.gz
+23:25:01 download retry SRR40811385_1.fastq.gz MD5 mismatch SRR40811385_1.fastq.gz
+23:33:22 PRJNA1533848::SRR40811381                done mapped 88.5% 928 s  [43/101 samples, 7.0 h]
+23:38:01 download retry SRR40811385_2.fastq.gz MD5 mismatch SRR40811385_2.fastq.gz
+23:38:32 download retry SRR40811385_2.fastq.gz MD5 mismatch SRR40811385_2.fastq.gz
+23:58:02 PRJNA1533848::SRR40811385                done mapped 90.49% 755 s  [44/101 samples, 7.4 h]
+00:10:23 PRJNA1533848::SRR40811395                done mapped 88.73% 740 s  [45/101 samples, 7.6 h]
+00:21:48 PRJNA1533848::SRR40811326                done mapped 88.95% 663 s  [46/101 samples, 7.8 h]
+00:36:07 PRJNA1533848::SRR40811330                done mapped 88.33% 824 s  [47/101 samples, 8.1 h]
+00:50:23 PRJNA1533848::SRR40811335                done mapped 89.03% 784 s  [48/101 samples, 8.3 h]
+00:50:29 cell ready: PRJNA1533848__c1 10 samples x 30027 genes
+00:50:32 pushed: FASTQ cell PRJNA1533848__c1 (salmon gene counts, Kaggle)
+01:03:08 PRJNA1533848::SRR40811340                done mapped 87.65% 756 s  [49/101 samples, 8.5 h]
+01:16:08 PRJNA1533848::SRR40811344                done mapped 88.82% 779 s  [50/101 samples, 8.7 h]
+01:27:14 PRJNA1533848::SRR40811327                done mapped 87.32% 666 s  [51/101 samples, 8.9 h]
+01:40:06 PRJNA1533848::SRR40811396                done mapped 88.0% 771 s  [52/101 samples, 9.1 h]
+01:53:24 PRJNA1533848::SRR40811312                done mapped 88.39% 797 s  [53/101 samples, 9.3 h]
+02:04:29 download retry SRR40811386_2.fastq.gz MD5 mismatch SRR40811386_2.fastq.gz
+02:04:59 download retry SRR40811386_2.fastq.gz MD5 mismatch SRR40811386_2.fastq.gz
+02:06:36 PRJNA1533848::SRR40811356                done mapped 87.76% 792 s  [54/101 samples, 9.6 h]
+02:18:59 PRJNA1533848::SRR40811382                done mapped 88.08% 742 s  [55/101 samples, 9.8 h]
+02:31:57 PRJNA1533848::SRR40811386                done mapped 88.31% 777 s  [56/101 samples, 10.0 h]
+02:45:33 PRJNA1533848::SRR40811331                done mapped 88.05% 816 s  [57/101 samples, 10.2 h]
+02:45:34 time budget reached: no new downloads
+02:55:39 PRJNA1533848::SRR40811336                done mapped 88.8% 605 s  [58/101 samples, 10.4 h]
+02:55:45 cell ready: PRJNA1533848__c4 10 samples x 30182 genes
+02:55:48 pushed: FASTQ cell PRJNA1533848__c4 (salmon gene counts, Kaggle)
+03:06:06 PRJNA1533848::SRR40811325                done mapped 89.31% 617 s  [59/101 samples, 10.5 h]
+03:06:06 finished: 5 of 9 cells done; still pending: PRJNA1533848__c2, PRJNA1533848__c6, PRJNA1533848__c5, PRJNA1533848__c8
+03:06:08 pushed: FASTQ stage QC (Kaggle)
