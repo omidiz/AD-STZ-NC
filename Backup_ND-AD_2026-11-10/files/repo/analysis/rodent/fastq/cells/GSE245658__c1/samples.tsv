@@ -1,0 +1,9 @@
+Sample	Group	GSM	GEO_char	Runs	Percent_mapped
+GSM7846565	case	GSM7846565	tissue: hippocampus || genotype: 5xFAD	SRR26419158	73.81
+GSM7846566	case	GSM7846566	tissue: hippocampus || genotype: 5xFAD	SRR26419157	70.54
+GSM7846567	case	GSM7846567	tissue: hippocampus || genotype: 5xFAD	SRR26419156	61.26
+GSM7846568	case	GSM7846568	tissue: hippocampus || genotype: 5xFAD	SRR26419155	74.78
+GSM7846561	control	GSM7846561	tissue: hippocampus || genotype: WT	SRR26419162	72.25
+GSM7846562	control	GSM7846562	tissue: hippocampus || genotype: WT	SRR26419161	76.35
+GSM7846563	control	GSM7846563	tissue: hippocampus || genotype: WT	SRR26419160	73.39
+GSM7846564	control	GSM7846564	tissue: hippocampus || genotype: WT	SRR26419159	72.5

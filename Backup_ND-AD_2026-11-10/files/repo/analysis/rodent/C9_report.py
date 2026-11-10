@@ -1,0 +1,205 @@
+"""C9 - figures and a one-page report of a rodent run (descriptive only: no new test, nothing here changes a result).
+Inputs (written earlier in the same run): C5_summary.tsv, C5b_deseq2_summary.tsv, C7_signatures.tsv, C8_overlap.tsv (+ _deseq2),
+C4a_samples_qc.tsv, ~/ndad_data/meta/<signature>.tsv.gz, ~/ndad_data/overlap/<pair>.tsv.gz, ~/ndad_data/cells/<cell>/de.tsv.gz.
+Figures (PNG) go to analysis/rodent/report/ together with README.md, which shows them on GitHub:
+  01 overview  : (a) genes at FDR < 0.05 per signature (with k); (b) E1 genes per F1 pair (voom and DESeq2), Spearman rho per pair
+  02 F1 scatter: one per pair, combined Z of the nicotine signature v combined Z of the AD signature, E1 genes marked
+                 (concordant / discordant) and labelled, E1 counts per direction quadrant
+  03 Venn      : per pair, genes at FDR < 0.05 in each signature and in both (descriptive; the F1 test is the conjunction in 02)
+  04 volcano   : one per primary nicotine cell (single study): log2FC v -log10 p, FDR < 0.05 marked, top genes labelled
+  05 voom v DESeq2 per count cell (sensitivity, protocol 9.1)
+  06 QC        : library sizes, outlier flags and sex mismatches per cell (C4a)
+Run (Kaggle / server), from the repository root:   python analysis/rodent/C9_report.py"""
+import glob, importlib.util, os, sys
+from datetime import date
+import numpy as np
+import pandas as pd
+import matplotlib
+matplotlib.use("Agg")
+import matplotlib.pyplot as plt
+from matplotlib.patches import Circle
+
+HERE = os.path.dirname(os.path.abspath(__file__)) + "/"
+REP = HERE + "report/"
+META = os.path.expanduser("~/ndad_data/meta")
+OVL = os.path.expanduser("~/ndad_data/overlap")
+CONC, DISC, UP, DOWN, GREY = "#D55E00", "#0072B2", "#CC3311", "#0077BB", "#BBBBBB"  # colour-blind-safe pairs
+plt.rcParams.update({"font.size": 9, "axes.spines.top": False, "axes.spines.right": False, "figure.dpi": 110})
+spec = importlib.util.spec_from_file_location("c7", HERE + "C7_signatures.py"); C7 = importlib.util.module_from_spec(spec)
+sys.argv = [a for a in sys.argv if a != "--de"]; spec.loader.exec_module(C7)  # voom tables, gene maps and the cell table of C7
+FIGS = []  # (file, caption) for README.md
+
+
+def tsv(name):
+    return pd.read_csv(HERE + name, sep="\t", dtype=str).fillna("") if os.path.exists(HERE + name) else pd.DataFrame()
+
+
+def save(fig, name, caption):
+    fig.savefig(REP + name, bbox_inches="tight"); plt.close(fig)
+    FIGS.append((name, caption)); print("  ", name, flush=True)
+
+
+def safe(s):
+    return s.replace("/", "-").replace(" ", "_")
+
+
+def overview(S, O, Od):
+    S = S.assign(F=pd.to_numeric(S.FDR05, errors="coerce").fillna(0), k=S.k.astype(int)).sort_values(["Arm", "Signature"])
+    fig, ax = plt.subplots(figsize=(8, 0.22 * len(S) + 1.2))
+    y = np.arange(len(S))
+    ax.barh(y, np.log10(S.F + 1), color=np.where(S.Arm == "NIC", CONC, "#777777"))
+    ax.set_yticks(y, [f"{s}  (k={k})" for s, k in zip(S.Signature, S.k)], fontsize=7); ax.invert_yaxis()
+    ax.set_xlabel("log10(1 + genes at FDR < 0.05)"); ax.set_title("C7 signatures (orange = nicotine, grey = AD model; k = studies)")
+    save(fig, "01a_signatures.png", "C7 signatures: genes at FDR < 0.05 per signature (k = number of studies; k = 1 is a single-study signature).")
+    if not len(O):
+        return
+    O = O.assign(E=O.E1_BH.astype(int), r=pd.to_numeric(O.Spearman_Z, errors="coerce"))
+    fig, ax = plt.subplots(1, 2, figsize=(12, 0.3 * len(O) + 1.5), gridspec_kw={"width_ratios": [1.2, 0.8]})
+    y = np.arange(len(O)); h = 0.4
+    ax[0].barh(y - h / 2, O.E, h, color=CONC, label="E1 (voom, primary)")
+    if len(Od):
+        ax[0].barh(y + h / 2, O.Pair.map(dict(zip(Od.Pair, Od.E1_BH.astype(int)))).fillna(0), h, color=DISC, label="E1 (DESeq2 sensitivity)")
+    ax[0].set_yticks(y, O.Pair.str.replace("__x__", " x "), fontsize=7); ax[0].invert_yaxis(); ax[0].legend(fontsize=7, frameon=False)
+    ax[0].axvline(10, color="#999999", ls=":", lw=1); ax[0].set_xlabel("E1 genes (conjunction BH-FDR < 0.05); dotted = fallback threshold 10")
+    ax[0].set_title("C8 F1 overlap per pair")
+    ax[1].barh(y, O.r, color=np.where(O.r > 0, CONC, DISC)); ax[1].axvline(0, color="#333333", lw=0.8)
+    ax[1].set_yticks(y, []); ax[1].invert_yaxis(); ax[1].set_xlabel("Spearman rho of the two Z (descriptive)")
+    ax[1].set_title("Genome-wide direction (orange +, blue -)")
+    save(fig, "01b_F1_pairs.png", "C8 F1 pairs: E1 genes per pair (voom and DESeq2) and the Spearman correlation of the two signatures "
+         "(descriptive; inter-gene correlation inflates it).")
+
+
+def scatter(O):
+    for r in O.itertuples():
+        f = os.path.join(OVL, r.Pair + ".tsv.gz")
+        if not os.path.exists(f):
+            continue
+        M = pd.read_csv(f, sep="\t")
+        hit = M[M.FDR_conj < 0.05]
+        fig, ax = plt.subplots(figsize=(6.4, 5.6))
+        ax.scatter(M.Z_nic, M.Z_ad, s=3, c=GREY, alpha=0.5, lw=0, rasterized=True)
+        ax.scatter(hit.Z_nic, hit.Z_ad, s=14, c=np.where(hit.concordant, CONC, DISC), lw=0)
+        for g in hit.nsmallest(15, "P_conj").itertuples():
+            ax.annotate(g.symbol, (g.Z_nic, g.Z_ad), fontsize=7, xytext=(3, 2), textcoords="offset points")
+        ax.axhline(0, color="#555555", lw=0.6); ax.axvline(0, color="#555555", lw=0.6)
+        q = hit.pattern.value_counts()
+        for (x, y_, lab) in [(0.98, 0.98, "up/up"), (0.02, 0.02, "down/down"), (0.98, 0.02, "up/down"), (0.02, 0.98, "down/up")]:
+            ax.text(x, y_, f"{lab}: {q.get(lab, 0)}", transform=ax.transAxes, ha="right" if x > 0.5 else "left",
+                    va="top" if y_ > 0.5 else "bottom", fontsize=8, color="#333333")
+        ax.set_xlabel(f"Z nicotine ({r.Nicotine}, k={r.k_nic})"); ax.set_ylabel(f"Z AD model ({r.AD_class}, k={r.k_ad})")
+        ax.set_title(f"{r.Species} {r.Tissue}: {r.Nicotine} x {r.AD_class}\nshared genes {r.Shared_genes}, E1 {len(hit)} "
+                     f"(orange concordant {int(hit.concordant.sum())}, blue discordant {int((~hit.concordant).sum())}), rho {r.Spearman_Z}",
+                     fontsize=9)
+        save(fig, f"02_F1_{safe(r.Pair)}.png", f"F1 scatter, {r.Species} {r.Tissue}, {r.Nicotine} x {r.AD_class}: each dot a gene; "
+             "coloured = E1 (conjunction BH-FDR < 0.05); quadrant counts = E1 genes per direction pattern (nicotine/AD).")
+
+
+def venn(O):
+    if not len(O):
+        return
+    nc = 4; nr = int(np.ceil(len(O) / nc))
+    fig, axs = plt.subplots(nr, nc, figsize=(4 * nc, 3.2 * nr)); axs = np.atleast_1d(axs).ravel()
+    for ax, r in zip(axs, O.itertuples()):
+        ax.set_axis_off(); ax.set_xlim(0, 4); ax.set_ylim(0, 3); ax.set_aspect("equal")
+        fn = os.path.join(META, f"{r.Species}__{r.Tissue}__NIC__{r.Nicotine}".replace("/", "-") + ".tsv.gz")
+        fa = os.path.join(META, f"{r.Species}__{r.Tissue}__AD__{r.AD_class}".replace("/", "-") + ".tsv.gz")
+        if not (os.path.exists(fn) and os.path.exists(fa)):
+            continue
+        N = pd.read_csv(fn, sep="\t").dropna(subset=["FDR"]); A = pd.read_csv(fa, sep="\t").dropna(subset=["FDR"])
+        M = N.merge(A, on="symbol", suffixes=("_n", "_a"))
+        sn, sa = M.FDR_n < 0.05, M.FDR_a < 0.05
+        both = M[sn & sa]; conc = int((np.sign(both.Z_n) == np.sign(both.Z_a)).sum())
+        ax.add_patch(Circle((1.5, 1.4), 1.0, color=CONC, alpha=0.35)); ax.add_patch(Circle((2.5, 1.4), 1.0, color="#777777", alpha=0.35))
+        ax.text(1.05, 1.4, str(int((sn & ~sa).sum())), ha="center", va="center", fontsize=11)
+        ax.text(2.0, 1.4, str(len(both)), ha="center", va="center", fontsize=11, weight="bold")
+        ax.text(2.95, 1.4, str(int((sa & ~sn).sum())), ha="center", va="center", fontsize=11)
+        ax.text(2.0, 0.15, f"in both: {conc} same direction, {len(both) - conc} opposite", ha="center", fontsize=7)
+        ax.text(2.0, 2.75, f"{r.Species} {r.Tissue}\n{r.Nicotine} (orange) x {r.AD_class} (grey)", ha="center", va="top", fontsize=8)
+    for ax in axs[len(O):]:
+        ax.set_axis_off()
+    save(fig, "03_venn_FDR05.png", "Venn diagrams (descriptive only): genes at FDR < 0.05 in the nicotine signature, in the AD signature, "
+         "and in both, among the genes measured in both. Two separately thresholded lists are not the F1 test (protocol 9.3); see 02.")
+
+
+def volcano(C, R5):
+    R5 = R5[R5.Status == "done"]
+    P = C[(C.Arm == "NIC") & C.Cell_role.str.startswith("Primary") & C.Cell_id.isin(R5.Cell_id)]
+    meth = dict(zip(R5.Cell_id, R5.Method if "Method" in R5 else ["voom"] * len(R5)))
+    for r in P.itertuples():
+        try:
+            d = C7.load_de(r.Cell_id, r.Sp, meth.get(r.Cell_id, "voom"))
+        except Exception as e:  # noqa: BLE001
+            print("   volcano skipped", r.Cell_id, e); continue
+        y = -np.log10(d.P.clip(lower=1e-300)); sig = d.FDR < 0.05
+        fig, ax = plt.subplots(figsize=(6, 5))
+        ax.scatter(d.logFC[~sig], y[~sig], s=3, c=GREY, lw=0, rasterized=True)
+        ax.scatter(d.logFC[sig], y[sig], s=8, c=np.where(d.logFC[sig] > 0, UP, DOWN), lw=0)
+        for g in d.assign(y=y).nsmallest(10, "P").itertuples():
+            ax.annotate(g.Index, (g.logFC, g.y), fontsize=7, xytext=(3, 2), textcoords="offset points")
+        ax.set_xlabel("log2 fold change (nicotine v control)"); ax.set_ylabel("-log10 p")
+        n0, n1 = R5.set_index("Cell_id").loc[r.Cell_id, ["n_control", "n_case"]]
+        ax.set_title(f"{r.Cell_id}: {r.Species.split()[0][:1]}. {r.Species.split()[-1]} {r.Tissue_code}, {r.Class}\n"
+                     f"{n0} v {n1}, {meth.get(r.Cell_id, 'voom')}; FDR < 0.05: {int(sig.sum())} (red up, blue down)", fontsize=9)
+        save(fig, f"04_volcano_{safe(r.Cell_id)}.png", f"Volcano, {r.Cell_id} ({r.Tissue_code}, {r.Class}; single study).")
+
+
+def deseq2(R5b):
+    ok = R5b[R5b.Status == "done"].copy() if len(R5b) else R5b
+    if not len(ok):
+        return
+    for c in ("rho_stat", "top500_same_sign", "FDR05_voom", "FDR05_deseq2"):
+        ok[c] = pd.to_numeric(ok[c], errors="coerce")
+    fig, ax = plt.subplots(1, 3, figsize=(14, 4))
+    ax[0].hist(ok.rho_stat.dropna(), bins=30, color=DISC); ax[0].set_xlabel("Spearman rho, voom t v DESeq2 Wald statistic")
+    ax[0].set_title(f"Agreement per cell (n = {len(ok)}; median {ok.rho_stat.median():.3f})")
+    ax[1].hist(ok.top500_same_sign.dropna(), bins=30, color=CONC); ax[1].set_xlabel("share of the voom top-500 genes with the same sign")
+    ax[1].set_title("Direction of the top genes")
+    lim = np.log10(1 + max(ok.FDR05_voom.max(), ok.FDR05_deseq2.max(), 1))
+    ax[2].scatter(np.log10(1 + ok.FDR05_voom), np.log10(1 + ok.FDR05_deseq2), s=10, c="#444444")
+    ax[2].plot([0, lim], [0, lim], color="#999999", ls=":"); ax[2].set_xlabel("log10(1 + genes at FDR < 0.05), voom")
+    ax[2].set_ylabel("log10(1 + genes at FDR < 0.05), DESeq2"); ax[2].set_title("Number of significant genes")
+    save(fig, "05_voom_v_DESeq2.png", "DESeq2 sensitivity analysis (protocol 9.1): agreement with limma-voom per RNA-seq count cell.")
+
+
+def qc(Q):
+    if not len(Q):
+        return
+    Q = Q.assign(L=pd.to_numeric(Q.Library, errors="coerce"), out=Q.Outlier_flag.eq("True"), sx=Q.Sex_mismatch.eq("True"))
+    g = Q.groupby("Cell_id").agg(n=("Sample", "size"), out=("out", "sum"), sx=("sx", "sum")).reset_index()
+    flag = g[(g.out > 0) | (g.sx > 0)].sort_values(["out", "sx"], ascending=False).head(40)
+    fig, ax = plt.subplots(1, 2, figsize=(14, max(4, 0.2 * len(flag) + 1.5)), gridspec_kw={"width_ratios": [1, 1.3]})
+    ax[0].hist(np.log10(Q.L.dropna().clip(lower=1)), bins=50, color="#777777")
+    ax[0].set_xlabel("log10 library size (reads counted per sample)")
+    ax[0].set_title(f"{len(Q)} samples in {Q.Cell_id.nunique()} count cells; outlier flags {int(Q.out.sum())}, sex mismatches {int(Q.sx.sum())}")
+    y = np.arange(len(flag))
+    ax[1].barh(y - 0.2, flag.out, 0.4, color=CONC, label="outlier flags"); ax[1].barh(y + 0.2, flag.sx, 0.4, color=DISC, label="sex mismatches")
+    ax[1].set_yticks(y, [f"{c} (n={n})" for c, n in zip(flag.Cell_id, flag.n)], fontsize=7); ax[1].invert_yaxis()
+    ax[1].legend(fontsize=7, frameon=False); ax[1].set_title("Cells with flagged samples (up to 40; no sample is removed automatically)")
+    save(fig, "06_QC_samples.png", "Sample QC of the count cells (C4a): library sizes; outlier flags (median correlation below the cell "
+         "median - 4 MAD) and sex mismatches (Xist / Y genes v metadata). Flags are reviewed, not applied automatically (protocol 8.2).")
+
+
+def main():
+    os.makedirs(REP, exist_ok=True)
+    for f in glob.glob(REP + "*.png"):
+        os.remove(f)
+    S, O, Od = tsv("C7_signatures.tsv"), tsv("C8_overlap.tsv"), tsv("C8_overlap_deseq2.tsv")
+    R5, R5b, Q = tsv("C5_summary.tsv"), tsv("C5b_deseq2_summary.tsv"), tsv("C4a_samples_qc.tsv")
+    C = C7.cell_table()
+    for step, fn in [("overview", lambda: overview(S, O, Od)), ("F1 scatter", lambda: scatter(O)), ("Venn", lambda: venn(O)),
+                     ("volcano", lambda: volcano(C, R5)), ("voom v DESeq2", lambda: deseq2(R5b)), ("QC", lambda: qc(Q))]:
+        print(step, flush=True)
+        try:
+            fn()
+        except Exception as e:  # noqa: BLE001  one failing figure must not stop the report
+            print("   FAILED:", step, e, flush=True)
+    with open(REP + "README.md", "w") as h:
+        h.write(f"# Rodent arm: figures of the latest run ({date.today()})\n\nDescriptive figures made by `analysis/rodent/C9_report.py` "
+                "from the tables of this run (C4a, C5, C5b, C7, C8). Main results are in the TSV tables of `analysis/rodent/`.\n\n")
+        for f, cap in FIGS:
+            h.write(f"### {f[:-4]}\n{cap}\n\n![{f}]({f})\n\n")
+    print(f"\nWritten: {REP} ({len(FIGS)} figures + README.md)")
+
+
+if __name__ == "__main__":
+    sys.exit(main())

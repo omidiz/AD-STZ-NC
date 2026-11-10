@@ -1,0 +1,189 @@
+[
+ {
+  "id": "C-05",
+  "kind": "reminder",
+  "who": "Prof. Hongwei Hou, Dr. Huan Chen",
+  "org": "Beijing Life Science Academy",
+  "records": "PMID 41236580 · PRJNA1533848 / PRJNA1521358 · PMID 42833611 · PMID 42843638 · PMID 39244085",
+  "to": [
+   "qsfctc@163.com",
+   "hunny_ch@163.com"
+  ],
+  "cc": [],
+  "thread": "to:qsfctc@163.com",
+  "src": "رشتهٔ ۲۲ اکتبر؛ آدرس‌ها در PubMed 2026 تأیید شد",
+  "note": "سه مقالهٔ آخر (۳ تا ۵) پرسش تازه‌اند و به همین یادآوری اضافه شده‌اند.",
+  "body": "Dear Prof. Hou and Dr. Chen,\n\nI hope you are well. I am following up on my email of 22 October, and I would also like to ask about three related studies from your group.\n\nFrom my earlier message:\n\n1. \"Nicotine Improves Memory Impairment in Aged Rats Through Enhanced Mitochondrial Homeostasis\" (Mol Neurobiol 2025; PMID 41236580): raw data (FASTQ or raw counts) and a sample sheet for the aged control and aged nicotine groups, the vehicle schedule of the controls, and the interval from the last dose to tissue collection.\n\n2. BioProjects PRJNA1533848 and PRJNA1521358 (nicotine conditioned place preference): strain, sex and age; nicotine dose, route and number of CPP days; length of the withdrawal period; whether the same mice were used for all brain regions; the additional SW_HIP library; and the linked publication.\n\nNew questions:\n\n3. \"Route-dependent behavioral, dopaminergic, and transcriptomic adaptations to nicotine aerosol inhalation and systemic injection in male mice\" (Neuropharmacology 2026; PMID 42833611): the accession, or raw counts with a sample sheet, for the VTA and NAc data; the number of animals per group; and the control used for the aerosol arm (nicotine-free aerosol or room air).\n\n4. \"Spatial Lipidomics and Transcriptomics Reveal Nicotine-Mediated Restoration of Lipid Homeostasis in Parkinson's Disease\" (J Lipid Res 2026; PMID 42843638): BioProject PRJNA1458337 is not public yet. Could it be released, or could you share raw counts and a sample sheet for the MPTP and MPTP + nicotine groups (substantia nigra)?\n\n5. \"Nicotine-induced transcriptional changes and mitochondrial dysfunction in the ventral tegmental area revealed by single-nucleus transcriptomics\" (J Genet Genomics 2024; PMID 39244085): is GSA project PRJCA018156 (25 single-nucleus samples from the VTA labelled Pre, Addicting and Post) the dataset of this paper? Which samples are the nicotine-naive or saline controls, and how are the three phases defined?\n\nThe data will be used only for this meta-analysis, will not be shared further, and your studies will be cited. We are happy to sign a data-use agreement if needed.\n\nThank you very much for your time.\n\nBest regards,\nHossein Omidi\nUniversity of Tehran"
+ },
+ {
+  "id": "C-06",
+  "kind": "reminder",
+  "who": "Dr. Jufang Hao",
+  "org": "Staff Development Institute, China National Tobacco Corporation, Zhengzhou",
+  "records": "PMID 40620832 · PMID 40735940",
+  "to": [],
+  "cc": [
+   "yingwumei@zzu.edu.cn",
+   "95204601@qq.com"
+  ],
+  "thread": "in:sent (jufang OR theobromine)",
+  "src": "رشتهٔ ۲۲ اکتبر؛ آدرس‌های Cc از متن کامل مقالهٔ مخچه (Europe PMC)",
+  "note": "در Reply all این دو آدرس را به Cc اضافه کنید: Dr. Yingwu Mei و Dr. Qi Zhang.",
+  "body": "Dear Dr. Hao,\n\nI hope you are well. I am following up on my email of 22 October about your study \"Theobromine prevents affective symptoms of nicotine withdrawal by modulating the neuroendocrine and immune systems, as well as the glutathione mechanism in the hippocampus\" (IBRO Neurosci Rep 2025; PMID 40620832). I am copying Dr. Yingwu Mei and Dr. Qi Zhang, because the related cerebellum study \"Arginine Metabolism and Adenosine Receptor Signals in the Cerebellum Contribute to Nicotine Withdrawal-Induced Anxiety/Depression-Like Behaviours\" (Addict Biol 2025; PMID 40735940) shares several authors.\n\nWe would be grateful for:\n\n1. Hippocampus (PMID 40620832): raw data (FASTQ or raw counts) and a sample sheet for the control and nicotine-withdrawal groups; the age of the animals; and the interval from the last injection to tissue collection, including the behavioural tests.\n2. Cerebellum (PMID 40735940): the same for the control and nicotine-withdrawal groups.\n3. Whether the two studies used the same animals.\n\nThe data will be used only for this meta-analysis, will not be shared further, and your studies will be cited. We are happy to sign a data-use agreement if needed.\n\nThank you very much for your time.\n\nBest regards,\nHossein Omidi\nUniversity of Tehran"
+ },
+ {
+  "id": "C-13",
+  "kind": "new",
+  "who": "Dr. David C. Perry, Dr. Norman H. Lee",
+  "org": "George Washington University",
+  "records": "PMID 20633606",
+  "to": [
+   "dcperry48@gmail.com",
+   "nhlee@gwu.edu"
+  ],
+  "cc": [],
+  "src": "Lee: PubMed 2026 · Perry: آدرس شخصی، PubMed 2015",
+  "subject": "Data request for a meta-analysis: VTA gene expression after chronic nicotine (Neuroscience 2010)",
+  "body": "Dear Dr. Perry and Dr. Lee,\n\nMy name is Hossein Omidi, from the University of Tehran. We are carrying out a systematic review and meta-analysis of brain transcriptomic data from rodent studies of nicotine exposure and of Alzheimer's disease models; the protocol will be registered on OSF before any analysis.\n\nYour study \"Persistent gene expression changes in ventral tegmental area of adolescent but not adult rats in response to chronic nicotine\" (Neuroscience 2010; PMID 20633606) meets our inclusion criteria, but we could not find sample-level data for it in public repositories. Would you be willing to share:\n\n1. the per-array data (raw or normalised) for the saline and nicotine groups, adolescent and adult (VTA);\n2. a short sample sheet linking each array to its group, age and RNA pool;\n3. the array platform and probe annotation, and whether the three RNA pools in each group came from different rats.\n\nIf the data are already in a repository we missed, the accession number would be enough. The data will be used only for this meta-analysis, will not be shared further, and your study will be cited. We are happy to sign a data-use agreement if needed.\n\nIf someone else in your group manages the data, could you kindly forward this message?\n\nThank you very much for considering this request.\n\nBest regards,\nHossein Omidi\nUniversity of Tehran"
+ },
+ {
+  "id": "C-14",
+  "kind": "new",
+  "who": "Dr. Kelly J. Clemens",
+  "org": "University of New South Wales",
+  "records": "PMID 41533189",
+  "to": [
+   "k.clemens@unsw.edu.au"
+  ],
+  "cc": [],
+  "src": "PubMed 2026",
+  "subject": "Data request for a meta-analysis: mPFC transcriptome after nicotine self-administration (Cell Mol Neurobiol 2026)",
+  "body": "Dear Dr. Clemens,\n\nMy name is Hossein Omidi, from the University of Tehran. We are carrying out a systematic review and meta-analysis of brain transcriptomic data from rodent studies of nicotine exposure and of Alzheimer's disease models; the protocol will be registered on OSF before any analysis.\n\nYour study \"Extinction of Nicotine and Cocaine Seeking in Rats Reveals Novel, Unique and Time-Dependent Molecular Adaptations in the Medial Prefrontal Cortex\" (Cell Mol Neurobiol 2026; PMID 41533189) meets our inclusion criteria, but we could not find sample-level data for it in public repositories. Would you be willing to share:\n\n1. the raw sequencing reads (FASTQ) or the gene-level raw count matrix for the saline and nicotine self-administration groups at each time point (prelimbic and infralimbic cortex);\n2. a short sample sheet linking each sample to its group, time point, sex and animal ID;\n3. which libraries passed quality control, and whether the nicotine and cocaine experiments used separate saline controls.\n\nIf the data are already in a repository we missed, the accession number would be enough. The data will be used only for this meta-analysis, will not be shared further, and your study will be cited. We are happy to sign a data-use agreement if needed.\n\nIf someone else in your group manages the data, could you kindly forward this message?\n\nThank you very much for considering this request.\n\nBest regards,\nHossein Omidi\nUniversity of Tehran"
+ },
+ {
+  "id": "C-15",
+  "kind": "new",
+  "who": "Prof. Bryan Kolb, Dr. Richelle Mychasiuk",
+  "org": "University of Lethbridge · University of Sydney",
+  "records": "PMID 24021241",
+  "to": [
+   "kolb@uleth.ca"
+  ],
+  "cc": [
+   "Richelle.mychasiuk@sydney.edu.au"
+  ],
+  "src": "Kolb: PubMed 2025 · Mychasiuk: PubMed 2026",
+  "subject": "Data request for a meta-analysis: NAc, mPFC and OFC gene expression after nicotine (Behav Brain Res 2013)",
+  "body": "Dear Prof. Kolb and Dr. Mychasiuk,\n\nMy name is Hossein Omidi, from the University of Tehran. We are carrying out a systematic review and meta-analysis of brain transcriptomic data from rodent studies of nicotine exposure and of Alzheimer's disease models; the protocol will be registered on OSF before any analysis.\n\nYour study \"Persistent gene expression changes in NAc, mPFC, and OFC associated with previous nicotine or amphetamine exposure\" (Behav Brain Res 2013; PMID 24021241) meets our inclusion criteria, but we could not find sample-level data for it in public repositories. Would you be willing to share:\n\n1. the raw sequencing reads (FASTQ) or the gene-level count matrix for the saline and nicotine groups in the NAc, mPFC and OFC (the amphetamine groups are not needed);\n2. a short sample sheet linking each sample to its group, region, sex and animal ID (or pool);\n3. the number of animals sequenced per group and region, and whether the raw reads are still archived.\n\nIf the data are already in a repository we missed, the accession number would be enough. The data will be used only for this meta-analysis, will not be shared further, and your study will be cited. We are happy to sign a data-use agreement if needed.\n\nIf someone else in your group manages the data, could you kindly forward this message?\n\nThank you very much for considering this request.\n\nBest regards,\nHossein Omidi\nUniversity of Tehran"
+ },
+ {
+  "id": "C-16",
+  "kind": "new",
+  "who": "Dr. Mahendra Pratap Singh",
+  "org": "CSIR-Indian Institute of Toxicology Research, Lucknow",
+  "records": "PMID 20230807",
+  "to": [
+   "mpsingh@iitr.res.in"
+  ],
+  "cc": [],
+  "src": "PubMed 2025",
+  "subject": "Data request for a meta-analysis: striatal gene expression in MPTP mice treated with nicotine (Chem Biol Interact 2010)",
+  "body": "Dear Dr. Singh,\n\nMy name is Hossein Omidi, from the University of Tehran. We are carrying out a systematic review and meta-analysis of brain transcriptomic data from rodent studies of nicotine exposure and of Alzheimer's disease models; the protocol will be registered on OSF before any analysis.\n\nYour study \"Nicotine- and caffeine-mediated changes in gene expression patterns of MPTP-lesioned mouse striatum: Implications in neuroprotection mechanism\" (Chem Biol Interact 2010; PMID 20230807) meets our inclusion criteria, but we could not find sample-level data for it in public repositories. Would you be willing to share:\n\n1. the per-array files (raw or normalised) for the MPTP and MPTP + nicotine groups and their controls (striatum); the caffeine groups are not needed;\n2. a short sample sheet linking each array to its group and animal;\n3. the clone or probe annotation of the cDNA array, and whether each array was a separate animal or a pool.\n\nIf the data are already in a repository we missed, the accession number would be enough. The data will be used only for this meta-analysis, will not be shared further, and your study will be cited. We are happy to sign a data-use agreement if needed.\n\nIf someone else in your group manages the data, could you kindly forward this message?\n\nThank you very much for considering this request.\n\nBest regards,\nHossein Omidi\nUniversity of Tehran"
+ },
+ {
+  "id": "C-17",
+  "kind": "new",
+  "who": "Prof. Henry A. Lester, Dr. Beverley M. Henley",
+  "org": "California Institute of Technology",
+  "records": "PMID 23939186",
+  "to": [
+   "lester@caltech.edu"
+  ],
+  "cc": [
+   "bhenley@caltech.edu"
+  ],
+  "src": "Lester: PubMed 2025 · Henley: PubMed 2017",
+  "note": "آدرس دکتر Henley مال ۲۰۱۷ است و ممکن است برگردد.",
+  "subject": "Data request for a meta-analysis: RNA-seq of nigral dopaminergic neurons after chronic nicotine (Biochem Pharmacol 2013)",
+  "body": "Dear Prof. Lester and Dr. Henley,\n\nMy name is Hossein Omidi, from the University of Tehran. We are carrying out a systematic review and meta-analysis of brain transcriptomic data from rodent studies of nicotine exposure and of Alzheimer's disease models; the protocol will be registered on OSF before any analysis.\n\nYour study \"Transcriptional regulation by nicotine in dopaminergic neurons\" (Biochem Pharmacol 2013; PMID 23939186) meets our inclusion criteria, but we could not find sample-level data for it in public repositories. Would you be willing to share:\n\n1. the raw sequencing reads (FASTQ) or gene-level counts for the saline and chronic-nicotine samples of laser-captured SNc dopaminergic neurons;\n2. a short sample sheet linking each sample to its group and animal;\n3. whether the two samples per group are separate animals or pools, and the nicotine dose and duration.\n\nIf the data are already in a repository we missed, the accession number would be enough. The data will be used only for this meta-analysis, will not be shared further, and your study will be cited. We are happy to sign a data-use agreement if needed.\n\nIf someone else in your group manages the data, could you kindly forward this message?\n\nThank you very much for considering this request.\n\nBest regards,\nHossein Omidi\nUniversity of Tehran"
+ },
+ {
+  "id": "C-18",
+  "kind": "new",
+  "who": "Prof. Ying-Mei Lu, Prof. Feng Han, Dr. Eugene Yujun Xu",
+  "org": "Nanjing Medical University · University of Chicago",
+  "records": "PMID 41903536",
+  "to": [
+   "lufx@njmu.edu.cn",
+   "fenghan169@njmu.edu.cn"
+  ],
+  "cc": [
+   "yxu@bsd.uchicago.edu"
+  ],
+  "src": "PubMed 2026 (هر سه نویسندهٔ مسئول)",
+  "subject": "Data request for a meta-analysis: MHb cholinergic neurons in nicotine withdrawal (Neuron 2026)",
+  "body": "Dear Prof. Lu, Prof. Han and Dr. Xu,\n\nMy name is Hossein Omidi, from the University of Tehran. We are carrying out a systematic review and meta-analysis of brain transcriptomic data from rodent studies of nicotine exposure and of Alzheimer's disease models; the protocol will be registered on OSF before any analysis.\n\nYour study \"Molecular brake on firing pattern transitions in MHbChAT neurons to mediate nicotine-withdrawal-induced anxiety\" (Neuron 2026; PMID 41903536) meets our inclusion criteria, but we could not find sample-level data for it in public repositories. Would you be willing to share:\n\n1. the accession number, or the raw reads or count matrix, of the transcriptomic data from MHb cholinergic neurons for the control and nicotine-withdrawal groups;\n2. a short sample sheet linking each library to its group, sex and animal ID;\n3. whether each library comes from one animal, and the time from the end of nicotine exposure to tissue collection.\n\nIf the data are already in a repository we missed, the accession number would be enough. The data will be used only for this meta-analysis, will not be shared further, and your study will be cited. We are happy to sign a data-use agreement if needed.\n\nIf someone else in your group manages the data, could you kindly forward this message?\n\nThank you very much for considering this request.\n\nBest regards,\nHossein Omidi\nUniversity of Tehran"
+ },
+ {
+  "id": "C-19",
+  "kind": "new",
+  "who": "Prof. Zhigang Lu, Dr. Qian Wang",
+  "org": "Nanjing University of Chinese Medicine",
+  "records": "PMID 42526368",
+  "to": [
+   "luzg@njucm.edu.cn"
+  ],
+  "cc": [
+   "aqqwang@126.com"
+  ],
+  "src": "PubMed 2026",
+  "subject": "Data request for a meta-analysis: VTA transcriptome after nicotine conditioned place preference (Phytomedicine 2026)",
+  "body": "Dear Prof. Lu and Dr. Wang,\n\nMy name is Hossein Omidi, from the University of Tehran. We are carrying out a systematic review and meta-analysis of brain transcriptomic data from rodent studies of nicotine exposure and of Alzheimer's disease models; the protocol will be registered on OSF before any analysis.\n\nYour study \"Modified compound 511 reverses nicotine addiction by normalizing the PKA-CREB-GluN2B-CaMKII signaling pathway in the ventral tegmental area\" (Phytomedicine 2026; PMID 42526368) meets our inclusion criteria, but we could not find sample-level data for it in public repositories. Would you be willing to share:\n\n1. the raw reads (FASTQ) or the gene-level count matrix for the control and nicotine-CPP groups without M511 treatment (VTA);\n2. a short sample sheet linking each sample to its group, sex and animal ID;\n3. the type of transcriptomic assay, the number of animals per group, and the CPP schedule (nicotine dose and number of conditioning days).\n\nIf the data are already in a repository we missed, the accession number would be enough. The data will be used only for this meta-analysis, will not be shared further, and your study will be cited. We are happy to sign a data-use agreement if needed.\n\nIf someone else in your group manages the data, could you kindly forward this message?\n\nThank you very much for considering this request.\n\nBest regards,\nHossein Omidi\nUniversity of Tehran"
+ },
+ {
+  "id": "C-20",
+  "kind": "new",
+  "who": "Prof. Natale Belluardo, Prof. Kjell Fuxe",
+  "org": "University of Palermo · Karolinska Institutet",
+  "records": "PMID 15890456",
+  "to": [
+   "natale.belluardo@unipa.it"
+  ],
+  "cc": [
+   "kjell.fuxe@ki.se"
+  ],
+  "src": "Belluardo: PubMed 2018 · Fuxe: PubMed 2026",
+  "subject": "Data request for a meta-analysis: cortical gene expression after acute intermittent nicotine (Neuroscience 2005)",
+  "body": "Dear Prof. Belluardo and Prof. Fuxe,\n\nMy name is Hossein Omidi, from the University of Tehran. We are carrying out a systematic review and meta-analysis of brain transcriptomic data from rodent studies of nicotine exposure and of Alzheimer's disease models; the protocol will be registered on OSF before any analysis.\n\nYour study \"Transcription factor gene expression profiling after acute intermittent nicotine treatment in the rat cerebral cortex\" (Neuroscience 2005; PMID 15890456) meets our inclusion criteria, but we could not find sample-level data for it in public repositories. Would you be willing to share:\n\n1. the Affymetrix CEL files (RG-U34A) or a per-sample expression matrix for the nicotine and control groups (cerebral cortex);\n2. a short sample sheet linking each array to its group, time point and animal (or pool);\n3. whether the control rats received saline on the same schedule, and how many arrays and animals there were per group.\n\nIf the data are already in a repository we missed, the accession number would be enough. The data will be used only for this meta-analysis, will not be shared further, and your study will be cited. We are happy to sign a data-use agreement if needed.\n\nIf someone else in your group manages the data, could you kindly forward this message?\n\nThank you very much for considering this request.\n\nBest regards,\nHossein Omidi\nUniversity of Tehran"
+ },
+ {
+  "id": "C-21",
+  "kind": "new",
+  "who": "Dr. Csaba Vadasz, Dr. Mariko Saito",
+  "org": "Nathan S. Kline Institute for Psychiatric Research",
+  "records": "PMID 16258852 · PMID 17268848",
+  "to": [
+   "vadasz@nki.rfmh.org",
+   "mariko.saito@nki.rfmh.org"
+  ],
+  "cc": [],
+  "src": "Vadasz: PubMed 2020 · Saito: PubMed 2023",
+  "subject": "Data request for a meta-analysis: mesencephalic and VTA gene expression after intermittent nicotine (Neurochem Res 2005 and 2007)",
+  "body": "Dear Dr. Vadasz and Dr. Saito,\n\nMy name is Hossein Omidi, from the University of Tehran. We are carrying out a systematic review and meta-analysis of brain transcriptomic data from rodent studies of nicotine exposure and of Alzheimer's disease models; the protocol will be registered on OSF before any analysis.\n\nYour studies \"Nicotine-induced sensitization in mice: changes in locomotor activity and mesencephalic gene expression\" (Neurochem Res 2005; PMID 16258852) and \"Ventral tegmental transcriptome response to intermittent nicotine treatment and withdrawal in BALB/cJ, C57BL/6ByJ, and quasi-congenic RQI mice\" (Neurochem Res 2007; PMID 17268848) meet our inclusion criteria, but we could not find sample-level data for them in public repositories. Would you be willing to share:\n\n1. the per-array data (raw or normalised) for the saline, nicotine and withdrawal groups in each strain;\n2. a short sample sheet linking each array to its strain, group and animal (or pool);\n3. the array platform and annotation, and whether each array was an individual animal or a pool.\n\nIf the data are already in a repository we missed, the accession number would be enough. The data will be used only for this meta-analysis, will not be shared further, and your studies will be cited. We are happy to sign a data-use agreement if needed.\n\nIf someone else in your group manages the data, could you kindly forward this message?\n\nThank you very much for considering this request.\n\nBest regards,\nHossein Omidi\nUniversity of Tehran"
+ },
+ {
+  "id": "C-22",
+  "kind": "new",
+  "who": "Prof. Jidong Cheng, Prof. Xin Wang",
+  "org": "Xiamen University",
+  "records": "CNGBdb CNP0006850 · PMID 41051385",
+  "to": [
+   "jdcheng@xah.xmu.edu.cn",
+   "wangx@xmu.edu.cn"
+  ],
+  "cc": [],
+  "src": "متن کامل مقاله (Europe PMC)",
+  "subject": "Data request for a meta-analysis: CNGBdb project CNP0006850 (uric acid and microglia in an Alzheimer's model)",
+  "body": "Dear Prof. Cheng and Prof. Wang,\n\nMy name is Hossein Omidi, from the University of Tehran. We are carrying out a systematic review and meta-analysis of brain transcriptomic data from rodent studies of nicotine exposure and of Alzheimer's disease models; the protocol will be registered on OSF before any analysis.\n\nYour study \"Uric Acid Functions as an Endogenous Modulator of Microglial Function and Amyloid Clearance in Alzheimer's Disease\" (Adv Sci 2025; PMID 41051385) and the related CNGBdb project CNP0006850 (single-cell accession CSE0000487) meet our inclusion criteria, but the CNGBdb project does not show a public sample list yet. Would you be willing to share:\n\n1. confirmation that CNP0006850 holds the transcriptomic data of this paper, and when its samples will be released;\n2. a short sample sheet linking each sample to its group (AD model or wild type; uric acid or control), sex, age and animal ID;\n3. the AD mouse line, the tissue or cell type sequenced, and whether a wild-type group was sequenced alongside the AD model.\n\nThe data will be used only for this meta-analysis, will not be shared further, and your study will be cited. We are happy to sign a data-use agreement if needed.\n\nIf someone else in your group manages the data, could you kindly forward this message?\n\nThank you very much for considering this request.\n\nBest regards,\nHossein Omidi\nUniversity of Tehran"
+ }
+]

@@ -1,0 +1,47 @@
+{
+ "species": "rat",
+ "id_col": 0,
+ "columns": {
+  "Sham1": {
+   "group": "Sham",
+   "batch": "NA",
+   "animal": "Sham1"
+  },
+  "Sham2": {
+   "group": "Sham",
+   "batch": "NA",
+   "animal": "Sham2"
+  },
+  "Sham3": {
+   "group": "Sham",
+   "batch": "NA",
+   "animal": "Sham3"
+  },
+  "Sham4": {
+   "group": "Sham",
+   "batch": "NA",
+   "animal": "Sham4"
+  },
+  "Model1": {
+   "group": "STZ",
+   "batch": "NA",
+   "animal": "Model1"
+  },
+  "Model2": {
+   "group": "STZ",
+   "batch": "NA",
+   "animal": "Model2"
+  },
+  "Model3": {
+   "group": "STZ",
+   "batch": "NA",
+   "animal": "Model3"
+  },
+  "Model4": {
+   "group": "STZ",
+   "batch": "NA",
+   "animal": "Model4"
+  }
+ },
+ "symbol_col": 1
+}

@@ -1,0 +1,9 @@
+Sample	Group	GSM	GEO_char	Runs	Percent_mapped
+GSM6506762	case	GSM6506762	tissue: brain || genotype: wildtype C57BL6/J || treatment: nicotine	SRR21187855	89.7
+GSM6506763	case	GSM6506763	tissue: brain || genotype: wildtype C57BL6/J || treatment: nicotine	SRR21187854	89.98
+GSM6506764	case	GSM6506764	tissue: brain || genotype: wildtype C57BL6/J || treatment: nicotine	SRR21187853	90.56
+GSM6506765	case	GSM6506765	tissue: brain || genotype: wildtype C57BL6/J || treatment: nicotine	SRR21187852	91.47
+GSM6506766	control	GSM6506766	tissue: brain || genotype: wildtype C57BL6/J || treatment: water	SRR21187851	91.11
+GSM6506767	control	GSM6506767	tissue: brain || genotype: wildtype C57BL6/J || treatment: water	SRR21187850	91.03
+GSM6506768	control	GSM6506768	tissue: brain || genotype: wildtype C57BL6/J || treatment: water	SRR21187849	91.89
+GSM6506769	control	GSM6506769	tissue: brain || genotype: wildtype C57BL6/J || treatment: water	SRR21187848	90.02

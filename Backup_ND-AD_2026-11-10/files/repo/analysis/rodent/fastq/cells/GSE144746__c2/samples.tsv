@@ -1,0 +1,13 @@
+Sample	Group	GSM	GEO_char	Runs	Percent_mapped
+GSM4295014	case	GSM4295014	tissue: Hippocampus || strain: C57Bl/6J || gender: female || genotype: tau P301L transgenic (AwT+) || diet: standard diet || batch: 0	SRR11015642;SRR11015643	92.04
+GSM4295024	case	GSM4295024	tissue: Hippocampus || strain: C57Bl/6J || gender: female || genotype: tau P301L transgenic (AwT+) || diet: standard diet || batch: 1	SRR11015662;SRR11015663	92.68
+GSM4295025	case	GSM4295025	tissue: Hippocampus || strain: C57Bl/6J || gender: female || genotype: tau P301L transgenic (AwT+) || diet: standard diet || batch: 0	SRR11015665;SRR11015664	92.5
+GSM4295041	case	GSM4295041	tissue: Hippocampus || strain: C57Bl/6J || gender: female || genotype: tau P301L transgenic (AwT+) || diet: standard diet || batch: 1	SRR11015697;SRR11015698	92.65
+GSM4295042	case	GSM4295042	tissue: Hippocampus || strain: C57Bl/6J || gender: female || genotype: tau P301L transgenic (AwT+) || diet: standard diet || batch: 1	SRR11015699;SRR11015700	92.95
+GSM4295043	case	GSM4295043	tissue: Hippocampus || strain: C57Bl/6J || gender: female || genotype: tau P301L transgenic (AwT+) || diet: standard diet || batch: 0	SRR11015702;SRR11015701	94.13
+GSM4295013	control	GSM4295013	tissue: Hippocampus || strain: C57Bl/6J || gender: female || genotype: wild type || diet: standard diet || batch: 1	SRR11015640;SRR11015641	91.84
+GSM4295022	control	GSM4295022	tissue: Hippocampus || strain: C57Bl/6J || gender: female || genotype: wild type || diet: standard diet || batch: 0	SRR11015658;SRR11015659	93.78
+GSM4295023	control	GSM4295023	tissue: Hippocampus || strain: C57Bl/6J || gender: female || genotype: wild type || diet: standard diet || batch: 1	SRR11015660;SRR11015661	92.53
+GSM4295036	control	GSM4295036	tissue: Hippocampus || strain: C57Bl/6J || gender: female || genotype: wild type || diet: standard diet || batch: 1	SRR11015688;SRR11015687	91.29
+GSM4295037	control	GSM4295037	tissue: Hippocampus || strain: C57Bl/6J || gender: female || genotype: wild type || diet: standard diet || batch: 1	SRR11015690;SRR11015689	92.16
+GSM4295039	control	GSM4295039	tissue: Hippocampus || strain: C57Bl/6J || gender: female || genotype: wild type || diet: standard diet || batch: 0	SRR11015693;SRR11015694	93.99

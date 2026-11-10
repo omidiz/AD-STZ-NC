@@ -1,0 +1,138 @@
+{
+ "term": "PRJNA1533848 OR PRJNA1521358 OR PRJNA1149930 OR PRJNA1185735",
+ "count": "3",
+ "results": [
+  {
+   "uid": "1533848",
+   "taxid": "",
+   "project_id": 1533848,
+   "project_acc": "PRJNA1533848",
+   "project_type": "Primary submission",
+   "project_data_type": "Raw sequence reads",
+   "sort_by_projecttype": 43781,
+   "sort_by_datatype": 6791,
+   "sort_by_organism": 781003,
+   "project_subtype": "",
+   "project_target_scope": "Multispecies",
+   "project_target_material": "Genome",
+   "project_target_capture": "Whole",
+   "project_methodtype": "Sequencing",
+   "project_method": "",
+   "project_objectives_list": [
+    {
+     "project_objectivestype": "Raw Sequence Reads",
+     "project_objectives": ""
+    }
+   ],
+   "registration_date": "2026/09/23 00:00",
+   "project_name": "",
+   "project_title": "Transcriptomic profiling of multiple reward and cognitive brain regions following chronic nicotine exposure and withdrawal",
+   "project_description": "Project Description: Chronic nicotine exposure and subsequent withdrawal induce long-lasting neuroadaptations across interconnected brain circuits, contributing to drug-seeking behaviors, memory-associated cue conditioning, and withdrawal symptoms. While rapid receptor-level adaptations in the mesolimbic dopamine system are well-documented, the underlying region-specific transcriptional changes driving these complex neuroadaptations remain incompletely understood across the different phases of addiction.This project provides a comprehensive bulk RNA-sequencing dataset across six critical nodes of the reward, motor, and cognitive circuits: the ventral tegmental area (VTA), nucleus accumbens (NAc), hippocampus (HIPP), prefrontal cortex (PFC), substantia nigra (SN), and caudate putamen (CPU). Samples were collected from animal models following the completion of the conditioned place preference (CPP) behavioral paradigm (Chronic Nicotine [N] vs. Saline [S]) and following a subsequent withdrawal period (Nicotine Withdrawal [NW] vs. Saline Withdrawal [SW]).Building upon our previously uploaded dataset (Accession Number:PRJNA1521358), which included the N and S groups for VTA and NAc, this current submission adds 20 new experimental groups. These include all four conditions (N, S, NW, SW) for the HIPP, PFC, SN, and CPU, as well as the withdrawal conditions (NW, SW) for the VTA and NAc, with n=5 biological replicates per group.This expanded dataset facilitates multidimensional analyses of gene expression networks and molecular pathways associated with nicotine addiction. Furthermore, it enables extensive cross-regional and temporal comparisons to delineate the distinct transcriptional signatures driving nicotine reward conditioning versus withdrawal, offering a valuable resource for discovering novel therapeutic targets.",
+   "keyword": "",
+   "relevance_agricultural": "",
+   "relevance_medical": "",
+   "relevance_industrial": "",
+   "relevance_environmental": "",
+   "relevance_evolution": "",
+   "relevance_model": "",
+   "relevance_other": "",
+   "organism_name": "",
+   "organism_strain": "",
+   "organism_label": "",
+   "sequencing_status": "SRA/Trace",
+   "submitter_organization": "Beijing Life Science Academy",
+   "submitter_organization_list": [
+    "Beijing Life Science Academy"
+   ],
+   "supergroup": ""
+  },
+  {
+   "uid": "1521358",
+   "taxid": "",
+   "project_id": 1521358,
+   "project_acc": "PRJNA1521358",
+   "project_type": "Primary submission",
+   "project_data_type": "Raw sequence reads",
+   "sort_by_projecttype": 49304,
+   "sort_by_datatype": 12629,
+   "sort_by_organism": 784248,
+   "project_subtype": "",
+   "project_target_scope": "Multispecies",
+   "project_target_material": "Genome",
+   "project_target_capture": "Whole",
+   "project_methodtype": "Sequencing",
+   "project_method": "",
+   "project_objectives_list": [
+    {
+     "project_objectivestype": "Raw Sequence Reads",
+     "project_objectives": ""
+    }
+   ],
+   "registration_date": "2026/08/31 00:00",
+   "project_name": "",
+   "project_title": "Transcriptomic profiling of the ventral tegmental area and nucleus accumbens following chronic nicotine exposure",
+   "project_description": "Chronic nicotine exposure induces long-lasting neuroadaptations in the mesolimbic dopamine system, contributing to drug-seeking behaviors and withdrawal symptoms. While rapid receptor-level adaptations are well-documented, the underlying transcriptional changes driving structural impairments in the presynaptic release machinery (e.g., active zone remodeling) remain incompletely understood.This project provides bulk RNA-sequencing data from two primary nodes of the reward circuit: the ventral tegmental area (VTA) and the nucleus accumbens (NAc). Samples were collected from animal models exposed to chronic Nicotine (N) or control Saline (S) following the completion of the conditioned place preference (CPP) behavioral paradigm. The dataset comprises four experimental groups (VTA-Saline, VTA-Nicotine, NAc-Saline, and NAc-Nicotine), with n=5 biological replicates per group. This dataset facilitates the identification of upstream molecular regulators-such as specific E3 ubiquitin ligases-that mediate active zone protein degradation and dopaminergic attenuation associated with nicotine reward conditioning.",
+   "keyword": "",
+   "relevance_agricultural": "",
+   "relevance_medical": "",
+   "relevance_industrial": "",
+   "relevance_environmental": "",
+   "relevance_evolution": "",
+   "relevance_model": "",
+   "relevance_other": "",
+   "organism_name": "",
+   "organism_strain": "",
+   "organism_label": "",
+   "sequencing_status": "SRA/Trace",
+   "submitter_organization": "Beijing Life Science Academy",
+   "submitter_organization_list": [
+    "Beijing Life Science Academy"
+   ],
+   "supergroup": ""
+  },
+  {
+   "uid": "1185735",
+   "taxid": 10116,
+   "project_id": 1185735,
+   "project_acc": "PRJNA1185735",
+   "project_type": "Primary submission",
+   "project_data_type": "Transcriptome or Gene expression",
+   "sort_by_projecttype": 254197,
+   "sort_by_datatype": 224388,
+   "sort_by_organism": 618032,
+   "project_subtype": "",
+   "project_target_scope": "Multiisolate",
+   "project_target_material": "Transcriptome",
+   "project_target_capture": "Whole",
+   "project_methodtype": "Sequencing",
+   "project_method": "",
+   "project_objectives_list": [
+    {
+     "project_objectivestype": "Expression",
+     "project_objectives": ""
+    }
+   ],
+   "registration_date": "2024/11/13 00:00",
+   "project_name": "Effect of intrananasally administered deferoxamine in the intracerebroventricular streptozotocin rat model of Alzheimer's disease",
+   "project_title": "Effect of intrananasally administered deferoxamine in the intracerebroventricular streptozotocin rat model of Alzheimer's disease",
+   "project_description": "Intranasal (IN) deferoxamine (DFO) has emerged over the past decade as a promising therapeutic in preclinical experiments across neurodegenerative and neurovascular diseases. As an antioxidant iron chelator, its mechanisms are multimodal, involving the binding of brain iron and the consequent engagement of several pathways to counter pathogenesis across multiple diseases. We and other research groups have shown that IN DFO rescues cognitive impairment in several rodent models of Alzheimer Disease (AD). This study was designed to probe dosing regimens to inform future clinical trials, while exploring mechanisms within the intracerebroventricular (ICV) streptozotocin (STZ) model.  Using RNA-sequencing and pathway analysis, STZ was shown to induce several pathways of cell death and neuroinflammation, and IN DFO engaged multiple transcriptomic pathways involved in hippocampal neuronal survival. To our knowledge this study is the first to assess the transcriptomic pathways and mechanisms associated with either the ICV STZ model or DFO treatment, and the first to demonstrate efficacy at this low dose. Overall design: To determine effects of both IN DFO and ICV STZ on RNA-sequencing pathways in rat brain tissue, rats were first sibjected to either a sham surgery or ICV-STZ injection to induce the model.  They were then treated intranasally with either saline or a 1% solution of DFO.  Their brains were collected and analyses with RNA-sequencing.",
+   "keyword": "",
+   "relevance_agricultural": "",
+   "relevance_medical": "",
+   "relevance_industrial": "",
+   "relevance_environmental": "",
+   "relevance_evolution": "",
+   "relevance_model": "Yes",
+   "relevance_other": "",
+   "organism_name": "Rattus norvegicus",
+   "organism_strain": "",
+   "organism_label": "",
+   "sequencing_status": "SRA/Trace",
+   "submitter_organization": "HealthPartners",
+   "submitter_organization_list": [
+    "HealthPartners"
+   ],
+   "supergroup": "Eukaryotes"
+  }
+ ]
+}

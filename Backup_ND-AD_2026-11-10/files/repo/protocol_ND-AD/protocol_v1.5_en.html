@@ -1,0 +1,632 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ND–AD Research Protocol v1.5 (EN)</title>
+<link rel="stylesheet" href="style_en.css">
+</head>
+<body>
+
+<!-- ============================ COVER ============================ -->
+<section class="cover">
+<div class="eyebrow">NICOTINE DEPENDENCE × ALZHEIMER'S DISEASE</div>
+<h1 class="title">Research Protocol</h1>
+<p class="subtitle">Transcriptomic Signatures of Hub Genes and Molecular Pathways in Nicotine Dependence and Alzheimer's Disease: Neurobiomarkers and Therapeutic Potential in Personalized Medicine</p>
+
+<table>
+<thead><tr><th style="width:24%">Item</th><th>Status</th></tr></thead>
+<tbody>
+<tr><td class="k">Version and date</td><td>Version 1.5 — final merged text + miRNA + dependence tiers + rules D-20 to D-23, 28 October 2026</td></tr>
+<tr><td class="k">Investigator</td><td>Hossein Omidi, University of Tehran</td></tr>
+<tr><td class="k">Supervisor</td><td>Professor Rezayof, Department of Neuroscience and Endocrinology, School of Biology, College of Science, University of Tehran</td></tr>
+<tr><td class="k">Study type</td><td>Systematic identification and re-analysis of open-access transcriptomic data; two complete arms (human and rodent); integration with human genetics (GWAS)</td></tr>
+<tr><td class="k">Data</td><td>Open-access data only (Section 12)</td></tr>
+<tr><td class="k">Pre-registration</td><td>On OSF after supervisor approval, before any differential-expression (DE) analysis</td></tr>
+<tr><td class="k">Repository</td><td>Private GitHub repository until publication: omidiz/AD-STZ-NC</td></tr>
+<tr><td class="k">Basis of this version</td><td>Version 1.0 (26 October), two proposed rewrites (drafts A and B) and two critical reviews, plus new corrections and proposals (Appendix D)</td></tr>
+</tbody>
+</table>
+
+<div class="callout"><b class="lead">Guiding principle: "fixed principles, flexible details".</b> This protocol fixes the question, definitions, study architecture, hypothesis families and the limits of claims. Dataset selection, numerical parameters and tools depend on the data and are locked in the Statistical Analysis Plan (SAP) before the first DE analysis. Later changes are allowed, provided they are dated and honestly labelled (Section 11).</div>
+<p class="note-small">Labels: <span class="tag fix">fixed principle</span> <span class="tag flex">flexible, in SAP</span> <span class="tag conf">confirmatory</span> <span class="tag expl">secondary/exploratory</span>. No DE, meta-analysis or overlap test has been performed on the data of this project.</p>
+</section>
+
+<h2 class="page">Contents</h2>
+<ol class="toc">
+<li>Summary</li>
+<li>Background and rationale</li>
+<li>Question, objectives and hypothesis families</li>
+<li>Phenotype definitions and evidence levels</li>
+<li>Design</li>
+<li>Data and eligibility</li>
+<li>Search and screening</li>
+<li>Pre-processing, quality control and confounders</li>
+<li>Analysis plan</li>
+<li>Limits of claims and interpretation</li>
+<li>Flexibility and change management</li>
+<li>Data access, ethics and reproducibility</li>
+<li>Decision log</li>
+<li>Milestones and downgrade rules</li>
+<li>Prior work and transparency</li>
+<li>Appendices and references</li>
+</ol>
+
+<!-- ============================ 1 ============================ -->
+<h2>1. Summary</h2>
+<p>Smoking is a modifiable risk factor for dementia, yet nicotinic receptors contribute to attention, memory and synaptic function, and nicotine has been tested in small trials for cognitive impairment [1–3]. This "nicotine paradox" implies that the molecular relationship between nicotine dependence and Alzheimer's disease (AD) may run in both directions: changes that are <b>concordant</b> in the two conditions and changes that are <b>discordant</b>. This study examines both patterns separately at gene and pathway level, without labelling either in advance as "risk" or "therapy".</p>
+<p>Expression signatures of AD and of nicotine-related phenotypes are built separately in <b>humans</b> (post-mortem brain in defined regions, and blood) and in <b>rodents</b> (AD models and nicotine paradigms). Shared genes and pathways are identified with directional tests, narrowed to hub genes by network analysis, and graded by genetic and cross-species evidence. Then, in human data only and only where data suffice, their potential as biomarkers, drug hypotheses and molecular subgroups is assessed.</p>
+
+<table>
+<thead><tr><th style="width:18%">Output level</th><th>Content</th><th style="width:34%">Condition</th></tr></thead>
+<tbody>
+<tr><td class="k">Primary</td><td>Shared directional genes (F1) and biological axes (F2) in humans; hub genes</td><td>Feasibility gate, Section 5.3</td></tr>
+<tr><td class="k">Supporting</td><td>Rodent arm, cross-species conservation, genetics, specificity control</td><td>Pre-specified; secondary</td></tr>
+<tr><td class="k">Conditional</td><td>Biomarker with external validation</td><td>Enough independent cohorts</td></tr>
+<tr><td class="k">Exploratory</td><td>Drug hypotheses, molecular subgroups and miRNA regulatory network</td><td>No claim of clinical utility</td></tr>
+</tbody>
+</table>
+<p class="note-small">Finding no shared gene, no cohorts for biomarker testing, or no stable subgroups is a reportable result; thresholds will not be changed to produce positive findings.</p>
+
+<!-- ============================ 2 ============================ -->
+<h2>2. Background and rationale</h2>
+<ul>
+<li><b>Smoking and AD:</b> the 2024 Lancet Commission lists smoking among modifiable risk factors for dementia [1]; analyses controlling for tobacco-industry-affiliated studies associate smoking with AD [2].</li>
+<li><b>Nicotine ≠ tobacco smoke:</b> smoke contains thousands of compounds; the pure effect of nicotine cannot be isolated in human data, so rodent data are needed for this separation.</li>
+<li><b>Plausible shared mechanisms (five axes):</b> cholinergic; insulin signalling; inflammatory signalling; oxidative phosphorylation/mitochondria; synaptic plasticity (LTP).</li>
+<li><b>Gap:</b> most "hub gene" studies rely on one or two datasets, undirected overlaps and no independent validation; the difference between "being a smoker" and "dependence" is usually ignored; integration with genetics and rodent data is rare.</li>
+<li><b>Contribution:</b> systematic data selection; directional overlap tests; two complete human and rodent arms; graded evidence for dependence; a specificity control using other substance-use signatures; validation cohorts set aside before analysis.</li>
+</ul>
+
+<!-- ============================ 3 ============================ -->
+<h2>3. Question, objectives and hypothesis families</h2>
+<div class="callout"><b class="lead">Main question.</b> Which genes and pathways show shared, directional change in AD and in nicotine-related phenotypes, within a defined tissue and species; which of them are network hubs; and to what extent is this evidence supported in independent cohorts, in the other species and by human genetics?</div>
+
+<table>
+<thead><tr><th style="width:6%">Code</th><th>Objective</th><th style="width:15%">Role</th></tr></thead>
+<tbody>
+<tr><td class="num">O1</td><td>Signatures of AD and of each nicotine/smoking phenotype in each human tissue</td><td>Primary</td></tr>
+<tr><td class="num">O2</td><td>Signatures of each rodent AD model class and nicotine paradigm, by region and species</td><td>Supporting</td></tr>
+<tr><td class="num">O3</td><td>Shared directional genes (F1) and shared axes (F2)</td><td>Primary</td></tr>
+<tr><td class="num">O4</td><td>Modules and hub genes; evidence score</td><td>Primary/supporting</td></tr>
+<tr><td class="num">O5</td><td>Cross-species conservation and genetic support</td><td>Supporting</td></tr>
+<tr><td class="num">O6</td><td>Specificity control: comparison with other substance-use signatures</td><td>Supporting</td></tr>
+<tr><td class="num">O7</td><td>Research biomarker with external validation</td><td>Conditional</td></tr>
+<tr><td class="num">O8</td><td>Drug hypotheses</td><td>Exploratory</td></tr>
+<tr><td class="num">O9</td><td>Molecular subgroups of AD and their clinical correlates</td><td>Exploratory</td></tr>
+<tr><td class="num">O10</td><td>miRNA regulatory layer: miRNAs regulating shared and hub genes; and, where miRNA expression data exist, their change and direction</td><td>Secondary/exploratory</td></tr>
+</tbody>
+</table>
+
+<table>
+<thead><tr><th style="width:8%">Code</th><th>Hypothesis</th><th style="width:25%">General method</th><th style="width:14%">Role</th></tr></thead>
+<tbody>
+<tr><td class="num">F1</td><td>Some genes show shared evidence of change in AD and in the nicotine/smoking phenotype of the same tissue, in one direction pattern (↑↑, ↓↓, ↑↓, ↓↑).</td><td>Gene-wise conjunction test with FDR control</td><td><span class="tag conf">confirmatory</span></td></tr>
+<tr><td class="num">F2</td><td>At least one of the five biological axes shows directional change in both conditions.</td><td>Competitive gene-set test + conjunction</td><td><span class="tag conf">confirmatory</span></td></tr>
+<tr><td class="num">H1</td><td>Genome-wide rankings of the two signatures overlap more than expected by chance.</td><td>RRHO2; display and global test</td><td><span class="tag expl">secondary</span></td></tr>
+<tr><td class="num">H4</td><td>Human patterns are conserved in the matched rodent signatures.</td><td>Directional conjunction on orthologues</td><td><span class="tag expl">secondary</span></td></tr>
+<tr><td class="num">H5</td><td>Hub genes are enriched for GWAS signal.</td><td>MAGMA, TWAS</td><td><span class="tag expl">secondary</span></td></tr>
+<tr><td class="num">S1</td><td>The AD–smoking overlap exceeds the overlap between AD and other substance-use disorders (specificity).</td><td>Overlap comparison in the same tissue</td><td><span class="tag expl">secondary</span></td></tr>
+<tr><td class="num">H6</td><td>A frozen hub-gene panel discriminates AD in external cohorts.</td><td>LASSO; AUC and calibration</td><td><span class="tag expl">conditional</span></td></tr>
+<tr><td class="num">—</td><td>Candidate drugs; molecular subgroups</td><td>DGIdb, CMap; consensus clustering</td><td><span class="tag expl">exploratory</span></td></tr>
+<tr><td class="num">M1</td><td>Shared and hub genes are targeted by specific miRNAs more than expected; where expression data exist, miRNA change is opposite in direction to the change of its targets.</td><td>miRNA–target network (multiMiR); target enrichment; miRNA DE</td><td><span class="tag expl">secondary</span></td></tr>
+</tbody>
+</table>
+<p class="note-small">F1 concerns specific genes and F2 specific axes; a positive result in one does not confirm the other, and no omnibus test of the "whole ND–AD relationship" is defined.</p>
+
+<!-- ============================ 4 ============================ -->
+<h2>4. Phenotype definitions and evidence levels</h2>
+<h3>4.1 "Nicotine dependence" as five levels of evidence <span class="tag fix">fixed principle</span></h3>
+<table>
+<thead><tr><th style="width:18%">Level</th><th>Data</th><th style="width:36%">Permitted claim</th></tr></thead>
+<tbody>
+<tr><td class="k">Direct</td><td>Diagnosis of tobacco use disorder or FTND score</td><td>Association with dependence</td></tr>
+<tr><td class="k">Human proxy</td><td>Current vs never smokers (primary comparison); current vs former and current vs "non-current" as separate strata</td><td>Smoking signature; neither pure nicotine effect nor dependence diagnosis</td></tr>
+<tr><td class="k">Intensity</td><td>Cigarettes per day (CPD), pack-years</td><td>Exposure phenotype</td></tr>
+<tr><td class="k">Mechanistic</td><td>Direct nicotine in rodents: repeated, withdrawal, self-administration, CPP</td><td>Effect of nicotine and reward/dependence-related behaviour</td></tr>
+<tr><td class="k">Genetic</td><td>GWAS of dependence (FTND) or smoking behaviour (CPD)</td><td>Genetic liability; does not change the phenotype of expression-data donors</td></tr>
+</tbody>
+</table>
+<p>Different phenotypes are never pooled in one meta-analysis, and each result is reported under its actual phenotype name. A yes/no smoking field is not treated as "never smoker" without a source definition; maternal exposure in fetal samples is not the individual's own phenotype.</p>
+<p><b>Dependence tier label (ND_tier).</b> At screening, every nicotine/smoking dataset receives one of the labels below. The label is not an inclusion criterion; it only sets the result name and the claim. A "dependence" claim is made only from H-1 and R-1.</p>
+<table>
+<thead><tr><th style="width:9%">Label</th><th>Definition</th><th style="width:28%">Result name</th></tr></thead>
+<tbody>
+<tr><td class="num">H-1</td><td>Human: diagnosis of tobacco use disorder (DSM/ICD) or FTND/HSI score</td><td>Dependence</td></tr>
+<tr><td class="num">H-2</td><td>Human: current (preferably daily) vs never smokers</td><td>Smoking (dependence proxy)</td></tr>
+<tr><td class="num">H-3</td><td>Human: intensity only (CPD, pack-years) or ambiguous status</td><td>Exposure intensity</td></tr>
+<tr><td class="num">R-1</td><td>Rodent: self-administration, or withdrawal signs (spontaneous or mecamylamine-precipitated; somatic or affective) measured in the same cohort</td><td>Dependence</td></tr>
+<tr><td class="num">R-2</td><td>Rodent: continuous or at least daily administration for ≥7 days (minipump, drinking water, vapour, daily injections) without measured withdrawal</td><td>Chronic exposure (dependence-inducing regimen, unverified)</td></tr>
+<tr><td class="num">R-3</td><td>Rodent: acute, &lt;7 days, intermittent less than daily, or CPP only</td><td>Exposure/reward (exploratory)</td></tr>
+</tbody>
+</table>
+<p class="note-small">Paradigm classes (4.2) and ND_tier are independent labels. Pre-specified sensitivity: restrict the rodent nicotine signature to R-1 and R-2, and the human signature to H-1 where data exist.</p>
+
+<h3>4.2 Alzheimer's disease and rodent models</h3>
+<ul>
+<li><b>Human AD:</b> reported clinical and/or neuropathological diagnosis; the primary comparison is definite/probable AD versus individuals without dementia and without diagnostic pathology. MCI, "possible" AD, familial AD and co-pathology are separate strata or sensitivity analyses.</li>
+<li><b>Rodent AD models:</b> separate classes — ICV-STZ, amyloid (transgenic/knock-in), tau, combined, Aβ injection (intracerebroventricular or intrahippocampal; D-21), and tau seeding (intracerebral injection of AD-brain tau extract or synthetic tau fibrils into WT animals; D-23). Appropriate controls: sham/vehicle for injection models (for tau seeding: control-brain extract, monomeric tau or PBS); WT or littermates for genetic models. Seeding inside a tau-transgenic line belongs to the tau class of that line.</li>
+<li><b>Rodent nicotine:</b> separate classes — repeated (more than one day or continuous, no minimum number of days), withdrawal (documented cessation protocol), self-administration/voluntary intake, CPP, and acute (exploratory only). Age is not an inclusion criterion.</li>
+<li><b>Nicotine within an AD model:</b> the nicotine effect is estimable within that model; a "genotype × nicotine" interaction is claimed only with all four arms (AD±nicotine, WT±nicotine).</li>
+<li><b>Atypical background (D-22):</b> a nicotine or AD-model effect estimated inside a non-WT or other-disease background (e.g. APP/PS1, HIV-1Tg, knock-outs, 6-OHDA, MPTP, D-galactose) is a separate secondary cell only and is never pooled into a primary signature.</li>
+<li><b>Mixtures (D-20):</b> nicotine-containing vapour (e-cigarette) = nicotine, with the route label "vapour"; the preferred comparator is nicotine-free vapour. Tobacco smoke in rodents = a separate class "smoke", secondary only and outside the primary nicotine signature. Nicotine-free vapour = out of scope.</li>
+</ul>
+
+<h3>4.3 Independent unit and direction</h3>
+<p>The independent unit is a person, an animal or a non-overlapping pool; lanes, flowcells, technical runs, a second region of the same brain, and cells/nuclei are not new units. Four direction patterns (AD/nicotine): ↑↑, ↓↓, ↑↓, ↓↑. Direction of expression does not by itself indicate the functional direction of a pathway or whether a change is beneficial.</p>
+
+<!-- ============================ 5 ============================ -->
+<h2>5. Design</h2>
+<div class="flow">
+<div class="col"><h4>Human arm (primary)</h4>
+<ol>
+<li>Brain (separate regions) and blood</li>
+<li>QC and DE in each study</li>
+<li>Signature per tissue × phenotype</li>
+<li>F1 and F2; RRHO2</li>
+<li>WGCNA and PPI → hubs</li>
+</ol></div>
+<div class="col"><h4>Rodent arm (supporting; complete for mechanism)</h4>
+<ol>
+<li>AD model classes and nicotine paradigms</li>
+<li>QC and DE in each study</li>
+<li>Signature per species × region × class</li>
+<li>Within-species directional overlap</li>
+<li>Networks where sample size allows</li>
+</ol></div>
+<div class="col"><h4>Genetics and specificity</h4>
+<ol>
+<li>Open GWAS: AD, CPD, FTND (if available)</li>
+<li>MAGMA and TWAS</li>
+<li>Other substance-use signatures in the same tissue (S1)</li>
+</ol></div>
+</div>
+<div class="flow-arrow">↓</div>
+<div class="flow-merge"><b>Integration:</b> cross-species conservation · genetic support · specificity · evidence score and grading of hub genes</div>
+<div class="flow-arrow">↓</div>
+<div class="flow-merge"><b>Application (human only; conditional/exploratory):</b> biomarker · drug hypotheses · molecular subgroups</div>
+
+<h3>5.1 Analysis cell <span class="tag fix">fixed principle</span></h3>
+<p>Each combination of "species × exact tissue × phenotype × model class/paradigm" is a separate analysis cell. Hippocampus, entorhinal cortex, DLPFC, other frontal subregions, nucleus accumbens and temporal cortex are distinct tissues; whole blood and PBMC are also distinct. No signature is pooled across species, regions, or brain and blood; cross-region comparisons are exploratory only.</p>
+
+<h3>5.2 Primary human compartments <span class="tag flex">flexible</span></h3>
+<p>Up to three primary compartments (at most two brain regions and one blood type) are chosen before DE, using metadata only. Based on preliminary feasibility, the <b>nucleus accumbens</b> and <b>DLPFC</b> are expected for brain and <b>whole blood</b> for blood. The hippocampus is the key AD region, but its smoking data currently come only from alcohol use disorder (AUD) studies with confounding; it therefore starts as secondary and is promoted if suitable data are found. Other regions are analysed as secondary.</p>
+
+<h3>5.3 Two-level feasibility gate <span class="tag fix">fixed principle</span></h3>
+<table>
+<thead><tr><th style="width:24%">Level</th><th>Requirement for both conditions (AD and nicotine phenotype) in the same tissue</th><th style="width:24%">Result label</th></tr></thead>
+<tbody>
+<tr><td class="k">Level 2 — replicated</td><td>At least two independent analysable cohorts</td><td>Confirmatory, replicated</td></tr>
+<tr><td class="k">Level 1 — single-cohort</td><td>At least one clean cohort of adequate size (about 20 or more per group) with an effect separable from the main confounders</td><td>Confirmatory, "not replicated"</td></tr>
+<tr><td class="k">Below Level 1</td><td>Neither of the above</td><td>Exploratory</td></tr>
+</tbody>
+</table>
+<p class="note-small">The gate is assessed from metadata only, before DE, and recorded in the feasibility log. "About 20" is guidance and will be fixed with justification in the SAP; no tissue is chosen by the number of significant genes.</p>
+
+<h3>5.4 Cohort roles <span class="tag flex">flexible</span></h3>
+<p>Before DE each cohort receives one role: <b>D</b> (discovery: signature building, gene selection, model training), <b>R</b> (molecular replication of frozen genes) or <b>T</b> (final test of the biomarker model). Default rule: with 1–2 cohorts all are D; with 3 cohorts two D and one T (single-cohort external evaluation); with 4 or more at least two D and two T; with 5 or more one R where possible. Too few cohorts for the biomarker does not remove data from the mechanistic analysis. Donor overlap between GEO series is checked; two GSE accessions are not necessarily two cohorts.</p>
+
+<!-- ============================ 6 ============================ -->
+<h2>6. Data and eligibility</h2>
+<h3>6.1 Basic conditions <span class="tag fix">fixed principle</span></h3>
+<ol>
+<li>Clear identity of disease or exposure, species and tissue.</li>
+<li>A control group in the same study with comparable sampling and platform; complete confounding with batch, comorbidity or another intervention is not assumed to be solvable.</li>
+<li>At least two independent units per group (an entry criterion for the inventory, not a guarantee of power).</li>
+<li>Sample-level data with known scale (counts, raw array files, or a processed matrix with documented methods); a DEG list alone is not enough.</li>
+<li>Mappable gene or probe identifiers. Total gene number is not an inclusion criterion; targeted panels play a supporting role only.</li>
+</ol>
+<h3>6.2 Data streams</h3>
+<table>
+<thead><tr><th style="width:21%">Stream</th><th>Primary comparison</th><th style="width:31%">Note</th></tr></thead>
+<tbody>
+<tr><td class="k">Human brain — AD</td><td>AD vs controls without dementia, per region</td><td>Abundant; MSBB includes the nucleus accumbens</td></tr>
+<tr><td class="k">Human brain — smoking</td><td>Current vs never smokers</td><td>Limited; search metadata of alcohol and psychiatric series</td></tr>
+<tr><td class="k">Human blood</td><td>AD (and separately MCI) vs controls; smokers vs non-smokers</td><td>Whole blood and PBMC kept separate</td></tr>
+<tr><td class="k">Human — other substance use</td><td>AUD or opioid use disorder vs controls, same tissue</td><td>For the specificity control (S1)</td></tr>
+<tr><td class="k">Human — single-nucleus AD</td><td>Cell-type reference</td><td>Interpretation and cell-composition estimation; pseudobulk only as secondary</td></tr>
+<tr><td class="k">miRNA (human and rodent)</td><td>miRNA expression (small RNA-seq or array) in brain, blood or serum/plasma: AD vs control; smokers vs non-smokers; model vs control</td><td>Conditional on open data; same inclusion criteria and analysis cells</td></tr>
+<tr><td class="k">Genetics</td><td>Open GWAS for AD, CPD and FTND</td><td>Open availability confirmed in P2</td></tr>
+<tr><td class="k">Rodent — AD models</td><td>Model vs appropriate control</td><td>Each class separately</td></tr>
+<tr><td class="k">Rodent — nicotine</td><td>Nicotine vs vehicle</td><td>Each class and region separately</td></tr>
+</tbody>
+</table>
+<h3>6.3 Outside the primary scope</h3>
+<p>Cell culture, organoids and iPSC; parental/prenatal exposure; systemic STZ (diabetes model); proteomics and methylation (supporting only); duplicate records. These are kept in the evidence map.</p>
+
+<!-- ============================ 7 ============================ -->
+<h2>7. Search and screening</h2>
+<ul>
+<li><b>Sources:</b> GEO, SRA/ENA, ArrayExpress/BioStudies, Expression Atlas, OmicsDI, GSA, CNGBdb; PubMed and Europe PMC for linked papers; GWAS Catalog and consortium portals for GWAS.</li>
+<li><b>Logging:</b> exact query, database, date, filters and hit count in the Search_Log; separate human, rodent and genetic streams; one update before SAP lock (Appendix A).</li>
+<li><b>Previous inventory:</b> the 227 records of the earlier project are re-screened under the new criteria; the earlier "hippocampus only" restriction is not a reason for exclusion.</li>
+<li><b>Screening:</b> title/summary → sample metadata → paper and files; reasons for exclusion and secondary roles recorded; PRISMA 2020 flow diagram [4].</li>
+<li><b>Second reviewer:</b> all included and borderline records plus a random 20% of excluded records; if not feasible, the actual scope is reported.</li>
+<li><b>Quality:</b> phenotype, control, independence, confounders, RNA quality, sample size, data provenance, funding and conflicts of interest (including the tobacco industry); relevant SYRCLE items for rodents [5]. Low quality alone is not a reason for exclusion.</li>
+</ul>
+
+<!-- ============================ 8 ============================ -->
+<h2>8. Pre-processing, quality control and confounders</h2>
+<h3>8.1 Files and scale <span class="tag flex">flexible</span></h3>
+<ul>
+<li><b>RNA-seq:</b> author-provided gene counts, or FASTQ re-processing with salmon and Ensembl 112, aggregated with tximport [6, 7]. TPM/FPKM are not treated as raw counts.</li>
+<li><b>Arrays:</b> Affymetrix with RMA, Illumina with neqc; <b>two-colour arrays</b> (e.g. GSE30272, GSE20568) with channel reading, background correction and within-array normalisation in limma. A reference pool is not a biological sample. The age-trend "cleaned" matrix of GSE30272 is not used for the smoking analysis.</li>
+<li><b>Identifiers:</b> versioned Ensembl/NCBI Gene; one-to-one orthologues; rows sharing a symbol are not summed automatically.</li>
+<li><b>Gene filtering:</b> independent of group labels (e.g. filterByExpr); no minimum total gene number for study inclusion.</li>
+</ul>
+<h3>8.2 Sample checks</h3>
+<p>Sex (XIST and Y-chromosome genes) against metadata; tissue identity with regional markers; PCA and correlations without selecting genes by group difference. No sample is removed automatically; removal or relabelling only with an independent, documented technical reason.</p>
+<h3>8.3 Tissue composition and flagging panels <span class="tag fix">fixed principle</span></h3>
+<ul>
+<li><b>Cell composition:</b> estimated with an independent single-nucleus reference and adjusted for in sensitivity analyses. Loss of synaptic and mitochondrial gene expression in AD partly reflects neuronal loss, and axis results are interpreted with this sensitivity analysis.</li>
+<li><b>Choroid plexus:</b> a fixed epithelial panel (TTR, FOLR1, KCNJ13, CLIC6, SLC4A5, OTX2, KL, PRLR) based on an independent choroid-plexus atlas [8]. AQP1 was excluded because it rises in reactive astrocytes in AD. The score is a flag only: genes remain in the primary analysis and are marked; in sensitivity analyses they are removed or the score is adjusted for. If the score is collinear with group, no adjustment is made and the study is reported with a "risk of tissue-composition confounding" label.</li>
+<li><b>Immediate-early genes (IEG):</b> FOS, FOSB, JUN, JUNB, EGR1, EGR2, ARC, NPAS4, NR4A1, DUSP1, IER2 — retained in the primary analysis and removed in a sensitivity analysis.</li>
+</ul>
+<h3>8.4 Confounders specific to this project</h3>
+<table>
+<thead><tr><th style="width:22%">Confounder</th><th>Why it matters</th><th style="width:30%">Handling</th></tr></thead>
+<tbody>
+<tr><td class="k">Cause of death and agonal state</td><td>Smokers die more often of cardiopulmonary causes; agonal hypoxia and low pH produce strong, non-specific expression signatures that can create spurious overlap with advanced AD</td><td>Adjust for pH and RIN; sensitivity analysis by cause-of-death category</td></tr>
+<tr><td class="k">Age and survival bias</td><td>Smokers die earlier; AD cohorts are older and smoking cohorts younger</td><td>Check overlap of age distributions; sensitivity analysis within the shared age range</td></tr>
+<tr><td class="k">Alcohol and psychiatric disease</td><td>High co-occurrence with smoking</td><td>Covariates; if inseparable, no independent smoking effect is claimed</td></tr>
+<tr><td class="k">Sex</td><td>Effects of nicotine and AD are sex-dependent</td><td>Covariate; stratified sensitivity analysis</td></tr>
+<tr><td class="k">Cell composition (brain and blood)</td><td>Smoking shifts blood cell composition; AD shifts brain cell composition</td><td>Deconvolution; sensitivity analysis</td></tr>
+</tbody>
+</table>
+
+<!-- ============================ 9 ============================ -->
+<h2>9. Analysis plan</h2>
+<p class="note-small">The methods below are a general framework; numerical parameters, the covariate list of each study and tool versions are fixed in the SAP <span class="tag flex">flexible</span>.</p>
+
+<h3>9.1 Per-study analysis</h3>
+<p>limma for arrays and limma-voom for RNA-seq (primary); DESeq2 as a sensitivity analysis [9–11]. Covariates are chosen before DE on the basis of confounding reasoning and estimability (not by stepwise selection on p-values). For each gene the coefficient, SE, t statistic, two-sided p and both one-sided p-values are stored.</p>
+
+<h3>9.2 Multi-study signatures</h3>
+<ul>
+<li><b>Primary:</b> directional weighted Z (Stouffer) combination of one-sided p-values, weighted by √N<sub>eff</sub> with N<sub>eff</sub> = 4 / (1/n<sub>0</sub> + 1/n<sub>1</sub>) [12]. This combines evidence across platforms without mixing effect sizes on different scales.</li>
+<li><b>Complementary:</b> random-effects meta-analysis of log2FC only for studies on a common scale [13].</li>
+<li><b>Rule for k:</b> k=1 single-study signature (no claim of replication); k=2 cautious estimate; k≥3 with assessment of heterogeneity and leave-one-study-out analysis.</li>
+</ul>
+
+<h3>9.3 F1 — gene-wise overlap</h3>
+<ul>
+<li>For each gene in each primary cell, the conjunction p = the maximum of the two signatures' two-sided p-values; the direction pattern is set by the signs of the two effects. Rejecting the null means evidence in both conditions [14].</li>
+<li>FDR control at 0.05 with a two-study replicability procedure (such as Bogomolov–Heller) or BH on the conjunction p-values [15]; BY as a conservative sensitivity analysis [16].</li>
+<li>A gene passing this test has evidence <b>E1</b>. Intersecting two separately FDR-thresholded lists, or an RRHO hotspot, does not substitute for E1.</li>
+<li><b>Pre-specified fallback:</b> if F1 yields fewer than about 10 genes in a cell, network and application analyses continue on <b>module-level overlap</b> (AD-associated WGCNA modules enriched for the nicotine signature). This route is reported under a separate label.</li>
+</ul>
+
+<h3>9.4 F2 — five axes</h3>
+<ul>
+<li>One primary gene set per axis (Appendix C); membership recorded with date and hash at SAP lock.</li>
+<li>Competitive camera test in each study with estimated inter-gene correlation [17]; weighted Z combination across studies; then conjunction of the two conditions by maximum p; Holm correction across axes × primary cells [18].</li>
+<li>The axes share genes (e.g. insulin and LTP); a sensitivity analysis uses only the "axis-specific members" of each set (genes shared between axes removed). GSEA and ORA on other pathways are exploratory [19].</li>
+</ul>
+
+<h3>9.5 H1 — RRHO2</h3>
+<p>RRHO2 on the complete ranking (sign of effect × −log10 p) to display the four quadrants [20]. A global test only with valid resampling: permutation within allowed blocks, or Freedman–Lane in the presence of covariates [21]; the number of possible allocations is computed in advance (e.g. 3 vs 2 has only 10). Without a valid method, the map is reported without a p-value.</p>
+
+<h3>9.6 Networks, hub genes and evidence score</h3>
+<ul>
+<li><b>WGCNA:</b> on all expressed genes (not only DEGs) in D cohorts of adequate size (guidance: ≥30 human, ≥20 rodent); signed networks; module preservation across cohorts and conditions (Zsummary) [22, 23].</li>
+<li><b>PPI:</b> STRING version 12, score ≥0.7 (sensitivity 0.4), on E1 genes [24]; centrality by consensus of several cytoHubba algorithms [25] with a stability check. PPI centrality can reflect how intensively a protein has been studied.</li>
+<li><b>Definition of a shared hub:</b> E1 <b>and</b> at least one of E2 or E3. WGCNA and PPI hubs are reported separately.</li>
+</ul>
+<table>
+<thead><tr><th style="width:8%">Code</th><th>Evidence</th><th style="width:36%">Note</th></tr></thead>
+<tbody>
+<tr><td class="num">E1</td><td>Directional overlap in humans (F1)</td><td>Required for a "shared human hub"</td></tr>
+<tr><td class="num">E2</td><td>Stable WGCNA hub in a trait-associated, preserved module</td><td>Network evidence</td></tr>
+<tr><td class="num">E3</td><td>Stable PPI hub</td><td>Network evidence</td></tr>
+<tr><td class="num">E4</td><td>Conserved direction in the matched rodent signatures</td><td>Full if in both conditions; partial if in one</td></tr>
+<tr><td class="num">E5</td><td>Genetic support (MAGMA/TWAS)</td><td>Each trait reported separately</td></tr>
+<tr><td class="num">E6</td><td>Replication in an R cohort</td><td>After the candidate list is frozen</td></tr>
+</tbody>
+</table>
+<p>Grading (qualifying hubs only): <b>strong</b> ≥4 points including E4 or E6; <b>moderate</b> 3; <b>limited</b> 2. "NA" (no data) is not the same as "tested and not supported". Genes without E1 but with genetic or cross-species evidence are listed separately as <b>"mechanistic candidates"</b>. The score is a research prioritisation tool, not a probability of truth or of clinical validity.</p>
+
+<h3>9.7 Cross-species integration (H4)</h3>
+<p>One-to-one orthologues; homologous tissues only (hippocampus with hippocampus, accumbens with accumbens). Two separate comparisons: human AD with rodent AD models; human smoking with rodent nicotine paradigms. Directional conjunction test and rank correlation; a simple binomial test is descriptive only. Non-significance in one species does not prove "specificity" to the other.</p>
+
+<h3>9.8 Genetics (H5)</h3>
+<p>Open-access summary statistics only: AD [26], CPD from GSCAN [27], and FTND [28] if openly available. If FTND is not openly available, the dependence genetics part is run under the label "smoking behaviour (CPD)". MAGMA for gene-level tests and competitive enrichment [29]; S-PrediXcan with GTEx brain and blood eQTL models [30]; colocalisation for top candidates as exploratory.</p>
+
+<h3>9.9 Specificity control (S1)</h3>
+<p>In every tissue with data on another substance-use disorder (e.g. AUD in hippocampus and accumbens, or opioids in striatum), the same overlap analysis is repeated for "AD × other disorder". If the AD × smoking pattern also appears in AD × other disorder, it is interpreted as a "general substance-use/stress response" and not as nicotine-specific. Random gene sets do not replace this control.</p>
+
+<h3>9.10 Biomarkers (H6, conditional)</h3>
+<ul>
+<li>Candidates from D cohorts only; the primary model is LASSO logistic regression [31]; features as within-sample ranks for cross-platform transfer; all selection and standardisation inside training and nested cross-validation.</li>
+<li>The frozen model is applied to T once only; AUC with confidence interval, calibration and Brier score [32]; comparison with a baseline model (age, sex and, where available, smoking) and with random gene sets of the same size. Reporting follows TRIPOD+AI [33].</li>
+<li><b>Criterion for a "candidate biomarker with external replication":</b> AUC ≥ 0.70 and lower 95% CI bound ≥ 0.60 in two T cohorts; with one T, the label is "single-cohort external evaluation".</li>
+<li>A post-mortem brain signature is a "research signature", not a diagnostic test. A blood marker is a "candidate peripheral biomarker". The known smoking signature in blood serves as a positive control for data quality.</li>
+</ul>
+
+<h3>9.11 Drug hypotheses (exploratory)</h3>
+<p>Drug–gene interactions from DGIdb [34]; in CMap/L1000 the reference direction for reversal is the AD signature [35]; the four direction patterns are kept separate; nicotinic agonists and antagonists examined separately; blood–brain barrier penetration and safety reported. The output is a research priority list only; molecular docking is not part of this version.</p>
+
+<h3>9.12 miRNA regulatory layer (M1) <span class="tag expl">secondary/exploratory</span></h3>
+<ul>
+<li><b>Layer A — miRNA–target network (no new data needed):</b> for E1 genes, hubs and relevant modules, miRNA–target interactions are retrieved with multiMiR [39]: "validated" from miRTarBase/TarBase [40], and "predicted" only when supported by at least two databases. Human and rodent are kept separate (hsa, mmu, rno). miRNAs that target shared genes more than expected are ranked by an enrichment test against the universe of expressed genes, with FDR. Each of the four direction patterns is analysed separately.</li>
+<li><b>Layer B — miRNA expression (conditional):</b> if open miRNA expression data exist for the same tissue and condition, miRNA DE follows the same analysis-cell logic; then a test of whether miRNA change is opposite in direction to the change of its validated targets; and, in paired mRNA–miRNA samples, negative correlation. Cross-species conservation is reported at the miRNA family (seed) level.</li>
+<li><b>Circulating miRNA:</b> only if data are sufficient, as a "candidate peripheral marker" under the same rules as H6; otherwise not reported.</li>
+<li><b>Claim limits:</b> without miRNA expression data the output is a "regulatory hypothesis" only, and no miRNA change is claimed. miRNA evidence does not enter the E1–E6 evidence score and is reported separately next to each hub. Bias towards well-studied genes and long 3′UTRs is noted in interpretation.</li>
+</ul>
+
+<h3>9.13 Molecular subgroups (exploratory)</h3>
+<p>In large AD cohorts: consensus clustering [36] on frozen hubs or axis scores (GSVA [37]); transfer of the classifier to an independent cohort; association with age, sex, APOE, Braak stage, cognition, cell composition and smoking status. If no stable solution exists, "continuous heterogeneity" is reported. A subgroup without treatment-response data is not evidence for individual treatment selection.</p>
+
+<h3>9.14 Multiplicity and sensitivity analyses</h3>
+<p>F1: FDR over genes × primary cells. F2: Holm over axes × primary cells. Secondary analyses: FDR within each family; exploratory analyses carry no confirmatory claim. Sensitivity analyses: leave-one-study-out; RNA-seq and arrays separately; BY; choroid-plexus and IEG panels; cell composition; cause of death and shared age range; sex; former smokers; exclusion of AUD; MCI and familial AD; in rodents exposure ≥7 days, adults only and ICV-STZ separate from transgenic models; STRING 0.4; axis-specific members.</p>
+
+<!-- ============================ 10 ============================ -->
+<h2>10. Limits of claims and interpretation <span class="tag fix">fixed principle</span></h2>
+<table>
+<thead><tr><th style="width:44%">This ≠ that</th><th>Meaning</th></tr></thead>
+<tbody>
+<tr><td class="k">Being a smoker ≠ dependence</td><td>Human results are reported under the actual phenotype</td></tr>
+<tr><td class="k">Tobacco smoke ≠ nicotine</td><td>The effect of nicotine comes from rodent data only</td></tr>
+<tr><td class="k">Rodent model ≠ human AD</td><td>Rodent evidence supports, it does not replace</td></tr>
+<tr><td class="k">Concordance ≠ shared cause</td><td>The data are observational and cross-sectional</td></tr>
+<tr><td class="k">Discordance ≠ therapeutic effect</td><td>It only generates hypotheses</td></tr>
+<tr><td class="k">Network hub ≠ drug target</td><td>Centrality alone is not causality</td></tr>
+<tr><td class="k">AUC in post-mortem brain ≠ diagnostic test</td><td>No clinical utility is claimed</td></tr>
+<tr><td class="k">Molecular subgroup ≠ personalised treatment</td><td>No treatment-response data</td></tr>
+<tr><td class="k">miRNA target in a database ≠ regulation in this tissue</td><td>Without miRNA expression data, a regulatory hypothesis only</td></tr>
+</tbody>
+</table>
+<p>Negative and untestable results, and limitations, are reported as fully as positive findings.</p>
+
+<!-- ============================ 11 ============================ -->
+<h2>11. Flexibility and change management</h2>
+<div class="twocol">
+<div><h4><span class="tag fix">Fixed</span> changed only by formal amendment</h4>
+<ul>
+<li>Question and title</li>
+<li>Separation of phenotypes and evidence levels</li>
+<li>Separation of species and tissues</li>
+<li>F1 and F2 families and the directional-overlap logic</li>
+<li>Two-level gate</li>
+<li>Separation of test cohorts from discovery</li>
+<li>Limits of claims (Section 10)</li>
+</ul></div>
+<div><h4><span class="tag flex">Flexible</span> in the SAP, with dated logging</h4>
+<ul>
+<li>Datasets and primary compartments</li>
+<li>Covariates of each study</li>
+<li>Numerical parameters (filters, network thresholds, panel size)</li>
+<li>Tools and versions</li>
+<li>Additional sensitivity analyses</li>
+<li>Details of biomarker, drug and subgroup analyses</li>
+</ul></div>
+</div>
+<ul>
+<li><b>Minor change</b> (technical, no effect on inference): recorded in the Change_Log.</li>
+<li><b>Major change</b> (affects confirmatory families or scope): numbered amendment with reason and date, and OSF update.</li>
+<li><b>Change after seeing results:</b> permitted, but the analysis concerned is labelled "exploratory" and the pre-change version is also reported.</li>
+</ul>
+
+<!-- ============================ 12 ============================ -->
+<h2>12. Data access, ethics and reproducibility</h2>
+<ul>
+<li><b>Open data only:</b> since April 2025 NIH has blocked access to its controlled-access data repositories for institutions located in "countries of concern", including Iran [38]. Controlled-access data (such as dbGaP and possibly AMP-AD/Synapse) are therefore not used, and this limitation is reported.</li>
+<li>No new human or animal experiments; any later in vivo work will have a separate protocol and ethics approval.</li>
+<li>Code in a Git repository; software versions (renv or equivalent environment), random seeds, input-file hashes and the commit are recorded at SAP lock.</li>
+</ul>
+
+<!-- ============================ 13 ============================ -->
+<h2>13. Decision log</h2>
+<table>
+<thead><tr><th style="width:7%">Code</th><th style="width:18%">Topic</th><th>Decision</th><th style="width:16%">Status</th></tr></thead>
+<tbody>
+<tr><td class="num">D-01</td><td>Design</td><td>Two complete arms, human and rodent; application in humans only</td><td>Fixed</td></tr>
+<tr><td class="num">D-02</td><td>Nicotine phenotype</td><td>Five evidence levels (4.1); not pooled</td><td>Fixed</td></tr>
+<tr><td class="num">D-03</td><td>Tissues</td><td>Separate analysis cells; up to 3 primary human compartments; expected: NAc, DLPFC, whole blood</td><td>Final choice in P0</td></tr>
+<tr><td class="num">D-04</td><td>Exposure duration (rodents)</td><td>No minimum; repeated = more than one day or continuous; separate classes</td><td>Fixed (from earlier project)</td></tr>
+<tr><td class="num">D-05</td><td>Age</td><td>Not an inclusion criterion; covariate/sensitivity</td><td>Fixed (from earlier project)</td></tr>
+<tr><td class="num">D-06</td><td>Tissue composition</td><td>Choroid-plexus and IEG panels: flag and sensitivity; no automatic removal</td><td>Fixed</td></tr>
+<tr><td class="num">D-07</td><td>Five axes</td><td>Sets in Appendix C; axis 1: Cholinergic synapse; axis 3 renamed "inflammatory signalling"</td><td>Membership in SAP</td></tr>
+<tr><td class="num">D-08</td><td>Filtering and gene universe</td><td>No minimum total gene number; group-independent filtering</td><td>Details in SAP</td></tr>
+<tr><td class="num">D-09</td><td>Cohort roles</td><td>D/R/T as in 5.4</td><td>Allocation in SAP</td></tr>
+<tr><td class="num">D-10</td><td>Biomarker criterion</td><td>AUC ≥ 0.70, lower bound ≥ 0.60 in two T cohorts</td><td>Fixed</td></tr>
+<tr><td class="num">D-11</td><td>In vivo experiments</td><td>The in vivo project is separate and independent of this protocol</td><td>Separate</td></tr>
+<tr><td class="num">D-12</td><td>Data access</td><td>Open data only</td><td>Fixed</td></tr>
+<tr><td class="num">D-13</td><td>GWAS</td><td>Open AD, CPD and FTND; European ancestry</td><td>Files confirmed in P2</td></tr>
+<tr><td class="num">D-14</td><td>Second reviewer</td><td>Included, borderline and 20% of excluded records</td><td>To arrange with supervisor</td></tr>
+<tr><td class="num">D-15</td><td>Gate</td><td>Two-level (5.3)</td><td>Fixed</td></tr>
+<tr><td class="num">D-16</td><td>Tests</td><td>F1 conjunction + FDR; F2 camera + Holm; RRHO2 secondary; module-level fallback</td><td>Fixed; details in SAP</td></tr>
+<tr><td class="num">D-17</td><td>Specificity</td><td>S1 with other substance-use signatures</td><td>Fixed</td></tr>
+<tr><td class="num">D-18</td><td>miRNA</td><td>Layer A (miRNA–target network) for all hubs; Layer B (miRNA expression) conditional on open data; outside the E score</td><td>Fixed; details in SAP</td></tr>
+<tr><td class="num">D-19</td><td>Dependence tier</td><td>ND_tier label (H-1 to H-3, R-1 to R-3; 4.1) for every nicotine dataset; "dependence" claimed only from H-1/R-1</td><td>Fixed</td></tr>
+<tr><td class="num">D-20</td><td>Mixtures</td><td>Nicotine-containing vapour = nicotine (route label); smoke = secondary class "smoke"; nicotine-free vapour excluded</td><td>Fixed</td></tr>
+<tr><td class="num">D-21</td><td>Aβ injection</td><td>Separate AD-model class "Aβ injection" with its own analysis cell</td><td>Fixed</td></tr>
+<tr><td class="num">D-22</td><td>Atypical background</td><td>Nicotine or AD model inside a non-WT or other-disease background = secondary cell only</td><td>Fixed</td></tr>
+<tr><td class="num">D-23</td><td>Tau seeding</td><td>Separate AD-model class "tau seeding" (AD-brain tau extract or tau fibrils injected into WT rodents) with its own analysis cell</td><td>Fixed</td></tr>
+</tbody>
+</table>
+
+<!-- ============================ 14 ============================ -->
+<h2>14. Milestones and downgrade rules</h2>
+<table>
+<thead><tr><th style="width:7%">Phase</th><th style="width:20%">Title</th><th>Main work</th><th style="width:22%">Output</th></tr></thead>
+<tbody>
+<tr><td class="num">P0</td><td>Feasibility</td><td>Review metadata of tissues and cohorts; assess the gate; confirm open GWAS — no DE</td><td>Feasibility matrix</td></tr>
+<tr><td class="num">P1</td><td>Registration</td><td>Supervisor approval; OSF registration</td><td>Registered protocol</td></tr>
+<tr><td class="num">P2</td><td>Search</td><td>Full search (including miRNA data); re-screening of the earlier inventory; PRISMA</td><td>Final inventory</td></tr>
+<tr><td class="num">P3</td><td>Data and SAP</td><td>Download, FASTQ processing, QC, D/R/T allocation; write and lock the SAP</td><td>Locked SAP</td></tr>
+<tr><td class="num">P4</td><td>Signatures</td><td>DE per study; signature per cell</td><td>Signatures</td></tr>
+<tr><td class="num">P5</td><td>Integration</td><td>F1, F2, RRHO2, networks, rodents, genetics, S1, miRNA (M1)</td><td>Graded hub genes</td></tr>
+<tr><td class="num">P6</td><td>Application</td><td>Biomarker (conditional), drugs and subgroups (exploratory)</td><td>Application results</td></tr>
+<tr><td class="num">P7</td><td>Writing</td><td>Paper, reproducibility package, public repository</td><td>Paper</td></tr>
+</tbody>
+</table>
+<div class="callout"><b class="lead">Downgrade rules (pre-specified).</b> If no compartment reaches Level 1 of the gate, the study becomes an "exploratory systematic re-analysis" and no new confirmatory hypothesis is created after seeing results. If F1 yields too few genes, the module-level fallback applies (9.3). If two T cohorts do not exist, H6 is "not testable", not negative. Lack of open GWAS or rodent data does not prevent reporting of the human arm; it only limits the related claims.</div>
+
+<!-- ============================ 15 ============================ -->
+<h2>15. Prior work and transparency</h2>
+<div class="callout warn"><b class="lead">Full disclosure.</b> This project is a redesign of the "STZ × Nicotine" project (protocol 5.2, never registered). The change of title and scope was decided by the investigator and supervisor on 25–26 October 2026. Before this version, the following were done: a search for rodent data and an inventory of 227 records; correspondence with authors; technical QC of three rodent matrices (GSE281803, GSE137782, Table S4 of PMID:39545064); and a test of the FASTQ pipeline on one sample. During this QC, the pattern of choroid-plexus markers by group, and the level of one inflammatory gene (Cd74) in the two groups of one matrix, were seen. <b>No DE, meta-analysis or overlap test has been performed.</b> These observations are disclosed and seen data are not treated as unseen; the forthcoming registration pre-registers analyses not yet performed, with this history.</div>
+
+<!-- ============================ APPENDICES ============================ -->
+<h2 class="page">Appendix A — Core search strategy (GEO)</h2>
+<p class="note-small">The executable version for each database, in that database's syntax, is recorded in the Search_Log. Data-type filter: "expression profiling by array"[DataSet Type] OR "expression profiling by high throughput sequencing"[DataSet Type]</p>
+<pre>A. Human AD brain
+(Alzheimer* OR "Alzheimer disease" OR dementia) AND (brain OR postmortem OR hippocamp* OR entorhinal
+OR cortex OR prefrontal OR accumbens OR temporal) AND "Homo sapiens"[Organism] AND gse[ETYP]
+
+B. Human nicotine / smoking brain  (+ smoking fields in alcohol / psychiatric postmortem series)
+("nicotine dependence" OR "tobacco use disorder" OR FTND OR smok* OR tobacco OR nicotine OR cigarette*)
+AND (brain OR postmortem OR cortex OR prefrontal OR hippocamp* OR accumbens OR striatum)
+AND "Homo sapiens"[Organism] AND gse[ETYP]
+
+C. Human blood
+(Alzheimer* OR "mild cognitive impairment") AND (blood OR PBMC OR leukocyte*) AND "Homo sapiens"[Organism] AND gse[ETYP]
+(smok* OR tobacco OR "nicotine dependence") AND (blood OR PBMC OR leukocyte* OR monocyte*) AND "Homo sapiens"[Organism] AND gse[ETYP]
+
+D. Human other substance use (specificity)
+("alcohol use disorder" OR alcoholi* OR opioid OR cocaine) AND (brain OR postmortem) AND "Homo sapiens"[Organism] AND gse[ETYP]
+
+E. Rodent AD models
+(Alzheimer* OR "ICV-STZ" OR "intracerebroventricular streptozotocin" OR "APP/PS1" OR 5xFAD OR 3xTg OR Tg2576
+OR tau OR P301S OR P301L) AND (brain OR hippocamp* OR cortex OR accumbens)
+AND ("Mus musculus"[Organism] OR "Rattus norvegicus"[Organism]) AND gse[ETYP]
+
+E2. Rodent ICV-STZ, broad (GEO text often lacks the phrase "ICV-STZ")
+streptozotocin AND (intracerebroventricular OR icv OR "i.c.v." OR intracerebral OR "sporadic Alzheimer")
+AND ("Mus musculus"[Organism] OR "Rattus norvegicus"[Organism]) AND gse[ETYP]
+
+E3. Rodent Abeta-injection models (D-21)
+("amyloid beta" OR "amyloid-beta" OR "beta-amyloid" OR Abeta) AND (intracerebroventricular OR intrahippocampal
+OR icv OR "i.c.v." OR infusion OR injection OR injected OR oligomer*) AND ("Mus musculus"[Organism] OR "Rattus norvegicus"[Organism]) AND gse[ETYP]
+
+E5. Rodent tau-seeding injection (D-23; class recall check, no brain clause)
+(tau OR "AD-tau" OR "paired helical filament" OR "paired helical filaments" OR tauopathy) AND (seed OR seeds OR seeding
+OR seeded OR fibril* OR inject* OR inocul* OR "brain extract" OR "brain extracts" OR "brain homogenate" OR "brain lysate"
+OR sarkosyl OR propagation OR spreading OR spread) AND ("Mus musculus"[Organism] OR "Rattus norvegicus"[Organism]) AND gse[ETYP]
+
+F. Rodent nicotine
+(nicotine OR "nicotine withdrawal" OR "nicotine self-administration" OR "conditioned place preference")
+AND (brain OR hippocamp* OR cortex OR accumbens OR striatum OR "ventral tegmental" OR habenula)
+AND ("Mus musculus"[Organism] OR "Rattus norvegicus"[Organism]) AND gse[ETYP]
+
+F2. Rodent smoke and vapour (D-20)
+("cigarette smoke" OR "tobacco smoke" OR "e-cigarette" OR "electronic cigarette" OR vape OR vaping OR aerosol)
+AND (brain OR hippocamp* OR cortex OR accumbens OR striatum OR "ventral tegmental" OR habenula)
+AND ("Mus musculus"[Organism] OR "Rattus norvegicus"[Organism]) AND gse[ETYP]
+
+E/F-lit. PubMed -> linked GEO series (elink) for ICV-STZ and rodent nicotine transcriptomic papers,
+because some deposits do not name the model or exposure (exact strings in Search_Log).
+
+Recall supplements without the brain clause (E4 model names, F3 nicotine, F4 smoke; H3–H5 ncRNA versions)
+and the other repositories (SRA/ENA/DDBJ, BioProject, ArrayExpress, GSA, CNGBdb, Expression Atlas, OmicsDI): exact strings in Search_Log.
+
+H. miRNA expression (human and rodent; brain, blood, serum/plasma, exosomes)
+(miRNA OR microRNA OR "small RNA") AND (Alzheimer* OR smok* OR tobacco OR nicotine
+OR APP/PS1 OR 5xFAD OR "ICV-STZ") AND ("Homo sapiens"[Organism] OR "Mus musculus"[Organism]
+OR "Rattus norvegicus"[Organism]) AND gse[ETYP]
+(also with "non-coding RNA profiling by high throughput sequencing / by array"[DataSet Type])
+
+G. GWAS: GWAS Catalog / consortium portals — "Alzheimer disease", "cigarettes per day",
+"nicotine dependence" / FTND; open-access summary statistics only.</pre>
+
+<h2>Appendix B — Datasets identified so far (before formal screening)</h2>
+<table>
+<thead><tr><th style="width:15%">Accession</th><th style="width:16%">Tissue</th><th>Data (from GEO metadata)</th><th style="width:27%">Note</th></tr></thead>
+<tbody>
+<tr><td class="k">GSE171936</td><td>Human NAc</td><td>RNA-seq; 50 current smokers, 171 non-smokers, 2 unknown</td><td>Check whether "non-smoker" = never; linked PMID (32731254) is the methylation paper</td></tr>
+<tr><td class="k">GSE20568</td><td>Human NAc</td><td>Two-colour array; 2×2 alcohol × smoking design, 5 per cell</td><td>Small; main smoking effect estimable</td></tr>
+<tr><td class="k">GSE84422 (MSBB)</td><td>NAc and 18 other regions</td><td>NAc: 51 unique individuals (GPL570); 17 definite, 11 probable, 10 possible AD, 13 normal</td><td>AD side for NAc; regions of one person are not independent</td></tr>
+<tr><td class="k">GSE30272</td><td>Human DLPFC</td><td>Two-colour array; 269 samples from fetal to old age; "smoke at death" 60 yes / 207 no</td><td>Adults only; final numbers in P0</td></tr>
+<tr><td class="k">GSE44456</td><td>Human hippocampus</td><td>20 AUD, 19 controls; 18 smokers, 12 non-smokers, 7 former</td><td>Confounded with alcohol; also useful for S1</td></tr>
+<tr><td class="k">GSE181804</td><td>Human hippocampus</td><td>12 AUD, 12 controls; 15 current, 5 never</td><td>Small; probably sensitivity only</td></tr>
+<tr><td class="k">GSE281803</td><td>Rat hippocampus</td><td>ICV-STZ 3 vs sham 3</td><td>AD model — ICV-STZ</td></tr>
+<tr><td class="k">PMID:39545064</td><td>Rat hippocampus</td><td>Table S4; 4 vs 4</td><td>ICV-STZ; injection and scale to confirm</td></tr>
+<tr><td class="k">GSE137782</td><td>Mouse hippocampus</td><td>ICV-STZ 3 vs control 2 (+ MAVS-KO 3 vs 4)</td><td>Risk of tissue-composition confounding</td></tr>
+<tr><td class="k">GSE47474</td><td>Rat HIP, PFC, striatum</td><td>Nicotine 12 vs saline 12 per region (+ HIV-1Tg)</td><td>Repeated nicotine; FASTQ</td></tr>
+<tr><td class="k">PRJNA1533848</td><td>Mouse hippocampus</td><td>Nicotine 5 vs 5; withdrawal 5 vs 6</td><td>Regimen details incomplete</td></tr>
+<tr><td class="k">GSE86828</td><td>Mouse hippocampus</td><td>All APP/PS1; 7 and 18 months × saline/nicotine, 3 per cell</td><td>Nicotine effect within an AD model; genotype interaction not estimable</td></tr>
+</tbody>
+</table>
+
+<h2>Appendix C — Five biological axes</h2>
+<table>
+<thead><tr><th style="width:22%">Axis</th><th>Primary set (KEGG)</th><th style="width:13%">Human genes</th><th style="width:32%">Consideration</th></tr></thead>
+<tbody>
+<tr><td class="k">1. Cholinergic</td><td>Cholinergic synapse (hsa04725)</td><td>115</td><td>Includes CHAT, ACHE, SLC5A7, SLC18A3, muscarinic and nicotinic receptors, plus generic signalling cascades</td></tr>
+<tr><td class="k">2. Insulin signalling</td><td>Insulin signaling pathway (hsa04910)</td><td>140</td><td>Does not represent all PI3K–Akt/GSK3 processes</td></tr>
+<tr><td class="k">3. Inflammatory signalling</td><td>TNF signaling pathway (hsa04668)</td><td>119</td><td>General inflammation, not microglia-specific; a microglial GO set as secondary</td></tr>
+<tr><td class="k">4. Mitochondria</td><td>Oxidative phosphorylation (hsa00190)</td><td>138</td><td>Affected by neuronal loss; cell-composition sensitivity</td></tr>
+<tr><td class="k">5. Synaptic plasticity</td><td>Long-term potentiation (hsa04720)</td><td>67</td><td>Not a test of electrophysiological function</td></tr>
+</tbody>
+</table>
+<p class="note-small">Gene counts from KEGG REST on 27 October 2026. Overlaps: cholinergic–LTP 29, insulin–LTP 23, cholinergic–inflammatory 22, cholinergic–insulin 19, insulin–inflammatory 18 genes (mostly generic kinase cascades). Final membership, orthologue mapping and hashes are recorded at SAP lock.</p>
+
+<h2>Appendix D — Origin of the decisions in this version</h2>
+<table>
+<thead><tr><th style="width:26%">Topic</th><th>Final decision</th><th style="width:22%">Origin</th></tr></thead>
+<tbody>
+<tr><td>Architecture, diagram, readable length</td><td>Kept</td><td>Version 1.0</td></tr>
+<tr><td>Output levels, downgrade rules</td><td>Kept</td><td>Draft A</td></tr>
+<tr><td>Phenotype taxonomy, D/R/T, weighted Z, directional F1/F2, camera, Freedman–Lane, IEG, two-colour arrays, GSE86828 correction</td><td>Kept, simplified</td><td>Draft B</td></tr>
+<tr><td>F1 multiplicity</td><td>Two-sided p + direction from signs + FDR (replicability); BY as sensitivity only</td><td>New (instead of BY over four directions)</td></tr>
+<tr><td>Gate</td><td>Two-level</td><td>New (instead of "two cohorts per condition")</td></tr>
+<tr><td>Module-level fallback</td><td>Added</td><td>New</td></tr>
+<tr><td>Specificity control with other substance use (S1)</td><td>Added</td><td>New</td></tr>
+<tr><td>Cause of death, survival bias and age, sex</td><td>Added</td><td>New</td></tr>
+<tr><td>Axes 1 and 3</td><td>Cholinergic synapse; axis 3 renamed</td><td>New</td></tr>
+<tr><td>Choroid-plexus panel</td><td>AQP1 removed; flag and sensitivity</td><td>Reviews + new</td></tr>
+<tr><td>miRNA regulatory layer (M1, O10, D-18, 9.12)</td><td>Added; moved from "out of scope" to a secondary analysis</td><td>New in 1.2 (researcher's request)</td></tr>
+<tr><td>Mixtures, Aβ injection and atypical background (D-20 to D-22)</td><td>Added after re-screening the 227 records of the previous inventory; supplementary searches E2, E3, F2 and PubMed</td><td>New in 1.4 (researcher's decision)</td></tr>
+<tr><td>Tau seeding (D-23)</td><td>Added after Screen 1 of the fresh rodent search; class recall strings E5/H5 (4 new series, all excluded)</td><td>New in 1.5 (researcher's decision)</td></tr>
+<tr><td>Dependence tiers (ND_tier, D-19)</td><td>Added; inclusion criteria unchanged</td><td>New in 1.3 (researcher's decision)</td></tr>
+<tr><td>Data access</td><td>Open data only</td><td>New (NIH policy)</td></tr>
+<tr><td>Flexibility</td><td>Section 11: fixed principles, flexible details</td><td>New</td></tr>
+</tbody>
+</table>
+
+<h2>References</h2>
+<ol class="refs">
+<li>Livingston G, et al. Dementia prevention, intervention, and care: 2024 report of the Lancet standing Commission. Lancet. 2024;404:572–628.</li>
+<li>Cataldo JK, Prochaska JJ, Glantz SA. Cigarette smoking is a risk factor for Alzheimer's disease: an analysis controlling for tobacco industry affiliation. J Alzheimers Dis. 2010;19:465–480.</li>
+<li>Newhouse P, et al. Nicotine treatment of mild cognitive impairment: a 6-month double-blind pilot clinical trial. Neurology. 2012;78:91–101.</li>
+<li>Page MJ, et al. The PRISMA 2020 statement: an updated guideline for reporting systematic reviews. BMJ. 2021;372:n71.</li>
+<li>Hooijmans CR, et al. SYRCLE's risk of bias tool for animal studies. BMC Med Res Methodol. 2014;14:43.</li>
+<li>Patro R, et al. Salmon provides fast and bias-aware quantification of transcript expression. Nat Methods. 2017;14:417–419.</li>
+<li>Soneson C, Love MI, Robinson MD. Differential analyses for RNA-seq: transcript-level estimates improve gene-level inferences. F1000Res. 2015;4:1521.</li>
+<li>Dani N, et al. A cellular and spatial map of the choroid plexus across brain ventricles and ages. Cell. 2021;184:3056–3074.</li>
+<li>Ritchie ME, et al. limma powers differential expression analyses for RNA-sequencing and microarray studies. Nucleic Acids Res. 2015;43:e47.</li>
+<li>Law CW, et al. voom: precision weights unlock linear model analysis tools for RNA-seq read counts. Genome Biol. 2014;15:R29.</li>
+<li>Love MI, Huber W, Anders S. Moderated estimation of fold change and dispersion for RNA-seq data with DESeq2. Genome Biol. 2014;15:550.</li>
+<li>Zaykin DV. Optimally weighted Z-test is a powerful method for combining probabilities in meta-analysis. J Evol Biol. 2011;24:1836–1841.</li>
+<li>Viechtbauer W. Conducting meta-analyses in R with the metafor package. J Stat Softw. 2010;36(3):1–48.</li>
+<li>Heller R, Bogomolov M, Benjamini Y. Deciding whether follow-up studies have replicated findings in a preliminary large-scale omics study. Proc Natl Acad Sci USA. 2014;111:16262–16267.</li>
+<li>Bogomolov M, Heller R. Assessing replicability of findings across two studies with multiple features. Biometrika. 2018;105:505–516.</li>
+<li>Benjamini Y, Yekutieli D. The control of the false discovery rate in multiple testing under dependency. Ann Stat. 2001;29:1165–1188.</li>
+<li>Wu D, Smyth GK. Camera: a competitive gene set test accounting for inter-gene correlation. Nucleic Acids Res. 2012;40:e133.</li>
+<li>Holm S. A simple sequentially rejective multiple test procedure. Scand J Stat. 1979;6:65–70.</li>
+<li>Yu G, et al. clusterProfiler: an R package for comparing biological themes among gene clusters. OMICS. 2012;16:284–287.</li>
+<li>Cahill KM, et al. Improved identification of concordant and discordant gene expression signatures using an updated rank-rank hypergeometric overlap approach. Sci Rep. 2018;8:9588.</li>
+<li>Winkler AM, et al. Permutation inference for the general linear model. Neuroimage. 2014;92:381–397.</li>
+<li>Langfelder P, Horvath S. WGCNA: an R package for weighted correlation network analysis. BMC Bioinformatics. 2008;9:559.</li>
+<li>Langfelder P, et al. Is my network module preserved and reproducible? PLoS Comput Biol. 2011;7:e1001057.</li>
+<li>Szklarczyk D, et al. The STRING database in 2023. Nucleic Acids Res. 2023;51:D638–D646.</li>
+<li>Chin CH, et al. cytoHubba: identifying hub objects and sub-networks from complex interactome. BMC Syst Biol. 2014;8(Suppl 4):S11.</li>
+<li>Bellenguez C, et al. New insights into the genetic etiology of Alzheimer's disease and related dementias. Nat Genet. 2022;54:412–436.</li>
+<li>Saunders GRB, et al. Genetic diversity fuels gene discovery for tobacco and alcohol use. Nature. 2022;612:720–724.</li>
+<li>Quach BC, et al. Expanding the genetic architecture of nicotine dependence and its shared genetics with multiple traits. Nat Commun. 2020;11:5562.</li>
+<li>de Leeuw CA, et al. MAGMA: generalized gene-set analysis of GWAS data. PLoS Comput Biol. 2015;11:e1004219.</li>
+<li>Barbeira AN, et al. Exploring the phenotypic consequences of tissue specific gene expression variation inferred from GWAS summary statistics. Nat Commun. 2018;9:1825.</li>
+<li>Friedman J, Hastie T, Tibshirani R. Regularization paths for generalized linear models via coordinate descent. J Stat Softw. 2010;33(1):1–22.</li>
+<li>Robin X, et al. pROC: an open-source package for R and S+ to analyze and compare ROC curves. BMC Bioinformatics. 2011;12:77.</li>
+<li>Collins GS, et al. TRIPOD+AI statement: updated guidance for reporting clinical prediction models that use regression or machine learning methods. BMJ. 2024;385:e078378.</li>
+<li>Cannon M, et al. DGIdb 5.0: rebuilding the drug–gene interaction database for precision medicine and drug discovery platforms. Nucleic Acids Res. 2024;52:D1227–D1235.</li>
+<li>Subramanian A, et al. A next generation connectivity map: L1000 platform and the first 1,000,000 profiles. Cell. 2017;171:1437–1452.</li>
+<li>Wilkerson MD, Hayes DN. ConsensusClusterPlus: a class discovery tool with confidence assessments and item tracking. Bioinformatics. 2010;26:1572–1573.</li>
+<li>Hänzelmann S, Castelo R, Guinney J. GSVA: gene set variation analysis for microarray and RNA-seq data. BMC Bioinformatics. 2013;14:7.</li>
+<li>National Institutes of Health. Implementation update: enhancing security measures for NIH controlled-access data. NOT-OD-25-083. 2 April 2025.</li>
+<li>Ru Y, et al. The multiMiR R package and database: integration of microRNA–target interactions along with their disease and drug associations. Nucleic Acids Res. 2014;42:e133.</li>
+<li>Huang HY, et al. miRTarBase update 2022: an informative resource for experimentally validated miRNA–target interactions. Nucleic Acids Res. 2022;50:D222–D230.</li>
+</ol>
+<p class="note-small">Data sources are cited by GEO/SRA accession in Appendix B and in the inventory. The full background reference list will be completed in the manuscript.</p>
+
+</body>
+</html>

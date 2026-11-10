@@ -1,0 +1,6 @@
+Sample	Group	GSM	GEO_char	Runs	Percent_mapped
+GSM3269989	case	GSM3269989	strain: C57BL/6J || tissue: Interpeduncular nucleus  tissue punch || condition: Long nicotine withdrawal	SRR7518512	65.67
+GSM3269990	case	GSM3269990	strain: C57BL/6J || tissue: Interpeduncular nucleus  tissue punch || condition: Long nicotine withdrawal	SRR7518513	53.98
+GSM3269991	control	GSM3269991	strain: C57BL/6J || tissue: Interpeduncular nucleus  tissue punch || condition: Long tartaric acid control	SRR7518514	65.0
+GSM3269992	control	GSM3269992	strain: C57BL/6J || tissue: Interpeduncular nucleus  tissue punch || condition: Long tartaric acid control	SRR7518515	78.43
+GSM3269993	control	GSM3269993	strain: C57BL/6J || tissue: Interpeduncular nucleus  tissue punch || condition: Long tartaric acid control	SRR7518516	72.87

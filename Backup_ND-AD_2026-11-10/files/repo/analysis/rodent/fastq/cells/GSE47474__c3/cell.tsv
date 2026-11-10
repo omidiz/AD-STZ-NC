@@ -1,0 +1,2 @@
+Cell_id	Record	Species	Tissue	Class	n_control	n_case	Genes	Mapped_median	Mapped_min	Source	Status	Date
+GSE47474__c3	GSE47474	Rattus norvegicus	STR	Nic-repeated	12	12	25321	71.6	67.8	FASTQ (ENA), salmon 1.10 + Ensembl 112, lengthScaledTPM	ready	2026-11-08

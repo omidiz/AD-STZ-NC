@@ -1,0 +1,11 @@
+Sample	Group	GSM	GEO_char	Runs	Percent_mapped
+GSM4295026	case	GSM4295026	tissue: Hippocampus || strain: C57Bl/6J || gender: female || genotype: transgenic for both APP/PS1 and tau P301L (A+T+) || diet: standard diet || batch: 1	SRR11015666;SRR11015667	94.0
+GSM4295027	case	GSM4295027	tissue: Hippocampus || strain: C57Bl/6J || gender: female || genotype: transgenic for both APP/PS1 and tau P301L (A+T+) || diet: standard diet || batch: 0	SRR11015668;SRR11015669	93.88
+GSM4295028	case	GSM4295028	tissue: Hippocampus || strain: C57Bl/6J || gender: female || genotype: transgenic for both APP/PS1 and tau P301L (A+T+) || diet: standard diet || batch: 0	SRR11015671;SRR11015670	93.27
+GSM4295035	case	GSM4295035	tissue: Hippocampus || strain: C57Bl/6J || gender: female || genotype: transgenic for both APP/PS1 and tau P301L (A+T+) || diet: standard diet || batch: 1	SRR11015685;SRR11015686	92.71
+GSM4295013	control	GSM4295013	tissue: Hippocampus || strain: C57Bl/6J || gender: female || genotype: wild type || diet: standard diet || batch: 1	SRR11015640;SRR11015641	91.84
+GSM4295022	control	GSM4295022	tissue: Hippocampus || strain: C57Bl/6J || gender: female || genotype: wild type || diet: standard diet || batch: 0	SRR11015658;SRR11015659	93.78
+GSM4295023	control	GSM4295023	tissue: Hippocampus || strain: C57Bl/6J || gender: female || genotype: wild type || diet: standard diet || batch: 1	SRR11015660;SRR11015661	92.53
+GSM4295036	control	GSM4295036	tissue: Hippocampus || strain: C57Bl/6J || gender: female || genotype: wild type || diet: standard diet || batch: 1	SRR11015688;SRR11015687	91.29
+GSM4295037	control	GSM4295037	tissue: Hippocampus || strain: C57Bl/6J || gender: female || genotype: wild type || diet: standard diet || batch: 1	SRR11015690;SRR11015689	92.16
+GSM4295039	control	GSM4295039	tissue: Hippocampus || strain: C57Bl/6J || gender: female || genotype: wild type || diet: standard diet || batch: 0	SRR11015693;SRR11015694	93.99

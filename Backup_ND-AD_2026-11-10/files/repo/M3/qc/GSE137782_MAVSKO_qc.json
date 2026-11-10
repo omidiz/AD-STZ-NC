@@ -1,0 +1,200 @@
+{
+ "dataset": "GSE137782_MAVSKO",
+ "file": "GSE137782_4veh-vs-3stz-mavsko-protein-coding-gene-counts.csv.gz",
+ "n_rows": 55341,
+ "columns_used": [
+  "Veh1",
+  "Veh2",
+  "Veh3",
+  "Veh4",
+  "STZ1",
+  "STZ2",
+  "STZ3"
+ ],
+ "columns_dropped": [],
+ "non_numeric_cells": 0,
+ "missing_cells": 0,
+ "negative_cells": 0,
+ "non_integer_cells": 0,
+ "duplicate_ids": {
+  "n_ids": 0,
+  "n_rows": 0,
+  "examples": []
+ },
+ "all_zero_rows": 15492,
+ "samples": {
+  "Veh1": {
+   "group": "Veh",
+   "batch": "AH25YVBCX3",
+   "animal": "MAVSKO-Veh-1 (2 lanes)",
+   "library_size": 20283761,
+   "genes_detected_ge1": 32748,
+   "genes_detected_ge10": 22240,
+   "pct_mito": 3.02,
+   "pct_top20_genes": 10.56,
+   "cpm_sex_female": 1.6,
+   "cpm_sex_male": 263.1,
+   "cpm_hippocampus": 1785.0,
+   "cpm_cerebellum": 6.6,
+   "cpm_striatum": 54.0,
+   "cpm_hypothalamus": 1.3,
+   "cpm_choroid_plexus": 59.0,
+   "cpm_blood": 133.0
+  },
+  "Veh2": {
+   "group": "Veh",
+   "batch": "AH25YVBCX3",
+   "animal": "MAVSKO-Veh-2 (2 lanes)",
+   "library_size": 18673363,
+   "genes_detected_ge1": 32981,
+   "genes_detected_ge10": 22357,
+   "pct_mito": 3.03,
+   "pct_top20_genes": 10.57,
+   "cpm_sex_female": 2.2,
+   "cpm_sex_male": 266.6,
+   "cpm_hippocampus": 1543.2,
+   "cpm_cerebellum": 8.6,
+   "cpm_striatum": 50.4,
+   "cpm_hypothalamus": 0.7,
+   "cpm_choroid_plexus": 428.8,
+   "cpm_blood": 156.4
+  },
+  "Veh3": {
+   "group": "Veh",
+   "batch": "AH25YVBCX3",
+   "animal": "MAVSKO-Veh-3 (2 lanes)",
+   "library_size": 19376526,
+   "genes_detected_ge1": 33045,
+   "genes_detected_ge10": 22522,
+   "pct_mito": 2.91,
+   "pct_top20_genes": 10.33,
+   "cpm_sex_female": 2.1,
+   "cpm_sex_male": 245.2,
+   "cpm_hippocampus": 1480.9,
+   "cpm_cerebellum": 11.7,
+   "cpm_striatum": 50.1,
+   "cpm_hypothalamus": 0.7,
+   "cpm_choroid_plexus": 39.3,
+   "cpm_blood": 221.8
+  },
+  "Veh4": {
+   "group": "Veh",
+   "batch": "AH25YVBCX3",
+   "animal": "MAVSKO-Veh-4 (2 lanes)",
+   "library_size": 18002278,
+   "genes_detected_ge1": 32829,
+   "genes_detected_ge10": 22127,
+   "pct_mito": 3.07,
+   "pct_top20_genes": 10.68,
+   "cpm_sex_female": 1.4,
+   "cpm_sex_male": 250.5,
+   "cpm_hippocampus": 1384.5,
+   "cpm_cerebellum": 14.3,
+   "cpm_striatum": 49.5,
+   "cpm_hypothalamus": 0.4,
+   "cpm_choroid_plexus": 32.7,
+   "cpm_blood": 163.3
+  },
+  "STZ1": {
+   "group": "STZ",
+   "batch": "AH25YVBCX3",
+   "animal": "MAVSKO-STZ-1 (2 lanes)",
+   "library_size": 20676621,
+   "genes_detected_ge1": 32933,
+   "genes_detected_ge10": 22659,
+   "pct_mito": 2.56,
+   "pct_top20_genes": 9.9,
+   "cpm_sex_female": 2.5,
+   "cpm_sex_male": 260.8,
+   "cpm_hippocampus": 1522.9,
+   "cpm_cerebellum": 9.5,
+   "cpm_striatum": 49.6,
+   "cpm_hypothalamus": 2.0,
+   "cpm_choroid_plexus": 36.9,
+   "cpm_blood": 160.4
+  },
+  "STZ2": {
+   "group": "STZ",
+   "batch": "AH25YVBCX3",
+   "animal": "MAVSKO-STZ-2 (2 lanes)",
+   "library_size": 18387226,
+   "genes_detected_ge1": 33134,
+   "genes_detected_ge10": 22517,
+   "pct_mito": 2.5,
+   "pct_top20_genes": 10.03,
+   "cpm_sex_female": 2.0,
+   "cpm_sex_male": 277.1,
+   "cpm_hippocampus": 1551.9,
+   "cpm_cerebellum": 8.6,
+   "cpm_striatum": 61.0,
+   "cpm_hypothalamus": 1.0,
+   "cpm_choroid_plexus": 53.0,
+   "cpm_blood": 132.2
+  },
+  "STZ3": {
+   "group": "STZ",
+   "batch": "AH25YVBCX3",
+   "animal": "MAVSKO-STZ-3 (2 lanes)",
+   "library_size": 23970723,
+   "genes_detected_ge1": 33254,
+   "genes_detected_ge10": 23071,
+   "pct_mito": 2.39,
+   "pct_top20_genes": 9.81,
+   "cpm_sex_female": 1.3,
+   "cpm_sex_male": 257.3,
+   "cpm_hippocampus": 1441.2,
+   "cpm_cerebellum": 9.9,
+   "cpm_striatum": 69.0,
+   "cpm_hypothalamus": 0.7,
+   "cpm_choroid_plexus": 42.1,
+   "cpm_blood": 119.1
+  }
+ },
+ "genes_for_pca": 19748,
+ "median_corr_to_others": {
+  "Veh1": 0.9915,
+  "Veh2": 0.9916,
+  "Veh3": 0.9921,
+  "Veh4": 0.9918,
+  "STZ1": 0.9923,
+  "STZ2": 0.9912,
+  "STZ3": 0.9923
+ },
+ "pca_var_explained": [
+  0.241,
+  0.203,
+  0.169,
+  0.16
+ ],
+ "pca_coords": {
+  "Veh1": [
+   -19.59,
+   10.47
+  ],
+  "Veh2": [
+   -8.17,
+   12.5
+  ],
+  "Veh3": [
+   -2.85,
+   -15.94
+  ],
+  "Veh4": [
+   -8.22,
+   -17.37
+  ],
+  "STZ1": [
+   8.69,
+   8.72
+  ],
+  "STZ2": [
+   18.68,
+   3.38
+  ],
+  "STZ3": [
+   11.46,
+   -1.75
+  ]
+ },
+ "outlier_flags": []
+}

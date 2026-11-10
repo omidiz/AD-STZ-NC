@@ -1,0 +1,2 @@
+Cell_id	Record	Species	Tissue	Class	n_control	n_case	Genes	Mapped_median	Mapped_min	Source	Status	Date
+GSE223417__c1	GSE223417	Mus musculus	HIP+CTX	Amyloid	5	7	31038	62.4	54.0	FASTQ (ENA), salmon 1.10 + Ensembl 112, lengthScaledTPM	ready	2026-11-08

@@ -1,0 +1,14 @@
+accession	species	experiment_type	description	load_date	dedup
+E-GEOD-75431	Mus musculus	Differential	Transcription profiling by high throughput sequencing of astrocytes, microglial and neuronal cells from an Alzheimer's mouse model	14-05-2019	dup: GEO search (GSE75431)
+E-MTAB-5707	Mus musculus	Differential	RNA-seq of full thickness small intestine from Atg16l1 T300A and wildtype littermate mice that were either exposed or not with mainstream cigarette smoking for 6 weeks	14-05-2019	
+E-MTAB-7234	Mus musculus	Differential	RNA-seq of islet, FACS- sorted CD45+Ly6C-CD11B+CD11C+F4/80+ cells from C57bl6/J male mice that were treated with low dose streptozotocin (STZ) or acetate buffer	12-11-2018	
+E-MTAB-7856	Mus musculus	Differential	RNA-seq of frontal cortex in a novel mouse model of Alzheimer's disease.	09-09-2019	dup: AE search
+E-GEOD-18344	Mus musculus	Differential	Transcription profiling by array of Nrf2 knockout mice exposed to cigarette smoke	15-09-2015	dup: GEO search (GSE18344)
+E-GEOD-36810	Mus musculus	Differential	Expression data from mouse lungs exposed in-utero and/or as an adult to second-hand smoke (SHS)	28-09-2015	dup: GEO search (GSE36810)
+E-GEOD-38138	Mus musculus	Differential	Hepatic gene expression in streptozotocin-induced diabetic mice fed a phloridzin diet	29-09-2015	
+E-GEOD-38409	Mus musculus	Differential	Expression data from mouse lungs, exposed in-utero to second-hand smoke (SHS) and challenged with ovalbumin (OVA) as adults.	28-09-2015	dup: GEO search (GSE38409)
+E-GEOD-4745	Rattus norvegicus	Differential	Transcription profiling of rat ventricle samples from streptozotocin (STZ)-diabetic animals to investigate mitochondrial long-chain free fatty acid export	10-09-2014	
+E-GEOD-65067	Mus musculus	Differential	Transcription profiling by array of microglia purified from wild type and TREM2 deficient microglia in a mouse model of Alzheimer's disease	30-06-2016	dup: GEO search (GSE65067)
+E-GEOD-6614	Mus musculus	Differential	Transcription profiling of mouse brains following nicotine-induced seizures	13-10-2015	dup: GEO search (GSE6614)
+E-MEXP-710	Mus musculus	Differential	Transcription profiling by array of human cholinergic SN56.B5.G4 cells after treatment with beta-amyloid or hydrogen peroxide	03-07-2014	dup: AE search
+E-MTAB-3293	Rattus norvegicus	Differential	Differential gene expression in liver tissues of streptozotocin-induced diabetic rats in response to resveratrol treatment	10-02-2015	

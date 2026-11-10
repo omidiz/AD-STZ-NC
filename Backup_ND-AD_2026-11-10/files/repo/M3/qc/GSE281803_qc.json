@@ -1,0 +1,182 @@
+{
+ "dataset": "GSE281803",
+ "file": "GSE281803_9FineRawcounts.txt.gz",
+ "n_rows": 30084,
+ "columns_used": [
+  "17097_Sham_M3B1_rat_100",
+  "17097_Sham_M3B1_rat_90",
+  "17097_Sham_M3B2_rat_112",
+  "17097_STZSal_M3B1_rat_91",
+  "17097_STZSal_M3B1_rat_101",
+  "17097_STZSal_M3B2_rat_127"
+ ],
+ "columns_dropped": [
+  "17097_STZDFO_M3B1_rat_92",
+  "17097_STZDFO_M3B1_rat_95",
+  "17097_STZDFO_M3B2_rat_116"
+ ],
+ "non_numeric_cells": 0,
+ "missing_cells": 0,
+ "negative_cells": 0,
+ "non_integer_cells": 0,
+ "duplicate_ids": {
+  "n_ids": 0,
+  "n_rows": 0,
+  "examples": []
+ },
+ "all_zero_rows": 10386,
+ "samples": {
+  "17097_Sham_M3B1_rat_100": {
+   "group": "Sham",
+   "batch": "B1",
+   "animal": "100",
+   "library_size": 11843156,
+   "genes_detected_ge1": 17378,
+   "genes_detected_ge10": 13893,
+   "pct_mito": 14.0,
+   "pct_top20_genes": 18.17,
+   "cpm_sex_female": null,
+   "cpm_sex_male": 137.6,
+   "cpm_hippocampus": 456.1,
+   "cpm_cerebellum": 6.6,
+   "cpm_striatum": 142.6,
+   "cpm_hypothalamus": 3.1,
+   "cpm_choroid_plexus": 48.1,
+   "cpm_blood": 3.5
+  },
+  "17097_Sham_M3B1_rat_90": {
+   "group": "Sham",
+   "batch": "B1",
+   "animal": "90",
+   "library_size": 10475116,
+   "genes_detected_ge1": 17346,
+   "genes_detected_ge10": 14011,
+   "pct_mito": 12.38,
+   "pct_top20_genes": 18.35,
+   "cpm_sex_female": null,
+   "cpm_sex_male": 124.6,
+   "cpm_hippocampus": 348.2,
+   "cpm_cerebellum": 23.8,
+   "cpm_striatum": 220.4,
+   "cpm_hypothalamus": 2.5,
+   "cpm_choroid_plexus": 19307.3,
+   "cpm_blood": 7.1
+  },
+  "17097_Sham_M3B2_rat_112": {
+   "group": "Sham",
+   "batch": "B2",
+   "animal": "112",
+   "library_size": 10426050,
+   "genes_detected_ge1": 17401,
+   "genes_detected_ge10": 14020,
+   "pct_mito": 11.42,
+   "pct_top20_genes": 16.68,
+   "cpm_sex_female": null,
+   "cpm_sex_male": 118.9,
+   "cpm_hippocampus": 362.0,
+   "cpm_cerebellum": 10.6,
+   "cpm_striatum": 174.3,
+   "cpm_hypothalamus": 3.5,
+   "cpm_choroid_plexus": 17374.8,
+   "cpm_blood": 9.2
+  },
+  "17097_STZSal_M3B1_rat_91": {
+   "group": "STZ",
+   "batch": "B1",
+   "animal": "91",
+   "library_size": 10965542,
+   "genes_detected_ge1": 17524,
+   "genes_detected_ge10": 14190,
+   "pct_mito": 13.27,
+   "pct_top20_genes": 18.17,
+   "cpm_sex_female": null,
+   "cpm_sex_male": 114.4,
+   "cpm_hippocampus": 350.6,
+   "cpm_cerebellum": 27.0,
+   "cpm_striatum": 188.8,
+   "cpm_hypothalamus": 3.4,
+   "cpm_choroid_plexus": 6580.7,
+   "cpm_blood": 9.4
+  },
+  "17097_STZSal_M3B1_rat_101": {
+   "group": "STZ",
+   "batch": "B1",
+   "animal": "101",
+   "library_size": 9995617,
+   "genes_detected_ge1": 17387,
+   "genes_detected_ge10": 13979,
+   "pct_mito": 10.04,
+   "pct_top20_genes": 13.97,
+   "cpm_sex_female": null,
+   "cpm_sex_male": 126.4,
+   "cpm_hippocampus": 404.1,
+   "cpm_cerebellum": 8.8,
+   "cpm_striatum": 113.2,
+   "cpm_hypothalamus": 2.7,
+   "cpm_choroid_plexus": 16.6,
+   "cpm_blood": 2.4
+  },
+  "17097_STZSal_M3B2_rat_127": {
+   "group": "STZ",
+   "batch": "B2",
+   "animal": "127",
+   "library_size": 13892229,
+   "genes_detected_ge1": 17416,
+   "genes_detected_ge10": 14329,
+   "pct_mito": 11.39,
+   "pct_top20_genes": 15.2,
+   "cpm_sex_female": null,
+   "cpm_sex_male": 138.1,
+   "cpm_hippocampus": 382.5,
+   "cpm_cerebellum": 9.8,
+   "cpm_striatum": 146.9,
+   "cpm_hypothalamus": 3.1,
+   "cpm_choroid_plexus": 3736.5,
+   "cpm_blood": 11.4
+  }
+ },
+ "genes_for_pca": 14008,
+ "median_corr_to_others": {
+  "17097_Sham_M3B1_rat_100": 0.97,
+  "17097_Sham_M3B1_rat_90": 0.9768,
+  "17097_Sham_M3B2_rat_112": 0.9761,
+  "17097_STZSal_M3B1_rat_91": 0.9761,
+  "17097_STZSal_M3B1_rat_101": 0.9761,
+  "17097_STZSal_M3B2_rat_127": 0.9826
+ },
+ "pca_var_explained": [
+  0.424,
+  0.253,
+  0.185,
+  0.074
+ ],
+ "pca_coords": {
+  "17097_Sham_M3B1_rat_100": [
+   -25.13,
+   -28.64
+  ],
+  "17097_Sham_M3B1_rat_90": [
+   29.94,
+   -15.08
+  ],
+  "17097_Sham_M3B2_rat_112": [
+   19.83,
+   1.36
+  ],
+  "17097_STZSal_M3B1_rat_91": [
+   11.38,
+   20.78
+  ],
+  "17097_STZSal_M3B1_rat_101": [
+   -30.09,
+   16.7
+  ],
+  "17097_STZSal_M3B2_rat_127": [
+   -5.94,
+   4.89
+  ]
+ },
+ "outlier_flags": [
+  "17097_Sham_M3B1_rat_100"
+ ]
+}

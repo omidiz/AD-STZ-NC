@@ -1,0 +1,478 @@
+{
+ "label": "STZ_brain",
+ "term": "(streptozotocin OR streptozocin) AND (hippocampus OR hippocampal OR brain OR cortex OR alzheimer) AND (\"Mus musculus\"[Organism] OR \"Rattus norvegicus\"[Organism]) AND gse[ETYP]",
+ "count": 41,
+ "results": [
+  {
+   "acc": "GSE346712",
+   "title": "Integrated Single-Nucleus and Epigenomic Profiling Reveals Coordinated Neuro-Glial and Chromatin Remodeling in the Type 2 Diabetic Hypothalamus",
+   "taxon": "Mus musculus",
+   "n": 4,
+   "type": "Genome binding/occupancy profiling by high throughput sequencing; Expression profiling by high throughput sequencing",
+   "pdat": "2026/09/30",
+   "pmids": [
+    "42782771"
+   ],
+   "summary": "The hypothalamus plays a pivotal role in governing systemic energy balance and glucose homeostasis, yet how type 2 diabetes (T2D) reshapes its cellular heterogeneities and regulatory landscapes remains incompletely understood. Here, by integrating single-nucleus RNA sequencing (snRNA-seq) with bulk ATAC-seq in a mouse model of established T2D, we unraveled a coordinated, multi-lineage cellular and epigenomic remodeling in the diabetic hypothalamus. High-resolution snRNA-seq identified marked perturbations preferentially targeting metabolically responsive neuronal subclusters (Gal.Nts.Npy, Nxph"
+  },
+  {
+   "acc": "GSE336006",
+   "title": "Bone transport induces CGRP release from sensory nerves to promote angiogenesis and heal diabetic foot wounds in rats",
+   "taxon": "Rattus norvegicus",
+   "n": 6,
+   "type": "Expression profiling by high throughput sequencing",
+   "pdat": "2026/09/20",
+   "pmids": [],
+   "summary": "Background: Diabetic foot ulcer (DFU) is a critical complication of diabetes, characterized by high recurrence rates, high disability rates, high mortality, and a significant socioeconomic burden. The tibial cortex transverse transport therapy, based on the tension-stress effect, has demonstrated significant efficacy in promoting the healing of DFUs; however, its underlying mechanisms remain incompletely elucidated. Recent evidence show calcitonin gene-related peptide (CGRP) is important for tissue regeneration. However, its role in BT-mediated healing is still unknown. Objective: This study a"
+  },
+  {
+   "acc": "GSE343056",
+   "title": "Whole-brain transcriptomic profiling of control, diabetic neuropathic pain, and baclofen-treated mice",
+   "taxon": "Mus musculus",
+   "n": 9,
+   "type": "Expression profiling by high throughput sequencing",
+   "pdat": "2026/08/13",
+   "pmids": [
+    "42694153"
+   ],
+   "summary": "This study investigated central transcriptional alterations associated with diabetic neuropathic pain and baclofen treatment. Whole-brain RNA sequencing was performed in control mice, untreated diabetic neuropathic pain mice, and baclofen-treated diabetic neuropathic pain mice. The dataset was used to assess GABAergic and inhibitory synaptic signaling, neuroinflammation, glial activation, and treatment-associated transcriptional modulation."
+  },
+  {
+   "acc": "GSE303895",
+   "title": "Diabetes-Induced Hearing Loss via Next-Generation Sequencing Research Model",
+   "taxon": "Mus musculus",
+   "n": 18,
+   "type": "Expression profiling by high throughput sequencing",
+   "pdat": "2026/08/05",
+   "pmids": [
+    "42510876"
+   ],
+   "summary": "Emerging evidence implicates the cochlea as a potential site of injury, yet the underlying molecular mechanisms remain poorly defined. In this study, we employed a streptozotocin (STZ)-induced type 1 diabetic mouse model to investigate cochlear dysfunction and region-specific transcriptomic alterations. Auditory brainstem response testing revealed significant hearing threshold elevation and reduced outer hair cell function in diabetic mice. RNA sequencing of microdissected cochlear regions including modiolus, lateral wall, and organ of corti, identified hundreds of differentially expressed gen"
+  },
+  {
+   "acc": "GSE308534",
+   "title": "RNA-seq of paraventricular thalamus (PVT) and posterior insular cortex (pIC) in a mouse model of STZ-induced painful diabetic neuropathy with anxiety-like behavior",
+   "taxon": "Mus musculus",
+   "n": 20,
+   "type": "Expression profiling by high throughput sequencing",
+   "pdat": "2026/05/30",
+   "pmids": [
+    "42203788"
+   ],
+   "summary": "We generated poly(A)-selected, stranded mRNA-seq profiles from the paraventricular thalamus (PVT) and posterior insular cortex (pIC) of mice with streptozotocin (STZ; 200 mg/kg, i.p.)\u2013induced painful diabetic neuropathy (PDN) and anxiety-like behavior, alongside vehicle controls. Twenty brain tissue samples (PVT and pIC from PDN and control groups) were sequenced. The dataset enables region-wise differential expression analysis and comparison of convergent versus region-specific remodeling between PVT and pIC."
+  },
+  {
+   "acc": "GSE329555",
+   "title": "Transcriptomic profiling of the hypothalamus in a neonatal STZ-induced diabetes model: effects of Curcumin and Aged Garlic Extract.",
+   "taxon": "Mus musculus",
+   "n": 12,
+   "type": "Expression profiling by high throughput sequencing",
+   "pdat": "2026/05/04",
+   "pmids": [],
+   "summary": "Type 2 Diabetes Mellitus (T2DM) is associated with a state of chronic low-grade inflammation that severely affects the central nervous system, particularly the hypothalamus, which acts as the master regulator of energy homeostasis. This study aimed to characterize the hypothalamic transcriptomic signature in a complex murine model of T2DM induced by neonatal administration of Streptozotocin (nSTZ, 70 mg/kg) followed by a chronic High-Fat Diet (HFD, 60% kcal from fat). Given the neuroprotective properties of natural polyphenols, we evaluated the modulatory effects of Curcumin (50 mg/kg) and Age"
+  },
+  {
+   "acc": "GSE322631",
+   "title": "RNA-seq of the central amygdala of rats with painful diabetic neuropathy",
+   "taxon": "Rattus norvegicus",
+   "n": 6,
+   "type": "Expression profiling by high throughput sequencing",
+   "pdat": "2026/03/03",
+   "pmids": [
+    "42010257"
+   ],
+   "summary": "Painful diabetic neuropathy (PDN) is a debilitating complication of diabetes, yet its central nervous system pathogenesis remains poorly understood. We investigated transcriptomic alterations in the central amygdala (CeA) in a diabetic rat model exhibiting neuropathic pain behavior. Male Sprague-Dawley rats were intraperitoneally injected a single dose of streptozotocin to induce diabetes. Six weeks following administration, the development of neuropathic pain was confirmed by the von Frey filament test. Subsequently, RNA sequencing of the CeA tissues identified 157 differentially expressed ge"
+  },
+  {
+   "acc": "GSE296320",
+   "title": "Multi-omics exploration demonstrated the antidepressant effects of chrysophanol on Diabetes-depression comorbidity rats via inflammatory, and neurodegenerative axes",
+   "taxon": "Rattus norvegicus",
+   "n": 9,
+   "type": "Expression profiling by high throughput sequencing",
+   "pdat": "2025/12/09",
+   "pmids": [
+    "41315379"
+   ],
+   "summary": "The escalating prevalence of diabetes-depression comorbidity (DDC) necessitates novel therapies targeting shared pathophysiological pathways, which needs to decipher the underlying molecular mechanisms. This study elucidates the therapeutic potential of chrysophanol, a natural anthraquinone, in streptozotocin (STZ) and chronic unpredictable mild stress (CUMS)-induced DDC rat model. Behavioral assessments, biochemical profiling, and integrated multi-omics analyses (RNA-seq and proteomics) were employed to decipher underlying mechanisms. Successful model establishment was confirmed by prolonged "
+  },
+  {
+   "acc": "GSE262426",
+   "title": "Insulin resistance alters cortical inhibitory neurons and microglia to exacerbate Alzheimer\u2019s knock-in mouse phenotypes ",
+   "taxon": "Mus musculus",
+   "n": 16,
+   "type": "Expression profiling by high throughput sequencing",
+   "pdat": "2025/11/01",
+   "pmids": [
+    "40964391"
+   ],
+   "summary": "Clinically, patients with diabetes have a higher risk of suffering from Alzheimer's disease (AD), with increased severity of cognitive decline upon disease onset. Several studies have reported on the metabolic impact of chronic hyperglycemia using various mouse models of AD, with varying results and behavioral outcomes. Furthermore, the underlying cellular mechanisms driving any observable increases in cognitive impairments remain unclear. In this study, we induced either Type-1 (streptozotocin, STZ) or  Type-2 (chronic high-fat diet,  HFD)  diabetes on either wild type or a double knock-in AD"
+  },
+  {
+   "acc": "GSE294043",
+   "title": "Dual-Color MicroRNA Array Analysis Reveals Compartment-Specific Differential Expression in Diabetic vs. Normal DBA/2J Mouse Kidney Cortex and Medulla",
+   "taxon": "Mus musculus",
+   "n": 16,
+   "type": "Non-coding RNA profiling by array",
+   "pdat": "2025/06/10",
+   "pmids": [],
+   "summary": "This study profiles microRNA expression in mouse kidney tissues comparing diabetic and normal conditions. A total of 16 samples from the cortex and medulla compartments were analyzed from male DBA/2J mice (6\u20138 weeks old). RNA quality was rigorously assessed, followed by labeling with the miRCURY LNA\u2122 microRNA Hi-Power Labeling Kit. In a dual-color experimental setup, the sample RNA was labeled with Cy3, and a Cy5-labeled reference was used. Arrays were hybridized under automated conditions, scanned with an Agilent G2565BA Microarray Scanner, and the data were processed using background correct"
+  },
+  {
+   "acc": "GSE281803",
+   "title": "Effect of intrananasally administered deferoxamine in the intracerebroventricular streptozotocin rat model of Alzheimer's disease",
+   "taxon": "Rattus norvegicus",
+   "n": 9,
+   "type": "Expression profiling by high throughput sequencing",
+   "pdat": "2025/02/20",
+   "pmids": [
+    "39872995"
+   ],
+   "summary": "Intranasal (IN) deferoxamine (DFO) has emerged over the past decade as a promising therapeutic in preclinical experiments across neurodegenerative and neurovascular diseases. As an antioxidant iron chelator, its mechanisms are multimodal, involving the binding of brain iron and the consequent engagement of several pathways to counter pathogenesis across multiple diseases. We and other research groups have shown that IN DFO rescues cognitive impairment in several rodent models of Alzheimer Disease (AD). This study was designed to probe dosing regimens to inform future clinical trials, while exp"
+  },
+  {
+   "acc": "GSE256447",
+   "title": "Inhibition of Hippo signaling pathway preserves renal mitochondrial quality control homeostasis and protects against diabetic kidney diseases",
+   "taxon": "Mus musculus",
+   "n": 12,
+   "type": "Expression profiling by high throughput sequencing",
+   "pdat": "2024/12/19",
+   "pmids": [
+    "39608245"
+   ],
+   "summary": "Diabetic kidney disease (DKD) has become the leading cause of end-stage renal disease worldwide. Therefore, efforts to understand DKD pathophysiology and prevent its development are highly warranted. Here, we analyzed renal cortex from healthy mice, diabetic mice, and diabetic mice treated with the Hippo signaling pathway inhibitor XMU-MP-1. Our study first confirmed that XMU-MP-1 improved DKD in type 2 diabetic mice induced by high-fat diet feeding and intraperitoneal injection of streptozotocin. Through RNA-sequencing of isolated renal cortex, we found that activation of the Hippo signaling "
+  },
+  {
+   "acc": "GSE272311",
+   "title": "Hyperglycemia-independent neonatal streptozotocin-induced retinopathy (NSIR) in rats",
+   "taxon": "Rattus norvegicus",
+   "n": 3,
+   "type": "Expression profiling by high throughput sequencing",
+   "pdat": "2024/07/16",
+   "pmids": [
+    "39108749"
+   ],
+   "summary": "Chemicals, such as MNU (N-methyl-N-nitrosourea) and NaIO3 (sodium iodate), are widely used to induce retinal degeneration in rodents. Streptozotocin (STZ) is an analog of N-acetyl glucosamine in which an MNU moiety is linked to a hexose and has a special toxic effect on insulin-producing pancreatic \u03b2-cells. It is commonly used to induce hyperglycemia to model diabetes. While intracerebroventricular injection of STZ can produce Alzheimer's disease independent of hyperglycemia, most retinal studies using STZ focus on the effects of hyperglycemia on the retina, but whether STZ has any impact on r"
+  },
+  {
+   "acc": "GSE247033",
+   "title": "Hyperglycemia potentiates brain susceptibility to lipopolysaccharide-induced neuroinflammation by astrocytes reprogramming",
+   "taxon": "Mus musculus",
+   "n": 6,
+   "type": "Expression profiling by high throughput sequencing",
+   "pdat": "2024/06/05",
+   "pmids": [
+    "38802820"
+   ],
+   "summary": "Hyperglycemia has been shown to modulate the immune response of peripheral immune cells and organs, but the impact of hyperglycemia on neuroinflammation within the brain remains elusive. In the present study, we provide evidences that streptozotocin (STZ)-induced hyperglycemic condition in mice drives a phenotypic switch of brain astrocytes to a proinflammatory and neurotoxic state, and increases brain vulnerability to mild peripheral inflammation. In particular, we found that hyperglycemia led to a significant increase in the astrocyte proliferation as determined by flow cytometric and immuno"
+  },
+  {
+   "acc": "GSE226277",
+   "title": "Gene expression profile at single nuclei level of brain tissues from diabetic mice exposed to acute or recurrent hypoglycemia.",
+   "taxon": "Mus musculus",
+   "n": 14,
+   "type": "Expression profiling by high throughput sequencing; Genome binding/occupancy profiling by high throughput sequencing",
+   "pdat": "2023/10/02",
+   "pmids": [
+    "38017352"
+   ],
+   "summary": "The brain is an important controller of glucose homeostasis and mediates counterregulatory responses to hypoglycemia. We used single-nuclei transcriptomics to study the mechanisms of defective hypoglycaemia counter-regulation in brain in a model of diabetic mice exposed to acute or recurrent hypoglycemia."
+  },
+  {
+   "acc": "GSE222776",
+   "title": "Comparative RNA-Seq transcriptome analyses of diabetic nerve and kidney disease II",
+   "taxon": "Mus musculus",
+   "n": 48,
+   "type": "Expression profiling by high throughput sequencing",
+   "pdat": "2023/09/08",
+   "pmids": [
+    "37791586"
+   ],
+   "summary": "Diabetic kidney disease (DKD) and diabetic peripheral neuropathy (DPN) are common complications of type 1 (T1D) and type 2 (T2D) diabetes. However, the mechanisms underlying the development and progression of these complications are unclear. Thus, the goal of the current study was to use system biology approaches to examine DKD and DPN pathogenesis in T1D and T2D mouse models on the same genetic background. We optimized a streptozotocin-induced db/+ murine model of T1D and compared it to our established db/db T2D mouse model of the same C57BLKS/J background and confirmed both develop DKD and D"
+  },
+  {
+   "acc": "GSE215337",
+   "title": "Streptozotocin induces renal proximal tubular injury through p53 signaling activation",
+   "taxon": "Rattus norvegicus",
+   "n": 6,
+   "type": "Expression profiling by high throughput sequencing",
+   "pdat": "2023/06/07",
+   "pmids": [
+    "37248327"
+   ],
+   "summary": "Streptozotocin (STZ) is an anti-cancer drug that is primarily used to treat neuroendocrine tumors (NETs) in clinical settings and develop type 1 diabetes rodent models in experimental fields. STZ is incorporated into cells through the glucose transporter, GLUT2, which is primarily expressed in pancreatic \u03b2-cells or proximal tubular epithelial cells in the kidney. However, its cytotoxic effects on kidney cells have been underestimated and the underlying mechanisms remain unclear. We herein demonstrated that DNA damage and subsequent p53 signaling were responsible for the development of STZ-indu"
+  },
+  {
+   "acc": "GSE233225",
+   "title": "Transcriptional profiling reveals high sensitivity to social vs. metabolic stress in frontal cortex of male mice",
+   "taxon": "Mus musculus",
+   "n": 28,
+   "type": "Expression profiling by high throughput sequencing",
+   "pdat": "2023/05/31",
+   "pmids": [],
+   "summary": "Chronic psychosocial and metabolic stressors disrupt affective state and drive frequently co-morbid mood and cardio-metabolic disorders. However, central mechanisms underlying dysregulation of mood and metabolic homeostasis await definition. Behavioural and transcriptome-wide influences of chronic social and metabolic stresses were explored (testing for shared and unique mechanistic themes in male C57Bl/6 mice subjected to: chronic social stress (CSS) - social isolation for 7 wks + twice daily social confrontation in final 20 days; type 2 diabetes (T2D) - 75 mg.kg-1 streptozotocin/21 wk high-f"
+  },
+  {
+   "acc": "GSE200322",
+   "title": "SGLT2 inhibitors suppress epithelial-mesenchymal transition in diabetic podocyte via downregulating IGF1R/PI3K pathway",
+   "taxon": "Mus musculus",
+   "n": 18,
+   "type": "Expression profiling by high throughput sequencing",
+   "pdat": "2022/10/19",
+   "pmids": [
+    "36225569"
+   ],
+   "summary": "Purpose:Renal injury with the loss of podocyte was characteristic pathology of diabetic nephropathy (DN) and correlated with increased albuminuria. Many studies have found the nephroprotective effect of the novel inhibitors of sodium-glucose cotransporter 2 (SGLT2-is), like Dapagliflozin, delaying the progression of DN. However, the underlying mechanisms of SGLT2 associated with podocyte injury are still not fully elucidated. Methods: Through mRNA sequencing, streptozotocin-induced and Dapagliflozin-intraperitoneal injection mice models were established to explore potential mechanism between D"
+  },
+  {
+   "acc": "GSE197097",
+   "title": "Transcriptomic profiling of diabetic rats treated with peripherical focused ultrasound (pFUS)",
+   "taxon": "Rattus norvegicus",
+   "n": 287,
+   "type": "Expression profiling by high throughput sequencing",
+   "pdat": "2022/03/31",
+   "pmids": [
+    "35361935"
+   ],
+   "summary": "To better characterize the systemic response of diabetic rats to daily hepatoportal pFUS stimulation, we conducted transcriptomic profiling of different metabolic tissues by RNAseq. For this purpose, we included samples from liver, intestines, kidney, adipose, muscle, pancreas, hypothalamus and blood in the Zucker diabetic fatty (ZDF) and diet induced obese (DIO) rodent models. ZDF rats spontaneously develop type 2 diabetes (T2D) as a result of a missense mutation (fatty, fa) in the leptin receptor gene and develop moderate hyperglycemia spontaneously as a result of the insulin resistance and "
+  },
+  {
+   "acc": "GSE123975",
+   "title": "Enhanced Myocardial Glucose Delivery Accelerates Development of Mitochondrial Dysfunction in the Diabetic Heart",
+   "taxon": "Mus musculus",
+   "n": 24,
+   "type": "Expression profiling by array",
+   "pdat": "2020/10/05",
+   "pmids": [],
+   "summary": "Cardiac glucose delivery and utilization are reduced in diabetes despite hyperglycemia. Mitochondrial dysfunction contributes to heart failure in diabetic patients. The loss of mitochondrial substrate flexibility in regulating cellular and cardiac function is actively under investigation."
+  },
+  {
+   "acc": "GSE131221",
+   "title": "Enarodustat, hypoxia-inducible factor stabilizer, counteracts the diabetic renal energy metabolism alterations in streptozotocin-induced diabetic rats",
+   "taxon": "Rattus norvegicus",
+   "n": 19,
+   "type": "Expression profiling by array",
+   "pdat": "2020/05/14",
+   "pmids": [
+    "32171449"
+   ],
+   "summary": "We analyzed the effects of enarodustat (JTZ-951; HIF stabilizer) on renal energy metabolism in streptozotocin-induced diabetic rat model. Transcriptome analysis of renal cortex revealed that  genes related to fatty acid metabolism and amino acid metabolism were upregulated in diabetes and downregulated by enarodustat, whereas genes related to glucose metabolism were upregulated by enarodustat. Thus, HIF stabilization counteracts the renal energy metabolism alterations occurring in the early stages of diabetic kidney disease."
+  },
+  {
+   "acc": "GSE113686",
+   "title": "Responses of retinal and brain microvasculature to diabetes revealed by global expression profiling",
+   "taxon": "Rattus norvegicus",
+   "n": 24,
+   "type": "Expression profiling by array",
+   "pdat": "2020/03/31",
+   "pmids": [
+    "36606460"
+   ],
+   "summary": "Retinal microvessels (RMVs) and brain microvessels (BMVs) were isolated from diabetic and nondiabetic rats.  RNA were extracted, amplified and processed on Affymetrix rat 2.0 microarray Chips. Differently expressed genes (DEGs) between diabetic RMVs and nondiabetic RMVs, and between diabetic BMVs and nondiabetic BMVs were analyzed. Using these DEGs, we analyzed and compared the diabetic effects on the gene expression profiles in retinal microvasculature and brain microvasculature. In the brain microvasculature multiple compensatory mechanisms exists, serving to protect brain tissue from diabet"
+  },
+  {
+   "acc": "GSE137782",
+   "title": "Endogenous retroviruses are associated with hippocampus-based memory impairment",
+   "taxon": "Mus musculus",
+   "n": 25,
+   "type": "Expression profiling by high throughput sequencing",
+   "pdat": "2019/12/31",
+   "pmids": [
+    "31792184"
+   ],
+   "summary": "Retrotransposons comprise a staggering 40% of the mammalian genome. Among them, endogenous retroviruses (ERV) represent sequences that closely resemble the proviruses created after exogenous retroviral infection. ERVs make up 8\u201310% of human and mouse genomes and range from evolutionarily ancient sequences to recent acquisitions. Studies in Drosophila have provided a causal link between genomic retroviral elements and cognitive decline.  However, in mammals, the role of ERVs in learning and memory remains unclear. Here, we studied two independent murine models for ERV activation: muMT strain (l"
+  },
+  {
+   "acc": "GSE118089",
+   "title": "Complement C5a/C5a receptor 1 induces renal injury in diabetic kidney disease via mitochondrial metabolic reprogramming",
+   "taxon": "Mus musculus",
+   "n": 24,
+   "type": "Expression profiling by high throughput sequencing",
+   "pdat": "2019/07/01",
+   "pmids": [
+    "31624141",
+    "36434087"
+   ],
+   "summary": "In mice, complement C5a and its receptor C5aR1 elicit systemic and local inflammation and drive tissue injury in diabetic kidney disease via altered metabolic flexibility, which can be attenuated by therapy with a specific orally active inhibitor of C5aR1."
+  },
+  {
+   "acc": "GSE107942",
+   "title": "Lipoxins Regulate the  Egr-1 Network and Reverse Diabetic Kidney Disease",
+   "taxon": "Mus musculus",
+   "n": 36,
+   "type": "Expression profiling by high throughput sequencing",
+   "pdat": "2018/05/22",
+   "pmids": [
+    "29490938"
+   ],
+   "summary": "The failure of spontaneous resolution underlies chronic inflammatory conditions including microvascular complications of diabetes such as diabetic kidney disease. The identification of endogenously generated molecules which promote the physiologic resolution of inflammation suggests that these bioactions may have therapeutic potential in the context of chronic inflammation. Lipoxins (LXs) are lipid mediators which promote the resolution of inflammation. Here we investigated the potential of LXA4 and a synthetic LX analogue [Benzo-LXA4] as therapeutics in a murine model of diabetic kidney disea"
+  },
+  {
+   "acc": "GSE109633",
+   "title": "Effects of Hif1a mutation and maternal diabetes on the offspring heart",
+   "taxon": "Mus musculus",
+   "n": 12,
+   "type": "Expression profiling by high throughput sequencing",
+   "pdat": "2018/05/15",
+   "pmids": [
+    "29753320"
+   ],
+   "summary": "We analysed the combined effects of  exposure to maternal diabetes and disrupted HIF-1 signaling on the transcriptom in cardiac left ventricles of 12 weeks old male mice. This approach provides the information about the long term changes originating in utero due to maternal diabetes and inefficient response to hypoxia which develops as a result of hyperglycemia. The majority of changes were detected in Hif1a insufficient mice exposed to maternal diabetes."
+  },
+  {
+   "acc": "GSE104031",
+   "title": "Evaluation of animal models of AD",
+   "taxon": "Mus musculus",
+   "n": 13,
+   "type": "Expression profiling by array",
+   "pdat": "2017/09/21",
+   "pmids": [],
+   "summary": "This study was designed to measure expressional profile of genes from brain tissues of animal models of AD."
+  },
+  {
+   "acc": "GSE69548",
+   "title": "RNA-Seq analysis of glycosylation related gene expression in STZ-induced diabetic rat kidney inner medulla",
+   "taxon": "Rattus norvegicus",
+   "n": 6,
+   "type": "Expression profiling by high throughput sequencing",
+   "pdat": "2017/02/09",
+   "pmids": [
+    "26483702"
+   ],
+   "summary": "The UT-A1 urea transporter is crucial to the kidney\u2019s ability to generate concentrated urine. Native UT-A1 from kidney inner medulla (IM) is a heavily glycosylated protein with two glycosylation forms of 97 and 117 kDa. In diabetes, UT-A1 protein abundance, particularly the 117 kD isoform, is significantly increased corresponding to an increased urea permeability in perfused IM collecting ducts, which plays an important role in preventing the osmotic diuresis caused by glucosuria. In this study, using sugar-specific binding lectins, we found that the carbohydrate structure of UT-A1 is also cha"
+  },
+  {
+   "acc": "GSE80664",
+   "title": "Transcriptome-wide mRNA alterations in Streptozotocin induced Type I diabetic mouse heart",
+   "taxon": "Mus musculus",
+   "n": 5,
+   "type": "Expression profiling by high throughput sequencing",
+   "pdat": "2016/05/26",
+   "pmids": [
+    "27239029"
+   ],
+   "summary": "We sequenced mRNA from Left Ventricles of Streptozotocin induced Type I diabetic mouse hearts or mock treated controls at 4 weeks post-treatment in order to assess alternative splicing changes."
+  },
+  {
+   "acc": "GSE44179",
+   "title": "Role of micro-RNAs in pathophysiology of diabetic cardiomyopathy.",
+   "taxon": "Rattus norvegicus; synthetic construct",
+   "n": 6,
+   "type": "Non-coding RNA profiling by array",
+   "pdat": "2014/12/31",
+   "pmids": [],
+   "summary": "Diabetic cardiomyopathy (DCM), occurs independent of Hypertension, Coronary artery disease, or any other known cardiac disease and is characterized by myocardial fibrosis, myocytes loss and hypertrophy. The molecular mechanisms leading to these diseased cardiac phenotype are still being elucidated. A small number of studies have demonstrated that altered expression of several microRNAs are associated with ischemia , mechanical overload, or cardiovascular biology; however, much work is still required to identify individual or group of  microRNAs and their role in the pathophysiology of diabetic"
+  },
+  {
+   "acc": "GSE21390",
+   "title": "Gene expression analysis of diabetic kidney cortices obtained from ICAM-1 deficient mice and wild type mice.",
+   "taxon": "Mus musculus",
+   "n": 4,
+   "type": "Expression profiling by array",
+   "pdat": "2014/10/08",
+   "pmids": [
+    "22357963"
+   ],
+   "summary": "In the present study, we aimed to determine the genes involved in inflammatory process of diabetic nephropathy.  ICAM-1+/+ and ICAM-1-/- mice aged 8 weeks were divided into four groups: 1) nondiabetic ICAM-1+/+ mice (ND-WT), 2) nondiabetic ICAM-1-/- mice (ND-KO), 3) streptozotocin (STZ)-induced diabetic ICAM-1+/+ mice (DM-WT), and 4) STZ-induced diabetic ICAM-1-/- mice (DM-KO). Three months after the induction of diabetes, total RNA was extracted from each specimen of renal cortex. We examined gene expression profiles of four groups.  We identified 193 genes; the ratio of expression level of D"
+  },
+  {
+   "acc": "GSE62013",
+   "title": "Diabetes and Insulin in Regulation of Brain Cholesterol Metabolism",
+   "taxon": "Mus musculus",
+   "n": 17,
+   "type": "Expression profiling by array",
+   "pdat": "2014/10/03",
+   "pmids": [
+    "21109190"
+   ],
+   "summary": "The brain is the most cholesterol-rich organ in the body, most of which comes from in situ synthesis. Here we demonstrate that in insulin-deficient diabetic mice, there is a reduction in expression of the major transcriptional regulator of cholesterol metabolism, SREBP-2, and its downstream genes in the hypothalamus and other areas of the brain, leading to a reduction in brain cholesterol synthesis and synaptosomal cholesterol content. These changes are due, at least in part, to direct effects of insulin to regulate these genes in neurons and glial cells and can be corrected by intracerebroven"
+  },
+  {
+   "acc": "GSE59927",
+   "title": "Drug Matrix Data - CodeLink Arrays",
+   "taxon": "Rattus norvegicus",
+   "n": 12921,
+   "type": "Expression profiling by array",
+   "pdat": "2014/08/18",
+   "pmids": [],
+   "summary": "This SuperSeries is composed of the SubSeries listed below."
+  },
+  {
+   "acc": "GSE34451",
+   "title": "Altered gene expression profiles  in the hippocampus and prefrontal cortex of type 2 diabetic rats",
+   "taxon": "Rattus norvegicus",
+   "n": 27,
+   "type": "Expression profiling by array",
+   "pdat": "2011/12/15",
+   "pmids": [
+    "22369239"
+   ],
+   "summary": "There has been an incresing body of epidemiologic and biochemical evidence implying the role of cerebral insulin resistance in Alzheimer-type dementia. For a better understanding of the insulin effect on the central nervous system we performed microarray-based gene expression profiling in the hippocampus, striatum and prefrontal cortex of streptozotocin-induced and spontaneously diabetic Goto-Kakizaki rats as model animals for type 1 and type 2 diabetes, respectively. Following pathway analysis and validation of gene lists by RT-PCR, 30 genes from hippocampus, such as the inhibitory neuropepti"
+  },
+  {
+   "acc": "GSE20702",
+   "title": "Diabetic vs. Menopausal/diabetic kidney cortex",
+   "taxon": "Mus musculus",
+   "n": 12,
+   "type": "Expression profiling by array",
+   "pdat": "2010/09/14",
+   "pmids": [],
+   "summary": "Gene expression in kidney cortex of diabetic mice and menopausal diabetic mice following 6 weeks of diabetes.  Diabetes was induced with low-dose streptozotocin injections and menopause was induced by injection of 4-vinylcyclohexene diepoxide."
+  },
+  {
+   "acc": "GSE14035",
+   "title": "Diabetic Microangiopathy in the Bone Marrow Causes Hypoperfusion and Depletion of the Stem Cell Niche.",
+   "taxon": "Mus musculus",
+   "n": 8,
+   "type": "Expression profiling by array",
+   "pdat": "2010/07/01",
+   "pmids": [],
+   "summary": "Diabetes mellitus [DM], with its burden of premature morbidity and mortality, represents one of the major threats to human health in the 21st century (Zimmet 2001). Accelerated atherosclerosis affecting arteries that supply the heart, brain and lower extremities is responsible for an increased risk of acute ischemic events. DM is also associated with microvascular disease, which is a leading cause of blindness, renal failure and debilitating neuropathies. Endothelial dysfunction, increased vascular permeability and microvascular cell loss by apoptosis are all hallmarks of diabetic microangiopa"
+  },
+  {
+   "acc": "GSE8154",
+   "title": "Gene analysis of the developing brain of embryos from STZ induced diabetic mice",
+   "taxon": "Mus musculus",
+   "n": 6,
+   "type": "Expression profiling by array",
+   "pdat": "2008/10/01",
+   "pmids": [],
+   "summary": "Maternal diabetes causes congenital malformations in various organs in fetuses. This study was aimed to investigate the differential gene expression profiling in developing brains of embryos from diabetic mice.  Keywords: disease state analysis"
+  },
+  {
+   "acc": "GSE6880",
+   "title": "Heart in Diabetes",
+   "taxon": "Rattus norvegicus",
+   "n": 6,
+   "type": "Expression profiling by array",
+   "pdat": "2008/01/26",
+   "pmids": [
+    "17566115"
+   ],
+   "summary": "8 week old rats injected with streptozotocin or buffer alone at age of 8 weeks, heart obtained at 12 weeks (thus animals were diabetic for 4 weeks).  Left vent of heart. Keywords: Disease state analysis (diabetes)"
+  },
+  {
+   "acc": "GSE7253",
+   "title": "Puberty and Diabetes in the Kidney",
+   "taxon": "Rattus norvegicus",
+   "n": 12,
+   "type": "Expression profiling by array",
+   "pdat": "2007/09/30",
+   "pmids": [
+    "18030501"
+   ],
+   "summary": "Puberty unmasks or accelerates nephropathies, including the nephropathy of diabetes mellitus (DM). A number of cellular systems implicated in the kidney disease of DM interweave, forming an interdependent functional web. We performed focused microarray analysis to test the hypothesis that one or more genes in the transforming growth factor beta (TGF-\u03b2) signaling system would be differentially regulated in male rats depending on the age of onset of DM. Keywords: Age-Disease State Interaction Analysis"
+  },
+  {
+   "acc": "GSE4745",
+   "title": "Expression data from Rat ventricles 3 days/28 days/42 days after STZ injection",
+   "taxon": "Rattus norvegicus",
+   "n": 24,
+   "type": "Expression profiling by array",
+   "pdat": "2006/05/08",
+   "pmids": [
+    "16855217"
+   ],
+   "summary": "Cardiomyopathy in type 1 diabetic patients is characterized by early onset diastolic and late onset systolic dysfunction.  The mechanism underlying development of diastolic and systolic dysfunction in diabetes remains unknown. We used microarrays to detail the ventricle gene expression changes that underly development of diabetic cardiomyopathy.  We identified distinct classes of up-regulated genes during this process. Keywords: disease state analysis, time course"
+  }
+ ]
+}

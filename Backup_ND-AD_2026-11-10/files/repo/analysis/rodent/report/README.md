@@ -1,0 +1,294 @@
+# Rodent arm: figures of the latest run (2026-11-10)
+
+Descriptive figures made by `analysis/rodent/C9_report.py` from the tables of this run (C4a, C5, C5b, C7, C8). Main results are in the TSV tables of `analysis/rodent/`.
+
+### 01a_signatures
+C7 signatures: genes at FDR < 0.05 per signature (k = number of studies; k = 1 is a single-study signature).
+
+![01a_signatures.png](01a_signatures.png)
+
+### 01b_F1_pairs
+C8 F1 pairs: E1 genes per pair (voom and DESeq2) and the Spearman correlation of the two signatures (descriptive; inter-gene correlation inflates it).
+
+![01b_F1_pairs.png](01b_F1_pairs.png)
+
+### 02_F1_mouse__FCX__NIC__Nic-repeated__x__Amyloid
+F1 scatter, mouse FCX, Nic-repeated x Amyloid: each dot a gene; coloured = E1 (conjunction BH-FDR < 0.05); quadrant counts = E1 genes per direction pattern (nicotine/AD).
+
+![02_F1_mouse__FCX__NIC__Nic-repeated__x__Amyloid.png](02_F1_mouse__FCX__NIC__Nic-repeated__x__Amyloid.png)
+
+### 02_F1_mouse__FCX__NIC__Nic-repeated__x__Tau
+F1 scatter, mouse FCX, Nic-repeated x Tau: each dot a gene; coloured = E1 (conjunction BH-FDR < 0.05); quadrant counts = E1 genes per direction pattern (nicotine/AD).
+
+![02_F1_mouse__FCX__NIC__Nic-repeated__x__Tau.png](02_F1_mouse__FCX__NIC__Nic-repeated__x__Tau.png)
+
+### 02_F1_mouse__HIP__NIC__Nic-CPP__x__Abeta-inj
+F1 scatter, mouse HIP, Nic-CPP x Abeta-inj: each dot a gene; coloured = E1 (conjunction BH-FDR < 0.05); quadrant counts = E1 genes per direction pattern (nicotine/AD).
+
+![02_F1_mouse__HIP__NIC__Nic-CPP__x__Abeta-inj.png](02_F1_mouse__HIP__NIC__Nic-CPP__x__Abeta-inj.png)
+
+### 02_F1_mouse__HIP__NIC__Nic-CPP__x__Amyloid
+F1 scatter, mouse HIP, Nic-CPP x Amyloid: each dot a gene; coloured = E1 (conjunction BH-FDR < 0.05); quadrant counts = E1 genes per direction pattern (nicotine/AD).
+
+![02_F1_mouse__HIP__NIC__Nic-CPP__x__Amyloid.png](02_F1_mouse__HIP__NIC__Nic-CPP__x__Amyloid.png)
+
+### 02_F1_mouse__HIP__NIC__Nic-CPP__x__Combined
+F1 scatter, mouse HIP, Nic-CPP x Combined: each dot a gene; coloured = E1 (conjunction BH-FDR < 0.05); quadrant counts = E1 genes per direction pattern (nicotine/AD).
+
+![02_F1_mouse__HIP__NIC__Nic-CPP__x__Combined.png](02_F1_mouse__HIP__NIC__Nic-CPP__x__Combined.png)
+
+### 02_F1_mouse__HIP__NIC__Nic-CPP__x__ICV-STZ
+F1 scatter, mouse HIP, Nic-CPP x ICV-STZ: each dot a gene; coloured = E1 (conjunction BH-FDR < 0.05); quadrant counts = E1 genes per direction pattern (nicotine/AD).
+
+![02_F1_mouse__HIP__NIC__Nic-CPP__x__ICV-STZ.png](02_F1_mouse__HIP__NIC__Nic-CPP__x__ICV-STZ.png)
+
+### 02_F1_mouse__HIP__NIC__Nic-CPP__x__Tau
+F1 scatter, mouse HIP, Nic-CPP x Tau: each dot a gene; coloured = E1 (conjunction BH-FDR < 0.05); quadrant counts = E1 genes per direction pattern (nicotine/AD).
+
+![02_F1_mouse__HIP__NIC__Nic-CPP__x__Tau.png](02_F1_mouse__HIP__NIC__Nic-CPP__x__Tau.png)
+
+### 02_F1_mouse__HIP__NIC__Nic-CPP__x__Tau-seed
+F1 scatter, mouse HIP, Nic-CPP x Tau-seed: each dot a gene; coloured = E1 (conjunction BH-FDR < 0.05); quadrant counts = E1 genes per direction pattern (nicotine/AD).
+
+![02_F1_mouse__HIP__NIC__Nic-CPP__x__Tau-seed.png](02_F1_mouse__HIP__NIC__Nic-CPP__x__Tau-seed.png)
+
+### 02_F1_mouse__HIP__NIC__Nic-withdrawal__x__Abeta-inj
+F1 scatter, mouse HIP, Nic-withdrawal x Abeta-inj: each dot a gene; coloured = E1 (conjunction BH-FDR < 0.05); quadrant counts = E1 genes per direction pattern (nicotine/AD).
+
+![02_F1_mouse__HIP__NIC__Nic-withdrawal__x__Abeta-inj.png](02_F1_mouse__HIP__NIC__Nic-withdrawal__x__Abeta-inj.png)
+
+### 02_F1_mouse__HIP__NIC__Nic-withdrawal__x__Amyloid
+F1 scatter, mouse HIP, Nic-withdrawal x Amyloid: each dot a gene; coloured = E1 (conjunction BH-FDR < 0.05); quadrant counts = E1 genes per direction pattern (nicotine/AD).
+
+![02_F1_mouse__HIP__NIC__Nic-withdrawal__x__Amyloid.png](02_F1_mouse__HIP__NIC__Nic-withdrawal__x__Amyloid.png)
+
+### 02_F1_mouse__HIP__NIC__Nic-withdrawal__x__Combined
+F1 scatter, mouse HIP, Nic-withdrawal x Combined: each dot a gene; coloured = E1 (conjunction BH-FDR < 0.05); quadrant counts = E1 genes per direction pattern (nicotine/AD).
+
+![02_F1_mouse__HIP__NIC__Nic-withdrawal__x__Combined.png](02_F1_mouse__HIP__NIC__Nic-withdrawal__x__Combined.png)
+
+### 02_F1_mouse__HIP__NIC__Nic-withdrawal__x__ICV-STZ
+F1 scatter, mouse HIP, Nic-withdrawal x ICV-STZ: each dot a gene; coloured = E1 (conjunction BH-FDR < 0.05); quadrant counts = E1 genes per direction pattern (nicotine/AD).
+
+![02_F1_mouse__HIP__NIC__Nic-withdrawal__x__ICV-STZ.png](02_F1_mouse__HIP__NIC__Nic-withdrawal__x__ICV-STZ.png)
+
+### 02_F1_mouse__HIP__NIC__Nic-withdrawal__x__Tau
+F1 scatter, mouse HIP, Nic-withdrawal x Tau: each dot a gene; coloured = E1 (conjunction BH-FDR < 0.05); quadrant counts = E1 genes per direction pattern (nicotine/AD).
+
+![02_F1_mouse__HIP__NIC__Nic-withdrawal__x__Tau.png](02_F1_mouse__HIP__NIC__Nic-withdrawal__x__Tau.png)
+
+### 02_F1_mouse__HIP__NIC__Nic-withdrawal__x__Tau-seed
+F1 scatter, mouse HIP, Nic-withdrawal x Tau-seed: each dot a gene; coloured = E1 (conjunction BH-FDR < 0.05); quadrant counts = E1 genes per direction pattern (nicotine/AD).
+
+![02_F1_mouse__HIP__NIC__Nic-withdrawal__x__Tau-seed.png](02_F1_mouse__HIP__NIC__Nic-withdrawal__x__Tau-seed.png)
+
+### 02_F1_mouse__PFC__NIC__Nic-repeated__x__Amyloid
+F1 scatter, mouse PFC, Nic-repeated x Amyloid: each dot a gene; coloured = E1 (conjunction BH-FDR < 0.05); quadrant counts = E1 genes per direction pattern (nicotine/AD).
+
+![02_F1_mouse__PFC__NIC__Nic-repeated__x__Amyloid.png](02_F1_mouse__PFC__NIC__Nic-repeated__x__Amyloid.png)
+
+### 02_F1_mouse__PFC__NIC__Nic-repeated__x__Combined
+F1 scatter, mouse PFC, Nic-repeated x Combined: each dot a gene; coloured = E1 (conjunction BH-FDR < 0.05); quadrant counts = E1 genes per direction pattern (nicotine/AD).
+
+![02_F1_mouse__PFC__NIC__Nic-repeated__x__Combined.png](02_F1_mouse__PFC__NIC__Nic-repeated__x__Combined.png)
+
+### 02_F1_mouse__PFC__NIC__Nic-repeated__x__Tau
+F1 scatter, mouse PFC, Nic-repeated x Tau: each dot a gene; coloured = E1 (conjunction BH-FDR < 0.05); quadrant counts = E1 genes per direction pattern (nicotine/AD).
+
+![02_F1_mouse__PFC__NIC__Nic-repeated__x__Tau.png](02_F1_mouse__PFC__NIC__Nic-repeated__x__Tau.png)
+
+### 02_F1_mouse__STR__NIC__Nic-CPP__x__Amyloid
+F1 scatter, mouse STR, Nic-CPP x Amyloid: each dot a gene; coloured = E1 (conjunction BH-FDR < 0.05); quadrant counts = E1 genes per direction pattern (nicotine/AD).
+
+![02_F1_mouse__STR__NIC__Nic-CPP__x__Amyloid.png](02_F1_mouse__STR__NIC__Nic-CPP__x__Amyloid.png)
+
+### 02_F1_mouse__WB__NIC__Nic-repeated__x__Amyloid
+F1 scatter, mouse WB, Nic-repeated x Amyloid: each dot a gene; coloured = E1 (conjunction BH-FDR < 0.05); quadrant counts = E1 genes per direction pattern (nicotine/AD).
+
+![02_F1_mouse__WB__NIC__Nic-repeated__x__Amyloid.png](02_F1_mouse__WB__NIC__Nic-repeated__x__Amyloid.png)
+
+### 02_F1_mouse__WB__NIC__Nic-repeated__x__Combined
+F1 scatter, mouse WB, Nic-repeated x Combined: each dot a gene; coloured = E1 (conjunction BH-FDR < 0.05); quadrant counts = E1 genes per direction pattern (nicotine/AD).
+
+![02_F1_mouse__WB__NIC__Nic-repeated__x__Combined.png](02_F1_mouse__WB__NIC__Nic-repeated__x__Combined.png)
+
+### 02_F1_mouse__WB__NIC__Nic-repeated__x__Tau
+F1 scatter, mouse WB, Nic-repeated x Tau: each dot a gene; coloured = E1 (conjunction BH-FDR < 0.05); quadrant counts = E1 genes per direction pattern (nicotine/AD).
+
+![02_F1_mouse__WB__NIC__Nic-repeated__x__Tau.png](02_F1_mouse__WB__NIC__Nic-repeated__x__Tau.png)
+
+### 02_F1_mouse__mPFC__NIC__Nic-repeated__x__Amyloid
+F1 scatter, mouse mPFC, Nic-repeated x Amyloid: each dot a gene; coloured = E1 (conjunction BH-FDR < 0.05); quadrant counts = E1 genes per direction pattern (nicotine/AD).
+
+![02_F1_mouse__mPFC__NIC__Nic-repeated__x__Amyloid.png](02_F1_mouse__mPFC__NIC__Nic-repeated__x__Amyloid.png)
+
+### 02_F1_rat__HIP__NIC__Nic-repeated__x__Abeta-inj
+F1 scatter, rat HIP, Nic-repeated x Abeta-inj: each dot a gene; coloured = E1 (conjunction BH-FDR < 0.05); quadrant counts = E1 genes per direction pattern (nicotine/AD).
+
+![02_F1_rat__HIP__NIC__Nic-repeated__x__Abeta-inj.png](02_F1_rat__HIP__NIC__Nic-repeated__x__Abeta-inj.png)
+
+### 02_F1_rat__HIP__NIC__Nic-repeated__x__Amyloid
+F1 scatter, rat HIP, Nic-repeated x Amyloid: each dot a gene; coloured = E1 (conjunction BH-FDR < 0.05); quadrant counts = E1 genes per direction pattern (nicotine/AD).
+
+![02_F1_rat__HIP__NIC__Nic-repeated__x__Amyloid.png](02_F1_rat__HIP__NIC__Nic-repeated__x__Amyloid.png)
+
+### 02_F1_rat__HIP__NIC__Nic-repeated__x__ICV-STZ
+F1 scatter, rat HIP, Nic-repeated x ICV-STZ: each dot a gene; coloured = E1 (conjunction BH-FDR < 0.05); quadrant counts = E1 genes per direction pattern (nicotine/AD).
+
+![02_F1_rat__HIP__NIC__Nic-repeated__x__ICV-STZ.png](02_F1_rat__HIP__NIC__Nic-repeated__x__ICV-STZ.png)
+
+### 03_venn_FDR05
+Venn diagrams (descriptive only): genes at FDR < 0.05 in the nicotine signature, in the AD signature, and in both, among the genes measured in both. Two separately thresholded lists are not the F1 test (protocol 9.3); see 02.
+
+![03_venn_FDR05.png](03_venn_FDR05.png)
+
+### 04_volcano_GSE59927__c1
+Volcano, GSE59927__c1 (WB, Nic-repeated; single study).
+
+![04_volcano_GSE59927__c1.png](04_volcano_GSE59927__c1.png)
+
+### 04_volcano_GSE47474__c1
+Volcano, GSE47474__c1 (HIP, Nic-repeated; single study).
+
+![04_volcano_GSE47474__c1.png](04_volcano_GSE47474__c1.png)
+
+### 04_volcano_GSE47474__c3
+Volcano, GSE47474__c3 (STR, Nic-repeated; single study).
+
+![04_volcano_GSE47474__c3.png](04_volcano_GSE47474__c3.png)
+
+### 04_volcano_PMID_39289039__c1
+Volcano, PMID_39289039__c1 (mPFC, Nic-repeated; single study).
+
+![04_volcano_PMID_39289039__c1.png](04_volcano_PMID_39289039__c1.png)
+
+### 04_volcano_PMID_39574597__c1
+Volcano, PMID_39574597__c1 (FCX, Nic-repeated; single study).
+
+![04_volcano_PMID_39574597__c1.png](04_volcano_PMID_39574597__c1.png)
+
+### 04_volcano_GSE181547__c1
+Volcano, GSE181547__c1 (NAc, Nic-repeated; single study).
+
+![04_volcano_GSE181547__c1.png](04_volcano_GSE181547__c1.png)
+
+### 04_volcano_GSE181547__c2
+Volcano, GSE181547__c2 (NAc, Nic-withdrawal; single study).
+
+![04_volcano_GSE181547__c2.png](04_volcano_GSE181547__c2.png)
+
+### 04_volcano_GSE211983__c1
+Volcano, GSE211983__c1 (PFC, Nic-repeated; single study).
+
+![04_volcano_GSE211983__c1.png](04_volcano_GSE211983__c1.png)
+
+### 04_volcano_PRJNA910147__c1
+Volcano, PRJNA910147__c1 (WB, Nic-repeated; single study).
+
+![04_volcano_PRJNA910147__c1.png](04_volcano_PRJNA910147__c1.png)
+
+### 04_volcano_GSE115188__c1
+Volcano, GSE115188__c1 (WB, Nic-repeated; single study).
+
+![04_volcano_GSE115188__c1.png](04_volcano_GSE115188__c1.png)
+
+### 04_volcano_GSE117069__c2
+Volcano, GSE117069__c2 (IPN, Nic-repeated; single study).
+
+![04_volcano_GSE117069__c2.png](04_volcano_GSE117069__c2.png)
+
+### 04_volcano_GSE117069__c3
+Volcano, GSE117069__c3 (NAc, Nic-repeated; single study).
+
+![04_volcano_GSE117069__c3.png](04_volcano_GSE117069__c3.png)
+
+### 04_volcano_GSE117069__c4
+Volcano, GSE117069__c4 (MHb, Nic-withdrawal; single study).
+
+![04_volcano_GSE117069__c4.png](04_volcano_GSE117069__c4.png)
+
+### 04_volcano_GSE117069__c5
+Volcano, GSE117069__c5 (IPN, Nic-withdrawal; single study).
+
+![04_volcano_GSE117069__c5.png](04_volcano_GSE117069__c5.png)
+
+### 04_volcano_GSE117069__c6
+Volcano, GSE117069__c6 (NAc, Nic-withdrawal; single study).
+
+![04_volcano_GSE117069__c6.png](04_volcano_GSE117069__c6.png)
+
+### 04_volcano_GSE117069__c8
+Volcano, GSE117069__c8 (IPN, Nic-withdrawal; single study).
+
+![04_volcano_GSE117069__c8.png](04_volcano_GSE117069__c8.png)
+
+### 04_volcano_GSE117069__c9
+Volcano, GSE117069__c9 (NAc, Nic-withdrawal; single study).
+
+![04_volcano_GSE117069__c9.png](04_volcano_GSE117069__c9.png)
+
+### 04_volcano_PRJNA1521358__c1
+Volcano, PRJNA1521358__c1 (VTA, Nic-CPP; single study).
+
+![04_volcano_PRJNA1521358__c1.png](04_volcano_PRJNA1521358__c1.png)
+
+### 04_volcano_PRJNA1521358__c2
+Volcano, PRJNA1521358__c2 (NAc, Nic-CPP; single study).
+
+![04_volcano_PRJNA1521358__c2.png](04_volcano_PRJNA1521358__c2.png)
+
+### 04_volcano_PRJNA1533848__c1
+Volcano, PRJNA1533848__c1 (HIP, Nic-CPP; single study).
+
+![04_volcano_PRJNA1533848__c1.png](04_volcano_PRJNA1533848__c1.png)
+
+### 04_volcano_PRJNA1533848__c3
+Volcano, PRJNA1533848__c3 (SN, Nic-CPP; single study).
+
+![04_volcano_PRJNA1533848__c3.png](04_volcano_PRJNA1533848__c3.png)
+
+### 04_volcano_PRJNA1533848__c4
+Volcano, PRJNA1533848__c4 (STR, Nic-CPP; single study).
+
+![04_volcano_PRJNA1533848__c4.png](04_volcano_PRJNA1533848__c4.png)
+
+### 04_volcano_PRJNA1533848__c9
+Volcano, PRJNA1533848__c9 (NAc, Nic-withdrawal; single study).
+
+![04_volcano_PRJNA1533848__c9.png](04_volcano_PRJNA1533848__c9.png)
+
+### 04_volcano_SUPP_eLife24771-HIP__c1
+Volcano, SUPP_eLife24771-HIP__c1 (HIP, Nic-withdrawal; single study).
+
+![04_volcano_SUPP_eLife24771-HIP__c1.png](04_volcano_SUPP_eLife24771-HIP__c1.png)
+
+### 04_volcano_GSE280272__c1
+Volcano, GSE280272__c1 (NAc, Nic-repeated; single study).
+
+![04_volcano_GSE280272__c1.png](04_volcano_GSE280272__c1.png)
+
+### 04_volcano_GSE157726__c1
+Volcano, GSE157726__c1 (VTA, Nic-repeated; single study).
+
+![04_volcano_GSE157726__c1.png](04_volcano_GSE157726__c1.png)
+
+### 04_volcano_GSE157726__c2
+Volcano, GSE157726__c2 (NAc-core, Nic-repeated; single study).
+
+![04_volcano_GSE157726__c2.png](04_volcano_GSE157726__c2.png)
+
+### 04_volcano_GSE157726__c3
+Volcano, GSE157726__c3 (NAc-shell, Nic-repeated; single study).
+
+![04_volcano_GSE157726__c3.png](04_volcano_GSE157726__c3.png)
+
+### 05_voom_v_DESeq2
+DESeq2 sensitivity analysis (protocol 9.1): agreement with limma-voom per RNA-seq count cell.
+
+![05_voom_v_DESeq2.png](05_voom_v_DESeq2.png)
+
+### 06_QC_samples
+Sample QC of the count cells (C4a): library sizes; outlier flags (median correlation below the cell median - 4 MAD) and sex mismatches (Xist / Y genes v metadata). Flags are reviewed, not applied automatically (protocol 8.2).
+
+![06_QC_samples.png](06_QC_samples.png)
+

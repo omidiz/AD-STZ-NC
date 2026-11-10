@@ -1,0 +1,13 @@
+@import url("style.css");
+body { direction: ltr; text-align: justify; line-height: 1.6; font-size: 9.8pt; }
+.eyebrow { text-align: left; }
+.en-sub { text-align: left; }
+th, td { text-align: left; }
+ul, ol { padding-left: 20px; padding-right: 0; }
+.toc { padding-left: 18px; padding-right: 0; }
+.callout { border-right: none; border-left: 4px solid var(--brand-2); }
+.callout.warn { border-left-color: var(--warn); }
+.flow { direction: ltr; }
+pre { direction: ltr; }
+h1.title { font-size: 24pt; }
+.subtitle { font-size: 12pt; line-height: 1.5; }

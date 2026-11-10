@@ -1,0 +1,42 @@
+{
+ "query": "(streptozotocin[tiab] OR STZ[tiab]) AND (intracerebroventricular[tiab] OR icv[tiab] OR \"STZ-icv\"[tiab] OR \"ICV-STZ\"[tiab]) AND (transcriptom*[tiab] OR \"RNA-seq\"[tiab] OR \"RNA sequencing\"[tiab] OR microarray[tiab])",
+ "count": "6",
+ "results": [
+  [
+   "42718815",
+   true,
+   "2026",
+   "ADH1 dysfunction exacerbates neurovascular injury in diabetic stroke by impairing 4-HNE clearance and promoting neutrophil infiltration."
+  ],
+  [
+   "41139043",
+   true,
+   "2026",
+   "A new approach for treating AD: Guifu Dihuang Pills improves brain insulin resistance by promoting NrCAM to activate the EGFR/PI3K/Akt signaling pathway."
+  ],
+  [
+   "39872995",
+   true,
+   "2024",
+   "Low-dose intranasal deferoxamine modulates memory, neuroinflammation, and the neuronal transcriptome in the streptozotocin rodent model of Alzheimer's disease."
+  ],
+  [
+   "39108749",
+   false,
+   "2024",
+   "Hyperglycemia-independent neonatal streptozotocin-induced retinopathy (NSIR) in rats."
+  ],
+  [
+   "31792184",
+   true,
+   "2019",
+   "Endogenous retroviruses are associated with hippocampus-based memory impairment."
+  ],
+  [
+   "14991460",
+   true,
+   "2004",
+   "Gene expression profile in streptozotocin rat model for sporadic Alzheimer's disease."
+  ]
+ ]
+}

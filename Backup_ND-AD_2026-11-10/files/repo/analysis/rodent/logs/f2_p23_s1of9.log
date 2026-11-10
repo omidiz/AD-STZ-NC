@@ -1,0 +1,75 @@
+17:08:36 salmon 1.10.0
+17:08:36 shard 1/9: GSE118628:CTX, GSE144746:HIP, GSE223840:CTX (237 GB)
+17:08:36 5 cells selected, 0 already done, 5 to quantify
+17:08:45 building salmon index mouse
+17:12:40 index ready mouse
+17:16:58 GSE144746::GSM4295013                    done mapped 91.84% 257 s  [1/93 samples, 0.1 h]
+17:20:21 GSE144746::GSM4295035                    done mapped 92.71% 202 s  [2/93 samples, 0.2 h]
+17:24:35 GSE144746::GSM4295028                    done mapped 93.27% 254 s  [3/93 samples, 0.3 h]
+17:28:11 GSE144746::GSM4295026                    done mapped 94.0% 215 s  [4/93 samples, 0.3 h]
+17:31:06 GSE144746::GSM4295027                    done mapped 93.88% 175 s  [5/93 samples, 0.4 h]
+17:34:53 GSE144746::GSM4295036                    done mapped 91.29% 226 s  [6/93 samples, 0.4 h]
+17:38:15 GSE144746::GSM4295023                    done mapped 92.53% 202 s  [7/93 samples, 0.5 h]
+17:41:40 GSE144746::GSM4295022                    done mapped 93.78% 204 s  [8/93 samples, 0.6 h]
+17:44:43 GSE144746::GSM4295037                    done mapped 92.16% 183 s  [9/93 samples, 0.6 h]
+17:48:19 GSE144746::GSM4295039                    done mapped 93.99% 216 s  [10/93 samples, 0.7 h]
+17:48:25 cell ready: GSE144746__c3 10 samples x 30336 genes
+17:48:28 pushed: FASTQ cell GSE144746__c3 (salmon gene counts, Kaggle)
+17:53:03 GSE118628::GSM3335728                    done mapped 92.04% 275 s  [11/93 samples, 0.7 h]
+18:04:33 GSE118628::GSM3335729                    done mapped 90.56% 689 s  [12/93 samples, 0.9 h]
+18:08:40 GSE118628::GSM3335716                    done mapped 90.5% 247 s  [13/93 samples, 1.0 h]
+18:12:23 GSE118628::GSM3335717                    done mapped 91.09% 222 s  [14/93 samples, 1.1 h]
+18:15:14 GSE118628::GSM3335730                    done mapped 83.42% 170 s  [15/93 samples, 1.1 h]
+18:19:45 GSE118628::GSM3335731                    done mapped 87.04% 270 s  [16/93 samples, 1.2 h]
+18:22:51 GSE118628::GSM3335718                    done mapped 89.46% 186 s  [17/93 samples, 1.2 h]
+18:30:40 GSE118628::GSM3335719                    done mapped 90.95% 469 s  [18/93 samples, 1.4 h]
+18:30:47 cell ready: GSE118628__c1 8 samples x 27390 genes
+18:30:49 pushed: FASTQ cell GSE118628__c1 (salmon gene counts, Kaggle)
+18:34:19 GSE144746::GSM4295046                    done mapped 94.45% 210 s  [19/93 samples, 1.4 h]
+18:38:13 GSE144746::GSM4295012                    done mapped 91.97% 234 s  [20/93 samples, 1.5 h]
+18:41:25 GSE144746::GSM4295021                    done mapped 94.48% 191 s  [21/93 samples, 1.5 h]
+18:44:54 GSE144746::GSM4295038                    done mapped 92.14% 208 s  [22/93 samples, 1.6 h]
+18:49:14 GSE144746::GSM4295040                    done mapped 92.17% 260 s  [23/93 samples, 1.7 h]
+18:49:21 cell ready: GSE144746__c1 11 samples x 30593 genes
+18:49:23 pushed: FASTQ cell GSE144746__c1 (salmon gene counts, Kaggle)
+18:53:20 GSE144746::GSM4295014                    done mapped 92.04% 237 s  [24/93 samples, 1.7 h]
+18:56:59 GSE144746::GSM4295024                    done mapped 92.68% 218 s  [25/93 samples, 1.8 h]
+19:00:39 GSE144746::GSM4295041                    done mapped 92.65% 219 s  [26/93 samples, 1.9 h]
+19:04:56 GSE144746::GSM4295025                    done mapped 92.5% 257 s  [27/93 samples, 1.9 h]
+19:08:57 GSE144746::GSM4295042                    done mapped 92.95% 241 s  [28/93 samples, 2.0 h]
+19:13:06 GSE144746::GSM4295043                    done mapped 94.13% 248 s  [29/93 samples, 2.1 h]
+19:13:15 cell ready: GSE144746__c2 12 samples x 30990 genes
+19:13:17 pushed: FASTQ cell GSE144746__c2 (salmon gene counts, Kaggle)
+19:15:36 download retry SRR23250090_2.fastq.gz MD5 mismatch SRR23250090_2.fastq.gz
+19:16:18 download retry SRR23250090_2.fastq.gz MD5 mismatch SRR23250090_2.fastq.gz
+19:39:14 download retry SRR23250088_1.fastq.gz MD5 mismatch SRR23250088_1.fastq.gz
+19:40:01 download retry SRR23250088_1.fastq.gz MD5 mismatch SRR23250088_1.fastq.gz
+19:42:59 GSE223840::GSM6997695                    done mapped 79.38% 1234 s  [30/93 samples, 2.6 h]
+19:48:23 download retry SRR23250088_1.fastq.gz MD5 mismatch SRR23250088_1.fastq.gz
+20:00:59 GSE223840::GSM6997696                    done mapped 81.77% 1080 s  [31/93 samples, 2.9 h]
+20:36:03 GSE223840::GSM6997697                    done mapped 77.64% 1794 s  [32/93 samples, 3.5 h]
+20:42:04 download retry SRR23250086_2.fastq.gz MD5 mismatch SRR23250086_2.fastq.gz
+20:42:38 download retry SRR23250086_2.fastq.gz MD5 mismatch SRR23250086_2.fastq.gz
+20:58:31 GSE223840::GSM6997698                    done mapped 81.31% 1347 s  [33/93 samples, 3.8 h]
+21:45:40 GSE223840::GSM6997699                    done mapped 78.55% 2829 s  [34/93 samples, 4.6 h]
+22:08:56 GSE223840::GSM6997700                    done mapped 76.74% 1396 s  [35/93 samples, 5.0 h]
+22:31:58 GSE223840::GSM6997701                    done mapped 81.32% 1381 s  [36/93 samples, 5.4 h]
+22:55:36 GSE223840::GSM6997702                    done mapped 80.25% 1417 s  [37/93 samples, 5.8 h]
+23:00:16 download retry SRR23250080_1.fastq.gz MD5 mismatch SRR23250080_1.fastq.gz
+23:00:41 download retry SRR23250080_1.fastq.gz MD5 mismatch SRR23250080_1.fastq.gz
+23:24:53 GSE223840::GSM6997703                    done mapped 75.76% 1756 s  [38/93 samples, 6.3 h]
+23:45:52 GSE223840::GSM6997704                    done mapped 78.96% 1258 s  [39/93 samples, 6.6 h]
+00:11:44 GSE223840::GSM6997705                    done mapped 75.01% 1552 s  [40/93 samples, 7.1 h]
+00:36:30 GSE223840::GSM6997706                    done mapped 74.67% 1485 s  [41/93 samples, 7.5 h]
+00:56:27 GSE223840::GSM6997707                    done mapped 87.12% 1196 s  [42/93 samples, 7.8 h]
+01:20:46 GSE223840::GSM6997708                    done mapped 85.35% 1459 s  [43/93 samples, 8.2 h]
+01:43:52 GSE223840::GSM6997709                    done mapped 78.44% 1386 s  [44/93 samples, 8.6 h]
+02:06:44 GSE223840::GSM6997710                    done mapped 76.12% 1371 s  [45/93 samples, 9.0 h]
+02:28:51 GSE223840::GSM6997711                    done mapped 80.5% 1327 s  [46/93 samples, 9.3 h]
+02:56:01 GSE223840::GSM6997712                    done mapped 76.97% 1629 s  [47/93 samples, 9.8 h]
+03:24:43 GSE223840::GSM6997713                    done mapped 73.05% 1721 s  [48/93 samples, 10.3 h]
+03:24:43 time budget reached: no new downloads
+03:41:41 GSE223840::GSM6997714                    done mapped 81.13% 1018 s  [49/93 samples, 10.6 h]
+03:59:34 GSE223840::GSM6997715                    done mapped 75.23% 1073 s  [50/93 samples, 10.8 h]
+03:59:34 finished: 4 of 5 cells done; still pending: GSE223840__c1
+03:59:38 pushed: FASTQ stage QC (Kaggle)

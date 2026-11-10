@@ -1,0 +1,156 @@
+[
+ [
+  "S-01",
+  "2026-10-22",
+  "GEO (gds)",
+  "(streptozotocin OR streptozocin OR STZ) AND (intracerebroventricular OR icv OR \"sporadic Alzheimer\" OR \"brain insulin resistance\") AND (\"Mus musculus\"[Organism] OR \"Rattus norvegicus\"[Organism]) AND gse[ETYP]",
+  "gse[ETYP]; mouse/rat",
+  4,
+  "4/4",
+  "0",
+  "All titles screened"
+ ],
+ [
+  "S-02",
+  "2026-10-22",
+  "GEO (gds)",
+  "(streptozotocin OR streptozocin) AND (hippocampus OR hippocampal OR brain OR cortex OR alzheimer) AND (\"Mus musculus\"[Organism] OR \"Rattus norvegicus\"[Organism]) AND gse[ETYP]",
+  "gse[ETYP]; mouse/rat",
+  41,
+  "8/41",
+  "0",
+  "33 new records all systemic/diabetic STZ or non-brain; not added individually"
+ ],
+ [
+  "S-03",
+  "2026-10-22",
+  "GEO (gds)",
+  "nicotine AND (hippocampus OR hippocampal) AND (\"Mus musculus\"[Organism] OR \"Rattus norvegicus\"[Organism]) AND gse[ETYP]",
+  "gse[ETYP]; mouse/rat",
+  15,
+  "15/15",
+  "0",
+  "All already in inventory"
+ ],
+ [
+  "S-04",
+  "2026-10-22",
+  "GEO (gds)",
+  "(nicotine OR nicotinic) AND (brain OR cortex OR striatum OR accumbens OR \"ventral tegmental\" OR habenula) AND (\"Mus musculus\"[Organism] OR \"Rattus norvegicus\"[Organism]) AND gse[ETYP]",
+  "gse[ETYP]; mouse/rat",
+  73,
+  "not compared",
+  "0 hippocampal",
+  "Non-hippocampal nicotine series (max Layer C); individual screening deferred to full M2b"
+ ],
+ [
+  "S-05",
+  "2026-10-22",
+  "NCBI BioProject",
+  "(streptozotocin OR streptozocin OR STZ) AND (intracerebroventricular OR icv OR alzheimer OR hippocampus OR hippocampal)",
+  "none",
+  14,
+  "5/14",
+  "0",
+  "New: PRJNA1029816 (ICV-STZ, 16S only), PRJEB61724 (i.p. STZ), PRJNA731601/2 (maternal STZ), PRJNA1306985 (diabetic) -> all Exclude"
+ ],
+ [
+  "S-06",
+  "2026-10-22",
+  "NCBI BioProject",
+  "nicotine AND (hippocampus OR hippocampal)",
+  "none",
+  16,
+  "14/16",
+  "0",
+  "PRJNA1533848 resolved; others known or non-rodent/human GWAS"
+ ],
+ [
+  "S-07",
+  "2026-10-22",
+  "NCBI BioProject",
+  "PRJNA1533848 OR PRJNA1521358 OR PRJNA1149930 OR PRJNA1185735",
+  "accession check",
+  3,
+  "3/3",
+  "\u2014",
+  "PRJNA1149930 (PMID 39545064) not found in BioProject or SRA \u2014 likely unreleased"
+ ],
+ [
+  "S-08",
+  "2026-10-22",
+  "NCBI SRA (runinfo)",
+  "PRJNA1533848",
+  "runinfo",
+  106,
+  "\u2014",
+  "\u2014",
+  "Mus musculus; NovaSeq 6000; HIP N1\u20135, S1\u20135, NW1\u20135, SW1\u20136"
+ ],
+ [
+  "S-09",
+  "2026-10-22",
+  "ENA (study)",
+  "(study_title=\"*streptozotocin*\" OR study_description=\"*streptozotocin*\") AND (study_description=\"*intracerebroventricular*\" OR study_title=\"*intracerebroventricular*\" OR study_description=\"*ICV*\" OR study_title=\"*Alzheimer*\")",
+  "result=study",
+  6,
+  "6/6",
+  "0",
+  "No new study"
+ ],
+ [
+  "S-10",
+  "2026-10-22",
+  "ArrayExpress (BioStudies)",
+  "streptozotocin AND intracerebroventricular | streptozotocin AND (hippocampus OR brain) AND (Alzheimer OR icv) | nicotine AND hippocampus",
+  "arrayexpress collection",
+  "1 | 0 | 5",
+  "all known or irrelevant",
+  "0",
+  "E-MTAB-5545 (e-cigarette components, rat) = mixture -> not added"
+ ],
+ [
+  "S-11",
+  "2026-10-22",
+  "GSA (NGDC)",
+  "streptozotocin | STZ hippocampus | intracerebroventricular streptozotocin | STZ Alzheimer | nicotine hippocampus",
+  "free text (engine uses OR semantics)",
+  "529 | 23068 | 679 | 2243 | 22994",
+  "\u2014",
+  "0 core",
+  "First 100 results per query screened; 7 CRA projects opened in browser (all diabetic/microbiome/skin except CRA007157 rat nicotine SA NAc -> C). Limitation: OR semantics; full screening not feasible via web search"
+ ],
+ [
+  "S-12",
+  "2026-10-22",
+  "CNGBdb",
+  "streptozotocin intracerebroventricular | streptozotocin hippocampus | nicotine hippocampus",
+  "project / all",
+  "\u2014",
+  "\u2014",
+  "\u2014",
+  "Search service returned no results (503 / empty) on this date; retry in full M2b or search manually. Most CNGBdb projects mirror NCBI BioProject (covered by S-05/S-06)"
+ ],
+ [
+  "S-13",
+  "2026-10-22",
+  "PubMed",
+  "(streptozotocin[tiab] OR STZ[tiab]) AND (intracerebroventricular[tiab] OR icv[tiab] OR \"STZ-icv\"[tiab] OR \"ICV-STZ\"[tiab]) AND (transcriptom*[tiab] OR \"RNA-seq\"[tiab] OR \"RNA sequencing\"[tiab] OR microarray[tiab])",
+  "tiab",
+  6,
+  "5/6",
+  "0",
+  "New hit = retina NSIR (already excluded as GSE272311)"
+ ],
+ [
+  "S-14",
+  "2026-10-22",
+  "PubMed",
+  "nicotine[tiab] AND (hippocampus[tiab] OR hippocampal[tiab]) AND (transcriptom*[tiab] OR \"RNA-seq\"[tiab] OR \"RNA sequencing\"[tiab] OR microarray[tiab]) AND (mice[tiab] OR mouse[tiab] OR rat[tiab] OR rats[tiab])",
+  "tiab",
+  25,
+  "14/25",
+  "0",
+  "New: maternal exposure (PMID 38377778 -> Exclude), unrelated topics"
+ ]
+]

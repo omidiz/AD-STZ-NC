@@ -1,0 +1,342 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>ND × AD — ارائه</title>
+<style>
+@font-face { font-family: "Vazirmatn"; src: url("Vazirmatn-Regular.ttf"); font-weight: 400; }
+@font-face { font-family: "Vazirmatn"; src: url("Vazirmatn-Medium.ttf"); font-weight: 500; }
+@font-face { font-family: "Vazirmatn"; src: url("Vazirmatn-Bold.ttf"); font-weight: 700; }
+:root{
+  --ink:#1c2731; --muted:#5d6b78; --brand:#1f4e6b; --brand2:#2b7a9e; --accent:#d9822b;
+  --soft:#eef4f8; --line:#d5dee5; --green:#2e7d4f; --greenbg:#e7f4ec; --red:#b33a3a; --redbg:#fbeaea;
+}
+@page { size: 1280px 720px; margin: 0; }
+*{ box-sizing:border-box; }
+html,body{ margin:0; padding:0; background:#fff; }
+body{ font-family:"Vazirmatn",sans-serif; color:var(--ink); direction:rtl; }
+.slide{ width:1280px; height:720px; position:relative; overflow:hidden; page-break-after:always; break-after:page;
+        padding:54px 70px 50px 70px; background:#fff; }
+.slide:last-child{ page-break-after:auto; }
+.bar{ position:absolute; top:0; right:0; left:0; height:10px; background:linear-gradient(90deg,var(--accent),var(--brand2) 40%,var(--brand)); }
+.num{ position:absolute; bottom:20px; left:70px; font-size:14px; color:var(--muted); direction:ltr; }
+.foot{ position:absolute; bottom:20px; right:70px; font-size:13px; color:var(--muted); }
+h1{ font-size:38px; color:var(--brand); margin:0 0 6px; font-weight:700; }
+.kicker{ font-size:17px; color:var(--brand2); font-weight:500; margin:0 0 22px; }
+p,li{ font-size:22px; line-height:1.75; }
+ul{ margin:0; padding-right:26px; }
+li{ margin:4px 0; }
+b{ color:var(--brand); }
+.ltr{ direction:ltr; unicode-bidi:embed; display:inline-block; }
+.row{ display:flex; gap:26px; }
+.col{ flex:1; }
+.card{ background:var(--soft); border-radius:14px; padding:20px 24px; border:1px solid var(--line); }
+.card h3{ margin:0 0 8px; font-size:24px; color:var(--brand); }
+.card p, .card li{ font-size:20px; }
+.big{ font-size:26px; line-height:1.8; }
+.center{ text-align:center; }
+.pill{ display:inline-block; padding:3px 14px; border-radius:20px; font-size:16px; font-weight:500; margin:0 4px; }
+.p-conf{ background:var(--greenbg); color:var(--green); }
+.p-sec{ background:#e8f0fb; color:#2f5d9a; }
+.p-cond{ background:#fdf1e4; color:#b4570b; }
+.p-exp{ background:#f3e8fb; color:#6a2c91; }
+table{ width:100%; border-collapse:collapse; font-size:19px; }
+th{ background:var(--brand); color:#fff; padding:10px 14px; text-align:right; font-weight:700; }
+td{ padding:9px 14px; border-bottom:1px solid var(--line); vertical-align:top; }
+tr:nth-child(even) td{ background:#f7fafc; }
+.callout{ background:#fff7ec; border-right:6px solid var(--accent); padding:14px 20px; border-radius:8px; font-size:21px; line-height:1.7; }
+.callout.blue{ background:var(--soft); border-right-color:var(--brand2); }
+
+/* title slide */
+.title-slide{ background:linear-gradient(135deg,#123a52 0%,#1f4e6b 55%,#2b7a9e 100%); color:#fff; padding:80px 90px; }
+.title-slide .eyebrow{ font-size:18px; letter-spacing:2px; color:#ffd9a8; direction:ltr; text-align:right; font-weight:500; }
+.title-slide h1{ color:#fff; font-size:40px; line-height:1.55; margin:18px 0 14px; }
+.title-slide .en{ direction:ltr; text-align:left; font-size:19px; color:#cfe3ef; line-height:1.5; margin:0 0 40px; }
+.title-slide .who{ font-size:22px; line-height:1.9; color:#fff; }
+.title-slide .who span{ color:#ffd9a8; }
+
+/* diagram */
+.arm{ border-radius:14px; padding:16px 20px; color:#fff; }
+.arm h3{ margin:0 0 8px; font-size:24px; }
+.arm ol{ margin:0; padding-right:28px; list-style-type:persian; }
+.arm li{ font-size:19px; line-height:1.6; }
+.a1{ background:var(--brand); } .a2{ background:#3d7d5a; } .a3{ background:#7a4f9a; }
+.arrow{ text-align:center; font-size:34px; color:var(--brand2); line-height:1; margin:8px 0; }
+.merge{ border:2px solid var(--brand2); background:var(--soft); border-radius:14px; padding:12px 20px; text-align:center; font-size:21px; }
+.merge.app{ border-color:var(--accent); background:#fff7ec; }
+
+/* pipeline */
+.pipe{ display:flex; gap:10px; align-items:stretch; margin-top:10px; }
+.step{ flex:1; background:var(--soft); border:1px solid var(--line); border-radius:12px; padding:14px 10px; text-align:center; position:relative; }
+.step .n{ display:inline-block; width:34px; height:34px; border-radius:50%; background:var(--brand); color:#fff; font-weight:700; line-height:34px; font-size:17px; margin-bottom:8px; }
+.step .t{ font-size:19px; font-weight:700; color:var(--brand); }
+.step .d{ font-size:15px; color:var(--muted); line-height:1.5; margin-top:6px; }
+
+.neq td{ font-size:20px; }
+.neq td:first-child{ font-weight:700; color:var(--brand); width:46%; }
+.done li::marker{ content:"✔  "; color:var(--green); }
+.timeline{ display:flex; gap:8px; margin-top:8px; }
+.ph{ flex:1; text-align:center; border-radius:10px; padding:12px 6px; background:var(--soft); border:1px solid var(--line); }
+.ph b{ display:block; font-size:20px; }
+.ph span{ font-size:15px; color:var(--muted); }
+.ph.now{ background:#fff7ec; border-color:var(--accent); }
+.end{ background:linear-gradient(135deg,#123a52 0%,#1f4e6b 60%,#2b7a9e 100%); color:#fff; display:flex; flex-direction:column; justify-content:center; align-items:center; text-align:center; }
+.end h1{ color:#fff; font-size:54px; }
+.end p{ color:#cfe3ef; font-size:24px; }
+</style>
+</head>
+<body>
+
+<!-- 1 TITLE -->
+<section class="slide title-slide">
+  <div class="eyebrow">NICOTINE DEPENDENCE × ALZHEIMER'S DISEASE</div>
+  <h1>امضاهای ترنسکریپتومیک ژن‌های هاب و مسیرهای مولکولی در وابستگی به نیکوتین و بیماری آلزایمر: نشانگرهای زیستی عصبی و پتانسیل درمانی در پزشکی شخصی</h1>
+  <p class="en">Transcriptomic Signatures of Hub Genes and Molecular Pathways in Nicotine Dependence and Alzheimer's Disease: Neurobiomarkers and Therapeutic Potential in Personalized Medicine</p>
+  <div class="who">
+    ارائه‌دهنده: <span>حسین امیدی</span> — دانشگاه تهران<br>
+    استاد راهنما: <span>....................................</span><br>
+    آبان ۱۴۰۵
+  </div>
+</section>
+
+<!-- 2 PROBLEM -->
+<section class="slide"><div class="bar"></div>
+  <h1>مسئله: «پارادوکس نیکوتین»</h1>
+  <p class="kicker">دو مشاهدهٔ به‌ظاهر متناقض</p>
+  <div class="row">
+    <div class="col card" style="border-top:6px solid var(--red)">
+      <h3>سیگار ← خطر بیشتر دمانس</h3>
+      <ul>
+        <li>سیگار از عوامل خطر قابل‌تغییر دمانس (کمیسیون لنست ۲۰۲۴)</li>
+        <li>استرس اکسیداتیو، التهاب، آسیب عروقی</li>
+      </ul>
+    </div>
+    <div class="col card" style="border-top:6px solid var(--green)">
+      <h3>نیکوتین ← اثر بر شناخت</h3>
+      <ul>
+        <li>گیرنده‌های نیکوتینی در توجه و حافظه نقش دارند</li>
+        <li>این گیرنده‌ها در آلزایمر کاهش می‌یابند</li>
+        <li>نیکوتین در کارآزمایی‌های کوچک اختلال شناختی بررسی شده</li>
+      </ul>
+    </div>
+  </div>
+  <div class="callout" style="margin-top:28px">در سطح مولکولی دو الگو ممکن است: تغییرات <b>هم‌جهت</b> در دو وضعیت، و تغییرات <b>خلاف‌جهت</b>. این پژوهش هر دو را جداگانه بررسی می‌کند.</div>
+  <div class="foot">ND × AD</div><div class="num">2</div>
+</section>
+
+<!-- 3 GAP -->
+<section class="slide"><div class="bar"></div>
+  <h1>شکاف دانش</h1>
+  <p class="kicker">چرا مطالعات «ژن هاب» موجود کافی نیستند؟</p>
+  <div class="row" style="margin-top:10px">
+    <div class="col card"><h3>۱. یک یا دو دیتاست</h3><p>انتخاب دلخواه داده، بدون جست‌وجوی نظام‌مند</p></div>
+    <div class="col card"><h3>۲. بدون جهت</h3><p>هم‌پوشانی فهرست ژن‌ها، بدون توجه به افزایش یا کاهش</p></div>
+  </div>
+  <div class="row" style="margin-top:22px">
+    <div class="col card"><h3>۳. بدون اعتبارسنجی</h3><p>نه کوهورت مستقل، نه گونهٔ دیگر، نه ژنتیک</p></div>
+    <div class="col card"><h3>۴. ابهام مفهومی</h3><p>«سیگاری بودن» با «وابستگی» و «دود» با «نیکوتین» یکی گرفته می‌شود</p></div>
+  </div>
+  <div class="foot">ND × AD</div><div class="num">3</div>
+</section>
+
+<!-- 4 QUESTION -->
+<section class="slide"><div class="bar"></div>
+  <h1>پرسش و فرضیه‌ها</h1>
+  <div class="callout blue" style="margin:10px 0 22px">کدام ژن‌ها و مسیرها در <b>آلزایمر</b> و در <b>فنوتیپ‌های مرتبط با نیکوتین</b>، در یک بافت مشخص، تغییر مشترک و جهت‌دار دارند؛ کدام‌یک <b>هاب شبکه</b>‌اند؛ و این شواهد تا چه حد در کوهورت مستقل، در جونده و در ژنتیک انسانی تأیید می‌شوند؟</div>
+  <table>
+    <tr><th style="width:10%">کد</th><th>فرضیه</th><th style="width:18%">جایگاه</th></tr>
+    <tr><td><b>F1</b></td><td>ژن‌هایی که در هر دو وضعیت و در یک الگوی جهت تغییر کرده‌اند</td><td><span class="pill p-conf">تأییدی</span></td></tr>
+    <tr><td><b>F2</b></td><td>دست‌کم یکی از پنج محور زیستی در هر دو وضعیت تغییر جهت‌دار دارد</td><td><span class="pill p-conf">تأییدی</span></td></tr>
+    <tr><td>H1، H4، H5، S1</td><td>هم‌پوشانی کلی، حفظ در جونده، پشتیبانی GWAS، اختصاصیت</td><td><span class="pill p-sec">ثانویه</span></td></tr>
+    <tr><td>H6</td><td>پنل ژن‌های هاب به‌عنوان نشانگر زیستی</td><td><span class="pill p-cond">مشروط</span></td></tr>
+    <tr><td>—</td><td>داروهای کاندید و زیرگروه‌های بیماران</td><td><span class="pill p-exp">اکتشافی</span></td></tr>
+  </table>
+  <div class="foot">ND × AD</div><div class="num">4</div>
+</section>
+
+<!-- 5 DESIGN -->
+<section class="slide"><div class="bar"></div>
+  <h1>طرح پژوهش</h1>
+  <p class="kicker">دو شاخهٔ کامل و مستقل، تلفیق در پایان</p>
+  <div class="row" style="gap:18px">
+    <div class="col arm a1"><h3>شاخهٔ انسان (اصلی)</h3>
+      <ol><li>مغز (مناطق جدا) و خون</li><li>کنترل کیفیت و تحلیل هر مطالعه</li><li>امضای AD و امضای سیگار</li><li>ژن‌ها و محورهای مشترک</li><li>شبکه ← ژن‌های هاب</li></ol></div>
+    <div class="col arm a2"><h3>شاخهٔ جونده (پشتیبان)</h3>
+      <ol><li>مدل‌های آلزایمر: <span class="ltr">ICV-STZ</span> و ترانس‌ژنیک</li><li>پارادایم‌های نیکوتین</li><li>امضاها به تفکیک منطقه و مدل</li><li>اشتراک جهت‌دار</li><li>جدا کردن اثر خود نیکوتین</li></ol></div>
+    <div class="col arm a3"><h3>ژنتیک و اختصاصیت</h3>
+      <ol><li>GWAS آلزایمر</li><li>GWAS وابستگی / مصرف سیگار</li><li>MAGMA و TWAS</li><li>مقایسه با اعتیادهای دیگر</li></ol></div>
+  </div>
+  <div class="arrow">⬇</div>
+  <div class="merge"><b>تلفیق:</b> حفظ بین گونه‌ها · پشتیبانی ژنتیکی · اختصاصیت · درجه‌بندی ژن‌های هاب</div>
+  <div class="arrow">⬇</div>
+  <div class="merge app"><b>کاربرد (فقط انسان):</b> نشانگر زیستی · فرضیهٔ دارویی · زیرگروه‌های مولکولی</div>
+  <div class="foot">ND × AD</div><div class="num">5</div>
+</section>
+
+<!-- 6 DEPENDENCE -->
+<section class="slide"><div class="bar"></div>
+  <h1>«وابستگی به نیکوتین» را چطور می‌سنجیم؟</h1>
+  <p class="kicker">پنج سطح شواهد، که هرگز با هم ادغام نمی‌شوند</p>
+  <table>
+    <tr><th style="width:18%">سطح</th><th>داده</th><th style="width:34%">چه چیزی را نشان می‌دهد</th></tr>
+    <tr><td><b>مستقیم</b></td><td>تشخیص بالینی یا نمرهٔ FTND</td><td>وابستگی</td></tr>
+    <tr><td><b>جانشین</b></td><td>سیگاری فعلی در برابر هرگز سیگاری (مغز و خون)</td><td>اثر مصرف سیگار</td></tr>
+    <tr><td><b>شدت</b></td><td>تعداد سیگار در روز</td><td>میزان مواجهه</td></tr>
+    <tr><td><b>مکانیکی</b></td><td>نیکوتین، ترک و خودتجویزی در جونده</td><td>اثر خود نیکوتین</td></tr>
+    <tr><td><b>ژنتیکی</b></td><td>GWAS وابستگی و مصرف</td><td>استعداد ژنتیکی</td></tr>
+  </table>
+  <div class="row" style="margin-top:22px">
+    <div class="col callout center"><b>سیگاری بودن ≠ وابستگی</b></div>
+    <div class="col callout center"><b>دود سیگار ≠ نیکوتین</b></div>
+  </div>
+  <div class="foot">ND × AD</div><div class="num">6</div>
+</section>
+
+<!-- 7 DATA -->
+<section class="slide"><div class="bar"></div>
+  <h1>داده‌ها</h1>
+  <p class="kicker">فقط داده‌های عمومی و آزاد · انتخاب نظام‌مند (PRISMA 2020)</p>
+  <div class="row">
+    <div class="col card">
+      <h3>انسان</h3>
+      <ul>
+        <li><b>هستهٔ اکومبنس:</b> سیگار <span class="ltr">GSE171936</span> (۵۰ در برابر ۱۷۱)؛ آلزایمر <span class="ltr">MSBB</span> (۵۱ نفر)</li>
+        <li><b>قشر پیش‌پیشانی:</b> سیگار <span class="ltr">GSE30272</span>؛ آلزایمر: ده‌ها مطالعه</li>
+        <li><b>هیپوکامپ:</b> آلزایمر فراوان؛ سیگار فقط در مطالعات الکل</li>
+        <li><b>خون:</b> حدود ۲۰۰ سری AD و ۳۰۰ سری سیگار در GEO</li>
+      </ul>
+    </div>
+    <div class="col card">
+      <h3>جونده</h3>
+      <ul>
+        <li>فهرست ۲۲۷ رکورد از کار قبلی</li>
+        <li><b>ICV-STZ:</b> <span class="ltr">GSE281803</span>، <span class="ltr">GSE137782</span>، جدول S4</li>
+        <li><b>نیکوتین:</b> <span class="ltr">GSE47474</span> (رت، ۱۲ در برابر ۱۲)، <span class="ltr">PRJNA1533848</span></li>
+        <li><b>مدل‌های ترانس‌ژنیک:</b> حدود ۲۹۰ سری در GEO</li>
+      </ul>
+    </div>
+  </div>
+  <div class="callout" style="margin-top:20px">بافت‌های اصلی پیشنهادی: <b>هستهٔ اکومبنس</b>، <b>قشر پیش‌پیشانی</b> و <b>خون کامل</b> — هر بافت جداگانه تحلیل می‌شود.</div>
+  <div class="foot">ND × AD</div><div class="num">7</div>
+</section>
+
+<!-- 8 PIPELINE -->
+<section class="slide"><div class="bar"></div>
+  <h1>خط تحلیل</h1>
+  <p class="kicker">از داده تا ژن هاب</p>
+  <div class="pipe">
+    <div class="step"><div class="n">۱</div><div class="t">داده و QC</div><div class="d">جنس، بافت، نمونهٔ پرت، آلودگی بافتی</div></div>
+    <div class="step"><div class="n">۲</div><div class="t">بیان افتراقی</div><div class="d">هر مطالعه جدا (limma)</div></div>
+    <div class="step"><div class="n">۳</div><div class="t">امضا</div><div class="d">ترکیب مطالعات هر بافت</div></div>
+    <div class="step"><div class="n">۴</div><div class="t">اشتراک جهت‌دار</div><div class="d">ژن‌ها (F1) و محورها (F2)</div></div>
+    <div class="step"><div class="n">۵</div><div class="t">شبکه</div><div class="d">هم‌بیانی (WGCNA) و پروتئینی (STRING)</div></div>
+    <div class="step"><div class="n">۶</div><div class="t">ژن‌های هاب</div><div class="d">درجه‌بندی با شش شاهد</div></div>
+  </div>
+  <div class="row" style="margin-top:30px">
+    <div class="col card"><h3>پنج محور از پیش تعیین‌شده</h3>
+      <p>کولینرژیک · سیگنال انسولین · سیگنال التهابی · میتوکندری · انعطاف‌پذیری سیناپسی</p></div>
+    <div class="col card"><h3>چهار الگوی جهت</h3>
+      <p class="center" style="font-size:28px; direction:ltr">↑↑ &nbsp; ↓↓ &nbsp; ↑↓ &nbsp; ↓↑</p>
+      <p class="center" style="font-size:17px; color:var(--muted)">آلزایمر / نیکوتین</p></div>
+  </div>
+  <div class="foot">ND × AD</div><div class="num">8</div>
+</section>
+
+<!-- 9 EVIDENCE -->
+<section class="slide"><div class="bar"></div>
+  <h1>درجه‌بندی ژن‌های هاب</h1>
+  <p class="kicker">نمرهٔ شواهد E1 تا E6</p>
+  <table>
+    <tr><th style="width:9%">کد</th><th>شاهد</th><th style="width:30%">نوع</th></tr>
+    <tr><td><b>E1</b></td><td>تغییر مشترک و جهت‌دار در انسان</td><td>شرط لازم</td></tr>
+    <tr><td><b>E2</b></td><td>هاب در شبکهٔ هم‌بیانی</td><td>شبکه</td></tr>
+    <tr><td><b>E3</b></td><td>هاب در شبکهٔ پروتئینی</td><td>شبکه</td></tr>
+    <tr><td><b>E4</b></td><td>همان جهت در جونده</td><td>بین‌گونه‌ای</td></tr>
+    <tr><td><b>E5</b></td><td>پشتیبانی GWAS</td><td>ژنتیکی</td></tr>
+    <tr><td><b>E6</b></td><td>تکرار در کوهورت مستقل</td><td>اعتبارسنجی</td></tr>
+  </table>
+  <div class="callout blue" style="margin-top:18px"><b>هاب مشترک</b> = E1 و (E2 یا E3) &nbsp;·&nbsp; <b>قوی</b>: ۴ امتیاز یا بیشتر شامل E4 یا E6 &nbsp;·&nbsp; نمره ابزار اولویت‌بندی است، نه اثبات</div>
+  <div class="foot">ND × AD</div><div class="num">9</div>
+</section>
+
+<!-- 10 APPLICATION -->
+<section class="slide"><div class="bar"></div>
+  <h1>کاربرد: نشانگر زیستی، دارو، پزشکی شخصی</h1>
+  <p class="kicker">فقط در دادهٔ انسانی و متناسب با شواهد</p>
+  <div class="row">
+    <div class="col card" style="border-top:6px solid var(--accent)"><h3>نشانگر زیستی <span class="pill p-cond">مشروط</span></h3>
+      <ul><li>مدل LASSO روی ژن‌های هاب</li><li>آزمون در کوهورت‌های مستقل</li><li>معیار: AUC ≥ ۰٫۷۰ در دو کوهورت</li><li>خون ← «نشانگر محیطی کاندید»</li></ul></div>
+    <div class="col card" style="border-top:6px solid #7a4f9a"><h3>فرضیهٔ دارویی <span class="pill p-exp">اکتشافی</span></h3>
+      <ul><li>برهم‌کنش دارو–ژن (DGIdb)</li><li>داروهایی که امضای AD را برمی‌گردانند (CMap)</li><li>بررسی جداگانهٔ داروهای نیکوتینی</li></ul></div>
+    <div class="col card" style="border-top:6px solid #7a4f9a"><h3>زیرگروه‌ها <span class="pill p-exp">اکتشافی</span></h3>
+      <ul><li>خوشه‌بندی بیماران AD</li><li>ارتباط با APOE، جنس، سن، مرحله و سیگار</li><li>تکرار در کوهورت مستقل</li></ul></div>
+  </div>
+  <div class="callout" style="margin-top:22px">خروجی این بخش «کاندید» و «فرضیه» است؛ ادعای کاربرد بالینی مطرح نمی‌شود.</div>
+  <div class="foot">ND × AD</div><div class="num">10</div>
+</section>
+
+<!-- 11 RIGOR -->
+<section class="slide"><div class="bar"></div>
+  <h1>اعتبار علمی و حدود ادعا</h1>
+  <div class="row">
+    <div class="col">
+      <ul>
+        <li><b>ثبت پیشین در OSF</b> پیش از هر تحلیل</li>
+        <li><b>دروازهٔ امکان‌سنجی دوسطحی</b>: تأییدی فقط با دادهٔ کافی</li>
+        <li><b>کنترل اختصاصیت</b>: مقایسه با الکل و اعتیادهای دیگر</li>
+        <li><b>مخدوش‌کننده‌ها</b>: علت مرگ، سن، جنس، الکل، ترکیب سلولی</li>
+        <li><b>کوهورت‌های آزمون</b> از ابتدا کنار گذاشته می‌شوند</li>
+        <li><b>گزارش نتایج منفی</b> به‌اندازهٔ نتایج مثبت</li>
+      </ul>
+    </div>
+    <div class="col">
+      <table class="neq">
+        <tr><td>هم‌جهتی ≠ علت مشترک</td><td>داده‌ها مشاهده‌ای‌اند</td></tr>
+        <tr><td>خلاف‌جهتی ≠ اثر درمانی</td><td>فقط فرضیه</td></tr>
+        <tr><td>هاب شبکه ≠ هدف دارویی</td><td>مرکزیت ≠ علیت</td></tr>
+        <tr><td>مدل جونده ≠ AD انسانی</td><td>شاهد پشتیبان</td></tr>
+      </table>
+    </div>
+  </div>
+  <div class="callout blue" style="margin-top:22px">اصل کار: <b>«اصول ثابت، جزئیات منعطف»</b> — هر تغییر با تاریخ ثبت و صادقانه برچسب‌گذاری می‌شود.</div>
+  <div class="foot">ND × AD</div><div class="num">11</div>
+</section>
+
+<!-- 12 PROGRESS -->
+<section class="slide"><div class="bar"></div>
+  <h1>پیشرفت تا امروز و برنامه</h1>
+  <div class="row">
+    <div class="col card">
+      <h3>انجام‌شده</h3>
+      <ul class="done">
+        <li>پروتکل نهایی (فارسی و انگلیسی)</li>
+        <li>فهرست ۲۲۷ رکورد داده و ۹۵ جست‌وجوی ثبت‌شده</li>
+        <li>کنترل کیفیت سه دیتاست جونده</li>
+        <li>خط پردازش FASTQ، آزمایش‌شده</li>
+        <li>مکاتبه با ۱۲ نویسنده برای دریافت داده</li>
+        <li>شناسایی دیتاست‌های انسانی کلیدی</li>
+      </ul>
+    </div>
+  </div>
+  <div class="timeline" style="margin-top:22px">
+    <div class="ph now"><b>P0</b><span>امکان‌سنجی</span></div>
+    <div class="ph"><b>P1</b><span>ثبت OSF</span></div>
+    <div class="ph"><b>P2</b><span>جست‌وجو</span></div>
+    <div class="ph"><b>P3</b><span>داده، QC، SAP</span></div>
+    <div class="ph"><b>P4</b><span>امضاها</span></div>
+    <div class="ph"><b>P5</b><span>تلفیق و هاب</span></div>
+    <div class="ph"><b>P6</b><span>کاربرد</span></div>
+    <div class="ph"><b>P7</b><span>مقاله</span></div>
+  </div>
+  <div class="foot">ND × AD</div><div class="num">12</div>
+</section>
+
+<!-- 13 END -->
+<section class="slide end">
+  <h1>سپاس از توجه شما</h1>
+  <p>پرسش و پیشنهاد</p>
+  <p style="font-size:18px; margin-top:40px; direction:ltr">github.com/omidiz/AD-STZ-NC (private)</p>
+</section>
+
+</body>
+</html>

@@ -1,0 +1,117 @@
+#!/bin/bash
+# Whole rodent-arm pipeline in one go, for a Kaggle "Save & Run All (Commit)" run (no browser needed; up to 12 h).
+# Steps: environment -> C2b download -> C3b -> C4a / C4c / C4b -> C5 (voom) -> C5b (DESeq2 sensitivity) -> C7 -> C8 (voom, then DESeq2)
+# -> C9 figures -> git push of the reports and figures.
+# Every step writes its log to /kaggle/working/logs (saved with the notebook version) and the run goes on after a failed step.
+# Usage (from a notebook cell, after cloning the repository into /kaggle/temp/AD-STZ-NC):
+#   !bash /kaggle/temp/AD-STZ-NC/analysis/rodent/run_pipeline_kaggle.sh
+set -u
+cd "$(dirname "$0")/../.."
+# What this run does is set in analysis/rodent/NEXT_RUN (committed with the code): 'pipeline' (this script) or
+# 'fastq <priorities> <shard>' (FASTQ stage, run_fastq_kaggle.sh). The notebook cell stays the same.
+read -r MODE PRI SHD < analysis/rodent/NEXT_RUN 2>/dev/null || MODE=pipeline
+if [ "${MODE:-pipeline}" = "fastq" ]; then PRIORITY="${PRI:-1,2,3}" SHARD="${SHD:-}" exec bash analysis/rodent/run_fastq_kaggle.sh; fi
+LOG=/kaggle/working/logs; mkdir -p "$LOG"
+step() { echo; echo "=== $(date '+%H:%M') $1"; }
+
+step "setup"
+mkdir -p /kaggle/temp/ndad_data /kaggle/working/ndad_cells
+ln -sfn /kaggle/temp/ndad_data ~/ndad_data
+ln -sfn /kaggle/working/ndad_cells /kaggle/temp/ndad_data/cells
+for d in meta meta_deseq2 overlap overlap_deseq2; do  # gene-level signature and overlap tables: kept in the version output too
+  mkdir -p /kaggle/working/ndad_results/$d
+  [ -L /kaggle/temp/ndad_data/$d ] || rm -rf /kaggle/temp/ndad_data/$d
+  ln -sfn /kaggle/working/ndad_results/$d /kaggle/temp/ndad_data/$d
+done
+pip install -q xlrd python-calamine
+if [ ! -x /kaggle/temp/renv/bin/Rscript ]; then
+  (cd /kaggle/temp && curl -Ls https://micro.mamba.pm/api/micromamba/linux-64/latest | tar -xj bin/micromamba)
+  /kaggle/temp/bin/micromamba create -y -q -p /kaggle/temp/renv -c conda-forge -c bioconda r-base=4.3 \
+    bioconductor-limma bioconductor-edger bioconductor-oligo bioconductor-experimenthub bioconductor-summarizedexperiment \
+    r-data.table r-r.utils r-biocmanager > "$LOG/r_install.log" 2>&1
+fi
+for pd in pd.mouse430.2 pd.mogene.1.0.st.v1 pd.mogene.2.0.st pd.clariom.s.mouse pd.moex.1.0.st.v1 pd.mg.u74av2 pd.mouse430a.2 \
+          pd.ragene.1.0.st.v1 pd.rat230.2 pd.mogene.1.1.st.v1; do  # Affymetrix design packages (missing ones are skipped)
+  /kaggle/temp/bin/micromamba install -y -q -p /kaggle/temp/renv -c conda-forge -c bioconda "bioconductor-$pd" >> "$LOG/r_install.log" 2>&1 \
+    || echo "no conda package for $pd" >> "$LOG/r_install.log"
+done
+RS=/kaggle/temp/renv/bin/Rscript
+$RS -e 'quit(status = !requireNamespace("DESeq2", quietly = TRUE))' 2>/dev/null || \
+  /kaggle/temp/bin/micromamba install -y -q -p /kaggle/temp/renv -c conda-forge -c bioconda bioconductor-deseq2 >> "$LOG/r_install.log" 2>&1
+# preprocessCore (used by RMA) built with threads fails in this container ('pthread_create() is 22'): rebuild it without threads
+# (the env's conda compiler cannot link here, 2026-11-08 run: build with the system gcc through a user Makevars file)
+if [ ! -f /kaggle/temp/renv/.pc_nothreads ]; then
+  printf 'CC=gcc\nCXX=g++\nCXX11=g++\nCXX14=g++\nCXX17=g++\nFC=gfortran\nF77=gfortran\n' > /kaggle/temp/Makevars.sysgcc
+  R_MAKEVARS_USER=/kaggle/temp/Makevars.sysgcc $RS -e 'BiocManager::install("preprocessCore", configure.args = "--disable-threading", force = TRUE, update = FALSE, ask = FALSE, type = "source")' \
+    >> "$LOG/r_install.log" 2>&1 && grep -q "DONE (preprocessCore)" "$LOG/r_install.log" && touch /kaggle/temp/renv/.pc_nothreads
+fi
+[ -f /kaggle/temp/renv/.pc_nothreads ] && echo "preprocessCore rebuilt without threads" || echo "preprocessCore rebuild FAILED (RMA falls back to series matrix)"
+$RS -e 'x <- preprocessCore::normalize.quantiles(matrix(runif(20), 10)); cat("preprocessCore OK\n")' 2>&1 | tail -1
+$RS -e 'library(limma); library(edgeR); library(oligo); library(DESeq2); cat("R OK\n")' 2>&1 | tail -1
+
+step "C2b download (primary records)"
+python analysis/rodent/C2b_download.py --roles Primary --go > "$LOG/c2b.log" 2>&1; tail -3 "$LOG/c2b.log"
+mkdir -p ~/ndad_data/raw/GSE119408
+curl -sS -L -C - --retry 5 -o ~/ndad_data/raw/GSE119408/GSE119408_genesERC_Rd2_GEO_Ntg.csv.gz \
+  https://ftp.ncbi.nlm.nih.gov/geo/series/GSE119nnn/GSE119408/suppl/GSE119408_genesERC_Rd2_GEO_Ntg.csv.gz
+du -sh ~/ndad_data/raw
+
+step "C3b sample sheet"
+python analysis/rodent/C3b_apply_rules.py > "$LOG/c3b.log" 2>&1; tail -8 "$LOG/c3b.log"
+
+step "C4a RNA-seq count tables"
+python analysis/rodent/C4a_assemble_counts.py --resume --skip GSE171095 > "$LOG/c4a.log" 2>&1; tail -8 "$LOG/c4a.log"
+
+step "C4c nicotine cells outside GEO"
+python analysis/rodent/C4c_extra_sources.py > "$LOG/c4c.log" 2>&1; tail -5 "$LOG/c4c.log"
+$RS analysis/rodent/C4c_smokingMouse.R > "$LOG/c4c_smokingMouse.log" 2>&1; tail -4 "$LOG/c4c_smokingMouse.log"
+
+step "C4d FASTQ cells (salmon gene counts from the FASTQ stage, in analysis/rodent/fastq)"
+python analysis/rodent/F2_fastq_quant.py --assemble --no-push > "$LOG/f2_assemble.log" 2>&1; tail -2 "$LOG/f2_assemble.log"  # samples -> cells
+python analysis/rodent/F3_fastq_cells.py 2>&1 | tail -1
+for d in analysis/rodent/fastq/cells/*/; do
+  [ -f "$d/counts.tsv.gz" ] || continue
+  c=$(basename "$d"); mkdir -p ~/ndad_data/cells/"$c"; cp "$d/counts.tsv.gz" "$d/samples.tsv" ~/ndad_data/cells/"$c"/
+done
+
+step "C4b arrays"
+$RS analysis/rodent/C4b_arrays.R --resume > "$LOG/c4b.log" 2>&1; tail -10 "$LOG/c4b.log"
+
+step "C5 differential expression"
+$RS analysis/rodent/C5_de_counts.R --resume > "$LOG/c5.log" 2>&1; tail -10 "$LOG/c5.log"
+
+step "C5b DESeq2 sensitivity (count cells)"
+$RS analysis/rodent/C5b_deseq2.R --resume > "$LOG/c5b.log" 2>&1; tail -6 "$LOG/c5b.log"
+
+step "C7 signatures"
+python analysis/rodent/C7_signatures.py > "$LOG/c7.log" 2>&1; tail -3 "$LOG/c7.log"
+
+step "C8 overlap (F1)"
+python analysis/rodent/C8_overlap.py > "$LOG/c8.log" 2>&1; tail -25 "$LOG/c8.log"
+
+step "C7 + C8 with DESeq2 (sensitivity)"
+python analysis/rodent/C7_signatures.py --de deseq2 > "$LOG/c7_deseq2.log" 2>&1; tail -2 "$LOG/c7_deseq2.log"
+python analysis/rodent/C8_overlap.py --de deseq2 > "$LOG/c8_deseq2.log" 2>&1; tail -14 "$LOG/c8_deseq2.log"
+
+step "C9 figures (report)"
+python analysis/rodent/C9_report.py > "$LOG/c9.log" 2>&1; tail -3 "$LOG/c9.log"
+rm -rf /kaggle/working/report; cp -r analysis/rodent/report /kaggle/working/report 2>/dev/null
+
+step "push reports"
+mkdir -p analysis/rodent/logs
+for f in "$LOG"/*.log; do tail -n 300 "$f" > "analysis/rodent/logs/$(basename "$f")"; done  # last 300 lines of each log
+git add analysis/rodent/logs
+git add analysis/rodent/fastq 2>/dev/null
+git add -A analysis/rodent/report 2>/dev/null
+git checkout -- analysis/rodent/C2b_download_log.tsv 2>/dev/null
+for f in C4d_fastq_cells.tsv C3_check.tsv C3_samples.tsv C4a_cells.tsv C4a_samples_qc.tsv C4b_cells.tsv C4c_cells.tsv C5_summary.tsv C7_signatures.tsv \
+         C8_overlap.tsv C8_E1_genes.tsv C5b_deseq2_summary.tsv C7_signatures_deseq2.tsv C8_overlap_deseq2.tsv C8_E1_genes_deseq2.tsv; do
+  [ -e "analysis/rodent/$f" ] && git add "analysis/rodent/$f"  # one by one: a missing file must not stop the others
+done
+git commit -qm "Rodent pipeline run (Kaggle commit): C3b-C9, DESeq2 sensitivity, figures"
+for i in 1 2 3 4 5 6 7 8; do  # FASTQ notebooks may push at the same moment: retry with a random wait
+  git pull -q --rebase origin protocol-nd-ad-v1 && git push -q origin protocol-nd-ad-v1 && break
+  git rebase --abort 2>/dev/null; sleep $((RANDOM % 20 + 10 * i))
+done
+git log --oneline -1
+step "done"

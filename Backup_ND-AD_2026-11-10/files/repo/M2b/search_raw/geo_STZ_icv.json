@@ -1,0 +1,55 @@
+{
+ "label": "STZ_icv",
+ "term": "(streptozotocin OR streptozocin OR STZ) AND (intracerebroventricular OR icv OR \"sporadic Alzheimer\" OR \"brain insulin resistance\") AND (\"Mus musculus\"[Organism] OR \"Rattus norvegicus\"[Organism]) AND gse[ETYP]",
+ "count": 4,
+ "results": [
+  {
+   "acc": "GSE281803",
+   "title": "Effect of intrananasally administered deferoxamine in the intracerebroventricular streptozotocin rat model of Alzheimer's disease",
+   "taxon": "Rattus norvegicus",
+   "n": 9,
+   "type": "Expression profiling by high throughput sequencing",
+   "pdat": "2025/02/20",
+   "pmids": [
+    "39872995"
+   ],
+   "summary": "Intranasal (IN) deferoxamine (DFO) has emerged over the past decade as a promising therapeutic in preclinical experiments across neurodegenerative and neurovascular diseases. As an antioxidant iron chelator, its mechanisms are multimodal, involving the binding of brain iron and the consequent engagement of several pathways to counter pathogenesis across multiple diseases. We and other research groups have shown that IN DFO rescues cognitive impairment in several rodent models of Alzheimer Disease (AD). This study was designed to probe dosing regimens to inform future clinical trials, while exp"
+  },
+  {
+   "acc": "GSE272311",
+   "title": "Hyperglycemia-independent neonatal streptozotocin-induced retinopathy (NSIR) in rats",
+   "taxon": "Rattus norvegicus",
+   "n": 3,
+   "type": "Expression profiling by high throughput sequencing",
+   "pdat": "2024/07/16",
+   "pmids": [
+    "39108749"
+   ],
+   "summary": "Chemicals, such as MNU (N-methyl-N-nitrosourea) and NaIO3 (sodium iodate), are widely used to induce retinal degeneration in rodents. Streptozotocin (STZ) is an analog of N-acetyl glucosamine in which an MNU moiety is linked to a hexose and has a special toxic effect on insulin-producing pancreatic \u03b2-cells. It is commonly used to induce hyperglycemia to model diabetes. While intracerebroventricular injection of STZ can produce Alzheimer's disease independent of hyperglycemia, most retinal studies using STZ focus on the effects of hyperglycemia on the retina, but whether STZ has any impact on r"
+  },
+  {
+   "acc": "GSE137782",
+   "title": "Endogenous retroviruses are associated with hippocampus-based memory impairment",
+   "taxon": "Mus musculus",
+   "n": 25,
+   "type": "Expression profiling by high throughput sequencing",
+   "pdat": "2019/12/31",
+   "pmids": [
+    "31792184"
+   ],
+   "summary": "Retrotransposons comprise a staggering 40% of the mammalian genome. Among them, endogenous retroviruses (ERV) represent sequences that closely resemble the proviruses created after exogenous retroviral infection. ERVs make up 8\u201310% of human and mouse genomes and range from evolutionarily ancient sequences to recent acquisitions. Studies in Drosophila have provided a causal link between genomic retroviral elements and cognitive decline.  However, in mammals, the role of ERVs in learning and memory remains unclear. Here, we studied two independent murine models for ERV activation: muMT strain (l"
+  },
+  {
+   "acc": "GSE62013",
+   "title": "Diabetes and Insulin in Regulation of Brain Cholesterol Metabolism",
+   "taxon": "Mus musculus",
+   "n": 17,
+   "type": "Expression profiling by array",
+   "pdat": "2014/10/03",
+   "pmids": [
+    "21109190"
+   ],
+   "summary": "The brain is the most cholesterol-rich organ in the body, most of which comes from in situ synthesis. Here we demonstrate that in insulin-deficient diabetic mice, there is a reduction in expression of the major transcriptional regulator of cholesterol metabolism, SREBP-2, and its downstream genes in the hypothalamus and other areas of the brain, leading to a reduction in brain cholesterol synthesis and synaptosomal cholesterol content. These changes are due, at least in part, to direct effects of insulin to regulate these genes in neurons and glial cells and can be corrected by intracerebroven"
+  }
+ ]
+}

@@ -1,0 +1,8 @@
+Sample	Group	GSM	GEO_char	Runs	Percent_mapped
+GSM8729539	case	GSM8729539	tissue: Hippocampus || Sex: female || genotype: 3xTg-AD || treatment: Control diet	SRR31980651;SRR31980652;SRR31980653;SRR31980650	77.78
+GSM8729540	case	GSM8729540	tissue: Hippocampus || Sex: female || genotype: 3xTg-AD || treatment: Control diet	SRR31980648;SRR31980649;SRR31980647;SRR31980646	81.78
+GSM8729541	case	GSM8729541	tissue: Hippocampus || Sex: female || genotype: 3xTg-AD || treatment: Control diet	SRR31980642;SRR31980644;SRR31980645;SRR31980643	84.05
+GSM8729551	control	GSM8729551	tissue: Hippocampus || Sex: female || genotype: B6129SF2/J || treatment: Control diet	SRR31980604;SRR31980605;SRR31980602;SRR31980603	78.01
+GSM8729552	control	GSM8729552	tissue: Hippocampus || Sex: female || genotype: B6129SF2/J || treatment: Control diet	SRR31980601;SRR31980598;SRR31980599;SRR31980600	81.9
+GSM8729553	control	GSM8729553	tissue: Hippocampus || Sex: female || genotype: B6129SF2/J || treatment: Control diet	SRR31980596;SRR31980597;SRR31980595;SRR31980594	83.22
+GSM8729554	control	GSM8729554	tissue: Hippocampus || Sex: female || genotype: B6129SF2/J || treatment: Control diet	SRR31980592;SRR31980591;SRR31980593;SRR31980590	82.78

@@ -1,0 +1,42 @@
+{
+ "species": "mouse",
+ "sep": ",",
+ "id_col": 0,
+ "columns": {
+  "Veh1": {
+   "group": "Veh",
+   "batch": "AH25YVBCX3",
+   "animal": "MAVSKO-Veh-1 (2 lanes)"
+  },
+  "Veh2": {
+   "group": "Veh",
+   "batch": "AH25YVBCX3",
+   "animal": "MAVSKO-Veh-2 (2 lanes)"
+  },
+  "Veh3": {
+   "group": "Veh",
+   "batch": "AH25YVBCX3",
+   "animal": "MAVSKO-Veh-3 (2 lanes)"
+  },
+  "Veh4": {
+   "group": "Veh",
+   "batch": "AH25YVBCX3",
+   "animal": "MAVSKO-Veh-4 (2 lanes)"
+  },
+  "STZ1": {
+   "group": "STZ",
+   "batch": "AH25YVBCX3",
+   "animal": "MAVSKO-STZ-1 (2 lanes)"
+  },
+  "STZ2": {
+   "group": "STZ",
+   "batch": "AH25YVBCX3",
+   "animal": "MAVSKO-STZ-2 (2 lanes)"
+  },
+  "STZ3": {
+   "group": "STZ",
+   "batch": "AH25YVBCX3",
+   "animal": "MAVSKO-STZ-3 (2 lanes)"
+  }
+ }
+}

@@ -1,0 +1,35 @@
+
+##### GSE243650
+--- GSE243650_RawCounts_rTg3TC.xlsx (1.9 MB) 1 columns
+    (no header row found)
+    > (unreadable: IndexError: list index out of range)
+
+##### GSE281343
+--- GSE281343_Gene_Expression_Profiling.xlsx (5.7 MB) 23 columns
+    gene_id | WT1 | WT2 | WT3 | 5xFAD1 | 5xFAD2 | 5xFAD3 | WT1 | WT2 | WT3 | 5xFAD1 | 5xFAD2 | 5xFAD3 | gene_name | gene_biotype | GeneID | Synonyms | dbXrefs | description | Pathway | GO_CC | GO_MF | GO_BP
+    > gene expression for all samples
+
+Column A: gene_id, the gene identifier.
+Column B ~ G: counts of all samples of the gene.
+Column H ~ M: normalized counts by edgeR.
+Column N ~ W: annotation of the genes.																						
+    > 																						
+    > 																						
+    > 																						
+    > 																						
+    > 																						
+
+##### GSE286035
+--- GSE286035_Gene_Expression_Profiling.xlsx (6.9 MB) 23 columns
+    gene_id | WT-6M-1 | WT-6M-2 | WT-6M-3 | 5xFAD-6M-1 | 5xFAD-6M-2 | 5xFAD-6M-3 | WT-6M-1 | WT-6M-2 | WT-6M-3 | 5xFAD-6M-1 | 5xFAD-6M-2 | 5xFAD-6M-3 | gene_name | gene_biotype | GeneID | Synonyms | dbXrefs | description | Pathway | GO_CC | GO_MF | GO_BP
+    > gene expression for all samples
+
+Column A: gene_id, the gene identifier.
+Column B ~ G: counts of all samples of the gene.
+Column H ~ M: normalized counts by edgeR.
+Column N ~ W: annotation of the genes.																						
+    > 																						
+    > 																						
+    > 																						
+    > 																						
+    > 																						
