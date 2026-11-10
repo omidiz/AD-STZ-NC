@@ -1,60 +1,14 @@
-06:30:45 salmon 1.10.0
-06:30:45 421 samples still to quantify in 23 unfinished cells; this notebook (p123_s1of9): 53
-06:30:53 building salmon index rat
-06:31:09 building salmon index mouse
-06:34:10 index ready rat
-06:35:31 index ready mouse
-06:55:59 PRJNA1533848::SRR40811334                done mapped 89.84% 670 s  [1/53 samples, 0.4 h]
-07:07:13 PRJNA1533848::SRR40811321                done mapped 89.4% 669 s  [2/53 samples, 0.6 h]
-07:18:59 PRJNA1533848::SRR40811358                done mapped 87.55% 702 s  [3/53 samples, 0.8 h]
-07:43:00 GSE117069::GSM3270026                    done mapped 91.6% 1437 s  [4/53 samples, 1.2 h]
-07:47:40 GSE47474::GSM1150737                     done mapped 71.43% 276 s  [5/53 samples, 1.3 h]
-07:52:34 GSE47474::GSM1150714                     done mapped 70.96% 289 s  [6/53 samples, 1.4 h]
-07:58:21 GSE47474::GSM1150736                     done mapped 71.55% 343 s  [7/53 samples, 1.5 h]
-08:03:53 GSE47474::GSM1150731                     done mapped 67.07% 328 s  [8/53 samples, 1.6 h]
-08:13:22 PRJNA1533848::SRR40811305                done mapped 90.01% 565 s  [9/53 samples, 1.7 h]
-08:22:29 PRJNA1533848::SRR40811346                done mapped 89.48% 542 s  [10/53 samples, 1.9 h]
-08:32:58 PRJNA1533848::SRR40811311                done mapped 90.18% 624 s  [11/53 samples, 2.0 h]
-08:37:16 GSE104775::GSM2807615                    done mapped 91.94% 254 s  [12/53 samples, 2.1 h]
-08:42:49 GSE104775::GSM2807644                    done mapped 92.5% 329 s  [13/53 samples, 2.2 h]
-08:47:44 GSE104775::GSM2807638                    done mapped 91.98% 291 s  [14/53 samples, 2.3 h]
-08:56:48 GSE104775::GSM2807661                    done mapped 90.71% 343 s  [15/53 samples, 2.4 h]
-09:07:08 GSE104775::GSM2807670                    done mapped 92.25% 328 s  [16/53 samples, 2.6 h]
-09:10:39 GSE110741::GSM3015672                    done mapped 80.99% 207 s  [17/53 samples, 2.7 h]
-09:10:43 download retry SRR6743644.fastq.gz Command '['/kaggle/temp/fenv/bin/aria2c', '-q', '-x', '8', '-s', '8', '-c', '--file-allocation=none', '--max-tries=10', '--retry-wait=10', '-d', '/kaggle/temp/fastq_work/dl', '-o', 'SRR6743644.fastq.gz', 'https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR674/004/SRR6743644/SRR6743644.fastq.gz']' returned non-zero exit status 22.
-09:14:44 GSE110741::GSM3015648                    done mapped 80.39% 241 s  [18/53 samples, 2.7 h]
-09:18:45 GSE110741::GSM3015683                    done mapped 81.23% 237 s  [19/53 samples, 2.8 h]
-09:22:54 GSE110741::GSM3015639                    done mapped 80.01% 245 s  [20/53 samples, 2.9 h]
-09:24:48 GSE115437::GSM4430168                    done mapped 61.2% 111 s  [21/53 samples, 2.9 h]
-09:31:00 GSE118523::GSM3331575                    done mapped 88.81% 368 s  [22/53 samples, 3.0 h]
-10:05:53 GSE129586::GSM3716718                    done mapped 44.19% 1749 s  [23/53 samples, 3.6 h]
-10:22:47 download retry SRR9201195_2.fastq.gz MD5 mismatch SRR9201195_2.fastq.gz
-10:23:26 download retry SRR9201195_2.fastq.gz MD5 mismatch SRR9201195_2.fastq.gz
-10:31:28 GSE132177::GSM3852194                    done mapped 67.63% 1530 s  [24/53 samples, 4.0 h]
-11:00:22 GSE132177::GSM3852188                    done mapped 64.9% 1728 s  [25/53 samples, 4.5 h]
-11:29:59 GSE132177::GSM3852185                    done mapped 67.39% 1771 s  [26/53 samples, 5.0 h]
-11:47:04 GSE169686::GSM5212294                    done mapped 91.18% 1019 s  [27/53 samples, 5.3 h]
-12:05:48 GSE169686::GSM5212271                    done mapped 91.73% 1120 s  [28/53 samples, 5.6 h]
-12:24:45 GSE169686::GSM5212257                    done mapped 91.27% 1131 s  [29/53 samples, 5.9 h]
-12:43:03 GSE169686::GSM5212293                    done mapped 90.22% 1093 s  [30/53 samples, 6.2 h]
-13:02:34 GSE169686::GSM5212261                    done mapped 91.54% 1166 s  [31/53 samples, 6.5 h]
-13:21:24 GSE169686::GSM5212251                    done mapped 91.46% 1126 s  [32/53 samples, 6.8 h]
-13:41:27 GSE169686::GSM5212295                    done mapped 90.86% 1198 s  [33/53 samples, 7.2 h]
-14:00:33 GSE169686::GSM5212259                    done mapped 90.75% 1142 s  [34/53 samples, 7.5 h]
-14:20:50 GSE169686::GSM5212313                    done mapped 90.33% 1211 s  [35/53 samples, 7.8 h]
-14:39:29 GSE169686::GSM5212278                    done mapped 92.15% 1114 s  [36/53 samples, 8.1 h]
-14:59:16 GSE169686::GSM5212280                    done mapped 91.15% 1182 s  [37/53 samples, 8.5 h]
-15:20:22 GSE169686::GSM5212255                    done mapped 91.19% 1259 s  [38/53 samples, 8.8 h]
-15:41:40 GSE169686::GSM5212268                    done mapped 91.35% 1272 s  [39/53 samples, 9.2 h]
-16:03:42 GSE169686::GSM5212287                    done mapped 91.68% 1317 s  [40/53 samples, 9.5 h]
-remote: fatal error in commit_refs        
-To https://github.com/omidiz/AD-STZ-NC.git
- ! [remote rejected] protocol-nd-ad-v1 -> protocol-nd-ad-v1 (failure)
-error: failed to push some refs to 'https://github.com/omidiz/AD-STZ-NC.git'
-16:27:02 GSE169686::GSM5212267                    done mapped 91.1% 1371 s  [41/53 samples, 9.9 h]
-16:55:55 GSE169686::GSM5212260                    done mapped 93.23% 1727 s  [42/53 samples, 10.4 h]
-17:03:39 GSE186414::GSM5651364                    done mapped 85.92% 459 s  [43/53 samples, 10.5 h]
-17:07:51 time budget reached: no new downloads
-17:29:48 GSE198667::GSM5954670                    done mapped 84.95% 1564 s  [44/53 samples, 11.0 h]
-17:54:52 GSE198667::GSM5954664                    done mapped 84.05% 1499 s  [45/53 samples, 11.4 h]
-17:54:56 finished: 45 of 53 samples of this notebook quantified
+18:38:01 salmon 1.10.0
+18:38:01 47 samples still to quantify in 23 unfinished cells; this notebook (p123_s1of9): 8
+18:38:14 building salmon index mouse
+18:42:01 index ready mouse
+19:34:49 GSE198667::GSM5954663                    done mapped 82.42% 1969 s  [1/8 samples, 0.9 h]
+20:10:02 GSE198667::GSM5954666                    done mapped 82.82% 1956 s  [2/8 samples, 1.5 h]
+20:37:06 GSE217885::GSM6729429                    done mapped 52.01% 1620 s  [3/8 samples, 2.0 h]
+20:37:12 download retry SRR23250086_1.fastq.gz Command '['/kaggle/temp/fenv/bin/aria2c', '-q', '-x', '8', '-s', '8', '-c', '--file-allocation=none', '--max-tries=10', '--retry-wait=10', '-d', '/kaggle/temp/fastq_work/dl', '-o', 'SRR23250086_1.fastq.gz', 'https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR232/086/SRR23250086/SRR23250086_1.fastq.gz']' returned non-zero exit status 22.
+20:49:16 GSE223840::GSM6997690                    done mapped 81.42% 727 s  [4/8 samples, 2.2 h]
+21:11:08 GSE223840::GSM6997716                    done mapped 78.48% 1309 s  [5/8 samples, 2.6 h]
+22:00:14 GSE223840::GSM6997699                    done mapped 78.55% 2942 s  [6/8 samples, 3.4 h]
+23:05:45 GSE236683::GSM7567512                    done mapped 39.53% 3927 s  [7/8 samples, 4.5 h]
+23:37:53 GSE314708::GSM9409604                    done mapped 42.61% 1925 s  [8/8 samples, 5.0 h]
+23:37:56 finished: 8 of 8 samples of this notebook quantified
