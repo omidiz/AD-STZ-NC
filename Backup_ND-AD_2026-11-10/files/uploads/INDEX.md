@@ -20,4 +20,5 @@ into underscores by the upload system (the `_____1.docx` style names); what each
 | 0b5718e6-_____2.docx | 2026-10-26 | "نسخه 2 پروتکل": an alternative protocol version (draft B) |
 | 4617962a-RATIONALE__EXPERIMENTAL_DESIGN___Oct_28th___Shabani_1-001-007.pdf | 2026-10-28 | Schematic of the lab's separate in vivo project (kept separate from this protocol) |
 | 7bb70253-RNA_SEQ.pdf | 2026-11-08 | The supervisor's list of 7 mouse RNA-seq projects (SRR numbers) and a suggested pipeline |
-| screenshots/ | 2026-10-27 to 2026-11-08 | Screenshots the user pasted into the chat; see screenshots/INDEX.md |
+| eef7c9c0-RNA_SEQ.docx | 2026-11-10 | Word version of the supervisor's RNA_SEQ.pdf (same content), sent to the lab group with a message (screenshot 99.png) |
+| screenshots/ | 2026-10-27 to 2026-11-10 | Screenshots the user pasted into the chat; see screenshots/INDEX.md |

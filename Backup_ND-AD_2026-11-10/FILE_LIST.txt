@@ -1,6 +1,6 @@
-# Every file in Backup_ND-AD_2026-11-10 (size in bytes, path); 870 files before this list
-7767 Backup_ND-AD_2026-11-10/README_for_AI.md
-22416 Backup_ND-AD_2026-11-10/conversation_log.md
+# Every file in Backup_ND-AD_2026-11-10 (size in bytes, path)
+8281 Backup_ND-AD_2026-11-10/README_for_AI.md
+27831 Backup_ND-AD_2026-11-10/conversation_log.md
 125 Backup_ND-AD_2026-11-10/files/repo/.gitignore
 1503 Backup_ND-AD_2026-11-10/files/repo/M2b/evidence/PRJNA910147_marker_cpm.tsv
 114586 Backup_ND-AD_2026-11-10/files/repo/M2b/evidence/region_markers_RefSeq.fa
@@ -757,6 +757,8 @@
 1691 Backup_ND-AD_2026-11-10/files/session_extras/email_drafts/followups.json
 63480 Backup_ND-AD_2026-11-10/files/session_extras/email_drafts/phone.png
 66581 Backup_ND-AD_2026-11-10/files/session_extras/email_drafts/phone_card.png
+33755 Backup_ND-AD_2026-11-10/files/session_extras/supervisor_docx/RNA_SEQ_with_Omidi_additions.docx
+13428 Backup_ND-AD_2026-11-10/files/session_extras/supervisor_docx/add_section.py
 1155 Backup_ND-AD_2026-11-10/files/session_extras/tools/bpdesc.py
 494 Backup_ND-AD_2026-11-10/files/session_extras/tools/dump_emails.js
 4332 Backup_ND-AD_2026-11-10/files/session_extras/tools/epmc_mine.py
@@ -796,11 +798,12 @@
 387443 Backup_ND-AD_2026-11-10/files/uploads/7bb70253-RNA_SEQ.pdf
 44529 Backup_ND-AD_2026-11-10/files/uploads/7db9d583-______1.docx
 541467 Backup_ND-AD_2026-11-10/files/uploads/8da59bfe-STZ-Nicotine_Master_Protocol_v5.2_DRAFT.pdf
-2390 Backup_ND-AD_2026-11-10/files/uploads/INDEX.md
+2549 Backup_ND-AD_2026-11-10/files/uploads/INDEX.md
 70604 Backup_ND-AD_2026-11-10/files/uploads/ad804dd6-_____1.docx
 164210 Backup_ND-AD_2026-11-10/files/uploads/bfa972e3-STZ_Nicotine_M2b_Initial_Web_Screen_2026-10-22.xlsx
 425383 Backup_ND-AD_2026-11-10/files/uploads/d6369229-STZ-Nicotine_Master_Protocol_v5.1_.pdf
 2600033 Backup_ND-AD_2026-11-10/files/uploads/ec41a879-STZ_Nicotine_Systematic_Search_2026-10-22.xlsx
+29208 Backup_ND-AD_2026-11-10/files/uploads/eef7c9c0-RNA_SEQ.docx
 68806 Backup_ND-AD_2026-11-10/files/uploads/screenshots/34.webp
 51384 Backup_ND-AD_2026-11-10/files/uploads/screenshots/35.webp
 163624 Backup_ND-AD_2026-11-10/files/uploads/screenshots/36.webp
@@ -866,6 +869,7 @@
 185960 Backup_ND-AD_2026-11-10/files/uploads/screenshots/96.png
 163693 Backup_ND-AD_2026-11-10/files/uploads/screenshots/97.png
 260891 Backup_ND-AD_2026-11-10/files/uploads/screenshots/98.png
-2576 Backup_ND-AD_2026-11-10/files/uploads/screenshots/INDEX.md
+147107 Backup_ND-AD_2026-11-10/files/uploads/screenshots/99.png
+2757 Backup_ND-AD_2026-11-10/files/uploads/screenshots/INDEX.md
 37241 Backup_ND-AD_2026-11-10/git_history.txt
-7443 Backup_ND-AD_2026-11-10/user_profile.md
+8219 Backup_ND-AD_2026-11-10/user_profile.md

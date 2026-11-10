@@ -77,6 +77,16 @@ branch `protocol-nd-ad-v1`, which is newer than this snapshot: always check that
 5. Other open items are listed at the end of `conversation_log.md`. They include the human arm (the protocol's primary arm, not started),
    OSF registration, the SAP, protocol v1.7 and questions for the supervisor.
 
+## Update after the first snapshot (2026-11-10, afternoon)
+
+`conversation_log.md` has an addendum at its end:
+- the lab's group message and the supervisor's Word file (`files/uploads/eef7c9c0-RNA_SEQ.docx`)
+- the edited copy (`files/session_extras/supervisor_docx/`)
+- the FASTQ state at 18:04 UTC
+
+**Important:** for now the researcher does not want progress or results shared with the supervisor or the lab. Texts written for them
+must read as proposals and questions only, with no results and no false claims.
+
 ## Conventions to keep
 
 - **Language:** answer the researcher in simple Persian. Emails to foreign authors are in English.
