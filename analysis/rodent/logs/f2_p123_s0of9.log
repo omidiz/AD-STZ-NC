@@ -1,62 +1,9 @@
-06:30:22 salmon 1.10.0
-06:30:22 421 samples still to quantify in 23 unfinished cells; this notebook (p123_s0of9): 47
-06:30:30 building salmon index rat
-06:30:34 building salmon index mouse
-06:35:27 index ready rat
-06:37:15 index ready mouse
-06:52:29 PRJNA1533848::SRR40811303                done mapped 87.19% 697 s  [1/47 samples, 0.4 h]
-07:06:25 PRJNA1533848::SRR40811393                done mapped 87.5% 828 s  [2/47 samples, 0.6 h]
-07:22:12 PRJNA1533848::SRR40811361                done mapped 87.81% 943 s  [3/47 samples, 0.9 h]
-07:38:04 PRJNA1533848::SRR40811374                done mapped 88.59% 948 s  [4/47 samples, 1.1 h]
-07:43:29 GSE47474::GSM1150728                     done mapped 71.35% 322 s  [5/47 samples, 1.2 h]
-07:50:39 GSE47474::GSM1150715                     done mapped 69.83% 427 s  [6/47 samples, 1.3 h]
-07:57:25 GSE47474::GSM1150719                     done mapped 69.46% 403 s  [7/47 samples, 1.5 h]
-08:10:56 PRJNA1533848::SRR40811317                done mapped 90.25% 806 s  [8/47 samples, 1.7 h]
-08:16:19 GSE104775::GSM2807663                    done mapped 92.15% 320 s  [9/47 samples, 1.8 h]
-08:20:01 GSE110741::GSM3015654                    done mapped 79.2% 219 s  [10/47 samples, 1.8 h]
-To https://github.com/omidiz/AD-STZ-NC.git
- ! [rejected]        protocol-nd-ad-v1 -> protocol-nd-ad-v1 (fetch first)
-error: failed to push some refs to 'https://github.com/omidiz/AD-STZ-NC.git'
-hint: Updates were rejected because the remote contains work that you do not
-hint: have locally. This is usually caused by another repository pushing to
-hint: the same ref. If you want to integrate the remote changes, use
-hint: 'git pull' before pushing again.
-hint: See the 'Note about fast-forwards' in 'git push --help' for details.
-08:24:11 GSE110741::GSM3015637                    done mapped 81.17% 239 s  [11/47 samples, 1.9 h]
-08:28:31 GSE110741::GSM3015643                    done mapped 80.05% 256 s  [12/47 samples, 2.0 h]
-08:32:56 GSE110741::GSM3015675                    done mapped 80.62% 261 s  [13/47 samples, 2.0 h]
-08:37:31 GSE110741::GSM3015646                    done mapped 79.52% 272 s  [14/47 samples, 2.1 h]
-08:39:24 GSE115437::GSM4430167                    done mapped 63.66% 109 s  [15/47 samples, 2.2 h]
-08:42:34 GSE115437::GSM4430166                    done mapped 56.28% 187 s  [16/47 samples, 2.2 h]
-08:49:53 GSE118523::GSM3331571                    done mapped 89.75% 434 s  [17/47 samples, 2.3 h]
-08:58:08 GSE118523::GSM3331579                    done mapped 89.94% 492 s  [18/47 samples, 2.5 h]
-09:29:37 GSE132177::GSM3852176                    done mapped 67.31% 1885 s  [19/47 samples, 3.0 h]
-09:50:12 GSE169686::GSM5212315                    done mapped 91.83% 1231 s  [20/47 samples, 3.3 h]
-10:13:03 GSE169686::GSM5212299                    done mapped 90.95% 1367 s  [21/47 samples, 3.7 h]
-10:34:40 GSE169686::GSM5212281                    done mapped 92.07% 1294 s  [22/47 samples, 4.1 h]
-10:56:59 GSE169686::GSM5212305                    done mapped 91.16% 1330 s  [23/47 samples, 4.4 h]
-11:20:17 GSE169686::GSM5212274                    done mapped 91.8% 1394 s  [24/47 samples, 4.8 h]
-11:45:28 GSE169686::GSM5212284                    done mapped 91.41% 1507 s  [25/47 samples, 5.3 h]
-12:11:19 GSE169686::GSM5212270                    done mapped 91.25% 1547 s  [26/47 samples, 5.7 h]
-12:20:58 GSE186414::GSM5651357                    done mapped 86.95% 575 s  [27/47 samples, 5.8 h]
-12:51:37 GSE198667::GSM5954675                    done mapped 86.24% 1832 s  [28/47 samples, 6.4 h]
-13:22:19 GSE198667::GSM5954657                    done mapped 83.15% 1833 s  [29/47 samples, 6.9 h]
-13:52:55 GSE198667::GSM5954656                    done mapped 83.09% 1832 s  [30/47 samples, 7.4 h]
-14:21:02 GSE198667::GSM5954668                    done mapped 84.3% 1683 s  [31/47 samples, 7.8 h]
-To https://github.com/omidiz/AD-STZ-NC.git
- ! [remote rejected] protocol-nd-ad-v1 -> protocol-nd-ad-v1 (cannot lock ref 'refs/heads/protocol-nd-ad-v1': is at 806e13b86de41fb3979230c5c9511915d4f9fe24 but expected e425f007bfe021910a82411c8340d9241be8647f)
-error: failed to push some refs to 'https://github.com/omidiz/AD-STZ-NC.git'
-14:40:27 GSE217885::GSM6729430                    done mapped 52.28% 1143 s  [32/47 samples, 8.2 h]
-14:59:39 GSE223840::GSM6997677                    done mapped 86.16% 1149 s  [33/47 samples, 8.5 h]
-15:17:00 GSE223840::GSM6997671                    done mapped 80.99% 1037 s  [34/47 samples, 8.8 h]
-15:32:50 GSE223840::GSM6997714                    done mapped 81.13% 945 s  [35/47 samples, 9.0 h]
-15:47:18 GSE223840::GSM6997664                    done mapped 87.95% 865 s  [36/47 samples, 9.3 h]
-16:07:25 GSE223840::GSM6997701                    done mapped 81.32% 1203 s  [37/47 samples, 9.6 h]
-16:23:40 GSE223840::GSM6997723                    done mapped 80.62% 970 s  [38/47 samples, 9.9 h]
-16:40:41 GSE223840::GSM6997676                    done mapped 88.4% 1018 s  [39/47 samples, 10.2 h]
-16:59:38 GSE223840::GSM6997678                    done mapped 88.61% 1134 s  [40/47 samples, 10.5 h]
-17:17:20 GSE223840::GSM6997687                    done mapped 87.45% 1059 s  [41/47 samples, 10.8 h]
-17:17:23 time budget reached: no new downloads
-17:36:22 GSE223840::GSM6997695                    done mapped 79.38% 1138 s  [42/47 samples, 11.1 h]
-18:00:36 GSE223840::GSM6997697                    done mapped 77.64% 1451 s  [43/47 samples, 11.5 h]
-18:00:40 finished: 43 of 47 samples of this notebook quantified
+18:37:33 salmon 1.10.0
+18:37:33 47 samples still to quantify in 23 unfinished cells; this notebook (p123_s0of9): 4
+18:37:39 building salmon index mouse
+18:41:10 index ready mouse
+19:09:23 GSE223840::GSM6997713                    done mapped 73.05% 1471 s  [1/4 samples, 0.5 h]
+19:48:38 GSE236683::GSM7567510                    done mapped 49.11% 2350 s  [2/4 samples, 1.2 h]
+20:35:20 GSE272744::GSM8410028                    done mapped 43.09% 2798 s  [3/4 samples, 2.0 h]
+21:02:02 GSE314708::GSM9409602                    done mapped 48.23% 1598 s  [4/4 samples, 2.4 h]
+21:02:05 finished: 4 of 4 samples of this notebook quantified
