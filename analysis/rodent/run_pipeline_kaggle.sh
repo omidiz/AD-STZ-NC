@@ -108,6 +108,10 @@ for f in C4d_fastq_cells.tsv C3_check.tsv C3_samples.tsv C4a_cells.tsv C4a_sampl
          C8_overlap.tsv C8_E1_genes.tsv C5b_deseq2_summary.tsv C7_signatures_deseq2.tsv C8_overlap_deseq2.tsv C8_E1_genes_deseq2.tsv; do
   [ -e "analysis/rodent/$f" ] && git add "analysis/rodent/$f"  # one by one: a missing file must not stop the others
 done
-git commit -qm "Rodent pipeline run (Kaggle commit): C3b-C9, DESeq2 sensitivity, figures" && git pull -q --rebase origin protocol-nd-ad-v1 && \
-  git push -q origin protocol-nd-ad-v1 && git log --oneline -1
+git commit -qm "Rodent pipeline run (Kaggle commit): C3b-C9, DESeq2 sensitivity, figures"
+for i in 1 2 3 4 5 6 7 8; do  # FASTQ notebooks may push at the same moment: retry with a random wait
+  git pull -q --rebase origin protocol-nd-ad-v1 && git push -q origin protocol-nd-ad-v1 && break
+  git rebase --abort 2>/dev/null; sleep $((RANDOM % 20 + 10 * i))
+done
+git log --oneline -1
 step "done"
