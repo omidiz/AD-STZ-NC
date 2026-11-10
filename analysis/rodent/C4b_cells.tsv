@@ -1,69 +1,69 @@
 Cell_id	Genes	Example_IDs	N_data	Expected	Source	Platform	Range	Status
 GSE59927__c1	5775	A2m;Aaas_predicted;Aacs	6v5	6v5	series matrix (submitter-processed)	GPL5425	0-14.9	ready-values
-GSE181547__c1	24330	0610005C13Rik;0610007P14Rik;0610009B22Rik	12v11	12v11	series matrix (submitter-processed)	GPL20775	3-19.9	ready-values
-GSE181547__c2	24330	0610005C13Rik;0610007P14Rik;0610009B22Rik	12v11	12v11	series matrix (submitter-processed)	GPL20775	3-19.9	ready-values
-GSE104249__c1	21712	0610007P14Rik;0610009B22Rik;0610009L18Rik	3v3	3v3	series matrix (submitter-processed)	GPL6246	2.7-14	ready-values
+GSE181547__c1	38881	0610005C13Rik;0610007P14Rik;0610009B22Rik	12v11	12v11	CEL, oligo RMA (pd.mta.1.0)	GPL20775	1.6-14.3	ready-values
+GSE181547__c2	38881	0610005C13Rik;0610007P14Rik;0610009B22Rik	12v11	12v11	CEL, oligo RMA (pd.mta.1.0)	GPL20775	1.3-14.3	ready-values
+GSE104249__c1	21712	0610007P14Rik;0610009B22Rik;0610009L18Rik	3v3	3v3	CEL, oligo RMA (pd.mogene.1.0.st.v1)	GPL6246	2.8-14	ready-values
 GSE104514__c1	24163	0610005C13Rik;0610006L08Rik;0610007C21Rik	6v6	6v6	series matrix (submitter-processed)	GPL10787	-8.5-9.6	ready-values
 GSE104514__c2	24163	0610005C13Rik;0610006L08Rik;0610007C21Rik	6v6	6v6	series matrix (submitter-processed)	GPL10787	-8.2-9.7	ready-values
 GSE104514__c3	1080	mcmv-miR-m01-1;mcmv-miR-m01-2;mcmv-miR-m01-2*	6v6	6v6	series matrix (submitter-processed)	GPL16759	-10.9-8.5	ready-values
 GSE104514__c4	1080	mcmv-miR-m01-1;mcmv-miR-m01-2;mcmv-miR-m01-2*	6v6	6v6	series matrix (submitter-processed)	GPL16759	-12-8.4	ready-values
-GSE10908__c1		""	""	3v3	""	""	""	ERROR no values for these samples in the series matrix
+GSE10908__c1	21510	0610005C13Rik;0610006L08Rik;0610007P14Rik	3v3	3v3	CEL, oligo RMA (pd.mouse430.2)	GPL1261	3.6-14.5	ready-values
 GSE109479__c1	812	AA014456;AA017743;AA066037	3v3	3v3	series matrix (submitter-processed)	GPL19115	2.3-17.5	ready-values
 GSE129015__c1	24529	A_43_P12841;A_43_P16530;A_43_P19174	3v3	3v3	series matrix (submitter-processed)	GPL15690	2.3-17.9	ready-values
 GSE129051__c1	19297	A1bg;A1cf;A1i3	3v3	3v3	series matrix (submitter-processed)	GPL14746	2.3-17	ready-values
 GSE165111__c1	22039	0610006L08Rik;0610007C21Rik;0610007L01Rik	3v2	3v2	series matrix (submitter-processed)	GPL13912	-1.1-3.3	ready-values
 GSE165111__c2	22039	0610006L08Rik;0610007C21Rik;0610007L01Rik	3v2	3v2	series matrix (submitter-processed)	GPL13912	-1.1-3.1	ready-values
-GSE36237__c1	21510	0610005C13Rik;0610006L08Rik;0610007P14Rik	8v8	8v8	series matrix (submitter-processed)	GPL1261	2.8-15.1	ready-values
-GSE36237__c2	21510	0610005C13Rik;0610006L08Rik;0610007P14Rik	8v8	8v8	series matrix (submitter-processed)	GPL1261	2.9-14.7	ready-values
+GSE36237__c1	21510	0610005C13Rik;0610006L08Rik;0610007P14Rik	8v8	8v8	CEL, oligo RMA (pd.mouse430.2)	GPL1261	2.5-15.1	ready-values
+GSE36237__c2	21510	0610005C13Rik;0610006L08Rik;0610007P14Rik	8v8	8v8	CEL, oligo RMA (pd.mouse430.2)	GPL1261	2.6-14.7	ready-values
 GSE60911__c1	17127	0610007P14Rik;0610009B22Rik;0610009O20Rik	5v6	5v6	series matrix (submitter-processed)	GPL6885	-1.2-4.5	ready-values
 GSE74437__c1	13158	0610007P14Rik;0610009B22Rik;0610009O20Rik	11v8	11v8	series matrix (submitter-processed)	GPL6885	3.3-14.9	ready-values
 GSE74437__c2	13158	0610007P14Rik;0610009B22Rik;0610009O20Rik	11v8	11v8	series matrix (submitter-processed)	GPL6885	3.2-14.9	ready-values
 GSE74438__c1	12521	0610007P14Rik;0610009B22Rik;0610009O20Rik	12v9	12v9	series matrix (submitter-processed)	GPL6885	3.2-15	ready-values
 GSE74438__c2	12521	0610007P14Rik;0610009B22Rik;0610009O20Rik	12v9	12v9	series matrix (submitter-processed)	GPL6885	3.3-14.9	ready-values
-GSE77574__c1	24016	0610005C13Rik;0610007P14Rik;0610009B22Rik	4v4	4v4	series matrix (submitter-processed)	GPL20775	2-13.9	ready-values
+GSE77574__c1	38881	0610005C13Rik;0610007P14Rik;0610009B22Rik	4v4	4v4	CEL, oligo RMA (pd.mta.1.0)	GPL20775	1.8-13.9	ready-values
 GSE85162__c1	17856	100009600;100012;100017	14v14	14v14	series matrix (submitter-processed)	GPL21382	2.3-13.4	ready-values
 GSE85162__c2	17856	100009600;100012;100017	15v15	15v15	series matrix (submitter-processed)	GPL21382	2.3-13.6	ready-values
-GSE103835__c1	22189	--- // --- // ERCC (External RNA Controls Consortium) step control // --- // --- // --- // --- // --- // ---;--- // --- // Exonic normalization control (Positive Control) // --- // --- // --- // --- // --- // ---;--- // --- // Intronic normalization control (Negative Control) // --- // --- // --- // --- // --- // ---	3v3	3v3	series matrix (submitter-processed)	GPL23038	3.3-14.5	ready-values
-GSE106643__c1	22192	--- // --- // Antigenomic background control // --- // --- // --- // --- // --- // ---;--- // --- // control->affx->bac_spike // --- // --- // --- // --- // --- // ---;--- // --- // control->affx->polya_spike // --- // --- // --- // --- // --- // ---	6v6	6v6	series matrix (submitter-processed)	GPL23038	3.3-14.3	ready-values
+GSE103835__c1	22192	--- // --- // Antigenomic background control // --- // --- // --- // --- // --- // ---;--- // --- // control->affx->bac_spike // --- // --- // --- // --- // --- // ---;--- // --- // control->affx->polya_spike // --- // --- // --- // --- // --- // ---	3v3	3v3	CEL, oligo RMA (pd.clariom.s.mouse)	GPL23038	3.3-14.5	ready-values
+GSE106643__c1	22192	--- // --- // Antigenomic background control // --- // --- // --- // --- // --- // ---;--- // --- // control->affx->bac_spike // --- // --- // --- // --- // --- // ---;--- // --- // control->affx->polya_spike // --- // --- // --- // --- // --- // ---	6v6	6v6	CEL, oligo RMA (pd.clariom.s.mouse)	GPL23038	3.3-14.3	ready-values
 GSE111737__c1	27306	0610005C13Rik;0610006L08Rik;0610007P14Rik	6v7	6v7	series matrix (submitter-processed)	GPL21810	-1.1-3.7	ready-values
 GSE113141__c1	27306	0610005C13Rik;0610006L08Rik;0610007P14Rik	6v6	6v6	series matrix (submitter-processed)	GPL21810	1.5-19.5	ready-values
 GSE113141__c2	27306	0610005C13Rik;0610006L08Rik;0610007P14Rik	6v6	6v6	series matrix (submitter-processed)	GPL21810	1.8-19.5	ready-values
 GSE119756__c1	30854	0610005C13RIK;0610005I04;0610006I08RIK	6v5	6v5	series matrix (submitter-processed)	GPL17543	5.5-15.7	ready-values
-GSE152539__c1	24647	0610005C13Rik;0610007C21Rik;0610007L01Rik	3v3	3v3	series matrix (submitter-processed)	GPL16570	0.8-13.6	ready-values
+GSE152539__c1	24647	0610005C13Rik;0610007C21Rik;0610007L01Rik	3v3	3v3	CEL, oligo RMA (pd.mogene.2.0.st)	GPL16570	0.8-13.5	ready-values
 GSE1556__c1	9104	0610005C13Rik;0610007P14Rik;0610010K14Rik	2v2	2v2	series matrix (submitter-processed)	GPL81	2-17.4	ready-values
-GSE157161__c1	24647	0610005C13Rik;0610007C21Rik;0610007L01Rik	3v3	3v3	series matrix (submitter-processed)	GPL16570	1-13.8	ready-values
+GSE157161__c1	24647	0610005C13Rik;0610007C21Rik;0610007L01Rik	3v3	3v3	CEL, oligo RMA (pd.mogene.2.0.st)	GPL16570	1-13.8	ready-values
 GSE242902__c1	145548	A_51_P100034;A_51_P100174;A_51_P100208	9v9	9v9	Agilent FE, normexp + quantile	GPL25663	4-18.7	ready-values
 GSE242902__c2	145548	A_51_P100034;A_51_P100174;A_51_P100208	9v9	9v9	Agilent FE, normexp + quantile	GPL25663	4-18.7	ready-values
-GSE31624__c1	21510	0610005C13Rik;0610006L08Rik;0610007P14Rik	11v11	11v11	series matrix (submitter-processed)	GPL1261	0-12.9	ready-values
-GSE50521__c1	30015	0610005C13Rik;0610006I08Rik;0610006L08Rik	3v3	3v3	series matrix (submitter-processed)	GPL6193	1.9-14.2	ready-values
-GSE52022__c1	21510	0610005C13Rik;0610006L08Rik;0610007P14Rik	4v4	4v4	series matrix (submitter-processed)	GPL1261	1-12.8	ready-values
+GSE31624__c1	21510	0610005C13Rik;0610006L08Rik;0610007P14Rik	11v11	11v11	CEL, oligo RMA (pd.mouse430.2)	GPL1261	2.9-13.9	ready-values
+GSE50521__c1	104	1700037C18Rik;2510006D16Rik;5730453I16Rik	3v3	3v3	CEL, oligo RMA (pd.moex.1.0.st.v1)	GPL6193	2.7-13.3	ready-values
+GSE52022__c1	21510	0610005C13Rik;0610006L08Rik;0610007P14Rik	4v4	4v4	CEL, oligo RMA (pd.mouse430.2)	GPL1261	0.9-12.8	ready-values
 GSE64398__c1	12558	0610005K03RIK;0610006F02RIK;0610006I08RIK	25v16	25v16	series matrix (submitter-processed)	GPL19575	5.5-15.9	ready-values
 GSE64398__c2	12558	0610005K03RIK;0610006F02RIK;0610006I08RIK	13v15	13v15	series matrix (submitter-processed)	GPL19575	4.9-15.6	ready-values
 GSE64398__c3	12558	0610005K03RIK;0610006F02RIK;0610006I08RIK	25v16	25v16	series matrix (submitter-processed)	GPL19575	3.1-16.5	ready-values
 GSE64398__c4	12558	0610005K03RIK;0610006F02RIK;0610006I08RIK	13v15	13v15	series matrix (submitter-processed)	GPL19575	3.9-16.1	ready-values
 GSE64398__c5	12558	0610005K03RIK;0610006F02RIK;0610006I08RIK	25v15	25v15	series matrix (submitter-processed)	GPL19575	5.4-16.4	ready-values
 GSE64398__c6	12558	0610005K03RIK;0610006F02RIK;0610006I08RIK	13v15	13v15	series matrix (submitter-processed)	GPL19575	4.5-16.4	ready-values
-GSE67306__c1	21712	0610007P14Rik;0610009B22Rik;0610009L18Rik	4v5	4v5	series matrix (submitter-processed)	GPL6246	3.7-14.8	ready-values
+GSE67306__c1	21712	0610007P14Rik;0610009B22Rik;0610009L18Rik	4v5	4v5	CEL, oligo RMA (pd.mogene.1.0.st.v1)	GPL6246	3.8-14.9	ready-values
 GSE74995__c1	24162	0610005C13Rik;0610006L08Rik;0610007C21Rik	15v15	15v15	series matrix (submitter-processed)	GPL11202	-8.8-9.4	ready-values
 GSE135999__c1	27306	0610005C13Rik;0610006L08Rik;0610007P14Rik	6v7	6v7	series matrix (submitter-processed)	GPL21810	-1.4-2.9	ready-values
 GSE135999__c2	27306	0610005C13Rik;0610006L08Rik;0610007P14Rik	6v7	6v7	series matrix (submitter-processed)	GPL21810	-1.4-2.9	ready-values
-GSE14499__c1	21510	0610005C13Rik;0610006L08Rik;0610007P14Rik	5v4	5v4	series matrix (submitter-processed)	GPL1261	2.3-14	ready-values
-GSE14499__c2	21510	0610005C13Rik;0610006L08Rik;0610007P14Rik	5v4	5v4	series matrix (submitter-processed)	GPL1261	2.3-14	ready-values
-GSE31372__c1	21510	0610005C13Rik;0610006L08Rik;0610007P14Rik	12v12	12v12	series matrix (submitter-processed)	GPL1261	2.1-13.7	ready-values
-GSE77373__c1	21712	0610007P14Rik;0610009B22Rik;0610009L18Rik	3v3	3v3	series matrix (submitter-processed)	GPL6246	2-13.3	ready-values
-GSE53480__c1	21510	0610005C13Rik;0610006L08Rik;0610007P14Rik	4v4	4v4	series matrix (submitter-processed)	GPL1261	2.7-14.7	ready-values
-GSE56772__c1	12546	0610005C13Rik;0610009B22Rik;0610009O20Rik	50v26	50v26	series matrix (submitter-processed)	GPL8759	2.2-13.3	ready-values
-GSE89979__c1	14611	0610007P14Rik;0610009B22Rik;0610009L18Rik	20v18	20v18	series matrix (submitter-processed)	GPL1261	0.1-13.2	ready-values
-GSE121264__c1	38881	0610005C13Rik;0610007P14Rik;0610009B22Rik	3v4	3v4	series matrix (submitter-processed)	GPL20775	2.6-19.9	ready-values
+GSE14499__c1	21510	0610005C13Rik;0610006L08Rik;0610007P14Rik	5v4	5v4	CEL, oligo RMA (pd.mouse430.2)	GPL1261	2.3-13.9	ready-values
+GSE14499__c2	21510	0610005C13Rik;0610006L08Rik;0610007P14Rik	5v4	5v4	CEL, oligo RMA (pd.mouse430.2)	GPL1261	2.2-14	ready-values
+GSE31372__c1	21510	0610005C13Rik;0610006L08Rik;0610007P14Rik	12v12	12v12	CEL, oligo RMA (pd.mouse430.2)	GPL1261	2.1-13.7	ready-values
+GSE77373__c1	21712	0610007P14Rik;0610009B22Rik;0610009L18Rik	3v3	3v3	CEL, oligo RMA (pd.mogene.1.0.st.v1)	GPL6246	1.8-13.3	ready-values
+GSE53480__c1	21510	0610005C13Rik;0610006L08Rik;0610007P14Rik	4v4	4v4	CEL, oligo RMA (pd.mouse430.2)	GPL1261	2.7-14.7	ready-values
+GSE56772__c1	12546	0610005C13Rik;0610009B22Rik;0610009O20Rik	50v26	50v26	CEL, oligo RMA (pd.ht.mg.430a)	GPL8759	2.2-13.3	ready-values
+GSE89979__c1	21510	0610005C13Rik;0610006L08Rik;0610007P14Rik	20v18	20v18	CEL, oligo RMA (pd.mouse430.2)	GPL1261	2.5-14.4	ready-values
+GSE121264__c1	38881	0610005C13Rik;0610007P14Rik;0610009B22Rik	3v4	3v4	CEL, oligo RMA (pd.mta.1.0)	GPL20775	1.7-13.1	ready-values
 GSE109055__c1	22039	0610006L08Rik;0610007C21Rik;0610007L01Rik	4v4	4v4	series matrix (submitter-processed)	GPL13912	-1.4-3.7	ready-values
 GSE109055__c2	22039	0610006L08Rik;0610007C21Rik;0610007L01Rik	4v4	4v4	series matrix (submitter-processed)	GPL13912	-1.5-3.6	ready-values
 GSE144459__c1	36870	0610005C13Rik;0610006L08Rik;0610009B22Rik	16v16	16v16	Agilent FE, normexp + quantile	GPL21163	4-19.1	ready-values
-GSE36981__c1	21712	0610007P14Rik;0610009B22Rik;0610009L18Rik	3v3	3v3	series matrix (submitter-processed)	GPL6246	1.7-14.8	ready-values
+GSE36981__c1	21712	0610007P14Rik;0610009B22Rik;0610009L18Rik	3v3	3v3	CEL, oligo RMA (pd.mogene.1.0.st.v1)	GPL6246	1.7-14.7	ready-values
 GSE60460__c1	23401	0610005C13Rik;0610006L08Rik;0610007C21Rik	4v4	4v4	series matrix (submitter-processed)	GPL10787	5.8-16	ready-values
-GSE83996__c1	21712	0610007P14Rik;0610009B22Rik;0610009L18Rik	3v3	3v3	series matrix (submitter-processed)	GPL6246	1.5-14.4	ready-values
-GSE92926__c1	24647	0610005C13Rik;0610007C21Rik;0610007L01Rik	3v3	3v3	series matrix (submitter-processed)	GPL16570	1-13.6	ready-values
-GSE92926__c2	24647	0610005C13Rik;0610007C21Rik;0610007L01Rik	3v3	3v3	series matrix (submitter-processed)	GPL16570	1-13.6	ready-values
-GSE146400__c1	22186	BC002062;BC004739;BC008167	4v5	4v5	series matrix (submitter-processed)	GPL23038	4.9-13	ready-values
+GSE83996__c1	21712	0610007P14Rik;0610009B22Rik;0610009L18Rik	3v3	3v3	CEL, oligo RMA (pd.mogene.1.0.st.v1)	GPL6246	1.3-14.4	ready-values
+GSE92926__c1	24647	0610005C13Rik;0610007C21Rik;0610007L01Rik	3v3	3v3	CEL, oligo RMA (pd.mogene.2.0.st)	GPL16570	1-13.6	ready-values
+GSE92926__c2	24647	0610005C13Rik;0610007C21Rik;0610007L01Rik	3v3	3v3	CEL, oligo RMA (pd.mogene.2.0.st)	GPL16570	0.9-13.6	ready-values
+GSE146400__c1	22192	--- // --- // Antigenomic background control // --- // --- // --- // --- // --- // ---;--- // --- // control->affx->bac_spike // --- // --- // --- // --- // --- // ---;--- // --- // control->affx->polya_spike // --- // --- // --- // --- // --- // ---	4v5	4v5	CEL, oligo RMA (pd.clariom.s.mouse)	GPL23038	1.3-13.1	ready-values
 GSE212972__c1	27306	0610005C13Rik;0610006L08Rik;0610007P14Rik	9v6	9v6	series matrix (submitter-processed)	GPL21810	-1.4-2.8	ready-values
-GSE234109__c1	22192	--- // --- // Antigenomic background control // --- // --- // --- // --- // --- // ---;--- // --- // control->affx->bac_spike // --- // --- // --- // --- // --- // ---;--- // --- // control->affx->polya_spike // --- // --- // --- // --- // --- // ---	8v8	8v8	series matrix (submitter-processed)	GPL23038	2.2-19.9	ready-values
-GSE234109__c2	22192	--- // --- // Antigenomic background control // --- // --- // --- // --- // --- // ---;--- // --- // control->affx->bac_spike // --- // --- // --- // --- // --- // ---;--- // --- // control->affx->polya_spike // --- // --- // --- // --- // --- // ---	8v8	8v8	series matrix (submitter-processed)	GPL23038	2.3-19.9	ready-values
+GSE234109__c1	22192	--- // --- // Antigenomic background control // --- // --- // --- // --- // --- // ---;--- // --- // control->affx->bac_spike // --- // --- // --- // --- // --- // ---;--- // --- // control->affx->polya_spike // --- // --- // --- // --- // --- // ---	8v8	8v8	CEL, oligo RMA (pd.clariom.s.mouse)	GPL23038	1.8-13	ready-values
+GSE234109__c2	22192	--- // --- // Antigenomic background control // --- // --- // --- // --- // --- // ---;--- // --- // control->affx->bac_spike // --- // --- // --- // --- // --- // ---;--- // --- // control->affx->polya_spike // --- // --- // --- // --- // --- // ---	8v8	8v8	CEL, oligo RMA (pd.clariom.s.mouse)	GPL23038	1.7-13.1	ready-values

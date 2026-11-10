@@ -4,26 +4,57 @@ overview
 F1 scatter
    02_F1_mouse__FCX__NIC__Nic-repeated__x__Amyloid.png
    02_F1_mouse__FCX__NIC__Nic-repeated__x__Tau.png
+   02_F1_mouse__HIP__NIC__Nic-CPP__x__Abeta-inj.png
+   02_F1_mouse__HIP__NIC__Nic-CPP__x__Amyloid.png
+   02_F1_mouse__HIP__NIC__Nic-CPP__x__Combined.png
+   02_F1_mouse__HIP__NIC__Nic-CPP__x__ICV-STZ.png
+   02_F1_mouse__HIP__NIC__Nic-CPP__x__Tau.png
+   02_F1_mouse__HIP__NIC__Nic-CPP__x__Tau-seed.png
    02_F1_mouse__HIP__NIC__Nic-withdrawal__x__Abeta-inj.png
    02_F1_mouse__HIP__NIC__Nic-withdrawal__x__Amyloid.png
    02_F1_mouse__HIP__NIC__Nic-withdrawal__x__Combined.png
    02_F1_mouse__HIP__NIC__Nic-withdrawal__x__ICV-STZ.png
    02_F1_mouse__HIP__NIC__Nic-withdrawal__x__Tau.png
    02_F1_mouse__HIP__NIC__Nic-withdrawal__x__Tau-seed.png
+   02_F1_mouse__PFC__NIC__Nic-repeated__x__Amyloid.png
+   02_F1_mouse__PFC__NIC__Nic-repeated__x__Combined.png
+   02_F1_mouse__PFC__NIC__Nic-repeated__x__Tau.png
+   02_F1_mouse__STR__NIC__Nic-CPP__x__Amyloid.png
    02_F1_mouse__WB__NIC__Nic-repeated__x__Amyloid.png
    02_F1_mouse__WB__NIC__Nic-repeated__x__Combined.png
    02_F1_mouse__WB__NIC__Nic-repeated__x__Tau.png
    02_F1_mouse__mPFC__NIC__Nic-repeated__x__Amyloid.png
+   02_F1_rat__HIP__NIC__Nic-repeated__x__Abeta-inj.png
+   02_F1_rat__HIP__NIC__Nic-repeated__x__Amyloid.png
+   02_F1_rat__HIP__NIC__Nic-repeated__x__ICV-STZ.png
 Venn
    03_venn_FDR05.png
 volcano
    04_volcano_GSE59927__c1.png
+   04_volcano_GSE47474__c1.png
+   04_volcano_GSE47474__c3.png
    04_volcano_PMID_39289039__c1.png
    04_volcano_PMID_39574597__c1.png
    04_volcano_GSE181547__c1.png
    04_volcano_GSE181547__c2.png
+   04_volcano_GSE211983__c1.png
+   04_volcano_PRJNA910147__c1.png
    04_volcano_GSE115188__c1.png
+   04_volcano_GSE117069__c2.png
+   04_volcano_GSE117069__c3.png
+   04_volcano_GSE117069__c4.png
+   04_volcano_GSE117069__c5.png
+   04_volcano_GSE117069__c6.png
+   04_volcano_GSE117069__c8.png
+   04_volcano_GSE117069__c9.png
+   04_volcano_PRJNA1521358__c1.png
+   04_volcano_PRJNA1521358__c2.png
+   04_volcano_PRJNA1533848__c1.png
+   04_volcano_PRJNA1533848__c3.png
+   04_volcano_PRJNA1533848__c4.png
+   04_volcano_PRJNA1533848__c9.png
    04_volcano_SUPP_eLife24771-HIP__c1.png
+   04_volcano_GSE280272__c1.png
    04_volcano_GSE157726__c1.png
    04_volcano_GSE157726__c2.png
    04_volcano_GSE157726__c3.png
@@ -32,4 +63,4 @@ voom v DESeq2
 QC
    06_QC_samples.png
 
-Written: /kaggle/temp/AD-STZ-NC/analysis/rodent/report/ (27 figures + README.md)
+Written: /kaggle/temp/AD-STZ-NC/analysis/rodent/report/ (58 figures + README.md)

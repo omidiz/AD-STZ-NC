@@ -1,14 +1,27 @@
 mouse__FCX__NIC__Nic-repeated__x__Amyloid                              shared= 13077  E1=   0  rho=-0.290
 mouse__FCX__NIC__Nic-repeated__x__Tau                                  shared= 14084  E1=   0  rho=-0.163
-mouse__HIP__NIC__Nic-withdrawal__x__Abeta-inj                          shared= 12891  E1=   0  rho=0.012
-mouse__HIP__NIC__Nic-withdrawal__x__Amyloid                            shared= 14597  E1=   4  rho=0.022
-mouse__HIP__NIC__Nic-withdrawal__x__Combined                           shared= 14808  E1=   1  rho=0.047
+mouse__HIP__NIC__Nic-CPP__x__Abeta-inj                                 shared= 12489  E1=   0  rho=-0.003
+mouse__HIP__NIC__Nic-CPP__x__Amyloid                                   shared= 14512  E1=   0  rho=-0.019
+mouse__HIP__NIC__Nic-CPP__x__Combined                                  shared= 14548  E1=   0  rho=0.054
+mouse__HIP__NIC__Nic-CPP__x__ICV-STZ                                   shared= 14991  E1=   0  rho=-0.073
+mouse__HIP__NIC__Nic-CPP__x__Tau                                       shared= 14741  E1=   0  rho=-0.012
+mouse__HIP__NIC__Nic-CPP__x__Tau-seed                                  shared= 14292  E1=   0  rho=0.102
+mouse__HIP__NIC__Nic-withdrawal__x__Abeta-inj                          shared= 13135  E1=   0  rho=0.036
+mouse__HIP__NIC__Nic-withdrawal__x__Amyloid                            shared= 14539  E1=   2  rho=0.021
+mouse__HIP__NIC__Nic-withdrawal__x__Combined                           shared= 14745  E1=   1  rho=0.042
 mouse__HIP__NIC__Nic-withdrawal__x__ICV-STZ                            shared= 15508  E1=   0  rho=0.052
-mouse__HIP__NIC__Nic-withdrawal__x__Tau                                shared= 14697  E1=   4  rho=0.073
+mouse__HIP__NIC__Nic-withdrawal__x__Tau                                shared= 14672  E1=   3  rho=0.077
 mouse__HIP__NIC__Nic-withdrawal__x__Tau-seed                           shared= 14584  E1=   0  rho=0.027
-mouse__WB__NIC__Nic-repeated__x__Amyloid                               shared= 14741  E1=   0  rho=-0.104
-mouse__WB__NIC__Nic-repeated__x__Combined                              shared= 14223  E1=   0  rho=0.042
-mouse__WB__NIC__Nic-repeated__x__Tau                                   shared= 15053  E1=   0  rho=0.146
+mouse__PFC__NIC__Nic-repeated__x__Amyloid                              shared= 14506  E1=   1  rho=-0.111
+mouse__PFC__NIC__Nic-repeated__x__Combined                             shared= 10975  E1=   0  rho=0.029
+mouse__PFC__NIC__Nic-repeated__x__Tau                                  shared= 15791  E1=   0  rho=-0.064
+mouse__STR__NIC__Nic-CPP__x__Amyloid                                   shared= 13707  E1=   0  rho=0.171
+mouse__WB__NIC__Nic-repeated__x__Amyloid                               shared= 15591  E1=   0  rho=0.007
+mouse__WB__NIC__Nic-repeated__x__Combined                              shared= 14549  E1=   0  rho=0.200
+mouse__WB__NIC__Nic-repeated__x__Tau                                   shared= 16857  E1=   0  rho=0.178
 mouse__mPFC__NIC__Nic-repeated__x__Amyloid                             shared= 14575  E1=   0  rho=-0.195
+rat__HIP__NIC__Nic-repeated__x__Abeta-inj                              shared= 11480  E1=   0  rho=0.041
+rat__HIP__NIC__Nic-repeated__x__Amyloid                                shared= 11461  E1=   0  rho=0.125
+rat__HIP__NIC__Nic-repeated__x__ICV-STZ                                shared= 12290  E1=   0  rho=0.347
 
-Written: /kaggle/temp/AD-STZ-NC/analysis/rodent/C8_overlap_deseq2.tsv (12 pairs) and C8_E1_genes_deseq2.tsv (9 gene rows; DE = deseq2)
+Written: /kaggle/temp/AD-STZ-NC/analysis/rodent/C8_overlap_deseq2.tsv (25 pairs) and C8_E1_genes_deseq2.tsv (7 gene rows; DE = deseq2)
