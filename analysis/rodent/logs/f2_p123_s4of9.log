@@ -1,0 +1,61 @@
+06:30:49 salmon 1.10.0
+06:30:49 421 samples still to quantify in 23 unfinished cells; this notebook (p123_s4of9): 51
+06:30:57 building salmon index rat
+06:31:00 building salmon index mouse
+06:35:20 index ready rat
+06:36:48 index ready mouse
+06:52:09 PRJNA1533848::SRR40811325                done mapped 89.31% 662 s  [1/51 samples, 0.4 h]
+07:08:50 PRJNA1533848::SRR40811333                done mapped 89.12% 922 s  [2/51 samples, 0.6 h]
+07:22:43 PRJNA1533848::SRR40811370                done mapped 89.16% 829 s  [3/51 samples, 0.9 h]
+07:37:27 PRJNA1533848::SRR40811368                done mapped 88.99% 880 s  [4/51 samples, 1.1 h]
+07:56:55 GSE117069::GSM3270016                    done mapped 91.49% 1165 s  [5/51 samples, 1.4 h]
+08:17:44 GSE117069::GSM3270017                    done mapped 91.21% 1246 s  [6/51 samples, 1.8 h]
+08:37:35 GSE117069::GSM3270010                    done mapped 93.25% 1186 s  [7/51 samples, 2.1 h]
+09:05:25 GSE117069::GSM3270022                    done mapped 90.74% 1666 s  [8/51 samples, 2.6 h]
+09:42:02 GSE117069::GSM3270021                    done mapped 92.86% 2192 s  [9/51 samples, 3.2 h]
+09:47:38 GSE47474::GSM1150733                     done mapped 75.58% 332 s  [10/51 samples, 3.3 h]
+09:53:48 GSE47474::GSM1150729                     done mapped 73.61% 367 s  [11/51 samples, 3.4 h]
+09:59:29 download retry SRR40811388_2.fastq.gz MD5 mismatch SRR40811388_2.fastq.gz
+09:59:51 download retry SRR40811388_2.fastq.gz MD5 mismatch SRR40811388_2.fastq.gz
+10:00:09 GSE47474::GSM1150730                     done mapped 70.44% 378 s  [12/51 samples, 3.5 h]
+10:00:45 download retry SRR40811388_2.fastq.gz MD5 mismatch SRR40811388_2.fastq.gz
+10:01:49 download retry SRR40811388_2.fastq.gz MD5 mismatch SRR40811388_2.fastq.gz
+10:12:07 PRJNA1533848::SRR40811347                done mapped 89.7% 714 s  [13/51 samples, 3.7 h]
+10:12:10 PRJNA1533848::SRR40811388                ERROR download failed: https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR408/088/SRR40811388/SRR40811388_2.fastq.gz mapped %  s  [13/51 samples, 3.7 h]
+10:26:47 PRJNA1533848::SRR40811297                done mapped 88.92% 800 s  [14/51 samples, 3.9 h]
+10:41:28 PRJNA1533848::SRR40811373                done mapped 90.07% 875 s  [15/51 samples, 4.2 h]
+10:47:17 GSE104775::GSM2807639                    done mapped 92.81% 345 s  [16/51 samples, 4.3 h]
+10:55:08 GSE104775::GSM2807675                    done mapped 91.39% 467 s  [17/51 samples, 4.4 h]
+11:02:57 GSE104775::GSM2807636                    done mapped 90.9% 466 s  [18/51 samples, 4.5 h]
+11:10:33 GSE104775::GSM2807660                    done mapped 91.96% 453 s  [19/51 samples, 4.7 h]
+11:18:44 GSE104775::GSM2807647                    done mapped 90.95% 485 s  [20/51 samples, 4.8 h]
+11:26:09 GSE104775::GSM2807658                    done mapped 91.89% 441 s  [21/51 samples, 4.9 h]
+11:33:38 GSE104775::GSM2807616                    done mapped 91.03% 445 s  [22/51 samples, 5.0 h]
+11:37:57 GSE110741::GSM3015662                    done mapped 82.12% 255 s  [23/51 samples, 5.1 h]
+remote: error: unable to write file /data/repositories/5/nw/55/54/a6/1284071778/1430863404.git/objects/ghq_UjDKb94WYrz/pack/pack-7e005eaed0b18d25b11728827599e1c09ba7db0e.pack: No such file or directory        
+remote: fatal: unable to rename temporary '*.pack' file to '/data/repositories/5/nw/55/54/a6/1284071778/1430863404.git/objects/ghq_UjDKb94WYrz/pack/pack-7e005eaed0b18d25b11728827599e1c09ba7db0e.pack'        
+error: remote unpack failed: index-pack failed
+To https://github.com/omidiz/AD-STZ-NC.git
+ ! [remote rejected] protocol-nd-ad-v1 -> protocol-nd-ad-v1 (failed)
+error: failed to push some refs to 'https://github.com/omidiz/AD-STZ-NC.git'
+11:42:29 GSE110741::GSM3015636                    done mapped 81.38% 251 s  [24/51 samples, 5.2 h]
+11:47:39 GSE110741::GSM3015676                    done mapped 79.01% 307 s  [25/51 samples, 5.3 h]
+11:52:50 GSE110741::GSM3015658                    done mapped 79.2% 308 s  [26/51 samples, 5.4 h]
+11:58:27 GSE110741::GSM3015669                    done mapped 81.03% 333 s  [27/51 samples, 5.5 h]
+12:01:15 GSE115437::GSM3178258                    done mapped 56.53% 166 s  [28/51 samples, 5.5 h]
+12:09:03 GSE118523::GSM3331580                    done mapped 90.44% 465 s  [29/51 samples, 5.6 h]
+12:38:22 GSE129586::GSM3716720                    done mapped 50.95% 1755 s  [30/51 samples, 6.1 h]
+13:03:43 GSE169686::GSM5212269                    done mapped 91.27% 1517 s  [31/51 samples, 6.5 h]
+13:29:45 GSE169686::GSM5212310                    done mapped 90.99% 1555 s  [32/51 samples, 7.0 h]
+13:54:54 GSE169686::GSM5212297                    done mapped 91.58% 1506 s  [33/51 samples, 7.4 h]
+14:21:01 GSE169686::GSM5212264                    done mapped 91.58% 1563 s  [34/51 samples, 7.8 h]
+14:47:38 GSE169686::GSM5212256                    done mapped 92.29% 1593 s  [35/51 samples, 8.3 h]
+15:14:28 GSE169686::GSM5212258                    done mapped 92.1% 1606 s  [36/51 samples, 8.7 h]
+15:40:53 GSE169686::GSM5212273                    done mapped 91.75% 1582 s  [37/51 samples, 9.2 h]
+16:11:22 GSE198667::GSM5954661                    done mapped 84.75% 1825 s  [38/51 samples, 9.7 h]
+16:44:06 GSE198667::GSM5954667                    done mapped 84.49% 1960 s  [39/51 samples, 10.2 h]
+17:16:10 GSE198667::GSM5954659                    done mapped 84.87% 1916 s  [40/51 samples, 10.8 h]
+17:16:13 time budget reached: no new downloads
+17:52:10 GSE217885::GSM6729425                    done mapped 50.15% 2156 s  [41/51 samples, 11.4 h]
+18:04:07 GSE223840::GSM6997691                    done mapped 84.67% 713 s  [42/51 samples, 11.6 h]
+18:04:09 finished: 42 of 51 samples of this notebook quantified
