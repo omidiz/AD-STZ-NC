@@ -1,16 +1,25 @@
-"""F2 - FASTQ -> salmon -> gene counts per cell (protocol 8.1), for the cells of F1_fastq_runs.tsv. Made for a Kaggle commit run.
+"""F2 - FASTQ -> salmon -> gene counts per cell (protocol 8.1), for the cells of F1_fastq_runs.tsv. Made for Kaggle commit runs.
 Reference: Ensembl 112 cDNA + ncRNA (mouse GRCm39, rat mRatBN7.2), salmon index k = 31 without decoys; transcript -> gene from the
-FASTA headers. Per sample: the FASTQ files of all its runs are downloaded from ENA (HTTPS, aria2c or curl, MD5 checked), quantified
-with 'salmon quant -l A' (library type detected), and deleted; quant.sf is kept (gzip) in the notebook output.
-Per cell, once all its samples are quantified: gene counts as tximport 'lengthScaledTPM' (gene TPM x mean gene length over the
-cell's samples, scaled to the sample's mapped read count), rounded; written to analysis/rodent/fastq/cells/<cell>/counts.tsv.gz with
-samples.tsv (group, GSM, GEO characteristics, runs, mapping rate) and cell.tsv (one-row summary), and pushed to GitHub at once,
-so a run stopped by the 12-h limit keeps every finished cell. Cells already in fastq/cells/ are skipped (resume across runs).
-Downloads run one sample ahead of salmon (network and CPU overlap). No new sample is started after --hours.
-Run (Kaggle, via run_fastq_kaggle.sh):  python analysis/rodent/F2_fastq_quant.py --priority 1 --hours 10
-Local test:  --work DIR --quant DIR --ref DIR --no-push --cells CELL_ID"""
-import argparse, gzip, json, os, queue, random, re, shutil, subprocess, sys, threading, time
+FASTA headers.
+
+Unit of work = one sample (animal or pool). Its FASTQ files (all runs) are downloaded from ENA (HTTPS, aria2c or curl, MD5 checked),
+quantified with 'salmon quant -l A' (library type detected), and deleted. The sample's gene-level summary (per gene: summed TPM,
+abundance-weighted effective length, summed reads) is written to analysis/rodent/fastq/samples/<record>/<sample>.tsv.gz and pushed to
+GitHub at once, so nothing is lost when a run stops at the 12-h limit and the next run goes on where this one stopped.
+Parallel notebooks: --shard i/n takes the samples whose stable hash falls in share i (all notebooks running together use the same n);
+each notebook writes only its own samples and its own QC table, so pushes never conflict.
+
+Cells are assembled separately (--assemble; also run by the main pipeline): for every cell whose samples are all there, gene counts as
+tximport 'lengthScaledTPM' (gene TPM x mean gene length over the cell's samples, scaled to the sample's mapped read count), rounded;
+written to fastq/cells/<cell>/counts.tsv.gz with samples.tsv and cell.tsv. Mapping rate: a cell with a median below 20 % is not used
+(status ERROR; e.g. a small-RNA library listed as RNA-seq); below 50 % it is flagged LOWMAP.
+
+Run (Kaggle, via run_fastq_kaggle.sh):  python analysis/rodent/F2_fastq_quant.py --priority 1,2,3 --shard 0/5 --hours 10.5
+Assemble (any machine, no salmon):      python analysis/rodent/F2_fastq_quant.py --assemble --priority 1,2,3 [--no-push]
+Local test:  --work DIR --ref DIR --outdir DIR --runs FILE --no-push"""
+import argparse, gzip, hashlib, json, os, queue, random, re, shutil, subprocess, sys, threading, time
 from datetime import date
+import numpy as np
 import pandas as pd
 
 HERE = os.path.dirname(os.path.abspath(__file__)) + "/"
@@ -20,22 +29,21 @@ ROOT = os.path.abspath(HERE + "../..") + "/"
 ENS = {"Mus musculus": ("mus_musculus", "Mus_musculus.GRCm39", "mouse"),
        "Rattus norvegicus": ("rattus_norvegicus", "Rattus_norvegicus.mRatBN7.2", "rat")}
 p = argparse.ArgumentParser()
-p.add_argument("--priority", default="1", help="priorities to quantify, e.g. 1 or 2,3 (F1: 1 nicotine x AD tissue, 2 nicotine, 3 AD)")
-p.add_argument("--shard", default="", help="i/n: share i of n of the selected cells, split by FASTQ size (parallel notebooks)")
-p.add_argument("--cells", default="", help="comma-separated cell IDs (default: all pending cells of the priority)")
-p.add_argument("--hours", type=float, default=10.0, help="no new sample is started after this many hours")
+p.add_argument("--priority", default="1,2,3", help="priorities to work on (F1: 1 nicotine x AD tissue, 2 nicotine, 3 AD)")
+p.add_argument("--shard", default="", help="i/n: the samples whose stable hash falls in share i of n (parallel notebooks)")
+p.add_argument("--assemble", action="store_true", help="only build the cells whose samples are all quantified")
+p.add_argument("--hours", type=float, default=10.5, help="no new sample is started after this many hours")
 p.add_argument("--threads", type=int, default=os.cpu_count() or 4)
-p.add_argument("--work", default="/kaggle/temp/fastq_work"); p.add_argument("--quant", default="/kaggle/working/fastq_quant")
-p.add_argument("--ref", default="/kaggle/temp/ref"); p.add_argument("--no-push", action="store_true")
-p.add_argument("--runs", default=HERE + "F1_fastq_runs.tsv"); p.add_argument("--outdir", default=HERE, help="where fastq/cells/ and the TSVs go")
+p.add_argument("--work", default="/kaggle/temp/fastq_work"); p.add_argument("--ref", default="/kaggle/temp/ref")
+p.add_argument("--no-push", action="store_true")
+p.add_argument("--runs", default=HERE + "F1_fastq_runs.tsv"); p.add_argument("--outdir", default=HERE, help="where fastq/ goes")
 a = p.parse_args()
 T0 = time.time()
 OUT = os.path.join(a.outdir, "")
-FQ = OUT + "fastq/cells/"
-QC = OUT + "fastq/F2_fastq_qc_p" + a.priority.replace(",", "") + (("_s" + a.shard.replace("/", "of")) if a.shard else "") + ".tsv"
+FQ, SM = OUT + "fastq/cells/", OUT + "fastq/samples/"
+TAG = "p" + a.priority.replace(",", "") + (("_s" + a.shard.replace("/", "of")) if a.shard else "")
+QC = OUT + f"fastq/F2_fastq_qc_{TAG}.tsv"
 DL = os.path.join(a.work, "dl")
-for d in (DL, a.quant, a.ref, FQ):
-    os.makedirs(d, exist_ok=True)
 
 
 def log(*x):
@@ -48,6 +56,10 @@ def run(cmd, **kw):
 
 def safe(s):
     return re.sub(r"[^\w.-]", "_", s)
+
+
+def sample_file(record, sample):
+    return os.path.join(SM, safe(record), safe(sample) + ".tsv.gz")
 
 
 # ---------- reference ----------
@@ -117,11 +129,26 @@ def fetch(url, dest, md5):
     raise RuntimeError(f"download failed: {url}")
 
 
-def download(key, runs):
+def download(runs):
     """All FASTQ files of one sample -> (paired, [R1...], [R2...]) or (False, [files], [])."""
     r1, r2, single = [], [], []
     try:
-        return _download(runs, r1, r2, single)
+        for r in runs.itertuples():
+            urls, md5s = r.URLs.split(","), (r.MD5.split(",") if r.MD5 else [])
+            if not r.URLs:  # no ENA FASTQ: SRA toolkit
+                out = os.path.join(DL, r.Run); os.makedirs(out, exist_ok=True)
+                run(["fasterq-dump", "--split-files", "-e", "4", "-O", out, r.Run], stdout=subprocess.DEVNULL)
+                fs = sorted(os.path.join(out, f) for f in os.listdir(out))
+            else:
+                fs = []
+                for i, u in enumerate(urls):
+                    f = os.path.join(DL, os.path.basename(u)); single.append(f)  # tracked for clean-up until sorted below
+                    fetch(u, f, md5s[i] if i < len(md5s) else ""); fs.append(f); single.remove(f)
+            if r.Layout == "PAIRED" and len(fs) == 2:
+                r1.append(fs[0]); r2.append(fs[1])
+            else:
+                single += fs
+        return (True, r1, r2) if r1 and not single else (False, single + r1 + r2, [])
     except Exception:
         for f in r1 + r2 + single:  # a failed sample leaves nothing on disk
             if os.path.exists(f):
@@ -129,28 +156,10 @@ def download(key, runs):
         raise
 
 
-def _download(runs, r1, r2, single):
-    for r in runs.itertuples():
-        urls, md5s = r.URLs.split(","), (r.MD5.split(",") if r.MD5 else [])
-        if not r.URLs:  # no ENA FASTQ: SRA toolkit
-            out = os.path.join(DL, r.Run); os.makedirs(out, exist_ok=True)
-            run(["fasterq-dump", "--split-files", "-e", "4", "-O", out, r.Run], stdout=subprocess.DEVNULL)
-            fs = sorted(os.path.join(out, f) for f in os.listdir(out))
-        else:
-            fs = []
-            for i, u in enumerate(urls):
-                f = os.path.join(DL, os.path.basename(u)); single.append(f)  # tracked for clean-up until sorted below
-                fetch(u, f, md5s[i] if i < len(md5s) else ""); fs.append(f); single.remove(f)
-        if r.Layout == "PAIRED" and len(fs) == 2:
-            r1.append(fs[0]); r2.append(fs[1])
-        else:
-            single += fs
-    return (True, r1, r2) if r1 and not single else (False, single + r1 + r2, [])
-
-
 # ---------- quantification ----------
-def quant(key, species, files):
-    idx, _ = ensure_ref(species)
+def quant(key, species, files, dest):
+    """salmon on one sample -> gene-level summary file (gene, TPM, EffLen, NumReads) and the QC row."""
+    idx, t2g = ensure_ref(species)
     paired, x1, x2 = files
     out = os.path.join(a.work, "q", safe(key))
     cmd = [SALMON, "quant", "-i", idx, "-l", "A", "-p", str(a.threads), "--validateMappings", "-o", out]
@@ -162,35 +171,29 @@ def quant(key, species, files):
         shutil.rmtree(out, ignore_errors=True)
         raise RuntimeError(f"salmon exit {e.returncode}: {(e.stderr or b'').decode(errors='replace')[-300:]}") from None
     meta = json.load(open(os.path.join(out, "aux_info", "meta_info.json")))
-    dest = os.path.join(a.quant, safe(key) + ".sf.gz")
-    with open(os.path.join(out, "quant.sf"), "rb") as h, gzip.open(dest, "wb") as o:
-        shutil.copyfileobj(h, o)
+    q = pd.read_csv(os.path.join(out, "quant.sf"), sep="\t")
+    q["gene"] = q.Name.map(t2g); q = q.dropna(subset=["gene"])
+    g = q.groupby("gene")
+    tpm = g.TPM.sum()
+    G = pd.DataFrame({"TPM": tpm, "EffLen": ((q.TPM * q.EffectiveLength).groupby(q.gene).sum() / tpm).where(tpm > 0), "NumReads": g.NumReads.sum()})
+    G = G[(G.TPM > 0) | (G.NumReads > 0)]
+    os.makedirs(os.path.dirname(dest), exist_ok=True)
+    G.to_csv(dest, sep="\t", float_format="%.6g", compression="gzip")
     shutil.rmtree(out, ignore_errors=True)
-    for f in x1 + x2:
-        if os.path.exists(f):
-            os.remove(f)
     return {"Reads_processed": meta.get("num_processed"), "Percent_mapped": round(meta.get("percent_mapped", 0), 2),
             "Library_type": ",".join(meta.get("library_types", [])), "Seconds": int(time.time() - t), "Status": "done"}
 
 
-def gene_counts(samples, t2g):
-    """tximport countsFromAbundance = 'lengthScaledTPM' on the samples of one cell (columns = samples)."""
-    cnt, abd, ln, mean_len = {}, {}, {}, None
-    for s, f in samples.items():
-        q = pd.read_csv(f, sep="\t")
-        q["gene"] = q.Name.map(t2g); q = q.dropna(subset=["gene"])
-        g = q.groupby("gene")
-        a_ = g.TPM.sum(); cnt[s] = g.NumReads.sum(); abd[s] = a_
-        ln[s] = ((q.TPM * q.EffectiveLength).groupby(q.gene).sum() / a_).where(a_ > 0)
-        if mean_len is None:
-            mean_len = g.EffectiveLength.mean()
-    C, A, L = pd.DataFrame(cnt), pd.DataFrame(abd), pd.DataFrame(ln)
-    rm = L.mean(axis=1)
-    L = L.apply(lambda c: c.fillna(rm))  # a sample where the gene has no abundance: the gene's mean length in the other samples
-    L = L.apply(lambda c: c.fillna(mean_len.reindex(L.index)))  # no abundance in any sample: mean effective length of its transcripts
-    new = A.mul(L.mean(axis=1), axis=0)
-    out = (new * (C.sum() / new.sum())).round().astype(int)
-    return out[(out > 0).any(axis=1)]
+def gene_counts(files):
+    """tximport countsFromAbundance = 'lengthScaledTPM' from the gene-level summaries of one cell (columns = samples)."""
+    A, L, C = {}, {}, {}
+    for s, f in files.items():
+        g = pd.read_csv(f, sep="\t", index_col=0)
+        A[s], L[s], C[s] = g.TPM, g.EffLen, g.NumReads
+    A, L, C = pd.DataFrame(A).fillna(0), pd.DataFrame(L), pd.DataFrame(C).fillna(0)
+    new = A.mul(L.mean(axis=1), axis=0).fillna(0)  # a gene without abundance in a sample takes its mean length in the other samples
+    out = (new * (C.sum() / new.sum().replace(0, np.nan))).fillna(0).round().astype(int)
+    return out[(out > 0).any(axis=1)][list(files)]
 
 
 # ---------- bookkeeping ----------
@@ -205,59 +208,91 @@ def merge_tsv(path, rows, keys):
 def push(msg):
     if a.no_push:
         return
-    # every notebook writes only its own files (its cells' folders and its own QC table), so parallel notebooks never conflict
-    subprocess.run(f"cd {ROOT} && git add analysis/rodent/fastq {os.path.relpath(QC, ROOT)} && git commit -qm '{msg}'", shell=True)
+    # every notebook writes only its own files (its samples and its own QC table), so parallel notebooks never conflict
+    subprocess.run(f"cd {ROOT} && git add analysis/rodent/fastq && git commit -qm '{msg}'", shell=True, stdout=subprocess.DEVNULL)
     for i in range(8):  # another notebook may push at the same moment: fetch its commits and try again after a random wait
         r = subprocess.run(f"cd {ROOT} && git pull -q --rebase origin protocol-nd-ad-v1 && git push -q origin protocol-nd-ad-v1", shell=True)
         if r.returncode == 0:
-            log("pushed:", msg); return
+            return
         subprocess.run(f"cd {ROOT} && git rebase --abort", shell=True, stderr=subprocess.DEVNULL)
         time.sleep(random.uniform(5, 20) * (i + 1))
     log("push failed (kept locally; the next push sends it):", msg)
 
 
+def all_qc():
+    fs = [f for f in [OUT + "F2_fastq_qc.tsv"] + [os.path.join(OUT, "fastq", f) for f in sorted(os.listdir(OUT + "fastq")) if f.startswith("F2_fastq_qc")]
+          if os.path.exists(f)]
+    Q = pd.concat([pd.read_csv(f, sep="\t", dtype=str) for f in fs]).fillna("") if fs else pd.DataFrame(columns=["Record", "Sample", "Status", "Percent_mapped"])
+    return Q[Q.Status == "done"].drop_duplicates(["Record", "Sample"], keep="last")
+
+
+def assemble(R):
+    """Cells whose samples are all quantified and that have no counts.tsv.gz yet."""
+    G = pd.read_csv(ROOT + "search/screen2/geo_samples.tsv.gz", sep="\t", dtype=str, usecols=["GSM", "char"]).fillna("").drop_duplicates("GSM")
+    char = dict(zip(G.GSM, G.char))
+    Q = all_qc(); pm_of = dict(zip(Q.Record + "::" + Q.Sample, Q.Percent_mapped))
+    made = []
+    for c, s in R.drop_duplicates(["Cell_id", "key"]).groupby("Cell_id", sort=False):
+        if os.path.exists(os.path.join(FQ, c, "counts.tsv.gz")):
+            continue
+        files = {r.Sample: sample_file(r.Record, r.Sample) for r in s.itertuples()}
+        if not all(os.path.exists(f) for f in files.values()):
+            continue
+        M = gene_counts(files)
+        os.makedirs(os.path.join(FQ, c), exist_ok=True)
+        M.index.name = "gene"; M.to_csv(os.path.join(FQ, c, "counts.tsv.gz"), sep="\t", compression="gzip")
+        sh = pd.DataFrame({"Sample": s.Sample.values, "Group": s.Group.values, "GSM": s.GSM.values, "GEO_char": s.GSM.map(char).fillna("").values,
+                           "Runs": [";".join(R[R.key == k].Run.unique()) for k in s.key], "Percent_mapped": [pm_of.get(k, "") for k in s.key]})
+        sh.to_csv(os.path.join(FQ, c, "samples.tsv"), sep="\t", index=False)
+        pm = pd.to_numeric(sh.Percent_mapped, errors="coerce")
+        med = float(pm.median()) if pm.notna().any() else np.nan
+        status = "ERROR mapping rate (median %.1f %%): not an mRNA library?" % med if med < 20 else "ready"
+        pd.DataFrame([{"Cell_id": c, "Record": s.Record.iloc[0], "Species": s.Species.iloc[0], "Tissue": s.Tissue.iloc[0], "Class": s.Class.iloc[0],
+                       "n_control": int((s.Group == "control").sum()), "n_case": int((s.Group == "case").sum()), "Genes": len(M),
+                       "Mapped_median": round(med, 1), "Mapped_min": round(float(pm.min()), 1) if pm.notna().any() else "",
+                       "Flag": "LOWMAP" if 20 <= med < 50 else "", "Source": "FASTQ (ENA), salmon 1.10 + Ensembl 112, lengthScaledTPM",
+                       "Status": status, "Date": str(date.today())}]).to_csv(os.path.join(FQ, c, "cell.tsv"), sep="\t", index=False)
+        made.append(c); log("cell assembled:", c, f"{M.shape[1]} samples x {M.shape[0]} genes, mapped {med:.1f} %, {status.split(' ')[0]}")
+    return made
+
+
 def main():
+    for d in (FQ, SM):
+        os.makedirs(d, exist_ok=True)
+    R = pd.read_csv(a.runs, sep="\t", dtype=str).fillna("")
+    R = R[R.Priority.isin(a.priority.split(","))].copy()
+    R["key"] = R.Record + "::" + R.Sample
+    cells_done = {c for c in R.Cell_id.unique() if os.path.exists(os.path.join(FQ, c, "counts.tsv.gz"))}
+    if a.assemble:
+        made = assemble(R)
+        log(f"assembled {len(made)} cells; done {len(cells_done) + len(made)} of {R.Cell_id.nunique()}")
+        if made:
+            push(f"FASTQ cells assembled ({len(made)}): {', '.join(made)[:150]}")
+        return 0
+    for d in (DL,):
+        os.makedirs(d, exist_ok=True)
     v = subprocess.run([SALMON, "--version"], capture_output=True, text=True)
     if v.returncode != 0:
         log(f"salmon does not run ({SALMON}, exit {v.returncode}): nothing is downloaded"); return 2
     log((v.stdout or v.stderr).strip())
-    R = pd.read_csv(a.runs, sep="\t", dtype=str).fillna("")
-    R["key"] = R.Record + "::" + R.Sample
-    want = [c for c in a.cells.split(",") if c]
-    cells = R[R.Priority.isin(a.priority.split(",")) if not want else R.Cell_id.isin(want)]
-    if a.shard:  # fixed split for parallel notebooks: (record, tissue) units, largest first, into the lightest share (by FASTQ bytes);
-        # a unit keeps samples shared by several cells (common controls) in one notebook; the split depends only on F1, not on progress
+    todo = R[~R.Cell_id.isin(cells_done)].drop_duplicates("key")  # samples of the cells that are not assembled yet
+    todo = todo[np.array([not os.path.exists(sample_file(r.Record, r.Sample)) for r in todo.itertuples()], dtype=bool)]
+    n_all = len(todo)
+    if a.shard:  # stable split by sample: independent of progress, so notebooks started at different times never overlap
         i, n = (int(x) for x in a.shard.split("/"))
-        u = cells.drop_duplicates(["Record", "Tissue", "Run"]).assign(B=lambda x: pd.to_numeric(x.Bytes, errors="coerce").fillna(0)) \
-            .groupby(["Record", "Tissue"]).B.sum().reset_index().sort_values(["B", "Record", "Tissue"], ascending=[False, True, True])
-        load, mine = [0.0] * n, set()
-        for r in u.itertuples():
-            j = min(range(n), key=lambda x: (load[x], x)); load[j] += r.B
-            if j == i:
-                mine.add((r.Record, r.Tissue))
-        cells = cells[[(x, y) in mine for x, y in zip(cells.Record, cells.Tissue)]]
-        log(f"shard {a.shard}: {', '.join(f'{x}:{y}' for x, y in sorted(mine))} ({load[i] / 1e9:.0f} GB)")
-    gb = cells.drop_duplicates(["Cell_id", "Run"]).assign(B=lambda x: pd.to_numeric(x.Bytes, errors="coerce").fillna(0)) \
-        .groupby("Cell_id").agg(P=("Priority", "first"), B=("B", "sum"))
-    order = list(gb.sort_values(["P", "B"]).index)  # by priority, then smallest download first (more cells finished per run)
-    pending = [c for c in order if not os.path.exists(os.path.join(FQ, c, "counts.tsv.gz"))]
-    log(f"{len(order)} cells selected, {len(order) - len(pending)} already done, {len(pending)} to quantify")
-    if not pending:
-        return
-    keys = list(dict.fromkeys(R[R.Cell_id.isin(pending)].sort_values("Cell_id", key=lambda s: s.map({c: i for i, c in enumerate(pending)})).key))
+        todo = todo[np.array([int(hashlib.md5(k.encode()).hexdigest(), 16) % n == i for k in todo.key], dtype=bool)]
+    todo = todo.assign(P=todo.Priority.astype(int), B=pd.to_numeric(todo.Bytes, errors="coerce").fillna(0)).sort_values(["P", "Record", "B"])
+    keys = list(todo.key)
+    log(f"{n_all} samples still to quantify in {R.Cell_id.nunique() - len(cells_done)} unfinished cells; this notebook ({TAG}): {len(keys)}")
+    if not keys:
+        return 0
     sp_of = dict(zip(R.key, R.Species))
-    G = pd.read_csv(ROOT + "search/screen2/geo_samples.tsv.gz", sep="\t", dtype=str, usecols=["GSM", "char"]).fillna("").drop_duplicates("GSM")
-    char = dict(zip(G.GSM, G.char))
-    done = {k: os.path.join(a.quant, safe(k) + ".sf.gz") for k in keys if os.path.exists(os.path.join(a.quant, safe(k) + ".sf.gz"))}
-    qc = {}
     for sp in dict.fromkeys(sp_of[k] for k in keys):  # references first (index build overlaps the first downloads)
         threading.Thread(target=ensure_ref, args=(sp,), daemon=True).start()
     Q = queue.Queue(maxsize=1)
 
     def downloader():
         for k in keys:
-            if k in done:
-                continue
             while not STOP.is_set() and sum(os.path.getsize(os.path.join(dp, f)) for dp, _, fs in os.walk(DL) for f in fs) > 40e9:
                 time.sleep(30)  # disk guard: at most ~40 GB of FASTQ on disk
             if STOP.is_set():
@@ -265,21 +300,23 @@ def main():
             if time.time() - T0 > a.hours * 3600:
                 log("time budget reached: no new downloads"); break
             try:
-                Q.put((k, download(k, R[R.key == k].drop_duplicates("Run")), None))
+                Q.put((k, download(R[R.key == k].drop_duplicates("Run")), None))
             except Exception as e:  # noqa: BLE001
                 Q.put((k, None, str(e)))
         Q.put(None)
 
     threading.Thread(target=downloader, daemon=True).start()
-    fails = 0
+    fails = ok = 0
     while True:
         item = Q.get()
         if item is None:
             break
         k, files, err = item
+        x = R[R.key == k].iloc[0]
+        res = None
         if err is None:
             try:
-                qc[k] = quant(k, sp_of[k], files); done[k] = os.path.join(a.quant, safe(k) + ".sf.gz")
+                res = quant(k, sp_of[k], files, sample_file(x.Record, x.Sample)); ok += 1
             except Exception as e:  # noqa: BLE001
                 err = str(e)
             finally:
@@ -287,42 +324,16 @@ def main():
                     if os.path.exists(f):
                         os.remove(f)
         fails = fails + 1 if err else 0
-        if err:
-            qc[k] = {"Status": "ERROR " + err[:200]}
-        log(f"{k:40s} {qc[k].get('Status')} mapped {qc[k].get('Percent_mapped', '')}% "
-            f"{qc[k].get('Seconds', '')} s  [{len(done)}/{len(keys)} samples, {(time.time() - T0) / 3600:.1f} h]")
-        x = R[R.key == k].iloc[0]
+        res = res or {"Status": "ERROR " + err[:200]}
+        log(f"{k:40s} {res.get('Status')} mapped {res.get('Percent_mapped', '')}% {res.get('Seconds', '')} s  "
+            f"[{ok}/{len(keys)} samples, {(time.time() - T0) / 3600:.1f} h]")
         merge_tsv(QC, [{"Record": x.Record, "Sample": x.Sample, "Species": x.Species, "Runs": ";".join(R[R.key == k].Run.unique()),
-                                             "Layout": x.Layout, **qc[k], "Date": str(date.today())}], ["Record", "Sample"])
+                        "Layout": x.Layout, **res, "Date": str(date.today())}], ["Record", "Sample"])
+        push(f"FASTQ sample {k} ({TAG}, Kaggle)")
         if fails >= 3:
             log("3 samples failed in a row: stopping (see the errors in the QC table)"); STOP.set(); break
-        for c in list(pending):  # cells whose samples are all quantified -> gene counts, pushed at once
-            s = R[R.Cell_id == c].drop_duplicates("key")
-            if not s.key.isin(list(done)).all():
-                continue
-            _, t2g = ensure_ref(s.Species.iloc[0])
-            M = gene_counts({r.Sample: done[r.key] for r in s.itertuples()}, t2g)
-            os.makedirs(os.path.join(FQ, c), exist_ok=True)
-            M.index.name = "gene"; M.to_csv(os.path.join(FQ, c, "counts.tsv.gz"), sep="\t", compression="gzip")
-            Q_ = pd.read_csv(QC, sep="\t", dtype=str).fillna("")
-            Q_ = Q_[Q_.Record == s.Record.iloc[0]].set_index("Sample")
-            sh = pd.DataFrame({"Sample": s.Sample, "Group": s.Group, "GSM": s.GSM, "GEO_char": s.GSM.map(char).fillna(""),
-                               "Runs": [";".join(R[R.key == k_].Run.unique()) for k_ in s.key],
-                               "Percent_mapped": s.Sample.map(Q_.Percent_mapped).values})
-            sh.to_csv(os.path.join(FQ, c, "samples.tsv"), sep="\t", index=False)
-            pm = pd.to_numeric(sh.Percent_mapped, errors="coerce")
-            pd.DataFrame([{"Cell_id": c, "Record": s.Record.iloc[0], "Species": s.Species.iloc[0], "Tissue": s.Tissue.iloc[0],
-                                                       "Class": s.Class.iloc[0], "n_control": int((s.Group == "control").sum()),
-                                                       "n_case": int((s.Group == "case").sum()), "Genes": len(M),
-                                                       "Mapped_median": round(pm.median(), 1), "Mapped_min": round(pm.min(), 1),
-                                                       "Source": "FASTQ (ENA), salmon 1.10 + Ensembl 112, lengthScaledTPM",
-                                                       "Status": "ready", "Date": str(date.today())}]).to_csv(
-                os.path.join(FQ, c, "cell.tsv"), sep="\t", index=False)
-            pending.remove(c)
-            log("cell ready:", c, f"{M.shape[1]} samples x {M.shape[0]} genes")
-            push(f"FASTQ cell {c} (salmon gene counts, Kaggle)")
-    log(f"finished: {len(order) - len(pending)} of {len(order)} cells done; still pending: {', '.join(pending) or 'none'}")
-    push("FASTQ stage QC (Kaggle)")
+    log(f"finished: {ok} of {len(keys)} samples of this notebook quantified")
+    return 0
 
 
 if __name__ == "__main__":

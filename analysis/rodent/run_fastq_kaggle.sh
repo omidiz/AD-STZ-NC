@@ -1,15 +1,16 @@
 #!/bin/bash
-# FASTQ stage for a Kaggle "Save & Run All (Commit)" run (up to 12 h): salmon quantification of the cells in F1_fastq_runs.tsv,
-# one cell after another, gene counts pushed to analysis/rodent/fastq/ as soon as a cell is finished (F2_fastq_quant.py).
-# Started by run_pipeline_kaggle.sh when analysis/rodent/NEXT_RUN says 'fastq <priority>'; PRIORITY, SHARD and HOURS can also be set
-# directly, e.g. a second notebook: !PRIORITY=2 bash /kaggle/temp/AD-STZ-NC/analysis/rodent/run_fastq_kaggle.sh
-# Parallel notebooks must take different priorities or shards (SHARD=0/2, 1/2): each writes only its own cells, QC table and logs.
+# FASTQ stage for a Kaggle "Save & Run All (Commit)" run (up to 12 h): salmon quantification of the samples in F1_fastq_runs.tsv;
+# every finished sample is pushed to analysis/rodent/fastq/samples/ at once, so the next run goes on where this one stopped
+# (F2_fastq_quant.py). Cells are assembled from the samples by 'F2 --assemble' (main pipeline).
+# Started by run_pipeline_kaggle.sh when analysis/rodent/NEXT_RUN says 'fastq <priorities> <shard>'; PRIORITY, SHARD and HOURS can
+# also be set directly, e.g. a second notebook: !SHARD=1/5 bash /kaggle/temp/AD-STZ-NC/analysis/rodent/run_fastq_kaggle.sh
+# Parallel notebooks take different shards of the same split (SHARD=0/5 ... 4/5): each writes only its own samples, QC table and logs.
 set -u
 cd "$(dirname "$0")/../.."
 LOG=/kaggle/working/logs; mkdir -p "$LOG"
 PY=$(command -v python)
 step() { echo; echo "=== $(date '+%H:%M') $1"; }
-P="${PRIORITY:-1}"; SH="${SHARD:-}"; TAG="p${P//,/}${SH:+_s${SH/\//of}}"
+P="${PRIORITY:-1,2,3}"; SH="${SHARD:-}"; TAG="p${P//,/}${SH:+_s${SH/\//of}}"
 
 step "setup (salmon, aria2, sra-tools)"
 if [ ! -x /kaggle/temp/fenv/bin/salmon ]; then
@@ -29,9 +30,9 @@ echo "salmon: ${SALMON:-NONE WORKS}"; [ -n "$SALMON" ] && "$SALMON" --version
 /kaggle/temp/fenv/bin/aria2c --version | head -1
 df -h /kaggle/temp | tail -1
 
-step "F2 salmon quantification (priority $P${SH:+, shard $SH}, ${HOURS:-10} h budget)"
+step "F2 salmon quantification (priority $P${SH:+, shard $SH}, ${HOURS:-10.5} h budget)"
 if [ -n "$SALMON" ]; then
-  SALMON=$SALMON PATH=/kaggle/temp/fenv/bin:$PATH $PY analysis/rodent/F2_fastq_quant.py --priority "$P" --shard "$SH" --hours "${HOURS:-10}" \
+  SALMON=$SALMON PATH=/kaggle/temp/fenv/bin:$PATH $PY analysis/rodent/F2_fastq_quant.py --priority "$P" --shard "$SH" --hours "${HOURS:-10.5}" \
     > "$LOG/f2_$TAG.log" 2>&1
 else
   echo "no working salmon binary: FASTQ stage skipped" > "$LOG/f2_$TAG.log"
