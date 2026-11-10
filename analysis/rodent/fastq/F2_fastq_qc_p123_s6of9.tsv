@@ -1,2 +1,3 @@
 Record	Sample	Species	Runs	Layout	Reads_processed	Percent_mapped	Library_type	Seconds	Status	Date
 PRJNA1533848	SRR40811364	Mus musculus	SRR40811364	PAIRED	22011813	87.85	IU	811	done	2026-11-10
+PRJNA1533848	SRR40811354	Mus musculus	SRR40811354	PAIRED	22018213	87.0	IU	811	done	2026-11-10
