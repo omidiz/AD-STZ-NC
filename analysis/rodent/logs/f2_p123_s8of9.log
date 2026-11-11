@@ -1,16 +1,14 @@
-18:36:25 salmon 1.10.0
-18:36:25 47 samples still to quantify in 23 unfinished cells; this notebook (p123_s8of9): 11
-18:36:46 building salmon index mouse
-18:39:57 index ready mouse
-18:53:07 GSE104775::GSM2807628                    done mapped 91.04% 328 s  [1/11 samples, 0.3 h]
-19:08:03 GSE223840::GSM6997665                    done mapped 85.04% 837 s  [2/11 samples, 0.5 h]
-19:27:31 GSE223840::GSM6997711                    done mapped 80.5% 1165 s  [3/11 samples, 0.9 h]
-19:44:30 GSE223840::GSM6997675                    done mapped 90.1% 1017 s  [4/11 samples, 1.1 h]
-20:09:27 GSE223840::GSM6997717                    done mapped 79.97% 1494 s  [5/11 samples, 1.6 h]
-20:58:34 GSE236683::GSM7567517                    done mapped 40.3% 2944 s  [6/11 samples, 2.4 h]
-22:00:51 GSE236683::GSM7567515                    done mapped 48.36% 3734 s  [7/11 samples, 3.4 h]
-22:40:42 GSE272744::GSM8410027                    done mapped 40.28% 2388 s  [8/11 samples, 4.1 h]
-23:20:42 GSE272744::GSM8410026                    done mapped 47.11% 2398 s  [9/11 samples, 4.7 h]
-23:48:27 GSE314708::GSM9409599                    done mapped 41.25% 1662 s  [10/11 samples, 5.2 h]
-00:17:06 GSE314708::GSM9409603                    done mapped 41.08% 1717 s  [11/11 samples, 5.7 h]
-00:17:08 finished: 11 of 11 samples of this notebook quantified
+14:28:25 salmon 1.10.0
+14:28:25 58 samples still to quantify in 6 unfinished cells; this notebook (p123_s8of9): 9
+14:28:33 building salmon index mouse
+14:32:18 index ready mouse
+14:58:30 GSE211162::GSM6454655                    done mapped 38.45% 1303 s  [1/9 samples, 0.5 h]
+15:24:50 GSE211162::GSM6454654                    done mapped 64.68% 1577 s  [2/9 samples, 0.9 h]
+16:11:48 GSE237258::GSM7597962                    done mapped 57.08% 2814 s  [3/9 samples, 1.7 h]
+17:01:41 GSE237258::GSM7597937                    done mapped 37.0% 2990 s  [4/9 samples, 2.6 h]
+17:11:28 GSE327752::GSM9664530                    done mapped 93.98% 584 s  [5/9 samples, 2.7 h]
+17:22:49 GSE327752::GSM9664532                    done mapped 93.61% 678 s  [6/9 samples, 2.9 h]
+17:33:00 GSE333191::GSM9758705                    done mapped 93.78% 609 s  [7/9 samples, 3.1 h]
+17:43:51 GSE333191::GSM9758700                    done mapped 92.25% 648 s  [8/9 samples, 3.3 h]
+17:54:51 PRJNA1036358::FAD_Saline_03              done mapped 88.62% 658 s  [9/9 samples, 3.4 h]
+17:54:53 finished: 9 of 9 samples of this notebook quantified
