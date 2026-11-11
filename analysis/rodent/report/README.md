@@ -152,6 +152,11 @@ F1 scatter, mouse WB, Nic-repeated x Tau: each dot a gene; coloured = E1 (conjun
 
 ![02_F1_mouse__WB__NIC__Nic-repeated__x__Tau.png](02_F1_mouse__WB__NIC__Nic-repeated__x__Tau.png)
 
+### 02_F1_mouse__mPFC__NIC__Nic-repeated__x__Amyloid
+F1 scatter, mouse mPFC, Nic-repeated x Amyloid: each dot a gene; coloured = E1 (conjunction BH-FDR < 0.05); quadrant counts = E1 genes per direction pattern (nicotine/AD).
+
+![02_F1_mouse__mPFC__NIC__Nic-repeated__x__Amyloid.png](02_F1_mouse__mPFC__NIC__Nic-repeated__x__Amyloid.png)
+
 ### 02_F1_rat__HIP__NIC__Nic-repeated__x__Abeta-inj
 F1 scatter, rat HIP, Nic-repeated x Abeta-inj: each dot a gene; coloured = E1 (conjunction BH-FDR < 0.05); quadrant counts = E1 genes per direction pattern (nicotine/AD).
 
@@ -191,6 +196,11 @@ Volcano, GSE47474__c2 (PFC, Nic-repeated; single study).
 Volcano, GSE47474__c3 (STR, Nic-repeated; single study).
 
 ![04_volcano_GSE47474__c3.png](04_volcano_GSE47474__c3.png)
+
+### 04_volcano_PMID_39289039__c1
+Volcano, PMID_39289039__c1 (mPFC, Nic-repeated; single study).
+
+![04_volcano_PMID_39289039__c1.png](04_volcano_PMID_39289039__c1.png)
 
 ### 04_volcano_PMID_39574597__c1
 Volcano, PMID_39574597__c1 (FCX, Nic-repeated; single study).

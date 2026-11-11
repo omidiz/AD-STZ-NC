@@ -8,9 +8,9 @@
 [7/155] GSE211983__c1                not raw counts
 [8/155] GSE149243__c1                not raw counts
 [9/155] GSE149243__c2                ready
-[10/155] GSE63943__c1                 ready
-[11/155] GSE107183__c1                ready
-[12/155] GSE306976__c1                ready
+[10/155] GSE107183__c1                ready
+[11/155] GSE306976__c1                ready
+[12/155] GSE63943__c1                 ready
 [13/155] GSE169478__c1                ready
 [14/155] GSE329819__c1                ready
 [15/155] GSE197591__c1                ready
@@ -18,14 +18,14 @@
 [17/155] GSE131659__c1                ready
 [18/155] GSE216081__c1                ready
 [19/155] GSE142633__c1                ready
-[20/155] GSE185407__c1                ready
-[21/155] GSE104775__c1                not raw counts
+[20/155] GSE104775__c1                not raw counts
+[21/155] GSE185407__c1                ready
 [22/155] GSE136861__c1                ready
 [23/155] GSE110741__c1                not raw counts
 [24/155] GSE110741__c2                not raw counts
-[25/155] GSE248245__c1                ready
-[26/155] GSE223840__c1                not raw counts
-[27/155] GSE271286__c1                ready
+[25/155] GSE223840__c1                not raw counts
+[26/155] GSE271286__c1                ready
+[27/155] GSE248245__c1                ready
 [28/155] GSE231604__c1                ready
 [29/155] GSE231604__c2                ready
 [30/155] GSE169686__c1                not raw counts
@@ -65,10 +65,10 @@
 [64/155] GSE145907__c1                ready
 [65/155] GSE125957__c1                ready
 [66/155] GSE125957__c2                ready
-[67/155] GSE251888__c1                ready
-[68/155] GSE103359__c1                ready
-[69/155] GSE118628__c1                not raw counts
-[70/155] GSE164798__c1                ready
+[67/155] GSE164798__c1                ready
+[68/155] GSE251888__c1                ready
+[69/155] GSE103359__c1                ready
+[70/155] GSE118628__c1                not raw counts
 [71/155] GSE115188__c1                ready
 [72/155] GSE87550__c1                 ready
 [73/155] GSE304212__c1                ready
@@ -76,20 +76,20 @@
 [75/155] GSE301092__c1                ready
 [76/155] GSE249924__c1                ready
 [77/155] GSE290305__c1                ready
-[78/155] GSE167739__c1                ready
-[79/155] GSE167739__c2                ready
-[80/155] GSE167739__c3                ready
-[81/155] GSE167739__c4                ready
-[82/155] GSE300348__c1                ready
-[83/155] GSE324992__c1                ready
+[78/155] GSE300348__c1                ready
+[79/155] GSE324992__c1                ready
+[80/155] GSE167739__c1                ready
+[81/155] GSE167739__c2                ready
+[82/155] GSE167739__c3                ready
+[83/155] GSE167739__c4                ready
 [84/155] GSE137782__c1                ready
 [85/155] GSE137782_MAVSKO__c1         ready
 [86/155] GSE250277__c1                ready
 [87/155] GSE167601__c1                ready
-[88/155] GSE114910__c1                ready
-[89/155] GSE254970__c1                ready
-[90/155] GSE189693__c1                ready
-[91/155] GSE277245__c1                ready
+[88/155] GSE254970__c1                ready
+[89/155] GSE114910__c1                ready
+[90/155] GSE277245__c1                ready
+[91/155] GSE189693__c1                ready
 [92/155] GSE243110__c1                ready
 [93/155] GSE157726__c1                ready
 [94/155] GSE157726__c2                ready
@@ -100,8 +100,8 @@
 [99/155] GSE272694__c1                ready
 [100/155] GSE174314__c1                ready
 [101/155] GSE274459__c1                ready
-[102/155] GSE129586__c1                not raw counts
-[103/155] GSE161904__c1                ready
+[102/155] GSE161904__c1                ready
+[103/155] GSE129586__c1                not raw counts
 [104/155] GSE292277__c1                ready
 [105/155] GSE283790__c1                ready
 [106/155] GSE270100__c1                ready
@@ -113,12 +113,12 @@
 [112/155] GSE317499__c1                ready
 [113/155] GSE272691__c1                ready
 [114/155] GSE158995__c1                ready
-[115/155] GSE203554__c1                ready
-[116/155] GSE246244__c1                ready
-[117/155] GSE246244__c2                ready
-[118/155] GSE246244__c3                ready
-[119/155] GSE246244__c4                ready
-[120/155] GSE305471__c1                ready
+[115/155] GSE305471__c1                ready
+[116/155] GSE203554__c1                ready
+[117/155] GSE246244__c1                ready
+[118/155] GSE246244__c2                ready
+[119/155] GSE246244__c3                ready
+[120/155] GSE246244__c4                ready
 [121/155] GSE231332__c1                ready
 [122/155] GSE314950__c1                ready
 [123/155] GSE314950__c2                ready
@@ -131,20 +131,20 @@
 [130/155] GSE90693__c2                 ready
 [131/155] GSE90693__c3                 ready
 [132/155] GSE90693__c4                 ready
-[133/155] GSE290076__c1                ready
-[134/155] GSE290076__c2                ready
-[135/155] GSE294816__c1                ready
+[133/155] GSE294816__c1                ready
+[134/155] GSE290076__c1                ready
+[135/155] GSE290076__c2                ready
 [136/155] GSE245979__c1                ready
-[137/155] GSE186710__c1                ready
-[138/155] GSE149661__c1                ready
+[137/155] GSE149661__c1                ready
+[138/155] GSE186710__c1                ready
 [139/155] GSE342347__c1                ready
-[140/155] GSE294261__c1                ready
-[141/155] GSE318217__c1                ready
-[142/155] GSE206562__c1                ready
-[143/155] GSE206562__c2                ready
+[140/155] GSE206562__c1                ready
+[141/155] GSE206562__c2                ready
+[142/155] GSE294261__c1                ready
+[143/155] GSE318217__c1                ready
 [144/155] GSE109226__c1                ready
-[145/155] GSE227292__c1                ready
-[146/155] GSE275435__c1                ready
+[145/155] GSE275435__c1                ready
+[146/155] GSE227292__c1                ready
 [147/155] GSE281218__c1                ready
 [148/155] GSE263411__c1                ready
 [149/155] GSE166393__c1                ready

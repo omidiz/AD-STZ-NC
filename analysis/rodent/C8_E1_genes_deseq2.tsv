@@ -1,12 +1,13 @@
 Pair	symbol	human	Z_nic	Z_ad	FDR_conj	FDR_conj_BY	pattern
-mouse__HIP__NIC__Nic-withdrawal__x__Amyloid	Atxn7l1	ATXN7L1	4.47	-4.29	0.04778539317623991	0.48707911589561836	up/down
-mouse__HIP__NIC__Nic-withdrawal__x__Amyloid	Dynlt1f	DYNLT1	-4.308	6.826	0.04778539317623991	0.48707911589561836	down/up
-mouse__HIP__NIC__Nic-withdrawal__x__Amyloid	Marchf1	MARCHF1	7.352	-4.275	0.04778539317623991	0.48707911589561836	up/down
-mouse__HIP__NIC__Nic-withdrawal__x__Amyloid	Rnaset2b	RNASET2	-5.246	10.468	0.0023349641121596376	0.023800416399298644	down/up
-mouse__HIP__NIC__Nic-withdrawal__x__Amyloid	Srp54b	SRP54	-5.489	-4.507	0.0328932717920775	0.335282911334624	down/down
-mouse__HIP__NIC__Nic-withdrawal__x__Amyloid	Syne1	SYNE1	5.562	-4.83	0.010240505171031034	0.10438202709003618	up/down
-mouse__HIP__NIC__Nic-withdrawal__x__Combined	4933409K07Rik		9.856	-11.61	9.80445665294901e-19	1.0003426798315192e-17	up/down
-mouse__HIP__NIC__Nic-withdrawal__x__Tau	Atxn7l1	ATXN7L1	4.47	-6.481	0.03963015574256442	0.4045345455530217	up/down
-mouse__HIP__NIC__Nic-withdrawal__x__Tau	Rnaset2b	RNASET2	-5.246	8.704	0.0011847607905098002	0.012093736675961581	down/up
-mouse__HIP__NIC__Nic-withdrawal__x__Tau	Syne1	SYNE1	5.562	-8.776	0.0004068531353248211	0.004153053277776455	up/down
+mouse__HIP__NIC__Nic-withdrawal__x__Amyloid	Rnaset2b	RNASET2	-5.948	10.425	4.102620640140015e-05	0.00041841145511414525	down/up
+mouse__HIP__NIC__Nic-withdrawal__x__Amyloid	Srp54b	SRP54	-5.489	-4.571	0.024431445816502435	0.24916748808333172	down/down
+mouse__HIP__NIC__Nic-withdrawal__x__Amyloid	Syne1	SYNE1	5.562	-5.637	0.00020158233784126926	0.0020558654260218944	up/down
+mouse__HIP__NIC__Nic-withdrawal__x__Combined	4933409K07Rik		9.856	-12.884	9.80445665294901e-19	1.0003426798315192e-17	up/down
+mouse__HIP__NIC__Nic-withdrawal__x__Tau	Atxn7l1	ATXN7L1	4.47	-6.401	0.04018990370503002	0.410811974438884	up/down
+mouse__HIP__NIC__Nic-withdrawal__x__Tau	Rnaset2b	RNASET2	-5.948	8.776	4.198631319400783e-05	0.0004291744600642317	down/up
+mouse__HIP__NIC__Nic-withdrawal__x__Tau	Syne1	SYNE1	5.562	-8.91	0.00020629982426781184	0.002108749469913448	up/down
 mouse__PFC__NIC__Nic-repeated__x__Amyloid	Dbp	DBP	5.371	-6.991	0.0011330548848778332	0.011511347888827477	up/down
+mouse__PFC__NIC__Nic-repeated__x__Tau	Gabra2	GABRA2	-7.305	-5.881	6.426173714504267e-05	0.0006582768369219305	down/down
+mouse__mPFC__NIC__Nic-repeated__x__Amyloid	Arl4d	ARL4D	4.682	-4.516	0.04158807015291123	0.4227170144999848	up/down
+mouse__mPFC__NIC__Nic-repeated__x__Amyloid	Fos	FOS	5.829	-6.258	8.12249630615332e-05	0.0008256015189451954	up/down
+mouse__mPFC__NIC__Nic-repeated__x__Amyloid	Tiparp	TIPARP	4.451	-6.11	0.04158807015291123	0.4227170144999848	up/down
