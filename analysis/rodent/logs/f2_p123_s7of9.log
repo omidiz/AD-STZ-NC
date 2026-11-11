@@ -1,59 +1,12 @@
-06:31:02 salmon 1.10.0
-06:31:02 421 samples still to quantify in 23 unfinished cells; this notebook (p123_s7of9): 42
-06:31:09 building salmon index mouse
-06:31:19 building salmon index rat
-06:35:35 index ready rat
-06:36:23 index ready mouse
-06:49:37 PRJNA1533848::SRR40811299                done mapped 88.97% 627 s  [1/42 samples, 0.3 h]
-07:01:10 PRJNA1533848::SRR40811296                done mapped 88.25% 690 s  [2/42 samples, 0.5 h]
-07:14:05 PRJNA1533848::SRR40811380                done mapped 89.53% 772 s  [3/42 samples, 0.7 h]
-07:27:04 PRJNA1533848::SRR40811315                done mapped 88.46% 776 s  [4/42 samples, 0.9 h]
-07:41:55 PRJNA1533848::SRR40811338                done mapped 88.11% 889 s  [5/42 samples, 1.2 h]
-08:05:23 GSE117069::GSM3270020                    done mapped 90.11% 1405 s  [6/42 samples, 1.6 h]
-08:23:08 GSE117069::GSM3270011                    done mapped 91.45% 1062 s  [7/42 samples, 1.9 h]
-08:28:33 GSE47474::GSM1150724                     done mapped 74.03% 322 s  [8/42 samples, 2.0 h]
-To https://github.com/omidiz/AD-STZ-NC.git
- ! [remote rejected] protocol-nd-ad-v1 -> protocol-nd-ad-v1 (cannot lock ref 'refs/heads/protocol-nd-ad-v1': is at 3b02604657a63ef6247b889825d5f9b9cfc40bf2 but expected 042f26b0a49e53cf163bfd9fd3a9017337418d75)
-error: failed to push some refs to 'https://github.com/omidiz/AD-STZ-NC.git'
-08:35:10 GSE47474::GSM1150718                     done mapped 73.41% 379 s  [9/42 samples, 2.1 h]
-08:41:12 GSE47474::GSM1150735                     done mapped 69.03% 360 s  [10/42 samples, 2.2 h]
-08:49:36 GSE47474::GSM1150721                     done mapped 73.8% 502 s  [11/42 samples, 2.3 h]
-09:02:08 PRJNA1533848::SRR40811292                done mapped 89.45% 749 s  [12/42 samples, 2.5 h]
-09:15:33 PRJNA1533848::SRR40811365                done mapped 90.31% 802 s  [13/42 samples, 2.7 h]
-To https://github.com/omidiz/AD-STZ-NC.git
- ! [remote rejected] protocol-nd-ad-v1 -> protocol-nd-ad-v1 (cannot lock ref 'refs/heads/protocol-nd-ad-v1': is at 5d081d802193719e74e8e2171cce2d541922ad29 but expected 1aa0fb566b8772b3da4943b3ab7f75be8ca057fe)
-error: failed to push some refs to 'https://github.com/omidiz/AD-STZ-NC.git'
-09:15:52 download retry SRR6154624_1.fastq.gz Command '['/kaggle/temp/fenv/bin/aria2c', '-q', '-x', '8', '-s', '8', '-c', '--file-allocation=none', '--max-tries=10', '--retry-wait=10', '-d', '/kaggle/temp/fastq_work/dl', '-o', 'SRR6154624_1.fastq.gz', 'https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR615/004/SRR6154624/SRR6154624_1.fastq.gz']' returned non-zero exit status 22.
-09:29:22 PRJNA1533848::SRR40811360                done mapped 91.37% 812 s  [14/42 samples, 3.0 h]
-09:35:34 GSE104775::GSM2807624                    done mapped 91.68% 369 s  [15/42 samples, 3.1 h]
-09:41:57 GSE104775::GSM2807641                    done mapped 91.48% 381 s  [16/42 samples, 3.2 h]
-09:49:24 GSE104775::GSM2807676                    done mapped 92.71% 444 s  [17/42 samples, 3.3 h]
-09:52:26 GSE110741::GSM3015652                    done mapped 79.99% 179 s  [18/42 samples, 3.4 h]
-09:56:14 GSE110741::GSM3015655                    done mapped 79.16% 226 s  [19/42 samples, 3.4 h]
-10:00:28 GSE110741::GSM3015653                    done mapped 79.63% 251 s  [20/42 samples, 3.5 h]
-10:04:35 GSE110741::GSM3015665                    done mapped 79.11% 244 s  [21/42 samples, 3.6 h]
-10:08:50 GSE110741::GSM3015642                    done mapped 80.25% 253 s  [22/42 samples, 3.6 h]
-To https://github.com/omidiz/AD-STZ-NC.git
- ! [remote rejected] protocol-nd-ad-v1 -> protocol-nd-ad-v1 (cannot lock ref 'refs/heads/protocol-nd-ad-v1': is at e9c4cd3b86f79bfb2a308ee9fcc966b0e3e58bf3 but expected 619417fe913de5f3fd085c817fddfc683dec5e7b)
-error: failed to push some refs to 'https://github.com/omidiz/AD-STZ-NC.git'
-10:13:16 GSE110741::GSM3015659                    done mapped 80.59% 244 s  [23/42 samples, 3.7 h]
-10:17:30 GSE110741::GSM3015679                    done mapped 80.31% 252 s  [24/42 samples, 3.8 h]
-10:23:10 GSE110741::GSM3015651                    done mapped 80.6% 337 s  [25/42 samples, 3.9 h]
-10:31:19 GSE118523::GSM3331578                    done mapped 89.27% 486 s  [26/42 samples, 4.0 h]
-11:03:13 GSE132177::GSM3852179                    done mapped 61.13% 1912 s  [27/42 samples, 4.5 h]
-11:34:03 GSE132177::GSM3852182                    done mapped 67.81% 1845 s  [28/42 samples, 5.1 h]
-11:53:50 GSE169686::GSM5212306                    done mapped 91.32% 1184 s  [29/42 samples, 5.4 h]
-12:14:30 GSE169686::GSM5212286                    done mapped 92.2% 1237 s  [30/42 samples, 5.7 h]
-12:36:16 GSE169686::GSM5212277                    done mapped 90.93% 1303 s  [31/42 samples, 6.1 h]
-12:58:05 GSE169686::GSM5212289                    done mapped 91.88% 1305 s  [32/42 samples, 6.5 h]
-13:05:47 GSE186414::GSM5651361                    done mapped 82.81% 459 s  [33/42 samples, 6.6 h]
-13:15:24 GSE186414::GSM5651362                    done mapped 82.41% 574 s  [34/42 samples, 6.7 h]
-13:39:09 GSE198667::GSM5954671                    done mapped 84.8% 1421 s  [35/42 samples, 7.1 h]
-14:07:37 GSE198667::GSM5954673                    done mapped 85.68% 1704 s  [36/42 samples, 7.6 h]
-14:31:18 GSE223840::GSM6997670                    done mapped 81.12% 1418 s  [37/42 samples, 8.0 h]
-14:50:29 GSE223840::GSM6997681                    done mapped 83.9% 1148 s  [38/42 samples, 8.3 h]
-15:10:39 GSE223840::GSM6997686                    done mapped 85.04% 1207 s  [39/42 samples, 8.7 h]
-15:35:20 GSE223840::GSM6997703                    done mapped 75.76% 1478 s  [40/42 samples, 9.1 h]
-16:19:56 GSE236683::GSM7567513                    done mapped 35.09% 2672 s  [41/42 samples, 9.8 h]
-17:13:49 GSE272744::GSM8410025                    done mapped 43.19% 3230 s  [42/42 samples, 10.7 h]
-17:13:52 finished: 42 of 42 samples of this notebook quantified
+14:26:10 salmon 1.10.0
+14:26:10 58 samples still to quantify in 6 unfinished cells; this notebook (p123_s7of9): 7
+14:26:14 building salmon index mouse
+14:29:39 index ready mouse
+14:47:25 GSE211162::GSM6454651                    done mapped 61.66% 994 s  [1/7 samples, 0.4 h]
+15:08:25 GSE211162::GSM6454652                    done mapped 56.49% 1255 s  [2/7 samples, 0.7 h]
+15:59:46 GSE237258::GSM7597973                    done mapped 37.38% 3078 s  [3/7 samples, 1.6 h]
+16:09:14 GSE327752::GSM9664538                    done mapped 95.06% 563 s  [4/7 samples, 1.7 h]
+16:18:36 GSE327752::GSM9664539                    done mapped 93.63% 559 s  [5/7 samples, 1.9 h]
+16:28:28 GSE333191::GSM9758706                    done mapped 92.72% 588 s  [6/7 samples, 2.0 h]
+16:38:20 PRJNA1036358::FAD_Saline_04              done mapped 87.86% 588 s  [7/7 samples, 2.2 h]
+16:38:22 finished: 7 of 7 samples of this notebook quantified
