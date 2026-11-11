@@ -1,1 +1,24 @@
-07:19:30 assembled 0 cells; done 30 of 53
+06:44:38 cell assembled: PRJNA1533848__c2 10 samples x 30226 genes, mapped 89.2 %, ready
+06:44:40 cell assembled: PRJNA1533848__c5 11 samples x 30367 genes, mapped 89.2 %, ready
+06:44:42 cell assembled: PRJNA1533848__c6 11 samples x 30577 genes, mapped 88.7 %, ready
+06:44:44 cell assembled: PRJNA1533848__c8 11 samples x 30416 genes, mapped 88.0 %, ready
+06:44:45 cell assembled: GSE117069__c1 8 samples x 28249 genes, mapped 91.5 %, ready
+06:44:46 cell assembled: GSE117069__c7 10 samples x 28677 genes, mapped 91.2 %, ready
+06:44:49 cell assembled: GSE47474__c2 24 samples x 25653 genes, mapped 71.1 %, ready
+06:44:50 cell assembled: PRJNA1533848__c7 11 samples x 31082 genes, mapped 90.0 %, ready
+06:44:52 cell assembled: PRJNA1533848__c10 11 samples x 31278 genes, mapped 89.6 %, ready
+06:44:57 cell assembled: GSE104775__c1 36 samples x 33991 genes, mapped 91.4 %, ready
+06:45:06 cell assembled: GSE110741__c1 48 samples x 35549 genes, mapped 80.3 %, ready
+06:45:07 cell assembled: GSE115437__c1 10 samples x 29438 genes, mapped 61.5 %, ready
+06:45:09 cell assembled: GSE118523__c1 12 samples x 34365 genes, mapped 89.8 %, ready
+06:45:10 cell assembled: GSE129586__c1 8 samples x 33673 genes, mapped 54.2 %, ready
+06:45:11 cell assembled: GSE132177__c1 12 samples x 32690 genes, mapped 66.4 %, ready
+06:45:19 cell assembled: GSE169686__c1 66 samples x 35040 genes, mapped 91.3 %, ready
+06:45:20 cell assembled: GSE186414__c1 9 samples x 33624 genes, mapped 86.0 %, ready
+06:45:23 cell assembled: GSE198667__c1 20 samples x 39053 genes, mapped 84.6 %, ready
+06:45:24 cell assembled: GSE217885__c1 5 samples x 29181 genes, mapped 52.0 %, ready
+06:45:32 cell assembled: GSE223840__c1 64 samples x 38167 genes, mapped 81.8 %, ready
+06:45:33 cell assembled: GSE236683__c1 12 samples x 31513 genes, mapped 43.0 %, ready
+06:45:34 cell assembled: GSE272744__c1 6 samples x 29211 genes, mapped 43.1 %, ready
+06:45:35 cell assembled: GSE314708__c2 6 samples x 26723 genes, mapped 41.9 %, ready
+06:45:35 assembled 23 cells; done 53 of 53

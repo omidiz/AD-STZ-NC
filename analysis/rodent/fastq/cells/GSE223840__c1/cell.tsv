@@ -1,0 +1,2 @@
+Cell_id	Record	Species	Tissue	Class	n_control	n_case	Genes	Mapped_median	Mapped_min	Flag	Source	Status	Date
+GSE223840__c1	GSE223840	Mus musculus	CTX	Tau	32	32	38167	81.8	73.0		FASTQ (ENA), salmon 1.10 + Ensembl 112, lengthScaledTPM	ready	2026-11-11

@@ -1,0 +1,2 @@
+Cell_id	Record	Species	Tissue	Class	n_control	n_case	Genes	Mapped_median	Mapped_min	Flag	Source	Status	Date
+GSE186414__c1	GSE186414	Mus musculus	HIP	Tau	5	4	33624	86.0	82.4		FASTQ (ENA), salmon 1.10 + Ensembl 112, lengthScaledTPM	ready	2026-11-11

@@ -1,0 +1,6 @@
+Sample	Group	GSM	GEO_char	Runs	Percent_mapped
+GSM6729425	case	GSM6729425	tissue: Cortex || genotype: 5xFAD || treatment: N/A	SRR22270405	50.15
+GSM6729426	case	GSM6729426	tissue: Cortex || genotype: 5xFAD || treatment: N/A	SRR22270404	45.22
+GSM6729427	case	GSM6729427	tissue: Cortex || genotype: 5xFAD || treatment: N/A	SRR22270402	55.9
+GSM6729429	control	GSM6729429	tissue: Cortex || genotype: WT || treatment: N/A	SRR22270400	52.01
+GSM6729430	control	GSM6729430	tissue: Cortex || genotype: WT || treatment: N/A	SRR22270403	52.28

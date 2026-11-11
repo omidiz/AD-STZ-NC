@@ -19,21 +19,31 @@ adult brain samples by experiment and group:
            control experimental
   nicotine      11           12
   smoking       12           12
-                  Cell_id Genes
-3       PMID_39289039__c1 40853
-4       PMID_39289039__c2 40853
-5 SUPP_eLife24771-HIP__c1 22497
-1       PMID_39574597__c1 55401
-2       PMID_39574597__c2 55401
-                                                     Example_IDs N_data   Kind
-3                      0610005C13Rik;0610006L08Rik;0610009B22Rik    6v6 counts
-4                      0610005C13Rik;0610006L08Rik;0610009B22Rik    6v6 counts
-5                      0610005C13Rik;0610007N19Rik;0610007P14Rik    8v7 values
-1 ENSMUSG00000102693.1;ENSMUSG00000064842.1;ENSMUSG00000051951.5  11v12 counts
-2 ENSMUSG00000102693.1;ENSMUSG00000064842.1;ENSMUSG00000051951.5  12v12 counts
-  Lib_median       Status
-3   21125176        ready
-4   19994897        ready
-5     993593 ready-values
-1   30845870        ready
-2   28833260        ready
+                   Cell_id   Genes
+1        PMID_39289039__c1   40853
+2        PMID_39289039__c2   40853
+5                     ddbj     nan
+6  SUPP_eLife24771-HIP__c1 22497.0
+11       PMID_39574597__c1   55401
+21       PMID_39574597__c2   55401
+                                                      Example_IDs N_data   Kind
+1                       0610005C13Rik;0610006L08Rik;0610009B22Rik    6v6 counts
+2                       0610005C13Rik;0610006L08Rik;0610009B22Rik    6v6 counts
+5                                                             nan    nan    nan
+6                       0610005C13Rik;0610007N19Rik;0610007P14Rik    8v7 values
+11 ENSMUSG00000102693.1;ENSMUSG00000064842.1;ENSMUSG00000051951.5  11v12 counts
+21 ENSMUSG00000102693.1;ENSMUSG00000064842.1;ENSMUSG00000051951.5  12v12 counts
+   Lib_median
+1    21125176
+2    19994897
+5         nan
+6    993593.0
+11   30845870
+21   28833260
+                                                                                                                                                         Status
+1                                                                                                                                                         ready
+2                                                                                                                                                         ready
+5  ERROR RuntimeError: download failed after retries: https://ddbj.nig.ac.jp/public/ddbj_database/gea/experiment/E-GEAD-000/E-GEAD-693/E-GEAD-693.processed.zip
+6                                                                                                                                                  ready-values
+11                                                                                                                                                        ready
+21                                                                                                                                                        ready

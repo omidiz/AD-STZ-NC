@@ -1,0 +1,7 @@
+Sample	Group	GSM	GEO_char	Runs	Percent_mapped
+GSM8410023	case	GSM8410023	tissue: Hippocampus || age: 7 months || genotype: 5xFAD	SRR29912238	45.46
+GSM8410024	case	GSM8410024	tissue: Hippocampus || age: 7 months || genotype: 5xFAD	SRR29912237	42.52
+GSM8410025	case	GSM8410025	tissue: Hippocampus || age: 7 months || genotype: 5xFAD	SRR29912236	43.19
+GSM8410026	control	GSM8410026	tissue: Hippocampus || age: 7 months || genotype: WT	SRR29912235	47.11
+GSM8410027	control	GSM8410027	tissue: Hippocampus || age: 7 months || genotype: WT	SRR29912234	40.28
+GSM8410028	control	GSM8410028	tissue: Hippocampus || age: 7 months || genotype: WT	SRR29912233	43.09

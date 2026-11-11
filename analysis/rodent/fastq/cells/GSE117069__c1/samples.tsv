@@ -1,0 +1,9 @@
+Sample	Group	GSM	GEO_char	Runs	Percent_mapped
+GSM3270010	case	GSM3270010	strain: C57BL/6J || tissue: Medial habenula tissue punch || condition: Chronic nicotine	SRR7518533	93.25
+GSM3270011	case	GSM3270011	strain: C57BL/6J || tissue: Medial habenula tissue punch || condition: Chronic nicotine	SRR7518534	91.45
+GSM3270012	case	GSM3270012	strain: C57BL/6J || tissue: Medial habenula tissue punch || condition: Chronic nicotine	SRR7518535	93.14
+GSM3270013	case	GSM3270013	strain: C57BL/6J || tissue: Medial habenula tissue punch || condition: Chronic nicotine	SRR7518536	92.44
+GSM3270014	control	GSM3270014	strain: C57BL/6J || tissue: Medial habenula tissue punch || condition: Chronic tartaric acid control	SRR7518537	89.27
+GSM3270015	control	GSM3270015	strain: C57BL/6J || tissue: Medial habenula tissue punch || condition: Chronic tartaric acid control	SRR7518538	90.18
+GSM3270016	control	GSM3270016	strain: C57BL/6J || tissue: Medial habenula tissue punch || condition: Chronic tartaric acid control	SRR7518539	91.49
+GSM3270017	control	GSM3270017	strain: C57BL/6J || tissue: Medial habenula tissue punch || condition: Chronic tartaric acid control	SRR7518540	91.21

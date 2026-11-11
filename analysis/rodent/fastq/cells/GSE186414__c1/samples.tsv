@@ -1,0 +1,10 @@
+Sample	Group	GSM	GEO_char	Runs	Percent_mapped
+GSM5651350	case	GSM5651350	tissue: Brain (Hippocampus) || diagnosis: Normal || taup301s status: Positive || c1q status: WT	SRR16537400	86.46
+GSM5651354	case	GSM5651354	tissue: Brain (Hippocampus) || diagnosis: Normal || taup301s status: Positive || c1q status: WT	SRR16537404	87.54
+GSM5651357	case	GSM5651357	tissue: Brain (Hippocampus) || diagnosis: Normal || taup301s status: Positive || c1q status: WT	SRR16537407	86.95
+GSM5651362	case	GSM5651362	tissue: Brain (Hippocampus) || diagnosis: Normal || taup301s status: Positive || c1q status: WT	SRR16537412	82.41
+GSM5651351	control	GSM5651351	tissue: Brain (Hippocampus) || diagnosis: Normal || taup301s status: Negative || c1q status: WT	SRR16537401	85.6
+GSM5651359	control	GSM5651359	tissue: Brain (Hippocampus) || diagnosis: Normal || taup301s status: Negative || c1q status: WT	SRR16537409	86.75
+GSM5651360	control	GSM5651360	tissue: Brain (Hippocampus) || diagnosis: Normal || taup301s status: Negative || c1q status: WT	SRR16537410	85.98
+GSM5651361	control	GSM5651361	tissue: Brain (Hippocampus) || diagnosis: Normal || taup301s status: Negative || c1q status: WT	SRR16537411	82.81
+GSM5651364	control	GSM5651364	tissue: Brain (Hippocampus) || diagnosis: Normal || taup301s status: Negative || c1q status: WT	SRR16537414	85.92

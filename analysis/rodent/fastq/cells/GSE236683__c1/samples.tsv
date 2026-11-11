@@ -1,0 +1,13 @@
+Sample	Group	GSM	GEO_char	Runs	Percent_mapped
+GSM7567511	case	GSM7567511	tissue: Cortex || genotype: 5xFAD || treatment: NO	SRR25180257	37.89
+GSM7567512	case	GSM7567512	tissue: Cortex || genotype: 5xFAD || treatment: NO	SRR25180256	39.53
+GSM7567513	case	GSM7567513	tissue: Cortex || genotype: 5xFAD || treatment: NO	SRR25180278	35.09
+GSM7567517	case	GSM7567517	tissue: Cortex || genotype: 5xFAD || treatment: NO	SRR25180274	40.3
+GSM7567518	case	GSM7567518	tissue: Cortex || genotype: 5xFAD || treatment: NO	SRR25180273	39.49
+GSM7567519	case	GSM7567519	tissue: Cortex || genotype: 5xFAD || treatment: NO	SRR25180272	42.76
+GSM7567508	control	GSM7567508	tissue: Cortex || genotype: WT || treatment: NO	SRR25180260	46.44
+GSM7567509	control	GSM7567509	tissue: Cortex || genotype: WT || treatment: NO	SRR25180259	53.98
+GSM7567510	control	GSM7567510	tissue: Cortex || genotype: WT || treatment: NO	SRR25180258	49.11
+GSM7567514	control	GSM7567514	tissue: Cortex || genotype: WT || treatment: NO	SRR25180277	43.33
+GSM7567515	control	GSM7567515	tissue: Cortex || genotype: WT || treatment: NO	SRR25180276	48.36
+GSM7567516	control	GSM7567516	tissue: Cortex || genotype: WT || treatment: NO	SRR25180275	48.76
