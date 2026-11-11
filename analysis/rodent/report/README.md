@@ -432,3 +432,68 @@ Level 3 (secondary): all brain tissues of the species. Rule fixed on 2026-11-11 
 
 ![10_level3.png](10_level3.png)
 
+### 11_H1_level1
+H1 (protocol 9.5), level 1: Spearman correlation of the two signatures over all shared genes (dot) and the central 95 % of the same statistic after permuting the nicotine group labels inside the covariate blocks (grey bar). p = two-sided Monte-Carlo permutation p; with few animals the smallest possible p is limited (column Allocations of the table).
+
+![11_H1_level1.png](11_H1_level1.png)
+
+### 12_rrho_rat__HIP__NIC__Nic-repeated__x__ICV-STZ
+Rank-rank overlap, rat__HIP__NIC__Nic-repeated__x__ICV-STZ (level 1): four quadrants as in RRHO2 (top row left = same direction up, bottom row right = same direction down; the other two = opposite directions). The map shows where in the two rankings the overlap lies; its values are not p-values of a test (genes are correlated). The test is the permutation p in the title.
+
+![12_rrho_rat__HIP__NIC__Nic-repeated__x__ICV-STZ.png](12_rrho_rat__HIP__NIC__Nic-repeated__x__ICV-STZ.png)
+
+### 12_rrho_mouse__FCX__NIC__Nic-repeated__x__Tau
+Rank-rank overlap, mouse__FCX__NIC__Nic-repeated__x__Tau (level 1): four quadrants as in RRHO2 (top row left = same direction up, bottom row right = same direction down; the other two = opposite directions). The map shows where in the two rankings the overlap lies; its values are not p-values of a test (genes are correlated). The test is the permutation p in the title.
+
+![12_rrho_mouse__FCX__NIC__Nic-repeated__x__Tau.png](12_rrho_mouse__FCX__NIC__Nic-repeated__x__Tau.png)
+
+### 12_rrho_mouse__FCX__NIC__Nic-repeated__x__Amyloid
+Rank-rank overlap, mouse__FCX__NIC__Nic-repeated__x__Amyloid (level 1): four quadrants as in RRHO2 (top row left = same direction up, bottom row right = same direction down; the other two = opposite directions). The map shows where in the two rankings the overlap lies; its values are not p-values of a test (genes are correlated). The test is the permutation p in the title.
+
+![12_rrho_mouse__FCX__NIC__Nic-repeated__x__Amyloid.png](12_rrho_mouse__FCX__NIC__Nic-repeated__x__Amyloid.png)
+
+### 11_H1_level2
+H1 (protocol 9.5), level 2: Spearman correlation of the two signatures over all shared genes (dot) and the central 95 % of the same statistic after permuting the nicotine group labels inside the covariate blocks (grey bar). p = two-sided Monte-Carlo permutation p; with few animals the smallest possible p is limited (column Allocations of the table).
+
+![11_H1_level2.png](11_H1_level2.png)
+
+### 12_rrho_L2_mouse__CORTEX__NIC__withdrawal__x__Abeta-inj
+Rank-rank overlap, mouse__CORTEX__NIC__withdrawal__x__Abeta-inj (level 2): four quadrants as in RRHO2 (top row left = same direction up, bottom row right = same direction down; the other two = opposite directions). The map shows where in the two rankings the overlap lies; its values are not p-values of a test (genes are correlated). The test is the permutation p in the title.
+
+![12_rrho_L2_mouse__CORTEX__NIC__withdrawal__x__Abeta-inj.png](12_rrho_L2_mouse__CORTEX__NIC__withdrawal__x__Abeta-inj.png)
+
+### 12_rrho_L2_rat__HIPPOCAMPUS__NIC__chronic__x__AD-all
+Rank-rank overlap, rat__HIPPOCAMPUS__NIC__chronic__x__AD-all (level 2): four quadrants as in RRHO2 (top row left = same direction up, bottom row right = same direction down; the other two = opposite directions). The map shows where in the two rankings the overlap lies; its values are not p-values of a test (genes are correlated). The test is the permutation p in the title.
+
+![12_rrho_L2_rat__HIPPOCAMPUS__NIC__chronic__x__AD-all.png](12_rrho_L2_rat__HIPPOCAMPUS__NIC__chronic__x__AD-all.png)
+
+### 12_rrho_L2_rat__HIPPOCAMPUS__NIC__chronic__x__ICV-STZ
+Rank-rank overlap, rat__HIPPOCAMPUS__NIC__chronic__x__ICV-STZ (level 2): four quadrants as in RRHO2 (top row left = same direction up, bottom row right = same direction down; the other two = opposite directions). The map shows where in the two rankings the overlap lies; its values are not p-values of a test (genes are correlated). The test is the permutation p in the title.
+
+![12_rrho_L2_rat__HIPPOCAMPUS__NIC__chronic__x__ICV-STZ.png](12_rrho_L2_rat__HIPPOCAMPUS__NIC__chronic__x__ICV-STZ.png)
+
+### 12_rrho_L2_mouse__MIDBRAIN-BRAINSTEM__NIC__chronic__x__AD-all
+Rank-rank overlap, mouse__MIDBRAIN-BRAINSTEM__NIC__chronic__x__AD-all (level 2): four quadrants as in RRHO2 (top row left = same direction up, bottom row right = same direction down; the other two = opposite directions). The map shows where in the two rankings the overlap lies; its values are not p-values of a test (genes are correlated). The test is the permutation p in the title.
+
+![12_rrho_L2_mouse__MIDBRAIN-BRAINSTEM__NIC__chronic__x__AD-all.png](12_rrho_L2_mouse__MIDBRAIN-BRAINSTEM__NIC__chronic__x__AD-all.png)
+
+### 11_H1_level3
+H1 (protocol 9.5), level 3: Spearman correlation of the two signatures over all shared genes (dot) and the central 95 % of the same statistic after permuting the nicotine group labels inside the covariate blocks (grey bar). p = two-sided Monte-Carlo permutation p; with few animals the smallest possible p is limited (column Allocations of the table).
+
+![11_H1_level3.png](11_H1_level3.png)
+
+### 12_rrho_L3_rat__BRAIN__NIC__chronic__x__AD-all
+Rank-rank overlap, rat__BRAIN__NIC__chronic__x__AD-all (level 3): four quadrants as in RRHO2 (top row left = same direction up, bottom row right = same direction down; the other two = opposite directions). The map shows where in the two rankings the overlap lies; its values are not p-values of a test (genes are correlated). The test is the permutation p in the title.
+
+![12_rrho_L3_rat__BRAIN__NIC__chronic__x__AD-all.png](12_rrho_L3_rat__BRAIN__NIC__chronic__x__AD-all.png)
+
+### 12_rrho_L3_rat__BRAIN__NIC__chronic__x__ICV-STZ
+Rank-rank overlap, rat__BRAIN__NIC__chronic__x__ICV-STZ (level 3): four quadrants as in RRHO2 (top row left = same direction up, bottom row right = same direction down; the other two = opposite directions). The map shows where in the two rankings the overlap lies; its values are not p-values of a test (genes are correlated). The test is the permutation p in the title.
+
+![12_rrho_L3_rat__BRAIN__NIC__chronic__x__ICV-STZ.png](12_rrho_L3_rat__BRAIN__NIC__chronic__x__ICV-STZ.png)
+
+### 12_rrho_L3_mouse__BRAIN__NIC__withdrawal__x__Amyloid
+Rank-rank overlap, mouse__BRAIN__NIC__withdrawal__x__Amyloid (level 3): four quadrants as in RRHO2 (top row left = same direction up, bottom row right = same direction down; the other two = opposite directions). The map shows where in the two rankings the overlap lies; its values are not p-values of a test (genes are correlated). The test is the permutation p in the title.
+
+![12_rrho_L3_mouse__BRAIN__NIC__withdrawal__x__Amyloid.png](12_rrho_L3_mouse__BRAIN__NIC__withdrawal__x__Amyloid.png)
+

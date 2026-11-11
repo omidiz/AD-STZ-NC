@@ -92,5 +92,19 @@ pathways (F2, gene sets)
 levels 2 and 3 (secondary)
    10_level2.png
    10_level3.png
+H1 (rank-rank overlap, permutation)
+   11_H1_level1.png
+   12_rrho_rat__HIP__NIC__Nic-repeated__x__ICV-STZ.png
+   12_rrho_mouse__FCX__NIC__Nic-repeated__x__Tau.png
+   12_rrho_mouse__FCX__NIC__Nic-repeated__x__Amyloid.png
+   11_H1_level2.png
+   12_rrho_L2_mouse__CORTEX__NIC__withdrawal__x__Abeta-inj.png
+   12_rrho_L2_rat__HIPPOCAMPUS__NIC__chronic__x__AD-all.png
+   12_rrho_L2_rat__HIPPOCAMPUS__NIC__chronic__x__ICV-STZ.png
+   12_rrho_L2_mouse__MIDBRAIN-BRAINSTEM__NIC__chronic__x__AD-all.png
+   11_H1_level3.png
+   12_rrho_L3_rat__BRAIN__NIC__chronic__x__AD-all.png
+   12_rrho_L3_rat__BRAIN__NIC__chronic__x__ICV-STZ.png
+   12_rrho_L3_mouse__BRAIN__NIC__withdrawal__x__Amyloid.png
 
-Written: /kaggle/temp/AD-STZ-NC/analysis/rodent/report/ (86 figures + README.md)
+Written: /kaggle/temp/AD-STZ-NC/analysis/rodent/report/ (99 figures + README.md)
