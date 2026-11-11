@@ -62,8 +62,9 @@ gpl_map <- function(gpl) {  # probe ID -> gene label (symbol, else Entrez ID or 
       else if (!is.na(c <- pick("^mirna_id$|^mirna$"))) tab[[c]]
       else if (!is.na(c <- pick("^(gb_acc|gb_list|refseq|accession)$"))) first_acc(sub("[,; ].*", "", tab[[c]]))
       else if (mean(grepl("^[0-9]+_(at|st)$", tab$ID)) > 0.8) sub("_(at|st)$", "", tab$ID)  # Entrez-based custom CDF
-      else if (mean(grepl("[A-Za-z]", tab$ID) & !grepl("^[0-9]+$", tab$ID)) > 0.8 && !any(grepl("_at$|^ILMN_|^A_5", head(tab$ID, 50)))) tab$ID
-      else next  # the IDs themselves are gene symbols (e.g. ORF-only tables)
+      else if (mean(grepl("[A-Za-z]", tab$ID) & !grepl("^[0-9]+$", tab$ID)) > 0.8 && mean(grepl("_at$|^ILMN_|^A_[0-9]+_P", tab$ID)) < 0.1) tab$ID
+      else next  # the IDs themselves are gene symbols (e.g. ORF-only tables); probe IDs (Affymetrix, Illumina, Agilent) never are.
+      # (the earlier test looked at the first 50 IDs only: Agilent tables start with control spots, so GPL15690 probe IDs passed as genes)
     sym <- trimws(sub("///.*", "", sym))
     ok <- !is.na(sym) & sym != "" & sym != "---"
     return(setNames(sym[ok], tab$ID[ok]))

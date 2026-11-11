@@ -1,0 +1,5 @@
+Cell_id	Reason	Date
+GSE217885__c1	genotype labels do not agree with the data: one sample labelled 5xFAD shows no transgene-driven Thy1/App rise and no plaque-response genes (2 v 3 animals; SMALLN)	2026-11-11
+GSE217885__c2	genotype labels do not agree with the data: both samples labelled WT show the 5xFAD pattern (Thy1/App rise, Cst7, Clec7a, Itgax) and one labelled 5xFAD does not	2026-11-11
+GSE158995__c1	the deposited table holds circRNA back-splice counts (genomic coordinates), not gene counts	2026-11-11
+GSE129015__c1	array rows are probe IDs without gene annotation (GPL15690); probably the same animals as GSE129051 (same laboratory, AD-1..3 v 3 controls, consecutive accessions)	2026-11-11

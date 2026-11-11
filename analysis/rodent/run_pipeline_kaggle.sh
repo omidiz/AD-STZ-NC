@@ -1,6 +1,6 @@
 #!/bin/bash
 # Whole rodent-arm pipeline in one go, for a Kaggle "Save & Run All (Commit)" run (no browser needed; up to 12 h).
-# Steps: environment -> C2b download -> C3b -> C4a / C4c / C4b -> C5 (voom) -> C5b (DESeq2 sensitivity) -> C7 -> C8 (voom, then DESeq2)
+# Steps: environment -> C2b download -> C3b -> C4a / C4c / C4b -> C5 (voom) -> C5b (DESeq2 sensitivity) -> C7 -> C6 audit -> C8 (voom, then DESeq2)
 # -> C9 figures -> git push of the reports and figures.
 # Every step writes its log to /kaggle/working/logs (saved with the notebook version) and the run goes on after a failed step.
 # Usage (from a notebook cell, after cloning the repository into /kaggle/temp/AD-STZ-NC):
@@ -86,6 +86,9 @@ $RS analysis/rodent/C5b_deseq2.R --resume > "$LOG/c5b.log" 2>&1; tail -6 "$LOG/c
 step "C7 signatures"
 python analysis/rodent/C7_signatures.py > "$LOG/c7.log" 2>&1; tail -3 "$LOG/c7.log"
 
+step "C6 audit of the cells (labels, agreement between studies, gene mapping)"
+python analysis/rodent/C6_audit.py > "$LOG/c6.log" 2>&1; tail -30 "$LOG/c6.log"
+
 step "C8 overlap (F1)"
 python analysis/rodent/C8_overlap.py > "$LOG/c8.log" 2>&1; tail -25 "$LOG/c8.log"
 
@@ -105,7 +108,8 @@ git add analysis/rodent/fastq 2>/dev/null
 git add -A analysis/rodent/report 2>/dev/null
 git checkout -- analysis/rodent/C2b_download_log.tsv 2>/dev/null
 for f in C4d_fastq_cells.tsv C3_check.tsv C3_samples.tsv C4a_cells.tsv C4a_samples_qc.tsv C4b_cells.tsv C4c_cells.tsv C5_summary.tsv C7_signatures.tsv \
-         C8_overlap.tsv C8_E1_genes.tsv C5b_deseq2_summary.tsv C7_signatures_deseq2.tsv C8_overlap_deseq2.tsv C8_E1_genes_deseq2.tsv; do
+         C8_overlap.tsv C8_E1_genes.tsv C5b_deseq2_summary.tsv C7_signatures_deseq2.tsv C8_overlap_deseq2.tsv C8_E1_genes_deseq2.tsv \
+         C7_cells.tsv C7_cells_deseq2.tsv C6_audit.tsv; do
   [ -e "analysis/rodent/$f" ] && git add "analysis/rodent/$f"  # one by one: a missing file must not stop the others
 done
 git commit -qm "Rodent pipeline run (Kaggle commit): C3b-C9, DESeq2 sensitivity, figures"

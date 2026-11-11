@@ -9,8 +9,14 @@ Gene IDs of each table are mapped to the species' official symbol (ref/gene_map_
 several rows of one gene -> the row with the highest mean expression; the human one-to-one orthologue is carried along.
 One cell per study in a signature (a study's second cell in the same group is left out and listed).
 
+Cells not used in a signature (audit of 2026-11-11, after the first full run; listed with the reason in C7_cells.tsv):
+  - cells in cell_exclusions.tsv (labels that do not agree with the data, tables that are not gene-level, duplicated animals);
+  - cells flagged SEXCONF by C5 (sex identical to the group: the contrast cannot be told from a sex difference);
+  - cells with fewer than MIN_GENES rows mapped to a gene symbol (targeted panels, miRNA or circRNA tables, unannotated probes).
+Before this, such a cell was still counted in k although it added no gene.
+
 Run (Kaggle / server), from the repository root:   python analysis/rodent/C7_signatures.py
-Outputs: ~/ndad_data/meta/<signature>.tsv.gz ; analysis/rodent/C7_signatures.tsv (commit).
+Outputs: ~/ndad_data/meta/<signature>.tsv.gz ; analysis/rodent/C7_signatures.tsv and C7_cells.tsv (commit both).
 DESeq2 sensitivity (protocol 9.1; after C5b):        python analysis/rodent/C7_signatures.py --de deseq2
   the voom cells are read from de_deseq2.tsv.gz (array / value cells keep de.tsv.gz); outputs ~/ndad_data/meta_deseq2/ and
   analysis/rodent/C7_signatures_deseq2.tsv."""
@@ -22,6 +28,7 @@ from scipy import stats
 HERE = os.path.dirname(os.path.abspath(__file__)) + "/"
 ROOT = HERE + "../../"
 CELLS = os.path.expanduser("~/ndad_data/cells")
+MIN_GENES = 5000  # a genome-wide table maps far more rows than this; panels and non-gene tables map far fewer
 DE = sys.argv[sys.argv.index("--de") + 1] if "--de" in sys.argv else "voom"  # voom (primary) | deseq2 (sensitivity)
 SFX = "" if DE == "voom" else "_" + DE
 OUT = os.path.expanduser("~/ndad_data/meta" + SFX)
@@ -48,16 +55,61 @@ def gene_map(sp):
     return _maps[sp]
 
 
+def to_symbol(ids, key2sym):
+    """Gene IDs of a table -> official symbols (NaN when unknown). After the direct look-up, three repairs for ID forms found in
+    the deposited tables: an Ensembl gene ID inside a composite ID (ENSMUSG00000000001_Gnai3_14679), gene symbols that Excel
+    turned into dates (1-Mar, Sep-02), and composites of several IDs (Gnai3|14679): the first part that is a known key."""
+    k = pd.Series(ids).astype(str).str.strip().str.strip('"').str.replace(r"^([A-Z]{2,}_?\d+)\.\d+$", r"\1", regex=True).str.upper()
+    sym = k.map(key2sym)
+    miss = sym.isna()
+    if miss.any():
+        sym[miss] = k[miss].str.extract(r"(ENS[A-Z]*G\d+)", expand=False).map(key2sym)
+        miss = sym.isna()
+    if miss.any():
+        d1 = k[miss].str.extract(r"^0?(\d{1,2})-(MAR|SEP|DEC)$"); d2 = k[miss].str.extract(r"^(MAR|SEP|DEC)-0?(\d{1,2})$")
+        mon = d1[1].fillna(d2[0]).map({"MAR": "MARCH", "SEP": "SEPT", "DEC": "DEC"}); num = d1[0].fillna(d2[1])
+        sym[miss] = (mon + num).map(key2sym)
+        miss = sym.isna()
+    if miss.any():  # 'A|B' or 'A;B': the first part that is a known key
+        parts = k[miss][k[miss].str.contains(r"[|;,]")].str.split(r"[|;,]+")
+        hit = parts.map(lambda ps: next((key2sym[x] for x in ps if re.search("[A-Z]", x) and x in key2sym), np.nan))
+        sym[hit.index] = hit
+        miss = sym.isna()
+    if miss.any():  # 'prefix_Symbol': only when exactly one part (3+ characters) is a known key (probe IDs such as A_51_P1 are not)
+        parts = k[miss][k[miss].str.contains(r"[_ ]")].str.split(r"[_ ]+")
+        def one(ps):
+            got = {key2sym[x] for x in ps if len(x) >= 3 and re.search("[A-Z]", x) and x in key2sym}
+            return got.pop() if len(got) == 1 else np.nan
+        hit = parts.map(one)
+        sym[hit.index] = hit
+    return sym.values
+
+
+_de = {}
+
+
 def load_de(cid, sp, method="voom"):
+    if cid in _de:
+        return _de[cid]
     f = os.path.join(CELLS, cid, "de_deseq2.tsv.gz")
     use = DE == "deseq2" and method == "voom" and os.path.exists(f)
     d = pd.read_csv(f if use else os.path.join(CELLS, cid, "de.tsv.gz"), sep="\t")
     key2sym, sym2hs = gene_map(sp)
-    k = d.gene.astype(str).str.replace(r"^([A-Z]{2,}_?\d+)\.\d+$", r"\1", regex=True).str.upper()  # ENSMUSG..1 / NM_..2 -> no version
-    d["symbol"] = k.map(key2sym)
+    rows = len(d)
+    d["symbol"] = to_symbol(d.gene, key2sym)
     d = d.dropna(subset=["symbol"]).sort_values("AveExpr", ascending=False).drop_duplicates("symbol")
     d["human"] = d.symbol.map(sym2hs).fillna("")
-    return d.set_index("symbol")
+    d = d.set_index("symbol")
+    d.attrs["rows"] = rows
+    _de[cid] = d
+    return d
+
+
+def z_of(d):
+    """One-sided z of each gene from the smaller of the two one-sided p-values, so that both tails keep their full size
+    (z from P_up alone stopped at -8.2 for strongly lower genes, because P_up is then stored as 1)."""
+    up, down = d.P_up.clip(lower=1e-300), d.P_down.clip(lower=1e-300)
+    return pd.Series(np.where(up <= down, stats.norm.isf(up), -stats.norm.isf(down)), index=d.index)
 
 
 def stouffer(Z, W):
@@ -94,18 +146,39 @@ def main():
     R = R[R.Status == "done"]
     if "Method" not in R:  # summaries written before C5 recorded the method: all were voom
         R["Method"] = "voom"
-    A = C.merge(R[["Cell_id", "Method", "n_control", "n_case", "N_eff"]], on="Cell_id")
+    if "Flag" not in R:
+        R["Flag"] = ""
+    A = C.merge(R[["Cell_id", "Method", "n_control", "n_case", "N_eff", "Flag"]], on="Cell_id")
     A = A[A.Cell_role.str.startswith("Primary")]
-    rows = []
+    X = pd.read_csv(HERE + "cell_exclusions.tsv", sep="\t", dtype=str).fillna("") if os.path.exists(HERE + "cell_exclusions.tsv") else \
+        pd.DataFrame(columns=["Cell_id", "Reason"])
+    excl = dict(zip(X.Cell_id, X.Reason))
+    rows, cellrows = [], []
     for (sp, tis, arm, cls), g in A.groupby(["Sp", "Tissue_code", "Arm", "Class"]):
-        g = g.sort_values("N_eff", key=lambda x: -x.astype(float))
-        left = g[g.duplicated("StudyKey")]; g = g.drop_duplicates("StudyKey")
         name = f"{sp}__{tis}__{arm}__{cls}".replace("/", "-")
+        why = {}
+        for r in g.itertuples():  # cells that cannot enter a signature
+            d = load_de(r.Cell_id, sp, r.Method)
+            why[r.Cell_id] = ("excluded: " + excl[r.Cell_id]) if r.Cell_id in excl else "SEXCONF: sex identical to the group" \
+                if "SEXCONF" in r.Flag else f"fewer than {MIN_GENES} rows mapped to genes" if len(d) < MIN_GENES else ""
+        g = g.sort_values("N_eff", key=lambda x: -x.astype(float))
+        ok = g[g.Cell_id.map(why) == ""]
+        left = ok[ok.duplicated("StudyKey")]; use_cells = ok.drop_duplicates("StudyKey")
+        for r in g.itertuples():
+            d = load_de(r.Cell_id, sp, r.Method)
+            cellrows.append({"Cell_id": r.Cell_id, "Signature": name, "Study": r.StudyKey, "Method": r.Method, "N_eff": r.N_eff,
+                             "Rows": d.attrs["rows"], "Genes_mapped": len(d), "Mapped_share": round(len(d) / max(d.attrs["rows"], 1), 3),
+                             "Used": "yes" if r.Cell_id in set(use_cells.Cell_id) else "no",
+                             "Reason": why[r.Cell_id] or ("" if r.Cell_id in set(use_cells.Cell_id) else "second cell of the same study")})
+        not_used = g[g.Cell_id.map(why) != ""]
+        g = use_cells
+        if not len(g):
+            print(f"{name:45s} no usable cell: signature not made", flush=True)
+            continue
         D = {r.Cell_id: load_de(r.Cell_id, sp, r.Method) for r in g.itertuples()}
         genes = sorted(set().union(*[d.index for d in D.values()]))
         cols = list(D)
-        P_up = pd.DataFrame({c: D[c].P_up for c in cols}).reindex(genes)
-        Zi = pd.DataFrame(stats.norm.isf(P_up.clip(1e-300, 1 - 1e-16)), index=genes, columns=cols)
+        Zi = pd.DataFrame({c: z_of(D[c]) for c in cols}).reindex(genes)
         w = np.sqrt(g.set_index("Cell_id").N_eff.astype(float).reindex(cols).values)
         Z, kg = stouffer(Zi.values, np.tile(w, (len(genes), 1)))
         p = 2 * stats.norm.sf(np.abs(Z))
@@ -131,7 +204,7 @@ def main():
         out.to_csv(os.path.join(OUT, name + ".tsv.gz"), sep="\t", index=False, compression="gzip")
         rows.append({"Signature": name, "Species": sp, "Tissue": tis, "Arm": arm, "Class": cls, "k": k,
                      "k_label": "single-study" if k == 1 else "cautious (k=2)" if k == 2 else "k>=3",
-                     "Cells": ";".join(cols), "Left_out_same_study": ";".join(left.Cell_id),
+                     "Cells": ";".join(cols), "Left_out_same_study": ";".join(left.Cell_id), "Not_used": ";".join(not_used.Cell_id),
                      "N_eff_total": round(float(g.N_eff.astype(float).sum()), 1), "Genes": int(use.sum()),
                      "FDR05": int(np.nansum(fdr < 0.05)), "FDR05_up": int(np.nansum((fdr < 0.05) & (Z > 0))),
                      "FDR05_down": int(np.nansum((fdr < 0.05) & (Z < 0))),
@@ -140,6 +213,7 @@ def main():
         print(f"{name:45s} k={k:3d}  genes={int(use.sum()):6d}  FDR<0.05: {rows[-1]['FDR05']}", flush=True)
     S = pd.DataFrame(rows)
     S.to_csv(HERE + f"C7_signatures{SFX}.tsv", sep="\t", index=False)
+    pd.DataFrame(cellrows).to_csv(HERE + f"C7_cells{SFX}.tsv", sep="\t", index=False)  # every primary cell: mapped genes, used or why not
     print(f"\nWritten: {HERE}C7_signatures{SFX}.tsv ({len(S)} signatures; DE = {DE})")
 
 

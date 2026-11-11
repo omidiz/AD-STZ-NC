@@ -8,6 +8,11 @@
 #   candidates  = sex and pregnancy (when the sample sheet gives them) + the covariates named in the cell's C3 note (age/time, batch/cohort/experiment/prep, strain)
 #   a candidate is used only if it has >= 2 levels, is not identical to the group, keeps the design full rank
 #   and leaves >= 2 residual degrees of freedom; otherwise it is dropped and the reason is written to the summary.
+# Sex (added 2026-11-11, after the audit of the first full run; a change made after results were seen):
+#   when GEO gives no sex for the samples, sex is read from the data (Xist v Y-linked genes) and used as the sex covariate under the
+#   same rules. A cell whose sex (GEO or data) is identical to the group cannot be adjusted: it is flagged SEXCONF in the summary and
+#   left out of the signatures by C7 (e.g. GSE211983: all nicotine animals female, all water animals male).
+#   The covariates actually used are written to <cell>/covariates.tsv, so that C5b (DESeq2) uses the same ones.
 # Outlier flags from C4a are not used to drop samples here (sensitivity analysis later).
 #
 # Run (Kaggle / server), from the repository root, with R + limma + edgeR available:
@@ -54,6 +59,31 @@ covariate <- function(chars, keypat) {  # first characteristic whose key matches
   factor(v)
 }
 
+# Sex-linked genes as symbols, Ensembl IDs (mouse, rat) and Entrez IDs (mouse, rat); composite IDs (ENSMUSG.._Xist_213742) match too.
+XKEY <- c("XIST", "ENSMUSG00000086503", "213742", "100911498")
+YKEY <- c("DDX3Y", "KDM5D", "UTY", "EIF2S3Y", "ENSMUSG00000069045", "ENSMUSG00000056673", "ENSMUSG00000068457", "ENSMUSG00000069049",
+          "26900", "20592", "22290", "26908", "ENSRNOG00000057231", "ENSRNOG00000060496", "ENSRNOG00000060617", "ENSRNOG00000060048",
+          "100312982", "100312983", "100310845", "100312984")
+sex_rows <- function(ids, keys) grepl(paste0("(^|[_|;])(", paste(keys, collapse = "|"), ")($|[_|;])"), toupper(sub("\\.\\d+$", "", ids)))
+
+sex_from_data <- function(X, counts) {  # "M" / "F" / "?" per sample; NULL when the table holds no sex-linked genes
+  xi <- sex_rows(rownames(X), XKEY); yi <- sex_rows(rownames(X), YKEY)
+  if (counts) {  # counts per million of Xist and of the Y-linked genes
+    if (!any(yi) && !any(xi)) return(NULL)
+    lib <- colSums(X); y <- colSums(X[yi, , drop = FALSE]) / lib * 1e6
+    x <- if (any(xi)) colSums(X[xi, , drop = FALSE]) / lib * 1e6 else rep(NA_real_, ncol(X))
+    if (all(is.na(x))) return(ifelse(y > 5, "M", ifelse(y < 1 & any(y > 5), "F", "?")))  # no Xist row (rat Ensembl): Y genes only
+    # ratio rules: total-RNA libraries give females a Y-gene background of up to ~40 CPM (reads of the X homologues), next to
+    # Xist > 600 CPM; males have Xist near 0 and Y genes > 100 CPM. Mixed pools and weak samples stay "?"
+    return(ifelse(y > 5 & y > 4 * x, "M", ifelse(x > 10 & x > 10 * y, "F", "?")))
+  }
+  if (!any(xi) || !any(yi)) return(NULL)  # log-scale values: Xist minus Y genes, two sexes when the samples split by a clear gap
+  if (max(X, na.rm = TRUE) > 50) X <- log2(pmax(as.matrix(X), 0) + 1)  # ppm / FPKM tables are put on log2 first (as below)
+  d <- colMeans(X[xi, , drop = FALSE]) - colMeans(X[yi, , drop = FALSE]); o <- sort(d); gaps <- diff(o)
+  if (!length(gaps) || max(gaps) < 2) return(rep("one", ncol(X)))
+  ifelse(d > mean(o[which.max(gaps) + 0:1]), "F", "M")
+}
+
 one_cell <- function(cid) {
   d <- file.path(cells_dir, cid)
   out <- file.path(d, "de.tsv.gz")
@@ -72,17 +102,27 @@ one_cell <- function(cid) {
     if (grepl("\\bage\\b|time|month|mo\\b|wk\\b|mpi", note)) cand <- c(cand, age = "^(age|time)")
     if (grepl("batch|cohort|experiment|prep", note)) cand <- c(cand, batch = "batch|cohort|experiment|prep")
     if (grepl("strain|background|f1|cross", note)) cand <- c(cand, strain = "strain|background")
-    design <- model.matrix(~ group); used <- c(); dropped <- c()
+    design <- model.matrix(~ group); used <- c(); dropped <- c(); sex_src <- ""; flag <- c(); covs <- data.frame(Sample = colnames(X))
     for (nm in names(cand)) {
       f <- if (all(S$GEO_char == "")) NULL else covariate(S$GEO_char, cand[[nm]])
+      if (nm == "sex") {
+        if (!is.null(f)) sex_src <- "GEO" else {  # no sex in GEO: read it from the data
+          sx <- sex_from_data(X, counts)
+          if (!is.null(sx) && any(sx == "?")) dropped <- c(dropped, paste0("sex(data):unclear in ", sum(sx == "?"), " samples"))
+          else if (!is.null(sx) && all(c("M", "F") %in% sx)) { f <- factor(sx); sex_src <- "data" }
+        }
+      }
       if (is.null(f)) { if (!nm %in% c("sex", "pregnancy")) dropped <- c(dropped, paste0(nm, ":not in GEO")); next }
       if (nlevels(f) < 2) next
-      if (all(table(f, group) %in% c(0, as.vector(table(group))))) { dropped <- c(dropped, paste0(nm, ":same as group")); next }
+      if (all(table(f, group) %in% c(0, as.vector(table(group))))) {
+        dropped <- c(dropped, paste0(nm, ":same as group")); if (nm == "sex") flag <- c(flag, "SEXCONF"); next
+      }
       d2 <- cbind(design, model.matrix(~ f)[, -1, drop = FALSE])
       if (qr(d2)$rank < ncol(d2) || nrow(d2) - ncol(d2) < 2) { dropped <- c(dropped, paste0(nm, ":not estimable")); next }
       colnames(d2)[(ncol(design) + 1):ncol(d2)] <- paste0(nm, "_", seq_len(ncol(d2) - ncol(design)))
-      design <- d2; used <- c(used, nm)
+      design <- d2; used <- c(used, nm); covs[[nm]] <- as.character(f)
     }
+    write.table(covs, file.path(d, "covariates.tsv"), sep = "\t", quote = FALSE, row.names = FALSE)  # read by C5b
     if (counts) {
       y <- DGEList(as.matrix(X), group = group)
       keep <- filterByExpr(y, group = group)
@@ -109,9 +149,11 @@ one_cell <- function(cid) {
     data.frame(Cell_id = cid, Method = method, n_control = n0, n_case = n1, N_eff = round(4 / (1 / n0 + 1 / n1), 2),
                Genes_tested = nrow(tab), Covariates = paste(used, collapse = ";"),
                Dropped = paste(c(dropped, if (any(empty)) paste0("samples with empty column:", sum(empty))), collapse = ";"),
-               FDR05 = sum(tab$FDR < 0.05), pi0 = round(propTrueNull(tab$P), 3), Status = "done")
+               FDR05 = sum(tab$FDR < 0.05), pi0 = round(propTrueNull(tab$P), 3), Sex_source = sex_src,
+               Flag = paste(flag, collapse = ";"), Status = "done")
   }, error = function(e) data.frame(Cell_id = cid, Method = "", n_control = NA, n_case = NA, N_eff = NA, Genes_tested = NA,
-                                    Covariates = "", Dropped = "", FDR05 = NA, pi0 = NA, Status = paste("ERROR", conditionMessage(e))))
+                                    Covariates = "", Dropped = "", FDR05 = NA, pi0 = NA, Sex_source = "", Flag = "",
+                                    Status = paste("ERROR", conditionMessage(e))))
   if (res$Status == "done") saveRDS(res, file.path(d, "de_summary.rds"))
   res
 }

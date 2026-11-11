@@ -60,7 +60,9 @@ one_cell <- function(i) {
     group <- factor(S$Group, levels = c("control", "case"))
     cd <- data.frame(group = group, row.names = colnames(X))
     used <- strsplit(C5$Covariates[i], ";")[[1]]; used <- used[used != ""]
-    for (nm in used) cd[[nm]] <- covariate(S$GEO_char, PAT[[nm]])
+    cf <- file.path(d, "covariates.tsv")  # the covariates C5 used (sex may come from the data, not from GEO)
+    cv <- if (file.exists(cf)) read.delim(cf, colClasses = "character") else NULL
+    for (nm in used) cd[[nm]] <- if (!is.null(cv) && nm %in% names(cv)) factor(cv[[nm]][match(colnames(X), cv$Sample)]) else covariate(S$GEO_char, PAT[[nm]])
     y <- DGEList(as.matrix(X), group = group)
     keep <- filterByExpr(y, group = group)
     M <- round(as.matrix(X[keep, , drop = FALSE]))
