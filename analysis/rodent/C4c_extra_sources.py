@@ -4,6 +4,9 @@
   PMID:39289039  mPFC, DDBJ GEA E-GEAD-693: RSEM gene count matrix (nicotine_STAR_genes_count_matrix.tsv).
                  Columns trim_N_SN follow the sample order of the GEA sample sheet (A1..A6, B1..B6, C1..C6, D1..D6 = S1..S24;
                  the sheet's own @@N@@ labels confirm it). Cell 1 = 18 d (C, D), cell 2 = 3 d (A, B); sex from the sheet.
+                 The matrix and the sample sheet are kept in analysis/rodent/extra_sources/E-GEAD-693/ (copied unchanged from
+                 E-GEAD-693.processed.zip and E-GEAD-693.sdrf.txt on 2026-11-11) and read from there: the DDBJ server could not
+                 be reached in the 2026-11-11 run and both cells were lost. Without the copy they are downloaded.
   SUPP:eLife24771-HIP  hippocampus, eLife 2017;6:e24771 supplementary file 1 (per-animal ppm/FPKM, no raw reads):
                  offspring of control (TA) fathers, naive (sheet Hippocampus_naive, TA_naive) v chronic nicotine
                  (sheet Hippocampus_chronic, TA_chronic). Processed values: analysed on log2(x + 1) with limma-trend (C5b).
@@ -19,6 +22,7 @@ HERE = os.path.dirname(os.path.abspath(__file__)) + "/"
 RAW = os.path.expanduser("~/ndad_data/raw")
 OUT = os.path.expanduser("~/ndad_data/cells")
 GEA = "https://ddbj.nig.ac.jp/public/ddbj_database/gea/experiment/E-GEAD-000/E-GEAD-693/"
+GEA_COPY = HERE + "extra_sources/E-GEAD-693/"
 ELIFE = "https://cdn.elifesciences.org/articles/24771/elife-24771-supp1-v2.xlsx"
 
 
@@ -49,9 +53,15 @@ def write_cell(cid, M, groups, chars, kind):
 
 
 def ddbj():
-    z = zipfile.ZipFile(fetch(GEA + "E-GEAD-693.processed.zip", f"{RAW}/E-GEAD-693/E-GEAD-693.processed.zip"))
-    X = pd.read_csv(io.BytesIO(z.read("nicotine_STAR_genes_count_matrix.tsv")), sep="\t", index_col=0)
-    sd = pd.read_csv(fetch(GEA + "E-GEAD-693.sdrf.txt", f"{RAW}/E-GEAD-693/E-GEAD-693.sdrf.txt"), sep="\t", dtype=str)
+    m, sheet = GEA_COPY + "nicotine_STAR_genes_count_matrix.tsv.gz", GEA_COPY + "E-GEAD-693.sdrf.txt"
+    if os.path.exists(m) and os.path.exists(sheet):
+        print("E-GEAD-693: copy in the repository used")
+    else:
+        z = zipfile.ZipFile(fetch(GEA + "E-GEAD-693.processed.zip", f"{RAW}/E-GEAD-693/E-GEAD-693.processed.zip"))
+        m = io.BytesIO(z.read("nicotine_STAR_genes_count_matrix.tsv"))
+        sheet = fetch(GEA + "E-GEAD-693.sdrf.txt", f"{RAW}/E-GEAD-693/E-GEAD-693.sdrf.txt")
+    X = pd.read_csv(m, sep="\t", index_col=0)
+    sd = pd.read_csv(sheet, sep="\t", dtype=str)
     sd["name"] = sd["Source Name"].str.replace(r"^@@\d+@@", "", regex=True)
     sd["S"] = range(1, len(sd) + 1)  # sheet order = sample number S1..S24
     col = {int(re.search(r"_S(\d+)_", c).group(1)): c for c in X.columns}
