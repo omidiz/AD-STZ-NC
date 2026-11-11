@@ -1,8 +1,18 @@
-18:38:40 salmon 1.10.0
-18:38:40 47 samples still to quantify in 23 unfinished cells; this notebook (p123_s2of9): 3
-18:38:45 building salmon index mouse
-18:41:59 index ready mouse
-18:54:55 GSE104775::GSM2807668                    done mapped 91.07% 417 s  [1/3 samples, 0.3 h]
-20:14:55 GSE236683::GSM7567518                    done mapped 39.49% 4794 s  [2/3 samples, 1.6 h]
-20:44:17 GSE314708::GSM9409600                    done mapped 40.54% 1757 s  [3/3 samples, 2.1 h]
-20:44:19 finished: 3 of 3 samples of this notebook quantified
+14:24:43 salmon 1.10.0
+14:24:43 58 samples still to quantify in 6 unfinished cells; this notebook (p123_s2of9): 7
+14:24:50 building salmon index mouse
+14:28:04 index ready mouse
+14:49:53 GSE237258::GSM7597934                    done mapped 28.67% 1144 s  [1/7 samples, 0.4 h]
+15:12:07 GSE237258::GSM7597951                    done mapped 51.55% 1331 s  [2/7 samples, 0.8 h]
+To https://github.com/omidiz/AD-STZ-NC.git
+ ! [remote rejected] protocol-nd-ad-v1 -> protocol-nd-ad-v1 (cannot lock ref 'refs/heads/protocol-nd-ad-v1': is at 61b326a727ff7fd1cb78697f11f59b183d0dd86f but expected d33c659d67c6540bcb1fb45132969de6945af50e)
+error: failed to push some refs to 'https://github.com/omidiz/AD-STZ-NC.git'
+15:52:26 GSE237258::GSM7597980                    done mapped 33.18% 2409 s  [3/7 samples, 1.5 h]
+15:59:49 GSE333191::GSM9758703                    done mapped 88.72% 440 s  [4/7 samples, 1.6 h]
+To https://github.com/omidiz/AD-STZ-NC.git
+ ! [remote rejected] protocol-nd-ad-v1 -> protocol-nd-ad-v1 (cannot lock ref 'refs/heads/protocol-nd-ad-v1': is at bff5176bd42e690f790169b1fa33fc7478af78e0 but expected 3789a53cf0cc9bae336fc778a6d963f22c55874a)
+error: failed to push some refs to 'https://github.com/omidiz/AD-STZ-NC.git'
+16:07:32 GSE333191::GSM9758704                    done mapped 92.34% 441 s  [5/7 samples, 1.7 h]
+16:15:43 GSE333191::GSM9758701                    done mapped 92.37% 489 s  [6/7 samples, 1.9 h]
+16:24:42 GSE333191::GSM9758708                    done mapped 91.89% 536 s  [7/7 samples, 2.0 h]
+16:24:44 finished: 7 of 7 samples of this notebook quantified
