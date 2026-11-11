@@ -1,57 +1,16 @@
-06:31:05 salmon 1.10.0
-06:31:05 421 samples still to quantify in 23 unfinished cells; this notebook (p123_s8of9): 47
-06:31:09 building salmon index rat
-06:31:13 building salmon index mouse
-06:35:55 index ready rat
-06:37:19 index ready mouse
-06:48:20 PRJNA1533848::SRR40811350                done mapped 89.31% 660 s  [1/47 samples, 0.3 h]
-07:00:25 PRJNA1533848::SRR40811348                done mapped 88.62% 721 s  [2/47 samples, 0.5 h]
-07:12:52 PRJNA1533848::SRR40811295                done mapped 88.93% 744 s  [3/47 samples, 0.7 h]
-07:25:34 PRJNA1533848::SRR40811392                done mapped 88.53% 758 s  [4/47 samples, 0.9 h]
-07:39:43 PRJNA1533848::SRR40811376                done mapped 88.78% 846 s  [5/47 samples, 1.1 h]
-07:55:03 PRJNA1533848::SRR40811322                done mapped 88.05% 916 s  [6/47 samples, 1.4 h]
-08:19:59 GSE117069::GSM3270024                    done mapped 86.66% 1492 s  [7/47 samples, 1.8 h]
-08:38:14 GSE117069::GSM3270014                    done mapped 89.27% 1091 s  [8/47 samples, 2.1 h]
-09:12:02 GSE117069::GSM3270025                    done mapped 90.88% 2023 s  [9/47 samples, 2.7 h]
-To https://github.com/omidiz/AD-STZ-NC.git
- ! [rejected]        protocol-nd-ad-v1 -> protocol-nd-ad-v1 (fetch first)
-error: failed to push some refs to 'https://github.com/omidiz/AD-STZ-NC.git'
-hint: Updates were rejected because the remote contains work that you do not
-hint: have locally. This is usually caused by another repository pushing to
-hint: the same ref. If you want to integrate the remote changes, use
-hint: 'git pull' before pushing again.
-hint: See the 'Note about fast-forwards' in 'git push --help' for details.
-09:18:33 GSE47474::GSM1150725                     done mapped 69.03% 375 s  [10/47 samples, 2.8 h]
-09:24:59 GSE47474::GSM1150722                     done mapped 70.17% 382 s  [11/47 samples, 2.9 h]
-09:39:43 PRJNA1533848::SRR40811359                done mapped 90.07% 881 s  [12/47 samples, 3.1 h]
-09:54:08 PRJNA1533848::SRR40811353                done mapped 89.7% 860 s  [13/47 samples, 3.4 h]
-09:57:32 download retry SRR6154599_2.fastq.gz MD5 mismatch SRR6154599_2.fastq.gz
-09:58:00 download retry SRR6154599_2.fastq.gz MD5 mismatch SRR6154599_2.fastq.gz
-09:58:47 download retry SRR6154599_2.fastq.gz MD5 mismatch SRR6154599_2.fastq.gz
-09:59:51 download retry SRR6154599_2.fastq.gz MD5 mismatch SRR6154599_2.fastq.gz
-10:01:17 GSE104775::GSM2807649                    done mapped 91.99% 424 s  [14/47 samples, 3.5 h]
-10:08:47 GSE104775::GSM2807608                    done mapped 91.56% 446 s  [15/47 samples, 3.6 h]
-10:08:50 GSE104775::GSM2807628                    ERROR download failed: https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR615/009/SRR6154599/SRR6154599_2.fastq.gz mapped %  s  [15/47 samples, 3.6 h]
-10:13:28 GSE110741::GSM3015661                    done mapped 81.21% 275 s  [16/47 samples, 3.7 h]
-10:18:00 GSE110741::GSM3015678                    done mapped 80.43% 269 s  [17/47 samples, 3.8 h]
-10:21:45 GSE115437::GSM4430169                    done mapped 59.02% 221 s  [18/47 samples, 3.8 h]
-10:25:52 GSE115437::GSM3178259                    done mapped 62.52% 244 s  [19/47 samples, 3.9 h]
-10:48:15 GSE129586::GSM3716721                    done mapped 55.69% 1339 s  [20/47 samples, 4.3 h]
-11:11:26 GSE129586::GSM3716725                    done mapped 54.32% 1388 s  [21/47 samples, 4.7 h]
-11:37:55 GSE129586::GSM3716722                    done mapped 62.36% 1584 s  [22/47 samples, 5.1 h]
-12:05:26 GSE132177::GSM3852191                    done mapped 68.52% 1646 s  [23/47 samples, 5.6 h]
-12:45:47 GSE132177::GSM3852164                    done mapped 65.43% 2417 s  [24/47 samples, 6.2 h]
-13:28:02 GSE132177::GSM3852170                    done mapped 65.55% 2531 s  [25/47 samples, 6.9 h]
-13:51:43 GSE169686::GSM5212298                    done mapped 90.29% 1416 s  [26/47 samples, 7.3 h]
-14:15:09 GSE169686::GSM5212263                    done mapped 92.31% 1401 s  [27/47 samples, 7.7 h]
-14:39:03 GSE169686::GSM5212275                    done mapped 91.82% 1429 s  [28/47 samples, 8.1 h]
-15:03:11 GSE169686::GSM5212252                    done mapped 92.0% 1442 s  [29/47 samples, 8.5 h]
-15:26:47 GSE169686::GSM5212250                    done mapped 91.95% 1408 s  [30/47 samples, 8.9 h]
-15:54:01 GSE169686::GSM5212312                    done mapped 89.81% 1630 s  [31/47 samples, 9.4 h]
-16:03:51 GSE186414::GSM5651359                    done mapped 86.75% 585 s  [32/47 samples, 9.5 h]
-16:32:12 GSE198667::GSM5954672                    done mapped 85.67% 1697 s  [33/47 samples, 10.0 h]
-17:01:49 GSE198667::GSM5954662                    done mapped 84.54% 1772 s  [34/47 samples, 10.5 h]
-17:01:52 time budget reached: no new downloads
-17:19:25 GSE223840::GSM6997721                    done mapped 78.02% 1052 s  [35/47 samples, 10.8 h]
-17:38:38 GSE223840::GSM6997704                    done mapped 78.96% 1150 s  [36/47 samples, 11.1 h]
-17:38:41 finished: 36 of 47 samples of this notebook quantified
+18:36:25 salmon 1.10.0
+18:36:25 47 samples still to quantify in 23 unfinished cells; this notebook (p123_s8of9): 11
+18:36:46 building salmon index mouse
+18:39:57 index ready mouse
+18:53:07 GSE104775::GSM2807628                    done mapped 91.04% 328 s  [1/11 samples, 0.3 h]
+19:08:03 GSE223840::GSM6997665                    done mapped 85.04% 837 s  [2/11 samples, 0.5 h]
+19:27:31 GSE223840::GSM6997711                    done mapped 80.5% 1165 s  [3/11 samples, 0.9 h]
+19:44:30 GSE223840::GSM6997675                    done mapped 90.1% 1017 s  [4/11 samples, 1.1 h]
+20:09:27 GSE223840::GSM6997717                    done mapped 79.97% 1494 s  [5/11 samples, 1.6 h]
+20:58:34 GSE236683::GSM7567517                    done mapped 40.3% 2944 s  [6/11 samples, 2.4 h]
+22:00:51 GSE236683::GSM7567515                    done mapped 48.36% 3734 s  [7/11 samples, 3.4 h]
+22:40:42 GSE272744::GSM8410027                    done mapped 40.28% 2388 s  [8/11 samples, 4.1 h]
+23:20:42 GSE272744::GSM8410026                    done mapped 47.11% 2398 s  [9/11 samples, 4.7 h]
+23:48:27 GSE314708::GSM9409599                    done mapped 41.25% 1662 s  [10/11 samples, 5.2 h]
+00:17:06 GSE314708::GSM9409603                    done mapped 41.08% 1717 s  [11/11 samples, 5.7 h]
+00:17:08 finished: 11 of 11 samples of this notebook quantified
