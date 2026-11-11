@@ -10,10 +10,12 @@ several rows of one gene -> the row with the highest mean expression; the human 
 One cell per study in a signature (a study's second cell in the same group is left out and listed).
 
 Cells not used in a signature (audit of 2026-11-11, after the first full run; listed with the reason in C7_cells.tsv):
-  - cells in cell_exclusions.tsv (labels that do not agree with the data, tables that are not gene-level, duplicated animals);
-  - cells flagged SEXCONF by C5 (sex identical to the group: the contrast cannot be told from a sex difference);
+  - cells in cell_exclusions.tsv (tables that are not gene-level);
   - cells with fewer than MIN_GENES rows mapped to a gene symbol (targeted panels, miRNA or circRNA tables, unannotated probes).
 Before this, such a cell was still counted in k although it added no gene.
+Kept by the researcher's decision of 2026-11-11 (they stay in the signatures and are only flagged in C6_audit.tsv):
+cells whose sex is identical to the group (SEXCONF, e.g. GSE211983), GSE217885 (genotype labels that do not agree with the
+data), and GSE129015 next to GSE129051 as two studies.
 
 Run (Kaggle / server), from the repository root:   python analysis/rodent/C7_signatures.py
 Outputs: ~/ndad_data/meta/<signature>.tsv.gz ; analysis/rodent/C7_signatures.tsv and C7_cells.tsv (commit both).
@@ -159,8 +161,8 @@ def main():
         why = {}
         for r in g.itertuples():  # cells that cannot enter a signature
             d = load_de(r.Cell_id, sp, r.Method)
-            why[r.Cell_id] = ("excluded: " + excl[r.Cell_id]) if r.Cell_id in excl else "SEXCONF: sex identical to the group" \
-                if "SEXCONF" in r.Flag else f"fewer than {MIN_GENES} rows mapped to genes" if len(d) < MIN_GENES else ""
+            why[r.Cell_id] = ("excluded: " + excl[r.Cell_id]) if r.Cell_id in excl else \
+                f"fewer than {MIN_GENES} rows mapped to genes" if len(d) < MIN_GENES else ""
         g = g.sort_values("N_eff", key=lambda x: -x.astype(float))
         ok = g[g.Cell_id.map(why) == ""]
         left = ok[ok.duplicated("StudyKey")]; use_cells = ok.drop_duplicates("StudyKey")

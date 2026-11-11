@@ -10,8 +10,9 @@
 #   and leaves >= 2 residual degrees of freedom; otherwise it is dropped and the reason is written to the summary.
 # Sex (added 2026-11-11, after the audit of the first full run; a change made after results were seen):
 #   when GEO gives no sex for the samples, sex is read from the data (Xist v Y-linked genes) and used as the sex covariate under the
-#   same rules. A cell whose sex (GEO or data) is identical to the group cannot be adjusted: it is flagged SEXCONF in the summary and
-#   left out of the signatures by C7 (e.g. GSE211983: all nicotine animals female, all water animals male).
+#   same rules. A cell whose sex (GEO or data) is identical to the group cannot be adjusted: it is flagged SEXCONF in the summary
+#   (e.g. GSE211983: all nicotine animals female, all water animals male). By the researcher's decision of 2026-11-11 such cells
+#   stay in the signatures; the flag is shown in C6_audit.tsv.
 #   The covariates actually used are written to <cell>/covariates.tsv, so that C5b (DESeq2) uses the same ones.
 # Outlier flags from C4a are not used to drop samples here (sensitivity analysis later).
 #
