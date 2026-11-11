@@ -1,6 +1,6 @@
 #!/bin/bash
 # Whole rodent-arm pipeline in one go, for a Kaggle "Save & Run All (Commit)" run (no browser needed; up to 12 h).
-# Steps: environment -> C2b download -> C3b -> C4a / C4c / C4b -> C5 (voom) -> C5b (DESeq2 sensitivity) -> C7 -> C6 audit -> C8 (voom, then DESeq2)
+# Steps: environment -> C2b download -> C3b -> C4a / C4c / C4b -> C4e -> C5 (voom + camera) -> C5b (DESeq2 sensitivity) -> C7 -> C6 audit -> C8 -> C8b pathways -> C7/C8 with DESeq2
 # -> C9 figures -> git push of the reports and figures.
 # Every step writes its log to /kaggle/working/logs (saved with the notebook version) and the run goes on after a failed step.
 # Usage (from a notebook cell, after cloning the repository into /kaggle/temp/AD-STZ-NC):
@@ -77,7 +77,10 @@ done
 step "C4b arrays"
 $RS analysis/rodent/C4b_arrays.R --resume > "$LOG/c4b.log" 2>&1; tail -10 "$LOG/c4b.log"
 
-step "C5 differential expression"
+step "C4e gene symbols of the table rows (for the gene-set tests in C5)"
+python analysis/rodent/C4e_gene_symbols.py > "$LOG/c4e.log" 2>&1; tail -1 "$LOG/c4e.log"
+
+step "C5 differential expression and camera gene-set tests"
 $RS analysis/rodent/C5_de_counts.R --resume > "$LOG/c5.log" 2>&1; tail -10 "$LOG/c5.log"
 
 step "C5b DESeq2 sensitivity (count cells)"
@@ -91,6 +94,9 @@ python analysis/rodent/C6_audit.py > "$LOG/c6.log" 2>&1; tail -30 "$LOG/c6.log"
 
 step "C8 overlap (F1)"
 python analysis/rodent/C8_overlap.py > "$LOG/c8.log" 2>&1; tail -25 "$LOG/c8.log"
+
+step "C8b pathways (F2 five axes; KEGG and hallmark sets, exploratory)"
+python analysis/rodent/C8b_pathways.py > "$LOG/c8b.log" 2>&1; tail -40 "$LOG/c8b.log"
 
 step "C7 + C8 with DESeq2 (sensitivity)"
 python analysis/rodent/C7_signatures.py --de deseq2 > "$LOG/c7_deseq2.log" 2>&1; tail -2 "$LOG/c7_deseq2.log"
@@ -109,7 +115,8 @@ git add -A analysis/rodent/report 2>/dev/null
 git checkout -- analysis/rodent/C2b_download_log.tsv 2>/dev/null
 for f in C4d_fastq_cells.tsv C3_check.tsv C3_samples.tsv C4a_cells.tsv C4a_samples_qc.tsv C4b_cells.tsv C4c_cells.tsv C5_summary.tsv C7_signatures.tsv \
          C8_overlap.tsv C8_E1_genes.tsv C5b_deseq2_summary.tsv C7_signatures_deseq2.tsv C8_overlap_deseq2.tsv C8_E1_genes_deseq2.tsv \
-         C7_cells.tsv C7_cells_deseq2.tsv C6_audit.tsv; do
+         C7_cells.tsv C7_cells_deseq2.tsv C6_audit.tsv C8b_F2_axes.tsv C8b_axes_signatures.tsv C8b_pathway_pairs.tsv C8b_pathway_hits.tsv \
+         C8b_pathway_signatures.tsv; do
   [ -e "analysis/rodent/$f" ] && git add "analysis/rodent/$f"  # one by one: a missing file must not stop the others
 done
 git commit -qm "Rodent pipeline run (Kaggle commit): C3b-C9, DESeq2 sensitivity, figures"

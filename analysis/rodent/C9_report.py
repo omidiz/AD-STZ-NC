@@ -179,6 +179,72 @@ def qc(Q):
          "median - 4 MAD) and sex mismatches (Xist / Y genes v metadata). Flags are reviewed, not applied automatically (protocol 8.2).")
 
 
+def heat(ax, M, title, vmax=5, star=None):
+    """Heat map of Z values (rows x columns of a DataFrame), blue = lower, red = higher; star = boolean frame of cells to mark."""
+    im = ax.imshow(M.values.astype(float), cmap="RdBu_r", vmin=-vmax, vmax=vmax, aspect="auto")
+    ax.set_xticks(range(M.shape[1]), M.columns, rotation=40, ha="right", fontsize=7); ax.set_yticks(range(M.shape[0]), M.index, fontsize=7)
+    ax.set_title(title, fontsize=9)
+    for sp in ax.spines.values():
+        sp.set_visible(False)
+    if star is not None:
+        for i, j in zip(*np.where(star.reindex(index=M.index, columns=M.columns).fillna(False).values)):
+            ax.text(j, i, "*", ha="center", va="center", fontsize=9)
+    return im
+
+
+def pathways(S):
+    F, A, P = tsv("C8b_F2_axes.tsv"), tsv("C8b_axes_signatures.tsv"), tsv("C8b_pathway_pairs.tsv")
+    if not len(F):
+        return
+    num = lambda x: pd.to_numeric(x, errors="coerce")
+    # F2: the five axes in the signatures that form pairs, and the conjunction per pair
+    insig = sorted(set(F.Pair.str.split("__x__").str[0]) | {f"{r.Species}__{r.Tissue}__AD__{r.AD_class}" for r in F.itertuples()})
+    A = A[A.Signature.isin(insig)].assign(Z=lambda d: num(d.Z), P=lambda d: num(d.P))
+    Z = A.pivot(index="Signature", columns="name", values="Z"); st = A.pivot(index="Signature", columns="name", values="P") < 0.05
+    F = F.assign(pc=num(F.P_conj), zn=num(F.Z_nic), za=num(F.Z_ad), holm=num(F.Holm_all))
+    F["v"] = -np.log10(F.pc.clip(lower=1e-12)) * np.where(np.sign(F.zn) == np.sign(F.za), 1, -1)
+    C = F.pivot(index="Pair", columns="Axis", values="v").reindex(columns=Z.columns)
+    hs = (F.pivot(index="Pair", columns="Axis", values="holm") < 0.05).reindex(columns=Z.columns)
+    fig, ax = plt.subplots(1, 2, figsize=(13, 0.22 * max(len(Z), len(C)) + 2.2))
+    fig.colorbar(heat(ax[0], Z, "Five axes per signature: combined Z (* = p < 0.05, not corrected)", star=st), ax=ax[0], shrink=0.5, label="Z")
+    fig.colorbar(heat(ax[1], C, "F2 per pair: -log10(conjunction p); red = same direction, blue = opposite\n(* = Holm < 0.05 over axes x pairs)",
+                      vmax=3, star=hs), ax=ax[1], shrink=0.5, label="signed -log10 p")
+    fig.tight_layout()
+    save(fig, "07_F2_axes.png", "F2, five biological axes (protocol 9.4): camera test per study, weighted Z per signature, conjunction "
+         "(maximum p) per pair, Holm over axes x pairs. Left: every signature that is part of a pair. Right: the pairs.")
+    # exploratory: set-level agreement per pair
+    if len(P):
+        P = P.assign(r=num(P.Spearman_setZ)).sort_values("r")
+        nh = sum(num(P[c]).fillna(0) for c in P.columns if c.endswith("_FDR05"))
+        fig, ax = plt.subplots(figsize=(8.5, 0.25 * len(P) + 1.5)); y = np.arange(len(P))
+        ax.barh(y, P.r, color=np.where(P.r >= 0, CONC, DISC)); ax.axvline(0, color="k", lw=0.6)
+        ax.set_yticks(y, [f"{p}  (k {a}/{b})" for p, a, b in zip(P.Pair, P.k_nic, P.k_ad)], fontsize=7)
+        for yi, (r, n) in enumerate(zip(P.r, nh)):
+            ax.text(r + (0.01 if r >= 0 else -0.01), yi, f"{int(n)} sets", va="center", ha="left" if r >= 0 else "right", fontsize=6)
+        ax.set_xlabel("Spearman correlation of set-level Z (KEGG pathways + hallmark sets)")
+        ax.set_title("Exploratory: agreement of the two signatures at the level of gene sets\n(number = sets at conjunction FDR < 0.05)")
+        save(fig, "08_pathway_pairs.png", "Exploratory gene-set analysis (all KEGG pathways and hallmark sets): Spearman correlation of the "
+             "set-level Z of the nicotine and the AD-model signature, and the number of sets at conjunction BH-FDR < 0.05. Descriptive: "
+             "gene sets overlap, so the correlation has no p-value.")
+    # exploratory: hallmark sets in every tissue that has a pair
+    PW = os.path.expanduser("~/ndad_data/pathways")
+    for (sp, tis), g in S[S.Signature.isin(insig)].groupby(["Species", "Tissue"]):
+        cols = {}
+        for r in g.sort_values(["Arm", "Signature"], ascending=[False, True]).itertuples():
+            f = os.path.join(PW, r.Signature + ".tsv.gz")
+            if os.path.exists(f):
+                t = pd.read_csv(f, sep="\t"); t = t[t.collection == "HALLMARK"].set_index("name")
+                cols[f"{r.Arm} {r.Class} (k={r.k})"] = (t.Z, t.FDR < 0.05)
+        if len(cols) < 2:
+            continue
+        Z = pd.DataFrame({c: v[0] for c, v in cols.items()}); st = pd.DataFrame({c: v[1] for c, v in cols.items()})
+        Z = Z.loc[Z.abs().max(axis=1).sort_values(ascending=False).index]
+        fig, ax = plt.subplots(figsize=(1.6 + 0.75 * Z.shape[1], 0.19 * len(Z) + 2))
+        fig.colorbar(heat(ax, Z, f"Hallmark gene sets, {sp} {tis}: combined Z (* = FDR < 0.05)", vmax=6, star=st), ax=ax, shrink=0.4, label="Z")
+        save(fig, f"09_hallmark_{sp}__{safe(tis)}.png", f"Exploratory: hallmark gene sets in the nicotine (NIC) and AD-model signatures of {sp} {tis} "
+             "(camera per study, weighted Z; * = BH-FDR < 0.05 inside the signature).")
+
+
 def main():
     os.makedirs(REP, exist_ok=True)
     for f in glob.glob(REP + "*.png"):
@@ -187,7 +253,8 @@ def main():
     R5, R5b, Q = tsv("C5_summary.tsv"), tsv("C5b_deseq2_summary.tsv"), tsv("C4a_samples_qc.tsv")
     C = C7.cell_table()
     for step, fn in [("overview", lambda: overview(S, O, Od)), ("F1 scatter", lambda: scatter(O)), ("Venn", lambda: venn(O)),
-                     ("volcano", lambda: volcano(C, R5)), ("voom v DESeq2", lambda: deseq2(R5b)), ("QC", lambda: qc(Q))]:
+                     ("volcano", lambda: volcano(C, R5)), ("voom v DESeq2", lambda: deseq2(R5b)), ("QC", lambda: qc(Q)),
+                     ("pathways (F2, gene sets)", lambda: pathways(S))]:
         print(step, flush=True)
         try:
             fn()
@@ -195,7 +262,7 @@ def main():
             print("   FAILED:", step, e, flush=True)
     with open(REP + "README.md", "w") as h:
         h.write(f"# Rodent arm: figures of the latest run ({date.today()})\n\nDescriptive figures made by `analysis/rodent/C9_report.py` "
-                "from the tables of this run (C4a, C5, C5b, C7, C8). Main results are in the TSV tables of `analysis/rodent/`.\n\n")
+                "from the tables of this run (C4a, C5, C5b, C7, C8, C8b). Main results are in the TSV tables of `analysis/rodent/`.\n\n")
         for f, cap in FIGS:
             h.write(f"### {f[:-4]}\n{cap}\n\n![{f}]({f})\n\n")
     print(f"\nWritten: {REP} ({len(FIGS)} figures + README.md)")

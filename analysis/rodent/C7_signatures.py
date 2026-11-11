@@ -22,10 +22,12 @@ Outputs: ~/ndad_data/meta/<signature>.tsv.gz ; analysis/rodent/C7_signatures.tsv
 DESeq2 sensitivity (protocol 9.1; after C5b):        python analysis/rodent/C7_signatures.py --de deseq2
   the voom cells are read from de_deseq2.tsv.gz (array / value cells keep de.tsv.gz); outputs ~/ndad_data/meta_deseq2/ and
   analysis/rodent/C7_signatures_deseq2.tsv."""
-import os, re, sys
+import os, re, sys, warnings
 import numpy as np
 import pandas as pd
 from scipy import stats
+
+warnings.filterwarnings("ignore", category=FutureWarning)  # pandas notes on fillna filled the logs of the 2026-11-11 run
 
 HERE = os.path.dirname(os.path.abspath(__file__)) + "/"
 ROOT = HERE + "../../"
@@ -63,15 +65,15 @@ def to_symbol(ids, key2sym):
     the deposited tables: an Ensembl gene ID inside a composite ID (ENSMUSG00000000001_Gnai3_14679), gene symbols that Excel
     turned into dates (1-Mar, Sep-02), and composites of several IDs (Gnai3|14679): the first part that is a known key."""
     k = pd.Series(ids).astype(str).str.strip().str.strip('"').str.replace(r"^([A-Z]{2,}_?\d+)\.\d+$", r"\1", regex=True).str.upper()
-    sym = k.map(key2sym)
+    sym = k.map(key2sym.get)  # .get: a dict given to Series.map is first turned into a Series (1.8 million keys, seconds per table)
     miss = sym.isna()
     if miss.any():
-        sym[miss] = k[miss].str.extract(r"(ENS[A-Z]*G\d+)", expand=False).map(key2sym)
+        sym[miss] = k[miss].str.extract(r"(ENS[A-Z]*G\d+)", expand=False).map(key2sym.get)
         miss = sym.isna()
     if miss.any():
         d1 = k[miss].str.extract(r"^0?(\d{1,2})-(MAR|SEP|DEC)$"); d2 = k[miss].str.extract(r"^(MAR|SEP|DEC)-0?(\d{1,2})$")
         mon = d1[1].fillna(d2[0]).map({"MAR": "MARCH", "SEP": "SEPT", "DEC": "DEC"}); num = d1[0].fillna(d2[1])
-        sym[miss] = (mon + num).map(key2sym)
+        sym[miss] = (mon + num).map(key2sym.get)
         miss = sym.isna()
     if miss.any():  # 'A|B' or 'A;B': the first part that is a known key
         parts = k[miss][k[miss].str.contains(r"[|;,]")].str.split(r"[|;,]+")

@@ -15,12 +15,16 @@
 #   stay in the signatures; the flag is shown in C6_audit.tsv.
 #   The covariates actually used are written to <cell>/covariates.tsv, so that C5b (DESeq2) uses the same ones.
 # Outlier flags from C4a are not used to drop samples here (sensitivity analysis later).
+# Gene sets (protocol 9.4; added 2026-11-11): in the same model, a competitive camera test with the inter-gene correlation estimated
+#   per set (inter.gene.cor = NA) for every set of genesets/sets_<species>.tsv.gz (five axes, axis-specific members, all KEGG pathways,
+#   hallmark sets). Rows are taken per gene symbol (symbols.tsv from C4e; several rows of one gene -> the highest mean expression,
+#   as in C7); sets with fewer than 5 genes in the table are skipped. Stored per set: genes, correlation, direction, two-sided p.
 #
 # Run (Kaggle / server), from the repository root, with R + limma + edgeR available:
 #   Rscript analysis/rodent/C5_de_counts.R              # all ready cells, all CPU cores
 #   Rscript analysis/rodent/C5_de_counts.R --resume     # skip cells that already have de.tsv.gz
 #   Rscript analysis/rodent/C5_de_counts.R --cell GSE107183__c1
-# Outputs: ~/ndad_data/cells/<cell>/de.tsv.gz ; analysis/rodent/C5_summary.tsv (commit this one).
+# Outputs: ~/ndad_data/cells/<cell>/de.tsv.gz and camera.tsv.gz ; analysis/rodent/C5_summary.tsv (commit this one).
 
 suppressPackageStartupMessages({ library(limma); library(edgeR); library(parallel) })
 
@@ -41,6 +45,13 @@ for (f in c("C4c_cells.tsv", "C4b_cells.tsv", "C4d_fastq_cells.tsv")) if (file.e
 C4 <- C4[!duplicated(C4$Cell_id), , drop = FALSE]
 if (one != "") C4 <- C4[C4$Cell_id == one, , drop = FALSE]
 C3$Cell_id <- paste0(gsub(":", "_", C3$Record), "__c", C3$Cell)
+read_sets <- function(sp) {  # set_id -> gene symbols
+  f <- file.path(here, "genesets", paste0("sets_", sp, ".tsv.gz"))
+  if (!file.exists(f)) return(NULL)
+  T <- read.delim(gzfile(f), colClasses = "character", quote = "")
+  split(T$symbol, T$set_id)
+}
+SETS <- list(mouse = read_sets("mouse"), rat = read_sets("rat"))
 note_of <- setNames(C3$Note, C3$Cell_id)
 
 parse_char <- function(x) {  # "key: value || key: value" -> named character vector
@@ -128,7 +139,8 @@ one_cell <- function(cid) {
       y <- DGEList(as.matrix(X), group = group)
       keep <- filterByExpr(y, group = group)
       y <- calcNormFactors(y[keep, , keep.lib.sizes = FALSE])
-      fit <- eBayes(lmFit(voom(y, design), design)); method <- "voom"
+      v <- voom(y, design)
+      fit <- eBayes(lmFit(v, design)); method <- "voom"
     } else {
       E <- as.matrix(X); method <- "limma-trend"
       if (max(E) > 50) {  # RNA-seq ppm/FPKM tables: log2(x + 1) and quantile normalisation between samples (no TMM for non-counts;
@@ -137,8 +149,22 @@ one_cell <- function(cid) {
       }
       lowest <- min(table(group))
       E <- E[rowSums(E > quantile(E, 0.25)) >= lowest, , drop = FALSE]  # expressed above the lowest quartile in >= one group size
-      fit <- eBayes(lmFit(E, design), trend = TRUE)
+      fit <- eBayes(lmFit(E, design), trend = TRUE); v <- E
     }
+    nsets <- ""
+    if (file.exists(file.path(d, "symbols.tsv")) && file.exists(file.path(d, "species.txt"))) nsets <- tryCatch({
+      sets <- SETS[[readLines(file.path(d, "species.txt"), 1)]]
+      sm <- read.delim(file.path(d, "symbols.tsv"), colClasses = "character", quote = "")
+      sym <- sm$symbol[match(rownames(fit), sm$gene)]
+      o <- order(-fit$Amean); keepg <- o[!is.na(sym[o]) & !duplicated(sym[o])]  # one row per gene
+      gs <- sym[keepg]
+      idx <- lapply(sets, function(z) which(gs %in% z)); idx <- idx[lengths(idx) >= 5]
+      cam <- if (counts) camera(v[keepg, ], idx, design, contrast = 2, inter.gene.cor = NA, sort = FALSE)
+             else camera(v[keepg, , drop = FALSE], idx, design, contrast = 2, inter.gene.cor = NA, trend.var = TRUE, sort = FALSE)
+      write.table(data.frame(set_id = rownames(cam), NGenes = cam$NGenes, Correlation = signif(cam$Correlation, 4), Direction = cam$Direction,
+                             P = cam$PValue), gzfile(file.path(d, "camera.tsv.gz")), sep = "\t", quote = FALSE, row.names = FALSE)
+      as.character(nrow(cam))
+    }, error = function(e) paste("ERROR", conditionMessage(e)))
     j <- "groupcase"
     t <- fit$t[, j]; df <- fit$df.total
     tab <- data.frame(gene = rownames(fit), logFC = fit$coefficients[, j],
@@ -151,9 +177,9 @@ one_cell <- function(cid) {
                Genes_tested = nrow(tab), Covariates = paste(used, collapse = ";"),
                Dropped = paste(c(dropped, if (any(empty)) paste0("samples with empty column:", sum(empty))), collapse = ";"),
                FDR05 = sum(tab$FDR < 0.05), pi0 = round(propTrueNull(tab$P), 3), Sex_source = sex_src,
-               Flag = paste(flag, collapse = ";"), Status = "done")
+               Flag = paste(flag, collapse = ";"), Sets = nsets, Status = "done")
   }, error = function(e) data.frame(Cell_id = cid, Method = "", n_control = NA, n_case = NA, N_eff = NA, Genes_tested = NA,
-                                    Covariates = "", Dropped = "", FDR05 = NA, pi0 = NA, Sex_source = "", Flag = "",
+                                    Covariates = "", Dropped = "", FDR05 = NA, pi0 = NA, Sex_source = "", Flag = "", Sets = "",
                                     Status = paste("ERROR", conditionMessage(e))))
   if (res$Status == "done") saveRDS(res, file.path(d, "de_summary.rds"))
   res
