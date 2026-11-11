@@ -280,6 +280,46 @@ def levels():
              "Middle: gene-level F1 (E1 genes, Spearman correlation). Right: the five axes (F2).")
 
 
+def rrho():
+    """H1 (C8c): observed correlation of every pair against its permutation null, and rank-rank overlap maps of the main pairs."""
+    num = lambda x: pd.to_numeric(x, errors="coerce")
+    names = {"UU": "nicotine up / AD up", "DD": "nicotine down / AD down", "UD": "nicotine up / AD down", "DU": "nicotine down / AD up"}
+    for L, sfx in ((1, ""), (2, "_L2"), (3, "_L3")):
+        R = tsv(f"C8c_rrho{sfx}.tsv")
+        if not len(R):
+            continue
+        R = R.assign(r=num(R.Spearman), lo=num(R.get("Perm_q025")), hi=num(R.get("Perm_q975")), p=num(R.get("P_perm")), q=num(R.get("FDR_perm")))
+        fig, ax = plt.subplots(figsize=(9, 0.26 * len(R) + 1.6)); y = np.arange(len(R))
+        ax.hlines(y, R.lo, R.hi, color="#999999", lw=4, alpha=0.6, label="95 % of the permuted nicotine labels")
+        ax.scatter(R.r, y, color=np.where(R.r >= 0, CONC, DISC), zorder=3, s=22, label="observed")
+        ax.axvline(0, color="k", lw=0.6)
+        for yi, (r, p, q) in enumerate(zip(R.r, R.p, R.q)):
+            if not np.isnan(p):
+                ax.text(max(r, R.hi.iloc[yi] if not np.isnan(R.hi.iloc[yi]) else r) + 0.01, yi, f"p = {p:.3f}" + ("  *" if q < 0.05 else ""), va="center", fontsize=6)
+        ax.set_yticks(y, [f"{p}  (k {a}/{b})" for p, a, b in zip(R.Pair, R.k_nic, R.k_ad)], fontsize=6.5); ax.invert_yaxis()
+        ax.set_xlabel("Spearman correlation of gene-level Z (nicotine v AD model)"); ax.legend(fontsize=7, loc="upper center", bbox_to_anchor=(0.5, -0.9 / (0.26 * len(R) + 1.6)), ncol=2, frameon=False)
+        ax.set_title(f"H1, level {L}: observed correlation and its permutation null (* = BH < 0.05 over the pairs)", fontsize=9)
+        save(fig, f"11_H1_level{L}.png", f"H1 (protocol 9.5), level {L}: Spearman correlation of the two signatures over all shared genes (dot) and the "
+             "central 95 % of the same statistic after permuting the nicotine group labels inside the covariate blocks (grey bar). "
+             "p = two-sided Monte-Carlo permutation p; with few animals the smallest possible p is limited (column Allocations of the table).")
+        show = pd.concat([R[R.p < 0.05], R.reindex(R.r.abs().sort_values(ascending=False).index).head(3)]).drop_duplicates("Pair").head(8)
+        for r in show.itertuples():
+            f = os.path.join(os.path.expanduser("~/ndad_data/rrho" + sfx), r.Pair + ".npz")
+            if not os.path.exists(f):
+                continue
+            Q = np.load(f); vmax = max(float(Q[k].max()) for k in names)
+            fig, ax = plt.subplots(2, 2, figsize=(7.5, 6.6))
+            for a_, k in zip(ax.ravel(), ["UU", "UD", "DU", "DD"]):
+                im = a_.imshow(Q[k], origin="lower", cmap="magma", vmin=0, vmax=vmax, aspect="auto")
+                a_.set_title(names[k], fontsize=8); a_.set_xticks([]); a_.set_yticks([])
+                a_.set_xlabel("AD list: strongest genes -> all on that side", fontsize=6); a_.set_ylabel("nicotine list: strongest -> all", fontsize=6)
+            fig.colorbar(im, ax=ax, shrink=0.6, label="-log10 hypergeometric p of the overlap (display only)")
+            fig.suptitle(f"{r.Pair}\nrho = {r.r:+.3f}, permutation p = {r.p:.3f}" if not np.isnan(r.p) else r.Pair, fontsize=8)
+            save(fig, f"12_rrho{sfx}_{safe(r.Pair)}.png", f"Rank-rank overlap, {r.Pair} (level {L}): four quadrants as in RRHO2 (top row left = same direction up, "
+                 "bottom row right = same direction down; the other two = opposite directions). The map shows where in the two rankings the overlap lies; "
+                 "its values are not p-values of a test (genes are correlated). The test is the permutation p in the title.")
+
+
 def main():
     os.makedirs(REP, exist_ok=True)
     for f in glob.glob(REP + "*.png"):
@@ -289,7 +329,7 @@ def main():
     C = C7.cell_table()
     for step, fn in [("overview", lambda: overview(S, O, Od)), ("F1 scatter", lambda: scatter(O)), ("Venn", lambda: venn(O)),
                      ("volcano", lambda: volcano(C, R5)), ("voom v DESeq2", lambda: deseq2(R5b)), ("QC", lambda: qc(Q)),
-                     ("pathways (F2, gene sets)", lambda: pathways(S)), ("levels 2 and 3 (secondary)", levels)]:
+                     ("pathways (F2, gene sets)", lambda: pathways(S)), ("levels 2 and 3 (secondary)", levels), ("H1 (rank-rank overlap, permutation)", rrho)]:
         print(step, flush=True)
         try:
             fn()
