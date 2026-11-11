@@ -85,7 +85,7 @@ GSE31624__c1	mouse__HIP__AD__Amyloid	GSE31624	limma-trend	22	16114	15919	0.988	y
 GSE347042__c1	mouse__HIP__AD__Amyloid	GSE347042	voom	21.82	20477	20373	0.995	yes	
 GSE74438__c2	mouse__HIP__AD__Amyloid	GSE74438	limma-trend	20.57	9503	9494	0.999	yes	
 GSE74437__c2	mouse__HIP__AD__Amyloid	GSE74437	limma-trend	18.53	9981	9971	0.999	yes	
-GSE242902__c1	mouse__HIP__AD__Amyloid	GSE242902	limma-trend	18	109229	0	0.0	no	fewer than 5000 rows mapped to genes
+GSE242902__c1	mouse__HIP__AD__Amyloid	GSE242902	limma-trend	18	21886	21237	0.97	yes	
 GSE198226__c2	mouse__HIP__AD__Amyloid	GSE198226	voom	18	16954	16575	0.978	yes	
 GSE149243__c1	mouse__HIP__AD__Amyloid	GSE149243	voom	16.94	15528	15433	0.994	yes	
 GSE290076__c2	mouse__HIP__AD__Amyloid	GSE290076	voom	16	12371	12335	0.997	yes	
@@ -121,7 +121,7 @@ GSE306976__c1	mouse__HIP__AD__Amyloid	GSE306976	voom	8	17457	17274	0.99	yes
 GSE93678__c1	mouse__HIP__AD__Amyloid	GSE93678	voom	6.86	14919	13907	0.932	yes	
 GSE145907__c1	mouse__HIP__AD__Amyloid	GSE145907	voom	6	14778	14761	0.999	yes	
 GSE327618__c1	mouse__HIP__AD__Amyloid	GSE327618	voom	6	14257	14228	0.998	yes	
-GSE50521__c1	mouse__HIP__AD__Amyloid	GSE50521	limma-trend	6	79	77	0.975	no	fewer than 5000 rows mapped to genes
+GSE50521__c1	mouse__HIP__AD__Amyloid	GSE50521	limma-trend	6	79	77	0.975	no	fewer than 2000 rows mapped to genes
 GSE206562__c2	mouse__HIP__AD__Amyloid	GSE206562	voom	6	21428	8968	0.419	yes	
 GSE286035__c1	mouse__HIP__AD__Amyloid	GSE286035	voom	6	12950	12854	0.993	yes	
 GSE152539__c1	mouse__HIP__AD__Amyloid	GSE152539	limma-trend	6	18679	18255	0.977	yes	
@@ -160,7 +160,7 @@ GSE110741__c2	mouse__HIP__AD__Tau	GSE110741	voom	48	16337	16218	0.993	yes
 GSE89979__c1	mouse__HIP__AD__Tau	GSE89979	limma-trend	37.89	16149	15935	0.987	yes	
 GSE64398__c2	mouse__HIP__AD__Tau	Matarin-Salih TASTPM/TAU (GSE64398, GSE137313)	limma-trend	27.86	9454	9088	0.961	yes	
 GSE218728__c1	mouse__HIP__AD__Tau	GSE218728	voom	20.95	15399	15335	0.996	yes	
-GSE242902__c2	mouse__HIP__AD__Tau	GSE242902	limma-trend	18	108769	0	0.0	no	fewer than 5000 rows mapped to genes
+GSE242902__c2	mouse__HIP__AD__Tau	GSE242902	limma-trend	18	21860	21212	0.97	yes	
 GSE301092__c1	mouse__HIP__AD__Tau	GSE301092	voom	17.78	18922	18386	0.972	yes	
 GSE160151__c1	mouse__HIP__AD__Tau	GSE160151	voom	14	18095	17864	0.987	yes	
 GSE226380__c1	mouse__HIP__AD__Tau	GSE226380	voom	12.92	16406	16248	0.99	yes	
@@ -228,7 +228,7 @@ GSE342347__c1	mouse__WB__AD__Amyloid	GSE342347	voom	8	16498	16458	0.998	yes
 GSE77574__c1	mouse__WB__AD__Amyloid	GSE77574	limma-trend	8	29273	27593	0.943	yes	
 GSE10908__c1	mouse__WB__AD__Amyloid	GSE10908	limma-trend	6	16351	16161	0.988	yes	
 GSE104249__c1	mouse__WB__AD__Amyloid	GSE104249	limma-trend	6	16369	16282	0.995	yes	
-GSE109479__c1	mouse__WB__AD__Amyloid	GSE109479	limma-trend	6	617	67	0.109	no	fewer than 5000 rows mapped to genes
+GSE109479__c1	mouse__WB__AD__Amyloid	GSE109479	limma-trend	6	617	67	0.109	no	fewer than 2000 rows mapped to genes
 GSE249924__c1	mouse__WB__AD__Amyloid	GSE249924	voom	4	16325	16192	0.992	yes	
 GSE254970__c1	mouse__WB__AD__Combined	GSE254970	voom	76.36	14439	14429	0.999	yes	
 GSE304212__c1	mouse__WB__AD__Combined	GSE304212	voom	10	17862	17768	0.995	yes	
@@ -240,7 +240,7 @@ PRJNA910147__c1	mouse__WB__NIC__Nic-repeated	PRJNA910147	voom	6	19199	19023	0.99
 GSE283790__c1	mouse__mPFC__AD__Amyloid	GSE283790	voom	18	18140	18057	0.995	yes	
 GSE283678__c1	mouse__mPFC__AD__Amyloid	GSE283678	voom	8	18712	18578	0.993	yes	
 PMID_39289039__c1	mouse__mPFC__NIC__Nic-repeated	PMID:39289039	voom	12	15048	14934	0.992	yes	
-GSE129015__c1	rat__HIP__AD__Abeta-inj	GSE129015	limma-trend	6	18613	1065	0.057	no	fewer than 5000 rows mapped to genes
+GSE129015__c1	rat__HIP__AD__Abeta-inj	GSE129015	limma-trend	6	18613	1065	0.057	no	fewer than 2000 rows mapped to genes
 GSE129051__c1	rat__HIP__AD__Abeta-inj	GSE129051	limma-trend	6	14501	13922	0.96	yes	
 GSE254650__c1	rat__HIP__AD__Amyloid	GSE254650	voom	16	12059	12030	0.998	yes	
 GSE245979__c1	rat__HIP__AD__Amyloid	GSE245979	voom	10	11394	11327	0.994	yes	
@@ -251,4 +251,4 @@ GSE157726__c3	rat__NAc-shell__NIC__Nic-repeated	GSE157726	voom	32	15188	14462	0.
 GSE47474__c2	rat__PFC__NIC__Nic-repeated	GSE47474	voom	24	16865	16046	0.951	yes	
 GSE47474__c3	rat__STR__NIC__Nic-repeated	GSE47474	voom	24	16703	15903	0.952	yes	
 GSE157726__c1	rat__VTA__NIC__Nic-repeated	GSE157726	voom	32	15269	14520	0.951	yes	
-GSE59927__c1	rat__WB__NIC__Nic-repeated	GSE59927	limma-trend	10.91	4438	4380	0.987	no	fewer than 5000 rows mapped to genes
+GSE59927__c1	rat__WB__NIC__Nic-repeated	GSE59927	limma-trend	10.91	4438	4380	0.987	yes	

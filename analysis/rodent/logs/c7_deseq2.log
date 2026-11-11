@@ -1,300 +1,70 @@
+mouse__AMY__AD__Amyloid                       k=  1  genes= 15347  FDR<0.05: 2191
+mouse__BS__AD__Amyloid                        k=  1  genes= 10500  FDR<0.05: 52
+mouse__BS__AD__Tau                            k=  2  genes= 19495  FDR<0.05: 3704
+mouse__CA1__AD__Amyloid                       k=  1  genes= 15695  FDR<0.05: 6669
+mouse__CA2__AD__Amyloid                       k=  1  genes= 24719  FDR<0.05: 514
+mouse__CB__AD__Amyloid                        k=  1  genes=  9189  FDR<0.05: 140
+mouse__CB__AD__Tau                            k=  2  genes= 15258  FDR<0.05: 1658
+mouse__CTX__AD__Abeta-inj                     k=  2  genes= 15523  FDR<0.05: 2
+mouse__CTX__AD__Amyloid                       k= 31  genes= 15129  FDR<0.05: 5603
+mouse__CTX__AD__Combined                      k=  2  genes= 20090  FDR<0.05: 124
+mouse__CTX__AD__Tau                           k=  9  genes= 15360  FDR<0.05: 10731
+mouse__CTX+HIP__AD__Amyloid                   k=  1  genes= 21219  FDR<0.05: 1825
+mouse__DG__AD__Amyloid                        k=  1  genes= 16995  FDR<0.05: 8
+mouse__ENT__AD__Amyloid                       k=  2  genes= 17338  FDR<0.05: 255
+mouse__ENT__AD__Tau                           k=  1  genes= 14296  FDR<0.05: 5214
+mouse__FB__AD__Amyloid                        k=  5  genes= 15295  FDR<0.05: 363
+mouse__FCX__AD__Amyloid                       k=  5  genes= 13287  FDR<0.05: 5968
+mouse__FCX__AD__Tau                           k=  1  genes= 15310  FDR<0.05: 6
+mouse__FCX__NIC__Nic-repeated                 k=  1  genes= 16748  FDR<0.05: 8
+mouse__HIP__AD__Abeta-inj                     k=  1  genes= 15092  FDR<0.05: 6
+mouse__HIP__AD__Amyloid                       k= 64  genes= 15186  FDR<0.05: 9690
+mouse__HIP__AD__Combined                      k= 11  genes= 15338  FDR<0.05: 5101
+mouse__HIP__AD__ICV-STZ                       k=  1  genes= 20240  FDR<0.05: 386
+mouse__HIP__AD__Tau                           k= 23  genes= 15442  FDR<0.05: 10090
+mouse__HIP__AD__Tau-seed                      k=  3  genes= 14717  FDR<0.05: 1
+mouse__HIP__NIC__Nic-CPP                      k=  1  genes= 16428  FDR<0.05: 1
 mouse__HIP__NIC__Nic-withdrawal               k=  2  genes= 18331  FDR<0.05: 16
-/kaggle/temp/AD-STZ-NC/analysis/rodent/C7_signatures.py:72: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
-  mon = d1[1].fillna(d2[0]).map({"MAR": "MARCH", "SEP": "SEPT", "DEC": "DEC"}); num = d1[0].fillna(d2[1])
-/kaggle/temp/AD-STZ-NC/analysis/rodent/C7_signatures.py:72: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
-  mon = d1[1].fillna(d2[0]).map({"MAR": "MARCH", "SEP": "SEPT", "DEC": "DEC"}); num = d1[0].fillna(d2[1])
-/kaggle/temp/AD-STZ-NC/analysis/rodent/C7_signatures.py:72: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
-  mon = d1[1].fillna(d2[0]).map({"MAR": "MARCH", "SEP": "SEPT", "DEC": "DEC"}); num = d1[0].fillna(d2[1])
-/kaggle/temp/AD-STZ-NC/analysis/rodent/C7_signatures.py:72: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
-  mon = d1[1].fillna(d2[0]).map({"MAR": "MARCH", "SEP": "SEPT", "DEC": "DEC"}); num = d1[0].fillna(d2[1])
 mouse__HIP+CTX__AD__Amyloid                   k=  2  genes= 16618  FDR<0.05: 68
-/kaggle/temp/AD-STZ-NC/analysis/rodent/C7_signatures.py:72: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
-  mon = d1[1].fillna(d2[0]).map({"MAR": "MARCH", "SEP": "SEPT", "DEC": "DEC"}); num = d1[0].fillna(d2[1])
-/kaggle/temp/AD-STZ-NC/analysis/rodent/C7_signatures.py:72: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
-  mon = d1[1].fillna(d2[0]).map({"MAR": "MARCH", "SEP": "SEPT", "DEC": "DEC"}); num = d1[0].fillna(d2[1])
 mouse__INS__AD__Combined                      k=  1  genes= 20742  FDR<0.05: 2256
-/kaggle/temp/AD-STZ-NC/analysis/rodent/C7_signatures.py:72: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
-  mon = d1[1].fillna(d2[0]).map({"MAR": "MARCH", "SEP": "SEPT", "DEC": "DEC"}); num = d1[0].fillna(d2[1])
-/kaggle/temp/AD-STZ-NC/analysis/rodent/C7_signatures.py:72: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
-  mon = d1[1].fillna(d2[0]).map({"MAR": "MARCH", "SEP": "SEPT", "DEC": "DEC"}); num = d1[0].fillna(d2[1])
 mouse__IPN__NIC__Nic-repeated                 k=  1  genes= 17679  FDR<0.05: 1686
-/kaggle/temp/AD-STZ-NC/analysis/rodent/C7_signatures.py:72: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
-  mon = d1[1].fillna(d2[0]).map({"MAR": "MARCH", "SEP": "SEPT", "DEC": "DEC"}); num = d1[0].fillna(d2[1])
-/kaggle/temp/AD-STZ-NC/analysis/rodent/C7_signatures.py:72: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
-  mon = d1[1].fillna(d2[0]).map({"MAR": "MARCH", "SEP": "SEPT", "DEC": "DEC"}); num = d1[0].fillna(d2[1])
-/kaggle/temp/AD-STZ-NC/analysis/rodent/C7_signatures.py:72: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
-  mon = d1[1].fillna(d2[0]).map({"MAR": "MARCH", "SEP": "SEPT", "DEC": "DEC"}); num = d1[0].fillna(d2[1])
-/kaggle/temp/AD-STZ-NC/analysis/rodent/C7_signatures.py:72: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
-  mon = d1[1].fillna(d2[0]).map({"MAR": "MARCH", "SEP": "SEPT", "DEC": "DEC"}); num = d1[0].fillna(d2[1])
 mouse__IPN__NIC__Nic-withdrawal               k=  1  genes= 17675  FDR<0.05: 2809
-/kaggle/temp/AD-STZ-NC/analysis/rodent/C7_signatures.py:72: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
-  mon = d1[1].fillna(d2[0]).map({"MAR": "MARCH", "SEP": "SEPT", "DEC": "DEC"}); num = d1[0].fillna(d2[1])
-/kaggle/temp/AD-STZ-NC/analysis/rodent/C7_signatures.py:72: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
-  mon = d1[1].fillna(d2[0]).map({"MAR": "MARCH", "SEP": "SEPT", "DEC": "DEC"}); num = d1[0].fillna(d2[1])
 mouse__MHb__NIC__Nic-repeated                 k=  1  genes= 18033  FDR<0.05: 223
-/kaggle/temp/AD-STZ-NC/analysis/rodent/C7_signatures.py:72: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
-  mon = d1[1].fillna(d2[0]).map({"MAR": "MARCH", "SEP": "SEPT", "DEC": "DEC"}); num = d1[0].fillna(d2[1])
-/kaggle/temp/AD-STZ-NC/analysis/rodent/C7_signatures.py:72: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
-  mon = d1[1].fillna(d2[0]).map({"MAR": "MARCH", "SEP": "SEPT", "DEC": "DEC"}); num = d1[0].fillna(d2[1])
-/kaggle/temp/AD-STZ-NC/analysis/rodent/C7_signatures.py:72: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
-  mon = d1[1].fillna(d2[0]).map({"MAR": "MARCH", "SEP": "SEPT", "DEC": "DEC"}); num = d1[0].fillna(d2[1])
-/kaggle/temp/AD-STZ-NC/analysis/rodent/C7_signatures.py:72: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
-  mon = d1[1].fillna(d2[0]).map({"MAR": "MARCH", "SEP": "SEPT", "DEC": "DEC"}); num = d1[0].fillna(d2[1])
 mouse__MHb__NIC__Nic-withdrawal               k=  1  genes= 18299  FDR<0.05: 6
-/kaggle/temp/AD-STZ-NC/analysis/rodent/C7_signatures.py:72: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
-  mon = d1[1].fillna(d2[0]).map({"MAR": "MARCH", "SEP": "SEPT", "DEC": "DEC"}); num = d1[0].fillna(d2[1])
-/kaggle/temp/AD-STZ-NC/analysis/rodent/C7_signatures.py:72: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
-  mon = d1[1].fillna(d2[0]).map({"MAR": "MARCH", "SEP": "SEPT", "DEC": "DEC"}); num = d1[0].fillna(d2[1])
 mouse__NAc__NIC__Nic-CPP                      k=  1  genes= 16625  FDR<0.05: 1
-/kaggle/temp/AD-STZ-NC/analysis/rodent/C7_signatures.py:72: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
-  mon = d1[1].fillna(d2[0]).map({"MAR": "MARCH", "SEP": "SEPT", "DEC": "DEC"}); num = d1[0].fillna(d2[1])
-/kaggle/temp/AD-STZ-NC/analysis/rodent/C7_signatures.py:72: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
-  mon = d1[1].fillna(d2[0]).map({"MAR": "MARCH", "SEP": "SEPT", "DEC": "DEC"}); num = d1[0].fillna(d2[1])
-/kaggle/temp/AD-STZ-NC/analysis/rodent/C7_signatures.py:72: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
-  mon = d1[1].fillna(d2[0]).map({"MAR": "MARCH", "SEP": "SEPT", "DEC": "DEC"}); num = d1[0].fillna(d2[1])
-/kaggle/temp/AD-STZ-NC/analysis/rodent/C7_signatures.py:72: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
-  mon = d1[1].fillna(d2[0]).map({"MAR": "MARCH", "SEP": "SEPT", "DEC": "DEC"}); num = d1[0].fillna(d2[1])
-/kaggle/temp/AD-STZ-NC/analysis/rodent/C7_signatures.py:72: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
-  mon = d1[1].fillna(d2[0]).map({"MAR": "MARCH", "SEP": "SEPT", "DEC": "DEC"}); num = d1[0].fillna(d2[1])
-/kaggle/temp/AD-STZ-NC/analysis/rodent/C7_signatures.py:72: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
-  mon = d1[1].fillna(d2[0]).map({"MAR": "MARCH", "SEP": "SEPT", "DEC": "DEC"}); num = d1[0].fillna(d2[1])
 mouse__NAc__NIC__Nic-repeated                 k=  3  genes= 17223  FDR<0.05: 284
-/kaggle/temp/AD-STZ-NC/analysis/rodent/C7_signatures.py:72: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
-  mon = d1[1].fillna(d2[0]).map({"MAR": "MARCH", "SEP": "SEPT", "DEC": "DEC"}); num = d1[0].fillna(d2[1])
-/kaggle/temp/AD-STZ-NC/analysis/rodent/C7_signatures.py:72: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
-  mon = d1[1].fillna(d2[0]).map({"MAR": "MARCH", "SEP": "SEPT", "DEC": "DEC"}); num = d1[0].fillna(d2[1])
-/kaggle/temp/AD-STZ-NC/analysis/rodent/C7_signatures.py:72: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
-  mon = d1[1].fillna(d2[0]).map({"MAR": "MARCH", "SEP": "SEPT", "DEC": "DEC"}); num = d1[0].fillna(d2[1])
-/kaggle/temp/AD-STZ-NC/analysis/rodent/C7_signatures.py:72: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
-  mon = d1[1].fillna(d2[0]).map({"MAR": "MARCH", "SEP": "SEPT", "DEC": "DEC"}); num = d1[0].fillna(d2[1])
-/kaggle/temp/AD-STZ-NC/analysis/rodent/C7_signatures.py:72: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
-  mon = d1[1].fillna(d2[0]).map({"MAR": "MARCH", "SEP": "SEPT", "DEC": "DEC"}); num = d1[0].fillna(d2[1])
-/kaggle/temp/AD-STZ-NC/analysis/rodent/C7_signatures.py:72: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
-  mon = d1[1].fillna(d2[0]).map({"MAR": "MARCH", "SEP": "SEPT", "DEC": "DEC"}); num = d1[0].fillna(d2[1])
-/kaggle/temp/AD-STZ-NC/analysis/rodent/C7_signatures.py:72: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
-  mon = d1[1].fillna(d2[0]).map({"MAR": "MARCH", "SEP": "SEPT", "DEC": "DEC"}); num = d1[0].fillna(d2[1])
-/kaggle/temp/AD-STZ-NC/analysis/rodent/C7_signatures.py:72: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
-  mon = d1[1].fillna(d2[0]).map({"MAR": "MARCH", "SEP": "SEPT", "DEC": "DEC"}); num = d1[0].fillna(d2[1])
 mouse__NAc__NIC__Nic-withdrawal               k=  3  genes= 17665  FDR<0.05: 6
-/kaggle/temp/AD-STZ-NC/analysis/rodent/C7_signatures.py:72: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
-  mon = d1[1].fillna(d2[0]).map({"MAR": "MARCH", "SEP": "SEPT", "DEC": "DEC"}); num = d1[0].fillna(d2[1])
-/kaggle/temp/AD-STZ-NC/analysis/rodent/C7_signatures.py:72: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
-  mon = d1[1].fillna(d2[0]).map({"MAR": "MARCH", "SEP": "SEPT", "DEC": "DEC"}); num = d1[0].fillna(d2[1])
-/kaggle/temp/AD-STZ-NC/analysis/rodent/C7_signatures.py:72: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
-  mon = d1[1].fillna(d2[0]).map({"MAR": "MARCH", "SEP": "SEPT", "DEC": "DEC"}); num = d1[0].fillna(d2[1])
-/kaggle/temp/AD-STZ-NC/analysis/rodent/C7_signatures.py:72: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
-  mon = d1[1].fillna(d2[0]).map({"MAR": "MARCH", "SEP": "SEPT", "DEC": "DEC"}); num = d1[0].fillna(d2[1])
 mouse__OB__AD__Amyloid                        k=  2  genes= 15324  FDR<0.05: 144
-/kaggle/temp/AD-STZ-NC/analysis/rodent/C7_signatures.py:72: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
-  mon = d1[1].fillna(d2[0]).map({"MAR": "MARCH", "SEP": "SEPT", "DEC": "DEC"}); num = d1[0].fillna(d2[1])
-/kaggle/temp/AD-STZ-NC/analysis/rodent/C7_signatures.py:72: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
-  mon = d1[1].fillna(d2[0]).map({"MAR": "MARCH", "SEP": "SEPT", "DEC": "DEC"}); num = d1[0].fillna(d2[1])
 mouse__PFC__AD__Amyloid                       k=  2  genes= 18214  FDR<0.05: 213
-/kaggle/temp/AD-STZ-NC/analysis/rodent/C7_signatures.py:72: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
-  mon = d1[1].fillna(d2[0]).map({"MAR": "MARCH", "SEP": "SEPT", "DEC": "DEC"}); num = d1[0].fillna(d2[1])
-/kaggle/temp/AD-STZ-NC/analysis/rodent/C7_signatures.py:72: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
-  mon = d1[1].fillna(d2[0]).map({"MAR": "MARCH", "SEP": "SEPT", "DEC": "DEC"}); num = d1[0].fillna(d2[1])
 mouse__PFC__AD__Combined                      k=  1  genes= 12893  FDR<0.05: 2
-/kaggle/temp/AD-STZ-NC/analysis/rodent/C7_signatures.py:72: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
-  mon = d1[1].fillna(d2[0]).map({"MAR": "MARCH", "SEP": "SEPT", "DEC": "DEC"}); num = d1[0].fillna(d2[1])
-/kaggle/temp/AD-STZ-NC/analysis/rodent/C7_signatures.py:72: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
-  mon = d1[1].fillna(d2[0]).map({"MAR": "MARCH", "SEP": "SEPT", "DEC": "DEC"}); num = d1[0].fillna(d2[1])
 mouse__PFC__AD__Tau                           k=  1  genes= 21523  FDR<0.05: 4628
-/kaggle/temp/AD-STZ-NC/analysis/rodent/C7_signatures.py:72: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
-  mon = d1[1].fillna(d2[0]).map({"MAR": "MARCH", "SEP": "SEPT", "DEC": "DEC"}); num = d1[0].fillna(d2[1])
-/kaggle/temp/AD-STZ-NC/analysis/rodent/C7_signatures.py:72: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
-  mon = d1[1].fillna(d2[0]).map({"MAR": "MARCH", "SEP": "SEPT", "DEC": "DEC"}); num = d1[0].fillna(d2[1])
 mouse__PFC__NIC__Nic-CPP                      k=  1  genes= 16424  FDR<0.05: 0
-/kaggle/temp/AD-STZ-NC/analysis/rodent/C7_signatures.py:72: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
-  mon = d1[1].fillna(d2[0]).map({"MAR": "MARCH", "SEP": "SEPT", "DEC": "DEC"}); num = d1[0].fillna(d2[1])
-/kaggle/temp/AD-STZ-NC/analysis/rodent/C7_signatures.py:72: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
-  mon = d1[1].fillna(d2[0]).map({"MAR": "MARCH", "SEP": "SEPT", "DEC": "DEC"}); num = d1[0].fillna(d2[1])
 mouse__PFC__NIC__Nic-repeated                 k=  1  genes= 16241  FDR<0.05: 95
-/kaggle/temp/AD-STZ-NC/analysis/rodent/C7_signatures.py:72: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
-  mon = d1[1].fillna(d2[0]).map({"MAR": "MARCH", "SEP": "SEPT", "DEC": "DEC"}); num = d1[0].fillna(d2[1])
-/kaggle/temp/AD-STZ-NC/analysis/rodent/C7_signatures.py:72: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
-  mon = d1[1].fillna(d2[0]).map({"MAR": "MARCH", "SEP": "SEPT", "DEC": "DEC"}); num = d1[0].fillna(d2[1])
 mouse__PFC__NIC__Nic-withdrawal               k=  1  genes= 16548  FDR<0.05: 5
-/kaggle/temp/AD-STZ-NC/analysis/rodent/C7_signatures.py:72: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
-  mon = d1[1].fillna(d2[0]).map({"MAR": "MARCH", "SEP": "SEPT", "DEC": "DEC"}); num = d1[0].fillna(d2[1])
-/kaggle/temp/AD-STZ-NC/analysis/rodent/C7_signatures.py:72: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
-  mon = d1[1].fillna(d2[0]).map({"MAR": "MARCH", "SEP": "SEPT", "DEC": "DEC"}); num = d1[0].fillna(d2[1])
 mouse__PIN__AD__Amyloid                       k=  1  genes= 18870  FDR<0.05: 185
-/kaggle/temp/AD-STZ-NC/analysis/rodent/C7_signatures.py:72: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
-  mon = d1[1].fillna(d2[0]).map({"MAR": "MARCH", "SEP": "SEPT", "DEC": "DEC"}); num = d1[0].fillna(d2[1])
-/kaggle/temp/AD-STZ-NC/analysis/rodent/C7_signatures.py:72: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
-  mon = d1[1].fillna(d2[0]).map({"MAR": "MARCH", "SEP": "SEPT", "DEC": "DEC"}); num = d1[0].fillna(d2[1])
 mouse__SN__NIC__Nic-CPP                       k=  1  genes= 16851  FDR<0.05: 181
-/kaggle/temp/AD-STZ-NC/analysis/rodent/C7_signatures.py:72: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
-  mon = d1[1].fillna(d2[0]).map({"MAR": "MARCH", "SEP": "SEPT", "DEC": "DEC"}); num = d1[0].fillna(d2[1])
-/kaggle/temp/AD-STZ-NC/analysis/rodent/C7_signatures.py:72: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
-  mon = d1[1].fillna(d2[0]).map({"MAR": "MARCH", "SEP": "SEPT", "DEC": "DEC"}); num = d1[0].fillna(d2[1])
 mouse__SN__NIC__Nic-withdrawal                k=  1  genes= 16881  FDR<0.05: 2
 mouse__STR__AD__Amyloid                       k=  1  genes= 15311  FDR<0.05: 210
-/kaggle/temp/AD-STZ-NC/analysis/rodent/C7_signatures.py:72: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
-  mon = d1[1].fillna(d2[0]).map({"MAR": "MARCH", "SEP": "SEPT", "DEC": "DEC"}); num = d1[0].fillna(d2[1])
-/kaggle/temp/AD-STZ-NC/analysis/rodent/C7_signatures.py:72: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
-  mon = d1[1].fillna(d2[0]).map({"MAR": "MARCH", "SEP": "SEPT", "DEC": "DEC"}); num = d1[0].fillna(d2[1])
 mouse__STR__NIC__Nic-CPP                      k=  1  genes= 16459  FDR<0.05: 3
-/kaggle/temp/AD-STZ-NC/analysis/rodent/C7_signatures.py:72: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
-  mon = d1[1].fillna(d2[0]).map({"MAR": "MARCH", "SEP": "SEPT", "DEC": "DEC"}); num = d1[0].fillna(d2[1])
-/kaggle/temp/AD-STZ-NC/analysis/rodent/C7_signatures.py:72: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
-  mon = d1[1].fillna(d2[0]).map({"MAR": "MARCH", "SEP": "SEPT", "DEC": "DEC"}); num = d1[0].fillna(d2[1])
 mouse__STR__NIC__Nic-withdrawal               k=  1  genes= 16586  FDR<0.05: 0
-/kaggle/temp/AD-STZ-NC/analysis/rodent/C7_signatures.py:72: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
-  mon = d1[1].fillna(d2[0]).map({"MAR": "MARCH", "SEP": "SEPT", "DEC": "DEC"}); num = d1[0].fillna(d2[1])
-/kaggle/temp/AD-STZ-NC/analysis/rodent/C7_signatures.py:72: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
-  mon = d1[1].fillna(d2[0]).map({"MAR": "MARCH", "SEP": "SEPT", "DEC": "DEC"}); num = d1[0].fillna(d2[1])
 mouse__SVZ__AD__Combined                      k=  1  genes= 17576  FDR<0.05: 63
-/kaggle/temp/AD-STZ-NC/analysis/rodent/C7_signatures.py:72: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
-  mon = d1[1].fillna(d2[0]).map({"MAR": "MARCH", "SEP": "SEPT", "DEC": "DEC"}); num = d1[0].fillna(d2[1])
-/kaggle/temp/AD-STZ-NC/analysis/rodent/C7_signatures.py:72: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
-  mon = d1[1].fillna(d2[0]).map({"MAR": "MARCH", "SEP": "SEPT", "DEC": "DEC"}); num = d1[0].fillna(d2[1])
 mouse__VTA__NIC__Nic-CPP                      k=  1  genes= 17031  FDR<0.05: 5
-/kaggle/temp/AD-STZ-NC/analysis/rodent/C7_signatures.py:72: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
-  mon = d1[1].fillna(d2[0]).map({"MAR": "MARCH", "SEP": "SEPT", "DEC": "DEC"}); num = d1[0].fillna(d2[1])
-/kaggle/temp/AD-STZ-NC/analysis/rodent/C7_signatures.py:72: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
-  mon = d1[1].fillna(d2[0]).map({"MAR": "MARCH", "SEP": "SEPT", "DEC": "DEC"}); num = d1[0].fillna(d2[1])
 mouse__VTA__NIC__Nic-withdrawal               k=  1  genes= 17059  FDR<0.05: 113
-/kaggle/temp/AD-STZ-NC/analysis/rodent/C7_signatures.py:72: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
-  mon = d1[1].fillna(d2[0]).map({"MAR": "MARCH", "SEP": "SEPT", "DEC": "DEC"}); num = d1[0].fillna(d2[1])
-/kaggle/temp/AD-STZ-NC/analysis/rodent/C7_signatures.py:72: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
-  mon = d1[1].fillna(d2[0]).map({"MAR": "MARCH", "SEP": "SEPT", "DEC": "DEC"}); num = d1[0].fillna(d2[1])
-/kaggle/temp/AD-STZ-NC/analysis/rodent/C7_signatures.py:72: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
-  mon = d1[1].fillna(d2[0]).map({"MAR": "MARCH", "SEP": "SEPT", "DEC": "DEC"}); num = d1[0].fillna(d2[1])
-/kaggle/temp/AD-STZ-NC/analysis/rodent/C7_signatures.py:72: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
-  mon = d1[1].fillna(d2[0]).map({"MAR": "MARCH", "SEP": "SEPT", "DEC": "DEC"}); num = d1[0].fillna(d2[1])
-/kaggle/temp/AD-STZ-NC/analysis/rodent/C7_signatures.py:72: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
-  mon = d1[1].fillna(d2[0]).map({"MAR": "MARCH", "SEP": "SEPT", "DEC": "DEC"}); num = d1[0].fillna(d2[1])
-/kaggle/temp/AD-STZ-NC/analysis/rodent/C7_signatures.py:72: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
-  mon = d1[1].fillna(d2[0]).map({"MAR": "MARCH", "SEP": "SEPT", "DEC": "DEC"}); num = d1[0].fillna(d2[1])
-/kaggle/temp/AD-STZ-NC/analysis/rodent/C7_signatures.py:72: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
-  mon = d1[1].fillna(d2[0]).map({"MAR": "MARCH", "SEP": "SEPT", "DEC": "DEC"}); num = d1[0].fillna(d2[1])
-/kaggle/temp/AD-STZ-NC/analysis/rodent/C7_signatures.py:72: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
-  mon = d1[1].fillna(d2[0]).map({"MAR": "MARCH", "SEP": "SEPT", "DEC": "DEC"}); num = d1[0].fillna(d2[1])
-/kaggle/temp/AD-STZ-NC/analysis/rodent/C7_signatures.py:72: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
-  mon = d1[1].fillna(d2[0]).map({"MAR": "MARCH", "SEP": "SEPT", "DEC": "DEC"}); num = d1[0].fillna(d2[1])
-/kaggle/temp/AD-STZ-NC/analysis/rodent/C7_signatures.py:72: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
-  mon = d1[1].fillna(d2[0]).map({"MAR": "MARCH", "SEP": "SEPT", "DEC": "DEC"}); num = d1[0].fillna(d2[1])
-/kaggle/temp/AD-STZ-NC/analysis/rodent/C7_signatures.py:72: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
-  mon = d1[1].fillna(d2[0]).map({"MAR": "MARCH", "SEP": "SEPT", "DEC": "DEC"}); num = d1[0].fillna(d2[1])
-/kaggle/temp/AD-STZ-NC/analysis/rodent/C7_signatures.py:72: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
-  mon = d1[1].fillna(d2[0]).map({"MAR": "MARCH", "SEP": "SEPT", "DEC": "DEC"}); num = d1[0].fillna(d2[1])
-/kaggle/temp/AD-STZ-NC/analysis/rodent/C7_signatures.py:72: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
-  mon = d1[1].fillna(d2[0]).map({"MAR": "MARCH", "SEP": "SEPT", "DEC": "DEC"}); num = d1[0].fillna(d2[1])
-/kaggle/temp/AD-STZ-NC/analysis/rodent/C7_signatures.py:72: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
-  mon = d1[1].fillna(d2[0]).map({"MAR": "MARCH", "SEP": "SEPT", "DEC": "DEC"}); num = d1[0].fillna(d2[1])
-/kaggle/temp/AD-STZ-NC/analysis/rodent/C7_signatures.py:72: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
-  mon = d1[1].fillna(d2[0]).map({"MAR": "MARCH", "SEP": "SEPT", "DEC": "DEC"}); num = d1[0].fillna(d2[1])
-/kaggle/temp/AD-STZ-NC/analysis/rodent/C7_signatures.py:72: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
-  mon = d1[1].fillna(d2[0]).map({"MAR": "MARCH", "SEP": "SEPT", "DEC": "DEC"}); num = d1[0].fillna(d2[1])
-/kaggle/temp/AD-STZ-NC/analysis/rodent/C7_signatures.py:72: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
-  mon = d1[1].fillna(d2[0]).map({"MAR": "MARCH", "SEP": "SEPT", "DEC": "DEC"}); num = d1[0].fillna(d2[1])
-/kaggle/temp/AD-STZ-NC/analysis/rodent/C7_signatures.py:72: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
-  mon = d1[1].fillna(d2[0]).map({"MAR": "MARCH", "SEP": "SEPT", "DEC": "DEC"}); num = d1[0].fillna(d2[1])
-/kaggle/temp/AD-STZ-NC/analysis/rodent/C7_signatures.py:72: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
-  mon = d1[1].fillna(d2[0]).map({"MAR": "MARCH", "SEP": "SEPT", "DEC": "DEC"}); num = d1[0].fillna(d2[1])
-/kaggle/temp/AD-STZ-NC/analysis/rodent/C7_signatures.py:72: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
-  mon = d1[1].fillna(d2[0]).map({"MAR": "MARCH", "SEP": "SEPT", "DEC": "DEC"}); num = d1[0].fillna(d2[1])
-/kaggle/temp/AD-STZ-NC/analysis/rodent/C7_signatures.py:72: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
-  mon = d1[1].fillna(d2[0]).map({"MAR": "MARCH", "SEP": "SEPT", "DEC": "DEC"}); num = d1[0].fillna(d2[1])
-/kaggle/temp/AD-STZ-NC/analysis/rodent/C7_signatures.py:72: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
-  mon = d1[1].fillna(d2[0]).map({"MAR": "MARCH", "SEP": "SEPT", "DEC": "DEC"}); num = d1[0].fillna(d2[1])
-/kaggle/temp/AD-STZ-NC/analysis/rodent/C7_signatures.py:72: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
-  mon = d1[1].fillna(d2[0]).map({"MAR": "MARCH", "SEP": "SEPT", "DEC": "DEC"}); num = d1[0].fillna(d2[1])
-/kaggle/temp/AD-STZ-NC/analysis/rodent/C7_signatures.py:72: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
-  mon = d1[1].fillna(d2[0]).map({"MAR": "MARCH", "SEP": "SEPT", "DEC": "DEC"}); num = d1[0].fillna(d2[1])
 mouse__WB__AD__Amyloid                        k= 11  genes= 15801  FDR<0.05: 1338
-/kaggle/temp/AD-STZ-NC/analysis/rodent/C7_signatures.py:72: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
-  mon = d1[1].fillna(d2[0]).map({"MAR": "MARCH", "SEP": "SEPT", "DEC": "DEC"}); num = d1[0].fillna(d2[1])
-/kaggle/temp/AD-STZ-NC/analysis/rodent/C7_signatures.py:72: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
-  mon = d1[1].fillna(d2[0]).map({"MAR": "MARCH", "SEP": "SEPT", "DEC": "DEC"}); num = d1[0].fillna(d2[1])
-/kaggle/temp/AD-STZ-NC/analysis/rodent/C7_signatures.py:72: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
-  mon = d1[1].fillna(d2[0]).map({"MAR": "MARCH", "SEP": "SEPT", "DEC": "DEC"}); num = d1[0].fillna(d2[1])
-/kaggle/temp/AD-STZ-NC/analysis/rodent/C7_signatures.py:72: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
-  mon = d1[1].fillna(d2[0]).map({"MAR": "MARCH", "SEP": "SEPT", "DEC": "DEC"}); num = d1[0].fillna(d2[1])
-/kaggle/temp/AD-STZ-NC/analysis/rodent/C7_signatures.py:72: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
-  mon = d1[1].fillna(d2[0]).map({"MAR": "MARCH", "SEP": "SEPT", "DEC": "DEC"}); num = d1[0].fillna(d2[1])
-/kaggle/temp/AD-STZ-NC/analysis/rodent/C7_signatures.py:72: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
-  mon = d1[1].fillna(d2[0]).map({"MAR": "MARCH", "SEP": "SEPT", "DEC": "DEC"}); num = d1[0].fillna(d2[1])
 mouse__WB__AD__Combined                       k=  3  genes= 14756  FDR<0.05: 5775
-/kaggle/temp/AD-STZ-NC/analysis/rodent/C7_signatures.py:72: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
-  mon = d1[1].fillna(d2[0]).map({"MAR": "MARCH", "SEP": "SEPT", "DEC": "DEC"}); num = d1[0].fillna(d2[1])
-/kaggle/temp/AD-STZ-NC/analysis/rodent/C7_signatures.py:72: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
-  mon = d1[1].fillna(d2[0]).map({"MAR": "MARCH", "SEP": "SEPT", "DEC": "DEC"}); num = d1[0].fillna(d2[1])
-/kaggle/temp/AD-STZ-NC/analysis/rodent/C7_signatures.py:72: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
-  mon = d1[1].fillna(d2[0]).map({"MAR": "MARCH", "SEP": "SEPT", "DEC": "DEC"}); num = d1[0].fillna(d2[1])
-/kaggle/temp/AD-STZ-NC/analysis/rodent/C7_signatures.py:72: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
-  mon = d1[1].fillna(d2[0]).map({"MAR": "MARCH", "SEP": "SEPT", "DEC": "DEC"}); num = d1[0].fillna(d2[1])
 mouse__WB__AD__Tau                            k=  2  genes= 17907  FDR<0.05: 1427
-/kaggle/temp/AD-STZ-NC/analysis/rodent/C7_signatures.py:72: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
-  mon = d1[1].fillna(d2[0]).map({"MAR": "MARCH", "SEP": "SEPT", "DEC": "DEC"}); num = d1[0].fillna(d2[1])
-/kaggle/temp/AD-STZ-NC/analysis/rodent/C7_signatures.py:72: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
-  mon = d1[1].fillna(d2[0]).map({"MAR": "MARCH", "SEP": "SEPT", "DEC": "DEC"}); num = d1[0].fillna(d2[1])
 mouse__WB__NIC__Nic-repeated                  k=  2  genes= 19362  FDR<0.05: 39
-/kaggle/temp/AD-STZ-NC/analysis/rodent/C7_signatures.py:72: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
-  mon = d1[1].fillna(d2[0]).map({"MAR": "MARCH", "SEP": "SEPT", "DEC": "DEC"}); num = d1[0].fillna(d2[1])
-/kaggle/temp/AD-STZ-NC/analysis/rodent/C7_signatures.py:72: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
-  mon = d1[1].fillna(d2[0]).map({"MAR": "MARCH", "SEP": "SEPT", "DEC": "DEC"}); num = d1[0].fillna(d2[1])
-/kaggle/temp/AD-STZ-NC/analysis/rodent/C7_signatures.py:72: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
-  mon = d1[1].fillna(d2[0]).map({"MAR": "MARCH", "SEP": "SEPT", "DEC": "DEC"}); num = d1[0].fillna(d2[1])
-/kaggle/temp/AD-STZ-NC/analysis/rodent/C7_signatures.py:72: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
-  mon = d1[1].fillna(d2[0]).map({"MAR": "MARCH", "SEP": "SEPT", "DEC": "DEC"}); num = d1[0].fillna(d2[1])
 mouse__mPFC__AD__Amyloid                      k=  2  genes= 20016  FDR<0.05: 1546
-/kaggle/temp/AD-STZ-NC/analysis/rodent/C7_signatures.py:72: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
-  mon = d1[1].fillna(d2[0]).map({"MAR": "MARCH", "SEP": "SEPT", "DEC": "DEC"}); num = d1[0].fillna(d2[1])
-/kaggle/temp/AD-STZ-NC/analysis/rodent/C7_signatures.py:72: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
-  mon = d1[1].fillna(d2[0]).map({"MAR": "MARCH", "SEP": "SEPT", "DEC": "DEC"}); num = d1[0].fillna(d2[1])
 mouse__mPFC__NIC__Nic-repeated                k=  1  genes= 14934  FDR<0.05: 3
-/kaggle/temp/AD-STZ-NC/analysis/rodent/C7_signatures.py:72: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
-  mon = d1[1].fillna(d2[0]).map({"MAR": "MARCH", "SEP": "SEPT", "DEC": "DEC"}); num = d1[0].fillna(d2[1])
-/kaggle/temp/AD-STZ-NC/analysis/rodent/C7_signatures.py:72: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
-  mon = d1[1].fillna(d2[0]).map({"MAR": "MARCH", "SEP": "SEPT", "DEC": "DEC"}); num = d1[0].fillna(d2[1])
-/kaggle/temp/AD-STZ-NC/analysis/rodent/C7_signatures.py:72: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
-  mon = d1[1].fillna(d2[0]).map({"MAR": "MARCH", "SEP": "SEPT", "DEC": "DEC"}); num = d1[0].fillna(d2[1])
-/kaggle/temp/AD-STZ-NC/analysis/rodent/C7_signatures.py:72: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
-  mon = d1[1].fillna(d2[0]).map({"MAR": "MARCH", "SEP": "SEPT", "DEC": "DEC"}); num = d1[0].fillna(d2[1])
 rat__HIP__AD__Abeta-inj                       k=  1  genes= 13922  FDR<0.05: 2866
-/kaggle/temp/AD-STZ-NC/analysis/rodent/C7_signatures.py:72: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
-  mon = d1[1].fillna(d2[0]).map({"MAR": "MARCH", "SEP": "SEPT", "DEC": "DEC"}); num = d1[0].fillna(d2[1])
-/kaggle/temp/AD-STZ-NC/analysis/rodent/C7_signatures.py:72: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
-  mon = d1[1].fillna(d2[0]).map({"MAR": "MARCH", "SEP": "SEPT", "DEC": "DEC"}); num = d1[0].fillna(d2[1])
 rat__HIP__AD__Amyloid                         k=  2  genes= 12427  FDR<0.05: 108
 rat__HIP__AD__ICV-STZ                         k=  1  genes= 13798  FDR<0.05: 152
-/kaggle/temp/AD-STZ-NC/analysis/rodent/C7_signatures.py:72: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
-  mon = d1[1].fillna(d2[0]).map({"MAR": "MARCH", "SEP": "SEPT", "DEC": "DEC"}); num = d1[0].fillna(d2[1])
-/kaggle/temp/AD-STZ-NC/analysis/rodent/C7_signatures.py:72: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
-  mon = d1[1].fillna(d2[0]).map({"MAR": "MARCH", "SEP": "SEPT", "DEC": "DEC"}); num = d1[0].fillna(d2[1])
 rat__HIP__NIC__Nic-repeated                   k=  1  genes= 15596  FDR<0.05: 33
-/kaggle/temp/AD-STZ-NC/analysis/rodent/C7_signatures.py:72: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
-  mon = d1[1].fillna(d2[0]).map({"MAR": "MARCH", "SEP": "SEPT", "DEC": "DEC"}); num = d1[0].fillna(d2[1])
-/kaggle/temp/AD-STZ-NC/analysis/rodent/C7_signatures.py:72: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
-  mon = d1[1].fillna(d2[0]).map({"MAR": "MARCH", "SEP": "SEPT", "DEC": "DEC"}); num = d1[0].fillna(d2[1])
 rat__NAc-core__NIC__Nic-repeated              k=  1  genes= 14342  FDR<0.05: 1
-/kaggle/temp/AD-STZ-NC/analysis/rodent/C7_signatures.py:72: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
-  mon = d1[1].fillna(d2[0]).map({"MAR": "MARCH", "SEP": "SEPT", "DEC": "DEC"}); num = d1[0].fillna(d2[1])
-/kaggle/temp/AD-STZ-NC/analysis/rodent/C7_signatures.py:72: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
-  mon = d1[1].fillna(d2[0]).map({"MAR": "MARCH", "SEP": "SEPT", "DEC": "DEC"}); num = d1[0].fillna(d2[1])
 rat__NAc-shell__NIC__Nic-repeated             k=  1  genes= 14462  FDR<0.05: 11
-/kaggle/temp/AD-STZ-NC/analysis/rodent/C7_signatures.py:72: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
-  mon = d1[1].fillna(d2[0]).map({"MAR": "MARCH", "SEP": "SEPT", "DEC": "DEC"}); num = d1[0].fillna(d2[1])
-/kaggle/temp/AD-STZ-NC/analysis/rodent/C7_signatures.py:72: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
-  mon = d1[1].fillna(d2[0]).map({"MAR": "MARCH", "SEP": "SEPT", "DEC": "DEC"}); num = d1[0].fillna(d2[1])
 rat__PFC__NIC__Nic-repeated                   k=  1  genes= 16046  FDR<0.05: 6
-/kaggle/temp/AD-STZ-NC/analysis/rodent/C7_signatures.py:72: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
-  mon = d1[1].fillna(d2[0]).map({"MAR": "MARCH", "SEP": "SEPT", "DEC": "DEC"}); num = d1[0].fillna(d2[1])
-/kaggle/temp/AD-STZ-NC/analysis/rodent/C7_signatures.py:72: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
-  mon = d1[1].fillna(d2[0]).map({"MAR": "MARCH", "SEP": "SEPT", "DEC": "DEC"}); num = d1[0].fillna(d2[1])
 rat__STR__NIC__Nic-repeated                   k=  1  genes= 15903  FDR<0.05: 9
-/kaggle/temp/AD-STZ-NC/analysis/rodent/C7_signatures.py:72: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
-  mon = d1[1].fillna(d2[0]).map({"MAR": "MARCH", "SEP": "SEPT", "DEC": "DEC"}); num = d1[0].fillna(d2[1])
-/kaggle/temp/AD-STZ-NC/analysis/rodent/C7_signatures.py:72: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
-  mon = d1[1].fillna(d2[0]).map({"MAR": "MARCH", "SEP": "SEPT", "DEC": "DEC"}); num = d1[0].fillna(d2[1])
 rat__VTA__NIC__Nic-repeated                   k=  1  genes= 14520  FDR<0.05: 0
-/kaggle/temp/AD-STZ-NC/analysis/rodent/C7_signatures.py:72: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
-  mon = d1[1].fillna(d2[0]).map({"MAR": "MARCH", "SEP": "SEPT", "DEC": "DEC"}); num = d1[0].fillna(d2[1])
-/kaggle/temp/AD-STZ-NC/analysis/rodent/C7_signatures.py:72: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
-  mon = d1[1].fillna(d2[0]).map({"MAR": "MARCH", "SEP": "SEPT", "DEC": "DEC"}); num = d1[0].fillna(d2[1])
-rat__WB__NIC__Nic-repeated                    no usable cell: signature not made
+rat__WB__NIC__Nic-repeated                    k=  1  genes=  4380  FDR<0.05: 1196
 
-Written: /kaggle/temp/AD-STZ-NC/analysis/rodent/C7_signatures_deseq2.tsv (67 signatures; DE = deseq2)
+Written: /kaggle/temp/AD-STZ-NC/analysis/rodent/C7_signatures_deseq2.tsv (68 signatures; DE = deseq2)

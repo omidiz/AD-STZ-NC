@@ -1,6 +1,6 @@
 # Rodent arm: figures of the latest run (2026-11-11)
 
-Descriptive figures made by `analysis/rodent/C9_report.py` from the tables of this run (C4a, C5, C5b, C7, C8). Main results are in the TSV tables of `analysis/rodent/`.
+Descriptive figures made by `analysis/rodent/C9_report.py` from the tables of this run (C4a, C5, C5b, C7, C8, C8b). Main results are in the TSV tables of `analysis/rodent/`.
 
 ### 01a_signatures
 C7 signatures: genes at FDR < 0.05 per signature (k = number of studies; k = 1 is a single-study signature).
@@ -371,4 +371,49 @@ DESeq2 sensitivity analysis (protocol 9.1): agreement with limma-voom per RNA-se
 Sample QC of the count cells (C4a): library sizes; outlier flags (median correlation below the cell median - 4 MAD) and sex mismatches (Xist / Y genes v metadata). Flags are reviewed, not applied automatically (protocol 8.2).
 
 ![06_QC_samples.png](06_QC_samples.png)
+
+### 07_F2_axes
+F2, five biological axes (protocol 9.4): camera test per study, weighted Z per signature, conjunction (maximum p) per pair, Holm over axes x pairs. Left: every signature that is part of a pair. Right: the pairs.
+
+![07_F2_axes.png](07_F2_axes.png)
+
+### 08_pathway_pairs
+Exploratory gene-set analysis (all KEGG pathways and hallmark sets): Spearman correlation of the set-level Z of the nicotine and the AD-model signature, and the number of sets at conjunction BH-FDR < 0.05. Descriptive: gene sets overlap, so the correlation has no p-value.
+
+![08_pathway_pairs.png](08_pathway_pairs.png)
+
+### 09_hallmark_mouse__FCX
+Exploratory: hallmark gene sets in the nicotine (NIC) and AD-model signatures of mouse FCX (camera per study, weighted Z; * = BH-FDR < 0.05 inside the signature).
+
+![09_hallmark_mouse__FCX.png](09_hallmark_mouse__FCX.png)
+
+### 09_hallmark_mouse__HIP
+Exploratory: hallmark gene sets in the nicotine (NIC) and AD-model signatures of mouse HIP (camera per study, weighted Z; * = BH-FDR < 0.05 inside the signature).
+
+![09_hallmark_mouse__HIP.png](09_hallmark_mouse__HIP.png)
+
+### 09_hallmark_mouse__PFC
+Exploratory: hallmark gene sets in the nicotine (NIC) and AD-model signatures of mouse PFC (camera per study, weighted Z; * = BH-FDR < 0.05 inside the signature).
+
+![09_hallmark_mouse__PFC.png](09_hallmark_mouse__PFC.png)
+
+### 09_hallmark_mouse__STR
+Exploratory: hallmark gene sets in the nicotine (NIC) and AD-model signatures of mouse STR (camera per study, weighted Z; * = BH-FDR < 0.05 inside the signature).
+
+![09_hallmark_mouse__STR.png](09_hallmark_mouse__STR.png)
+
+### 09_hallmark_mouse__WB
+Exploratory: hallmark gene sets in the nicotine (NIC) and AD-model signatures of mouse WB (camera per study, weighted Z; * = BH-FDR < 0.05 inside the signature).
+
+![09_hallmark_mouse__WB.png](09_hallmark_mouse__WB.png)
+
+### 09_hallmark_mouse__mPFC
+Exploratory: hallmark gene sets in the nicotine (NIC) and AD-model signatures of mouse mPFC (camera per study, weighted Z; * = BH-FDR < 0.05 inside the signature).
+
+![09_hallmark_mouse__mPFC.png](09_hallmark_mouse__mPFC.png)
+
+### 09_hallmark_rat__HIP
+Exploratory: hallmark gene sets in the nicotine (NIC) and AD-model signatures of rat HIP (camera per study, weighted Z; * = BH-FDR < 0.05 inside the signature).
+
+![09_hallmark_rat__HIP.png](09_hallmark_rat__HIP.png)
 
