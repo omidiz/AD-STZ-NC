@@ -5,7 +5,8 @@ For each pair (nicotine paradigm signature x AD model-class signature, same spec
   Direction pattern from the two signs: up/up, down/down (concordant) or up/down, down/up (discordant).
   Spearman correlation of the two combined Z over all shared genes (descriptive).
   Fewer than about 10 E1 genes -> the pair is marked for the pre-specified module-level fallback (WGCNA, later step).
-Run (Kaggle / server), from the repository root:   python analysis/rodent/C8_overlap.py
+Run (Kaggle / server), from the repository root:   python analysis/rodent/C8_overlap.py            [--level 2 | --level 3]
+  --level reads the level-2 / level-3 signatures of C7 and writes C8_overlap_L2.tsv, C8_E1_genes_L2.tsv (same for 3).
 Outputs: ~/ndad_data/overlap/<pair>.tsv.gz ; analysis/rodent/C8_overlap.tsv and C8_E1_genes.tsv (commit both).
 DESeq2 sensitivity (after C7 --de deseq2):           python analysis/rodent/C8_overlap.py --de deseq2
   -> analysis/rodent/C8_overlap_deseq2.tsv and C8_E1_genes_deseq2.tsv."""
@@ -16,7 +17,8 @@ from scipy import stats
 
 HERE = os.path.dirname(os.path.abspath(__file__)) + "/"
 DE = sys.argv[sys.argv.index("--de") + 1] if "--de" in sys.argv else "voom"  # voom (primary) | deseq2 (sensitivity)
-SFX = "" if DE == "voom" else "_" + DE
+LEVEL = int(sys.argv[sys.argv.index("--level") + 1]) if "--level" in sys.argv else 1  # 2, 3: secondary levels of C7 (voom only)
+SFX = ("" if DE == "voom" else "_" + DE) + ("" if LEVEL == 1 else f"_L{LEVEL}")
 META = os.path.expanduser("~/ndad_data/meta" + SFX)
 OUT = os.path.expanduser("~/ndad_data/overlap" + SFX)
 

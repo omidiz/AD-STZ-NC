@@ -26,7 +26,7 @@ OVL = os.path.expanduser("~/ndad_data/overlap")
 CONC, DISC, UP, DOWN, GREY = "#D55E00", "#0072B2", "#CC3311", "#0077BB", "#BBBBBB"  # colour-blind-safe pairs
 plt.rcParams.update({"font.size": 9, "axes.spines.top": False, "axes.spines.right": False, "figure.dpi": 110})
 spec = importlib.util.spec_from_file_location("c7", HERE + "C7_signatures.py"); C7 = importlib.util.module_from_spec(spec)
-sys.argv = [a for a in sys.argv if a != "--de"]; spec.loader.exec_module(C7)  # voom tables, gene maps and the cell table of C7
+sys.argv = [a for a in sys.argv if a not in ("--de", "--level")]; spec.loader.exec_module(C7)  # voom tables, gene maps and the cell table of C7
 FIGS = []  # (file, caption) for README.md
 
 
@@ -245,6 +245,41 @@ def pathways(S):
              "(camera per study, weighted Z; * = BH-FDR < 0.05 inside the signature).")
 
 
+def levels():
+    """Secondary levels of C7 (2 = tissue family x exposure group, 3 = whole brain per species): one overview figure per level."""
+    num = lambda x: pd.to_numeric(x, errors="coerce")
+    title = {2: "Level 2 (secondary): tissue family x exposure group", 3: "Level 3 (secondary): all brain tissues of the species"}
+    for L in (2, 3):
+        S, O, F, P = (tsv(f"{n}_L{L}.tsv") for n in ("C7_signatures", "C8_overlap", "C8b_F2_axes", "C8b_pathway_pairs"))
+        if not len(S) or not len(O):
+            continue
+        S = S.assign(F=num(S.FDR05).fillna(0)).sort_values(["Species", "Tissue", "Arm", "Class"])
+        O = O.assign(E=num(O.E1_BH).fillna(0), r=num(O.Spearman_Z))
+        fig, ax = plt.subplots(1, 3, figsize=(17, 0.24 * max(len(S), len(O)) + 2.4), gridspec_kw={"width_ratios": [1, 1, 1.1]})
+        y = np.arange(len(S))
+        ax[0].barh(y, np.log10(S.F + 1), color=np.where(S.Arm == "NIC", CONC, "#777777"))
+        ax[0].set_yticks(y, [f"{s}  (k={k})" for s, k in zip(S.Signature, S.k)], fontsize=6.5); ax[0].invert_yaxis()
+        ax[0].set_xlabel("log10(1 + genes at FDR < 0.05)"); ax[0].set_title("Signatures (orange = nicotine, grey = AD model)", fontsize=9)
+        y = np.arange(len(O))
+        ax[1].barh(y, O.r, color=np.where(O.r >= 0, CONC, DISC)); ax[1].axvline(0, color="k", lw=0.6)
+        ax[1].set_yticks(y, [f"{p}  (k {a}/{b})" for p, a, b in zip(O.Pair, O.k_nic, O.k_ad)], fontsize=6.5); ax[1].invert_yaxis()
+        for yi, (r, e) in enumerate(zip(O.r, O.E)):
+            ax[1].text(max(r, 0) + 0.005, yi, f"E1 = {int(e)}", va="center", ha="left", fontsize=6)  # right of the bar, or of zero
+        ax[1].set_xlabel("Spearman correlation of gene-level Z"); ax[1].set_title("F1 per pair: E1 genes and correlation (descriptive)", fontsize=9)
+        if len(F):
+            F = F.assign(pc=num(F.P_conj), zn=num(F.Z_nic), za=num(F.Z_ad), holm=num(F.Holm_all))
+            F["v"] = -np.log10(F.pc.clip(lower=1e-12)) * np.where(np.sign(F.zn) == np.sign(F.za), 1, -1)
+            C = F.pivot(index="Pair", columns="Axis", values="v").reindex(O.Pair).dropna(how="all")
+            fig.colorbar(heat(ax[2], C, "F2 per pair: signed -log10(conjunction p) (* = Holm < 0.05)", vmax=3,
+                              star=F.pivot(index="Pair", columns="Axis", values="holm") < 0.05), ax=ax[2], shrink=0.5)
+        else:
+            ax[2].axis("off")
+        fig.suptitle(title[L], fontsize=11); fig.tight_layout()
+        save(fig, f"10_level{L}.png", f"{title[L]}. Rule fixed on 2026-11-11 after the level-1 results (C7_signatures.py); nicotine groups: "
+             "chronic = repeated + CPP + self-administration, withdrawal; AD: every model class and 'AD-all'. Left: signatures. "
+             "Middle: gene-level F1 (E1 genes, Spearman correlation). Right: the five axes (F2).")
+
+
 def main():
     os.makedirs(REP, exist_ok=True)
     for f in glob.glob(REP + "*.png"):
@@ -254,7 +289,7 @@ def main():
     C = C7.cell_table()
     for step, fn in [("overview", lambda: overview(S, O, Od)), ("F1 scatter", lambda: scatter(O)), ("Venn", lambda: venn(O)),
                      ("volcano", lambda: volcano(C, R5)), ("voom v DESeq2", lambda: deseq2(R5b)), ("QC", lambda: qc(Q)),
-                     ("pathways (F2, gene sets)", lambda: pathways(S))]:
+                     ("pathways (F2, gene sets)", lambda: pathways(S)), ("levels 2 and 3 (secondary)", levels)]:
         print(step, flush=True)
         try:
             fn()

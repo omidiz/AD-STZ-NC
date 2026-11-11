@@ -17,7 +17,18 @@ Kept by the researcher's decision of 2026-11-11 (they stay in the signatures and
 cells whose sex is identical to the group (SEXCONF, e.g. GSE211983), GSE217885 (genotype labels that do not agree with the
 data), and GSE129015 next to GSE129051 as two studies.
 
-Run (Kaggle / server), from the repository root:   python analysis/rodent/C7_signatures.py
+Levels (rule fixed on 2026-11-11, after the level-1 results and before any level-2 or level-3 result was computed; levels 2 and 3
+are secondary analyses and are reported as such, whatever they show):
+  level 1 (primary)  species x tissue code x arm x model class / nicotine paradigm, as above.
+  level 2            tissue family x exposure group. Families (FAMILY below): cortex, hippocampus, striatum, whole brain, and
+                     midbrain-brainstem (exploratory: nicotine VTA / SN against AD brainstem). Nicotine groups: chronic =
+                     Nic-repeated + Nic-CPP + Nic-SA; withdrawal = Nic-withdrawal. AD: every model class, and 'AD-all' = all
+                     classes together. Tissues outside the families are not in level 2.
+  level 3            all brain tissues of the species together, with the same groups.
+  In every level a study gives one cell to a signature: the largest N_eff; ties go to hippocampus, then cortex, then striatum,
+  then the tissue code in alphabetical order (levels 2 and 3). Species are never mixed.
+Run (Kaggle / server), from the repository root:   python analysis/rodent/C7_signatures.py            [--level 2 | --level 3]
+  --level writes C7_signatures_L2.tsv / C7_cells_L2.tsv and ~/ndad_data/meta_L2/ (same for 3); voom tables only.
 Outputs: ~/ndad_data/meta/<signature>.tsv.gz ; analysis/rodent/C7_signatures.tsv and C7_cells.tsv (commit both).
 DESeq2 sensitivity (protocol 9.1; after C5b):        python analysis/rodent/C7_signatures.py --de deseq2
   the voom cells are read from de_deseq2.tsv.gz (array / value cells keep de.tsv.gz); outputs ~/ndad_data/meta_deseq2/ and
@@ -35,8 +46,34 @@ CELLS = os.path.expanduser("~/ndad_data/cells")
 MIN_GENES = 2000  # panels and non-gene tables map far fewer rows than this (67 to 1,065 in the 2026-11-11 run); the old CodeLink
 # rat array of GSE59927 (4,380 genes, kept by decision D-28) is above it
 DE = sys.argv[sys.argv.index("--de") + 1] if "--de" in sys.argv else "voom"  # voom (primary) | deseq2 (sensitivity)
-SFX = "" if DE == "voom" else "_" + DE
+LEVEL = int(sys.argv[sys.argv.index("--level") + 1]) if "--level" in sys.argv else 1
+SFX = ("" if DE == "voom" else "_" + DE) + ("" if LEVEL == 1 else f"_L{LEVEL}")
 OUT = os.path.expanduser("~/ndad_data/meta" + SFX)
+FAMILY = {  # level 2: family -> tissue codes per arm
+    "CORTEX": {"NIC": {"PFC", "mPFC", "FCX"}, "AD": {"PFC", "mPFC", "FCX", "CTX"}},
+    "HIPPOCAMPUS": {"NIC": {"HIP"}, "AD": {"HIP", "CA1", "CA2", "DG"}},
+    "STRIATUM": {"NIC": {"NAc", "NAc-core", "NAc-shell", "STR"}, "AD": {"NAc", "NAc-core", "NAc-shell", "STR"}},
+    "WHOLEBRAIN": {"NIC": {"WB"}, "AD": {"WB"}},
+    "MIDBRAIN-BRAINSTEM": {"NIC": {"VTA", "SN"}, "AD": {"BS"}},  # exploratory: weak anatomical match
+}
+NIC_GROUP = {"Nic-repeated": "chronic", "Nic-CPP": "chronic", "Nic-SA": "chronic", "Nic-withdrawal": "withdrawal"}
+
+
+def with_level(A):
+    """Columns G_tissue, G_class (the grouping of this level) and T_rank (tie-break between the cells of one study)."""
+    rank = {t: i for i, f in enumerate(["HIPPOCAMPUS", "CORTEX", "STRIATUM"]) for arm in ("NIC", "AD") for t in FAMILY[f][arm]}
+    A = A.assign(T_rank=A.Tissue_code.map(rank).fillna(9).astype(int))
+    if LEVEL == 1:
+        return A.assign(G_tissue=A.Tissue_code, G_class=A.Class)
+    if LEVEL == 2:
+        fam = {(arm, t): f for f, d in FAMILY.items() for arm, ts in d.items() for t in ts}
+        A = A.assign(G_tissue=[fam.get((a, t), "") for a, t in zip(A.Arm, A.Tissue_code)])
+        A = A[A.G_tissue != ""]
+    else:
+        A = A.assign(G_tissue="BRAIN")
+    nic = A[A.Arm == "NIC"]; nic = nic.assign(G_class=nic.Class.map(NIC_GROUP)).dropna(subset=["G_class"])
+    ad = A[A.Arm == "AD"]
+    return pd.concat([nic, ad.assign(G_class=ad.Class), ad.assign(G_class="AD-all")], ignore_index=True)
 
 
 def cell_table():
@@ -154,12 +191,12 @@ def main():
     if "Flag" not in R:
         R["Flag"] = ""
     A = C.merge(R[["Cell_id", "Method", "n_control", "n_case", "N_eff", "Flag"]], on="Cell_id")
-    A = A[A.Cell_role.str.startswith("Primary")]
+    A = with_level(A[A.Cell_role.str.startswith("Primary")])
     X = pd.read_csv(HERE + "cell_exclusions.tsv", sep="\t", dtype=str).fillna("") if os.path.exists(HERE + "cell_exclusions.tsv") else \
         pd.DataFrame(columns=["Cell_id", "Reason"])
     excl = dict(zip(X.Cell_id, X.Reason))
     rows, cellrows = [], []
-    for (sp, tis, arm, cls), g in A.groupby(["Sp", "Tissue_code", "Arm", "Class"]):
+    for (sp, tis, arm, cls), g in A.groupby(["Sp", "G_tissue", "Arm", "G_class"]):
         name = f"{sp}__{tis}__{arm}__{cls}".replace("/", "-")
         why = {}
         for r in g.itertuples():  # cells that cannot enter a signature
@@ -167,11 +204,14 @@ def main():
             why[r.Cell_id] = ("excluded: " + excl[r.Cell_id]) if r.Cell_id in excl else \
                 f"fewer than {MIN_GENES} rows mapped to genes" if len(d) < MIN_GENES else ""
         g = g.sort_values("N_eff", key=lambda x: -x.astype(float))
+        if LEVEL > 1:  # ties between the tissues of one study: hippocampus, cortex, striatum, then alphabetical
+            g = g.assign(_n=-g.N_eff.astype(float)).sort_values(["_n", "T_rank", "Tissue_code", "Cell_id"]).drop(columns="_n")
         ok = g[g.Cell_id.map(why) == ""]
         left = ok[ok.duplicated("StudyKey")]; use_cells = ok.drop_duplicates("StudyKey")
         for r in g.itertuples():
             d = load_de(r.Cell_id, sp, r.Method)
-            cellrows.append({"Cell_id": r.Cell_id, "Signature": name, "Study": r.StudyKey, "Method": r.Method, "N_eff": r.N_eff,
+            cellrows.append({"Cell_id": r.Cell_id, "Signature": name, "Tissue_code": r.Tissue_code, "Class": r.Class,
+                             "Study": r.StudyKey, "Method": r.Method, "N_eff": r.N_eff,
                              "Rows": d.attrs["rows"], "Genes_mapped": len(d), "Mapped_share": round(len(d) / max(d.attrs["rows"], 1), 3),
                              "Used": "yes" if r.Cell_id in set(use_cells.Cell_id) else "no",
                              "Reason": why[r.Cell_id] or ("" if r.Cell_id in set(use_cells.Cell_id) else "second cell of the same study")})

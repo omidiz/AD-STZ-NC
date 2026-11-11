@@ -9,7 +9,8 @@ cells of every signature (C7_cells.tsv: the same cells and weights as the gene-l
           Sensitivity: the same on the axis-specific members (AXIS_SP).
       Exploratory (KEGG, HALLMARK): BH over the sets of the collection inside the pair.
       Descriptive: Spearman correlation of the two signatures' set-level Z over all KEGG and hallmark sets.
-Run (Kaggle / server), from the repository root, after C7:   python analysis/rodent/C8b_pathways.py
+Run (Kaggle / server), from the repository root, after C7:   python analysis/rodent/C8b_pathways.py   [--level 2 | --level 3]
+  --level uses the level-2 / level-3 signatures of C7; every output name then ends in _L2 / _L3. Holm is taken inside the level.
 Outputs: ~/ndad_data/pathways/<signature>.tsv.gz (all sets) and, to commit:
   C8b_F2_axes.tsv            pair x axis: the F2 result
   C8b_axes_signatures.tsv    signature x axis (descriptive)
@@ -24,7 +25,9 @@ from scipy import stats
 HERE = os.path.dirname(os.path.abspath(__file__)) + "/"
 spec = importlib.util.spec_from_file_location("c7", HERE + "C7_signatures.py"); C7 = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(C7)
-OUT = os.path.expanduser("~/ndad_data/pathways")
+LEVEL = int(sys.argv[sys.argv.index("--level") + 1]) if "--level" in sys.argv else 1  # 2, 3: secondary levels of C7
+SFX = "" if LEVEL == 1 else f"_L{LEVEL}"
+OUT = os.path.expanduser("~/ndad_data/pathways" + SFX)
 MIN_SET = 10
 
 
@@ -68,8 +71,8 @@ def signature_sets(name, cells, sp):
 
 def main():
     os.makedirs(OUT, exist_ok=True)
-    K = pd.read_csv(HERE + "C7_cells.tsv", sep="\t", dtype=str).fillna("")
-    S = pd.read_csv(HERE + "C7_signatures.tsv", sep="\t", dtype=str).fillna("")
+    K = pd.read_csv(HERE + f"C7_cells{SFX}.tsv", sep="\t", dtype=str).fillna("")
+    S = pd.read_csv(HERE + f"C7_signatures{SFX}.tsv", sep="\t", dtype=str).fillna("")
     sig, top, axs = {}, [], []
     for s in S.itertuples():
         T = signature_sets(s.Signature, K[(K.Signature == s.Signature) & (K.Used == "yes")], s.Species)
@@ -85,8 +88,8 @@ def main():
               f"{int((T[T.collection.isin(['KEGG', 'HALLMARK'])].FDR < 0.05).sum())}", flush=True)
     cols = ["Signature", "Arm", "k_sig", "collection", "set_id", "name", "Z", "P", "FDR", "k_set", "Genes"]
     if top:
-        pd.concat(top)[cols].round({"Z": 3}).to_csv(HERE + "C8b_pathway_signatures.tsv", sep="\t", index=False)
-        pd.concat(axs)[cols].round({"Z": 3}).to_csv(HERE + "C8b_axes_signatures.tsv", sep="\t", index=False)
+        pd.concat(top)[cols].round({"Z": 3}).to_csv(HERE + f"C8b_pathway_signatures{SFX}.tsv", sep="\t", index=False)
+        pd.concat(axs)[cols].round({"Z": 3}).to_csv(HERE + f"C8b_axes_signatures{SFX}.tsv", sep="\t", index=False)
     f2, pairs, hits = [], [], []
     for (sp, tis), g in S.groupby(["Species", "Tissue"]):
         for n in g[g.Arm == "NIC"].itertuples():
@@ -128,9 +131,9 @@ def main():
         ok = F.P_conj_specific.notna()
         F.loc[ok, "Holm_all_specific"] = holm(F.loc[ok, "P_conj_specific"])
         F["F2"] = np.where(F.Holm_all < 0.05, "yes", "")
-        F.round({"Z_nic": 3, "Z_ad": 3}).to_csv(HERE + "C8b_F2_axes.tsv", sep="\t", index=False)
-        pd.DataFrame(pairs).to_csv(HERE + "C8b_pathway_pairs.tsv", sep="\t", index=False)
-        pd.concat(hits).round({"Z_nic": 3, "Z_ad": 3}).sort_values(["Pair", "collection", "P_conj"]).to_csv(HERE + "C8b_pathway_hits.tsv", sep="\t", index=False)
+        F.round({"Z_nic": 3, "Z_ad": 3}).to_csv(HERE + f"C8b_F2_axes{SFX}.tsv", sep="\t", index=False)
+        pd.DataFrame(pairs).to_csv(HERE + f"C8b_pathway_pairs{SFX}.tsv", sep="\t", index=False)
+        pd.concat(hits).round({"Z_nic": 3, "Z_ad": 3}).sort_values(["Pair", "collection", "P_conj"]).to_csv(HERE + f"C8b_pathway_hits{SFX}.tsv", sep="\t", index=False)
         print(f"\nF2: {len(F)} axis x pair tests in {F.Pair.nunique()} pairs; Holm (all) < 0.05: {int((F.Holm_all < 0.05).sum())}; "
               f"Holm inside the pair < 0.05: {int((F.Holm_pair < 0.05).sum())}; nominal p_conj < 0.05: {int((F.P_conj < 0.05).sum())}")
     print(f"Written: {HERE}C8b_F2_axes.tsv, C8b_axes_signatures.tsv, C8b_pathway_pairs.tsv, C8b_pathway_hits.tsv, C8b_pathway_signatures.tsv")
