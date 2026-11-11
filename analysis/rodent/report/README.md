@@ -17,6 +17,11 @@ F1 scatter, mouse FCX, Nic-repeated x Amyloid: each dot a gene; coloured = E1 (c
 
 ![02_F1_mouse__FCX__NIC__Nic-repeated__x__Amyloid.png](02_F1_mouse__FCX__NIC__Nic-repeated__x__Amyloid.png)
 
+### 02_F1_mouse__FCX__NIC__Nic-repeated__x__Combined
+F1 scatter, mouse FCX, Nic-repeated x Combined: each dot a gene; coloured = E1 (conjunction BH-FDR < 0.05); quadrant counts = E1 genes per direction pattern (nicotine/AD).
+
+![02_F1_mouse__FCX__NIC__Nic-repeated__x__Combined.png](02_F1_mouse__FCX__NIC__Nic-repeated__x__Combined.png)
+
 ### 02_F1_mouse__FCX__NIC__Nic-repeated__x__Tau
 F1 scatter, mouse FCX, Nic-repeated x Tau: each dot a gene; coloured = E1 (conjunction BH-FDR < 0.05); quadrant counts = E1 genes per direction pattern (nicotine/AD).
 
@@ -416,4 +421,14 @@ Exploratory: hallmark gene sets in the nicotine (NIC) and AD-model signatures of
 Exploratory: hallmark gene sets in the nicotine (NIC) and AD-model signatures of rat HIP (camera per study, weighted Z; * = BH-FDR < 0.05 inside the signature).
 
 ![09_hallmark_rat__HIP.png](09_hallmark_rat__HIP.png)
+
+### 10_level2
+Level 2 (secondary): tissue family x exposure group. Rule fixed on 2026-11-11 after the level-1 results (C7_signatures.py); nicotine groups: chronic = repeated + CPP + self-administration, withdrawal; AD: every model class and 'AD-all'. Left: signatures. Middle: gene-level F1 (E1 genes, Spearman correlation). Right: the five axes (F2).
+
+![10_level2.png](10_level2.png)
+
+### 10_level3
+Level 3 (secondary): all brain tissues of the species. Rule fixed on 2026-11-11 after the level-1 results (C7_signatures.py); nicotine groups: chronic = repeated + CPP + self-administration, withdrawal; AD: every model class and 'AD-all'. Left: signatures. Middle: gene-level F1 (E1 genes, Spearman correlation). Right: the five axes (F2).
+
+![10_level3.png](10_level3.png)
 

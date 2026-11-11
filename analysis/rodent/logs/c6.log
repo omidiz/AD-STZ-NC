@@ -1,4 +1,4 @@
-253 primary cells; flagged: 25
+261 primary cells; flagged: 26
          Cell_id                       Signature Used     n  DE_share Markers_mean_t  Rho_with_others           Flags
    GSE234109__c1       mouse__CTX__AD__Abeta-inj  yes   8v8     0.000           3.66           -0.117        OPPOSITE
    GSE146400__c1       mouse__CTX__AD__Abeta-inj  yes   4v5     0.001           0.09           -0.117        OPPOSITE
@@ -6,11 +6,12 @@
    GSE270100__c1         mouse__CTX__AD__Amyloid  yes   5v5     0.030           8.32           -0.119        OPPOSITE
    GSE223840__c1             mouse__CTX__AD__Tau  yes 32v32     0.811           7.57            0.200         MANY_DE
    GSE118523__c1             mouse__CTX__AD__Tau  yes   6v6     0.000           0.67           -0.114        OPPOSITE
-   GSE119215__c1         mouse__HIP__AD__Amyloid  yes 71v88     0.538          29.78            0.863         MANY_DE
-   GSE145907__c1         mouse__HIP__AD__Amyloid  yes   3v3     0.005           3.78           -0.100        OPPOSITE
-   GSE327618__c1         mouse__HIP__AD__Amyloid  yes   3v3     0.647          23.93            0.552 SEXCONF;MANY_DE
-   GSE263411__c1         mouse__HIP__AD__Amyloid  yes   3v3     0.000            3.6           -0.223        OPPOSITE
-   GSE296390__c1         mouse__HIP__AD__Amyloid  yes   3v3     0.001           0.61           -0.069         SEXCONF
+   GSE211162__c1             mouse__FCX__AD__Tau  yes   3v3     0.021           8.81           -0.055         SEXCONF
+   GSE119215__c1         mouse__HIP__AD__Amyloid  yes 71v88     0.538          29.78            0.867         MANY_DE
+   GSE263411__c1         mouse__HIP__AD__Amyloid  yes   3v3     0.000            3.6           -0.222        OPPOSITE
+   GSE327618__c1         mouse__HIP__AD__Amyloid  yes   3v3     0.647          23.93            0.553 SEXCONF;MANY_DE
+   GSE145907__c1         mouse__HIP__AD__Amyloid  yes   3v3     0.005           3.78           -0.104        OPPOSITE
+   GSE296390__c1         mouse__HIP__AD__Amyloid  yes   3v3     0.001           0.61           -0.068         SEXCONF
    GSE109055__c1        mouse__HIP__AD__Combined  yes   4v4     0.038           2.25            0.166         SEXCONF
    GSE227292__c1        mouse__HIP__AD__Combined  yes   3v3     0.000           -0.6           -0.129        OPPOSITE
    GSE301092__c1             mouse__HIP__AD__Tau  yes  8v10     0.608          16.34            0.490         MANY_DE

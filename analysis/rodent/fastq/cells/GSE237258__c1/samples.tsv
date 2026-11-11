@@ -1,0 +1,15 @@
+Sample	Group	GSM	GEO_char	Runs	Percent_mapped
+GSM7597944	case	GSM7597944	tissue: brain (frontal cortex) || cell type: Bulk brain homogenate || genotype: APP/PSEN1	SRR25258476	61.63
+GSM7597948	case	GSM7597948	tissue: brain (frontal cortex) || cell type: Bulk brain homogenate || genotype: APP/PSEN1	SRR25258474	53.63
+GSM7597959	case	GSM7597959	tissue: brain (frontal cortex) || cell type: Bulk brain homogenate || genotype: APP/PSEN1	SRR25258468	53.46
+GSM7597962	case	GSM7597962	tissue: brain (frontal cortex) || cell type: Bulk brain homogenate || genotype: APP/PSEN1	SRR25258466	57.08
+GSM7597970	case	GSM7597970	tissue: brain (frontal cortex) || cell type: Bulk brain homogenate || genotype: APP/PSEN1	SRR25258462	38.17
+GSM7597973	case	GSM7597973	tissue: brain (frontal cortex) || cell type: Bulk brain homogenate || genotype: APP/PSEN1	SRR25258460	37.38
+GSM7597977	case	GSM7597977	tissue: brain (frontal cortex) || cell type: Bulk brain homogenate || genotype: APP/PSEN1	SRR25258458	36.13
+GSM7597980	case	GSM7597980	tissue: brain (frontal cortex) || cell type: Bulk brain homogenate || genotype: APP/PSEN1	SRR25258456	33.18
+GSM7597934	control	GSM7597934	tissue: brain (frontal cortex) || cell type: Bulk brain homogenate || genotype: WT	SRR25258482	28.67
+GSM7597937	control	GSM7597937	tissue: brain (frontal cortex) || cell type: Bulk brain homogenate || genotype: WT	SRR25258480	37.0
+GSM7597941	control	GSM7597941	tissue: brain (frontal cortex) || cell type: Bulk brain homogenate || genotype: WT	SRR25258478	49.11
+GSM7597951	control	GSM7597951	tissue: brain (frontal cortex) || cell type: Bulk brain homogenate || genotype: WT	SRR25258472	51.55
+GSM7597955	control	GSM7597955	tissue: brain (frontal cortex) || cell type: Bulk brain homogenate || genotype: WT	SRR25258470	51.51
+GSM7597966	control	GSM7597966	tissue: brain (frontal cortex) || cell type: Bulk brain homogenate || genotype: WT	SRR25258464	44.86

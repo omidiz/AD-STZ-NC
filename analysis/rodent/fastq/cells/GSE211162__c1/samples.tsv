@@ -1,0 +1,7 @@
+Sample	Group	GSM	GEO_char	Runs	Percent_mapped
+GSM6454653	case	GSM6454653	tissue: frontal cortex || genotype: rTg4510+	SRR21030151	68.18
+GSM6454654	case	GSM6454654	tissue: frontal cortex || genotype: rTg4510+	SRR21030285	64.68
+GSM6454655	case	GSM6454655	tissue: frontal cortex || genotype: rTg4510+	SRR21030349	38.45
+GSM6454650	control	GSM6454650	tissue: frontal cortex || genotype: rTg4510-	SRR21030347	63.68
+GSM6454651	control	GSM6454651	tissue: frontal cortex || genotype: rTg4510-	SRR21030346	61.66
+GSM6454652	control	GSM6454652	tissue: frontal cortex || genotype: rTg4510-	SRR21030152	56.49

@@ -4940,3 +4940,107 @@ GSE137782:MAVSKO	1	Secondary	HIP	control			GSE137782_4veh-vs-3stz-mavsko-protein
 GSE137782:MAVSKO	1	Secondary	HIP	case			GSE137782_4veh-vs-3stz-mavsko-protein-coding-gene-counts.csv.gz::STZ1	rule-columns
 GSE137782:MAVSKO	1	Secondary	HIP	case			GSE137782_4veh-vs-3stz-mavsko-protein-coding-gene-counts.csv.gz::STZ2	rule-columns
 GSE137782:MAVSKO	1	Secondary	HIP	case			GSE137782_4veh-vs-3stz-mavsko-protein-coding-gene-counts.csv.gz::STZ3	rule-columns
+GSE211162	1	Primary-eligible	FCX	control	GSM6454650	504-8mo-control_S35		rule
+GSE211162	1	Primary-eligible	FCX	control	GSM6454651	522-8mo-control_S36		rule
+GSE211162	1	Primary-eligible	FCX	control	GSM6454652	524-8mo-control_S37		rule
+GSE211162	1	Primary-eligible	FCX	case	GSM6454653	540-8mo-mutant_S38		rule
+GSE211162	1	Primary-eligible	FCX	case	GSM6454654	541-8mo-mutant_S39		rule
+GSE211162	1	Primary-eligible	FCX	case	GSM6454655	542-8mo-mutant_S40		rule
+GSE237258	1	Primary-eligible	FCX	control	GSM7597934	Mouse #1, Wildtype, homogenate		rule
+GSE237258	1	Primary-eligible	FCX	control	GSM7597937	Mouse #2, Wildtype, homogenate		rule
+GSE237258	1	Primary-eligible	FCX	control	GSM7597941	Mouse #3, Wildtype, homogenate		rule
+GSE237258	1	Primary-eligible	FCX	control	GSM7597951	Mouse #786, Wildtype, homogenate		rule
+GSE237258	1	Primary-eligible	FCX	control	GSM7597955	Mouse #787, Wildtype, homogenate		rule
+GSE237258	1	Primary-eligible	FCX	control	GSM7597966	Mouse #889, Wildtype, homogenate		rule
+GSE237258	1	Primary-eligible	FCX	case	GSM7597944	Mouse #784, APP/PSEN1, homogenate		rule
+GSE237258	1	Primary-eligible	FCX	case	GSM7597948	Mouse #785, APP/PSEN1, homogenate		rule
+GSE237258	1	Primary-eligible	FCX	case	GSM7597959	Mouse #859, APP/PSEN1, homogenate		rule
+GSE237258	1	Primary-eligible	FCX	case	GSM7597962	Mouse #871, APP/PSEN1, homogenate		rule
+GSE237258	1	Primary-eligible	FCX	case	GSM7597970	Mouse #906, APP/PSEN1, homogenate		rule
+GSE237258	1	Primary-eligible	FCX	case	GSM7597973	Mouse #907, APP/PSEN1, homogenate		rule
+GSE237258	1	Primary-eligible	FCX	case	GSM7597977	Mouse #L2, APP/PSEN1, homogenate		rule
+GSE237258	1	Primary-eligible	FCX	case	GSM7597980	Mouse #LR, APP/PSEN1, homogenate		rule
+GSE237258	2	Secondary	FCX-synaptosomes	control	GSM7597935	Mouse #1, Wildtype, synaptosome		rule
+GSE237258	2	Secondary	FCX-synaptosomes	control	GSM7597939	Mouse #2, Wildtype, synaptosome		rule
+GSE237258	2	Secondary	FCX-synaptosomes	control	GSM7597943	Mouse #3, Wildtype, synaptosome		rule
+GSE237258	2	Secondary	FCX-synaptosomes	control	GSM7597953	Mouse #786, Wildtype, synaptosome		rule
+GSE237258	2	Secondary	FCX-synaptosomes	control	GSM7597957	Mouse #787, Wildtype, synaptosome		rule
+GSE237258	2	Secondary	FCX-synaptosomes	control	GSM7597968	Mouse #889, Wildtype, synaptosome		rule
+GSE237258	2	Secondary	FCX-synaptosomes	case	GSM7597946	Mouse #784, APP/PSEN1, synaptosome		rule
+GSE237258	2	Secondary	FCX-synaptosomes	case	GSM7597950	Mouse #785, APP/PSEN1, synaptosome		rule
+GSE237258	2	Secondary	FCX-synaptosomes	case	GSM7597960	Mouse #859, APP/PSEN1, synaptosome		rule
+GSE237258	2	Secondary	FCX-synaptosomes	case	GSM7597964	Mouse #871, APP/PSEN1, synaptosome		rule
+GSE237258	2	Secondary	FCX-synaptosomes	case	GSM7597971	Mouse #906, APP/PSEN1, synaptosome		rule
+GSE237258	2	Secondary	FCX-synaptosomes	case	GSM7597975	Mouse #907, APP/PSEN1, synaptosome		rule
+GSE237258	2	Secondary	FCX-synaptosomes	case	GSM7597978	Mouse #L2, APP/PSEN1, synaptosome		rule
+GSE237258	2	Secondary	FCX-synaptosomes	case	GSM7597982	Mouse #LR, APP/PSEN1, synaptosome		rule
+GSE327752	1	Primary-eligible	HIP	control	GSM9664536	Wildtype_PBS_1_HPC		rule
+GSE327752	1	Primary-eligible	HIP	control	GSM9664537	Wildtype_PBS_2_HPC		rule
+GSE327752	1	Primary-eligible	HIP	control	GSM9664538	Wildtype_PBS_3_HPC		rule
+GSE327752	1	Primary-eligible	HIP	case	GSM9664539	5xFAD_PBS_1_HPC		rule
+GSE327752	1	Primary-eligible	HIP	case	GSM9664540	5xFAD_PBS_2_HPC		rule
+GSE327752	1	Primary-eligible	HIP	case	GSM9664541	5xFAD_PBS_3_HPC		rule
+GSE327752	2	Primary-eligible	PFC	control	GSM9664527	Wildtype_PBS_1_PFC		rule
+GSE327752	2	Primary-eligible	PFC	control	GSM9664528	Wildtype_PBS_2_PFC		rule
+GSE327752	2	Primary-eligible	PFC	control	GSM9664529	Wildtype_PBS_3_PFC		rule
+GSE327752	2	Primary-eligible	PFC	case	GSM9664530	5xFAD_PBS_1_PFC		rule
+GSE327752	2	Primary-eligible	PFC	case	GSM9664531	5xFAD_PBS_2_PFC		rule
+GSE327752	2	Primary-eligible	PFC	case	GSM9664532	5xFAD_PBS_3_PFC		rule
+GSE293440	1	Primary-eligible	FCX	control	GSM8882084	Female, Young, B6xWSB, Control, WT, rep2		rule
+GSE293440	1	Primary-eligible	FCX	control	GSM8882085	Male, Young, B6xWSB, Control, WT, rep2		rule
+GSE293440	1	Primary-eligible	FCX	control	GSM8882086	Male, Old, B6xWSB, Control, WT, rep2		rule
+GSE293440	1	Primary-eligible	FCX	control	GSM8882087	Male, Old, B6xFVB, Control, WT, rep2		rule
+GSE293440	1	Primary-eligible	FCX	control	GSM8882088	Female, Old, B6xFVB, Control, WT, rep2		rule
+GSE293440	1	Primary-eligible	FCX	control	GSM8882090	Male, Young, B6, Control, WT, rep1		rule
+GSE293440	1	Primary-eligible	FCX	control	GSM8882121	Male, Young, B6xFVB, Control, WT, rep2		rule
+GSE293440	1	Primary-eligible	FCX	control	GSM8882122	Male, Young, B6xWSB, Control, WT, rep1		rule
+GSE293440	1	Primary-eligible	FCX	control	GSM8882153	Female, Young, B6xWSB, Control, WT, rep1		rule
+GSE293440	1	Primary-eligible	FCX	control	GSM8882154	Female, Old, B6xWSB, Control, WT, rep2		rule
+GSE293440	1	Primary-eligible	FCX	control	GSM8882155	Male, Old, B6xWSB, Control, WT, rep1		rule
+GSE293440	1	Primary-eligible	FCX	control	GSM8882156	Female, Young, B6xFVB, Control, WT, rep1		rule
+GSE293440	1	Primary-eligible	FCX	control	GSM8882157	Female, Old, B6xFVB, Control, WT, rep1		rule
+GSE293440	1	Primary-eligible	FCX	control	GSM8882158	Male, Old, B6xFVB, Control, WT, rep1		rule
+GSE293440	1	Primary-eligible	FCX	control	GSM8882159	Female, Old, B6xD2, Control, WT, rep1		rule
+GSE293440	1	Primary-eligible	FCX	control	GSM8882202	Female, Old, B6, Control, WT, rep2		rule
+GSE293440	1	Primary-eligible	FCX	control	GSM8882203	Female, Old, B6xD2, Control, WT, rep2		rule
+GSE293440	1	Primary-eligible	FCX	control	GSM8882204	Male, Old, B6xD2, Control, WT		rule
+GSE293440	1	Primary-eligible	FCX	control	GSM8882230	Female, Young, B6, Control, WT, rep2		rule
+GSE293440	1	Primary-eligible	FCX	control	GSM8882244	Female, Young, B6, Control, WT, rep1		rule
+GSE293440	1	Primary-eligible	FCX	control	GSM8882260	Female, Old, B6, Control, WT, rep1		rule
+GSE293440	1	Primary-eligible	FCX	control	GSM8882263	Male, Old, B6, Control, WT		rule
+GSE293440	1	Primary-eligible	FCX	control	GSM8882265	Male, Young, B6, Control, WT, rep2		rule
+GSE293440	1	Primary-eligible	FCX	control	GSM8882304	Male, Young, B6xFVB, Control, WT, rep1		rule
+GSE293440	1	Primary-eligible	FCX	control	GSM8882305	Male, Young, B6xD2, Control, WT, rep1		rule
+GSE293440	1	Primary-eligible	FCX	control	GSM8882342	Female, Old, B6xWSB, Control, WT, rep1		rule
+GSE293440	1	Primary-eligible	FCX	control	GSM8882343	Female, Young, B6xFVB, Control, WT, rep2		rule
+GSE293440	1	Primary-eligible	FCX	control	GSM8882344	Male, Young, B6xD2, Control, WT, rep2		rule
+GSE293440	1	Primary-eligible	FCX	case	GSM8882091	Female, Young, B6xD2, APP-PSEN1-Mapt, Het, rep1		rule
+GSE293440	1	Primary-eligible	FCX	case	GSM8882092	Female, Old, B6xD2, APP-PSEN1-Mapt, Het, rep1		rule
+GSE293440	1	Primary-eligible	FCX	case	GSM8882093	Female, Old, B6xD2, APP-PSEN1-Mapt, Het, rep2		rule
+GSE293440	1	Primary-eligible	FCX	case	GSM8882094	Female, Young, B6xD2, APP-PSEN1-Mapt, Het, rep2		rule
+GSE293440	1	Primary-eligible	FCX	case	GSM8882095	Male, Young, B6xD2, APP-PSEN1-Mapt, Het, rep2		rule
+GSE293440	1	Primary-eligible	FCX	case	GSM8882096	Male, Old, B6xD2, APP-PSEN1-Mapt, Het		rule
+GSE293440	1	Primary-eligible	FCX	case	GSM8882097	Male, Young, B6xD2, APP-PSEN1-Mapt, Het, rep1		rule
+GSE293440	1	Primary-eligible	FCX	case	GSM8882098	Female, Young, B6xFVB, APP-PSEN1-Mapt, Het, rep1		rule
+GSE293440	1	Primary-eligible	FCX	case	GSM8882099	Female, Old, B6xFVB, APP-PSEN1-Mapt, Het, rep2		rule
+GSE293440	1	Primary-eligible	FCX	case	GSM8882100	Female, Young, B6xFVB, APP-PSEN1-Mapt, Het, rep2		rule
+GSE293440	1	Primary-eligible	FCX	case	GSM8882101	Female, Old, B6xFVB, APP-PSEN1-Mapt, Het, rep1		rule
+GSE293440	1	Primary-eligible	FCX	case	GSM8882102	Male, Old, B6xFVB, APP-PSEN1-Mapt, Het, rep1		rule
+GSE293440	1	Primary-eligible	FCX	case	GSM8882103	Male, Young, B6xFVB, APP-PSEN1-Mapt, Het, rep3		rule
+GSE293440	1	Primary-eligible	FCX	case	GSM8882104	Male, Young, B6xFVB, APP-PSEN1-Mapt, Het, rep1		rule
+GSE293440	1	Primary-eligible	FCX	case	GSM8882105	Male, Old, B6xFVB, APP-PSEN1-Mapt, Het, rep2		rule
+GSE293440	1	Primary-eligible	FCX	case	GSM8882106	Female, Young, B6xWSB, APP-PSEN1-Mapt, Het, rep1		rule
+GSE293440	1	Primary-eligible	FCX	case	GSM8882107	Female, Young, B6xWSB, APP-PSEN1-Mapt, Het, rep2		rule
+GSE293440	1	Primary-eligible	FCX	case	GSM8882108	Female, Old, B6xWSB, APP-PSEN1-Mapt, Het, rep2		rule
+GSE293440	1	Primary-eligible	FCX	case	GSM8882109	Female, Old, B6xWSB, APP-PSEN1-Mapt, Het, rep1		rule
+GSE293440	1	Primary-eligible	FCX	case	GSM8882110	Male, Old, B6xWSB, APP-PSEN1-Mapt, Het, rep2		rule
+GSE293440	1	Primary-eligible	FCX	case	GSM8882111	Male, Young, B6xWSB, APP-PSEN1-Mapt, Het, rep2		rule
+GSE293440	1	Primary-eligible	FCX	case	GSM8882112	Male, Young, B6xWSB, APP-PSEN1-Mapt, Het, rep1		rule
+GSE293440	1	Primary-eligible	FCX	case	GSM8882113	Male, Old, B6xWSB, APP-PSEN1-Mapt, Het, rep1		rule
+GSE293440	1	Primary-eligible	FCX	case	GSM8882114	Female, Young, B6, APP-PSEN1-Mapt, Het, rep2		rule
+GSE293440	1	Primary-eligible	FCX	case	GSM8882115	Female, Young, B6, APP-PSEN1-Mapt, Het, rep1		rule
+GSE293440	1	Primary-eligible	FCX	case	GSM8882116	Female, Old, B6, APP-PSEN1-Mapt, Het		rule
+GSE293440	1	Primary-eligible	FCX	case	GSM8882117	Male, Old, B6, APP-PSEN1-Mapt, Het, rep1		rule
+GSE293440	1	Primary-eligible	FCX	case	GSM8882118	Male, Young, B6, APP-PSEN1-Mapt, Het, rep1		rule
+GSE293440	1	Primary-eligible	FCX	case	GSM8882119	Male, Young, B6, APP-PSEN1-Mapt, Het, rep2		rule
+GSE293440	1	Primary-eligible	FCX	case	GSM8882120	Male, Old, B6, APP-PSEN1-Mapt, Het, rep2		rule

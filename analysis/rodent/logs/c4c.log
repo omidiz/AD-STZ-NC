@@ -1,3 +1,5 @@
+/kaggle/temp/AD-STZ-NC/analysis/rodent/C4c_extra_sources.py:101: DtypeWarning: Columns (292) have mixed types. Specify dtype option on import or set low_memory=False.
+  X = pd.read_csv(p, index_col=0)
 E-GEAD-693: copy in the repository used
                 Cell_id Genes                                                    Example_IDs N_data   Kind Lib_median       Status
       PMID_39574597__c1 55401 ENSMUSG00000102693.1;ENSMUSG00000064842.1;ENSMUSG00000051951.5  11v12 counts   30845870        ready
@@ -5,3 +7,5 @@ E-GEAD-693: copy in the repository used
       PMID_39289039__c1 40853                      0610005C13Rik;0610006L08Rik;0610009B22Rik    6v6 counts   21125176        ready
       PMID_39289039__c2 40853                      0610005C13Rik;0610006L08Rik;0610009B22Rik    6v6 counts   19994897        ready
 SUPP_eLife24771-HIP__c1 22497                      0610005C13Rik;0610007N19Rik;0610007P14Rik    8v7 values     993593 ready-values
+      PMID_39545064__c1 20057       ENSRNOG00000018735;ENSRNOG00000032844;ENSRNOG00000046834    4v4 counts    9839736        ready
+          GSE293440__c1 56748       ENSMUSG00000064351;ENSMUSG00000064341;ENSMUSG00000064370  28v30 values     238826 ready-values

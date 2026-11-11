@@ -3,6 +3,7 @@ overview
    01b_F1_pairs.png
 F1 scatter
    02_F1_mouse__FCX__NIC__Nic-repeated__x__Amyloid.png
+   02_F1_mouse__FCX__NIC__Nic-repeated__x__Combined.png
    02_F1_mouse__FCX__NIC__Nic-repeated__x__Tau.png
    02_F1_mouse__HIP__NIC__Nic-CPP__x__Abeta-inj.png
    02_F1_mouse__HIP__NIC__Nic-CPP__x__Amyloid.png
@@ -88,5 +89,8 @@ pathways (F2, gene sets)
    09_hallmark_mouse__WB.png
    09_hallmark_mouse__mPFC.png
    09_hallmark_rat__HIP.png
+levels 2 and 3 (secondary)
+   10_level2.png
+   10_level3.png
 
-Written: /kaggle/temp/AD-STZ-NC/analysis/rodent/report/ (83 figures + README.md)
+Written: /kaggle/temp/AD-STZ-NC/analysis/rodent/report/ (86 figures + README.md)

@@ -14,11 +14,12 @@ mouse__DG__AD__Amyloid                        k=  1  genes= 17008  FDR<0.05: 2
 mouse__ENT__AD__Amyloid                       k=  2  genes= 17338  FDR<0.05: 189
 mouse__ENT__AD__Tau                           k=  1  genes= 14296  FDR<0.05: 5155
 mouse__FB__AD__Amyloid                        k=  5  genes= 15297  FDR<0.05: 282
-mouse__FCX__AD__Amyloid                       k=  5  genes= 13326  FDR<0.05: 5863
-mouse__FCX__AD__Tau                           k=  1  genes= 15333  FDR<0.05: 0
+mouse__FCX__AD__Amyloid                       k=  6  genes= 15245  FDR<0.05: 5306
+mouse__FCX__AD__Combined                      k=  1  genes= 26091  FDR<0.05: 477
+mouse__FCX__AD__Tau                           k=  2  genes= 20852  FDR<0.05: 145
 mouse__FCX__NIC__Nic-repeated                 k=  1  genes= 16754  FDR<0.05: 0
 mouse__HIP__AD__Abeta-inj                     k=  1  genes= 15092  FDR<0.05: 6
-mouse__HIP__AD__Amyloid                       k= 64  genes= 15194  FDR<0.05: 9570
+mouse__HIP__AD__Amyloid                       k= 65  genes= 15163  FDR<0.05: 9627
 mouse__HIP__AD__Combined                      k= 11  genes= 15347  FDR<0.05: 4972
 mouse__HIP__AD__ICV-STZ                       k=  1  genes= 20243  FDR<0.05: 127
 mouse__HIP__AD__Tau                           k= 23  genes= 15461  FDR<0.05: 9753
@@ -35,9 +36,9 @@ mouse__NAc__NIC__Nic-CPP                      k=  1  genes= 16636  FDR<0.05: 0
 mouse__NAc__NIC__Nic-repeated                 k=  3  genes= 17245  FDR<0.05: 0
 mouse__NAc__NIC__Nic-withdrawal               k=  3  genes= 17678  FDR<0.05: 0
 mouse__OB__AD__Amyloid                        k=  2  genes= 15324  FDR<0.05: 144
-mouse__PFC__AD__Amyloid                       k=  2  genes= 18215  FDR<0.05: 107
+mouse__PFC__AD__Amyloid                       k=  4  genes= 16517  FDR<0.05: 730
 mouse__PFC__AD__Combined                      k=  1  genes= 12893  FDR<0.05: 2
-mouse__PFC__AD__Tau                           k=  1  genes= 21567  FDR<0.05: 3566
+mouse__PFC__AD__Tau                           k=  2  genes= 22256  FDR<0.05: 712
 mouse__PFC__NIC__Nic-CPP                      k=  1  genes= 16431  FDR<0.05: 0
 mouse__PFC__NIC__Nic-repeated                 k=  1  genes= 16246  FDR<0.05: 14
 mouse__PFC__NIC__Nic-withdrawal               k=  1  genes= 16551  FDR<0.05: 0
@@ -58,7 +59,7 @@ mouse__mPFC__AD__Amyloid                      k=  2  genes= 20020  FDR<0.05: 103
 mouse__mPFC__NIC__Nic-repeated                k=  1  genes= 14935  FDR<0.05: 0
 rat__HIP__AD__Abeta-inj                       k=  1  genes= 13922  FDR<0.05: 2866
 rat__HIP__AD__Amyloid                         k=  2  genes= 12427  FDR<0.05: 73
-rat__HIP__AD__ICV-STZ                         k=  1  genes= 13799  FDR<0.05: 0
+rat__HIP__AD__ICV-STZ                         k=  2  genes= 14630  FDR<0.05: 75
 rat__HIP__NIC__Nic-repeated                   k=  1  genes= 15596  FDR<0.05: 4
 rat__NAc-core__NIC__Nic-repeated              k=  1  genes= 14342  FDR<0.05: 1
 rat__NAc-shell__NIC__Nic-repeated             k=  1  genes= 14463  FDR<0.05: 0
@@ -67,4 +68,4 @@ rat__STR__NIC__Nic-repeated                   k=  1  genes= 15903  FDR<0.05: 0
 rat__VTA__NIC__Nic-repeated                   k=  1  genes= 14523  FDR<0.05: 0
 rat__WB__NIC__Nic-repeated                    k=  1  genes=  4380  FDR<0.05: 1196
 
-Written: /kaggle/temp/AD-STZ-NC/analysis/rodent/C7_signatures.tsv (68 signatures; DE = voom)
+Written: /kaggle/temp/AD-STZ-NC/analysis/rodent/C7_signatures.tsv (69 signatures; DE = voom)

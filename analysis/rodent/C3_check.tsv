@@ -265,3 +265,9 @@ GSE234109	1	Primary-eligible	CTX	8v8	8v8	8v8	OK	propolis arms not used
 GSE234109	2	Primary-eligible	HIP	8v8	8v8	8v8	OK	
 GSE137782	1	Primary-eligible	HIP	2v3	2v3	2v3	OK	WT-C-2 = one mouse on two flowcells (sum lanes); check which controls the wt-veh-vs-stz file holds
 GSE137782:MAVSKO	1	Secondary	HIP	4v3	4v3	4v3	OK	2 lanes per animal (summed in the author file)
+GSE211162	1	Primary-eligible	FCX	3v3	3v3	0v0	FASTQ	rTg4510 frontal cortex, 8 mo; oligodendrocyte TRAP and miR-142 samples not used; GEO holds RPKM only -> counts from FASTQ
+GSE237258	1	Primary-eligible	FCX	6v8	6v8	0v0	FASTQ	bulk homogenate; GEO holds salmon files per sample -> counts from FASTQ
+GSE237258	2	Secondary	FCX-synaptosomes	6v8	6v8	0v0	FASTQ	synaptosome RNA of the same mice (secondary)
+GSE327752	1	Primary-eligible	HIP	3v3	3v3	0v0	FASTQ	PBS arms; HM-EV arm not used; GEO holds FPKM only -> counts from FASTQ
+GSE327752	2	Primary-eligible	PFC	3v3	3v3	0v0	FASTQ	PBS arms; HM-EV arm not used; GEO holds FPKM only -> counts from FASTQ
+GSE293440	1	Primary-eligible	FCX	28v30	28v30	0v0	C4c	APP-PSEN1-Mapt knock-in (het) v WT; 6 & 12 mo (age covariate); B6 and three F1 backgrounds (background covariate); reads are not in ENA: the GEO FPKM table is used as processed values (cell built by C4c)
