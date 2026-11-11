@@ -56,7 +56,7 @@ gpl_map <- function(gpl) {  # probe ID -> gene label (symbol, else Entrez ID or 
     nm <- names(tab); pick <- function(pat) grep(pat, nm, ignore.case = TRUE, value = TRUE)[1]
     first_acc <- function(x) sub("^\\s*([A-Z]{1,2}_?[0-9]+(\\.[0-9]+)?).*$", "\\1", x)
     sym <- if (!is.na(c <- pick("^(gene symbol|gene_symbol|symbol|ilmn_gene|genename|gene_name|orf)$"))) tab[[c]]
-      else if (!is.na(c <- pick("^entrez_gene_id$|^entrez_id$|^gene_id$|^entrez$"))) tab[[c]]
+      else if (!is.na(c <- pick("^entrez_gene_id$|^entrez_id$|^gene_id$|^geneid$|^entrez$"))) tab[[c]]
       else if (!is.na(c <- pick("^gene_assignment$"))) trimws(sapply(strsplit(tab[[c]], "//"), `[`, 2))
       else if (!is.na(c <- pick("^mrna_assignment$"))) first_acc(tab[[c]])
       else if (!is.na(c <- pick("^mirna_id$|^mirna$"))) tab[[c]]
@@ -157,7 +157,10 @@ do_record <- function(rec) {
       s <- ss[Cell == k]
       got <- blocks[[which.max(sapply(blocks, function(b) sum(s$GSM %in% colnames(b$E))))]]  # the platform of this cell
       gpl <- if (!is.null(got$gpl)) got$gpl else G[GSM == s$GSM[1]]$platform
-      map <- if (!is.null(got$map)) got$map else gpl_map(sub(";.*", "", gpl))
+      # the gene names inside Agilent files are used unless most of them are probe names (custom designs, e.g. GPL25663):
+      # then the GEO platform table is used (audit of the 2026-11-11 run: GSE242902 mapped no gene)
+      own <- !is.null(got$map) && mean(grepl("^A_[0-9]+_P|^CUST_|^ILMN_", got$map)) < 0.5
+      map <- if (own) got$map else gpl_map(sub(";.*", "", gpl))
       if (is.null(map)) stop("no probe-to-gene annotation for ", gpl)
       s <- s[GSM %in% colnames(got$E)]
       E <- collapse(got$E[, s$GSM, drop = FALSE], map)

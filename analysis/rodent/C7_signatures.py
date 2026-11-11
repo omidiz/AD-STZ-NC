@@ -30,7 +30,8 @@ from scipy import stats
 HERE = os.path.dirname(os.path.abspath(__file__)) + "/"
 ROOT = HERE + "../../"
 CELLS = os.path.expanduser("~/ndad_data/cells")
-MIN_GENES = 5000  # a genome-wide table maps far more rows than this; panels and non-gene tables map far fewer
+MIN_GENES = 2000  # panels and non-gene tables map far fewer rows than this (67 to 1,065 in the 2026-11-11 run); the old CodeLink
+# rat array of GSE59927 (4,380 genes, kept by decision D-28) is above it
 DE = sys.argv[sys.argv.index("--de") + 1] if "--de" in sys.argv else "voom"  # voom (primary) | deseq2 (sensitivity)
 SFX = "" if DE == "voom" else "_" + DE
 OUT = os.path.expanduser("~/ndad_data/meta" + SFX)
