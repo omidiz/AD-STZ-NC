@@ -10,6 +10,12 @@
   SUPP:eLife24771-HIP  hippocampus, eLife 2017;6:e24771 supplementary file 1 (per-animal ppm/FPKM, no raw reads):
                  offspring of control (TA) fathers, naive (sheet Hippocampus_naive, TA_naive) v chronic nicotine
                  (sheet Hippocampus_chronic, TA_chronic). Processed values: analysed on log2(x + 1) with limma-trend (C5b).
+  PMID:39545064  rat hippocampus, ICV-STZ v sham (added 2026-11-11): per-sample gene counts of the paper's Table S4, kept in the
+                 repository (M3/data/PMID39545064/Table4.XLSX); Sham1-4 = control, Model1-4 = case; the CPGB (treated) columns are not used.
+  GSE293440      mouse cortex, APP-PSEN1-Mapt knock-in (het) v WT (added 2026-11-11): the reads are not in ENA, so the GEO FPKM table
+                 is used as processed values (limma-trend in C5, as for the eLife table). Samples and groups come from the C3 sheet
+                 (rule in c3_rules.py); columns are library names, given in the GEO sample description; the F1 background is
+                 read from the sample title and written to the characteristics, so that C5 can use it as a covariate.
 The smokingMouse cells (PMID:39574597, FCX) are built by C4c_smokingMouse.R.
 
 Run (Kaggle / server), from the repository root:   python analysis/rodent/C4c_extra_sources.py
@@ -76,6 +82,32 @@ def ddbj():
     return rows
 
 
+def pmid39545064():
+    X = pd.read_excel(HERE + "../../M3/data/PMID39545064/Table4.XLSX").set_index("Gene_ID")
+    ctl, case = [f"Sham{i}" for i in range(1, 5)], [f"Model{i}" for i in range(1, 5)]
+    M = X[ctl + case].apply(pd.to_numeric, errors="coerce").fillna(0)
+    M = M[~M.index.duplicated()]
+    return [write_cell("PMID_39545064__c1", M, ["control"] * 4 + ["case"] * 4, [""] * 8, "counts")]
+
+
+def gse293440():
+    s = pd.read_csv(HERE + "C3_samples.tsv", sep="\t", dtype=str).fillna("")
+    s = s[(s.Record == "GSE293440") & s.Group.isin(["control", "case"])].drop_duplicates("GSM")
+    if not len(s):
+        raise RuntimeError("GSE293440 is not in C3_samples.tsv (run C3b first)")
+    G = pd.read_csv(HERE + "../../search/screen2/geo_samples.tsv.gz", sep="\t", dtype=str).fillna("").drop_duplicates("GSM").set_index("GSM")
+    lib = G.description.reindex(s.GSM).str.extract(r"Library name:\s*(\S+)", expand=False)
+    p = fetch("https://ftp.ncbi.nlm.nih.gov/geo/series/GSE293nnn/GSE293440/suppl/GSE293440_gene_fpkm.csv.gz", f"{RAW}/GSE293440/GSE293440_gene_fpkm.csv.gz")
+    X = pd.read_csv(p, index_col=0)
+    miss = [x for x in lib if x not in X.columns]
+    if miss:
+        raise RuntimeError(f"{len(miss)} libraries of the sample sheet are not in the FPKM table, e.g. {miss[:3]}")
+    M = X[list(lib)].astype(float); M.columns = s.GSM.values
+    M = M[~M.index.duplicated()]
+    chars = (G.char.reindex(s.GSM) + " || background: " + G.title.reindex(s.GSM).str.split(", ").str[2]).values
+    return [write_cell("GSE293440__c1", M, list(s.Group), chars, "values")]
+
+
 def excel_gene(x):
     """Excel turned some gene symbols into dates (Mar1 -> 2015-03-01, Sept5 -> 2015-09-05, Dec1 -> 2015-12-01): undo it."""
     if hasattr(x, "month") and hasattr(x, "day"):
@@ -100,7 +132,7 @@ def elife():
 
 def main():
     rows = []
-    for f in (ddbj, elife):
+    for f in (ddbj, elife, pmid39545064, gse293440):
         try:
             rows += f()
         except Exception as e:

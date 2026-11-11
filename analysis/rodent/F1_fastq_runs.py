@@ -26,6 +26,7 @@ TITLE = {  # record: (ENA accession, [(cell, group, regex on 'sample alias | sam
     "PRJNA1521358": ("PRJNA1521358", [(1, "case", r"\bN\d+_VTA\b"), (1, "control", r"\bS\d+_VTA\b"),
                                       (2, "case", r"\bN\d+_NAc\b"), (2, "control", r"\bS\d+_NAc\b")]),
     "PRJNA910147": ("PRJNA910147", [(1, "case", r"^N\d+\b"), (1, "control", r"^C\d+\b")]),
+    "PRJNA1036358": ("PRJNA1036358", [(1, "case", r"^FAD_Saline_\d+\b"), (1, "control", r"^WT_Saline_\d+\b")]),  # ChABC arm not used
     "GSE47474": ("SRP023266", [(k, g, rf"\bF344_{t}_{d}\b") for k, t in [(1, "HIP"), (2, "PFC"), (3, "STR")]
                                for g, d in [("case", "Nicotine"), ("control", "Saline")]]),  # F344 arm; the HIV-1Tg arm is a secondary record
 }
@@ -46,7 +47,9 @@ def get(url, params=None, tries=5):
 def ena_runs(acc):
     txt = get(ENA + "filereport", {"accession": acc, "result": "read_run", "fields": FIELDS})
     rows = [l.split("\t") for l in txt.strip().split("\n")]
-    return pd.DataFrame(rows[1:], columns=rows[0]).fillna("") if len(rows) > 1 else pd.DataFrame(columns=FIELDS.split(","))
+    E = pd.DataFrame(rows[1:], columns=rows[0]).fillna("") if len(rows) > 1 else pd.DataFrame(columns=FIELDS.split(","))
+    E["experiment_alias"] = E.experiment_alias.str.replace(r"_r\d+$", "", regex=True)  # 'GSM9758705_r1' (GSE333191): the GSM
+    return E
 
 
 def ena_study_of_gse(gse):

@@ -12,7 +12,8 @@ Rule fields (c3_rules.py): C / K = regex for control / case samples, W = regex e
 CG = other GEO series that holds the controls, lanes = regex removed from titles so that lanes of one animal count once,
 exclude = list of GSMs left out, expect = 'NvN' accepted after such exclusions,
 expect_cols = 'NvN' when the data file holds fewer samples than GEO (accepted, noted),
-fastq = True when GEO has no per-sample raw counts (counts will come from FASTQ), transposed = True for sample x gene tables,
+fastq = True when GEO has no per-sample raw counts (counts will come from FASTQ), extra = True when the cell is built by C4c from
+a processed table (no reads in ENA), transposed = True for sample x gene tables,
 special = True for records that need their own handling (two-colour arrays, ENCODE controls in other series, missing column key),
 colkey = regex whose group 1, cut from the sample title, is the data-column name,
 meta = False when the GEO samples are not the analysis units (groups come from the data columns only),
@@ -40,6 +41,9 @@ def main():
     C = pd.read_excel(ROOT + "inventory/ND-AD_Inventory_v1.xlsx", "Screen3_Cells", dtype=str).fillna("")
     RS = pd.read_csv(HERE + "C3a_records.tsv", sep="\t", dtype=str).fillna("")
     A = pd.read_csv(HERE + "C3a_samples.tsv", sep="\t", dtype=str).fillna("")
+    # records without any usable GEO file never went through C3a: they enter here when a rule fixes their groups (fastq / extra)
+    more = [rec for rec, rs in RULES.items() if rec not in set(RS.Record) and any(x.get("fastq") or x.get("extra") for x in rs)]
+    RS = pd.concat([RS, pd.DataFrame({"Record": more, "Status": "review"})], ignore_index=True).fillna("")
     rows, chk = [], []
     for r in RS.itertuples():
         acc = r.Record.split(":")[0]
@@ -124,13 +128,14 @@ def main():
                 meta = "(columns)"
             ok_meta = meta == exp or meta == "(columns)" or (rule and meta == rule.get("expect"))  # expect: accepted n after exclusions
             ok_col = a.meta_only or ncol == exp or (rule and ncol in (rule.get("expect_cols"), rule.get("expect")))  # expect_cols: the data file holds fewer samples
-            later = rule and (rule.get("fastq") or rule.get("assign"))  # groups fixed now; data columns come later (FASTQ / C4)
+            later = rule and (rule.get("fastq") or rule.get("assign") or rule.get("extra"))  # groups fixed now; data come later (FASTQ / C4 / C4c)
             note = rule.get("note", "") if rule else ""
             if rule and dup.any():
                 note += f" {int(dup.sum())} samples matched both regexes (left out)."
             chk.append({"Record": r.Record, "Cell": k, "Role": c.Cell_role, "Tissue": c.Tissue_code, "Expected": exp, "Meta": meta,
                         "Columns": "" if a.meta_only else ncol,
-                        "Status": ("FASTQ" if rule.get("fastq") else "C4-ASSIGN") if later and ok_meta else "OK" if ok_meta and ok_col else "MISMATCH",
+                        "Status": ("FASTQ" if rule.get("fastq") else "C4c" if rule.get("extra") else "C4-ASSIGN") if later and ok_meta
+                        else "OK" if ok_meta and ok_col else "MISMATCH",
                         "Note": note.strip()})
             for s in sel.itertuples():
                 dc = g2c.get(s.GSM, "")
@@ -144,7 +149,7 @@ def main():
     pd.DataFrame(rows).to_csv(HERE + "C3_samples.tsv", sep="\t", index=False)
     print(f"Written: {HERE}C3_samples.tsv and C3_check.tsv\n")
     print(K.Status.value_counts().to_string())
-    bad = K[~K.Status.isin(["OK", "DROPPED", "SPECIAL", "FASTQ", "C4-ASSIGN"])]
+    bad = K[~K.Status.isin(["OK", "DROPPED", "SPECIAL", "FASTQ", "C4-ASSIGN", "C4c"])]
     if len(bad):
         print("\nTo fix:\n" + bad[["Record", "Cell", "Expected", "Meta", "Columns", "Status"]].head(60).to_string(index=False))
 

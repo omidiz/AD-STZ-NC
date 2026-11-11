@@ -266,3 +266,14 @@ R("GSE77373", 1, C=r"^WT, biological", K=r"^APP-PBS treatment", note="amylin arm
 R("GSE87550", 1, C=r"wild type mouse cortex", K=r"APP/PS1 mouse cortex", CC=r"^WT-\d-12m_Read count$", KC=r"^APP-\d-12m_Read count$")
 R("GSE92926", 1, C=r"genotype: non-Tg", K=r"genotype: 3xTg-AD-H Homo")
 R("GSE92926", 2, C=r"genotype: App\+/\+", K=r"genotype: AppNL-G-F/NL-G-F Homo")
+
+# ---- added 2026-11-11: AD-model cells in tissues that pair with nicotine data but had no usable GEO count table ----
+R("GSE211162", 1, fastq=True, C=r"genotype: rTg4510-$", K=r"genotype: rTg4510\+$",
+  note="rTg4510 frontal cortex, 8 mo; oligodendrocyte TRAP and miR-142 samples not used; GEO holds RPKM only -> counts from FASTQ")
+R("GSE237258", 1, fastq=True, C=r"Wildtype, homogenate", K=r"APP/PSEN1, homogenate", note="bulk homogenate; GEO holds salmon files per sample -> counts from FASTQ")
+R("GSE237258", 2, fastq=True, C=r"Wildtype, synaptosome", K=r"APP/PSEN1, synaptosome", note="synaptosome RNA of the same mice (secondary)")
+R("GSE327752", 1, fastq=True, C=r"^Wildtype_PBS_\d+_HPC", K=r"^5xFAD_PBS_\d+_HPC", note="PBS arms; HM-EV arm not used; GEO holds FPKM only -> counts from FASTQ")
+R("GSE327752", 2, fastq=True, C=r"^Wildtype_PBS_\d+_PFC", K=r"^5xFAD_PBS_\d+_PFC", note="PBS arms; HM-EV arm not used; GEO holds FPKM only -> counts from FASTQ")
+R("GSE293440", 1, extra=True, C=r", Control, WT", K=r", APP-PSEN1-Mapt, Het",
+  note="APP-PSEN1-Mapt knock-in (het) v WT; 6 & 12 mo (age covariate); B6 and three F1 backgrounds (background covariate); reads are not in "
+       "ENA: the GEO FPKM table is used as processed values (cell built by C4c)")
