@@ -1,12 +1,2 @@
-14:26:10 salmon 1.10.0
-14:26:10 58 samples still to quantify in 6 unfinished cells; this notebook (p123_s7of9): 7
-14:26:14 building salmon index mouse
-14:29:39 index ready mouse
-14:47:25 GSE211162::GSM6454651                    done mapped 61.66% 994 s  [1/7 samples, 0.4 h]
-15:08:25 GSE211162::GSM6454652                    done mapped 56.49% 1255 s  [2/7 samples, 0.7 h]
-15:59:46 GSE237258::GSM7597973                    done mapped 37.38% 3078 s  [3/7 samples, 1.6 h]
-16:09:14 GSE327752::GSM9664538                    done mapped 95.06% 563 s  [4/7 samples, 1.7 h]
-16:18:36 GSE327752::GSM9664539                    done mapped 93.63% 559 s  [5/7 samples, 1.9 h]
-16:28:28 GSE333191::GSM9758706                    done mapped 92.72% 588 s  [6/7 samples, 2.0 h]
-16:38:20 PRJNA1036358::FAD_Saline_04              done mapped 87.86% 588 s  [7/7 samples, 2.2 h]
-16:38:22 finished: 7 of 7 samples of this notebook quantified
+09:38:16 salmon 1.10.0
+09:38:16 24 samples still to quantify in 1 unfinished cells; this notebook (p123_s7of9): 0
