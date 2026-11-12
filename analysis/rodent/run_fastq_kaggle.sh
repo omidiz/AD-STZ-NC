@@ -13,9 +13,10 @@ step() { echo; echo "=== $(date '+%H:%M') $1"; }
 P="${PRIORITY:-1,2,3}"; SH="${SHARD:-}"; TAG="p${P//,/}${SH:+_s${SH/\//of}}"
 
 step "setup (salmon, aria2, sra-tools)"
+printf 'connect-timeout = 30\nspeed-limit = 1000\nspeed-time = 120\n' > ~/.curlrc  # a stalled download must not hold the run
 if [ ! -x /kaggle/temp/fenv/bin/salmon ]; then
   [ -x /kaggle/temp/bin/micromamba ] || (mkdir -p /kaggle/temp && cd /kaggle/temp && curl -Ls https://micro.mamba.pm/api/micromamba/linux-64/latest | tar -xj bin/micromamba)
-  /kaggle/temp/bin/micromamba create -y -q -p /kaggle/temp/fenv -c conda-forge -c bioconda salmon=1.10.3 aria2 sra-tools > "$LOG/fastq_install_$TAG.log" 2>&1
+  timeout 1800 /kaggle/temp/bin/micromamba create -y -q -p /kaggle/temp/fenv -c conda-forge -c bioconda salmon=1.10.3 aria2 sra-tools > "$LOG/fastq_install_$TAG.log" 2>&1
 fi
 # the bioconda salmon 1.10.3 crashed here (segmentation fault, 2026-11-08 run): the official release binary is tried first
 if [ ! -x /kaggle/temp/salmon_bin/bin/salmon ]; then

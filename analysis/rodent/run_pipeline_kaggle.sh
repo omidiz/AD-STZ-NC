@@ -23,26 +23,46 @@ for d in meta meta_deseq2 overlap overlap_deseq2 meta_L2 meta_L3 overlap_L2 over
   [ -L /kaggle/temp/ndad_data/$d ] || rm -rf /kaggle/temp/ndad_data/$d
   ln -sfn /kaggle/working/ndad_results/$d /kaggle/temp/ndad_data/$d
 done
-pip install -q xlrd python-calamine
-if [ ! -x /kaggle/temp/renv/bin/Rscript ]; then
-  (cd /kaggle/temp && curl -Ls https://micro.mamba.pm/api/micromamba/linux-64/latest | tar -xj bin/micromamba)
-  /kaggle/temp/bin/micromamba create -y -q -p /kaggle/temp/renv -c conda-forge -c bioconda r-base=4.3 \
+# No download may hold the run: on 2026-11-12 a run sat in this step for more than six hours and gave nothing.
+#   curl (also the calls inside the Python and R steps): give up a connection after 30 s, and a transfer slower than 1 kB/s for 2 min
+#   pip / micromamba: a time limit per attempt, a few attempts ('create -y' writes over what a stopped attempt left)
+printf 'connect-timeout = 30\nspeed-limit = 1000\nspeed-time = 120\n' > ~/.curlrc
+try() {  # try <attempts> <seconds> <command ...>
+  local n=$1 t=$2 i; shift 2
+  for i in $(seq 1 "$n"); do timeout "$t" "$@" && return 0; echo "   attempt $i of $n failed or ran out of time: $1 ${2:-} ${3:-}"; sleep 15; done
+  return 1
+}
+MM=/kaggle/temp/bin/micromamba
+get_mm() { cd /kaggle/temp && curl -Ls https://micro.mamba.pm/api/micromamba/linux-64/latest | tar -xj bin/micromamba; }
+make_r() {
+  $MM create -y -q -p /kaggle/temp/renv -c conda-forge -c bioconda r-base=4.3 \
     bioconductor-limma bioconductor-edger bioconductor-oligo bioconductor-experimenthub bioconductor-summarizedexperiment \
     r-data.table r-r.utils r-biocmanager > "$LOG/r_install.log" 2>&1
+}
+export -f get_mm make_r; export MM LOG
+try 3 300 pip install -q xlrd python-calamine; echo "   $(date '+%H:%M') python packages done"
+if [ ! -x /kaggle/temp/renv/bin/Rscript ]; then
+  try 4 300 bash -c get_mm; echo "   $(date '+%H:%M') micromamba $([ -x $MM ] && echo ready || echo MISSING)"
+  try 3 2400 bash -c make_r; echo "   $(date '+%H:%M') R environment $([ -x /kaggle/temp/renv/bin/Rscript ] && echo ready || echo MISSING)"
+fi
+if [ ! -x /kaggle/temp/renv/bin/Rscript ]; then  # nothing after this step can run without R: stop at once, with the reason in the log
+  echo "R could not be installed (see r_install.log in the notebook output): run stopped. Start the notebook again."; tail -5 "$LOG/r_install.log"; exit 1
 fi
 for pd in pd.mouse430.2 pd.mogene.1.0.st.v1 pd.mogene.2.0.st pd.clariom.s.mouse pd.moex.1.0.st.v1 pd.mg.u74av2 pd.mouse430a.2 \
           pd.ragene.1.0.st.v1 pd.rat230.2 pd.mogene.1.1.st.v1; do  # Affymetrix design packages (missing ones are skipped)
-  /kaggle/temp/bin/micromamba install -y -q -p /kaggle/temp/renv -c conda-forge -c bioconda "bioconductor-$pd" >> "$LOG/r_install.log" 2>&1 \
-    || echo "no conda package for $pd" >> "$LOG/r_install.log"
+  timeout 600 $MM install -y -q -p /kaggle/temp/renv -c conda-forge -c bioconda "bioconductor-$pd" >> "$LOG/r_install.log" 2>&1 \
+    || echo "no conda package for $pd (or no answer in 10 min)" >> "$LOG/r_install.log"
 done
+echo "   $(date '+%H:%M') array design packages done"
 RS=/kaggle/temp/renv/bin/Rscript
 $RS -e 'quit(status = !requireNamespace("DESeq2", quietly = TRUE))' 2>/dev/null || \
-  /kaggle/temp/bin/micromamba install -y -q -p /kaggle/temp/renv -c conda-forge -c bioconda bioconductor-deseq2 >> "$LOG/r_install.log" 2>&1
+  timeout 900 $MM install -y -q -p /kaggle/temp/renv -c conda-forge -c bioconda bioconductor-deseq2 >> "$LOG/r_install.log" 2>&1
+echo "   $(date '+%H:%M') DESeq2 $($RS -e 'cat(requireNamespace("DESeq2", quietly = TRUE))' 2>/dev/null)"
 # preprocessCore (used by RMA) built with threads fails in this container ('pthread_create() is 22'): rebuild it without threads
 # (the env's conda compiler cannot link here, 2026-11-08 run: build with the system gcc through a user Makevars file)
 if [ ! -f /kaggle/temp/renv/.pc_nothreads ]; then
   printf 'CC=gcc\nCXX=g++\nCXX11=g++\nCXX14=g++\nCXX17=g++\nFC=gfortran\nF77=gfortran\n' > /kaggle/temp/Makevars.sysgcc
-  R_MAKEVARS_USER=/kaggle/temp/Makevars.sysgcc $RS -e 'BiocManager::install("preprocessCore", configure.args = "--disable-threading", force = TRUE, update = FALSE, ask = FALSE, type = "source")' \
+  R_MAKEVARS_USER=/kaggle/temp/Makevars.sysgcc timeout 1200 $RS -e 'BiocManager::install("preprocessCore", configure.args = "--disable-threading", force = TRUE, update = FALSE, ask = FALSE, type = "source")' \
     >> "$LOG/r_install.log" 2>&1 && grep -q "DONE (preprocessCore)" "$LOG/r_install.log" && touch /kaggle/temp/renv/.pc_nothreads
 fi
 [ -f /kaggle/temp/renv/.pc_nothreads ] && echo "preprocessCore rebuilt without threads" || echo "preprocessCore rebuild FAILED (RMA falls back to series matrix)"
