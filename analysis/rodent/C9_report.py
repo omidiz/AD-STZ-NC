@@ -320,6 +320,26 @@ def rrho():
                  "its values are not p-values of a test (genes are correlated). The test is the permutation p in the title.")
 
 
+def replication():
+    """C8d: replication cells against the rat ICV-STZ signature (pre-specified, one-sided)."""
+    R = tsv("C8d_replication.tsv")
+    if not len(R):
+        return
+    num = lambda x: pd.to_numeric(x, errors="coerce")
+    R = R.assign(r=num(R.Spearman), lo=num(R.Perm_q025), hi=num(R.Perm_q975), p=num(R.P_one_sided))
+    fig, ax = plt.subplots(figsize=(9, 0.32 * len(R) + 1.6)); y = np.arange(len(R))
+    ax.hlines(y, R.lo, R.hi, color="#999999", lw=4, alpha=0.6); ax.axvline(0, color="k", lw=0.6)
+    ax.scatter(R.r, y, color=np.where(R.Role == "pre-specified test", CONC, "#555555"), zorder=3, s=26)
+    for yi, r in enumerate(R.itertuples()):
+        ax.text(max(r.r, r.hi) + 0.01, yi, f"one-sided p = {r.p:.4f}" + (f"  -> {r.Outcome}" if r.Outcome else ""), va="center", fontsize=6.5)
+    ax.set_yticks(y, [f"{u}  x  {ref.split('__')[-1]}" for u, ref in zip(R.Unit, R.Reference)], fontsize=7); ax.invert_yaxis()
+    ax.set_xlabel("Spearman correlation of gene-level z with the rat hippocampus AD-model signature")
+    ax.set_title("Replication of the rat nicotine x ICV-STZ result (orange = pre-specified test, grey = descriptive)", fontsize=9)
+    save(fig, "13_replication.png", "Replication test fixed on 2026-11-12 (C8d_replication.py): nicotine cells that had no part in the discovery "
+         "against the rat hippocampus ICV-STZ signature; dot = observed correlation, grey bar = central 95 % after permuting the nicotine labels; "
+         "one-sided p for a positive correlation. The outcome is decided by the combined replication signature only.")
+
+
 def main():
     os.makedirs(REP, exist_ok=True)
     for f in glob.glob(REP + "*.png"):
@@ -329,7 +349,7 @@ def main():
     C = C7.cell_table()
     for step, fn in [("overview", lambda: overview(S, O, Od)), ("F1 scatter", lambda: scatter(O)), ("Venn", lambda: venn(O)),
                      ("volcano", lambda: volcano(C, R5)), ("voom v DESeq2", lambda: deseq2(R5b)), ("QC", lambda: qc(Q)),
-                     ("pathways (F2, gene sets)", lambda: pathways(S)), ("levels 2 and 3 (secondary)", levels), ("H1 (rank-rank overlap, permutation)", rrho)]:
+                     ("pathways (F2, gene sets)", lambda: pathways(S)), ("levels 2 and 3 (secondary)", levels), ("H1 (rank-rank overlap, permutation)", rrho), ("replication", replication)]:
         print(step, flush=True)
         try:
             fn()

@@ -109,6 +109,7 @@ step "H1: permutation of the nicotine labels (C5c) and rank-rank overlap (C8c), 
 $RS analysis/rodent/C5c_permute.R --B 200 > "$LOG/c5c.log" 2>&1; tail -4 "$LOG/c5c.log"
 python analysis/rodent/C8c_rrho.py > "$LOG/c8c.log" 2>&1; tail -2 "$LOG/c8c.log"
 for L in 2 3; do python analysis/rodent/C8c_rrho.py --level $L > "$LOG/c8c_L$L.log" 2>&1; tail -1 "$LOG/c8c_L$L.log"; done
+python analysis/rodent/C8d_replication.py > "$LOG/c8d.log" 2>&1; tail -6 "$LOG/c8d.log"  # replication cells (replication_cells.tsv)
 
 step "C7 + C8 with DESeq2 (sensitivity)"
 python analysis/rodent/C7_signatures.py --de deseq2 > "$LOG/c7_deseq2.log" 2>&1; tail -2 "$LOG/c7_deseq2.log"
@@ -133,7 +134,8 @@ for f in C4d_fastq_cells.tsv C3_check.tsv C3_samples.tsv C4a_cells.tsv C4a_sampl
          C8b_pathway_pairs_L2.tsv C8b_pathway_hits_L2.tsv C8b_pathway_signatures_L2.tsv \
          C7_signatures_L3.tsv C7_cells_L3.tsv C8_overlap_L3.tsv C8_E1_genes_L3.tsv C8b_F2_axes_L3.tsv C8b_axes_signatures_L3.tsv \
          C8b_pathway_pairs_L3.tsv C8b_pathway_hits_L3.tsv C8b_pathway_signatures_L3.tsv \
-         C5c_permute_summary.tsv C8c_rrho.tsv C8c_rrho_L2.tsv C8c_rrho_L3.tsv C8c_reference.tsv C8c_reference_L2.tsv C8c_reference_L3.tsv; do
+         C5c_permute_summary.tsv C8c_rrho.tsv C8c_rrho_L2.tsv C8c_rrho_L3.tsv C8c_reference.tsv C8c_reference_L2.tsv C8c_reference_L3.tsv \
+         C8d_replication.tsv; do
   [ -e "analysis/rodent/$f" ] && git add "analysis/rodent/$f"  # one by one: a missing file must not stop the others
 done
 git commit -qm "Rodent pipeline run (Kaggle commit): C3b-C9, DESeq2 sensitivity, figures"

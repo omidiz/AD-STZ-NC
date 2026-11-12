@@ -8,6 +8,7 @@
 #   allocations of the cell is written to the summary (e.g. 4 v 4 without covariates: 70).
 #   The observed labels are analysed with the same code, and the correlation of that z with the C5 result is written to the
 #   summary as a check (it must be 1).
+# Cells of replication_cells.tsv (C8d) are permuted too, with the number of permutations given there.
 # Run (Kaggle / server), from the repository root, after C7 (all levels):   Rscript analysis/rodent/C5c_permute.R [--B 200] [--resume]
 # Outputs: ~/ndad_data/cells/<cell>/perm_z.tsv.gz (genes x B) ; analysis/rodent/C5c_permute_summary.tsv (commit).
 suppressPackageStartupMessages({ library(limma); library(edgeR); library(parallel) })
@@ -21,6 +22,12 @@ cells_dir <- path.expand("~/ndad_data/cells")
 K <- do.call(rbind, lapply(list.files(here, pattern = "^C7_cells(_L[0-9])?\\.tsv$", full.names = TRUE), function(f)
   read.delim(f, colClasses = "character")[, c("Cell_id", "Signature", "Used")]))
 cells <- sort(unique(K$Cell_id[K$Used == "yes" & grepl("__NIC__", K$Signature)]))
+Bof <- setNames(rep(B, length(cells)), cells)
+if (file.exists(file.path(here, "replication_cells.tsv"))) {  # replication cells (C8d): their own number of permutations
+  RC <- read.delim(file.path(here, "replication_cells.tsv"), colClasses = "character")
+  RC <- RC[file.exists(file.path(cells_dir, RC$Cell_id, "de.tsv.gz")), ]
+  Bof[RC$Cell_id] <- as.integer(RC$B); cells <- sort(unique(c(cells, RC$Cell_id)))
+}
 
 fit_z <- function(X, counts, y, group, covs) {  # the C5 model for one labelling -> z of the moderated t per gene
   design <- model.matrix(~ group)
@@ -30,6 +37,7 @@ fit_z <- function(X, counts, y, group, covs) {  # the C5 model for one labelling
 }
 
 one_cell <- function(cid) {
+  B <- Bof[[cid]]
   d <- file.path(cells_dir, cid); out <- file.path(d, "perm_z.tsv.gz")
   if (resume && file.exists(out) && file.exists(file.path(d, "perm_summary.rds"))) return(readRDS(file.path(d, "perm_summary.rds")))
   res <- tryCatch({

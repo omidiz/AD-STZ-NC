@@ -29,7 +29,10 @@ TITLE = {  # record: (ENA accession, [(cell, group, regex on 'sample alias | sam
     "PRJNA1036358": ("PRJNA1036358", [(1, "case", r"^FAD_Saline_\d+\b"), (1, "control", r"^WT_Saline_\d+\b")]),  # ChABC arm not used
     "GSE47474": ("SRP023266", [(k, g, rf"\bF344_{t}_{d}\b") for k, t in [(1, "HIP"), (2, "PFC"), (3, "STR")]
                                for g, d in [("case", "Nicotine"), ("control", "Saline")]]),  # F344 arm; the HIV-1Tg arm is a secondary record
+    # replication data for the rat nicotine x ICV-STZ result (2026-11-12): hippocampus of the HIV-1Tg arm, nicotine v saline
+    "GSE47474:HIV1Tg": ("SRP023266", [(1, "case", r"\bHIV-1Tg_HIP_Nicotine\b"), (1, "control", r"\bHIV-1Tg_HIP_Saline\b")]),
 }
+EXTRA = {"GSE47474_HIV1Tg__c1"}  # secondary cells that are quantified all the same (replication set)
 
 
 def get(url, params=None, tries=5):
@@ -74,7 +77,7 @@ def main():
     C["k"] = C.groupby("Record_ID").cumcount() + 1
     C["Cell_id"] = C.Record_ID.str.replace(":", "_") + "__c" + C.k.astype(str)
     C["Arm"] = np.where(C.Class.str.match(r"Nic|Smoke"), "NIC", "AD")
-    C = C[C.Screen3_decision.str.startswith("Include") & C.Cell_role.str.startswith("Primary")]
+    C = C[C.Screen3_decision.str.startswith("Include") & (C.Cell_role.str.startswith("Primary") | C.Cell_id.isin(EXTRA))]
     ad_tis = set(zip(C[C.Arm == "AD"].Species, C[C.Arm == "AD"].Tissue_code))
     K = pd.read_csv(HERE + "C3_check.tsv", sep="\t", dtype=str).fillna("")
     K["Cell_id"] = K.Record.str.replace(":", "_") + "__c" + K.Cell
