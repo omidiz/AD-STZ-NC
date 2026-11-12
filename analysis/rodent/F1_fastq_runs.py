@@ -32,7 +32,31 @@ TITLE = {  # record: (ENA accession, [(cell, group, regex on 'sample alias | sam
     # replication data for the rat nicotine x ICV-STZ result (2026-11-12): hippocampus of the HIV-1Tg arm, nicotine v saline
     "GSE47474:HIV1Tg": ("SRP023266", [(1, "case", r"\bHIV-1Tg_HIP_Nicotine\b"), (1, "control", r"\bHIV-1Tg_HIP_Saline\b")]),
 }
-EXTRA = {"GSE47474_HIV1Tg__c1"}  # secondary cells that are quantified all the same (replication set)
+EXTRA = {"GSE47474_HIV1Tg__c1", "PRJCA074229__c1"}  # secondary cells that are quantified all the same (replication set)
+# Records of the Genome Sequence Archive (GSA, China): not in ENA. Runs, samples, file sizes and MD5 come from the record's own
+# metadata table, kept in extra_sources/ (CRA050070: downloaded from the GSA page by the researcher on 2026-11-12); files are public
+# under https://download.cncb.ac.cn/. record: (run table, download folder, [(cell, group, regex on the sample name)])
+GSA = {"PRJCA074229": ("extra_sources/CRA050070/CRA050070_runs.tsv", "https://download.cncb.ac.cn/gsa5/CRA050070/",
+                       [(1, "case", r"^Nicotine\d+[FM]$"), (1, "control", r"^Model\d+[FM]$")])}  # D-galactose +/- nicotine; saline arm not used
+
+
+def gsa_rows(C):
+    """Run-list rows of the GSA records (same columns as the ENA rows)."""
+    rows = []
+    for rec, (tab, base, rules) in GSA.items():
+        T = pd.read_csv(HERE + tab, sep="\t", dtype=str).fillna("")
+        g = C[C.Record_ID == rec]
+        for k, grp, pat in rules:
+            c = g[g.k == k]
+            if not len(c):
+                continue
+            c = c.iloc[0]
+            for r in T[T.Sample.str.contains(pat, regex=True)].itertuples():
+                rows.append({"Priority": int(c.Priority), "Record": rec, "Cell": str(k), "Cell_id": c.Cell_id, "Species": c.Species,
+                             "Tissue": c.Tissue_code, "Class": c.Class, "Group": grp, "Sample": r.Sample, "GSM": "", "Run": r.Run,
+                             "Layout": r.Layout, "Strategy": r.Strategy, "Reads": "", "Bytes": int(r.Bytes1) + int(r.Bytes2),
+                             "URLs": f"{base}{r.Run}/{r.File1},{base}{r.Run}/{r.File2}", "MD5": f"{r.MD5_1},{r.MD5_2}"})
+    return rows
 
 
 def get(url, params=None, tries=5):
@@ -85,11 +109,15 @@ def main():
     S3 = pd.read_csv(HERE + "C3_samples.tsv", sep="\t", dtype=str).fillna("")
     S3["Cell_id"] = S3.Record.str.replace(":", "_") + "__c" + S3.Cell
     want = set(K[K.Status == "FASTQ"].Cell_id) | set(A[A.Status == "not raw counts"].Cell_id) | \
-        {f"{r.replace(':', '_')}__c{k}" for r, (_, rules) in TITLE.items() for k, _, _ in rules}
+        {f"{r.replace(':', '_')}__c{k}" for r, (_, rules) in TITLE.items() for k, _, _ in rules} | \
+        {f"{r.replace(':', '_')}__c{k}" for r, (_, _, rules) in GSA.items() for k, _, _ in rules}
     C = C[C.Cell_id.isin(want)].copy()
     C["Priority"] = np.where(C.Arm == "NIC", np.where([(s, t) in ad_tis for s, t in zip(C.Species, C.Tissue_code)], 1, 2), 3)
     rows, warn = [], []
+    rows += gsa_rows(C)
     for rec, g in C.groupby("Record_ID", sort=False):
+        if rec in GSA:
+            continue
         acc = rec.split(":")[0]
         if rec in TITLE:
             E = ena_runs(TITLE[rec][0])
