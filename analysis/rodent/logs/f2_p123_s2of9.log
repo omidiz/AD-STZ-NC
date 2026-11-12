@@ -1,18 +1,7 @@
-14:24:43 salmon 1.10.0
-14:24:43 58 samples still to quantify in 6 unfinished cells; this notebook (p123_s2of9): 7
-14:24:50 building salmon index mouse
-14:28:04 index ready mouse
-14:49:53 GSE237258::GSM7597934                    done mapped 28.67% 1144 s  [1/7 samples, 0.4 h]
-15:12:07 GSE237258::GSM7597951                    done mapped 51.55% 1331 s  [2/7 samples, 0.8 h]
-To https://github.com/omidiz/AD-STZ-NC.git
- ! [remote rejected] protocol-nd-ad-v1 -> protocol-nd-ad-v1 (cannot lock ref 'refs/heads/protocol-nd-ad-v1': is at 61b326a727ff7fd1cb78697f11f59b183d0dd86f but expected d33c659d67c6540bcb1fb45132969de6945af50e)
-error: failed to push some refs to 'https://github.com/omidiz/AD-STZ-NC.git'
-15:52:26 GSE237258::GSM7597980                    done mapped 33.18% 2409 s  [3/7 samples, 1.5 h]
-15:59:49 GSE333191::GSM9758703                    done mapped 88.72% 440 s  [4/7 samples, 1.6 h]
-To https://github.com/omidiz/AD-STZ-NC.git
- ! [remote rejected] protocol-nd-ad-v1 -> protocol-nd-ad-v1 (cannot lock ref 'refs/heads/protocol-nd-ad-v1': is at bff5176bd42e690f790169b1fa33fc7478af78e0 but expected 3789a53cf0cc9bae336fc778a6d963f22c55874a)
-error: failed to push some refs to 'https://github.com/omidiz/AD-STZ-NC.git'
-16:07:32 GSE333191::GSM9758704                    done mapped 92.34% 441 s  [5/7 samples, 1.7 h]
-16:15:43 GSE333191::GSM9758701                    done mapped 92.37% 489 s  [6/7 samples, 1.9 h]
-16:24:42 GSE333191::GSM9758708                    done mapped 91.89% 536 s  [7/7 samples, 2.0 h]
-16:24:44 finished: 7 of 7 samples of this notebook quantified
+09:37:37 salmon 1.10.0
+09:37:37 24 samples still to quantify in 1 unfinished cells; this notebook (p123_s2of9): 2
+09:37:50 building salmon index rat
+09:39:20 index ready rat
+09:49:40 GSE47474:HIV1Tg::GSM1150856              done mapped 65.68% 165 s  [1/2 samples, 0.2 h]
+09:55:56 GSE47474:HIV1Tg::GSM1150854              done mapped 65.17% 189 s  [2/2 samples, 0.3 h]
+09:56:00 finished: 2 of 2 samples of this notebook quantified
