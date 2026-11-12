@@ -1,8 +1,7 @@
-09:38:35 salmon 1.10.0
-09:38:35 24 samples still to quantify in 1 unfinished cells; this notebook (p123_s4of9): 3
-09:38:41 building salmon index rat
-09:40:33 index ready rat
-09:47:05 GSE47474:HIV1Tg::GSM1150842              done mapped 72.8% 221 s  [1/3 samples, 0.1 h]
-09:54:25 GSE47474:HIV1Tg::GSM1150847              done mapped 73.59% 232 s  [2/3 samples, 0.3 h]
-10:01:12 GSE47474:HIV1Tg::GSM1150837              done mapped 71.09% 232 s  [3/3 samples, 0.4 h]
-10:01:14 finished: 3 of 3 samples of this notebook quantified
+11:09:06 salmon 1.10.0
+11:09:06 24 samples still to quantify in 2 unfinished cells; this notebook (p123_s4of9): 2
+11:09:10 building salmon index rat
+11:10:57 index ready rat
+11:31:20 PRJCA074229::Model3F                     done mapped 75.32% 487 s  [1/2 samples, 0.4 h]
+11:50:15 PRJCA074229::Model6M                     done mapped 76.24% 509 s  [2/2 samples, 0.7 h]
+11:50:17 finished: 2 of 2 samples of this notebook quantified
