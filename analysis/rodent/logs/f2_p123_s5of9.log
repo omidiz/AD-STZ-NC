@@ -1,19 +1,6 @@
-14:26:45 salmon 1.10.0
-14:26:45 58 samples still to quantify in 6 unfinished cells; this notebook (p123_s5of9): 13
-14:26:53 building salmon index mouse
-14:30:27 index ready mouse
-14:48:28 download retry SRR25258462_1.fastq.gz Command '['/kaggle/temp/fenv/bin/aria2c', '-q', '-x', '8', '-s', '8', '-c', '--file-allocation=none', '--max-tries=10', '--retry-wait=10', '-d', '/kaggle/temp/fastq_work/dl', '-o', 'SRR25258462_1.fastq.gz', 'https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR252/062/SRR25258462/SRR25258462_1.fastq.gz']' returned non-zero exit status 1.
-14:51:51 GSE211162::GSM6454650                    done mapped 63.68% 1102 s  [1/13 samples, 0.4 h]
-15:12:06 GSE211162::GSM6454653                    done mapped 68.18% 1210 s  [2/13 samples, 0.8 h]
-15:35:32 GSE237258::GSM7597970                    done mapped 38.17% 1402 s  [3/13 samples, 1.1 h]
-16:03:55 GSE237258::GSM7597948                    done mapped 53.63% 1700 s  [4/13 samples, 1.6 h]
-16:32:50 GSE237258::GSM7597944                    done mapped 61.63% 1732 s  [5/13 samples, 2.1 h]
-16:41:58 GSE327752::GSM9664536                    done mapped 94.18% 545 s  [6/13 samples, 2.3 h]
-16:51:14 GSE327752::GSM9664528                    done mapped 94.44% 554 s  [7/13 samples, 2.4 h]
-17:00:07 GSE333191::GSM9758696                    done mapped 92.97% 530 s  [8/13 samples, 2.6 h]
-17:10:52 GSE333191::GSM9758698                    done mapped 92.92% 643 s  [9/13 samples, 2.7 h]
-17:23:44 GSE333191::GSM9758697                    done mapped 91.2% 769 s  [10/13 samples, 2.9 h]
-17:32:52 PRJNA1036358::FAD_Saline_01              done mapped 87.06% 546 s  [11/13 samples, 3.1 h]
-17:41:48 PRJNA1036358::WT_Saline_03               done mapped 85.36% 533 s  [12/13 samples, 3.3 h]
-17:50:46 PRJNA1036358::WT_Saline_02               done mapped 87.57% 536 s  [13/13 samples, 3.4 h]
-17:50:48 finished: 13 of 13 samples of this notebook quantified
+09:38:26 salmon 1.10.0
+09:38:26 24 samples still to quantify in 1 unfinished cells; this notebook (p123_s5of9): 1
+09:38:31 building salmon index rat
+09:40:32 index ready rat
+09:48:14 GSE47474:HIV1Tg::GSM1150852              done mapped 72.06% 232 s  [1/1 samples, 0.2 h]
+09:48:16 finished: 1 of 1 samples of this notebook quantified
