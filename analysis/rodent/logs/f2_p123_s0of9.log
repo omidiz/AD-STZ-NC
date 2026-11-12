@@ -1,9 +1,12 @@
-09:37:33 salmon 1.10.0
-09:37:33 24 samples still to quantify in 1 unfinished cells; this notebook (p123_s0of9): 4
-09:37:45 building salmon index rat
-09:39:40 index ready rat
-09:49:05 GSE47474:HIV1Tg::GSM1150857              done mapped 66.63% 206 s  [1/4 samples, 0.2 h]
-09:59:40 GSE47474:HIV1Tg::GSM1150848              done mapped 73.58% 231 s  [2/4 samples, 0.4 h]
-10:05:07 GSE47474:HIV1Tg::GSM1150853              done mapped 67.01% 212 s  [3/4 samples, 0.5 h]
-10:12:45 GSE47474:HIV1Tg::GSM1150838              done mapped 68.46% 230 s  [4/4 samples, 0.6 h]
-10:12:47 finished: 4 of 4 samples of this notebook quantified
+11:08:23 salmon 1.10.0
+11:08:23 24 samples still to quantify in 2 unfinished cells; this notebook (p123_s0of9): 5
+11:08:28 building salmon index rat
+11:10:20 index ready rat
+11:48:09 download retry CRR3582965_r2.fq.gz Command '['/kaggle/temp/fenv/bin/aria2c', '-q', '-x', '8', '-s', '8', '-c', '--file-allocation=none', '--max-tries=10', '--retry-wait=10', '-d', '/kaggle/temp/fastq_work/dl', '-o', 'CRR3582965_r2.fq.gz', 'https://download.cncb.ac.cn/gsa5/CRA050070/CRR3582965/CRR3582965_r2.fq.gz']' returned non-zero exit status 1.
+11:59:01 PRJCA074229::Model6F                     done mapped 76.64% 573 s  [1/5 samples, 0.8 h]
+12:06:02 download retry CRR3582962_r1.fq.gz Command '['/kaggle/temp/fenv/bin/aria2c', '-q', '-x', '8', '-s', '8', '-c', '--file-allocation=none', '--max-tries=10', '--retry-wait=10', '-d', '/kaggle/temp/fastq_work/dl', '-o', 'CRR3582962_r1.fq.gz', 'https://download.cncb.ac.cn/gsa5/CRA050070/CRR3582962/CRR3582962_r1.fq.gz']' returned non-zero exit status 1.
+12:15:52 PRJCA074229::Nicotine3M                  done mapped 76.41% 591 s  [2/5 samples, 1.1 h]
+12:30:25 PRJCA074229::Model4M                     done mapped 77.53% 546 s  [3/5 samples, 1.4 h]
+12:45:29 PRJCA074229::Nicotine4F                  done mapped 76.41% 607 s  [4/5 samples, 1.6 h]
+12:58:59 PRJCA074229::Nicotine6F                  done mapped 76.99% 586 s  [5/5 samples, 1.8 h]
+12:59:01 finished: 5 of 5 samples of this notebook quantified
