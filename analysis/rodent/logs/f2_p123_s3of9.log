@@ -1,9 +1,8 @@
-09:37:52 salmon 1.10.0
-09:37:52 24 samples still to quantify in 1 unfinished cells; this notebook (p123_s3of9): 4
-09:38:15 building salmon index rat
-09:40:07 index ready rat
-09:53:39 GSE47474:HIV1Tg::GSM1150844              done mapped 72.17% 221 s  [1/4 samples, 0.3 h]
-10:06:07 GSE47474:HIV1Tg::GSM1150841              done mapped 71.94% 255 s  [2/4 samples, 0.5 h]
-10:15:49 GSE47474:HIV1Tg::GSM1150835              done mapped 72.96% 257 s  [3/4 samples, 0.6 h]
-10:24:01 GSE47474:HIV1Tg::GSM1150839              done mapped 70.87% 246 s  [4/4 samples, 0.8 h]
-10:24:04 finished: 4 of 4 samples of this notebook quantified
+11:08:48 salmon 1.10.0
+11:08:48 24 samples still to quantify in 2 unfinished cells; this notebook (p123_s3of9): 2
+11:08:53 building salmon index rat
+11:10:41 index ready rat
+11:24:08 download retry CRR3582955_r1.fq.gz Command '['/kaggle/temp/fenv/bin/aria2c', '-q', '-x', '8', '-s', '8', '-c', '--file-allocation=none', '--max-tries=10', '--retry-wait=10', '-d', '/kaggle/temp/fastq_work/dl', '-o', 'CRR3582955_r1.fq.gz', 'https://download.cncb.ac.cn/gsa5/CRA050070/CRR3582955/CRR3582955_r1.fq.gz']' returned non-zero exit status 1.
+11:49:42 PRJCA074229::Model1F                     done mapped 76.3% 550 s  [1/2 samples, 0.7 h]
+12:08:05 PRJCA074229::Model1M                     done mapped 76.65% 538 s  [2/2 samples, 1.0 h]
+12:08:07 finished: 2 of 2 samples of this notebook quantified
