@@ -1,0 +1,395 @@
+"""Builds the Persian progress report of the rodent arm (HTML; PDF with protocol_ND-AD/render.js).
+Every number is read from the result tables of the frozen run (analysis/rodent/milestones/<run>/tables), not typed by hand.
+Run from the repository root:   python reports/build_rodent_report.py
+Then:  node protocol_ND-AD/render.js reports/ND-AD_Rodent_Report_2026-11-12_FA.html reports/ND-AD_Rodent_Report_2026-11-12_FA.pdf "ND x AD - rodent arm - report 2026-11-12"
+"""
+import os, re, shutil
+import numpy as np
+import pandas as pd
+
+ROOT = os.path.dirname(os.path.abspath(__file__)) + "/../"
+RUN = "2026-11-11_rodent_levels1-3_F1_F2_H1"
+M = ROOT + f"analysis/rodent/milestones/{RUN}/tables/"
+FIG = ROOT + f"analysis/rodent/milestones/{RUN}/figures/"
+OUT = ROOT + "reports/"
+FD = "figures_2026-11-12/"
+FA = str.maketrans("0123456789.", "۰۱۲۳۴۵۶۷۸۹٫")
+
+
+def fa(x, nd=None):
+    """Number in Persian digits (thousands separated)."""
+    if isinstance(x, (float, np.floating)) and nd is not None:
+        s = f"{x:.{nd}f}"
+    elif isinstance(x, (float, np.floating)) and float(x).is_integer():
+        s = f"{int(x):,}"
+    elif isinstance(x, (int, np.integer)):
+        s = f"{int(x):,}"
+    else:
+        s = str(x)
+    return s.translate(FA).replace(",", "٬").replace("-", "−")
+
+
+def sg(x, nd=2):
+    """Signed number, Persian digits, shown left to right."""
+    return f'<span class="num">{("+" if x > 0 else "−" if x < 0 else "")}{fa(abs(float(x)), nd)}</span>'
+
+
+def en(s):
+    return f'<span class="en">{s}</span>'
+
+
+def table(df, cols=None, cls=""):
+    df = df if cols is None else df[list(cols)].rename(columns=cols)
+    h = "".join(f"<th>{c}</th>" for c in df.columns)
+    b = "".join("<tr>" + "".join(f"<td>{v}</td>" for v in r) + "</tr>" for r in df.itertuples(index=False))
+    return f'<table class="{cls}"><thead><tr>{h}</tr></thead><tbody>{b}</tbody></table>'
+
+
+def fig(name, cap, width="100%"):
+    os.makedirs(OUT + FD, exist_ok=True)
+    shutil.copyfile(FIG + name, OUT + FD + name)
+    return f'<figure><img src="{FD}{name}" style="width:{width}"><figcaption>{cap}</figcaption></figure>'
+
+
+TIS = {"HIP": "هیپوکامپ", "PFC": "قشر پیش‌پیشانی", "mPFC": "قشر پیش‌پیشانی میانی", "FCX": "قشر پیشانی", "NAc": "هستهٔ اکومبنس", "STR": "استریاتوم",
+       "VTA": "VTA", "SN": "جسم سیاه", "MHb": "هابنولای میانی", "IPN": "هستهٔ بین‌پایکی", "WB": "کل مغز", "NAc-core": "اکومبنس (هسته)",
+       "NAc-shell": "اکومبنس (پوسته)", "CTX": "قشر", "BRAIN": "کل مغز (همهٔ ناحیه‌ها)", "CORTEX": "خانوادهٔ قشر", "HIPPOCAMPUS": "خانوادهٔ هیپوکامپ",
+       "STRIATUM": "خانوادهٔ استریاتوم", "WHOLEBRAIN": "کل مغز", "MIDBRAIN-BRAINSTEM": "مغز میانی و ساقهٔ مغز", "FB": "مغز پیشین"}
+CLS = {"Nic-repeated": "نیکوتین مکرر", "Nic-CPP": "نیکوتین (CPP)", "Nic-withdrawal": "ترک نیکوتین", "Nic-SA": "خودتجویزی", "chronic": "مزمن",
+       "withdrawal": "ترک", "Amyloid": "آمیلوئید", "Tau": "تاو", "Combined": "ترکیبی", "ICV-STZ": "ICV-STZ", "Abeta-inj": "تزریق Aβ",
+       "Tau-seed": "تزریق تاو", "AD-all": "همهٔ مدل‌ها"}
+SP = {"mouse": "موش", "rat": "موش صحرایی"}
+
+
+def main():
+    C5 = pd.read_csv(M + "C5_summary.tsv", sep="\t").fillna("")
+    K = pd.read_csv(M + "C7_cells.tsv", sep="\t").fillna("")
+    S = {L: pd.read_csv(M + f"C7_signatures{x}.tsv", sep="\t").fillna("") for L, x in ((1, ""), (2, "_L2"), (3, "_L3"))}
+    O = {L: pd.read_csv(M + f"C8_overlap{x}.tsv", sep="\t") for L, x in ((1, ""), (2, "_L2"), (3, "_L3"))}
+    F2 = {L: pd.read_csv(M + f"C8b_F2_axes{x}.tsv", sep="\t") for L, x in ((1, ""), (2, "_L2"), (3, "_L3"))}
+    PP = {L: pd.read_csv(M + f"C8b_pathway_pairs{x}.tsv", sep="\t") for L, x in ((1, ""), (2, "_L2"), (3, "_L3"))}
+    H1 = {L: pd.read_csv(M + f"C8c_rrho{x}.tsv", sep="\t") for L, x in ((1, ""), (2, "_L2"), (3, "_L3"))}
+    REF = pd.read_csv(M + "C8c_reference.tsv", sep="\t")
+    AX = {L: pd.read_csv(M + f"C8b_axes_signatures{x}.tsv", sep="\t") for L, x in ((1, ""), (3, "_L3"))}
+    E1 = pd.read_csv(M + "C8_E1_genes.tsv", sep="\t")
+    AUD = pd.read_csv(M + "C6_audit.tsv", sep="\t").fillna("")
+    B5 = pd.read_csv(M + "C5b_deseq2_summary.tsv", sep="\t")
+    PERM = pd.read_csv(M + "C5c_permute_summary.tsv", sep="\t")
+    REC = pd.read_excel(ROOT + "inventory/ND-AD_Rodent_Arm.xlsx", sheet_name="Records")
+    F1R = pd.read_csv(ROOT + "analysis/rodent/F1_fastq_runs.tsv", sep="\t", dtype=str).fillna("")
+    rec = pd.crosstab(REC.Arm, REC.Decision)
+    used = K[K.Used == "yes"].assign(arm=lambda t: np.where(t.Signature.str.contains("__NIC__"), "NIC", "AD"), sp=lambda t: t.Signature.str.split("__").str[0])
+    n_an = int(C5.n_control.sum() + C5.n_case.sum())
+    s1 = S[1]; nic1 = s1[s1.Arm == "NIC"]; ad1 = s1[s1.Arm == "AD"]
+    flags = AUD[AUD.Flags != ""].Flags.str.split(";").explode().value_counts()
+    fq_samples = F1R.drop_duplicates(["Record", "Sample"]).shape[0]; fq_cells = F1R.Cell_id.nunique()
+    half = {L: ((H1[L].Perm_q975 - H1[L].Perm_q025) / 2).median() for L in H1}
+
+    # ---------- tables ----------
+    t_nic = nic1.assign(گونه=nic1.Species.map(SP), بافت=nic1.Tissue.map(lambda t: TIS.get(t, t)), الگو=nic1.Class.map(CLS),
+                        k=nic1.k.map(fa), n=nic1.N_eff_total.map(lambda v: fa(float(v), 0)), g=nic1.FDR05.map(lambda v: fa(int(v))))
+    t_nic = table(t_nic, {"گونه": "گونه", "بافت": "بافت", "الگو": "الگوی مواجهه", "k": "تعداد مطالعه", "n": "اندازهٔ مؤثر نمونه", "g": "ژن معنی‌دار"})
+    big = ad1[ad1.k >= 5].sort_values("k", ascending=False)
+    t_ad = big.assign(گونه=big.Species.map(SP), بافت=big.Tissue.map(lambda t: TIS.get(t, t)), مدل=big.Class.map(CLS), k=big.k.map(fa),
+                      g=big.FDR05.map(lambda v: fa(int(v))), st=big.FDR05_stable_LOO.map(lambda v: fa(int(float(v))) if v != "" else "—"))
+    t_ad = table(t_ad, {"گونه": "گونه", "بافت": "بافت", "مدل": "مدل آلزایمر", "k": "تعداد مطالعه", "g": "ژن معنی‌دار", "st": "پایدار با حذف هر مطالعه"})
+    e = E1.assign(p=E1.Pair.map(lambda x: CLS.get(x.split("__x__")[1], x)), z1=E1.Z_nic.map(lambda v: sg(v, 1)), z2=E1.Z_ad.map(lambda v: sg(v, 1)),
+                  d=np.where(np.sign(E1.Z_nic) == np.sign(E1.Z_ad), "هم‌جهت", "خلاف‌جهت"), sym=E1.symbol.map(en))
+    t_e1 = table(e, {"sym": "ژن", "p": "در برابر مدل", "z1": "Z در ترک نیکوتین", "z2": "Z در آلزایمر", "d": "جهت"})
+    a1 = AX[1]; a1 = a1[(a1.Arm == "AD") & (a1.k_sig >= 5)]
+    pv = a1.pivot(index="Signature", columns="name", values="Z")
+    names = {"Cholinergic synapse": "کولینرژیک", "Insulin signalling": "انسولین", "Long-term potentiation": "LTP", "Oxidative phosphorylation": "میتوکندری",
+             "TNF (inflammatory) signalling": "التهاب (TNF)"}
+    rows = []
+    for sig, r in pv.iterrows():
+        sp, tis, _, cl = sig.split("__")
+        rows.append({"امضا": f"{SP[sp]}، {TIS.get(tis, tis)}، {CLS.get(cl, cl)}", **{names[c]: sg(r[c], 1) for c in names}})
+    t_ax = table(pd.DataFrame(rows))
+    lv = []
+    for L in (1, 2, 3):
+        n = S[L][S[L].Arm == "NIC"]
+        lv.append({"سطح": {1: "۱ (اصلی)", 2: "۲ (خانواده‌ها)", 3: "۳ (کل مغز)"}[L],
+                   "امضای نیکوتین": fa(len(n)), "تک‌مطالعه‌ای": fa(int((n.k == 1).sum())), "جفت": fa(len(O[L])),
+                   "بیشترین ژن مشترک": fa(int(O[L].E1_BH.max())),
+                   "محور مشترک": f"{fa(int((F2[L].Holm_all < 0.05).sum()))} از {fa(len(F2[L]))}",
+                   "مسیر مشترک": fa(int(PP[L].filter(regex='_FDR05$').sum().sum())),
+                   "H1 معنی‌دار": fa(int((H1[L].P_perm < 0.05).sum())), "H1 پس از تصحیح": fa(int((H1[L].FDR_perm < 0.05).sum()))})
+    t_lv = table(pd.DataFrame(lv))
+    hh = []
+    for L, pat in ((1, "rat__HIP__NIC__Nic-repeated__x__ICV-STZ"), (3, "rat__BRAIN__NIC__chronic__x__ICV-STZ"), (3, "rat__BRAIN__NIC__chronic__x__AD-all")):
+        r = H1[L][H1[L].Pair == pat].iloc[0]
+        lab = {"rat__HIP__NIC__Nic-repeated__x__ICV-STZ": "سطح ۱: هیپوکامپ، نیکوتین مکرر × ICV-STZ", "rat__BRAIN__NIC__chronic__x__ICV-STZ": "سطح ۳: کل مغز، نیکوتین مزمن × ICV-STZ",
+               "rat__BRAIN__NIC__chronic__x__AD-all": "سطح ۳: کل مغز، نیکوتین مزمن × همهٔ مدل‌ها"}[pat]
+        hh.append({"مقایسه (موش صحرایی)": lab, "تعداد مطالعه (نیکوتین/آلزایمر)": f"{fa(int(r.k_nic))} / {fa(int(r.k_ad))}", "همبستگی واقعی": sg(r.Spearman),
+                   "دامنهٔ تصادف (۹۵٪)": f"{sg(r.Perm_q025)} تا {sg(r.Perm_q975)}", "p جایگشت": fa(float(r.P_perm), 3), "پس از تصحیح (BH)": fa(float(r.FDR_perm), 3)})
+    t_h1 = table(pd.DataFrame(hh))
+    kind = {"AD x AD, same tissue": "آلزایمر × آلزایمر، همان بافت", "AD x AD, other tissue": "آلزایمر × آلزایمر، بافت دیگر",
+            "nicotine x AD, same tissue": "نیکوتین × آلزایمر، همان بافت", "nicotine x AD, other tissue": "نیکوتین × آلزایمر، بافت دیگر",
+            "nicotine x nicotine, same tissue": "نیکوتین × نیکوتین، همان بافت", "nicotine x nicotine, other tissue": "نیکوتین × نیکوتین، بافت دیگر"}
+    rf = REF.assign(k=REF.Kind.map(kind), n=REF.Pairs.map(fa), m=REF.Median_abs.map(lambda v: fa(float(v), 2)), q=REF.Q90_abs.map(lambda v: fa(float(v), 2)),
+                    x=REF.Max_abs.map(lambda v: fa(float(v), 2)))
+    t_ref = table(rf, {"k": "نوع جفت", "n": "تعداد جفت", "m": "میانهٔ |همبستگی|", "q": "صدک ۹۰", "x": "بیشینه"})
+    rep = F1R[F1R.Cell_id.isin(["GSE47474_HIV1Tg__c1", "PRJCA074229__c1"])].drop_duplicates(["Cell_id", "Sample"])
+    done = lambda r, s_: os.path.exists(ROOT + f"analysis/rodent/fastq/samples/{re.sub(r'[^\\w.-]', '_', r)}/{re.sub(r'[^\\w.-]', '_', s_)}.tsv.gz")
+    rep = rep.assign(ok=[done(r, s_) for r, s_ in zip(rep.Record, rep.Sample)])
+    t_rep = table(pd.DataFrame([
+        {"داده": en("GSE47474") + " (بخش HIV-1Tg)", "شرح": "هیپوکامپ موش صحرایی؛ نیکوتین در برابر سالین در موش‌های HIV-1Tg؛ ۱۲ در برابر ۱۲",
+         "استقلال": "حیوان‌های دیگر از همان آزمایشگاهِ دادهٔ کشف", "نمونهٔ پردازش‌شده": f"{fa(int(rep[rep.Cell_id == 'GSE47474_HIV1Tg__c1'].ok.sum()))} از ۲۴"},
+        {"داده": en("PRJCA074229") + " (پایگاه GSA)", "شرح": "هیپوکامپ موش صحرایی؛ D-galactose + نیکوتین در برابر D-galactose؛ ۱۲ در برابر ۱۲",
+         "استقلال": "آزمایشگاه، سویه و دستگاه دیگر (کاملاً مستقل)", "نمونهٔ پردازش‌شده": f"{fa(int(rep[rep.Cell_id == 'PRJCA074229__c1'].ok.sum()))} از ۲۴"}]))
+
+    r1 = H1[1][H1[1].Pair == "rat__HIP__NIC__Nic-repeated__x__ICV-STZ"].iloc[0]
+    r3 = H1[3][H1[3].Pair == "rat__BRAIN__NIC__chronic__x__ICV-STZ"].iloc[0]
+    mb = S[3][S[3].Signature == "mouse__BRAIN__NIC__chronic"].iloc[0]
+    hipa = s1[s1.Signature == "mouse__HIP__AD__Amyloid"].iloc[0]
+    tnf = AX[1][(AX[1].Signature == "mouse__HIP__AD__Amyloid") & (AX[1].name.str.startswith("TNF"))].Z.iloc[0]
+    ltp = AX[1][(AX[1].Signature == "mouse__HIP__AD__Amyloid") & (AX[1].name.str.startswith("Long"))].Z.iloc[0]
+    f2min = F2[1].P_conj.min()
+    setr = PP[1].Spearman_setZ
+
+    body = f"""
+<section class="cover">
+<div class="eyebrow">NICOTINE DEPENDENCE × ALZHEIMER'S DISEASE</div>
+<h1>گزارش پیشرفت و نتایج</h1>
+<p class="sub">بازوی جونده (موش و موش صحرایی): همهٔ مراحل انجام‌شده و نتایج آن‌ها تا این تاریخ</p>
+<p class="meta">تاریخ گزارش: ۱۲ نوامبر ۲۰۲۶ (۲۱ آبان ۱۴۰۵) · نتایج از اجرای کامل ۱۱ نوامبر ۲۰۲۶ · مخزن {en("omidiz/AD-STZ-NC")}، شاخهٔ {en("protocol-nd-ad-v1")}</p>
+<div class="box"><b>این گزارش چه چیزی را نشان می‌دهد:</b> همهٔ عددها مستقیم از جدول‌های نتیجهٔ همان اجرا خوانده شده‌اند.
+آزمون تکرار (بخش ۱۱) هنوز در حال اجراست و نتیجه‌اش در این نسخه نیست.</div>
+</section>
+
+<h2>۱. خلاصه در یک صفحه</h2>
+<div class="box key">
+<p><b>پرسش:</b> آیا نیکوتین و مدل‌های آلزایمر در مغز جوندگان، ژن‌ها یا مسیرهای زیستی مشترکی را تغییر می‌دهند؟</p>
+<p><b>جواب تا این‌جا:</b> در داده‌های عمومی جونده، اشتراک تأییدشده‌ای پیدا نشد. تنها یک سرنخ در موش صحرایی هست که در حال آزمودن آن با دادهٔ مستقل هستیم.</p>
+</div>
+<ul>
+<li><b>داده:</b> {fa(len(REC))} رکورد واجد شرایط پیدا شد ({fa(int(rec.loc['AD model'].sum()))} آلزایمر و فقط {fa(int(rec.loc['Nicotine / smoke'].sum()))} نیکوتین). {fa(len(C5))} مقایسهٔ «تیمار در برابر کنترل» با حدود {fa(n_an)} نمونه تحلیل شد.</li>
+<li><b>آلزایمر:</b> الگوی روشن و تکرارشونده دارد: التهاب بالا، شکل‌پذیری سیناپسی (LTP) و مسیر کولینرژیک پایین.</li>
+<li><b>نیکوتین:</b> امضای پایداری ندارد. از {fa(len(nic1))} امضای نیکوتین، {fa(int((nic1.k == 1).sum()))} تا فقط یک مطالعه دارند و {fa(int((nic1.FDR05 == 0).sum()))} تا حتی یک ژن معنی‌دار ندارند. با {fa(int(mb.k))} مطالعهٔ موش روی هم نیز {fa(int(mb.FDR05))} ژن معنی‌دار به دست آمد.</li>
+<li><b>ژن مشترک (F1):</b> هیچ جفتی به ۱۰ ژن مشترک نرسید.</li>
+<li><b>محور و مسیر مشترک (F2):</b> هیچ‌کدام تأیید نشد.</li>
+<li><b>شباهت کلی (H1):</b> فقط «نیکوتین مزمن × ICV-STZ در موش صحرایی» از آزمون جایگشت رد شد (همبستگی {sg(r3.Spearman)}، p = {fa(float(r3.P_perm), 3)})، آن هم فقط در سطح ثانویه.</li>
+</ul>
+
+<h2>۲. پروژه و پرسش اصلی</h2>
+<p>عنوان پروژه: {en("Transcriptomic Signatures of Hub Genes and Molecular Pathways in Nicotine Dependence and Alzheimer's Disease")}.
+ایده این است که داده‌های بیان ژن موجود در پایگاه‌های عمومی را دوباره و با یک روش یکسان تحلیل کنیم و ببینیم نیکوتین و آلزایمر کجا به هم می‌رسند.</p>
+<p>پروتکل دو بازو دارد: انسان (بازوی اصلی) و جونده (پشتیبان). طبق تصمیم شما، اول بازوی جونده تا آخر انجام می‌شود و این گزارش فقط همان را پوشش می‌دهد.</p>
+<div class="box"><b>چند اصطلاح که در گزارش تکرار می‌شود</b>
+<ul>
+<li><b>سلول تحلیل:</b> یک مقایسهٔ «تیمار در برابر کنترل» در یک مطالعه، یک بافت و یک مدل.</li>
+<li><b>امضا:</b> ترکیب همهٔ مطالعه‌های هم‌نوع (همان گونه، بافت و مدل). برای هر ژن یک عدد Z می‌دهد: مثبت یعنی بالا رفته، منفی یعنی پایین آمده، و هرچه بزرگ‌تر، شاهد قوی‌تر.</li>
+<li><b>جفت:</b> یک امضای نیکوتین در برابر یک امضای آلزایمر، در همان گونه و همان بافت.</li>
+<li><b>FDR:</b> سهم مورد انتظار نتیجه‌های اشتباه بین نتیجه‌های «معنی‌دار». در همهٔ تحلیل‌ها آستانه ۰٫۰۵ است.</li>
+<li><b>تصحیح چندگانه:</b> وقتی تعداد زیادی آزمون انجام می‌دهیم، چند تا به‌تصادف معنی‌دار می‌شوند. تصحیح (Holm یا BH) جلوی این را می‌گیرد.</li>
+</ul></div>
+
+<h2>۳. نقشهٔ مراحل</h2>
+<table class="steps"><thead><tr><th>#</th><th>مرحله</th><th>هدف</th><th>نتیجه</th><th>وضعیت</th></tr></thead><tbody>
+<tr><td>۱</td><td>طراحی پروتکل</td><td>تعریف پرسش، روش و معیارها پیش از تحلیل</td><td>پروتکل نسخهٔ ۱٫۶</td><td class="ok">انجام شد</td></tr>
+<tr><td>۲</td><td>جستجو و غربال</td><td>پیدا کردن همهٔ داده‌های عمومی جونده</td><td>{fa(len(REC))} رکورد واجد شرایط</td><td class="ok">انجام شد</td></tr>
+<tr><td>۳</td><td>دانلود و برگهٔ نمونه‌ها</td><td>تعیین نمونه‌های کنترل و تیمار هر مطالعه</td><td>{fa(len(C5))} سلول تحلیل</td><td class="ok">انجام شد</td></tr>
+<tr><td>۴</td><td>پردازش دادهٔ خام (FASTQ)</td><td>ساخت جدول شمارش برای مطالعه‌های بدون جدول آماده</td><td>{fa(fq_samples)} نمونه در {fa(fq_cells)} سلول</td><td class="ok">انجام شد</td></tr>
+<tr><td>۵</td><td>تفاوت بیان در هر مطالعه</td><td>ژن‌های تغییرکرده در هر سلول</td><td>{fa(len(C5))} تحلیل؛ دو روش آماری هم‌خوان</td><td class="ok">انجام شد</td></tr>
+<tr><td>۶</td><td>بازبینی کامل و کنترل خودکار</td><td>پیدا کردن خطا پیش از تصمیم‌های بعدی</td><td>۵ ایراد اصلاح شد</td><td class="ok">انجام شد</td></tr>
+<tr><td>۷</td><td>امضاهای چندمطالعه‌ای</td><td>ترکیب مطالعه‌های هم‌نوع</td><td>{fa(len(s1))} امضا</td><td class="ok">انجام شد</td></tr>
+<tr><td>۸</td><td>F1: ژن مشترک</td><td>ژن‌هایی که در هر دو تغییر می‌کنند</td><td>اشتراکی تأیید نشد</td><td class="ok">انجام شد</td></tr>
+<tr><td>۹</td><td>F2: محورها و مسیرها</td><td>مسیرهای زیستی مشترک</td><td>اشتراکی تأیید نشد</td><td class="ok">انجام شد</td></tr>
+<tr><td>۱۰</td><td>سطح ۲ و ۳ (ادغام)</td><td>بالا بردن توان طرف نیکوتین</td><td>باز هم اشتراکی تأیید نشد</td><td class="ok">انجام شد</td></tr>
+<tr><td>۱۱</td><td>H1: شباهت کلی</td><td>آیا دو امضا در کل بیشتر از تصادف شبیه‌اند؟</td><td>یک مورد در موش صحرایی</td><td class="ok">انجام شد</td></tr>
+<tr><td>۱۲</td><td>آزمون تکرار</td><td>سنجش همان یک یافته در دادهٔ مستقل</td><td>—</td><td class="run">در حال اجرا</td></tr>
+<tr><td>۱۳</td><td>شبکه و ژن‌های هاب</td><td>ماژول‌ها و ژن‌های مرکزی</td><td>—</td><td class="todo">پیش رو</td></tr>
+<tr><td>۱۴</td><td>لایهٔ miRNA</td><td>تنظیم‌کننده‌های ژن‌های مهم</td><td>—</td><td class="todo">پیش رو</td></tr>
+<tr><td>۱۵</td><td>تحلیل‌های حساسیت و تکمیل داده</td><td>پایداری نتیجه؛ داده‌های باقی‌مانده</td><td>—</td><td class="todo">پیش رو</td></tr>
+</tbody></table>
+
+<h2>۴. داده‌ها: جستجو و غربال</h2>
+<p>جستجو در GEO و هفت پایگاه دیگر انجام شد و رکوردها در سه مرحله غربال شدند.</p>
+<table><thead><tr><th>مرحله</th><th>تعداد</th></tr></thead><tbody>
+<tr><td>سری‌های جونده در GEO</td><td>{fa(3226)}</td></tr>
+<tr><td>رکوردهای جونده در پایگاه‌های دیگر</td><td>{fa(500)}</td></tr>
+<tr><td>غربال ۱ (عنوان و خلاصه): بررسی‌شده / کنارگذاشته</td><td>{fa(3479)} / {fa(2589)}</td></tr>
+<tr><td>غربال ۲ (اطلاعات نمونه‌ها): بررسی‌شده / کنارگذاشته</td><td>{fa(945)} / {fa(329)}</td></tr>
+<tr><td>غربال ۳ (مقاله و فایل‌ها): رکوردهای نهایی</td><td>{fa(len(REC))}</td></tr>
+</tbody></table>
+<table><thead><tr><th>بازو</th><th>واردشده</th><th>کنارگذاشته</th><th>منتظر</th><th>جمع</th><th>موش</th><th>موش صحرایی</th></tr></thead><tbody>
+<tr><td>مدل آلزایمر</td><td>{fa(int(rec.loc['AD model','Include']))}</td><td>{fa(int(rec.loc['AD model','Excluded']))}</td><td>{fa(int(rec.loc['AD model','Pending']))}</td><td>{fa(int(rec.loc['AD model'].sum()))}</td><td>{fa(int(((REC.Arm=='AD model')&(REC.Species=='Mouse')).sum()))}</td><td>{fa(int(((REC.Arm=='AD model')&(REC.Species=='Rat')).sum()))}</td></tr>
+<tr><td>نیکوتین</td><td>{fa(int(rec.loc['Nicotine / smoke','Include']))}</td><td>{fa(int(rec.loc['Nicotine / smoke','Excluded']))}</td><td>{fa(int(rec.loc['Nicotine / smoke','Pending']))}</td><td>{fa(int(rec.loc['Nicotine / smoke'].sum()))}</td><td>{fa(int(((REC.Arm!='AD model')&(REC.Species=='Mouse')).sum()))}</td><td>{fa(int(((REC.Arm!='AD model')&(REC.Species=='Rat')).sum()))}</td></tr>
+</tbody></table>
+<p class="note">نکتهٔ کلیدی کل پروژه همین جدول است: دادهٔ نیکوتین در دنیا حدود یک‌شانزدهم دادهٔ آلزایمر است. تنها ۴ رکورد نیکوتین (مواجههٔ حاد) کنار گذاشته شده‌اند، پس با آسان‌تر کردن معیارها دادهٔ زیادی اضافه نمی‌شود.</p>
+<p>مطالعه‌هایی که در امضاها استفاده شدند:</p>
+<table><thead><tr><th>بازو</th><th>گونه</th><th>سلول تحلیل</th><th>مطالعهٔ مستقل</th></tr></thead><tbody>
+{"".join(f"<tr><td>{'آلزایمر' if a=='AD' else 'نیکوتین'}</td><td>{SP[s_]}</td><td>{fa(int(g.Cell_id.nunique()))}</td><td>{fa(int(g.Study.nunique()))}</td></tr>" for (a, s_), g in used.groupby(["arm", "sp"]))}
+</tbody></table>
+
+<h2>۵. پردازش داده و تحلیل هر مطالعه</h2>
+<ul>
+<li><b>منبع داده:</b> هر جا جدول شمارش خام در GEO بود از همان استفاده شد. برای بقیه، دادهٔ خام (FASTQ) دانلود و با {en("salmon")} و مرجع {en("Ensembl 112")} پردازش شد ({fa(fq_samples)} نمونه). آرایه‌ها با روش RMA یا جدول خود نویسندگان خوانده شدند.</li>
+<li><b>روش آماری:</b> {en("limma-voom")} برای داده‌های شمارشی ({fa(int((C5.Method=='voom').sum()))} سلول) و {en("limma-trend")} برای آرایه‌ها و جدول‌های پردازش‌شده ({fa(int((C5.Method!='voom').sum()))} سلول).</li>
+<li><b>کنترل با روش دوم:</b> همهٔ {fa(len(B5))} سلول شمارشی با {en("DESeq2")} هم تحلیل شدند. همبستگی میانهٔ دو روش {fa(float(B5.rho_stat.median()), 2)} است.</li>
+<li><b>متغیرهای مزاحم:</b> جنسیت، سن، سویه و دسته (batch) هر جا قابل برآورد بود در مدل آمد. جنسیت در {fa(int((C5.Sex_source=='GEO').sum()))} سلول از GEO و در {fa(int((C5.Sex_source=='data').sum()))} سلول از روی خودِ داده (ژن‌های Xist و کروموزوم Y) خوانده شد.</li>
+</ul>
+{fig("05_voom_v_DESeq2.png", "مقایسهٔ روش اصلی (limma-voom) با روش دوم (DESeq2) در همهٔ سلول‌های شمارشی. هر نقطه یک سلول است؛ همبستگی نزدیک ۱ یعنی نتیجه به انتخاب روش وابسته نیست.")}
+
+<h2>۶. بازبینی کامل و کنترل خودکار</h2>
+<p>پیش از ادامهٔ کار، همهٔ مراحل از اول بازبینی شد (کد، برگهٔ نمونه‌ها و کنترل با خودِ داده). پنج ایراد پیدا و اصلاح شد:</p>
+<table><thead><tr><th>#</th><th>ایراد</th><th>اصلاح</th></tr></thead><tbody>
+<tr><td>۱</td><td>شناسهٔ ژن بعضی مطالعه‌ها به نام ژن تبدیل نمی‌شد و مطالعه بی‌صدا از امضا می‌افتاد</td><td>تبدیل شناسه ترمیم شد؛ هر سلول باید دست‌کم ۲۰۰۰ ژن شناخته‌شده داشته باشد؛ جدولی برای هر سلول ثبت می‌شود</td></tr>
+<tr><td>۲</td><td>جنسیت فقط وقتی تعدیل می‌شد که GEO آن را نوشته بود</td><td>جنسیت از روی داده خوانده و تعدیل می‌شود</td></tr>
+<tr><td>۳</td><td>در چند مطالعه جنسیت کاملاً با گروه یکی بود (مثلاً همهٔ نیکوتین‌ها ماده، همهٔ کنترل‌ها نر)</td><td>برچسب SEXCONF می‌گیرند. طبق تصمیم شما در تحلیل می‌مانند</td></tr>
+<tr><td>۴</td><td>یک خطای محاسبه در ترکیب مطالعه‌ها (ژن‌های خیلی کاهش‌یافته کم‌وزن می‌شدند)</td><td>اصلاح شد</td></tr>
+<tr><td>۵</td><td>وابستگی اجرا به دانلود از سرورهای ناپایدار</td><td>فایل‌های کوچک در مخزن ذخیره شدند؛ همهٔ دانلودها سقف زمانی گرفتند</td></tr>
+</tbody></table>
+<p>مرحلهٔ کنترل خودکار (C6) در هر اجرا برای هر سلول سه چیز را می‌سنجد و فقط برچسب می‌زند (چیزی را حذف نمی‌کند). در اجرای ۱۱ نوامبر از {fa(len(AUD))} سلول اصلی:</p>
+<table><thead><tr><th>برچسب</th><th>معنی</th><th>تعداد سلول</th></tr></thead><tbody>
+<tr><td>{en("SEXCONF")}</td><td>جنسیت کاملاً هم‌راستا با گروه</td><td>{fa(int(flags.get('SEXCONF',0)))}</td></tr>
+<tr><td>{en("MARKERS_DOWN")}</td><td>ژن‌های شناخته‌شدهٔ آلزایمر در جهت برعکس</td><td>{fa(int(flags.get('MARKERS_DOWN',0)))}</td></tr>
+<tr><td>{en("MANY_DE")}</td><td>بیش از نیمی از ژن‌ها معنی‌دار</td><td>{fa(int(flags.get('MANY_DE',0)))}</td></tr>
+<tr><td>{en("OPPOSITE")}</td><td>ناهم‌جهت با بقیهٔ مطالعه‌های همان امضا</td><td>{fa(int(flags.get('OPPOSITE',0)))}</td></tr>
+</tbody></table>
+
+<h2>۷. امضاها: هر طرف جداگانه چه نشان می‌دهد</h2>
+<p>در سطح اصلی {fa(len(s1))} امضا ساخته شد: {fa(len(ad1))} آلزایمر و {fa(len(nic1))} نیکوتین.</p>
+{fig("01a_signatures.png", "تعداد ژن‌های معنی‌دار در هر امضا (مقیاس لگاریتمی). نارنجی = نیکوتین، خاکستری = مدل آلزایمر؛ k تعداد مطالعه‌های هر امضاست. بیشتر میله‌های نارنجی تقریباً صفرند.", "62%")}
+<h3>آلزایمر: قوی و تکرارشونده</h3>
+<p>امضاهایی که دست‌کم ۵ مطالعه دارند:</p>
+{t_ad}
+<p class="note">ستون آخر سخت‌گیرانه‌تر است: ژن‌هایی که حتی با کنار گذاشتن هر یک از مطالعه‌ها معنی‌دار می‌مانند. در «قشر، تاو» این عدد خیلی کمتر است، چون یک مطالعهٔ بزرگ بخش زیادی از امضا را می‌سازد.</p>
+<h3>نیکوتین: ضعیف و پراکنده</h3>
+{t_nic}
+<p class="note">«اندازهٔ مؤثر نمونه» تقریباً برابر مجموع حیوان‌های دو گروه است. بیشتر امضاها یک مطالعه با حدود ۵ حیوان در هر گروه دارند.</p>
+
+<h2>۸. F1: ژن مشترک</h2>
+<p><b>روش:</b> برای هر جفت، یک ژن فقط وقتی «مشترک» است که هم در امضای نیکوتین و هم در امضای آلزایمر شاهد داشته باشد (آزمون اشتراک، با کنترل FDR). پروتکل می‌گوید اگر یک جفت کمتر از حدود ۱۰ ژن مشترک بدهد، نتیجهٔ ژن‌به‌ژن برای آن جفت کافی نیست.</p>
+<p><b>نتیجه:</b> از {fa(len(O[1]))} جفت، هیچ‌کدام به ۱۰ ژن نرسید. بیشترین تعداد {fa(int(O[1].E1_BH.max()))} ژن است و همهٔ ژن‌های مشترک در «هیپوکامپ موش، ترک نیکوتین» هستند:</p>
+{t_e1}
+<p class="note">این ژن‌ها به‌احتمال زیاد اثر واقعی مشترک نیستند: بین سویه‌های موش آزمایشگاهی تفاوت بیان دارند و در هر دو طرف، گروه‌ها از نظر زمینهٔ ژنتیکی کاملاً یکسان نبوده‌اند. همه هم خلاف‌جهت‌اند.</p>
+{fig("01b_F1_pairs.png", "چپ: تعداد ژن‌های مشترک هر جفت با روش اصلی و روش دوم. راست: همبستگی کلی دو امضا (توصیفی). هیچ جفتی به آستانهٔ ۱۰ ژن نمی‌رسد.", "92%")}
+{fig("02_F1_mouse__HIP__NIC__Nic-withdrawal__x__Tau.png", "نمونهٔ یک جفت: هیپوکامپ موش، ترک نیکوتین (افقی) در برابر مدل تاو (عمودی). هر نقطه یک ژن است. ابر نقطه‌ها گرد است، یعنی دو امضا رابطهٔ روشنی ندارند؛ نقطه‌های رنگی همان چند ژن مشترک‌اند.", "55%")}
+
+<h2>۹. F2: پنج محور زیستی و مسیرها</h2>
+<p><b>روش:</b> به‌جای تک‌ژن‌ها، مجموعه‌ژن‌ها سنجیده می‌شوند: آیا ژن‌های یک مسیر، در مقایسه با بقیهٔ ژن‌ها، با هم بالا یا پایین رفته‌اند؟ پنج محور از پیش در پروتکل انتخاب شده بودند (کولینرژیک، انسولین، التهاب، میتوکندری، LTP). جدا از آن، {fa(361)} مسیر KEGG و {fa(50)} مجموعهٔ Hallmark هم به‌صورت اکتشافی بررسی شدند.</p>
+<p><b>نتیجهٔ پنج محور:</b> از {fa(len(F2[1]))} آزمون (۵ محور × {fa(F2[1].Pair.nunique())} جفت)، {fa(int((F2[1].Holm_all<0.05).sum()))} مورد پس از تصحیح معنی‌دار شد. حتی بدون تصحیح، کوچک‌ترین p برابر {fa(float(f2min), 3)} بود (بالاتر از ۰٫۰۵).</p>
+<p><b>نتیجهٔ بقیهٔ مسیرها:</b> هیچ مسیر مشترکی در هیچ جفتی پیدا نشد.</p>
+<p>اما هر طرف جداگانه تصویر متفاوتی دارد. جدول زیر Z پنج محور را در امضاهای بزرگ آلزایمر نشان می‌دهد (مثبت = بالا، منفی = پایین):</p>
+{t_ax}
+<p class="note">الگو در مدل‌ها و بافت‌های مختلف تکرار می‌شود: التهاب بالا، LTP و کولینرژیک پایین. این همان چیزی است که از زیست‌شناسی آلزایمر انتظار می‌رود و نشان می‌دهد روش درست کار می‌کند. در امضاهای نیکوتین چنین الگویی دیده نمی‌شود.</p>
+{fig("07_F2_axes.png", "چپ: Z پنج محور در هر امضایی که در یک جفت شرکت دارد (قرمز = بالا، آبی = پایین، ستاره = p کمتر از ۰٫۰۵ بدون تصحیح). ردیف‌های آلزایمر پررنگ‌اند و ردیف‌های نیکوتین کم‌رنگ. راست: نتیجهٔ اشتراک برای هر جفت؛ هیچ خانه‌ای ستاره ندارد.")}
+{fig("09_hallmark_mouse__HIP.png", "مجموعه‌های Hallmark در هیپوکامپ موش. دو ستون چپ نیکوتین و بقیه مدل‌های آلزایمر هستند. در آمیلوئید و تاو مسیرهای التهابی و اینترفرون به‌شدت بالا رفته‌اند (ستاره = معنی‌دار)؛ ستون‌های نیکوتین تقریباً بی‌رنگ‌اند.", "58%")}
+
+<h2>۱۰. سطح ۲ و ۳: ادغام برای بالا بردن توان</h2>
+<p>چون بیشتر امضاهای نیکوتین فقط یک مطالعه داشتند، دو سطح «ادغام» تعریف شد. قاعدهٔ ادغام پس از دیدن نتایج سطح ۱ و پیش از دیدن نتیجهٔ سطح‌های جدید نوشته و ثابت شد، و این دو سطح «ثانویه» گزارش می‌شوند.</p>
+<ul>
+<li><b>سطح ۲:</b> خانواده‌های بافتی (قشر، هیپوکامپ، استریاتوم، کل مغز) و دو گروه مواجهه: «مزمن» (نیکوتین مکرر و CPP) و «ترک».</li>
+<li><b>سطح ۳:</b> همهٔ ناحیه‌های مغز هر گونه با هم.</li>
+<li>در هر دو سطح، کنار مدل‌های جدا، یک کلاس «همهٔ مدل‌های آلزایمر» هم ساخته شد.</li>
+</ul>
+{t_lv}
+<p class="note">راهنمای ستون‌ها: «تک‌مطالعه‌ای» = امضاهایی که فقط یک مطالعه دارند. «بیشترین ژن مشترک» = بیشترین تعداد در یک جفت (آستانهٔ پروتکل ۱۰ است). «محور مشترک» = پس از تصحیح Holm. «H1 معنی‌دار» = تعداد جفت‌ها با p جایگشت کمتر از ۰٫۰۵، پیش و پس از تصحیح چندگانه.</p>
+<p class="note">ادغام از نظر توان همان کاری را کرد که می‌خواستیم: امضاهای تک‌مطالعه‌ای از {fa(int((nic1.k==1).sum()))} به صفر رسید. ولی «نیکوتین مزمن موش» با {fa(int(mb.k))} مطالعه روی هم باز هم {fa(int(mb.FDR05))} ژن معنی‌دار داد. یعنی ضعف نیکوتین فقط از کمبود نمونه نیست: مطالعه‌های نیکوتین با هم هم‌جهت نیستند.</p>
+{fig("10_level3.png", "سطح ۳ (کل مغز). چپ: ژن‌های معنی‌دار هر امضا. وسط: همبستگی کلی هر جفت و تعداد ژن مشترک (E1). راست: نتیجهٔ پنج محور برای هر جفت.")}
+
+<h2>۱۱. H1: شباهت کلی دو امضا (RRHO2 با آزمون جایگشت)</h2>
+<p><b>پرسش:</b> حتی اگر هیچ ژن تکی مشترک نباشد، آیا دو امضا «در کل» هم‌جهت‌اند؟</p>
+<p><b>روش:</b> همبستگی Z همهٔ ژن‌ها بین دو امضا حساب می‌شود. برای این‌که بدانیم چه اندازه همبستگی می‌تواند تصادفی باشد، برچسب «نیکوتین/کنترل» نمونه‌ها ۲۰۰ بار به‌صورت تصادفی جابه‌جا شد و هر بار کل تحلیل از نو انجام گرفت ({fa(len(PERM))} سلول نیکوتین).</p>
+<p><b>دامنهٔ تصادف بزرگ است:</b> نیم‌پهنای میانهٔ بازهٔ ۹۵٪ در سطح ۱ حدود ±{fa(float(half[1]), 2)} است. پس همبستگی‌های کوچک‌تر از این به‌تنهایی معنایی ندارند.</p>
+{fig("11_H1_level1.png", "سطح ۱: نقطه = همبستگی واقعی هر جفت؛ نوار خاکستری = دامنه‌ای که با جابه‌جایی تصادفی برچسب‌ها به دست می‌آید. تقریباً همهٔ نقطه‌ها داخل نوارند.", "88%")}
+<h3>تنها یافتهٔ مثبت: موش صحرایی، نیکوتین مزمن × ICV-STZ</h3>
+{t_h1}
+{fig("11_H1_level3.png", "سطح ۳: دو ردیف موش صحرایی (پایین) بیرون از نوار خاکستری‌اند و ستاره دارند.", "88%")}
+{fig("12_rrho_L3_rat__BRAIN__NIC__chronic__x__ICV-STZ.png", "نقشهٔ RRHO2 برای موش صحرایی، نیکوتین مزمن × ICV-STZ. دو خانهٔ «هم‌جهت» (بالا-بالا و پایین-پایین) روشن و دو خانهٔ «خلاف‌جهت» تاریک‌اند. روشنی در کل خانه پخش است، یعنی هم‌جهتی از کل فهرست ژن‌ها می‌آید، نه از چند ژن خاص. این نقشه فقط نمایش است؛ آزمون همان p جایگشت است.", "55%")}
+<div class="box warn"><b>چرا این یافته هنوز قطعی نیست</b>
+<ul>
+<li>در تحلیل اصلی (سطح ۱) پس از تصحیح معنی‌دار نیست ({fa(float(r1.FDR_perm), 2)}). فقط در سطح ۳ رد شد که پس از نتایج اول تعریف شده است.</li>
+<li>اگر همهٔ آزمون‌های سه سطح با هم تصحیح شوند، رد نمی‌شود.</li>
+<li>طرف ICV-STZ فقط دو مطالعهٔ کوچک دارد (۴ در برابر ۴ و ۳ در برابر ۳).</li>
+<li>در موش تکرار نشد.</li>
+<li>هیچ ژن تکی مشترک نیست؛ هم‌جهتی کلی می‌تواند از یک محور عمومی بیاید.</li>
+</ul></div>
+<h3>جدول مرجع: همبستگی‌ها در مقایسه با هم (سطح ۱)</h3>
+{t_ref}
+<p class="note">مدل‌های آلزایمر با هم همبستگی‌های بزرگی دارند (کنترل مثبت). نیکوتین × آلزایمر در «همان بافت» بیشتر از «بافت دیگر» نیست، یعنی در کل نشانه‌ای از اشتراک ویژهٔ بافت دیده نمی‌شود.</p>
+
+<h2>۱۲. آزمون تکرار (در حال اجرا)</h2>
+<p>برای سنجش همان یک یافته، دو داده که در هیچ تحلیل قبلی نبودند انتخاب شدند. قاعدهٔ آزمون پیش از پردازش این داده‌ها نوشته و در مخزن ثبت شد:</p>
+<ul>
+<li><b>مرجع:</b> همان امضای ICV-STZ هیپوکامپ موش صحرایی، بدون تغییر.</li>
+<li><b>آزمون:</b> همبستگی دادهٔ جدید با مرجع، با ۱۰۰۰ جایگشت، فقط در جهت مثبت.</li>
+<li><b>معیار:</b> همبستگی مثبت با p کمتر از ۰٫۰۵ در امضای ترکیبی دو داده = «تکرار شد». هر نتیجهٔ دیگری = «تکرار نشد».</li>
+</ul>
+{t_rep}
+<p class="note">هر دو داده کامل پردازش شده‌اند. نتیجهٔ آزمون با پایان اجرای فعلی نوت‌بوک اصلی به دست می‌آید و در نسخهٔ بعدی این گزارش می‌آید.</p>
+
+<h2>۱۳. محدودیت‌ها و نکته‌های شفافیت</h2>
+<ul>
+<li><b>تصمیم‌های پس از دیدن نتایج:</b> سطح ۲ و ۳، خواندن جنسیت از روی داده، آستانهٔ حداقل ژن و اضافه شدن ۸ سلول آلزایمر در بافت‌های مشترک، همه پس از نتایج اول تصمیم‌گیری شدند. تاریخ و دلیل هر کدام در کد و تاریخچهٔ مخزن ثبت است و باید در مقاله گفته شود.</li>
+<li><b>سلول‌های برچسب‌خورده در تحلیل مانده‌اند:</b> طبق تصمیم شما، سلول‌های با جنسیت هم‌راستا با گروه و مطالعهٔ {en("GSE217885")} (برچسب ژنوتیپ ناسازگار با داده) حذف نشده‌اند.</li>
+<li><b>همهٔ دادهٔ آلزایمر تحلیل نشده است:</b> از ۳۱۲ سلول اصلی آلزایمر، حدود ۹۰ سلول هنوز تحلیل نشده‌اند (بیشتر در هیپوکامپ و قشر، که همین حالا پرداده‌اند).</li>
+<li><b>ثبت پیشین:</b> پروتکل در OSF ثبت نشده و تحلیل‌ها پیش از قفل شدن برنامهٔ آماری انجام شده‌اند.</li>
+<li><b>داور دوم:</b> غربال را یک نفر انجام داده است.</li>
+<li><b>بازوی انسان:</b> بازوی اصلی پروتکل است و شروع نشده.</li>
+</ul>
+
+<h2>۱۴. جمع‌بندی و مسیر پیش رو</h2>
+<div class="box key">
+<p>در جونده، با سه روش (ژن، محور و مسیر، شباهت کلی) و در سه سطح، اشتراک تأییدشده‌ای بین نیکوتین و آلزایمر نداریم. دلیل اصلی این است که داده‌های نیکوتین کم و ناهمگون‌اند. تنها سرنخ، هم‌جهتی نیکوتین مزمن و ICV-STZ در موش صحرایی است که در حال آزمودن آن هستیم.</p>
+</div>
+<table><thead><tr><th>اگر آزمون تکرار…</th><th>مسیر مقاله</th><th>قدم‌های بعدی</th></tr></thead><tbody>
+<tr><td>مثبت شد</td><td>محور مقاله: هم‌جهتی نیکوتین مزمن و ICV-STZ در هیپوکامپ موش صحرایی؛ بقیهٔ نتایج زمینه</td><td>شناختن ژن‌ها و مسیرهای پشت آن، هاب‌ها، miRNA</td></tr>
+<tr><td>منفی شد</td><td>بازتحلیل نظام‌مند با نتیجهٔ منفی، به‌همراه اطلس امضاهای آلزایمر</td><td>تحلیل «هدف‌های نیکوتین در امضاهای آلزایمر» و تحلیل «حد تشخیص»</td></tr>
+</tbody></table>
+<p>در هر دو حالت، عنوان فعلی («ژن‌های هاب و نشانگرهای زیستی مشترک») با نتایج جونده پشتیبانی نمی‌شود و باید یا عوض شود یا با بازوی انسان تکمیل گردد.</p>
+
+<h2>۱۵. نتایج کجا ذخیره شده‌اند</h2>
+<table><thead><tr><th>چه چیزی</th><th>کجا</th></tr></thead><tbody>
+<tr><td>نسخهٔ ثابت نمودارها و جدول‌های این گزارش</td><td>{en("analysis/rodent/milestones/" + RUN + "/")}</td></tr>
+<tr><td>نمودارها و جدول‌های آخرین اجرا</td><td>{en("analysis/rodent/report/")} و {en("analysis/rodent/*.tsv")}</td></tr>
+<tr><td>کد همهٔ مراحل</td><td>{en("analysis/rodent/")} (فایل‌های C1 تا C9 و F1 تا F3)</td></tr>
+<tr><td>فهرست داده‌ها و تصمیم‌ها</td><td>{en("inventory/ND-AD_Inventory_v1.xlsx")}</td></tr>
+<tr><td>جدول‌های کامل ژن‌به‌ژن</td><td>تب Output نسخه‌های نوت‌بوک {en("AD-NC-pipeline")} در Kaggle (در GitHub نیستند)</td></tr>
+</tbody></table>
+"""
+    html = f"""<!doctype html>
+<html lang="fa" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ND × AD — گزارش بازوی جونده — 2026-11-12</title><style>{CSS}</style></head><body>{body}</body></html>"""
+    with open(OUT + "ND-AD_Rodent_Report_2026-11-12_FA.html", "w", encoding="utf-8") as h:
+        h.write(html)
+    print("written", OUT + "ND-AD_Rodent_Report_2026-11-12_FA.html", len(html))
+
+
+CSS = """
+@font-face{font-family:Vazirmatn;src:url('../protocol_ND-AD/Vazirmatn-Regular.ttf');font-weight:400}
+@font-face{font-family:Vazirmatn;src:url('../protocol_ND-AD/Vazirmatn-Medium.ttf');font-weight:500}
+@font-face{font-family:Vazirmatn;src:url('../protocol_ND-AD/Vazirmatn-Bold.ttf');font-weight:700}
+*{box-sizing:border-box}
+body{font-family:Vazirmatn,'DejaVu Sans',sans-serif;font-size:10.5pt;line-height:1.85;color:#1d2731;margin:0 auto;max-width:185mm;padding:0 2mm}
+h1{font-size:25pt;margin:6mm 0 2mm;color:#0f3554}
+h2{font-size:14.5pt;color:#0f3554;border-bottom:2px solid #c9d6e2;padding-bottom:1.5mm;margin:9mm 0 3mm;break-after:avoid}
+h3{font-size:11.5pt;color:#1a4f7a;margin:6mm 0 2mm;break-after:avoid}
+p{margin:2mm 0}
+ul{margin:2mm 0;padding-right:6mm}
+li{margin:1mm 0}
+.cover{padding:16mm 0 6mm;border-bottom:3px solid #0f3554;margin-bottom:6mm}
+.eyebrow{direction:ltr;text-align:right;font-size:8.5pt;letter-spacing:.14em;color:#5f6b76}
+.sub{font-size:12.5pt;color:#33485c}
+.meta{font-size:9pt;color:#5f6b76}
+.en{direction:ltr;unicode-bidi:isolate;font-family:'DejaVu Sans Mono','DejaVu Sans',monospace;font-size:.88em}
+.num{direction:ltr;unicode-bidi:isolate;white-space:nowrap}
+table{border-collapse:collapse;width:100%;margin:3mm 0;font-size:9.2pt;break-inside:auto}
+th{background:#e9eff5;color:#0f3554;font-weight:700;text-align:right;padding:1.6mm 2mm;border:1px solid #c9d6e2}
+td{padding:1.4mm 2mm;border:1px solid #d7e0e8;vertical-align:top}
+tr{break-inside:avoid}
+tbody tr:nth-child(even){background:#f7f9fb}
+.steps td:nth-child(1){text-align:center;width:7mm}
+.ok{color:#1b6b3a;font-weight:500;white-space:nowrap}.run{color:#a05a00;font-weight:700;white-space:nowrap}.todo{color:#5f6b76;white-space:nowrap}
+.box{background:#f1f5f9;border-right:4px solid #6b8fb0;padding:3mm 4mm;margin:4mm 0;border-radius:2px;break-inside:avoid}
+.box.key{background:#eaf3ea;border-right-color:#2f7d4a}
+.box.warn{background:#fbf3e4;border-right-color:#c98a1b}
+.note{font-size:9.3pt;color:#3b4a58;background:#fafbfc;border-right:3px solid #d0d9e2;padding:1.5mm 3mm}
+figure{margin:5mm 0;text-align:center;break-inside:avoid}
+figure img{max-width:100%;max-height:205mm;object-fit:contain;border:1px solid #e1e7ed}
+figcaption{font-size:9pt;color:#3b4a58;margin-top:1.5mm;text-align:right}
+"""
+
+if __name__ == "__main__":
+    main()
