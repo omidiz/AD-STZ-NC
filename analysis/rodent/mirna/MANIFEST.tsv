@@ -1,2 +1,3 @@
 File	Source	Rows_source	Pairs	miRNAs	Genes	Pairs_brain	Pairs_low_throughput	Built	SHA256
 targets_mouse_tarbase9.tsv.gz	DIANA-TarBase v9, Mus musculus	1110312	471853	1581	16474	34267	236	2026-11-13	ad35a81c139bd8c4a2770129ac3070aa2c2af37f062251851203a3151a108466
+targets_mouse_tarbase9_by_experiment.tsv.gz	the same; 12 experiments with >= 20 miRNAs and >= 500 genes	1110312	632495	1566	13815	34326	0	2026-11-13	45898d45d206b643b4009469c6a53827e84da396d43e450a06f50051c6673151
