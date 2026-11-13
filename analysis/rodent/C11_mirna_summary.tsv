@@ -1,0 +1,75 @@
+Family	Module	Module_genes	AD_t	AD_associated	Preserved	Set	miRNAs_tested	miRNAs_called	miRNAs_plain_FDR05	Top_miRNAs
+HIPPOCAMPUS	HIPPOCAMPUS_M1	2246	19.651	True	True	all	464	25	19	mmu-miR-204-3p (1.7x, 697); mmu-miR-28a-3p (1.4x, 836); mmu-miR-188-5p (2.1x, 235); mmu-miR-423-5p (1.4x, 360); mmu-miR-139-5p (1.3x, 400); mmu-miR-10a-5p (1.6x, 152)
+HIPPOCAMPUS	HIPPOCAMPUS_M2	1416	-4.551	True	True	all	464	18	159	mmu-miR-19b-3p (1.1x, 867); mmu-miR-19a-3p (1.1x, 885); mmu-miR-30a-5p (1.1x, 702); mmu-miR-30d-5p (1.1x, 629); mmu-miR-181a-5p (1.1x, 634); mmu-miR-30e-5p (1.2x, 515)
+HIPPOCAMPUS	HIPPOCAMPUS_M3	1242	-2.091	False	False	all	464	20	3	mmu-miR-652-3p (1.9x, 53); mmu-miR-28a-3p (1.2x, 404); mmu-miR-16-5p (1.1x, 454); mmu-miR-202-5p (1.9x, 43); mmu-miR-28a-5p (1.4x, 135); mmu-miR-29a-3p (1.2x, 275)
+HIPPOCAMPUS	HIPPOCAMPUS_M4	1070	3.461	True	True	all	464	12	2	mmu-miR-122-5p (1.2x, 413); mmu-miR-101a-3p (1.2x, 283); mmu-miR-20b-5p (1.1x, 409); mmu-miR-107-3p (1.2x, 255); mmu-miR-7a-5p (1.2x, 303); mmu-miR-1191b-5p (3.0x, 11)
+HIPPOCAMPUS	HIPPOCAMPUS_M5	866	-2.21	True	True	all	464	16	310	mmu-miR-384-5p (1.7x, 76); mmu-miR-101a-3p (1.1x, 508); mmu-miR-26b-5p (1.1x, 623); mmu-miR-26a-5p (1.1x, 663); mmu-miR-30a-5p (1.1x, 569); mmu-miR-206-3p (1.2x, 315)
+HIPPOCAMPUS	HIPPOCAMPUS_M6	853	-0.082	False	False	all	464	16	14	mmu-miR-92b-3p (1.3x, 272); mmu-miR-21a-3p (1.4x, 188); mmu-miR-142a-3p (1.7x, 71); mmu-miR-23b-3p (1.3x, 177); mmu-miR-93-5p (1.2x, 380); mmu-miR-1a-3p (1.2x, 479)
+HIPPOCAMPUS	HIPPOCAMPUS_M7	652	-7.835	True	False	all	464	13	8	mmu-miR-384-5p (2.4x, 29); mmu-miR-449a-5p (2.2x, 31); mmu-miR-10b-5p (1.5x, 81); mmu-miR-153-3p (2.9x, 12); mmu-miR-344-3p (3.6x, 8); mmu-miR-202-5p (2.1x, 22)
+HIPPOCAMPUS	HIPPOCAMPUS_M8	568	-0.371	False	True	all	464	9	2	mmu-miR-28a-3p (1.5x, 237); mmu-miR-350-5p (5.2x, 6); mmu-miR-181a-1-3p (5.3x, 5); mmu-miR-103-3p (1.4x, 90); mmu-miR-29b-3p (1.2x, 166); mmu-miR-322-5p (1.2x, 223)
+HIPPOCAMPUS	HIPPOCAMPUS_M9	517	-1.616	False	True	all	464	8	271	mmu-miR-762 (2.1x, 39); mmu-miR-128-3p (1.4x, 156); mmu-miR-30c-1-3p (1.5x, 86); mmu-miR-140-3p (1.4x, 93); mmu-miR-181a-5p (1.1x, 295); mmu-miR-337-3p (1.6x, 56)
+HIPPOCAMPUS	HIPPOCAMPUS_M10	440	1.863	False	True	all	464	6	2	mmu-miR-204-3p (2.2x, 196); mmu-miR-28a-3p (1.7x, 219); mmu-miR-423-3p (2.7x, 15); mmu-miR-34c-5p (1.8x, 33); mmu-miR-34a-5p (1.1x, 241); mmu-miR-497a-5p (1.6x, 35)
+HIPPOCAMPUS	HIPPOCAMPUS_M11	365	-0.997	False	False	all	464	6	8	mmu-miR-140-3p (2.3x, 80); mmu-miR-128-3p (1.9x, 99); mmu-miR-6516-3p (5.4x, 5); mmu-miR-486a-5p (2.3x, 16); mmu-miR-664-5p (2.7x, 10); mmu-miR-5099 (3.3x, 7)
+HIPPOCAMPUS	HIPPOCAMPUS_M12	314	-4.263	True	True	all	464	3	0	mmu-miR-196b-5p (2.4x, 15); mmu-miR-101a-3p (1.3x, 73); mmu-miR-692 (3.4x, 7)
+HIPPOCAMPUS	HIPPOCAMPUS_M13	196	-7.277	True	False	all	464	1	24	mmu-miR-802-5p (4.2x, 5)
+HIPPOCAMPUS	HIPPOCAMPUS_M14	183	3.404	True	True	all	464	7	3	mmu-miR-15a-3p (4.5x, 13); mmu-miR-188-5p (2.8x, 20); mmu-miR-122-5p (1.5x, 82); mmu-let-7a-1-3p (4.1x, 8); mmu-miR-338-3p (3.9x, 6); mmu-miR-133b-3p (2.4x, 13)
+HIPPOCAMPUS	HIPPOCAMPUS_M15	146	-5.056	True	False	all	464	0	26	
+HIPPOCAMPUS	HIPPOCAMPUS_M1	2246	19.651	True	True	brain	57	0	0	
+HIPPOCAMPUS	HIPPOCAMPUS_M2	1416	-4.551	True	True	brain	57	3	50	mmu-miR-17-5p (1.2x, 185); mmu-miR-26a-5p (1.2x, 188); mmu-miR-27a-3p (1.2x, 132)
+HIPPOCAMPUS	HIPPOCAMPUS_M3	1242	-2.091	False	False	brain	57	4	0	mmu-miR-29b-3p (1.5x, 138); mmu-miR-92a-3p (1.3x, 135); mmu-miR-7a-5p (1.4x, 109); mmu-miR-33-5p (1.3x, 88)
+HIPPOCAMPUS	HIPPOCAMPUS_M4	1070	3.461	True	True	brain	57	1	0	mmu-miR-124-3p (1.6x, 67)
+HIPPOCAMPUS	HIPPOCAMPUS_M5	866	-2.21	True	True	brain	57	3	55	mmu-miR-384-5p (1.4x, 75); mmu-miR-708-5p (1.7x, 43); mmu-miR-374b-5p (1.6x, 47)
+HIPPOCAMPUS	HIPPOCAMPUS_M6	853	-0.082	False	False	brain	57	5	4	mmu-miR-92a-3p (1.9x, 175); mmu-miR-29b-3p (1.8x, 163); mmu-miR-33-5p (1.8x, 115); mmu-miR-7a-5p (1.6x, 120); mmu-miR-139-5p (1.5x, 52)
+HIPPOCAMPUS	HIPPOCAMPUS_M7	652	-7.835	True	False	brain	57	1	40	mmu-miR-34a-5p (1.2x, 165)
+HIPPOCAMPUS	HIPPOCAMPUS_M8	568	-0.371	False	True	brain	57	3	0	mmu-let-7f-5p (1.7x, 26); mmu-let-7g-5p (1.7x, 29); mmu-let-7i-5p (1.6x, 26)
+HIPPOCAMPUS	HIPPOCAMPUS_M9	517	-1.616	False	True	brain	57	1	42	mmu-miR-124-3p (1.3x, 80)
+HIPPOCAMPUS	HIPPOCAMPUS_M10	440	1.863	False	True	brain	57	4	1	mmu-miR-7a-5p (2.0x, 60); mmu-miR-92a-3p (1.7x, 63); mmu-miR-29b-3p (1.7x, 60); mmu-miR-193a-3p (2.8x, 18)
+HIPPOCAMPUS	HIPPOCAMPUS_M11	365	-0.997	False	False	brain	57	1	0	mmu-miR-139-5p (1.7x, 26)
+HIPPOCAMPUS	HIPPOCAMPUS_M12	314	-4.263	True	True	brain	57	1	1	mmu-miR-221-3p (1.9x, 18)
+HIPPOCAMPUS	HIPPOCAMPUS_M13	196	-7.277	True	False	brain	57	5	9	mmu-miR-92a-3p (1.9x, 68); mmu-miR-7a-5p (1.8x, 51); mmu-miR-33-5p (1.8x, 45); mmu-miR-29b-3p (1.6x, 52); mmu-miR-139-5p (1.8x, 26)
+HIPPOCAMPUS	HIPPOCAMPUS_M14	183	3.404	True	True	brain	57	2	0	mmu-let-7c-5p (2.2x, 11); mmu-let-7i-5p (2.1x, 11)
+HIPPOCAMPUS	HIPPOCAMPUS_M15	146	-5.056	True	False	brain	57	0	2	
+CORTEX	CORTEX_M1	3527	-1.13	False	False	all	477	24	304	mmu-miR-101a-3p (1.1x, 1326); mmu-miR-337-3p (1.4x, 269); mmu-miR-19a-3p (1.1x, 1937); mmu-miR-384-5p (1.4x, 147); mmu-miR-19b-3p (1.1x, 1885); mmu-miR-206-3p (1.1x, 764)
+CORTEX	CORTEX_M2	1940	-0.669	False	False	all	477	7	213	mmu-miR-122-5p (1.2x, 801); mmu-miR-322-5p (1.1x, 1085); mmu-miR-7a-5p (1.1x, 749); mmu-let-7c-5p (1.1x, 1016); mmu-miR-881-5p (1.8x, 33); mmu-miR-882 (1.1x, 483)
+CORTEX	CORTEX_M3	1597	-0.037	False	True	all	477	12	2	mmu-miR-204-3p (1.6x, 401); mmu-miR-142a-3p (1.8x, 77); mmu-miR-28a-3p (1.2x, 441); mmu-miR-92b-3p (1.3x, 256); mmu-miR-106b-5p (1.2x, 375); mmu-miR-132-3p (1.4x, 98)
+CORTEX	CORTEX_M4	1587	-0.287	False	False	all	477	7	2	mmu-miR-28a-3p (1.3x, 466); mmu-miR-148a-3p (1.5x, 97); mmu-let-7d-5p (1.1x, 579); mmu-miR-130a-3p (1.3x, 135); mmu-miR-204-3p (1.2x, 305); mmu-miR-103-3p (1.2x, 203)
+CORTEX	CORTEX_M5	1144	-0.568	False	True	all	477	10	0	mmu-miR-21a-3p (1.4x, 193); mmu-miR-92b-3p (1.3x, 268); mmu-miR-30d-5p (1.2x, 282); mmu-miR-106b-5p (1.2x, 350); mmu-miR-155-5p (1.1x, 633); mmu-miR-26b-5p (1.1x, 392)
+CORTEX	CORTEX_M6	1112	-0.078	False	True	all	477	6	2	mmu-miR-204-3p (1.5x, 287); mmu-miR-130a-3p (1.5x, 111); mmu-miR-28a-3p (1.2x, 330); mmu-miR-214-3p (1.6x, 78); mmu-miR-29c-3p (1.2x, 216); mmu-miR-92a-3p (1.1x, 351)
+CORTEX	CORTEX_M7	755	-1.064	False	False	all	477	5	79	mmu-miR-30a-5p (1.2x, 307); mmu-miR-30d-5p (1.2x, 277); mmu-miR-30e-5p (1.2x, 226); mmu-miR-26b-5p (1.1x, 336); mmu-miR-19b-3p (1.1x, 357)
+CORTEX	CORTEX_M8	708	-0.042	False	False	all	477	1	15	mmu-miR-322-5p (1.1x, 332)
+CORTEX	CORTEX_M9	691	12.712	True	True	all	477	22	39	mmu-miR-188-5p (3.6x, 118); mmu-miR-204-3p (1.8x, 245); mmu-miR-423-5p (2.0x, 139); mmu-miR-139-5p (1.8x, 153); mmu-miR-10a-5p (2.3x, 60); mmu-miR-28a-3p (1.4x, 257)
+CORTEX	CORTEX_M10	303	0.188	False	True	all	477	5	1	mmu-miR-140-3p (3.2x, 62); mmu-miR-128-3p (1.9x, 51); mmu-miR-29c-3p (1.4x, 68); mmu-miR-467e-5p (3.9x, 6); mmu-miR-28a-3p (1.4x, 77)
+CORTEX	CORTEX_M11	271	-1.187	False	False	all	477	2	5	mmu-let-7b-5p (1.2x, 129); mmu-miR-466q (3.0x, 10)
+CORTEX	CORTEX_M12	246	2.893	True	False	all	477	9	31	mmu-miR-28a-3p (1.7x, 102); mmu-miR-214-3p (2.2x, 41); mmu-miR-497a-5p (2.0x, 36); mmu-miR-652-3p (2.3x, 19); mmu-miR-3470a (2.6x, 14); mmu-miR-145a-5p (2.6x, 13)
+CORTEX	CORTEX_M13	199	5.4	True	True	all	477	5	6	mmu-miR-28a-3p (1.8x, 90); mmu-miR-204-3p (1.9x, 71); mmu-miR-101b-3p (3.7x, 8); mmu-miR-1954 (3.6x, 8); mmu-miR-188-5p (2.2x, 19)
+CORTEX	CORTEX_M14	197	-1.056	False	False	all	477	1	1	mmu-miR-21b (3.4x, 14)
+CORTEX	CORTEX_M15	167	-1.084	False	False	all	477	4	14	mmu-miR-7a-5p (1.4x, 69); mmu-miR-10b-5p (1.8x, 28); mmu-miR-330-5p (3.8x, 7); mmu-miR-1947-5p (4.7x, 5)
+CORTEX	CORTEX_M16	150	-1.385	False	True	all	477	1	0	mmu-miR-193b-3p (4.8x, 5)
+CORTEX	CORTEX_M17	146	-0.858	False	False	all	477	1	94	mmu-miR-181a-5p (1.3x, 85)
+CORTEX	CORTEX_M18	138	-2.055	False	False	all	477	1	0	mmu-miR-143-3p (3.2x, 8)
+CORTEX	CORTEX_M19	127	7.456	True	True	all	477	6	74	mmu-miR-423-5p (2.0x, 42); mmu-miR-139-5p (1.9x, 48); mmu-miR-204-3p (1.8x, 45); mmu-miR-1843b-5p (3.7x, 10); mmu-miR-10a-5p (2.3x, 18); mmu-miR-28a-3p (1.5x, 46)
+CORTEX	CORTEX_M20	75	-2.28	False	False	all	477	0	0	
+CORTEX	CORTEX_M21	64	-0.357	False	True	all	477	2	3	mmu-miR-1943-5p (3.8x, 7); mmu-miR-106b-3p (3.9x, 6)
+CORTEX	CORTEX_M22	50	-0.03	False	True	all	477	2	0	mmu-miR-194-5p (7.6x, 7); mmu-miR-21b (4.5x, 5)
+CORTEX	CORTEX_M1	3527	-1.13	False	False	brain	58	6	53	mmu-miR-19b-3p (1.1x, 397); mmu-miR-181a-5p (1.2x, 278); mmu-miR-26a-5p (1.1x, 384); mmu-miR-19a-3p (1.1x, 388); mmu-miR-374b-5p (1.3x, 98); mmu-miR-124-3p (1.1x, 421)
+CORTEX	CORTEX_M2	1940	-0.669	False	False	brain	58	1	46	mmu-let-7i-5p (1.1x, 290)
+CORTEX	CORTEX_M3	1597	-0.037	False	True	brain	58	4	0	mmu-miR-92a-3p (1.9x, 165); mmu-miR-7a-5p (1.9x, 125); mmu-miR-29b-3p (1.8x, 139); mmu-miR-33-5p (1.8x, 94)
+CORTEX	CORTEX_M4	1587	-0.287	False	False	brain	58	3	0	mmu-miR-7a-5p (1.4x, 88); mmu-miR-29b-3p (1.3x, 99); mmu-miR-92a-3p (1.3x, 106)
+CORTEX	CORTEX_M5	1144	-0.568	False	True	brain	58	4	0	mmu-miR-92a-3p (1.7x, 134); mmu-miR-29b-3p (1.6x, 116); mmu-miR-33-5p (1.6x, 86); mmu-miR-139-5p (1.8x, 58)
+CORTEX	CORTEX_M6	1112	-0.078	False	True	brain	58	5	0	mmu-miR-29b-3p (1.7x, 96); mmu-miR-92a-3p (1.7x, 101); mmu-miR-33-5p (1.8x, 70); mmu-miR-7a-5p (1.6x, 76); mmu-miR-193a-3p (2.1x, 22)
+CORTEX	CORTEX_M7	755	-1.064	False	False	brain	58	0	4	
+CORTEX	CORTEX_M8	708	-0.042	False	False	brain	58	0	0	
+CORTEX	CORTEX_M9	691	12.712	True	True	brain	58	0	0	
+CORTEX	CORTEX_M10	303	0.188	False	True	brain	58	0	0	
+CORTEX	CORTEX_M11	271	-1.187	False	False	brain	58	0	1	
+CORTEX	CORTEX_M12	246	2.893	True	False	brain	58	0	0	
+CORTEX	CORTEX_M13	199	5.4	True	True	brain	58	0	0	
+CORTEX	CORTEX_M14	197	-1.056	False	False	brain	58	0	0	
+CORTEX	CORTEX_M15	167	-1.084	False	False	brain	58	0	6	
+CORTEX	CORTEX_M16	150	-1.385	False	True	brain	58	0	0	
+CORTEX	CORTEX_M17	146	-0.858	False	False	brain	58	0	17	
+CORTEX	CORTEX_M18	138	-2.055	False	False	brain	58	0	5	
+CORTEX	CORTEX_M19	127	7.456	True	True	brain	58	0	0	
+CORTEX	CORTEX_M20	75	-2.28	False	False	brain	58	0	0	
+CORTEX	CORTEX_M21	64	-0.357	False	True	brain	58	0	0	
+CORTEX	CORTEX_M22	50	-0.03	False	True	brain	58	0	0	

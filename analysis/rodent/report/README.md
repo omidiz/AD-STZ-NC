@@ -512,3 +512,13 @@ Module-level route (protocol 9.3), HIPPOCAMPUS. Left: WGCNA modules of the large
 
 ![14_modules_HIPPOCAMPUS.png](14_modules_HIPPOCAMPUS.png)
 
+### 15_mirna_targets_CORTEX
+miRNA layer A (protocol 9.12), CORTEX. For each AD-associated module of the AD-model network (C10): the miRNAs whose experimentally supported targets (DIANA-TarBase v9, mouse) are over-represented among the module genes, compared with genes of the same target load (adjusted BH < 0.05, at least 5 targets; up to eight per module). Bar = observed / expected number of targets; the number is the count of targets in the module; red = module up in the AD models, blue = down; pale = module not preserved in the other cohorts; a dagger marks miRNAs also called with brain-supported targets only. These are regulatory hypotheses: a miRNA that drives a module would be expected to change in the opposite direction, which only miRNA expression data can show.
+
+![15_mirna_targets_CORTEX.png](15_mirna_targets_CORTEX.png)
+
+### 15_mirna_targets_HIPPOCAMPUS
+miRNA layer A (protocol 9.12), HIPPOCAMPUS. For each AD-associated module of the AD-model network (C10): the miRNAs whose experimentally supported targets (DIANA-TarBase v9, mouse) are over-represented among the module genes, compared with genes of the same target load (adjusted BH < 0.05, at least 5 targets; up to eight per module). Bar = observed / expected number of targets; the number is the count of targets in the module; red = module up in the AD models, blue = down; pale = module not preserved in the other cohorts; a dagger marks miRNAs also called with brain-supported targets only. These are regulatory hypotheses: a miRNA that drives a module would be expected to change in the opposite direction, which only miRNA expression data can show.
+
+![15_mirna_targets_HIPPOCAMPUS.png](15_mirna_targets_HIPPOCAMPUS.png)
+

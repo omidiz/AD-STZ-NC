@@ -111,5 +111,8 @@ replication
 network modules
    14_modules_CORTEX.png
    14_modules_HIPPOCAMPUS.png
+miRNA targets in the modules
+   15_mirna_targets_CORTEX.png
+   15_mirna_targets_HIPPOCAMPUS.png
 
-Written: /kaggle/temp/AD-STZ-NC/analysis/rodent/report/ (102 figures + README.md)
+Written: /kaggle/temp/AD-STZ-NC/analysis/rodent/report/ (104 figures + README.md)
