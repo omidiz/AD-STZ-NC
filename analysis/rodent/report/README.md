@@ -502,3 +502,13 @@ Replication test fixed on 2026-11-12 (C8d_replication.py): nicotine cells that h
 
 ![13_replication.png](13_replication.png)
 
+### 14_modules_CORTEX
+Module-level route (protocol 9.3), CORTEX. Left: WGCNA modules of the largest AD-model cohort of the family, their eigengene difference between AD-model and control animals, and the first over-represented gene set. Right: the same modules in the nicotine signatures of levels 1-3 (L1, L2, L3); red = module genes higher than the other genes under nicotine, blue = lower; the test permutes the nicotine labels.
+
+![14_modules_CORTEX.png](14_modules_CORTEX.png)
+
+### 14_modules_HIPPOCAMPUS
+Module-level route (protocol 9.3), HIPPOCAMPUS. Left: WGCNA modules of the largest AD-model cohort of the family, their eigengene difference between AD-model and control animals, and the first over-represented gene set. Right: the same modules in the nicotine signatures of levels 1-3 (L1, L2, L3); red = module genes higher than the other genes under nicotine, blue = lower; the test permutes the nicotine labels.
+
+![14_modules_HIPPOCAMPUS.png](14_modules_HIPPOCAMPUS.png)
+

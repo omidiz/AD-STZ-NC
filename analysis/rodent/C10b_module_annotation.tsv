@@ -1,0 +1,38 @@
+Family	Module	Genes	Top_sets	t_ref	FDR_ref	AD_associated	Preserved
+HIPPOCAMPUS	HIPPOCAMPUS_M1	2246	Interferon gamma response (102/152); Interferon alpha response (63/80); Coronavirus disease (82/145); Inflammatory response (79/145); Allograft rejection (72/129)	19.651	5.49194477799808e-43	True	True
+HIPPOCAMPUS	HIPPOCAMPUS_M2	1416	Neuroactive ligand signaling (41/154); Nicotine addiction (15/32); Neuroactive ligand-receptor interaction (47/214); Long-term potentiation (19/56); Glutamatergic synapse (26/94)	-4.551	3.19311184235526e-05	True	True
+HIPPOCAMPUS	HIPPOCAMPUS_M3	1242	Parkinson disease (43/206); Oxidative phosphorylation (34/178); Oxidative phosphorylation (22/102); Prion disease (36/204); Amyotrophic lateral sclerosis (46/288)	-2.091	0.0572044356785003	False	False
+HIPPOCAMPUS	HIPPOCAMPUS_M4	1070	Epithelial mesenchymal transition (36/172); Integrin signaling (26/130); Estrogen response early (30/165); Estrogen response late (28/155); Motor proteins (26/141)	3.461	0.0014831490322553	True	True
+HIPPOCAMPUS	HIPPOCAMPUS_M5	866	Polycomb repressive complex (16/67); Uv response dn (23/134); Mitotic spindle (26/174)	-2.21	0.047633888692827	True	True
+HIPPOCAMPUS	HIPPOCAMPUS_M6	853	Myc targets v1 (60/168); Prion disease (58/204); Parkinson disease (55/206); Huntington disease (60/244); Oxidative phosphorylation (50/178)	-0.082	0.934575691316263	False	False
+HIPPOCAMPUS	HIPPOCAMPUS_M7	652	GABAergic synapse (20/74); Neuroactive ligand signaling (27/154); Glutamatergic synapse (19/94); Circadian entrainment (15/78); Synaptic vesicle cycle (13/62)	-7.835	4.95654087757862e-12	True	False
+HIPPOCAMPUS	HIPPOCAMPUS_M8	568	(no set at BH < 0.05)	-0.371	0.762077816176443	False	True
+HIPPOCAMPUS	HIPPOCAMPUS_M9	517	(no set at BH < 0.05)	-1.616	0.135069067024555	False	True
+HIPPOCAMPUS	HIPPOCAMPUS_M10	440	Oxidative phosphorylation (32/178); Oxidative phosphorylation (24/102); Huntington disease (35/244); Ribosome (25/126); Parkinson disease (29/206)	1.863	0.0877723659901387	False	True
+HIPPOCAMPUS	HIPPOCAMPUS_M11	365	(no set at BH < 0.05)	-0.997	0.369673399844073	False	False
+HIPPOCAMPUS	HIPPOCAMPUS_M12	314	Neuroactive ligand-receptor interaction (19/214); Adrenergic signaling in cardiomyocytes (12/120); Hormone signaling (12/150); cAMP signaling pathway (13/174); Cholinergic synapse (9/93)	-4.263	8.67525224318807e-05	True	True
+HIPPOCAMPUS	HIPPOCAMPUS_M13	196	Citrate cycle (TCA cycle) (5/26); Oxidative phosphorylation (11/178)	-7.277	7.666900918560769e-11	True	False
+HIPPOCAMPUS	HIPPOCAMPUS_M14	183	Epithelial mesenchymal transition (22/172); Cytoskeleton in muscle cells (17/163); ECM-receptor interaction (10/76); Myogenesis (13/154); Integrin signaling (12/130)	3.404	0.0015807487819461	True	True
+HIPPOCAMPUS	HIPPOCAMPUS_M15	146	(no set at BH < 0.05)	-5.056	4.42246994832215e-06	True	False
+CORTEX	CORTEX_M1	3527	Axon guidance (79/175); Cadherin signaling (121/325); IgSF CAM signaling (102/267); Glutamatergic synapse (48/104); Uv response dn (59/141)	-1.13	0.537992072497726	False	False
+CORTEX	CORTEX_M2	1940	Integrin signaling (42/135); Mitotic spindle (52/191); ECM-receptor interaction (28/74); Focal adhesion (46/186); Cadherin signaling (67/325)	-0.669	0.794005175022502	False	False
+CORTEX	CORTEX_M3	1597	Ribosome (109/177); Oxidative phosphorylation (60/126); Parkinson disease (83/251); Oxidative phosphorylation (66/195); Huntington disease (82/284)	-0.037	0.976524822904486	False	True
+CORTEX	CORTEX_M4	1587	Myc targets v2 (16/58)	-0.287	0.976524822904486	False	False
+CORTEX	CORTEX_M5	1144	Myc targets v1 (31/195); Basal transcription factors (10/38); Oxidative phosphorylation (28/195); Aminoacyl-tRNA biosynthesis (13/63); Spliceosome (21/138)	-0.568	0.837731017161803	False	True
+CORTEX	CORTEX_M6	1112	Oxidative phosphorylation (42/195); Ribosome (32/177); Myc targets v1 (30/195); Huntington disease (36/284); Oxidative phosphorylation (20/126)	-0.078	0.976524822904486	False	True
+CORTEX	CORTEX_M7	755	(no set at BH < 0.05)	-1.064	0.537992072497726	False	False
+CORTEX	CORTEX_M8	708	(no set at BH < 0.05)	-0.042	0.976524822904486	False	False
+CORTEX	CORTEX_M9	691	Interferon gamma response (69/164); Interferon alpha response (43/86); Allograft rejection (48/137); Herpes simplex virus 1 infection (46/151); Inflammatory response (45/148)	12.712	8.62911419895441e-21	True	True
+CORTEX	CORTEX_M10	303	(no set at BH < 0.05)	0.188	0.976524822904486	False	True
+CORTEX	CORTEX_M11	271	(no set at BH < 0.05)	-1.187	0.537992072497726	False	False
+CORTEX	CORTEX_M12	246	Adipogenesis (16/194); Xenobiotic metabolism (13/154); Fatty acid degradation (7/38); Lysine degradation (8/60); Bile acid metabolism (9/90)	2.893	0.0260970710054567	True	False
+CORTEX	CORTEX_M13	199	Adipogenesis (11/194); P53 pathway (11/194); Lysosome biogenesis (11/226); Fatty acid metabolism (8/138); Xenobiotic metabolism (8/154)	5.4	3.66402633586409e-06	True	True
+CORTEX	CORTEX_M14	197	Neuroactive ligand-receptor interaction (11/232)	-1.056	0.537992072497726	False	False
+CORTEX	CORTEX_M15	167	(no set at BH < 0.05)	-1.084	0.537992072497726	False	False
+CORTEX	CORTEX_M16	150	Neuroactive ligand-receptor interaction (29/232); Hormone signaling (17/163); Neuroactive ligand signaling (15/164); Neuroendocrine signaling pathway of hypothalamus-pituitary axis (12/246)	-1.385	0.531919848135809	False	True
+CORTEX	CORTEX_M17	146	(no set at BH < 0.05)	-0.858	0.664982668472993	False	False
+CORTEX	CORTEX_M18	138	(no set at BH < 0.05)	-2.055	0.156334098672719	False	False
+CORTEX	CORTEX_M19	127	JAK-STAT signaling pathway (8/104); Chemokine signaling pathway (9/145); Osteoclast differentiation (8/113); Kras signaling up (9/171); Cytokine-cytokine receptor interaction (8/140)	7.456	4.772960361490601e-10	True	True
+CORTEX	CORTEX_M20	75	Neuroactive ligand signaling (11/164); Olfactory transduction (5/41); Morphine addiction (6/83); Calcium signaling pathway (8/213); Hormone signaling (7/163)	-2.28	0.109433132546548	False	False
+CORTEX	CORTEX_M21	64	(no set at BH < 0.05)	-0.357	0.976524822904486	False	True
+CORTEX	CORTEX_M22	50	Estrogen response early (5/174); Cornified envelope formation (4/95)	-0.03	0.976524822904486	False	True

@@ -1,0 +1,39 @@
+Allowing parallel execution with up to 4 working processes.
+
+== HIPPOCAMPUS : reference GSE119215__c1 (n = 159 ); tests GSE168137__c2 (96), GSE56772__c1 (76), GSE90693__c1 (71) 
+   Power SFT.R.sq slope truncated.R.sq mean.k. median.k. max.k.
+1      4    0.537 -3.89          0.959  1140.0   1110.00   1770
+2      5    0.619 -3.07          0.963   705.0    678.00   1330
+3      6    0.675 -2.66          0.958   454.0    427.00   1040
+4      7    0.729 -2.40          0.959   304.0    276.00    849
+5      8    0.769 -2.23          0.960   210.0    183.00    708
+6      9    0.802 -2.12          0.961   149.0    123.00    603
+7     10    0.828 -2.06          0.960   109.0     84.80    521
+8     12    0.879 -1.95          0.968    62.2     41.80    405
+9     14    0.915 -1.86          0.975    38.4     21.60    325
+10    16    0.941 -1.77          0.983    25.1     11.60    268
+11    18    0.961 -1.69          0.988    17.3      6.47    226
+12    20    0.959 -1.65          0.984    12.4      3.67    197
+   genes 12749 samples 159 soft power 9 
+   modules 15 ; genes outside modules 1675 
+
+== CORTEX : reference GSE168137__c1 (n = 96 ); tests GSE90693__c2 (70), GSE197591__c2 (65), GSE223840__c1 (64) 
+   Power SFT.R.sq  slope truncated.R.sq mean.k. median.k. max.k.
+1      4   0.0781 -0.757          0.808  1730.0    1720.0   2550
+2      5   0.2080 -0.945          0.829  1160.0    1140.0   1980
+3      6   0.3390 -1.080          0.842   806.0     782.0   1600
+4      7   0.4420 -1.170          0.859   581.0     550.0   1330
+5      8   0.5190 -1.250          0.878   432.0     397.0   1120
+6      9   0.5780 -1.310          0.899   329.0     293.0    960
+7     10   0.6240 -1.360          0.913   255.0     221.0    833
+8     12   0.6730 -1.460          0.930   162.0     129.0    644
+9     14   0.7160 -1.520          0.949   109.0      77.9    511
+10    16   0.7440 -1.560          0.962    76.1      48.3    415
+11    18   0.7660 -1.590          0.972    55.0      30.7    342
+12    20   0.7850 -1.600          0.979    40.8      20.2    285
+   genes 16290 samples 96 soft power 12 
+   modules 22 ; genes outside modules 1096 
+There were 50 or more warnings (use warnings() to see the first 50)
+
+modules: 37 ; AD-associated (BH < 0.05 in the reference): 13 ; of these preserved: 9 ; hub genes: 1081 (stable: 498 )
+Written: /kaggle/temp/AD-STZ-NC/analysis/rodent/C10_modules.tsv 
