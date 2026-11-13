@@ -1,8 +1,8 @@
-34 nicotine cells; B = 200 ; 4 cores
+36 nicotine cells; B = 200 ; 4 cores
 GSE115188__c1  done  allocations 70
-GSE117069__c1  done  allocations 70
 GSE117069__c3  done  allocations 252
 GSE117069__c2  done  allocations 252
+GSE117069__c1  done  allocations 70
 GSE117069__c5  done  allocations 252
 GSE117069__c7  done  allocations 252
 GSE117069__c9  done  allocations 252
@@ -10,31 +10,33 @@ GSE157726__c1  done  allocations 108
 GSE181547__c1  done  allocations 426900
 GSE181547__c2  done  allocations 1352000
 GSE157726__c2  done  allocations 165600000
-GSE157726__c3  done  allocations 60
 GSE47474__c1  done  allocations 2704000
+GSE157726__c3  done  allocations 60
+GSE59927__c1  done  allocations 200
 GSE47474__c2  done  allocations 2704000
 GSE211983__c1  done  allocations 70
+PRJNA1521358__c1  done  allocations 252
 PMID_39289039__c1  done  allocations 400
 GSE280272__c1  done  allocations 70
-GSE59927__c1  done  allocations 200
-PMID_39574597__c1  done  allocations 486200
 GSE47474__c3  done  allocations 2704000
-PRJNA1533848__c1  done  allocations 252
-PRJNA1521358__c2  done  allocations 252
-PRJNA1533848__c10  done  allocations 462
-PRJNA1521358__c1  done  allocations 252
-PRJNA1533848__c4  done  allocations 252
-PRJNA1533848__c3  done  allocations 252
-PRJNA1533848__c5  done  allocations 462
 PRJNA1533848__c2  done  allocations 252
-PRJNA1533848__c8  done  allocations 462
+PRJNA1521358__c2  done  allocations 252
+PMID_39574597__c1  done  allocations 486200
+PRJNA1533848__c6  done  allocations 462
+PRJNA1533848__c3  done  allocations 252
+PRJNA1533848__c1  done  allocations 252
 PRJNA1533848__c7  done  allocations 462
 SUPP_eLife24771-HIP__c1  done  allocations 6435
-PRJNA1533848__c9  done  allocations 462
-PRJNA1533848__c6  done  allocations 462
 PRJNA910147__c1  done  allocations 20
+PRJNA1533848__c4  done  allocations 252
+PRJNA1533848__c8  done  allocations 462
+GSE47474_HIV1Tg__c1  done  allocations 2704000
+PRJCA074229__c1  done  allocations 853800
+PRJNA1533848__c10  done  allocations 462
+PRJNA1533848__c5  done  allocations 462
+PRJNA1533848__c9  done  allocations 462
 
 Written: /kaggle/temp/AD-STZ-NC/analysis/rodent/C5c_permute_summary.tsv 
 
 done 
-  34 
+  36 

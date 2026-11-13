@@ -106,5 +106,7 @@ H1 (rank-rank overlap, permutation)
    12_rrho_L3_rat__BRAIN__NIC__chronic__x__AD-all.png
    12_rrho_L3_rat__BRAIN__NIC__chronic__x__ICV-STZ.png
    12_rrho_L3_mouse__BRAIN__NIC__withdrawal__x__Amyloid.png
+replication
+   13_replication.png
 
-Written: /kaggle/temp/AD-STZ-NC/analysis/rodent/report/ (99 figures + README.md)
+Written: /kaggle/temp/AD-STZ-NC/analysis/rodent/report/ (100 figures + README.md)

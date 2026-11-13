@@ -41,9 +41,11 @@ GSE314708__c2	3	3	41.9	40.5	LOWMAP	ready	GSE314708	Mus musculus	HIP	Amyloid	2672
 GSE327752__c1	3	3	94.4	93.6		ready	GSE327752	Mus musculus	HIP	Amyloid	27003	FASTQ (ENA), salmon 1.10 + Ensembl 112, lengthScaledTPM	2026-11-11
 GSE327752__c2	3	3	94.3	93.6		ready	GSE327752	Mus musculus	PFC	Amyloid	26720	FASTQ (ENA), salmon 1.10 + Ensembl 112, lengthScaledTPM	2026-11-11
 GSE333191__c1	8	8	92.1	88.7		ready	GSE333191	Mus musculus	PFC	Tau	33679	FASTQ (ENA), salmon 1.10 + Ensembl 112, lengthScaledTPM	2026-11-11
+GSE47474_HIV1Tg__c1	12	12	71.7	61.2		ready	GSE47474:HIV1Tg	Rattus norvegicus	HIP	Nic-repeated	25263	FASTQ (ENA), salmon 1.10 + Ensembl 112, lengthScaledTPM	2026-11-12
 GSE47474__c1	12	12	70.7	59.4		ready							
 GSE47474__c2	12	12	71.1	67.1		ready	GSE47474	Rattus norvegicus	PFC	Nic-repeated	25653	FASTQ (ENA), salmon 1.10 + Ensembl 112, lengthScaledTPM	2026-11-11
 GSE47474__c3	12	12	71.6	67.8		ready	GSE47474	Rattus norvegicus	STR	Nic-repeated	25321	FASTQ (ENA), salmon 1.10 + Ensembl 112, lengthScaledTPM	2026-11-08
+PRJCA074229__c1	12	12	76.6	75.3		ready	PRJCA074229	Rattus norvegicus	HIP	Nic-repeated	22963	FASTQ (ENA), salmon 1.10 + Ensembl 112, lengthScaledTPM	2026-11-12
 PRJNA1036358__c1	5	5	87.3	84.8		ready	PRJNA1036358	Mus musculus	PFC	Amyloid	29436	FASTQ (ENA), salmon 1.10 + Ensembl 112, lengthScaledTPM	2026-11-11
 PRJNA1521358__c1	5	5	89.3	88.2		ready	PRJNA1521358	Mus musculus	VTA	Nic-CPP	31265	FASTQ (ENA), salmon 1.10 + Ensembl 112, lengthScaledTPM	2026-11-09
 PRJNA1521358__c2	5	5	88.2	87.1		ready	PRJNA1521358	Mus musculus	NAc	Nic-CPP	30488	FASTQ (ENA), salmon 1.10 + Ensembl 112, lengthScaledTPM	2026-11-09

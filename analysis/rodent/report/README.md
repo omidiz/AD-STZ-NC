@@ -1,4 +1,4 @@
-# Rodent arm: figures of the latest run (2026-11-11)
+# Rodent arm: figures of the latest run (2026-11-13)
 
 Descriptive figures made by `analysis/rodent/C9_report.py` from the tables of this run (C4a, C5, C5b, C7, C8, C8b). Main results are in the TSV tables of `analysis/rodent/`.
 
@@ -496,4 +496,9 @@ Rank-rank overlap, rat__BRAIN__NIC__chronic__x__ICV-STZ (level 3): four quadrant
 Rank-rank overlap, mouse__BRAIN__NIC__withdrawal__x__Amyloid (level 3): four quadrants as in RRHO2 (top row left = same direction up, bottom row right = same direction down; the other two = opposite directions). The map shows where in the two rankings the overlap lies; its values are not p-values of a test (genes are correlated). The test is the permutation p in the title.
 
 ![12_rrho_L3_mouse__BRAIN__NIC__withdrawal__x__Amyloid.png](12_rrho_L3_mouse__BRAIN__NIC__withdrawal__x__Amyloid.png)
+
+### 13_replication
+Replication test fixed on 2026-11-12 (C8d_replication.py): nicotine cells that had no part in the discovery against the rat hippocampus ICV-STZ signature; dot = observed correlation, grey bar = central 95 % after permuting the nicotine labels; one-sided p for a positive correlation. The outcome is decided by the combined replication signature only.
+
+![13_replication.png](13_replication.png)
 
