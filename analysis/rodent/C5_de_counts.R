@@ -38,9 +38,12 @@ cells_dir <- path.expand("~/ndad_data/cells")
 C4 <- read.delim(file.path(here, "C4a_cells.tsv"), colClasses = "character")
 C3 <- read.delim(file.path(here, "C3_check.tsv"), colClasses = "character")
 C4 <- C4[C4$Status == "ready", "Cell_id", drop = FALSE]
-for (f in c("C4c_cells.tsv", "C4b_cells.tsv", "C4d_fastq_cells.tsv")) if (file.exists(file.path(here, f))) {  # outside GEO (C4c), arrays (C4b), FASTQ (C4d)
+extra_note <- c()  # covariate notes of cells that have no row in C3_check.tsv (miRNA tables of C4f)
+for (f in c("C4c_cells.tsv", "C4b_cells.tsv", "C4d_fastq_cells.tsv", "C4f_mirna_cells.tsv")) if (file.exists(file.path(here, f))) {  # outside GEO (C4c), arrays (C4b), FASTQ (C4d), miRNA tables (C4f)
   C4x <- read.delim(file.path(here, f), colClasses = "character")
-  C4 <- rbind(C4, C4x[C4x$Status %in% c("ready", "ready-values"), "Cell_id", drop = FALSE])
+  C4x <- C4x[C4x$Status %in% c("ready", "ready-values"), , drop = FALSE]
+  if ("Note" %in% names(C4x)) extra_note <- c(extra_note, setNames(C4x$Note, C4x$Cell_id))
+  C4 <- rbind(C4, C4x[, "Cell_id", drop = FALSE])
 }
 C4 <- C4[!duplicated(C4$Cell_id), , drop = FALSE]
 if (one != "") C4 <- C4[C4$Cell_id == one, , drop = FALSE]
@@ -53,6 +56,7 @@ read_sets <- function(sp) {  # set_id -> gene symbols
 }
 SETS <- list(mouse = read_sets("mouse"), rat = read_sets("rat"))
 note_of <- setNames(C3$Note, C3$Cell_id)
+note_of <- c(note_of, extra_note[!names(extra_note) %in% names(note_of)])
 
 parse_char <- function(x) {  # "key: value || key: value" -> named character vector
   parts <- strsplit(x, " \\|\\| ")[[1]]

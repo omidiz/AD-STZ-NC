@@ -89,6 +89,9 @@ step "C4c nicotine cells outside GEO"
 python analysis/rodent/C4c_extra_sources.py > "$LOG/c4c.log" 2>&1; tail -5 "$LOG/c4c.log"
 $RS analysis/rodent/C4c_smokingMouse.R > "$LOG/c4c_smokingMouse.log" 2>&1; tail -4 "$LOG/c4c_smokingMouse.log"
 
+step "C4f miRNA cells from the processed tables (miRNA layer B)"
+python analysis/rodent/C4f_mirna_tables.py > "$LOG/c4f.log" 2>&1; tail -3 "$LOG/c4f.log"
+
 step "C4d FASTQ cells (salmon gene counts from the FASTQ stage, in analysis/rodent/fastq)"
 python analysis/rodent/F2_fastq_quant.py --assemble --no-push > "$LOG/f2_assemble.log" 2>&1; tail -2 "$LOG/f2_assemble.log"  # samples -> cells
 python analysis/rodent/F3_fastq_cells.py 2>&1 | tail -1
@@ -142,6 +145,9 @@ step "C11 miRNA layer A: supported miRNA targets (TarBase v9) in the modules of 
 mkdir -p analysis/rodent/network; cp ~/ndad_data/network/*_genes.tsv.gz analysis/rodent/network/ 2>/dev/null  # module membership, kept for later steps
 python analysis/rodent/C11_mirna_targets.py > "$LOG/c11.log" 2>&1; tail -22 "$LOG/c11.log" | cut -c1-260
 
+step "C12 miRNA layer B: miRNA expression signatures, nicotine x AD, link to the modules"
+python analysis/rodent/C12_mirna_signatures.py > "$LOG/c12.log" 2>&1; tail -14 "$LOG/c12.log" | cut -c1-260
+
 step "C7 + C8 with DESeq2 (sensitivity)"
 python analysis/rodent/C7_signatures.py --de deseq2 > "$LOG/c7_deseq2.log" 2>&1; tail -2 "$LOG/c7_deseq2.log"
 python analysis/rodent/C8_overlap.py --de deseq2 > "$LOG/c8_deseq2.log" 2>&1; tail -14 "$LOG/c8_deseq2.log"
@@ -167,7 +173,8 @@ for f in C4d_fastq_cells.tsv C3_check.tsv C3_samples.tsv C4a_cells.tsv C4a_sampl
          C8b_pathway_pairs_L3.tsv C8b_pathway_hits_L3.tsv C8b_pathway_signatures_L3.tsv \
          C5c_permute_summary.tsv C8c_rrho.tsv C8c_rrho_L2.tsv C8c_rrho_L3.tsv C8c_reference.tsv C8c_reference_L2.tsv C8c_reference_L3.tsv \
          C8d_replication.tsv C10_modules.tsv C10_hubs.tsv C10_cohorts.tsv C10b_module_overlap.tsv C10b_module_annotation.tsv \
-         C11_mirna_targets.tsv C11_mirna_calls.tsv C11_mirna_summary.tsv network; do
+         C11_mirna_targets.tsv C11_mirna_calls.tsv C11_mirna_summary.tsv network C4f_mirna_cells.tsv \
+         C12_mirna_cells.tsv C12_mirna_signatures.tsv C12_mirna_meta.tsv.gz C12_mirna_pairs.tsv C12_mirna_shared.tsv C12_mirna_module_link.tsv; do
   [ -e "analysis/rodent/$f" ] && git add "analysis/rodent/$f"  # one by one: a missing file must not stop the others
 done
 git commit -qm "Rodent pipeline run (Kaggle commit): C3b-C9, DESeq2 sensitivity, figures"

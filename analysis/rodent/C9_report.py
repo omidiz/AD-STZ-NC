@@ -411,6 +411,54 @@ def mirna():
              "data can show.")
 
 
+def mirna_expr():
+    """C12: miRNA expression signatures of the AD models and of nicotine, and the nicotine x AD comparison at whole-brain level."""
+    S, P = tsv("C12_mirna_signatures.tsv"), tsv("C12_mirna_pairs.tsv")
+    if not len(S) or not os.path.exists(HERE + "C12_mirna_meta.tsv.gz"):
+        return
+    M = pd.read_csv(HERE + "C12_mirna_meta.tsv.gz", sep="\t")
+    M["key"] = "L" + M.Level.astype(str) + " " + M.Signature
+    k = dict(zip("L" + S.Level + " " + S.Signature, S.k))
+    cols = [c for c in ["L2 mouse__HIPPOCAMPUS__AD__Amyloid", "L2 mouse__HIPPOCAMPUS__AD__Tau", "L2 mouse__HIPPOCAMPUS__AD__AD-all", "L2 mouse__CORTEX__AD__Amyloid",
+                        "L2 mouse__CORTEX__AD__Tau", "L2 mouse__CORTEX__AD__AD-all", "L3 mouse__BRAIN__AD__AD-all", "L3 mouse__BRAIN__NIC__chronic",
+                        "L3 mouse__BRAIN__NIC__withdrawal", "L1 mouse__MHb__NIC__Nic-withdrawal", "L1 mouse__IPN__NIC__Nic-withdrawal",
+                        "L1 mouse__STR__NIC__Nic-withdrawal"] if c in k]
+    Z = M.pivot(index="miRNA", columns="key", values="Z").reindex(columns=cols); Q = M.pivot(index="miRNA", columns="key", values="FDR").reindex(columns=cols)
+    ad = [c for c in cols if "AD-all" in c and c.startswith("L2")]
+    if not ad:
+        return
+    score = Z[ad].abs().where(Q[ad] < 0.05).max(axis=1).dropna().sort_values(ascending=False)
+    rows = score.index[:35]
+    rows = Z.loc[rows, ad].mean(axis=1).sort_values(ascending=False).index
+    D = Z.loc[rows]; st = (Q.loc[rows] < 0.05)
+    lab = [c.replace("mouse__", "").replace("__AD__", " ").replace("__NIC__", " nicotine ") + f" (k={k[c]})" for c in cols]
+    D.columns = lab; st.columns = lab; D.index = [r.replace("mmu-", "") for r in D.index]; st.index = D.index
+    fig, ax = plt.subplots(1, 2, figsize=(15, 8.5), gridspec_kw={"width_ratios": [1.25, 1]})
+    fig.colorbar(heat(ax[0], D, "miRNAs changed in the AD models (BH < 0.05 in the hippocampus or cortex 'AD-all' signature)\n"
+                      "combined Z in the AD and the nicotine miRNA signatures (* = BH < 0.05; grey = not measured)", vmax=6, star=st), ax=ax[0], shrink=0.5)
+    ax[0].set_facecolor("#DDDDDD")
+    a = M[M.key == "L3 mouse__BRAIN__AD__AD-all"].set_index("miRNA")
+    colors = {"L3 mouse__BRAIN__NIC__chronic": "#4D4D4D", "L3 mouse__BRAIN__NIC__withdrawal": "#B2182B"}
+    for key, c in colors.items():
+        n = M[M.key == key].set_index("miRNA")
+        common = a.index.intersection(n.index)
+        if len(common) < 50:
+            continue
+        r = P[(P.Level == "3") & (P.Nicotine == key[3:]) & (P.AD == "mouse__BRAIN__AD__AD-all")] if len(P) else P
+        rho = f"rho = {float(r.Spearman_rho.iloc[0]):+.2f}, p = {float(r.P_rho.iloc[0]):.2f}" if len(r) else ""
+        ax[1].scatter(a.Z[common], n.Z[common], s=7, color=c, alpha=0.55, label=f"{key.split('__')[-1]} (k={k[key]}; {len(common)} miRNAs; {rho})")
+    ax[1].axhline(0, color="k", lw=0.5); ax[1].axvline(0, color="k", lw=0.5)
+    ax[1].set_xlabel("combined Z, AD models (whole brain, AD-all)"); ax[1].set_ylabel("combined Z, nicotine (whole brain)")
+    ax[1].set_title("Nicotine x AD at the miRNA layer (level 3, exploratory:\nthe two arms share no tissue in the miRNA data)", fontsize=9)
+    ax[1].legend(fontsize=7, loc="upper left", frameon=False)
+    fig.tight_layout()
+    save(fig, "16_mirna_expression.png", "miRNA layer B (protocol 9.12). Left: the miRNAs most changed in the AD-model miRNA signatures (hippocampus and cortex "
+         "families, all AD classes together), with their combined Z in each AD and nicotine miRNA signature; red = higher than control, blue = lower; "
+         "k = number of independent studies. Right: every miRNA measured in both arms at whole-brain level, AD models (x) against nicotine (y). "
+         "The nicotine miRNA data come from the habenula, interpeduncular nucleus and striatum and the AD data from hippocampus and cortex, so this "
+         "comparison is exploratory.")
+
+
 def main():
     os.makedirs(REP, exist_ok=True)
     for f in glob.glob(REP + "*.png"):
@@ -420,7 +468,7 @@ def main():
     C = C7.cell_table()
     for step, fn in [("overview", lambda: overview(S, O, Od)), ("F1 scatter", lambda: scatter(O)), ("Venn", lambda: venn(O)),
                      ("volcano", lambda: volcano(C, R5)), ("voom v DESeq2", lambda: deseq2(R5b)), ("QC", lambda: qc(Q)),
-                     ("pathways (F2, gene sets)", lambda: pathways(S)), ("levels 2 and 3 (secondary)", levels), ("H1 (rank-rank overlap, permutation)", rrho), ("replication", replication), ("network modules", network), ("miRNA targets in the modules", mirna)]:
+                     ("pathways (F2, gene sets)", lambda: pathways(S)), ("levels 2 and 3 (secondary)", levels), ("H1 (rank-rank overlap, permutation)", rrho), ("replication", replication), ("network modules", network), ("miRNA targets in the modules", mirna), ("miRNA expression", mirna_expr)]:
         print(step, flush=True)
         try:
             fn()
