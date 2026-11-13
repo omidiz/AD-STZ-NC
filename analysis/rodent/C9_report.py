@@ -340,6 +340,40 @@ def replication():
          "one-sided p for a positive correlation. The outcome is decided by the combined replication signature only.")
 
 
+def network():
+    """C10 / C10b: AD-model co-expression modules (reference cohort of each tissue family) and the nicotine signatures in them."""
+    Mo, Ov, An = tsv("C10_modules.tsv"), tsv("C10b_module_overlap.tsv"), tsv("C10b_module_annotation.tsv")
+    if not len(Mo):
+        return
+    num = lambda x: pd.to_numeric(x, errors="coerce")
+    top = dict(zip(An.Module, An.Top_sets.str.split(";").str[0].str.replace(r" \(\d+/\d+\)", "", regex=True))) if len(An) else {}
+    for fam, m in Mo.groupby("Family"):
+        m = m.assign(t=num(m.t_ref), q=num(m.FDR_ref), g=num(m.Genes)).sort_values("t", ascending=False)
+        ad, pre = m.AD_associated.astype(str).str.upper() == "TRUE", m.Preserved.astype(str).str.upper() == "TRUE"  # R writes TRUE / FALSE
+        o = Ov[Ov.Family == fam] if len(Ov) else Ov
+        fig, ax = plt.subplots(1, 2, figsize=(15, 0.27 * len(m) + 2.6), gridspec_kw={"width_ratios": [1, 1.25]})
+        y = np.arange(len(m))
+        ax[0].barh(y, m.t, color=np.where(ad & pre, "#B2182B", np.where(ad, "#EF8A62", GREY)))
+        ax[0].set_yticks(y, [f"{mod.split('_')[-1]} ({int(g)} genes)  {str(top.get(mod, ''))[:38]}" for mod, g in zip(m.Module, m.g)], fontsize=6.5)
+        ax[0].invert_yaxis()  # same row order as the heat map on the right
+        ax[0].axvline(0, color="k", lw=0.6); ax[0].set_xlabel("eigengene difference AD model v control (t), reference cohort")
+        ax[0].set_title(f"{fam}: modules of {m.Reference.iloc[0]}\ndark red = AD-associated (BH < 0.05) and preserved; light = AD-associated only", fontsize=8.5)
+        if len(o):
+            o = o.assign(d=num(o.Diff_meanZ), q=num(o.get("FDR")), col="L" + o.Level.astype(str) + " " + o.Nicotine_signature.str.replace("mouse__", "").str.replace("__NIC__", " "))
+            D = o.pivot(index="Module", columns="col", values="d").reindex(m.Module)
+            st = (o.pivot(index="Module", columns="col", values="q") < 0.05).reindex(m.Module)
+            D.index = [x.split("_")[-1] for x in D.index]; st.index = D.index
+            fig.colorbar(heat(ax[1], D, "Nicotine signatures in the modules: mean Z of module genes minus the other genes\n(* = permutation BH < 0.05)",
+                              vmax=max(0.5, float(np.nanmax(np.abs(D.values)))), star=st), ax=ax[1], shrink=0.5)
+        else:
+            ax[1].axis("off")
+        fig.tight_layout()
+        save(fig, f"14_modules_{fam}.png", f"Module-level route (protocol 9.3), {fam}. Left: WGCNA modules of the largest AD-model cohort of the family, "
+             "their eigengene difference between AD-model and control animals, and the first over-represented gene set. Right: the same modules in the "
+             "nicotine signatures of levels 1-3 (L1, L2, L3); red = module genes higher than the other genes under nicotine, blue = lower; the test "
+             "permutes the nicotine labels.")
+
+
 def main():
     os.makedirs(REP, exist_ok=True)
     for f in glob.glob(REP + "*.png"):
@@ -349,7 +383,7 @@ def main():
     C = C7.cell_table()
     for step, fn in [("overview", lambda: overview(S, O, Od)), ("F1 scatter", lambda: scatter(O)), ("Venn", lambda: venn(O)),
                      ("volcano", lambda: volcano(C, R5)), ("voom v DESeq2", lambda: deseq2(R5b)), ("QC", lambda: qc(Q)),
-                     ("pathways (F2, gene sets)", lambda: pathways(S)), ("levels 2 and 3 (secondary)", levels), ("H1 (rank-rank overlap, permutation)", rrho), ("replication", replication)]:
+                     ("pathways (F2, gene sets)", lambda: pathways(S)), ("levels 2 and 3 (secondary)", levels), ("H1 (rank-rank overlap, permutation)", rrho), ("replication", replication), ("network modules", network)]:
         print(step, flush=True)
         try:
             fn()
