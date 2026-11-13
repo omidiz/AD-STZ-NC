@@ -138,6 +138,9 @@ step "C10 network: WGCNA modules and hubs in the large AD-model cohorts; C10b ni
 $RS analysis/rodent/C10_network.R > "$LOG/c10.log" 2>&1; tail -4 "$LOG/c10.log"
 python analysis/rodent/C10b_module_overlap.py > "$LOG/c10b.log" 2>&1; tail -9 "$LOG/c10b.log"
 
+step "C11 miRNA layer A: supported miRNA targets (TarBase v9) in the modules of the AD-model networks"
+python analysis/rodent/C11_mirna_targets.py > "$LOG/c11.log" 2>&1; tail -18 "$LOG/c11.log" | cut -c1-240
+
 step "C7 + C8 with DESeq2 (sensitivity)"
 python analysis/rodent/C7_signatures.py --de deseq2 > "$LOG/c7_deseq2.log" 2>&1; tail -2 "$LOG/c7_deseq2.log"
 python analysis/rodent/C8_overlap.py --de deseq2 > "$LOG/c8_deseq2.log" 2>&1; tail -14 "$LOG/c8_deseq2.log"
@@ -162,7 +165,8 @@ for f in C4d_fastq_cells.tsv C3_check.tsv C3_samples.tsv C4a_cells.tsv C4a_sampl
          C7_signatures_L3.tsv C7_cells_L3.tsv C8_overlap_L3.tsv C8_E1_genes_L3.tsv C8b_F2_axes_L3.tsv C8b_axes_signatures_L3.tsv \
          C8b_pathway_pairs_L3.tsv C8b_pathway_hits_L3.tsv C8b_pathway_signatures_L3.tsv \
          C5c_permute_summary.tsv C8c_rrho.tsv C8c_rrho_L2.tsv C8c_rrho_L3.tsv C8c_reference.tsv C8c_reference_L2.tsv C8c_reference_L3.tsv \
-         C8d_replication.tsv C10_modules.tsv C10_hubs.tsv C10_cohorts.tsv C10b_module_overlap.tsv C10b_module_annotation.tsv; do
+         C8d_replication.tsv C10_modules.tsv C10_hubs.tsv C10_cohorts.tsv C10b_module_overlap.tsv C10b_module_annotation.tsv \
+         C11_mirna_targets.tsv C11_mirna_summary.tsv; do
   [ -e "analysis/rodent/$f" ] && git add "analysis/rodent/$f"  # one by one: a missing file must not stop the others
 done
 git commit -qm "Rodent pipeline run (Kaggle commit): C3b-C9, DESeq2 sensitivity, figures"

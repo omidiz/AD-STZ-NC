@@ -374,6 +374,43 @@ def network():
              "permutes the nicotine labels.")
 
 
+def mirna():
+    """C11: miRNAs whose experimentally supported targets are over-represented in the AD-associated modules (target-load adjusted)."""
+    T = tsv("C11_mirna_targets.tsv")
+    if not len(T):
+        return
+    num = lambda x: pd.to_numeric(x, errors="coerce")
+    T = T.assign(z=num(T.Z_adj), fold=num(T.Fold_adj), k=num(T.Targets_in_module), t=num(T.AD_t), g=num(T.Module_genes))
+    yes = lambda c: c.astype(str).str.upper() == "TRUE"
+    T = T[yes(T.Called) & yes(T.AD_associated)]
+    brain = set(zip(T.Module[T.Set == "brain"], T.miRNA[T.Set == "brain"]))
+    T = T[T.Set == "all"]
+    for fam, t in T.groupby("Family"):
+        mods = t.groupby("Module").t.first().sort_values(ascending=False).index.tolist()
+        n = len(mods); nc = min(4, n); nr = int(np.ceil(n / nc))
+        fig, axes = plt.subplots(nr, nc, figsize=(4.3 * nc, 2.9 * nr), squeeze=False)
+        for ax in axes.ravel()[n:]:
+            ax.axis("off")
+        for ax, mod in zip(axes.ravel(), mods):
+            m = t[t.Module == mod].sort_values("z", ascending=False).head(8).iloc[::-1]
+            pre = yes(m.Preserved).iloc[0]
+            ax.barh(range(len(m)), m.fold, color="#B2182B" if m.t.iloc[0] > 0 else "#2166AC", alpha=1 if pre else 0.55)
+            ax.set_yticks(range(len(m)), [x.replace("mmu-", "") + (" \u2020" if (mod, x) in brain else "") for x in m.miRNA], fontsize=7)
+            for i, (f, k) in enumerate(zip(m.fold, m.k)):
+                ax.text(f, i, f" {int(k)}", va="center", fontsize=6.5)
+            ax.axvline(1, color="k", lw=0.6); ax.set_xlim(0, max(2.0, float(m.fold.max()) * 1.2))
+            ax.set_title(f"{mod.split('_')[-1]} ({int(m.g.iloc[0])} genes), AD t = {m.t.iloc[0]:+.1f}{', preserved' if pre else ''}", fontsize=8)
+            ax.set_xlabel("observed / expected targets in the module", fontsize=7)
+        fig.suptitle(f"{fam}: miRNAs with more supported targets in the AD-associated modules than expected (hypotheses; no miRNA was measured here)", fontsize=9.5)
+        fig.tight_layout()
+        save(fig, f"15_mirna_targets_{fam}.png", f"miRNA layer A (protocol 9.12), {fam}. For each AD-associated module of the AD-model network (C10): the "
+             "miRNAs whose experimentally supported targets (DIANA-TarBase v9, mouse) are over-represented among the module genes, compared with genes "
+             "of the same target load (adjusted BH < 0.05, at least 5 targets; up to eight per module). Bar = observed / expected number of targets; the "
+             "number is the count of targets in the module; red = module up in the AD models, blue = down; pale = module not preserved in the other "
+             "cohorts; a dagger marks miRNAs also called with brain-supported targets only. These are regulatory hypotheses: a miRNA that drives a "
+             "module would be expected to change in the opposite direction, which only miRNA expression data can show.")
+
+
 def main():
     os.makedirs(REP, exist_ok=True)
     for f in glob.glob(REP + "*.png"):
@@ -383,7 +420,7 @@ def main():
     C = C7.cell_table()
     for step, fn in [("overview", lambda: overview(S, O, Od)), ("F1 scatter", lambda: scatter(O)), ("Venn", lambda: venn(O)),
                      ("volcano", lambda: volcano(C, R5)), ("voom v DESeq2", lambda: deseq2(R5b)), ("QC", lambda: qc(Q)),
-                     ("pathways (F2, gene sets)", lambda: pathways(S)), ("levels 2 and 3 (secondary)", levels), ("H1 (rank-rank overlap, permutation)", rrho), ("replication", replication), ("network modules", network)]:
+                     ("pathways (F2, gene sets)", lambda: pathways(S)), ("levels 2 and 3 (secondary)", levels), ("H1 (rank-rank overlap, permutation)", rrho), ("replication", replication), ("network modules", network), ("miRNA targets in the modules", mirna)]:
         print(step, flush=True)
         try:
             fn()
