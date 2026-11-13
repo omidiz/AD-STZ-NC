@@ -1,18 +1,18 @@
 """Builds the Persian progress report of the rodent arm (HTML; PDF with protocol_ND-AD/render.js).
 Every number is read from the result tables of the frozen run (analysis/rodent/milestones/<run>/tables), not typed by hand.
 Run from the repository root:   python reports/build_rodent_report.py
-Then:  node protocol_ND-AD/render.js reports/ND-AD_Rodent_Report_2026-11-12_FA.html reports/ND-AD_Rodent_Report_2026-11-12_FA.pdf "ND x AD - rodent arm - report 2026-11-12"
+Then:  node protocol_ND-AD/render.js reports/ND-AD_Rodent_Report_2026-11-13_FA.html reports/ND-AD_Rodent_Report_2026-11-13_FA.pdf "ND x AD - rodent arm - report 2026-11-13"
 """
 import os, re, shutil
 import numpy as np
 import pandas as pd
 
 ROOT = os.path.dirname(os.path.abspath(__file__)) + "/../"
-RUN = "2026-11-11_rodent_levels1-3_F1_F2_H1"
+RUN = "2026-11-13_rodent_replication_test"
 M = ROOT + f"analysis/rodent/milestones/{RUN}/tables/"
 FIG = ROOT + f"analysis/rodent/milestones/{RUN}/figures/"
 OUT = ROOT + "reports/"
-FD = "figures_2026-11-12/"
+FD = "figures_2026-11-13/"
 FA = str.maketrans("0123456789.", "۰۱۲۳۴۵۶۷۸۹٫")
 
 
@@ -73,6 +73,7 @@ def main():
     AX = {L: pd.read_csv(M + f"C8b_axes_signatures{x}.tsv", sep="\t") for L, x in ((1, ""), (3, "_L3"))}
     E1 = pd.read_csv(M + "C8_E1_genes.tsv", sep="\t")
     AUD = pd.read_csv(M + "C6_audit.tsv", sep="\t").fillna("")
+    RP = pd.read_csv(M + "C8d_replication.tsv", sep="\t").fillna("")
     B5 = pd.read_csv(M + "C5b_deseq2_summary.tsv", sep="\t")
     PERM = pd.read_csv(M + "C5c_permute_summary.tsv", sep="\t")
     REC = pd.read_excel(ROOT + "inventory/ND-AD_Rodent_Arm.xlsx", sheet_name="Records")
@@ -129,14 +130,15 @@ def main():
     rf = REF.assign(k=REF.Kind.map(kind), n=REF.Pairs.map(fa), m=REF.Median_abs.map(lambda v: fa(float(v), 2)), q=REF.Q90_abs.map(lambda v: fa(float(v), 2)),
                     x=REF.Max_abs.map(lambda v: fa(float(v), 2)))
     t_ref = table(rf, {"k": "نوع جفت", "n": "تعداد جفت", "m": "میانهٔ |همبستگی|", "q": "صدک ۹۰", "x": "بیشینه"})
-    rep = F1R[F1R.Cell_id.isin(["GSE47474_HIV1Tg__c1", "PRJCA074229__c1"])].drop_duplicates(["Cell_id", "Sample"])
-    done = lambda r, s_: os.path.exists(ROOT + f"analysis/rodent/fastq/samples/{re.sub(r'[^\\w.-]', '_', r)}/{re.sub(r'[^\\w.-]', '_', s_)}.tsv.gz")
-    rep = rep.assign(ok=[done(r, s_) for r, s_ in zip(rep.Record, rep.Sample)])
-    t_rep = table(pd.DataFrame([
-        {"داده": en("GSE47474") + " (بخش HIV-1Tg)", "شرح": "هیپوکامپ موش صحرایی؛ نیکوتین در برابر سالین در موش‌های HIV-1Tg؛ ۱۲ در برابر ۱۲",
-         "استقلال": "حیوان‌های دیگر از همان آزمایشگاهِ دادهٔ کشف", "نمونهٔ پردازش‌شده": f"{fa(int(rep[rep.Cell_id == 'GSE47474_HIV1Tg__c1'].ok.sum()))} از ۲۴"},
-        {"داده": en("PRJCA074229") + " (پایگاه GSA)", "شرح": "هیپوکامپ موش صحرایی؛ D-galactose + نیکوتین در برابر D-galactose؛ ۱۲ در برابر ۱۲",
-         "استقلال": "آزمایشگاه، سویه و دستگاه دیگر (کاملاً مستقل)", "نمونهٔ پردازش‌شده": f"{fa(int(rep[rep.Cell_id == 'PRJCA074229__c1'].ok.sum()))} از ۲۴"}]))
+    rp = RP[RP.Role == "pre-specified test"]
+    unit = {"GSE47474_HIV1Tg__c1": en("GSE47474") + " (بخش HIV-1Tg): نیکوتین در برابر سالین در موش‌های صحرایی HIV-1Tg؛ همان آزمایشگاهِ دادهٔ کشف",
+            "PRJCA074229__c1": en("PRJCA074229") + " (پایگاه GSA): D-galactose + نیکوتین در برابر D-galactose؛ آزمایشگاه مستقل",
+            "combined": "<b>امضای ترکیبی هر دو داده (تعیین‌کنندهٔ نتیجه)</b>"}
+    t_rep = table(pd.DataFrame([{"داده": unit[r.Unit], "نمونه": r.n.replace("v", " در برابر ").replace(";", " و ").translate(FA), "همبستگی با ICV-STZ": sg(r.Spearman),
+                                 "دامنهٔ تصادف (۹۵٪)": f"{sg(r.Perm_q025)} تا {sg(r.Perm_q975)}", "p یک‌طرفه": fa(float(r.P_one_sided), 2),
+                                 "نتیجه": {"replicated": "<b>تکرار شد</b>", "not replicated": "<b>تکرار نشد</b>", "": "—"}[r.Outcome]} for r in rp.itertuples()]))
+    rc = rp[rp.Unit == "combined"].iloc[0]; rh = rp[rp.Unit == "GSE47474_HIV1Tg__c1"].iloc[0]; rg = rp[rp.Unit == "PRJCA074229__c1"].iloc[0]
+    ok = rc.Outcome == "replicated"
 
     r1 = H1[1][H1[1].Pair == "rat__HIP__NIC__Nic-repeated__x__ICV-STZ"].iloc[0]
     r3 = H1[3][H1[3].Pair == "rat__BRAIN__NIC__chronic__x__ICV-STZ"].iloc[0]
@@ -152,15 +154,15 @@ def main():
 <div class="eyebrow">NICOTINE DEPENDENCE × ALZHEIMER'S DISEASE</div>
 <h1>گزارش پیشرفت و نتایج</h1>
 <p class="sub">بازوی جونده (موش و موش صحرایی): همهٔ مراحل انجام‌شده و نتایج آن‌ها تا این تاریخ</p>
-<p class="meta">تاریخ گزارش: ۱۲ نوامبر ۲۰۲۶ (۲۱ آبان ۱۴۰۵) · نتایج از اجرای کامل ۱۱ نوامبر ۲۰۲۶ · مخزن {en("omidiz/AD-STZ-NC")}، شاخهٔ {en("protocol-nd-ad-v1")}</p>
+<p class="meta">تاریخ گزارش: ۱۳ نوامبر ۲۰۲۶ (۲۲ آبان ۱۴۰۵) · نتایج از اجرای کامل ۱۲ و ۱۳ نوامبر ۲۰۲۶ · مخزن {en("omidiz/AD-STZ-NC")}، شاخهٔ {en("protocol-nd-ad-v1")}</p>
 <div class="box"><b>این گزارش چه چیزی را نشان می‌دهد:</b> همهٔ عددها مستقیم از جدول‌های نتیجهٔ همان اجرا خوانده شده‌اند.
-آزمون تکرار (بخش ۱۱) هنوز در حال اجراست و نتیجه‌اش در این نسخه نیست.</div>
+این نسخه نتیجهٔ آزمون تکرار را هم دارد (بخش ۱۲).</div>
 </section>
 
 <h2>۱. خلاصه در یک صفحه</h2>
 <div class="box key">
 <p><b>پرسش:</b> آیا نیکوتین و مدل‌های آلزایمر در مغز جوندگان، ژن‌ها یا مسیرهای زیستی مشترکی را تغییر می‌دهند؟</p>
-<p><b>جواب تا این‌جا:</b> در داده‌های عمومی جونده، اشتراک تأییدشده‌ای پیدا نشد. تنها یک سرنخ در موش صحرایی هست که در حال آزمودن آن با دادهٔ مستقل هستیم.</p>
+<p><b>جواب تا این‌جا:</b> در داده‌های عمومی جونده، اشتراک تأییدشده‌ای پیدا نشد. تنها سرنخی که داشتیم (موش صحرایی) در آزمون با دادهٔ مستقل {"تأیید شد" if ok else "تکرار نشد"}.</p>
 </div>
 <ul>
 <li><b>داده:</b> {fa(len(REC))} رکورد واجد شرایط پیدا شد ({fa(int(rec.loc['AD model'].sum()))} آلزایمر و فقط {fa(int(rec.loc['Nicotine / smoke'].sum()))} نیکوتین). {fa(len(C5))} مقایسهٔ «تیمار در برابر کنترل» با حدود {fa(n_an)} نمونه تحلیل شد.</li>
@@ -169,6 +171,7 @@ def main():
 <li><b>ژن مشترک (F1):</b> هیچ جفتی به ۱۰ ژن مشترک نرسید.</li>
 <li><b>محور و مسیر مشترک (F2):</b> هیچ‌کدام تأیید نشد.</li>
 <li><b>شباهت کلی (H1):</b> فقط «نیکوتین مزمن × ICV-STZ در موش صحرایی» از آزمون جایگشت رد شد (همبستگی {sg(r3.Spearman)}، p = {fa(float(r3.P_perm), 3)})، آن هم فقط در سطح ثانویه.</li>
+<li><b>آزمون تکرار:</b> همان یافته در دو دادهٔ مستقل سنجیده شد و {"تکرار شد" if ok else "تکرار نشد"} (همبستگی ترکیبی {sg(rc.Spearman)}، p = {fa(float(rc.P_one_sided), 2)}).</li>
 </ul>
 
 <h2>۲. پروژه و پرسش اصلی</h2>
@@ -197,7 +200,7 @@ def main():
 <tr><td>۹</td><td>F2: محورها و مسیرها</td><td>مسیرهای زیستی مشترک</td><td>اشتراکی تأیید نشد</td><td class="ok">انجام شد</td></tr>
 <tr><td>۱۰</td><td>سطح ۲ و ۳ (ادغام)</td><td>بالا بردن توان طرف نیکوتین</td><td>باز هم اشتراکی تأیید نشد</td><td class="ok">انجام شد</td></tr>
 <tr><td>۱۱</td><td>H1: شباهت کلی</td><td>آیا دو امضا در کل بیشتر از تصادف شبیه‌اند؟</td><td>یک مورد در موش صحرایی</td><td class="ok">انجام شد</td></tr>
-<tr><td>۱۲</td><td>آزمون تکرار</td><td>سنجش همان یک یافته در دادهٔ مستقل</td><td>—</td><td class="run">در حال اجرا</td></tr>
+<tr><td>۱۲</td><td>آزمون تکرار</td><td>سنجش همان یک یافته در دادهٔ مستقل</td><td>{"تکرار شد" if ok else "تکرار نشد"}</td><td class="ok">انجام شد</td></tr>
 <tr><td>۱۳</td><td>شبکه و ژن‌های هاب</td><td>ماژول‌ها و ژن‌های مرکزی</td><td>—</td><td class="todo">پیش رو</td></tr>
 <tr><td>۱۴</td><td>لایهٔ miRNA</td><td>تنظیم‌کننده‌های ژن‌های مهم</td><td>—</td><td class="todo">پیش رو</td></tr>
 <tr><td>۱۵</td><td>تحلیل‌های حساسیت و تکمیل داده</td><td>پایداری نتیجه؛ داده‌های باقی‌مانده</td><td>—</td><td class="todo">پیش رو</td></tr>
@@ -305,20 +308,28 @@ def main():
 <li>طرف ICV-STZ فقط دو مطالعهٔ کوچک دارد (۴ در برابر ۴ و ۳ در برابر ۳).</li>
 <li>در موش تکرار نشد.</li>
 <li>هیچ ژن تکی مشترک نیست؛ هم‌جهتی کلی می‌تواند از یک محور عمومی بیاید.</li>
-</ul></div>
+</ul>
+<p>به همین دلیل‌ها این یافته با دادهٔ مستقل آزموده شد؛ نتیجه در بخش ۱۲ است.</p></div>
 <h3>جدول مرجع: همبستگی‌ها در مقایسه با هم (سطح ۱)</h3>
 {t_ref}
 <p class="note">مدل‌های آلزایمر با هم همبستگی‌های بزرگی دارند (کنترل مثبت). نیکوتین × آلزایمر در «همان بافت» بیشتر از «بافت دیگر» نیست، یعنی در کل نشانه‌ای از اشتراک ویژهٔ بافت دیده نمی‌شود.</p>
 
-<h2>۱۲. آزمون تکرار (در حال اجرا)</h2>
-<p>برای سنجش همان یک یافته، دو داده که در هیچ تحلیل قبلی نبودند انتخاب شدند. قاعدهٔ آزمون پیش از پردازش این داده‌ها نوشته و در مخزن ثبت شد:</p>
+<h2>۱۲. آزمون تکرار</h2>
+<p>برای سنجش همان یک یافته، دو داده که در هیچ تحلیل قبلی نبودند انتخاب شدند: هر دو هیپوکامپ موش صحرایی، نیکوتین در برابر کنترل خودش، ۱۲ در برابر ۱۲ حیوان. قاعدهٔ آزمون پیش از پردازش این داده‌ها نوشته و در مخزن ثبت شد:</p>
 <ul>
 <li><b>مرجع:</b> همان امضای ICV-STZ هیپوکامپ موش صحرایی، بدون تغییر.</li>
-<li><b>آزمون:</b> همبستگی دادهٔ جدید با مرجع، با ۱۰۰۰ جایگشت، فقط در جهت مثبت.</li>
+<li><b>آزمون:</b> همبستگی دادهٔ جدید با مرجع، با ۱۰۰۰ جایگشت برچسب‌ها، فقط در جهت مثبت (جهت یافتهٔ اولیه).</li>
 <li><b>معیار:</b> همبستگی مثبت با p کمتر از ۰٫۰۵ در امضای ترکیبی دو داده = «تکرار شد». هر نتیجهٔ دیگری = «تکرار نشد».</li>
 </ul>
 {t_rep}
-<p class="note">هر دو داده کامل پردازش شده‌اند. نتیجهٔ آزمون با پایان اجرای فعلی نوت‌بوک اصلی به دست می‌آید و در نسخهٔ بعدی این گزارش می‌آید.</p>
+{fig("13_replication.png", "آزمون تکرار. نقطهٔ نارنجی = آزمون از پیش تعیین‌شده (در برابر ICV-STZ)؛ نقطهٔ خاکستری = مقایسهٔ توصیفی با مدل‌های دیگر آلزایمر در هیپوکامپ موش صحرایی؛ نوار = دامنهٔ تصادف. همهٔ نقطه‌ها داخل نوارند و بیشترشان در سمت منفی.", "92%")}
+<div class="box warn"><b>نتیجه: {"تکرار شد" if ok else "تکرار نشد"}</b>
+<ul>
+<li>امضای ترکیبی دو دادهٔ تکرار با ICV-STZ همبستگی {sg(rc.Spearman)} دارد (p یک‌طرفه = {fa(float(rc.P_one_sided), 2)})، یعنی درون دامنهٔ تصادف.</li>
+<li>دادهٔ HIV-1Tg، که از همان آزمایشگاه و همان آزمایشِ دادهٔ کشف است، حتی جهت مخالف دارد ({sg(rh.Spearman)}). دادهٔ مستقل GSA نزدیک صفر است ({sg(rg.Spearman)}).</li>
+<li>پس یافتهٔ بخش ۱۱ را باید «یافتهٔ اولیهٔ تکرارنشده» گزارش کرد، نه یک نتیجه.</li>
+</ul>
+<p>دو احتیاط: حیوان‌های دادهٔ تکرار زمینهٔ متفاوتی دارند (HIV-1Tg و D-galactose)، و طرف ICV-STZ همچنان فقط دو مطالعهٔ کوچک دارد. این‌ها توضیح‌های ممکن‌اند، ولی نتیجهٔ آزمون را عوض نمی‌کنند.</p></div>
 
 <h2>۱۳. محدودیت‌ها و نکته‌های شفافیت</h2>
 <ul>
@@ -332,13 +343,16 @@ def main():
 
 <h2>۱۴. جمع‌بندی و مسیر پیش رو</h2>
 <div class="box key">
-<p>در جونده، با سه روش (ژن، محور و مسیر، شباهت کلی) و در سه سطح، اشتراک تأییدشده‌ای بین نیکوتین و آلزایمر نداریم. دلیل اصلی این است که داده‌های نیکوتین کم و ناهمگون‌اند. تنها سرنخ، هم‌جهتی نیکوتین مزمن و ICV-STZ در موش صحرایی است که در حال آزمودن آن هستیم.</p>
+<p>در جونده، با سه روش (ژن، محور و مسیر، شباهت کلی) و در سه سطح، اشتراک تأییدشده‌ای بین نیکوتین و آلزایمر نداریم. تنها یافتهٔ مثبت (نیکوتین مزمن × ICV-STZ در موش صحرایی) در آزمون با دادهٔ مستقل {"تأیید شد" if ok else "تکرار نشد"}. دلیل اصلی نتیجهٔ منفی این است که داده‌های نیکوتین کم و ناهمگون‌اند.</p>
 </div>
-<table><thead><tr><th>اگر آزمون تکرار…</th><th>مسیر مقاله</th><th>قدم‌های بعدی</th></tr></thead><tbody>
-<tr><td>مثبت شد</td><td>محور مقاله: هم‌جهتی نیکوتین مزمن و ICV-STZ در هیپوکامپ موش صحرایی؛ بقیهٔ نتایج زمینه</td><td>شناختن ژن‌ها و مسیرهای پشت آن، هاب‌ها، miRNA</td></tr>
-<tr><td>منفی شد</td><td>بازتحلیل نظام‌مند با نتیجهٔ منفی، به‌همراه اطلس امضاهای آلزایمر</td><td>تحلیل «هدف‌های نیکوتین در امضاهای آلزایمر» و تحلیل «حد تشخیص»</td></tr>
+<p><b>مسیر مقاله با این نتایج:</b> بازتحلیل نظام‌مند با نتیجهٔ عمدتاً منفی، به‌همراه اطلس امضاهای مدل‌های آلزایمر که خودش ارزش مستقل دارد.</p>
+<table><thead><tr><th>قدم بعدی</th><th>هدف</th></tr></thead><tbody>
+<tr><td>هدف‌های نیکوتین در امضاهای آلزایمر</td><td>به‌جای امضای ضعیف نیکوتین، فهرست ژن‌های شناخته‌شده (گیرنده‌های نیکوتینی، مسیر کولینرژیک، ژن‌های GWAS وابستگی به نیکوتین) در امضاهای قوی آلزایمر سنجیده شود</td></tr>
+<tr><td>تحلیل «حد تشخیص»</td><td>نشان دادن این‌که اگر اشتراکی وجود داشت، با این داده‌ها از چه اندازه‌ای به بالا دیده می‌شد</td></tr>
+<tr><td>شبکه و ژن‌های هاب در آلزایمر</td><td>ماژول‌ها و ژن‌های مرکزی امضاهای آلزایمر، و سنجش جای نیکوتین در آن‌ها</td></tr>
+<tr><td>miRNA، تحلیل‌های حساسیت، تکمیل داده</td><td>بستن بازوی جونده طبق پروتکل</td></tr>
 </tbody></table>
-<p>در هر دو حالت، عنوان فعلی («ژن‌های هاب و نشانگرهای زیستی مشترک») با نتایج جونده پشتیبانی نمی‌شود و باید یا عوض شود یا با بازوی انسان تکمیل گردد.</p>
+<p>عنوان فعلی («ژن‌های هاب و نشانگرهای زیستی مشترک») با نتایج جونده پشتیبانی نمی‌شود و باید یا عوض شود یا با بازوی انسان تکمیل گردد.</p>
 
 <h2>۱۵. نتایج کجا ذخیره شده‌اند</h2>
 <table><thead><tr><th>چه چیزی</th><th>کجا</th></tr></thead><tbody>
@@ -351,10 +365,10 @@ def main():
 """
     html = f"""<!doctype html>
 <html lang="fa" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ND × AD — گزارش بازوی جونده — 2026-11-12</title><style>{CSS}</style></head><body>{body}</body></html>"""
-    with open(OUT + "ND-AD_Rodent_Report_2026-11-12_FA.html", "w", encoding="utf-8") as h:
+<title>ND × AD — گزارش بازوی جونده — 2026-11-13</title><style>{CSS}</style></head><body>{body}</body></html>"""
+    with open(OUT + "ND-AD_Rodent_Report_2026-11-13_FA.html", "w", encoding="utf-8") as h:
         h.write(html)
-    print("written", OUT + "ND-AD_Rodent_Report_2026-11-12_FA.html", len(html))
+    print("written", OUT + "ND-AD_Rodent_Report_2026-11-13_FA.html", len(html))
 
 
 CSS = """
