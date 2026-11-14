@@ -37,7 +37,12 @@ EXTRA = {"GSE47474_HIV1Tg__c1", "PRJCA074229__c1"}  # secondary cells that are q
 # metadata table, kept in extra_sources/ (CRA050070: downloaded from the GSA page by the researcher on 2026-11-12); files are public
 # under https://download.cncb.ac.cn/. record: (run table, download folder, [(cell, group, regex on the sample name)])
 GSA = {"PRJCA074229": ("extra_sources/CRA050070/CRA050070_runs.tsv", "https://download.cncb.ac.cn/gsa5/CRA050070/",
-                       [(1, "case", r"^Nicotine\d+[FM]$"), (1, "control", r"^Model\d+[FM]$")])}  # D-galactose +/- nicotine; saline arm not used
+                       [(1, "case", r"^Nicotine\d+[FM]$"), (1, "control", r"^Model\d+[FM]$")]),  # D-galactose +/- nicotine; saline arm not used
+       # the two primary nicotine cells of GSA (workbooks downloaded by the researcher on 2026-11-14; tables by extra_sources/gsa_runs.py)
+       "CRA007157": ("extra_sources/CRA007157/CRA007157_runs.tsv", "https://download.cncb.ac.cn/gsa/CRA007157/",
+                     [(1, "case", r"^NIC\d+-NAC$"), (1, "control", r"^SAL\d+-NAC$")]),  # nicotine v saline self-administration; harmane arms (HAR, NH) not used
+       "PRJCA024389": ("extra_sources/CRA015565/CRA015565_runs.tsv", "https://download.cncb.ac.cn/gsa2/CRA015565/",
+                       [(1, "case", r"^N\d+_PVN$"), (1, "control", r"^S\d+_PVN$")])}
 
 
 def gsa_rows(C):
@@ -115,6 +120,15 @@ def main():
     C["Priority"] = np.where(C.Arm == "NIC", np.where([(s, t) in ad_tis for s, t in zip(C.Species, C.Tissue_code)], 1, 2), 3)
     rows, warn = [], []
     rows += gsa_rows(C)
+    if "--gsa-only" in sys.argv:  # add or refresh the GSA rows without asking ENA again for the other records
+        F = pd.read_csv(HERE + "F1_fastq_runs.tsv", sep="\t", dtype=str).fillna("")
+        G = pd.DataFrame(rows).astype(str)
+        F = pd.concat([F[~F.Record.isin(GSA)], G[F.columns]], ignore_index=True)
+        F["_p"] = F.Priority.astype(int)
+        F.sort_values(["_p", "Record", "Cell", "Group", "Sample", "Run"], kind="stable").drop(columns="_p").to_csv(HERE + "F1_fastq_runs.tsv", sep="\t", index=False)
+        print(G.groupby(["Cell_id", "Priority", "Group"]).Sample.nunique().to_string())
+        print(f"Written: {HERE}F1_fastq_runs.tsv ({len(F)} rows; GSA rows refreshed)")
+        return
     for rec, g in C.groupby("Record_ID", sort=False):
         if rec in GSA:
             continue
