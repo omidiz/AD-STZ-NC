@@ -1,12 +1,10 @@
-11:08:23 salmon 1.10.0
-11:08:23 24 samples still to quantify in 2 unfinished cells; this notebook (p123_s0of9): 5
-11:08:28 building salmon index rat
-11:10:20 index ready rat
-11:48:09 download retry CRR3582965_r2.fq.gz Command '['/kaggle/temp/fenv/bin/aria2c', '-q', '-x', '8', '-s', '8', '-c', '--file-allocation=none', '--max-tries=10', '--retry-wait=10', '-d', '/kaggle/temp/fastq_work/dl', '-o', 'CRR3582965_r2.fq.gz', 'https://download.cncb.ac.cn/gsa5/CRA050070/CRR3582965/CRR3582965_r2.fq.gz']' returned non-zero exit status 1.
-11:59:01 PRJCA074229::Model6F                     done mapped 76.64% 573 s  [1/5 samples, 0.8 h]
-12:06:02 download retry CRR3582962_r1.fq.gz Command '['/kaggle/temp/fenv/bin/aria2c', '-q', '-x', '8', '-s', '8', '-c', '--file-allocation=none', '--max-tries=10', '--retry-wait=10', '-d', '/kaggle/temp/fastq_work/dl', '-o', 'CRR3582962_r1.fq.gz', 'https://download.cncb.ac.cn/gsa5/CRA050070/CRR3582962/CRR3582962_r1.fq.gz']' returned non-zero exit status 1.
-12:15:52 PRJCA074229::Nicotine3M                  done mapped 76.41% 591 s  [2/5 samples, 1.1 h]
-12:30:25 PRJCA074229::Model4M                     done mapped 77.53% 546 s  [3/5 samples, 1.4 h]
-12:45:29 PRJCA074229::Nicotine4F                  done mapped 76.41% 607 s  [4/5 samples, 1.6 h]
-12:58:59 PRJCA074229::Nicotine6F                  done mapped 76.99% 586 s  [5/5 samples, 1.8 h]
-12:59:01 finished: 5 of 5 samples of this notebook quantified
+08:12:16 salmon 1.10.0
+08:12:16 26 samples still to quantify in 2 unfinished cells; this notebook (p123_s0of9): 5
+08:12:19 building salmon index rat
+08:14:09 index ready rat
+08:35:36 CRA007157::NIC4-NAC                      done mapped 76.25% 616 s  [1/5 samples, 0.4 h]
+08:46:49 CRA007157::NIC1-NAC                      done mapped 79.74% 668 s  [2/5 samples, 0.6 h]
+08:59:50 CRA007157::NIC5-NAC                      done mapped 78.3% 776 s  [3/5 samples, 0.8 h]
+09:10:36 CRA007157::SAL5-NAC                      done mapped 77.89% 642 s  [4/5 samples, 1.0 h]
+09:22:02 CRA007157::SAL1-NAC                      done mapped 79.01% 683 s  [5/5 samples, 1.2 h]
+09:22:05 finished: 5 of 5 samples of this notebook quantified
