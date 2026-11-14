@@ -527,3 +527,8 @@ miRNA layer B (protocol 9.12). Left: the miRNAs most changed in the AD-model miR
 
 ![16_mirna_expression.png](16_mirna_expression.png)
 
+### 17_sensitivity
+Sensitivity analyses (protocol 9.14). Each row is a nicotine x AD-model pair of level 2 (tissue family) or level 3 (whole brain); each column is the analysis repeated with one change: sequencing or array cells only, nicotine exposure of at least 7 days, evidence tiers R-1 and R-2 only, without batch-flagged cells, adults only, without sex-confounded cells, without the strain-dependent genes. The last two columns give the lowest and highest rho when one study at a time is left out. Numbers are Spearman rho of the combined Z over all common genes; a star would mark a variant with at least 10 shared genes.
+
+![17_sensitivity.png](17_sensitivity.png)
+
