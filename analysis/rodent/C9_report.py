@@ -459,6 +459,40 @@ def mirna_expr():
          "comparison is exploratory.")
 
 
+def sensitivity():
+    """C13: Spearman rho of every level-2 and level-3 pair in each sensitivity variant, and the leave-one-study-out range."""
+    P, L = tsv("C13_sensitivity_pairs.tsv"), tsv("C13_sensitivity_loso.tsv")
+    if not len(P):
+        return
+    num = lambda x: pd.to_numeric(x, errors="coerce")
+    P = P.assign(rho=num(P.Spearman_Z), f1=num(P.F1_BH))
+    P = P[P.Level.isin(["2", "3"])]
+    P["row"] = "L" + P.Level + " " + P.Pair.str.replace("__NIC__", " ").str.replace("__x__", " x ").str.replace("__", " ")
+    order = list(dict.fromkeys(P.Variant))
+    rows = sorted(P[P.Variant == "primary"].row, key=lambda r: (r.split()[1], r))
+    D = P.pivot(index="row", columns="Variant", values="rho").reindex(index=rows, columns=order)
+    st = (P.pivot(index="row", columns="Variant", values="f1").reindex(index=rows, columns=order) >= 10)
+    if len(L):
+        L = L.assign(rho=num(L.Spearman_Z), row="L" + L.Level + " " + L.Pair.str.replace("__NIC__", " ").str.replace("__x__", " x ").str.replace("__", " "))
+        g = L.groupby("row").rho
+        D["leave-one-out: lowest"] = g.min().reindex(rows); D["leave-one-out: highest"] = g.max().reindex(rows)
+    fig, ax = plt.subplots(figsize=(11, 0.24 * len(D) + 2.8))
+    im = heat(ax, D, "Sensitivity analyses: Spearman rho of the nicotine and AD-model signatures, levels 2 and 3\n"
+              "(* = at least 10 shared genes in F1; grey = pair not formed in that variant)", vmax=0.4, star=st)
+    ax.set_facecolor("#DDDDDD")
+    for i in range(D.shape[0]):
+        for j in range(D.shape[1]):
+            if pd.notna(D.values[i, j]):
+                ax.text(j, i, f"{D.values[i, j]:+.2f}", ha="center", va="center", fontsize=5.5, color="#333333")
+    fig.colorbar(im, ax=ax, shrink=0.4)
+    fig.tight_layout()
+    save(fig, "17_sensitivity.png", "Sensitivity analyses (protocol 9.14). Each row is a nicotine x AD-model pair of level 2 (tissue family) or level 3 "
+         "(whole brain); each column is the analysis repeated with one change: sequencing or array cells only, nicotine exposure of at least 7 days, "
+         "evidence tiers R-1 and R-2 only, without batch-flagged cells, adults only, without sex-confounded cells, without the strain-dependent genes. "
+         "The last two columns give the lowest and highest rho when one study at a time is left out. Numbers are Spearman rho of the combined Z over "
+         "all common genes; a star would mark a variant with at least 10 shared genes.")
+
+
 def main():
     os.makedirs(REP, exist_ok=True)
     for f in glob.glob(REP + "*.png"):
@@ -468,7 +502,7 @@ def main():
     C = C7.cell_table()
     for step, fn in [("overview", lambda: overview(S, O, Od)), ("F1 scatter", lambda: scatter(O)), ("Venn", lambda: venn(O)),
                      ("volcano", lambda: volcano(C, R5)), ("voom v DESeq2", lambda: deseq2(R5b)), ("QC", lambda: qc(Q)),
-                     ("pathways (F2, gene sets)", lambda: pathways(S)), ("levels 2 and 3 (secondary)", levels), ("H1 (rank-rank overlap, permutation)", rrho), ("replication", replication), ("network modules", network), ("miRNA targets in the modules", mirna), ("miRNA expression", mirna_expr)]:
+                     ("pathways (F2, gene sets)", lambda: pathways(S)), ("levels 2 and 3 (secondary)", levels), ("H1 (rank-rank overlap, permutation)", rrho), ("replication", replication), ("network modules", network), ("miRNA targets in the modules", mirna), ("miRNA expression", mirna_expr), ("sensitivity analyses", sensitivity)]:
         print(step, flush=True)
         try:
             fn()

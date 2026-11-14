@@ -137,6 +137,9 @@ python analysis/rodent/C8c_rrho.py > "$LOG/c8c.log" 2>&1; tail -2 "$LOG/c8c.log"
 for L in 2 3; do python analysis/rodent/C8c_rrho.py --level $L > "$LOG/c8c_L$L.log" 2>&1; tail -1 "$LOG/c8c_L$L.log"; done
 python analysis/rodent/C8d_replication.py > "$LOG/c8d.log" 2>&1; tail -6 "$LOG/c8d.log"  # replication cells (replication_cells.tsv)
 
+step "C13 sensitivity analyses (protocol 9.14): signatures and pairs rebuilt with one change at a time"
+python analysis/rodent/C13_sensitivity.py > "$LOG/c13.log" 2>&1; tail -45 "$LOG/c13.log" | cut -c1-260
+
 step "C10 network: WGCNA modules and hubs in the large AD-model cohorts; C10b nicotine signatures in the modules"
 $RS analysis/rodent/C10_network.R > "$LOG/c10.log" 2>&1; tail -4 "$LOG/c10.log"
 python analysis/rodent/C10b_module_overlap.py > "$LOG/c10b.log" 2>&1; tail -9 "$LOG/c10b.log"
@@ -174,6 +177,7 @@ for f in C4d_fastq_cells.tsv C3_check.tsv C3_samples.tsv C4a_cells.tsv C4a_sampl
          C5c_permute_summary.tsv C8c_rrho.tsv C8c_rrho_L2.tsv C8c_rrho_L3.tsv C8c_reference.tsv C8c_reference_L2.tsv C8c_reference_L3.tsv \
          C8d_replication.tsv C10_modules.tsv C10_hubs.tsv C10_cohorts.tsv C10b_module_overlap.tsv C10b_module_annotation.tsv \
          C11_mirna_targets.tsv C11_mirna_calls.tsv C11_mirna_summary.tsv network C4f_mirna_cells.tsv \
+         C13_sensitivity_pairs.tsv C13_sensitivity_summary.tsv C13_sensitivity_loso.tsv C13_sensitivity_cells.tsv \
          C12_mirna_cells.tsv C12_mirna_signatures.tsv C12_mirna_meta.tsv.gz C12_mirna_pairs.tsv C12_mirna_shared.tsv C12_mirna_module_link.tsv; do
   [ -e "analysis/rodent/$f" ] && git add "analysis/rodent/$f"  # one by one: a missing file must not stop the others
 done
