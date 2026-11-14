@@ -1,0 +1,52 @@
+miRNA cells with DE: 34 (nicotine 11, AD 23); without data: 8 (PMID_30504847__c1, PRJNA712946__c2, PRJNA770060__c2, GSE176725__c1, GSE177619__c1, PRJEB39314__c1, E-MTAB-2738__c1, GSE277483__c1)
+L1 mouse__BS__AD__Tau                         k= 1 miRNAs=  633 FDR<0.05: 6
+L1 mouse__CB__AD__Tau                         k= 1 miRNAs=  629 FDR<0.05: 11
+L1 mouse__CTX__AD__Amyloid                    k= 5 miRNAs=  417 FDR<0.05: 1
+L1 mouse__CTX__AD__Tau                        k= 1 miRNAs=  635 FDR<0.05: 32
+L1 mouse__HIP__AD__Amyloid                    k= 6 miRNAs=  532 FDR<0.05: 39
+L1 mouse__HIP__AD__Tau                        k= 5 miRNAs=  513 FDR<0.05: 80
+L1 mouse__IPN__NIC__Nic-repeated              k= 1 miRNAs=  957 FDR<0.05: 0
+L1 mouse__IPN__NIC__Nic-withdrawal            k= 1 miRNAs= 1017 FDR<0.05: 88
+L1 mouse__MHb__NIC__Nic-repeated              k= 1 miRNAs=  832 FDR<0.05: 0
+L1 mouse__MHb__NIC__Nic-withdrawal            k= 1 miRNAs=  918 FDR<0.05: 26
+L1 mouse__NAc__NIC__Nic-repeated              k= 1 miRNAs=  952 FDR<0.05: 0
+L1 mouse__NAc__NIC__Nic-withdrawal            k= 1 miRNAs=  915 FDR<0.05: 1
+L1 mouse__PFC__AD__Tau                        k= 1 miRNAs=  793 FDR<0.05: 1
+L1 mouse__STR__NIC__Nic-withdrawal            k= 1 miRNAs=  566 FDR<0.05: 24
+L1 mouse__WB__AD__Amyloid                     k= 1 miRNAs=  379 FDR<0.05: 0
+L1 mouse__WB__NIC__Smoke                      k= 1 miRNAs=  974 FDR<0.05: 0
+L1 mouse__WB-microglia__AD__Tau               k= 1 miRNAs=  515 FDR<0.05: 0
+L1 rat__HIP__AD__Abeta-inj                    k= 1 miRNAs=  547 FDR<0.05: 341
+L2 mouse__CORTEX__AD__AD-all                  k= 7 miRNAs=  513 FDR<0.05: 27
+L2 mouse__CORTEX__AD__Amyloid                 k= 5 miRNAs=  417 FDR<0.05: 1
+L2 mouse__CORTEX__AD__Tau                     k= 2 miRNAs=  870 FDR<0.05: 31
+L2 mouse__HIPPOCAMPUS__AD__AD-all             k=10 miRNAs=  523 FDR<0.05: 71
+L2 mouse__HIPPOCAMPUS__AD__Amyloid            k= 6 miRNAs=  532 FDR<0.05: 39
+L2 mouse__HIPPOCAMPUS__AD__Tau                k= 5 miRNAs=  513 FDR<0.05: 80
+L2 mouse__MIDBRAIN-BRAINSTEM__AD__AD-all      k= 1 miRNAs=  633 FDR<0.05: 6
+L2 mouse__MIDBRAIN-BRAINSTEM__AD__Tau         k= 1 miRNAs=  633 FDR<0.05: 6
+L2 mouse__STRIATUM__NIC__chronic              k= 1 miRNAs=  952 FDR<0.05: 0
+L2 mouse__STRIATUM__NIC__withdrawal           k= 2 miRNAs=  928 FDR<0.05: 11
+L2 mouse__WHOLEBRAIN__AD__AD-all              k= 1 miRNAs=  379 FDR<0.05: 0
+L2 mouse__WHOLEBRAIN__AD__Amyloid             k= 1 miRNAs=  379 FDR<0.05: 0
+L2 rat__HIPPOCAMPUS__AD__AD-all               k= 1 miRNAs=  547 FDR<0.05: 341
+L2 rat__HIPPOCAMPUS__AD__Abeta-inj            k= 1 miRNAs=  547 FDR<0.05: 341
+L3 mouse__BRAIN__AD__AD-all                   k=16 miRNAs=  516 FDR<0.05: 17
+L3 mouse__BRAIN__AD__Amyloid                  k=10 miRNAs=  497 FDR<0.05: 30
+L3 mouse__BRAIN__AD__Tau                      k= 7 miRNAs=  510 FDR<0.05: 20
+L3 mouse__BRAIN__NIC__chronic                 k= 1 miRNAs=  952 FDR<0.05: 0
+L3 mouse__BRAIN__NIC__withdrawal              k= 2 miRNAs=  928 FDR<0.05: 11
+L3 rat__BRAIN__AD__AD-all                     k= 1 miRNAs=  547 FDR<0.05: 341
+L3 rat__BRAIN__AD__Abeta-inj                  k= 1 miRNAs=  547 FDR<0.05: 341
+
+nicotine x AD miRNA pairs: 7; with shared miRNAs: 0
+layer A calls for AD-associated modules in the AD miRNA signatures: {'no change': 12, 'yes': 5, 'same direction': 1}
+         Module  AD_t_module           miRNA  Called_in  Called_brain  Best_fold  Z_AD_miRNA  FDR_AD_miRNA  k_AD Supported  Z_chronic  FDR_chronic  Z_withdrawal  FDR_withdrawal
+HIPPOCAMPUS_M13       -7.277  mmu-miR-23a-3p          1         False       1.75      4.2281  5.971485e-04     8       yes     2.4485     0.363597        1.5800        0.492502
+ HIPPOCAMPUS_M2       -4.551  mmu-miR-19b-3p          1         False       1.08      4.1178  8.003308e-04     8       yes     2.6091     0.355434        2.3640        0.248946
+ HIPPOCAMPUS_M2       -4.551  mmu-miR-26b-5p          1         False       1.20      4.1941  6.230752e-04     9       yes     1.7987     0.526582       -0.1545        0.946337
+ HIPPOCAMPUS_M5       -2.210  mmu-miR-151-3p          1         False       1.56      3.0576  2.430946e-02     8       yes    -1.6868     0.548700       -0.8333        0.785632
+ HIPPOCAMPUS_M5       -2.210 mmu-miR-142a-5p          1         False       1.13      6.9222  7.752516e-10     9       yes     0.1172     0.976788       -0.9862        0.725078
+
+cells flagged MANY_DE: GSE129053__c1
+Written: /kaggle/temp/AD-STZ-NC/analysis/rodent/C12_mirna_cells.tsv, C12_mirna_signatures.tsv (39 signatures), C12_mirna_meta.tsv.gz, C12_mirna_pairs.tsv, C12_mirna_shared.tsv and C12_mirna_module_link.tsv

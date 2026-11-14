@@ -1,4 +1,4 @@
-# Rodent arm: figures of the latest run (2026-11-13)
+# Rodent arm: figures of the latest run (2026-11-14)
 
 Descriptive figures made by `analysis/rodent/C9_report.py` from the tables of this run (C4a, C5, C5b, C7, C8, C8b). Main results are in the TSV tables of `analysis/rodent/`.
 
@@ -513,12 +513,17 @@ Module-level route (protocol 9.3), HIPPOCAMPUS. Left: WGCNA modules of the large
 ![14_modules_HIPPOCAMPUS.png](14_modules_HIPPOCAMPUS.png)
 
 ### 15_mirna_targets_CORTEX
-miRNA layer A (protocol 9.12), CORTEX. For each AD-associated module of the AD-model network (C10): the miRNAs whose experimentally supported targets (DIANA-TarBase v9, mouse) are over-represented among the module genes, compared with genes of the same target load (adjusted BH < 0.05, at least 5 targets; up to eight per module). Bar = observed / expected number of targets; the number is the count of targets in the module; red = module up in the AD models, blue = down; pale = module not preserved in the other cohorts; a dagger marks miRNAs also called with brain-supported targets only. These are regulatory hypotheses: a miRNA that drives a module would be expected to change in the opposite direction, which only miRNA expression data can show.
+miRNA layer A (protocol 9.12), CORTEX. For each AD-associated module of the AD-model network (C10): the miRNAs whose experimentally supported targets (DIANA-TarBase v9, mouse) are over-represented among the module genes. The test is made inside one target-mapping experiment, against the targets of the other miRNAs of that experiment with the same target load (BH < 0.05, at least 5 targets; up to eight miRNAs per module). Bar = observed / expected number of targets in the experiment with the smallest p; label = targets in the module; experiments with a call / experiments that tested the pair. Red = module up in the AD models, blue = down; pale = module not preserved in the other cohorts; a dagger marks a call in a brain or neuron experiment. Modules without a call are not drawn. These are regulatory hypotheses: a miRNA that drives a module would be expected to change in the opposite direction, which only miRNA expression data can show.
 
 ![15_mirna_targets_CORTEX.png](15_mirna_targets_CORTEX.png)
 
 ### 15_mirna_targets_HIPPOCAMPUS
-miRNA layer A (protocol 9.12), HIPPOCAMPUS. For each AD-associated module of the AD-model network (C10): the miRNAs whose experimentally supported targets (DIANA-TarBase v9, mouse) are over-represented among the module genes, compared with genes of the same target load (adjusted BH < 0.05, at least 5 targets; up to eight per module). Bar = observed / expected number of targets; the number is the count of targets in the module; red = module up in the AD models, blue = down; pale = module not preserved in the other cohorts; a dagger marks miRNAs also called with brain-supported targets only. These are regulatory hypotheses: a miRNA that drives a module would be expected to change in the opposite direction, which only miRNA expression data can show.
+miRNA layer A (protocol 9.12), HIPPOCAMPUS. For each AD-associated module of the AD-model network (C10): the miRNAs whose experimentally supported targets (DIANA-TarBase v9, mouse) are over-represented among the module genes. The test is made inside one target-mapping experiment, against the targets of the other miRNAs of that experiment with the same target load (BH < 0.05, at least 5 targets; up to eight miRNAs per module). Bar = observed / expected number of targets in the experiment with the smallest p; label = targets in the module; experiments with a call / experiments that tested the pair. Red = module up in the AD models, blue = down; pale = module not preserved in the other cohorts; a dagger marks a call in a brain or neuron experiment. Modules without a call are not drawn. These are regulatory hypotheses: a miRNA that drives a module would be expected to change in the opposite direction, which only miRNA expression data can show.
 
 ![15_mirna_targets_HIPPOCAMPUS.png](15_mirna_targets_HIPPOCAMPUS.png)
+
+### 16_mirna_expression
+miRNA layer B (protocol 9.12). Left: the miRNAs most changed in the AD-model miRNA signatures (hippocampus and cortex families, all AD classes together), with their combined Z in each AD and nicotine miRNA signature; red = higher than control, blue = lower; k = number of independent studies. Right: every miRNA measured in both arms at whole-brain level, AD models (x) against nicotine (y). The nicotine miRNA data come from the habenula, interpeduncular nucleus and striatum and the AD data from hippocampus and cortex, so this comparison is exploratory.
+
+![16_mirna_expression.png](16_mirna_expression.png)
 

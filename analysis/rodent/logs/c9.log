@@ -114,5 +114,7 @@ network modules
 miRNA targets in the modules
    15_mirna_targets_CORTEX.png
    15_mirna_targets_HIPPOCAMPUS.png
+miRNA expression
+   16_mirna_expression.png
 
-Written: /kaggle/temp/AD-STZ-NC/analysis/rodent/report/ (104 figures + README.md)
+Written: /kaggle/temp/AD-STZ-NC/analysis/rodent/report/ (105 figures + README.md)

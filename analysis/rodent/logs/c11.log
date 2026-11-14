@@ -1,22 +1,44 @@
-HIPPOCAMPUS [all]: 464 miRNAs x 15 modules; called: 160 (plain test BH < 0.05: 851)
-HIPPOCAMPUS [brain]: 57 miRNAs x 15 modules; called: 34 (plain test BH < 0.05: 204)
-CORTEX [all]: 477 miRNAs x 22 modules; called: 133 (plain test BH < 0.05: 885)
-CORTEX [brain]: 58 miRNAs x 22 modules; called: 23 (plain test BH < 0.05: 132)
+HIPPOCAMPUS E01 Bone marrow / CD4+ T cells (HITS-CLIP, PMID 23142080): universe 8178 genes, 84 miRNAs x 15 modules
+HIPPOCAMPUS E02 Liver (HITS-CLIP, PMID 23597149): universe 7229 genes, 153 miRNAs x 15 modules
+HIPPOCAMPUS E03 Muscle / Myoblasts (HITS-CLIP, PMID 25083871): universe 7199 genes, 69 miRNAs x 15 modules
+HIPPOCAMPUS E04 Heart / Cardiomyocytes (HITS-CLIP, PMID 25753418): universe 6854 genes, 137 miRNAs x 15 modules
+HIPPOCAMPUS E05 Bone marrow / Macrophages (HITS-CLIP, PMID 29167373): universe 5826 genes, 191 miRNAs x 15 modules
+HIPPOCAMPUS E06 Brain (HITS-CLIP, PMID 19536157): universe 4068 genes, 48 miRNAs x 15 modules
+HIPPOCAMPUS E07 Bone marrow / B cells (qCLASH, PMID 31393953): universe 3271 genes, 70 miRNAs x 14 modules
+HIPPOCAMPUS E08 CD4+ T cells (HITS-CLIP, PMID 31433990): universe 2537 genes, 134 miRNAs x 14 modules
+HIPPOCAMPUS E09 Embryonic fibroblasts (sRNA-Seq, PMID 33184237): universe 2385 genes, 12 miRNAs x 14 modules
+HIPPOCAMPUS E10 Induced neurons (sRNA-Seq, PMID 33184237): universe 1976 genes, 10 miRNAs x 13 modules
+HIPPOCAMPUS E11 Skin / Primary keratinocytes (HITS-CLIP, PMID 26203562): universe 1399 genes, 62 miRNAs x 14 modules
+HIPPOCAMPUS E12 Fibroblasts (qCLASH, PMID 31393953): universe 448 genes, 12 miRNAs x 9 modules
+CORTEX E01 Bone marrow / CD4+ T cells (HITS-CLIP, PMID 23142080): universe 9244 genes, 84 miRNAs x 19 modules
+CORTEX E02 Liver (HITS-CLIP, PMID 23597149): universe 7982 genes, 153 miRNAs x 20 modules
+CORTEX E03 Muscle / Myoblasts (HITS-CLIP, PMID 25083871): universe 8007 genes, 69 miRNAs x 19 modules
+CORTEX E04 Heart / Cardiomyocytes (HITS-CLIP, PMID 25753418): universe 7686 genes, 137 miRNAs x 20 modules
+CORTEX E05 Bone marrow / Macrophages (HITS-CLIP, PMID 29167373): universe 6497 genes, 191 miRNAs x 19 modules
+CORTEX E06 Brain (HITS-CLIP, PMID 19536157): universe 4537 genes, 49 miRNAs x 19 modules
+CORTEX E07 Bone marrow / B cells (qCLASH, PMID 31393953): universe 3702 genes, 77 miRNAs x 16 modules
+CORTEX E08 CD4+ T cells (HITS-CLIP, PMID 31433990): universe 2841 genes, 141 miRNAs x 16 modules
+CORTEX E09 Embryonic fibroblasts (sRNA-Seq, PMID 33184237): universe 2603 genes, 12 miRNAs x 15 modules
+CORTEX E10 Induced neurons (sRNA-Seq, PMID 33184237): universe 2191 genes, 10 miRNAs x 13 modules
+CORTEX E11 Skin / Primary keratinocytes (HITS-CLIP, PMID 26203562): universe 1537 genes, 69 miRNAs x 13 modules
+CORTEX E12 Fibroblasts (qCLASH, PMID 31393953): universe 502 genes, 14 miRNAs x 7 modules
 
-AD-associated modules (set 'all'):
-         Module  Module_genes   AD_t  Preserved  miRNAs_called  miRNAs_plain_FDR05                                                                                                                                                              Top_miRNAs
- HIPPOCAMPUS_M1          2246 19.651       True             25                  19  mmu-miR-204-3p (1.7x, 697); mmu-miR-28a-3p (1.4x, 836); mmu-miR-188-5p (2.1x, 235); mmu-miR-423-5p (1.4x, 360); mmu-miR-139-5p (1.3x, 400); mmu-miR-10a-5p (1.6x, 152)
- HIPPOCAMPUS_M2          1416 -4.551       True             18                 159 mmu-miR-19b-3p (1.1x, 867); mmu-miR-19a-3p (1.1x, 885); mmu-miR-30a-5p (1.1x, 702); mmu-miR-30d-5p (1.1x, 629); mmu-miR-181a-5p (1.1x, 634); mmu-miR-30e-5p (1.2x, 515)
- HIPPOCAMPUS_M4          1070  3.461       True             12                   2 mmu-miR-122-5p (1.2x, 413); mmu-miR-101a-3p (1.2x, 283); mmu-miR-20b-5p (1.1x, 409); mmu-miR-107-3p (1.2x, 255); mmu-miR-7a-5p (1.2x, 303); mmu-miR-1191b-5p (3.0x, 11)
- HIPPOCAMPUS_M5           866 -2.210       True             16                 310  mmu-miR-384-5p (1.7x, 76); mmu-miR-101a-3p (1.1x, 508); mmu-miR-26b-5p (1.1x, 623); mmu-miR-26a-5p (1.1x, 663); mmu-miR-30a-5p (1.1x, 569); mmu-miR-206-3p (1.2x, 315)
- HIPPOCAMPUS_M7           652 -7.835      False             13                   8        mmu-miR-384-5p (2.4x, 29); mmu-miR-449a-5p (2.2x, 31); mmu-miR-10b-5p (1.5x, 81); mmu-miR-153-3p (2.9x, 12); mmu-miR-344-3p (3.6x, 8); mmu-miR-202-5p (2.1x, 22)
-HIPPOCAMPUS_M12           314 -4.263       True              3                   0                                                                                           mmu-miR-196b-5p (2.4x, 15); mmu-miR-101a-3p (1.3x, 73); mmu-miR-692 (3.4x, 7)
-HIPPOCAMPUS_M13           196 -7.277      False              1                  24                                                                                                                                                mmu-miR-802-5p (4.2x, 5)
-HIPPOCAMPUS_M14           183  3.404       True              7                   3        mmu-miR-15a-3p (4.5x, 13); mmu-miR-188-5p (2.8x, 20); mmu-miR-122-5p (1.5x, 82); mmu-let-7a-1-3p (4.1x, 8); mmu-miR-338-3p (3.9x, 6); mmu-miR-133b-3p (2.4x, 13)
-HIPPOCAMPUS_M15           146 -5.056      False              0                  26                                                                                                                                                                        
-      CORTEX_M9           691 12.712       True             22                  39   mmu-miR-188-5p (3.6x, 118); mmu-miR-204-3p (1.8x, 245); mmu-miR-423-5p (2.0x, 139); mmu-miR-139-5p (1.8x, 153); mmu-miR-10a-5p (2.3x, 60); mmu-miR-28a-3p (1.4x, 257)
-     CORTEX_M12           246  2.893      False              9                  31      mmu-miR-28a-3p (1.7x, 102); mmu-miR-214-3p (2.2x, 41); mmu-miR-497a-5p (2.0x, 36); mmu-miR-652-3p (2.3x, 19); mmu-miR-3470a (2.6x, 14); mmu-miR-145a-5p (2.6x, 13)
-     CORTEX_M13           199  5.400       True              5                   6                                      mmu-miR-28a-3p (1.8x, 90); mmu-miR-204-3p (1.9x, 71); mmu-miR-101b-3p (3.7x, 8); mmu-miR-1954 (3.6x, 8); mmu-miR-188-5p (2.2x, 19)
-     CORTEX_M19           127  7.456       True              6                  74      mmu-miR-423-5p (2.0x, 42); mmu-miR-139-5p (1.9x, 48); mmu-miR-204-3p (1.8x, 45); mmu-miR-1843b-5p (3.7x, 10); mmu-miR-10a-5p (2.3x, 18); mmu-miR-28a-3p (1.5x, 46)
+tests per family: {'CORTEX': 18060, 'HIPPOCAMPUS': 14360}; called rows: 55; miRNA x module calls: 54; in 2+ experiments: 1; in a brain experiment: 1
 
-Written: /kaggle/temp/AD-STZ-NC/analysis/rodent/C11_mirna_targets.tsv (820 rows) and C11_mirna_summary.tsv
+AD-associated modules (label: fold, targets; experiments called / tested; B = called in a brain experiment):
+         Module  Module_genes   AD_t  Preserved  miRNAs_called  Called_in_2plus  Called_brain                                                                                                                                                                                           Top_miRNAs
+ HIPPOCAMPUS_M1          2246 19.651       True              2                0             0                                                                                                                                     mmu-miR-34a-5p (1.1x, 719; 1/5); mmu-miR-10a-5p (1.3x, 143; 1/3)
+ HIPPOCAMPUS_M2          1416 -4.551       True              9                0             0 mmu-miR-30d-5p (1.3x, 201; 1/7); mmu-miR-30b-5p (1.5x, 101; 1/5); mmu-miR-30c-5p (1.5x, 104; 1/5); mmu-miR-30e-5p (1.3x, 157; 1/5); mmu-miR-30a-5p (1.2x, 209; 1/7); mmu-miR-19b-3p (1.1x, 594; 1/7)
+ HIPPOCAMPUS_M4          1070  3.461       True              1                0             1                                                                                                                                                                     mmu-miR-124-3p (1.5x, 67; 1/3 B)
+ HIPPOCAMPUS_M5           866 -2.210       True              2                0             0                                                                                                                                     mmu-miR-151-3p (1.6x, 55; 1/4); mmu-miR-142a-5p (1.1x, 330; 1/6)
+ HIPPOCAMPUS_M7           652 -7.835      False              0                0             0                                                                                                                                                                                                     
+HIPPOCAMPUS_M12           314 -4.263       True              0                0             0                                                                                                                                                                                                     
+HIPPOCAMPUS_M13           196 -7.277      False              3                0             0                                                                                                         mmu-miR-130b-3p (8.5x, 6; 1/4); mmu-miR-23a-3p (1.8x, 38; 1/6); mmu-let-7b-3p (3.4x, 9; 1/3)
+HIPPOCAMPUS_M14           183  3.404       True              0                0             0                                                                                                                                                                                                     
+HIPPOCAMPUS_M15           146 -5.056      False              0                0             0                                                                                                                                                                                                     
+      CORTEX_M9           691 12.712       True              1                0             0                                                                                                                                                                      mmu-miR-34a-5p (1.1x, 287; 1/5)
+     CORTEX_M12           246  2.893      False              0                0             0                                                                                                                                                                                                     
+     CORTEX_M13           199  5.400       True              0                0             0                                                                                                                                                                                                     
+     CORTEX_M19           127  7.456       True              0                0             0                                                                                                                                                                                                     
+
+Written: /kaggle/temp/AD-STZ-NC/analysis/rodent/C11_mirna_targets.tsv, C11_mirna_calls.tsv and C11_mirna_summary.tsv
