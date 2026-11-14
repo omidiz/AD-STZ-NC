@@ -12,9 +12,9 @@ mouse__BRAIN__NIC__withdrawal__x__Combined                             rho=-0.14
 mouse__BRAIN__NIC__withdrawal__x__ICV-STZ                              rho=-0.056  p_perm=0.488
 mouse__BRAIN__NIC__withdrawal__x__Tau                                  rho=-0.091  p_perm=0.448
 mouse__BRAIN__NIC__withdrawal__x__Tau-seed                             rho=-0.071  p_perm=0.547
-rat__BRAIN__NIC__chronic__x__AD-all                                    rho=+0.288  p_perm=0.00498
-rat__BRAIN__NIC__chronic__x__Abeta-inj                                 rho=+0.111  p_perm=0.119
-rat__BRAIN__NIC__chronic__x__Amyloid                                   rho=+0.105  p_perm=0.199
-rat__BRAIN__NIC__chronic__x__ICV-STZ                                   rho=+0.317  p_perm=0.00498
+rat__BRAIN__NIC__chronic__x__AD-all                                    rho=+0.318  p_perm=0.00498
+rat__BRAIN__NIC__chronic__x__Abeta-inj                                 rho=+0.147  p_perm=0.0697
+rat__BRAIN__NIC__chronic__x__Amyloid                                   rho=+0.089  p_perm=0.378
+rat__BRAIN__NIC__chronic__x__ICV-STZ                                   rho=+0.355  p_perm=0.00498
 
 Written: /kaggle/temp/AD-STZ-NC/analysis/rodent/C8c_rrho_L3.tsv (18 pairs); permutation p < 0.05: 2; BH < 0.05: 2

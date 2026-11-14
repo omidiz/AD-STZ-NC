@@ -35,7 +35,7 @@ rat__HIPPOCAMPUS__AD__Amyloid                 sets= 399  axes p<0.05: 0  KEGG+ha
 rat__HIPPOCAMPUS__AD__ICV-STZ                 sets= 399  axes p<0.05: 2  KEGG+hallmark FDR<0.05: 61
 rat__HIPPOCAMPUS__NIC__chronic                sets= 400  axes p<0.05: 0  KEGG+hallmark FDR<0.05: 0
 rat__MIDBRAIN-BRAINSTEM__NIC__chronic         sets= 403  axes p<0.05: 0  KEGG+hallmark FDR<0.05: 0
-rat__STRIATUM__NIC__chronic                   sets= 401  axes p<0.05: 2  KEGG+hallmark FDR<0.05: 0
+rat__STRIATUM__NIC__chronic                   sets= 400  axes p<0.05: 2  KEGG+hallmark FDR<0.05: 1
 rat__WHOLEBRAIN__NIC__chronic                 sets= 345  axes p<0.05: 0  KEGG+hallmark FDR<0.05: 0
 mouse__CORTEX__NIC__chronic__x__AD-all                               axes min p_conj=0.437  sets FDR<0.05:   0  rho=-0.299
 mouse__CORTEX__NIC__chronic__x__Abeta-inj                            axes min p_conj=0.663  sets FDR<0.05:   0  rho=-0.154

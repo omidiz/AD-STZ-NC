@@ -1,4 +1,4 @@
-261 primary cells; flagged: 26
+263 primary cells; flagged: 26
          Cell_id                       Signature Used     n  DE_share Markers_mean_t  Rho_with_others           Flags
    GSE234109__c1       mouse__CTX__AD__Abeta-inj  yes   8v8     0.000           3.66           -0.117        OPPOSITE
    GSE146400__c1       mouse__CTX__AD__Abeta-inj  yes   4v5     0.001           0.09           -0.117        OPPOSITE

@@ -13,7 +13,7 @@ mouse__BRAIN__NIC__withdrawal__x__Combined	mouse	BRAIN	withdrawal	Combined	4	18	
 mouse__BRAIN__NIC__withdrawal__x__ICV-STZ	mouse	BRAIN	withdrawal	ICV-STZ	4	1	393	-0.037	50	0	0	0	343	0	0	0
 mouse__BRAIN__NIC__withdrawal__x__Tau	mouse	BRAIN	withdrawal	Tau	4	38	393	-0.139	50	0	0	0	343	0	0	0
 mouse__BRAIN__NIC__withdrawal__x__Tau-seed	mouse	BRAIN	withdrawal	Tau-seed	4	3	392	-0.286	50	0	0	0	342	0	0	0
-rat__BRAIN__NIC__chronic__x__AD-all	rat	BRAIN	chronic	AD-all	3	5	387	0.522	50	0	0	0	337	0	0	0
-rat__BRAIN__NIC__chronic__x__Abeta-inj	rat	BRAIN	chronic	Abeta-inj	3	1	390	0.493	50	0	0	0	340	0	0	0
-rat__BRAIN__NIC__chronic__x__Amyloid	rat	BRAIN	chronic	Amyloid	3	2	388	-0.194	50	0	0	0	338	0	0	0
-rat__BRAIN__NIC__chronic__x__ICV-STZ	rat	BRAIN	chronic	ICV-STZ	3	2	388	0.659	50	0	0	0	338	0	0	0
+rat__BRAIN__NIC__chronic__x__AD-all	rat	BRAIN	chronic	AD-all	5	5	387	0.525	50	0	0	0	337	0	0	0
+rat__BRAIN__NIC__chronic__x__Abeta-inj	rat	BRAIN	chronic	Abeta-inj	5	1	390	0.535	50	0	0	0	340	0	0	0
+rat__BRAIN__NIC__chronic__x__Amyloid	rat	BRAIN	chronic	Amyloid	5	2	388	-0.273	50	0	0	0	338	0	0	0
+rat__BRAIN__NIC__chronic__x__ICV-STZ	rat	BRAIN	chronic	ICV-STZ	5	2	388	0.718	50	0	0	0	338	0	0	0

@@ -1,4 +1,5 @@
 Cell_id	n_control	n_case	Blocks	Covariates	Allocations	B	Failed	Check_rho	Status
+CRA007157__c1	7	7	1		3432	200	0	1	done
 GSE115188__c1	4	4	1		70	200	0	1	done
 GSE117069__c1	4	4	1		70	200	0	1	done
 GSE117069__c2	5	5	1		252	200	0	1	done
@@ -20,6 +21,7 @@ GSE47474_HIV1Tg__c1	12	12	1		2704000	1000	0	1	done
 GSE59927__c1	6	5	2	age	200	200	0	1	done
 PMID_39289039__c1	6	6	2	sex	400	200	0	1	done
 PMID_39574597__c1	11	12	2	pregnancy	486200	200	0	1	done
+PRJCA024389__c1	6	6	1		924	200	0	1	done
 PRJCA074229__c1	12	12	2	sex	853800	1000	0	1	done
 PRJNA1521358__c1	5	5	1		252	200	0	1	done
 PRJNA1521358__c2	5	5	1		252	200	0	1	done

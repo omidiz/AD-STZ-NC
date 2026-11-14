@@ -61,11 +61,13 @@ rat__HIP__AD__Abeta-inj                       k=  1  genes= 13922  FDR<0.05: 286
 rat__HIP__AD__Amyloid                         k=  2  genes= 12427  FDR<0.05: 108
 rat__HIP__AD__ICV-STZ                         k=  2  genes= 14629  FDR<0.05: 217
 rat__HIP__NIC__Nic-repeated                   k=  1  genes= 15596  FDR<0.05: 33
+rat__NAc__NIC__Nic-SA                         k=  1  genes= 14750  FDR<0.05: 2
 rat__NAc-core__NIC__Nic-repeated              k=  1  genes= 14342  FDR<0.05: 1
 rat__NAc-shell__NIC__Nic-repeated             k=  1  genes= 14462  FDR<0.05: 11
 rat__PFC__NIC__Nic-repeated                   k=  1  genes= 16046  FDR<0.05: 6
+rat__PVN__NIC__Nic-repeated                   k=  1  genes= 14935  FDR<0.05: 7141
 rat__STR__NIC__Nic-repeated                   k=  1  genes= 15903  FDR<0.05: 9
 rat__VTA__NIC__Nic-repeated                   k=  1  genes= 14520  FDR<0.05: 0
 rat__WB__NIC__Nic-repeated                    k=  1  genes=  4380  FDR<0.05: 1196
 
-Written: /kaggle/temp/AD-STZ-NC/analysis/rodent/C7_signatures_deseq2.tsv (69 signatures; DE = deseq2)
+Written: /kaggle/temp/AD-STZ-NC/analysis/rodent/C7_signatures_deseq2.tsv (71 signatures; DE = deseq2)

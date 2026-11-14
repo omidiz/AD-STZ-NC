@@ -1,4 +1,5 @@
 Cell_id	n_control	n_case	Mapped_median	Mapped_min	Flag	Status	Record	Species	Tissue	Class	Genes	Source	Date
+CRA007157__c1	7	7	77.6	75.3		ready	CRA007157	Rattus norvegicus	NAc	Nic-SA	22331	FASTQ (ENA), salmon 1.10 + Ensembl 112, lengthScaledTPM	2026-11-14
 GSE104775__c1	18	18	91.4	90.7		ready	GSE104775	Mus musculus	CTX	Amyloid	33991	FASTQ (ENA), salmon 1.10 + Ensembl 112, lengthScaledTPM	2026-11-11
 GSE110741__c1	24	24	80.3	79.0		ready	GSE110741	Mus musculus	HIP	Amyloid	35549	FASTQ (ENA), salmon 1.10 + Ensembl 112, lengthScaledTPM	2026-11-11
 GSE110741__c2	24	24	80.4	79.0		ready	GSE110741	Mus musculus	HIP	Tau	35590	FASTQ (ENA), salmon 1.10 + Ensembl 112, lengthScaledTPM	2026-11-09
@@ -45,6 +46,7 @@ GSE47474_HIV1Tg__c1	12	12	71.7	61.2		ready	GSE47474:HIV1Tg	Rattus norvegicus	HIP
 GSE47474__c1	12	12	70.7	59.4		ready							
 GSE47474__c2	12	12	71.1	67.1		ready	GSE47474	Rattus norvegicus	PFC	Nic-repeated	25653	FASTQ (ENA), salmon 1.10 + Ensembl 112, lengthScaledTPM	2026-11-11
 GSE47474__c3	12	12	71.6	67.8		ready	GSE47474	Rattus norvegicus	STR	Nic-repeated	25321	FASTQ (ENA), salmon 1.10 + Ensembl 112, lengthScaledTPM	2026-11-08
+PRJCA024389__c1	6	6	79.1	77.8		ready	PRJCA024389	Rattus norvegicus	PVN	Nic-repeated	21466	FASTQ (ENA), salmon 1.10 + Ensembl 112, lengthScaledTPM	2026-11-14
 PRJCA074229__c1	12	12	76.6	75.3		ready	PRJCA074229	Rattus norvegicus	HIP	Nic-repeated	22963	FASTQ (ENA), salmon 1.10 + Ensembl 112, lengthScaledTPM	2026-11-12
 PRJNA1036358__c1	5	5	87.3	84.8		ready	PRJNA1036358	Mus musculus	PFC	Amyloid	29436	FASTQ (ENA), salmon 1.10 + Ensembl 112, lengthScaledTPM	2026-11-11
 PRJNA1521358__c1	5	5	89.3	88.2		ready	PRJNA1521358	Mus musculus	VTA	Nic-CPP	31265	FASTQ (ENA), salmon 1.10 + Ensembl 112, lengthScaledTPM	2026-11-09

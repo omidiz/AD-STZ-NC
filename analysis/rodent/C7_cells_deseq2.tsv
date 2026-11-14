@@ -254,9 +254,11 @@ GSE245979__c1	rat__HIP__AD__Amyloid	HIP	Amyloid	GSE245979	voom	10	11394	11327	0.
 PMID_39545064__c1	rat__HIP__AD__ICV-STZ	HIP	ICV-STZ	PMID:39545064	voom	8	14087	13336	0.947	yes	
 GSE281803__c1	rat__HIP__AD__ICV-STZ	HIP	ICV-STZ	GSE281803	voom	6	14018	13798	0.984	yes	
 GSE47474__c1	rat__HIP__NIC__Nic-repeated	HIP	Nic-repeated	GSE47474	voom	24	16380	15596	0.952	yes	
+CRA007157__c1	rat__NAc__NIC__Nic-SA	NAc	Nic-SA	CRA007157	voom	14	15452	14750	0.955	yes	
 GSE157726__c2	rat__NAc-core__NIC__Nic-repeated	NAc-core	Nic-repeated	GSE157726	voom	32	15058	14342	0.952	yes	
 GSE157726__c3	rat__NAc-shell__NIC__Nic-repeated	NAc-shell	Nic-repeated	GSE157726	voom	32	15188	14462	0.952	yes	
 GSE47474__c2	rat__PFC__NIC__Nic-repeated	PFC	Nic-repeated	GSE47474	voom	24	16865	16046	0.951	yes	
+PRJCA024389__c1	rat__PVN__NIC__Nic-repeated	PVN	Nic-repeated	PRJCA024389	voom	12	15636	14935	0.955	yes	
 GSE47474__c3	rat__STR__NIC__Nic-repeated	STR	Nic-repeated	GSE47474	voom	24	16703	15903	0.952	yes	
 GSE157726__c1	rat__VTA__NIC__Nic-repeated	VTA	Nic-repeated	GSE157726	voom	32	15269	14520	0.951	yes	
 GSE59927__c1	rat__WB__NIC__Nic-repeated	WB	Nic-repeated	GSE59927	limma-trend	10.91	4438	4380	0.987	yes	

@@ -12,9 +12,9 @@ mouse__BRAIN__NIC__withdrawal__x__Combined                             shared= 1
 mouse__BRAIN__NIC__withdrawal__x__ICV-STZ                              shared= 16539  E1=   0  rho=-0.056
 mouse__BRAIN__NIC__withdrawal__x__Tau                                  shared= 15618  E1=   3  rho=-0.091
 mouse__BRAIN__NIC__withdrawal__x__Tau-seed                             shared= 14650  E1=   0  rho=-0.071
-rat__BRAIN__NIC__chronic__x__AD-all                                    shared= 11621  E1=   0  rho=0.288
-rat__BRAIN__NIC__chronic__x__Abeta-inj                                 shared= 11204  E1=   0  rho=0.111
-rat__BRAIN__NIC__chronic__x__Amyloid                                   shared= 11213  E1=   0  rho=0.105
-rat__BRAIN__NIC__chronic__x__ICV-STZ                                   shared= 12474  E1=   0  rho=0.317
+rat__BRAIN__NIC__chronic__x__AD-all                                    shared= 11722  E1=   0  rho=0.318
+rat__BRAIN__NIC__chronic__x__Abeta-inj                                 shared= 11400  E1=   0  rho=0.147
+rat__BRAIN__NIC__chronic__x__Amyloid                                   shared= 11337  E1=   0  rho=0.089
+rat__BRAIN__NIC__chronic__x__ICV-STZ                                   shared= 12651  E1=   0  rho=0.355
 
 Written: /kaggle/temp/AD-STZ-NC/analysis/rodent/C8_overlap_L3.tsv (18 pairs) and C8_E1_genes_L3.tsv (7 gene rows; DE = voom)

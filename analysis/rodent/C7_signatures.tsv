@@ -62,9 +62,11 @@ rat__HIP__AD__Abeta-inj	rat	HIP	AD	Abeta-inj	1	single-study	GSE129051__c1		GSE12
 rat__HIP__AD__Amyloid	rat	HIP	AD	Amyloid	2	cautious (k=2)	GSE254650__c1;GSE245979__c1			26.0	12427	73	42	31	
 rat__HIP__AD__ICV-STZ	rat	HIP	AD	ICV-STZ	2	cautious (k=2)	PMID_39545064__c1;GSE281803__c1			14.0	14630	75	66	9	
 rat__HIP__NIC__Nic-repeated	rat	HIP	NIC	Nic-repeated	1	single-study	GSE47474__c1			24.0	15596	4	3	1	
+rat__NAc__NIC__Nic-SA	rat	NAc	NIC	Nic-SA	1	single-study	CRA007157__c1			14.0	14750	0	0	0	
 rat__NAc-core__NIC__Nic-repeated	rat	NAc-core	NIC	Nic-repeated	1	single-study	GSE157726__c2			32.0	14342	1	1	0	
 rat__NAc-shell__NIC__Nic-repeated	rat	NAc-shell	NIC	Nic-repeated	1	single-study	GSE157726__c3			32.0	14463	0	0	0	
 rat__PFC__NIC__Nic-repeated	rat	PFC	NIC	Nic-repeated	1	single-study	GSE47474__c2			24.0	16046	1	1	0	
+rat__PVN__NIC__Nic-repeated	rat	PVN	NIC	Nic-repeated	1	single-study	PRJCA024389__c1			12.0	14943	6872	3619	3253	
 rat__STR__NIC__Nic-repeated	rat	STR	NIC	Nic-repeated	1	single-study	GSE47474__c3			24.0	15903	0	0	0	
 rat__VTA__NIC__Nic-repeated	rat	VTA	NIC	Nic-repeated	1	single-study	GSE157726__c1			32.0	14523	0	0	0	
 rat__WB__NIC__Nic-repeated	rat	WB	NIC	Nic-repeated	1	single-study	GSE59927__c1			10.9	4380	1196	531	665	

@@ -483,4 +483,6 @@ GSE157726__c1	rat__BRAIN__NIC__chronic	VTA	Nic-repeated	GSE157726	voom	32	15272	
 GSE47474__c1	rat__BRAIN__NIC__chronic	HIP	Nic-repeated	GSE47474	voom	24	16380	15596	0.952	yes	
 GSE47474__c2	rat__BRAIN__NIC__chronic	PFC	Nic-repeated	GSE47474	voom	24	16865	16046	0.951	no	second cell of the same study
 GSE47474__c3	rat__BRAIN__NIC__chronic	STR	Nic-repeated	GSE47474	voom	24	16703	15903	0.952	no	second cell of the same study
+CRA007157__c1	rat__BRAIN__NIC__chronic	NAc	Nic-SA	CRA007157	voom	14	15452	14750	0.955	yes	
+PRJCA024389__c1	rat__BRAIN__NIC__chronic	PVN	Nic-repeated	PRJCA024389	voom	12	15644	14943	0.955	yes	
 GSE59927__c1	rat__BRAIN__NIC__chronic	WB	Nic-repeated	GSE59927	limma-trend	10.91	4438	4380	0.987	yes	

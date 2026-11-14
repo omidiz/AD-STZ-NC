@@ -437,4 +437,5 @@ GSE157726__c1	rat__MIDBRAIN-BRAINSTEM__NIC__chronic	VTA	Nic-repeated	GSE157726	v
 GSE157726__c2	rat__STRIATUM__NIC__chronic	NAc-core	Nic-repeated	GSE157726	voom	32	15058	14342	0.952	yes	
 GSE157726__c3	rat__STRIATUM__NIC__chronic	NAc-shell	Nic-repeated	GSE157726	voom	32	15189	14463	0.952	no	second cell of the same study
 GSE47474__c3	rat__STRIATUM__NIC__chronic	STR	Nic-repeated	GSE47474	voom	24	16703	15903	0.952	yes	
+CRA007157__c1	rat__STRIATUM__NIC__chronic	NAc	Nic-SA	CRA007157	voom	14	15452	14750	0.955	yes	
 GSE59927__c1	rat__WHOLEBRAIN__NIC__chronic	WB	Nic-repeated	GSE59927	limma-trend	10.91	4438	4380	0.987	yes	

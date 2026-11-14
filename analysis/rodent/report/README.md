@@ -182,6 +182,11 @@ Venn diagrams (descriptive only): genes at FDR < 0.05 in the nicotine signature,
 
 ![03_venn_FDR05.png](03_venn_FDR05.png)
 
+### 04_volcano_PRJCA024389__c1
+Volcano, PRJCA024389__c1 (PVN, Nic-repeated; single study).
+
+![04_volcano_PRJCA024389__c1.png](04_volcano_PRJCA024389__c1.png)
+
 ### 04_volcano_GSE59927__c1
 Volcano, GSE59927__c1 (WB, Nic-repeated; single study).
 
@@ -281,6 +286,11 @@ Volcano, GSE117069__c8 (IPN, Nic-withdrawal; single study).
 Volcano, GSE117069__c9 (NAc, Nic-withdrawal; single study).
 
 ![04_volcano_GSE117069__c9.png](04_volcano_GSE117069__c9.png)
+
+### 04_volcano_CRA007157__c1
+Volcano, CRA007157__c1 (NAc, Nic-SA; single study).
+
+![04_volcano_CRA007157__c1.png](04_volcano_CRA007157__c1.png)
 
 ### 04_volcano_PRJNA1521358__c1
 Volcano, PRJNA1521358__c1 (VTA, Nic-CPP; single study).

@@ -65,6 +65,7 @@ rnaseq-only	GSE146400__c1	AD	mouse	CTX	Abeta-inj	GSE146400	limma-trend	LABEL, IN
 rnaseq-only	GSE212972__c1	AD	mouse	HIP	Amyloid	GSE212972	limma-trend	AGE	
 rnaseq-only	GSE234109__c1	AD	mouse	CTX	Abeta-inj	GSE234109	limma-trend	INDUSTRY	
 rnaseq-only	GSE234109__c2	AD	mouse	HIP	Abeta-inj	GSE234109	limma-trend	INDUSTRY	
+arrays-only	PRJCA024389__c1	NIC	rat	PVN	Nic-repeated	PRJCA024389	voom	TOB, ABS, NREPORT, NOREG	R-3 (chronic per the depositors; dose, route and duration not reported; D-30)
 arrays-only	GSE47474__c1	NIC	rat	HIP	Nic-repeated	GSE47474	voom	BEHAV, NREPORT, FPKM	R-2
 arrays-only	GSE47474__c2	NIC	rat	PFC	Nic-repeated	GSE47474	voom	BEHAV, NREPORT, FPKM	R-2
 arrays-only	GSE47474__c3	NIC	rat	STR	Nic-repeated	GSE47474	voom	BEHAV, NREPORT, FPKM	R-2
@@ -82,6 +83,7 @@ arrays-only	GSE117069__c6	NIC	mouse	NAc	Nic-withdrawal	GSE117069	voom	POOL, FPKM
 arrays-only	GSE117069__c7	NIC	mouse	MHb	Nic-withdrawal	GSE117069	voom	POOL, FPKM	R-2
 arrays-only	GSE117069__c8	NIC	mouse	IPN	Nic-withdrawal	GSE117069	voom	POOL, FPKM	R-2
 arrays-only	GSE117069__c9	NIC	mouse	NAc	Nic-withdrawal	GSE117069	voom	POOL, FPKM	R-2
+arrays-only	CRA007157__c1	NIC	rat	NAc	Nic-SA	CRA007157	voom	TOB, ACUTE, FOOD	R-1
 arrays-only	PRJNA1521358__c1	NIC	mouse	VTA	Nic-CPP	Zhengzhou nicotine CPP (PRJNA1521358, PRJNA1533848)	voom	TOB, NOPAPER, NREPORT, NOREG	R-3 (CPP paradigm; dose, route, schedule and withdrawal length not reported; D-30)
 arrays-only	PRJNA1521358__c2	NIC	mouse	NAc	Nic-CPP	Zhengzhou nicotine CPP (PRJNA1521358, PRJNA1533848)	voom	TOB, NOPAPER, NREPORT, NOREG	R-3 (CPP paradigm; dose, route, schedule and withdrawal length not reported; D-30)
 arrays-only	PRJNA1533848__c1	NIC	mouse	HIP	Nic-CPP	Zhengzhou nicotine CPP (PRJNA1521358, PRJNA1533848)	voom	TOB, NOPAPER, NREPORT, NOREG	R-3 (CPP paradigm; dose, route, schedule and withdrawal length not reported; D-30)
@@ -268,6 +270,7 @@ exposure-7d	GSE280272__c1	NIC	mouse	NAc	Nic-repeated	GSE280272	voom	ABS, FPKM, N
 exposure-7d	GSE157726__c1	NIC	rat	VTA	Nic-repeated	GSE157726	voom	SEX, BORDER	R-2 (3-6 d daily; borderline, D-26)
 exposure-7d	GSE157726__c2	NIC	rat	NAc-core	Nic-repeated	GSE157726	voom	SEX, BORDER	R-2 (3-6 d daily; borderline, D-26)
 exposure-7d	GSE157726__c3	NIC	rat	NAc-shell	Nic-repeated	GSE157726	voom	SEX, BORDER	R-2 (3-6 d daily; borderline, D-26)
+tier-R1R2	PRJCA024389__c1	NIC	rat	PVN	Nic-repeated	PRJCA024389	voom	TOB, ABS, NREPORT, NOREG	R-3 (chronic per the depositors; dose, route and duration not reported; D-30)
 tier-R1R2	PRJNA1521358__c1	NIC	mouse	VTA	Nic-CPP	Zhengzhou nicotine CPP (PRJNA1521358, PRJNA1533848)	voom	TOB, NOPAPER, NREPORT, NOREG	R-3 (CPP paradigm; dose, route, schedule and withdrawal length not reported; D-30)
 tier-R1R2	PRJNA1521358__c2	NIC	mouse	NAc	Nic-CPP	Zhengzhou nicotine CPP (PRJNA1521358, PRJNA1533848)	voom	TOB, NOPAPER, NREPORT, NOREG	R-3 (CPP paradigm; dose, route, schedule and withdrawal length not reported; D-30)
 tier-R1R2	PRJNA1533848__c1	NIC	mouse	HIP	Nic-CPP	Zhengzhou nicotine CPP (PRJNA1521358, PRJNA1533848)	voom	TOB, NOPAPER, NREPORT, NOREG	R-3 (CPP paradigm; dose, route, schedule and withdrawal length not reported; D-30)

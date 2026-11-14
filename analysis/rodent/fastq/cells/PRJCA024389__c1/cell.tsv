@@ -1,0 +1,2 @@
+Cell_id	Record	Species	Tissue	Class	n_control	n_case	Genes	Mapped_median	Mapped_min	Flag	Source	Status	Date
+PRJCA024389__c1	PRJCA024389	Rattus norvegicus	PVN	Nic-repeated	6	6	21466	79.1	77.8		FASTQ (ENA), salmon 1.10 + Ensembl 112, lengthScaledTPM	ready	2026-11-14

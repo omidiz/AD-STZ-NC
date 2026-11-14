@@ -35,7 +35,7 @@ rat__HIPPOCAMPUS__AD__Amyloid                 k=  2  genes= 12427  FDR<0.05: 73
 rat__HIPPOCAMPUS__AD__ICV-STZ                 k=  2  genes= 14630  FDR<0.05: 75
 rat__HIPPOCAMPUS__NIC__chronic                k=  1  genes= 15596  FDR<0.05: 4
 rat__MIDBRAIN-BRAINSTEM__NIC__chronic         k=  1  genes= 14523  FDR<0.05: 0
-rat__STRIATUM__NIC__chronic                   k=  2  genes= 17204  FDR<0.05: 2
+rat__STRIATUM__NIC__chronic                   k=  3  genes= 14914  FDR<0.05: 7
 rat__WHOLEBRAIN__NIC__chronic                 k=  1  genes=  4380  FDR<0.05: 1196
 
 Written: /kaggle/temp/AD-STZ-NC/analysis/rodent/C7_signatures_L2.tsv (39 signatures; DE = voom)

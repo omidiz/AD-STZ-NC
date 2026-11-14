@@ -11,6 +11,6 @@ rat__BRAIN__AD__AD-all                        k=  5  genes= 12438  FDR<0.05: 87
 rat__BRAIN__AD__Abeta-inj                     k=  1  genes= 13922  FDR<0.05: 2866
 rat__BRAIN__AD__Amyloid                       k=  2  genes= 12427  FDR<0.05: 73
 rat__BRAIN__AD__ICV-STZ                       k=  2  genes= 14630  FDR<0.05: 75
-rat__BRAIN__NIC__chronic                      k=  3  genes= 13006  FDR<0.05: 150
+rat__BRAIN__NIC__chronic                      k=  5  genes= 14506  FDR<0.05: 2735
 
 Written: /kaggle/temp/AD-STZ-NC/analysis/rodent/C7_signatures_L3.tsv (14 signatures; DE = voom)

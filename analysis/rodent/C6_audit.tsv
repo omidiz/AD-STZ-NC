@@ -254,9 +254,11 @@ GSE245979__c1	rat__HIP__AD__Amyloid	yes	5v5	11327	0.994			0.0	5.0	2.0	0.03	1.0	0
 PMID_39545064__c1	rat__HIP__AD__ICV-STZ	yes	4v4	13338	0.947			0.0	6.0	6.0	2.35	1.0	0.157		
 GSE281803__c1	rat__HIP__AD__ICV-STZ	yes	3v3	13799	0.984			0.0	7.0	7.0	3.52	1.0	0.157		
 GSE47474__c1	rat__HIP__NIC__Nic-repeated	yes	12v12	15596	0.952			0.0							
+CRA007157__c1	rat__NAc__NIC__Nic-SA	yes	7v7	14750	0.955			0.0							
 GSE157726__c2	rat__NAc-core__NIC__Nic-repeated	yes	16v16	14342	0.952	sex	GEO	0.0							
 GSE157726__c3	rat__NAc-shell__NIC__Nic-repeated	yes	16v16	14463	0.952	sex;batch	GEO	0.0							
 GSE47474__c2	rat__PFC__NIC__Nic-repeated	yes	12v12	16046	0.951			0.0							
+PRJCA024389__c1	rat__PVN__NIC__Nic-repeated	yes	6v6	14943	0.955			0.461							
 GSE47474__c3	rat__STR__NIC__Nic-repeated	yes	12v12	15903	0.952			0.0							
 GSE157726__c1	rat__VTA__NIC__Nic-repeated	yes	16v16	14523	0.951	sex;batch	GEO	0.0							
 GSE59927__c1	rat__WB__NIC__Nic-repeated	yes	6v5	4380	0.987	age	GEO	0.272							
