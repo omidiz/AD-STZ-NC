@@ -1,10 +1,7 @@
-11:08:41 salmon 1.10.0
-11:08:41 24 samples still to quantify in 2 unfinished cells; this notebook (p123_s2of9): 3
-11:08:47 building salmon index rat
-11:10:42 index ready rat
-11:23:40 download retry CRR3582971_r1.fq.gz Command '['/kaggle/temp/fenv/bin/aria2c', '-q', '-x', '8', '-s', '8', '-c', '--file-allocation=none', '--max-tries=10', '--retry-wait=10', '-d', '/kaggle/temp/fastq_work/dl', '-o', 'CRR3582971_r1.fq.gz', 'https://download.cncb.ac.cn/gsa5/CRA050070/CRR3582971/CRR3582971_r1.fq.gz']' returned non-zero exit status 3.
-11:33:16 PRJCA074229::Model4F                     done mapped 76.35% 575 s  [1/3 samples, 0.4 h]
-11:46:03 download retry CRR3582971_r1.fq.gz Command '['/kaggle/temp/fenv/bin/aria2c', '-q', '-x', '8', '-s', '8', '-c', '--file-allocation=none', '--max-tries=10', '--retry-wait=10', '-d', '/kaggle/temp/fastq_work/dl', '-o', 'CRR3582971_r1.fq.gz', 'https://download.cncb.ac.cn/gsa5/CRA050070/CRR3582971/CRR3582971_r1.fq.gz']' returned non-zero exit status 1.
-12:25:34 PRJCA074229::Nicotine3F                  done mapped 76.56% 611 s  [2/3 samples, 1.3 h]
-12:38:37 PRJCA074229::Nicotine4M                  done mapped 76.84% 581 s  [3/3 samples, 1.5 h]
-12:38:39 finished: 3 of 3 samples of this notebook quantified
+08:12:25 salmon 1.10.0
+08:12:25 26 samples still to quantify in 2 unfinished cells; this notebook (p123_s2of9): 2
+08:12:52 building salmon index rat
+08:14:47 index ready rat
+08:33:18 CRA007157::NIC6-NAC                      done mapped 76.42% 599 s  [1/2 samples, 0.3 h]
+08:41:40 PRJCA024389::N3_PVN                      done mapped 78.98% 498 s  [2/2 samples, 0.5 h]
+08:41:42 finished: 2 of 2 samples of this notebook quantified
