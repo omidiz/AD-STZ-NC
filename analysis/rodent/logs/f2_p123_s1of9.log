@@ -1,9 +1,74 @@
-08:12:23 salmon 1.10.0
-08:12:23 26 samples still to quantify in 2 unfinished cells; this notebook (p123_s1of9): 4
-08:12:28 building salmon index rat
-08:14:32 index ready rat
-08:27:12 PRJCA024389::N6_PVN                      done mapped 78.16% 499 s  [1/4 samples, 0.2 h]
-08:35:57 PRJCA024389::N5_PVN                      done mapped 79.68% 521 s  [2/4 samples, 0.4 h]
-08:44:37 PRJCA024389::N4_PVN                      done mapped 77.98% 517 s  [3/4 samples, 0.5 h]
-08:54:52 PRJCA024389::S6_PVN                      done mapped 79.38% 612 s  [4/4 samples, 0.7 h]
-08:54:55 finished: 4 of 4 samples of this notebook quantified
+12:17:06 salmon 1.10.0
+12:17:06 990 samples still to quantify in 63 unfinished cells; this notebook (p123_s1of9): 108
+12:17:11 building salmon index mouse
+12:20:45 index ready mouse
+12:22:55 GSE101144::GSM2699880                    done mapped 86.49% 129 s  [1/108 samples, 0.1 h]
+12:26:07 GSE101144::GSM2699882                    done mapped 90.56% 189 s  [2/108 samples, 0.2 h]
+12:29:16 GSE101144::GSM2699861                    done mapped 90.31% 186 s  [3/108 samples, 0.2 h]
+12:33:06 GSE101144::GSM2699807                    done mapped 90.04% 227 s  [4/108 samples, 0.3 h]
+12:37:35 GSE101144::GSM2699859                    done mapped 88.4% 265 s  [5/108 samples, 0.3 h]
+12:41:28 GSE101144::GSM2699907                    done mapped 90.63% 229 s  [6/108 samples, 0.4 h]
+To https://github.com/omidiz/AD-STZ-NC.git
+ ! [rejected]        protocol-nd-ad-v1 -> protocol-nd-ad-v1 (fetch first)
+error: failed to push some refs to 'https://github.com/omidiz/AD-STZ-NC.git'
+hint: Updates were rejected because the remote contains work that you do not
+hint: have locally. This is usually caused by another repository pushing to
+hint: the same ref. If you want to integrate the remote changes, use
+hint: 'git pull' before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.
+12:47:24 GSE101144::GSM2699786                    done mapped 88.3% 336 s  [7/108 samples, 0.5 h]
+12:52:45 GSE101144::GSM2699899                    done mapped 90.68% 317 s  [8/108 samples, 0.6 h]
+12:58:07 GSE101144::GSM2699835                    done mapped 88.05% 318 s  [9/108 samples, 0.7 h]
+13:03:56 GSE101144::GSM2699869                    done mapped 88.0% 345 s  [10/108 samples, 0.8 h]
+13:06:34 GSE116199::GSM3213843                    done mapped 91.59% 154 s  [11/108 samples, 0.8 h]
+13:09:50 GSE116199::GSM3213846                    done mapped 92.01% 191 s  [12/108 samples, 0.9 h]
+13:13:09 GSE116199::GSM3213870                    done mapped 91.51% 195 s  [13/108 samples, 0.9 h]
+13:33:26 GSE118473::GSM3330640                    done mapped 85.19% 1213 s  [14/108 samples, 1.3 h]
+13:56:05 GSE118473::GSM3330648                    done mapped 80.13% 1354 s  [15/108 samples, 1.6 h]
+14:22:44 GSE118473::GSM3330642                    done mapped 79.0% 1595 s  [16/108 samples, 2.1 h]
+14:48:10 GSE118473::GSM3330657                    done mapped 80.87% 1521 s  [17/108 samples, 2.5 h]
+15:14:17 GSE118473::GSM3330638                    done mapped 82.23% 1562 s  [18/108 samples, 3.0 h]
+To https://github.com/omidiz/AD-STZ-NC.git
+ ! [rejected]        protocol-nd-ad-v1 -> protocol-nd-ad-v1 (fetch first)
+error: failed to push some refs to 'https://github.com/omidiz/AD-STZ-NC.git'
+hint: Updates were rejected because the remote contains work that you do not
+hint: have locally. This is usually caused by another repository pushing to
+hint: the same ref. If you want to integrate the remote changes, use
+hint: 'git pull' before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.
+15:23:02 GSE134151::GSM3938029                    done mapped 44.04% 510 s  [19/108 samples, 3.1 h]
+15:28:00 GSE137313::GSM4075207                    done mapped 85.21% 294 s  [20/108 samples, 3.2 h]
+15:33:19 GSE137313::GSM4075170                    done mapped 82.47% 316 s  [21/108 samples, 3.3 h]
+15:38:41 GSE137313::GSM4075224                    done mapped 83.09% 318 s  [22/108 samples, 3.4 h]
+15:44:27 GSE137313::GSM4075248                    done mapped 81.65% 343 s  [23/108 samples, 3.5 h]
+15:50:36 GSE137313::GSM4075200                    done mapped 84.59% 366 s  [24/108 samples, 3.6 h]
+15:57:33 GSE137313::GSM4075227                    done mapped 84.83% 414 s  [25/108 samples, 3.7 h]
+16:26:37 GSE164461::GSM5011290                    done mapped 83.03% 1741 s  [26/108 samples, 4.2 h]
+16:50:35 GSE164461::GSM5011288                    done mapped 85.58% 1434 s  [27/108 samples, 4.6 h]
+17:16:04 GSE164461::GSM5011318                    done mapped 87.31% 1524 s  [28/108 samples, 5.0 h]
+17:42:15 GSE164461::GSM5011314                    done mapped 87.42% 1568 s  [29/108 samples, 5.4 h]
+18:12:55 GSE164618::GSM5014898                    done mapped 83.77% 1836 s  [30/108 samples, 5.9 h]
+18:46:02 GSE164618::GSM5014939                    done mapped 84.1% 1983 s  [31/108 samples, 6.5 h]
+19:21:12 GSE164618::GSM5014943                    done mapped 83.55% 2106 s  [32/108 samples, 7.1 h]
+19:49:11 GSE164618::GSM5014914                    done mapped 85.87% 1675 s  [33/108 samples, 7.5 h]
+20:17:39 GSE164618::GSM5014915                    done mapped 87.34% 1704 s  [34/108 samples, 8.0 h]
+20:47:20 GSE164618::GSM5014950                    done mapped 86.47% 1776 s  [35/108 samples, 8.5 h]
+21:17:20 GSE164618::GSM5014904                    done mapped 86.05% 1796 s  [36/108 samples, 9.0 h]
+21:42:41 GSE164618::GSM5014951                    done mapped 86.93% 1516 s  [37/108 samples, 9.4 h]
+21:42:45 download retry SRR13883978_1.fastq.gz Command '['/kaggle/temp/fenv/bin/aria2c', '-q', '-x', '8', '-s', '8', '-c', '--file-allocation=none', '--max-tries=10', '--retry-wait=10', '-d', '/kaggle/temp/fastq_work/dl', '-o', 'SRR13883978_1.fastq.gz', 'https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR138/078/SRR13883978/SRR13883978_1.fastq.gz']' returned non-zero exit status 22.
+21:58:29 GSE168428::GSM5139743                    done mapped 87.07% 944 s  [38/108 samples, 9.7 h]
+22:15:25 GSE168428::GSM5139724                    done mapped 87.29% 1012 s  [39/108 samples, 10.0 h]
+22:34:06 GSE168428::GSM5139735                    done mapped 86.44% 1117 s  [40/108 samples, 10.3 h]
+22:53:26 GSE168429::GSM5139749                    done mapped 89.2% 1155 s  [41/108 samples, 10.6 h]
+22:53:30 time budget reached: no new downloads
+23:13:53 GSE168429::GSM5139773                    done mapped 90.15% 1223 s  [42/108 samples, 10.9 h]
+To https://github.com/omidiz/AD-STZ-NC.git
+ ! [rejected]        protocol-nd-ad-v1 -> protocol-nd-ad-v1 (fetch first)
+error: failed to push some refs to 'https://github.com/omidiz/AD-STZ-NC.git'
+hint: Updates were rejected because the remote contains work that you do not
+hint: have locally. This is usually caused by another repository pushing to
+hint: the same ref. If you want to integrate the remote changes, use
+hint: 'git pull' before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.
+23:35:39 GSE168429::GSM5139761                    done mapped 89.13% 1282 s  [43/108 samples, 11.3 h]
+23:35:42 finished: 43 of 108 samples of this notebook quantified
