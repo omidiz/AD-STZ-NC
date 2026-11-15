@@ -1,2 +1,3 @@
 Record	Sample	Species	Runs	Layout	Reads_processed	Percent_mapped	Library_type	Seconds	Status	Date
 GSE163878	GSM4989054	Mus musculus	SRR13310029	SINGLE	27138089	50.15	SF	606	done	2026-11-15
+GSE163878	GSM4989053	Mus musculus	SRR13310028	SINGLE	31493446	52.63	SF	601	done	2026-11-15
