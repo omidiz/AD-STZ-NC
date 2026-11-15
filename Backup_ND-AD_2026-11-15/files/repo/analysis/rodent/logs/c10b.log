@@ -1,0 +1,9 @@
+HIPPOCAMPUS level 1: 2 nicotine signatures x 15 modules; permutation p < 0.05: 0; BH < 0.05: 0
+HIPPOCAMPUS level 2: 2 nicotine signatures x 15 modules; permutation p < 0.05: 0; BH < 0.05: 0
+HIPPOCAMPUS level 3: 2 nicotine signatures x 15 modules; permutation p < 0.05: 2; BH < 0.05: 0
+CORTEX level 1: 5 nicotine signatures x 22 modules; permutation p < 0.05: 13; BH < 0.05: 0
+CORTEX level 2: 2 nicotine signatures x 22 modules; permutation p < 0.05: 3; BH < 0.05: 0
+CORTEX level 3: 2 nicotine signatures x 22 modules; permutation p < 0.05: 4; BH < 0.05: 0
+
+module x nicotine-signature tests: 287; shared modules (AD-associated, preserved, nicotine BH < 0.05): 0
+Written: /kaggle/temp/AD-STZ-NC/analysis/rodent/C10b_module_overlap.tsv and C10b_module_annotation.tsv

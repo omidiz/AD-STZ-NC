@@ -1,0 +1,7 @@
+08:12:23 salmon 1.10.0
+08:12:23 26 samples still to quantify in 2 unfinished cells; this notebook (p123_s3of9): 2
+08:12:34 building salmon index rat
+08:14:53 index ready rat
+08:29:22 PRJCA024389::N1_PVN                      done mapped 79.15% 529 s  [1/2 samples, 0.3 h]
+08:40:29 PRJCA024389::S2_PVN                      done mapped 79.75% 661 s  [2/2 samples, 0.5 h]
+08:40:31 finished: 2 of 2 samples of this notebook quantified

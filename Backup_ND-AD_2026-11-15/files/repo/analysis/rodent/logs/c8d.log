@@ -1,0 +1,13 @@
+replication cells ready: ['GSE47474_HIV1Tg__c1', 'PRJCA074229__c1'] | not ready: []
+GSE47474_HIV1Tg__c1      x rat__HIP__AD__Abeta-inj      rho=-0.081  one-sided p=0.8981
+GSE47474_HIV1Tg__c1      x rat__HIP__AD__Amyloid        rho=-0.131  one-sided p=0.8561
+GSE47474_HIV1Tg__c1      x rat__HIP__AD__ICV-STZ        rho=-0.157  one-sided p=0.8781
+PRJCA074229__c1          x rat__HIP__AD__Abeta-inj      rho=-0.003  one-sided p=0.4975
+PRJCA074229__c1          x rat__HIP__AD__Amyloid        rho=-0.111  one-sided p=0.8162
+PRJCA074229__c1          x rat__HIP__AD__ICV-STZ        rho=+0.041  one-sided p=0.3596
+combined                 x rat__HIP__AD__Abeta-inj      rho=-0.058  one-sided p=0.7423
+combined                 x rat__HIP__AD__Amyloid        rho=-0.170  one-sided p=0.9301
+combined                 x rat__HIP__AD__ICV-STZ        rho=-0.084  one-sided p=0.7592
+
+Outcome (combined x rat__HIP__AD__ICV-STZ): not replicated
+Written: /kaggle/temp/AD-STZ-NC/analysis/rodent/C8d_replication.tsv

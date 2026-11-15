@@ -1,0 +1,200 @@
+07f36dc 2026-11-15 05:30:39 +0000 Claude | Final report of the rodent arm (2026-11-15) and dated copy of the last run
+adcc39e 2026-11-14 21:28:31 +0000 Hossein Omidi | Rodent pipeline run (Kaggle commit): C3b-C9, DESeq2 sensitivity, figures
+a767c67 2026-11-14 14:58:14 +0000 Hossein Omidi | Rodent pipeline run (Kaggle commit): C3b-C9, DESeq2 sensitivity, figures
+a5ba07a 2026-11-14 09:22:06 +0000 Hossein Omidi | FASTQ stage run (p123_s0of9, Kaggle commit): salmon gene counts and log
+01a379d 2026-11-14 09:22:03 +0000 Hossein Omidi | FASTQ sample CRA007157::SAL1-NAC (p123_s0of9, Kaggle)
+96e37ef 2026-11-14 09:17:54 +0000 Hossein Omidi | FASTQ stage run (p123_s6of9, Kaggle commit): salmon gene counts and log
+32c8090 2026-11-14 09:17:51 +0000 Hossein Omidi | FASTQ sample PRJCA024389::S4_PVN (p123_s6of9, Kaggle)
+51cfeec 2026-11-14 09:10:37 +0000 Hossein Omidi | FASTQ sample CRA007157::SAL5-NAC (p123_s0of9, Kaggle)
+992d7f3 2026-11-14 09:08:42 +0000 Hossein Omidi | FASTQ stage run (p123_s5of9, Kaggle commit): salmon gene counts and log
+f4f94ff 2026-11-14 09:08:40 +0000 Hossein Omidi | FASTQ sample PRJCA024389::S3_PVN (p123_s5of9, Kaggle)
+a9d7896 2026-11-14 09:07:30 +0000 Hossein Omidi | FASTQ sample PRJCA024389::N2_PVN (p123_s6of9, Kaggle)
+bc71590 2026-11-14 08:59:55 +0000 Hossein Omidi | FASTQ sample CRA007157::SAL6-NAC (p123_s5of9, Kaggle)
+f441181 2026-11-14 08:59:52 +0000 Hossein Omidi | FASTQ sample CRA007157::NIC5-NAC (p123_s0of9, Kaggle)
+d5eb13b 2026-11-14 08:58:40 +0000 Hossein Omidi | FASTQ sample PRJCA024389::S1_PVN (p123_s6of9, Kaggle)
+4b6f73c 2026-11-14 08:54:55 +0000 Hossein Omidi | FASTQ stage run (p123_s1of9, Kaggle commit): salmon gene counts and log
+ca32456 2026-11-14 08:54:53 +0000 Hossein Omidi | FASTQ sample PRJCA024389::S6_PVN (p123_s1of9, Kaggle)
+40ea541 2026-11-14 08:48:10 +0000 Hossein Omidi | FASTQ sample CRA007157::SAL7-NAC (p123_s5of9, Kaggle)
+a18aaca 2026-11-14 08:47:05 +0000 Hossein Omidi | FASTQ stage run (p123_s4of9, Kaggle commit): salmon gene counts and log
+c3caba7 2026-11-14 08:47:03 +0000 Hossein Omidi | FASTQ sample CRA007157::SAL2-NAC (p123_s4of9, Kaggle)
+1036223 2026-11-14 08:46:52 +0000 Hossein Omidi | FASTQ sample CRA007157::NIC1-NAC (p123_s0of9, Kaggle)
+260ef99 2026-11-14 08:46:48 +0000 Hossein Omidi | FASTQ sample CRA007157::SAL3-NAC (p123_s6of9, Kaggle)
+8b7b8ba 2026-11-14 08:44:38 +0000 Hossein Omidi | FASTQ sample PRJCA024389::N4_PVN (p123_s1of9, Kaggle)
+c962ae2 2026-11-14 08:41:43 +0000 Hossein Omidi | FASTQ stage run (p123_s2of9, Kaggle commit): salmon gene counts and log
+773544a 2026-11-14 08:41:41 +0000 Hossein Omidi | FASTQ sample PRJCA024389::N3_PVN (p123_s2of9, Kaggle)
+50ad8d5 2026-11-14 08:40:32 +0000 Hossein Omidi | FASTQ stage run (p123_s3of9, Kaggle commit): salmon gene counts and log
+534387c 2026-11-14 08:40:30 +0000 Hossein Omidi | FASTQ sample PRJCA024389::S2_PVN (p123_s3of9, Kaggle)
+5426570 2026-11-14 08:35:58 +0000 Hossein Omidi | FASTQ sample PRJCA024389::N5_PVN (p123_s1of9, Kaggle)
+296dd33 2026-11-14 08:35:48 +0000 Hossein Omidi | FASTQ sample CRA007157::NIC2-NAC (p123_s5of9, Kaggle)
+d42ad2f 2026-11-14 08:35:38 +0000 Hossein Omidi | FASTQ sample CRA007157::NIC4-NAC (p123_s0of9, Kaggle)
+4283cdb 2026-11-14 08:35:30 +0000 Hossein Omidi | FASTQ sample CRA007157::NIC3-NAC (p123_s4of9, Kaggle)
+dfa7714 2026-11-14 08:35:21 +0000 Hossein Omidi | FASTQ sample CRA007157::SAL4-NAC (p123_s6of9, Kaggle)
+09897ea 2026-11-14 08:34:44 +0000 Hossein Omidi | FASTQ stage run (p123_s8of9, Kaggle commit): salmon gene counts and log
+f5c344e 2026-11-14 08:34:42 +0000 Hossein Omidi | FASTQ sample CRA007157::NIC7-NAC (p123_s8of9, Kaggle)
+dddf9ba 2026-11-14 08:33:20 +0000 Hossein Omidi | FASTQ sample CRA007157::NIC6-NAC (p123_s2of9, Kaggle)
+2e23f4f 2026-11-14 08:30:23 +0000 Hossein Omidi | FASTQ stage run (p123_s7of9, Kaggle commit): salmon gene counts and log
+2dc6c67 2026-11-14 08:30:21 +0000 Hossein Omidi | FASTQ sample PRJCA024389::S5_PVN (p123_s7of9, Kaggle)
+afd714e 2026-11-14 08:29:26 +0000 Hossein Omidi | FASTQ sample PRJCA024389::N1_PVN (p123_s3of9, Kaggle)
+4a31590 2026-11-14 08:27:14 +0000 Hossein Omidi | FASTQ sample PRJCA024389::N6_PVN (p123_s1of9, Kaggle)
+d349b05 2026-11-14 08:08:06 +0000 Claude | FASTQ run list: the two primary nicotine cells of GSA (CRA007157, PRJCA024389)
+0648f1b 2026-11-14 07:55:03 +0000 Claude | C13: sensitivity analyses of the rodent arm (protocol 9.14)
+19420c9 2026-11-14 07:44:58 +0000 Claude | miRNA layer run: dated copy of the results
+2a634e5 2026-11-14 00:40:01 +0000 Hossein Omidi | Rodent pipeline run (Kaggle commit): C3b-C9, DESeq2 sensitivity, figures
+36df199 2026-11-13 18:06:01 +0000 Claude | miRNA layer B: miRNA cells from the GEO tables (C4f), miRNA signatures and link to the modules (C12)
+7851503 2026-11-13 17:49:10 +0000 Claude | C11: test miRNA targets inside one experiment (pooled test followed source cell type)
+840cbb5 2026-11-13 17:41:43 +0000 Hossein Omidi | Rodent pipeline run (Kaggle commit): C3b-C9, DESeq2 sensitivity, figures
+b2e9ff4 2026-11-13 11:20:33 +0000 Claude | C11: miRNA layer A - supported miRNA targets (TarBase v9) in the AD-model modules
+cde11bb 2026-11-13 11:12:07 +0000 Claude | Network run: dated copy of the results; report with the network section
+09e25b2 2026-11-13 11:04:28 +0000 Hossein Omidi | Rodent pipeline run (Kaggle commit): C3b-C9, DESeq2 sensitivity, figures
+16ea307 2026-11-13 04:43:38 +0000 Claude | Network step: WGCNA modules and hubs in the AD-model cohorts; nicotine signatures in the modules
+e3776e9 2026-11-13 04:13:31 +0000 Claude | Replication test: not replicated; dated copy of the run and updated report
+414295d 2026-11-13 01:44:07 +0000 Hossein Omidi | Rodent pipeline run (Kaggle commit): C3b-C9, DESeq2 sensitivity, figures
+96d8037 2026-11-12 19:41:52 +0000 Claude | Progress report of the rodent arm (Persian, PDF and HTML), 2026-11-12
+66a4c89 2026-11-12 19:19:51 +0000 Claude | Kaggle drivers: time limits on every set-up download, progress lines in the log
+62a2b7b 2026-11-12 12:59:01 +0000 Hossein Omidi | FASTQ stage run (p123_s0of9, Kaggle commit): salmon gene counts and log
+1cc138d 2026-11-12 12:58:59 +0000 Hossein Omidi | FASTQ sample PRJCA074229::Nicotine6F (p123_s0of9, Kaggle)
+2cdb17c 2026-11-12 12:45:30 +0000 Hossein Omidi | FASTQ sample PRJCA074229::Nicotine4F (p123_s0of9, Kaggle)
+a2a7c6c 2026-11-12 12:40:00 +0000 Hossein Omidi | FASTQ stage run (p123_s6of9, Kaggle commit): salmon gene counts and log
+2b69695 2026-11-12 12:39:58 +0000 Hossein Omidi | FASTQ sample PRJCA074229::Model2F (p123_s6of9, Kaggle)
+291e585 2026-11-12 12:38:40 +0000 Hossein Omidi | FASTQ stage run (p123_s2of9, Kaggle commit): salmon gene counts and log
+97523dc 2026-11-12 12:38:37 +0000 Hossein Omidi | FASTQ sample PRJCA074229::Nicotine4M (p123_s2of9, Kaggle)
+530c8d3 2026-11-12 12:30:26 +0000 Hossein Omidi | FASTQ sample PRJCA074229::Model4M (p123_s0of9, Kaggle)
+951c9ff 2026-11-12 12:29:05 +0000 Hossein Omidi | FASTQ stage run (p123_s1of9, Kaggle commit): salmon gene counts and log
+dda0b66 2026-11-12 12:29:02 +0000 Hossein Omidi | FASTQ sample PRJCA074229::Model5F (p123_s1of9, Kaggle)
+4be887d 2026-11-12 12:25:36 +0000 Hossein Omidi | FASTQ sample PRJCA074229::Nicotine3F (p123_s2of9, Kaggle)
+be8a884 2026-11-12 12:23:28 +0000 Hossein Omidi | FASTQ sample PRJCA074229::Nicotine5M (p123_s6of9, Kaggle)
+cd77685 2026-11-12 12:15:53 +0000 Hossein Omidi | FASTQ sample PRJCA074229::Nicotine3M (p123_s0of9, Kaggle)
+bd4bc47 2026-11-12 12:11:15 +0000 Hossein Omidi | FASTQ sample PRJCA074229::Nicotine2M (p123_s1of9, Kaggle)
+99ce842 2026-11-12 12:08:08 +0000 Hossein Omidi | FASTQ stage run (p123_s3of9, Kaggle commit): salmon gene counts and log
+4ea13bf 2026-11-12 12:08:06 +0000 Hossein Omidi | FASTQ sample PRJCA074229::Model1M (p123_s3of9, Kaggle)
+14c32b8 2026-11-12 12:00:29 +0000 Hossein Omidi | FASTQ sample PRJCA074229::Nicotine6M (p123_s6of9, Kaggle)
+63a967e 2026-11-12 11:59:04 +0000 Hossein Omidi | FASTQ sample PRJCA074229::Model6F (p123_s0of9, Kaggle)
+326379a 2026-11-12 11:55:16 +0000 Hossein Omidi | FASTQ stage run (p123_s7of9, Kaggle commit): salmon gene counts and log
+7cc9a56 2026-11-12 11:55:14 +0000 Hossein Omidi | FASTQ sample PRJCA074229::Nicotine2F (p123_s7of9, Kaggle)
+5e90921 2026-11-12 11:53:39 +0000 Hossein Omidi | FASTQ stage run (p123_s5of9, Kaggle commit): salmon gene counts and log
+e070341 2026-11-12 11:53:37 +0000 Hossein Omidi | FASTQ sample PRJCA074229::Nicotine5F (p123_s5of9, Kaggle)
+9b67314 2026-11-12 11:50:18 +0000 Hossein Omidi | FASTQ stage run (p123_s4of9, Kaggle commit): salmon gene counts and log
+dbf178f 2026-11-12 11:50:16 +0000 Hossein Omidi | FASTQ sample PRJCA074229::Model6M (p123_s4of9, Kaggle)
+a520e18 2026-11-12 11:49:46 +0000 Hossein Omidi | FASTQ sample PRJCA074229::Model1F (p123_s3of9, Kaggle)
+2f642ae 2026-11-12 11:37:22 +0000 Hossein Omidi | FASTQ sample PRJCA074229::Model3M (p123_s7of9, Kaggle)
+0efed31 2026-11-12 11:36:36 +0000 Hossein Omidi | FASTQ stage run (p123_s8of9, Kaggle commit): salmon gene counts and log
+17ee62a 2026-11-12 11:36:34 +0000 Hossein Omidi | FASTQ sample PRJCA074229::Model5M (p123_s8of9, Kaggle)
+d21aaa4 2026-11-12 11:35:59 +0000 Hossein Omidi | FASTQ sample PRJCA074229::Nicotine1M (p123_s6of9, Kaggle)
+de8504f 2026-11-12 11:33:17 +0000 Hossein Omidi | FASTQ sample PRJCA074229::Model4F (p123_s2of9, Kaggle)
+7b0defb 2026-11-12 11:32:57 +0000 Hossein Omidi | FASTQ sample PRJCA074229::Model2M (p123_s1of9, Kaggle)
+a7e8a96 2026-11-12 11:32:22 +0000 Hossein Omidi | FASTQ sample PRJCA074229::Nicotine1F (p123_s5of9, Kaggle)
+d2b2427 2026-11-12 11:31:23 +0000 Hossein Omidi | FASTQ sample PRJCA074229::Model3F (p123_s4of9, Kaggle)
+e0e31d5 2026-11-12 10:24:05 +0000 Hossein Omidi | FASTQ stage run (p123_s3of9, Kaggle commit): salmon gene counts and log
+e010bd3 2026-11-12 10:24:01 +0000 Hossein Omidi | FASTQ sample GSE47474:HIV1Tg::GSM1150839 (p123_s3of9, Kaggle)
+67927d4 2026-11-12 10:15:50 +0000 Hossein Omidi | FASTQ sample GSE47474:HIV1Tg::GSM1150835 (p123_s3of9, Kaggle)
+e5377d1 2026-11-12 10:12:47 +0000 Hossein Omidi | FASTQ stage run (p123_s0of9, Kaggle commit): salmon gene counts and log
+37de86a 2026-11-12 10:12:46 +0000 Hossein Omidi | FASTQ sample GSE47474:HIV1Tg::GSM1150838 (p123_s0of9, Kaggle)
+3c072fd 2026-11-12 10:06:09 +0000 Hossein Omidi | FASTQ sample GSE47474:HIV1Tg::GSM1150841 (p123_s3of9, Kaggle)
+3bb1d20 2026-11-12 10:05:08 +0000 Hossein Omidi | FASTQ sample GSE47474:HIV1Tg::GSM1150853 (p123_s0of9, Kaggle)
+31365c4 2026-11-12 10:03:01 +0000 Hossein Omidi | FASTQ stage run (p123_s6of9, Kaggle commit): salmon gene counts and log
+ef578c4 2026-11-12 10:03:00 +0000 Hossein Omidi | FASTQ sample GSE47474:HIV1Tg::GSM1150834 (p123_s6of9, Kaggle)
+debb3f7 2026-11-12 10:01:30 +0000 Hossein Omidi | FASTQ stage run (p123_s8of9, Kaggle commit): salmon gene counts and log
+29c0c93 2026-11-12 10:01:28 +0000 Hossein Omidi | FASTQ sample GSE47474:HIV1Tg::GSM1150850 (p123_s8of9, Kaggle)
+2e73ca3 2026-11-12 10:01:15 +0000 Hossein Omidi | FASTQ stage run (p123_s4of9, Kaggle commit): salmon gene counts and log
+080d1c1 2026-11-12 10:01:13 +0000 Hossein Omidi | FASTQ sample GSE47474:HIV1Tg::GSM1150837 (p123_s4of9, Kaggle)
+34505a1 2026-11-12 10:00:31 +0000 Hossein Omidi | FASTQ stage run (p123_s1of9, Kaggle commit): salmon gene counts and log
+ab8b098 2026-11-12 10:00:29 +0000 Hossein Omidi | FASTQ sample GSE47474:HIV1Tg::GSM1150840 (p123_s1of9, Kaggle)
+1628819 2026-11-12 09:59:41 +0000 Hossein Omidi | FASTQ sample GSE47474:HIV1Tg::GSM1150848 (p123_s0of9, Kaggle)
+c21aa4c 2026-11-12 09:57:19 +0000 Hossein Omidi | FASTQ sample GSE47474:HIV1Tg::GSM1150843 (p123_s8of9, Kaggle)
+98529de 2026-11-12 09:56:39 +0000 Hossein Omidi | FASTQ sample GSE47474:HIV1Tg::GSM1150851 (p123_s6of9, Kaggle)
+39b3975 2026-11-12 09:56:27 +0000 Hossein Omidi | FASTQ sample GSE47474:HIV1Tg::GSM1150836 (p123_s1of9, Kaggle)
+31bdf67 2026-11-12 09:56:00 +0000 Hossein Omidi | FASTQ stage run (p123_s2of9, Kaggle commit): salmon gene counts and log
+7d0ab09 2026-11-12 09:55:58 +0000 Hossein Omidi | FASTQ sample GSE47474:HIV1Tg::GSM1150854 (p123_s2of9, Kaggle)
+b8f6ca9 2026-11-12 09:54:26 +0000 Hossein Omidi | FASTQ sample GSE47474:HIV1Tg::GSM1150847 (p123_s4of9, Kaggle)
+92836d6 2026-11-12 09:53:41 +0000 Hossein Omidi | FASTQ sample GSE47474:HIV1Tg::GSM1150844 (p123_s3of9, Kaggle)
+305be13 2026-11-12 09:51:57 +0000 Hossein Omidi | FASTQ sample GSE47474:HIV1Tg::GSM1150855 (p123_s1of9, Kaggle)
+008d20b 2026-11-12 09:50:05 +0000 Hossein Omidi | FASTQ sample GSE47474:HIV1Tg::GSM1150849 (p123_s6of9, Kaggle)
+9704b16 2026-11-12 09:49:44 +0000 Hossein Omidi | FASTQ sample GSE47474:HIV1Tg::GSM1150856 (p123_s2of9, Kaggle)
+13c99b0 2026-11-12 09:49:06 +0000 Hossein Omidi | FASTQ sample GSE47474:HIV1Tg::GSM1150857 (p123_s0of9, Kaggle)
+2d1d2fd 2026-11-12 09:48:56 +0000 Hossein Omidi | FASTQ sample GSE47474:HIV1Tg::GSM1150846 (p123_s8of9, Kaggle)
+4371c16 2026-11-12 09:48:16 +0000 Hossein Omidi | FASTQ stage run (p123_s5of9, Kaggle commit): salmon gene counts and log
+a71f51a 2026-11-12 09:48:14 +0000 Hossein Omidi | FASTQ sample GSE47474:HIV1Tg::GSM1150852 (p123_s5of9, Kaggle)
+44bc052 2026-11-12 09:47:06 +0000 Hossein Omidi | FASTQ sample GSE47474:HIV1Tg::GSM1150842 (p123_s4of9, Kaggle)
+6ea3409 2026-11-12 09:46:46 +0000 Hossein Omidi | FASTQ sample GSE47474:HIV1Tg::GSM1150845 (p123_s1of9, Kaggle)
+b496978 2026-11-12 09:41:36 +0000 Claude | Second replication cell: PRJCA074229 (GSA CRA050070), rat hippocampus, 12 v 12
+3f0001c 2026-11-12 09:38:20 +0000 Hossein Omidi | FASTQ stage run (p123_s7of9, Kaggle commit): salmon gene counts and log
+fc2bfb9 2026-11-12 09:33:07 +0000 Claude | Replication test for the rat nicotine x ICV-STZ result, fixed before the data; dated copy of the results
+e10b243 2026-11-11 23:40:01 +0000 Hossein Omidi | Rodent pipeline run (Kaggle commit): C3b-C9, DESeq2 sensitivity, figures
+459211e 2026-11-11 19:56:17 +0000 Claude | H1: rank-rank overlap maps and a permutation test of the nicotine labels
+8f3ef92 2026-11-11 19:23:58 +0000 Hossein Omidi | Rodent pipeline run (Kaggle commit): C3b-C9, DESeq2 sensitivity, figures
+180c083 2026-11-11 17:54:54 +0000 Hossein Omidi | FASTQ stage run (p123_s8of9, Kaggle commit): salmon gene counts and log
+413cbde 2026-11-11 17:54:52 +0000 Hossein Omidi | FASTQ sample PRJNA1036358::FAD_Saline_03 (p123_s8of9, Kaggle)
+a5c5601 2026-11-11 17:50:49 +0000 Hossein Omidi | FASTQ stage run (p123_s5of9, Kaggle commit): salmon gene counts and log
+575f094 2026-11-11 17:50:47 +0000 Hossein Omidi | FASTQ sample PRJNA1036358::WT_Saline_02 (p123_s5of9, Kaggle)
+876c144 2026-11-11 17:43:51 +0000 Hossein Omidi | FASTQ sample GSE333191::GSM9758700 (p123_s8of9, Kaggle)
+41541a5 2026-11-11 17:41:49 +0000 Hossein Omidi | FASTQ sample PRJNA1036358::WT_Saline_03 (p123_s5of9, Kaggle)
+43457e3 2026-11-11 17:33:01 +0000 Hossein Omidi | FASTQ sample GSE333191::GSM9758705 (p123_s8of9, Kaggle)
+f946c56 2026-11-11 17:32:52 +0000 Hossein Omidi | FASTQ sample PRJNA1036358::FAD_Saline_01 (p123_s5of9, Kaggle)
+e10cced 2026-11-11 17:23:44 +0000 Hossein Omidi | FASTQ sample GSE333191::GSM9758697 (p123_s5of9, Kaggle)
+e5dcf23 2026-11-11 17:22:49 +0000 Hossein Omidi | FASTQ sample GSE327752::GSM9664532 (p123_s8of9, Kaggle)
+b23f0e2 2026-11-11 17:11:29 +0000 Hossein Omidi | FASTQ sample GSE327752::GSM9664530 (p123_s8of9, Kaggle)
+c4012a3 2026-11-11 17:10:53 +0000 Hossein Omidi | FASTQ sample GSE333191::GSM9758698 (p123_s5of9, Kaggle)
+8b1ee0b 2026-11-11 17:01:43 +0000 Hossein Omidi | FASTQ sample GSE237258::GSM7597937 (p123_s8of9, Kaggle)
+5464059 2026-11-11 17:00:07 +0000 Hossein Omidi | FASTQ sample GSE333191::GSM9758696 (p123_s5of9, Kaggle)
+313f6a0 2026-11-11 16:51:14 +0000 Hossein Omidi | FASTQ sample GSE327752::GSM9664528 (p123_s5of9, Kaggle)
+d8e06c2 2026-11-11 16:41:58 +0000 Hossein Omidi | FASTQ sample GSE327752::GSM9664536 (p123_s5of9, Kaggle)
+f5b6767 2026-11-11 16:38:23 +0000 Hossein Omidi | FASTQ stage run (p123_s7of9, Kaggle commit): salmon gene counts and log
+76f7859 2026-11-11 16:38:21 +0000 Hossein Omidi | FASTQ sample PRJNA1036358::FAD_Saline_04 (p123_s7of9, Kaggle)
+5115c0a 2026-11-11 16:32:51 +0000 Hossein Omidi | FASTQ sample GSE237258::GSM7597944 (p123_s5of9, Kaggle)
+bc480bc 2026-11-11 16:28:29 +0000 Hossein Omidi | FASTQ sample GSE333191::GSM9758706 (p123_s7of9, Kaggle)
+09f9579 2026-11-11 16:24:44 +0000 Hossein Omidi | FASTQ stage run (p123_s2of9, Kaggle commit): salmon gene counts and log
+b911e9a 2026-11-11 16:24:42 +0000 Hossein Omidi | FASTQ sample GSE333191::GSM9758708 (p123_s2of9, Kaggle)
+6ba4a66 2026-11-11 16:22:15 +0000 Hossein Omidi | FASTQ stage run (p123_s0of9, Kaggle commit): salmon gene counts and log
+9413487 2026-11-11 16:22:13 +0000 Hossein Omidi | FASTQ sample PRJNA1036358::WT_Saline_05 (p123_s0of9, Kaggle)
+1bf32a3 2026-11-11 16:18:38 +0000 Hossein Omidi | FASTQ sample GSE327752::GSM9664539 (p123_s7of9, Kaggle)
+d86316b 2026-11-11 16:15:44 +0000 Hossein Omidi | FASTQ sample GSE333191::GSM9758701 (p123_s2of9, Kaggle)
+80f3c94 2026-11-11 16:11:49 +0000 Hossein Omidi | FASTQ sample GSE237258::GSM7597962 (p123_s8of9, Kaggle)
+6fec2ca 2026-11-11 16:09:33 +0000 Hossein Omidi | FASTQ sample PRJNA1036358::FAD_Saline_05 (p123_s0of9, Kaggle)
+543744d 2026-11-11 16:09:16 +0000 Hossein Omidi | FASTQ sample GSE327752::GSM9664538 (p123_s7of9, Kaggle)
+e306629 2026-11-11 16:07:32 +0000 Hossein Omidi | FASTQ sample GSE333191::GSM9758704 (p123_s2of9, Kaggle)
+e190a19 2026-11-11 16:03:56 +0000 Hossein Omidi | FASTQ sample GSE237258::GSM7597948 (p123_s5of9, Kaggle)
+2f51ed8 2026-11-11 16:00:09 +0000 Hossein Omidi | FASTQ sample GSE333191::GSM9758703 (p123_s2of9, Kaggle)
+bff5176 2026-11-11 15:59:49 +0000 Hossein Omidi | FASTQ sample GSE237258::GSM7597973 (p123_s7of9, Kaggle)
+3789a53 2026-11-11 15:58:58 +0000 Hossein Omidi | FASTQ sample GSE333191::GSM9758695 (p123_s0of9, Kaggle)
+3f70304 2026-11-11 15:52:28 +0000 Hossein Omidi | FASTQ sample GSE237258::GSM7597980 (p123_s2of9, Kaggle)
+2d9693a 2026-11-11 15:50:22 +0000 Hossein Omidi | FASTQ stage run (p123_s1of9, Kaggle commit): salmon gene counts and log
+3f755b3 2026-11-11 15:50:19 +0000 Hossein Omidi | FASTQ sample GSE333191::GSM9758702 (p123_s1of9, Kaggle)
+dc6ee24 2026-11-11 15:50:00 +0000 Hossein Omidi | FASTQ sample GSE333191::GSM9758693 (p123_s0of9, Kaggle)
+0f458d0 2026-11-11 15:41:11 +0000 Hossein Omidi | FASTQ sample GSE237258::GSM7597966 (p123_s0of9, Kaggle)
+e8e6035 2026-11-11 15:40:17 +0000 Hossein Omidi | FASTQ sample GSE327752::GSM9664540 (p123_s1of9, Kaggle)
+153b2ad 2026-11-11 15:35:33 +0000 Hossein Omidi | FASTQ sample GSE237258::GSM7597970 (p123_s5of9, Kaggle)
+978baf5 2026-11-11 15:29:07 +0000 Hossein Omidi | FASTQ sample GSE327752::GSM9664531 (p123_s1of9, Kaggle)
+5178be3 2026-11-11 15:24:52 +0000 Hossein Omidi | FASTQ sample GSE211162::GSM6454654 (p123_s8of9, Kaggle)
+e392563 2026-11-11 15:23:36 +0000 Hossein Omidi | FASTQ stage run (p123_s3of9, Kaggle commit): salmon gene counts and log
+ba130b4 2026-11-11 15:23:33 +0000 Hossein Omidi | FASTQ sample GSE327752::GSM9664529 (p123_s3of9, Kaggle)
+ece9178 2026-11-11 15:20:41 +0000 Hossein Omidi | FASTQ stage run (p123_s6of9, Kaggle commit): salmon gene counts and log
+0e4b394 2026-11-11 15:20:39 +0000 Hossein Omidi | FASTQ sample PRJNA1036358::WT_Saline_04 (p123_s6of9, Kaggle)
+020c7b4 2026-11-11 15:19:18 +0000 Hossein Omidi | FASTQ sample GSE237258::GSM7597977 (p123_s1of9, Kaggle)
+39293f1 2026-11-11 15:13:13 +0000 Hossein Omidi | FASTQ sample GSE327752::GSM9664527 (p123_s3of9, Kaggle)
+3c24691 2026-11-11 15:12:15 +0000 Hossein Omidi | FASTQ sample GSE237258::GSM7597951 (p123_s2of9, Kaggle)
+61b326a 2026-11-11 15:12:07 +0000 Hossein Omidi | FASTQ sample GSE211162::GSM6454653 (p123_s5of9, Kaggle)
+d33c659 2026-11-11 15:09:48 +0000 Hossein Omidi | FASTQ sample PRJNA1036358::FAD_Saline_02 (p123_s6of9, Kaggle)
+5e69ced 2026-11-11 15:08:27 +0000 Hossein Omidi | FASTQ sample GSE211162::GSM6454652 (p123_s7of9, Kaggle)
+567a2a7 2026-11-11 15:04:24 +0000 Hossein Omidi | FASTQ sample GSE237258::GSM7597955 (p123_s0of9, Kaggle)
+6cf9692 2026-11-11 15:03:32 +0000 Hossein Omidi | FASTQ sample GSE237258::GSM7597959 (p123_s3of9, Kaggle)
+ad91f5b 2026-11-11 15:00:55 +0000 Hossein Omidi | FASTQ stage run (p123_s4of9, Kaggle commit): salmon gene counts and log
+e2bedb0 2026-11-11 15:00:53 +0000 Hossein Omidi | FASTQ sample PRJNA1036358::WT_Saline_01 (p123_s4of9, Kaggle)
+922fe67 2026-11-11 15:00:42 +0000 Hossein Omidi | FASTQ sample GSE333191::GSM9758707 (p123_s6of9, Kaggle)
+ff827b8 2026-11-11 14:58:31 +0000 Hossein Omidi | FASTQ sample GSE211162::GSM6454655 (p123_s8of9, Kaggle)
+bfa1116 2026-11-11 14:51:54 +0000 Hossein Omidi | FASTQ sample GSE211162::GSM6454650 (p123_s5of9, Kaggle)
+ee1c8a6 2026-11-11 14:51:49 +0000 Hossein Omidi | FASTQ sample GSE333191::GSM9758699 (p123_s4of9, Kaggle)
+9d5e932 2026-11-11 14:49:54 +0000 Hossein Omidi | FASTQ sample GSE237258::GSM7597934 (p123_s2of9, Kaggle)
+21d9d8c 2026-11-11 14:48:59 +0000 Hossein Omidi | FASTQ sample GSE333191::GSM9758694 (p123_s6of9, Kaggle)
+efd85bb 2026-11-11 14:47:28 +0000 Hossein Omidi | FASTQ sample GSE211162::GSM6454651 (p123_s7of9, Kaggle)
+5512c49 2026-11-11 14:42:49 +0000 Hossein Omidi | FASTQ sample GSE327752::GSM9664537 (p123_s4of9, Kaggle)
+7222e3d 2026-11-11 14:40:12 +0000 Hossein Omidi | FASTQ sample GSE327752::GSM9664541 (p123_s6of9, Kaggle)
+5c9c3fd 2026-11-11 14:39:08 +0000 Hossein Omidi | FASTQ sample GSE237258::GSM7597941 (p123_s1of9, Kaggle)
+a9cdcfd 2026-11-11 14:27:26 +0000 Claude | Secondary levels 2 and 3: tissue families, exposure groups, 'AD-all', whole brain
+3e6f067 2026-11-11 14:12:45 +0000 Claude | Add eight AD-model cells in tissues that pair with nicotine data
+9c718a1 2026-11-11 13:51:08 +0000 Hossein Omidi | Rodent pipeline run (Kaggle commit): C3b-C9, DESeq2 sensitivity, figures
+5e9e11a 2026-11-11 12:10:34 +0000 Claude | Pathway step: F2 five axes (camera, conjunction, Holm) and exploratory gene sets
+46a5eb4 2026-11-11 11:56:57 +0000 Claude | After the audited run: keep GSE59927 in its signature, annotate custom Agilent arrays
+5bfd3da 2026-11-11 11:49:13 +0000 Hossein Omidi | Rodent pipeline run (Kaggle commit): C3b-C9, DESeq2 sensitivity, figures
+0f45ee6 2026-11-11 08:59:38 +0000 Claude | C7: keep the three groups of cells the researcher decided to keep (2026-11-11)
+5a3f171 2026-11-11 08:51:07 +0000 Claude | Audit of the rodent pipeline (2026-11-11): fixes in C5, C7, C4b and a new audit step C6
+8b1de48 2026-11-11 07:48:28 +0000 Claude | C4c: read the DDBJ E-GEAD-693 matrix from a copy kept in the repository

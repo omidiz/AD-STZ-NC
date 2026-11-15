@@ -1,0 +1,137 @@
+Level	Signature	Cell_id	Tissue_code	Class	Study	Method	n_control	n_case	N_eff	Rows	Mapped	FDR05_cell	DE_share	Flag	Used
+1	mouse__BS__AD__Tau	GSE89983__c4	BS	Tau	GSE89983	limma-trend	35	35	70	633	633	6	0.009		yes
+1	mouse__CB__AD__Tau	GSE89983__c3	CB	Tau	GSE89983	limma-trend	36	36	72	629	629	11	0.017		yes
+1	mouse__CTX__AD__Amyloid	GSE194137__c1	CTX	Amyloid	GSE194137	voom	12	12	24	381	381	2	0.005		yes
+1	mouse__CTX__AD__Amyloid	GSE104514__c3	CTX	Amyloid	GSE104514	limma-trend	6	6	12	1080	379	0	0.0		yes
+1	mouse__CTX__AD__Amyloid	GSE132177__c2	CTX	Amyloid	GSE132177	voom	6	6	12	529	524	0	0.0		yes
+1	mouse__CTX__AD__Amyloid	GSE271276__c1	CTX	Amyloid	GSE271276	limma-trend (quantile)	3	3	6	425	409	0	0.0		yes
+1	mouse__CTX__AD__Amyloid	GSE55589__c1	CTX	Amyloid	GSE55589	voom	2	2	4	623	609	0	0.0		yes
+1	mouse__CTX__AD__Tau	GSE89983__c2	CTX	Tau	GSE89983	limma-trend	33	34	66.99	635	635	32	0.05		yes
+1	mouse__HIP__AD__Amyloid	GSE110743__c1	HIP	Amyloid	GSE110743	limma-trend	24	22	45.91	482	482	58	0.12		yes
+1	mouse__HIP__AD__Amyloid	GSE149243__c2	HIP	Amyloid	GSE149243	voom	8	9	16.94	36	0	0	0.0		yes
+1	mouse__HIP__AD__Amyloid	GSE52023__c1	HIP	Amyloid	GSE52023	limma-trend (quantile)	4	4	8	350	342	3	0.009		yes
+1	mouse__HIP__AD__Amyloid	GSE138382__c1	HIP	Amyloid	GSE138382	limma-trend (quantile)	3	3	6	857	848	0	0.0		yes
+1	mouse__HIP__AD__Amyloid	GSE166393__c2	HIP	Amyloid	GSE166393	voom	3	3	6	703	703	0	0.0		yes
+1	mouse__HIP__AD__Amyloid	GSE271276__c2	HIP	Amyloid	GSE271276	limma-trend (quantile)	3	3	6	432	412	0	0.0		yes
+1	mouse__HIP__AD__Tau	GSE89983__c1	HIP	Tau	GSE89983	limma-trend	32	35	66.87	636	636	15	0.024		yes
+1	mouse__HIP__AD__Tau	GSE110743__c2	HIP	Tau	GSE110743	limma-trend	24	24	48	480	480	95	0.198		yes
+1	mouse__HIP__AD__Tau	GSE106945__c1	HIP	Tau	GSE106945	limma-trend (quantile)	3	3	6	504	491	64	0.127		yes
+1	mouse__HIP__AD__Tau	GSE213122__c1	HIP	Tau	GSE213122	limma-trend (quantile)	3	3	6	494	487	0	0.0		yes
+1	mouse__HIP__AD__Tau	GSE106946__c1	HIP	Tau	GSE106946	limma-trend (quantile)	2	4	5.33	538	520	0	0.0		yes
+1	mouse__IPN__NIC__Nic-repeated	GSE117069__c11	IPN	Nic-repeated	GSE117069	limma-trend (quantile)	5	5	10	957	957	0	0.0		yes
+1	mouse__IPN__NIC__Nic-withdrawal	GSE117069__c14	IPN	Nic-withdrawal	GSE117069	limma-trend (quantile)	5	5	10	1017	1017	88	0.087		yes
+1	mouse__IPN__NIC__Nic-withdrawal	GSE117069__c17	IPN	Nic-withdrawal	GSE117069	limma-trend (quantile)	5	5	10	1034	1034	0	0.0		no (second cell of the same study)
+1	mouse__MHb__NIC__Nic-repeated	GSE117069__c10	MHb	Nic-repeated	GSE117069	limma-trend (quantile)	5	5	10	832	832	0	0.0		yes
+1	mouse__MHb__NIC__Nic-withdrawal	GSE117069__c13	MHb	Nic-withdrawal	GSE117069	limma-trend (quantile)	5	5	10	918	918	26	0.028		yes
+1	mouse__MHb__NIC__Nic-withdrawal	GSE117069__c16	MHb	Nic-withdrawal	GSE117069	limma-trend (quantile)	5	5	10	1039	1039	0	0.0		no (second cell of the same study)
+1	mouse__NAc__NIC__Nic-repeated	GSE117069__c12	NAc	Nic-repeated	GSE117069	limma-trend (quantile)	5	5	10	952	952	0	0.0		yes
+1	mouse__NAc__NIC__Nic-withdrawal	GSE117069__c15	NAc	Nic-withdrawal	GSE117069	limma-trend (quantile)	5	5	10	915	915	1	0.001		yes
+1	mouse__NAc__NIC__Nic-withdrawal	GSE117069__c18	NAc	Nic-withdrawal	GSE117069	limma-trend (quantile)	5	5	10	1044	1044	2	0.002		no (second cell of the same study)
+1	mouse__PFC__AD__Tau	GSE333358__c1	PFC	Tau	GSE333358	limma-trend (quantile)	8	8	16	1182	793	1	0.001		yes
+1	mouse__STR__NIC__Nic-withdrawal	GSE280738__c1	STR	Nic-withdrawal	GSE280738	limma-trend (quantile)	3	3	6	566	566	24	0.042		yes
+1	mouse__WB__AD__Amyloid	GSE104514__c4	WB	Amyloid	GSE104514	limma-trend	6	6	12	1080	379	0	0.0		yes
+1	mouse__WB__NIC__Smoke	GSE107962__c1	WB	Smoke	GSE107962	limma-trend (quantile)	2	2	4	998	974	0	0.0		yes
+1	mouse__WB-microglia__AD__Tau	GSE122663__c1	WB-microglia	Tau	GSE122663	voom	8	10	17.78	515	515	0	0.0		yes
+1	rat__HIP__AD__Abeta-inj	GSE129053__c1	HIP	Abeta-inj	GSE129053	limma-trend (quantile)	3	3	6	547	547	341	0.623	MANY_DE	yes
+2	mouse__CORTEX__AD__AD-all	GSE89983__c2	CTX	Tau	GSE89983	limma-trend	33	34	66.99	635	635	32	0.05		yes
+2	mouse__CORTEX__AD__AD-all	GSE194137__c1	CTX	Amyloid	GSE194137	voom	12	12	24	381	381	2	0.005		yes
+2	mouse__CORTEX__AD__AD-all	GSE333358__c1	PFC	Tau	GSE333358	limma-trend (quantile)	8	8	16	1182	793	1	0.001		yes
+2	mouse__CORTEX__AD__AD-all	GSE104514__c3	CTX	Amyloid	GSE104514	limma-trend	6	6	12	1080	379	0	0.0		yes
+2	mouse__CORTEX__AD__AD-all	GSE132177__c2	CTX	Amyloid	GSE132177	voom	6	6	12	529	524	0	0.0		yes
+2	mouse__CORTEX__AD__AD-all	GSE271276__c1	CTX	Amyloid	GSE271276	limma-trend (quantile)	3	3	6	425	409	0	0.0		yes
+2	mouse__CORTEX__AD__AD-all	GSE55589__c1	CTX	Amyloid	GSE55589	voom	2	2	4	623	609	0	0.0		yes
+2	mouse__CORTEX__AD__Amyloid	GSE194137__c1	CTX	Amyloid	GSE194137	voom	12	12	24	381	381	2	0.005		yes
+2	mouse__CORTEX__AD__Amyloid	GSE104514__c3	CTX	Amyloid	GSE104514	limma-trend	6	6	12	1080	379	0	0.0		yes
+2	mouse__CORTEX__AD__Amyloid	GSE132177__c2	CTX	Amyloid	GSE132177	voom	6	6	12	529	524	0	0.0		yes
+2	mouse__CORTEX__AD__Amyloid	GSE271276__c1	CTX	Amyloid	GSE271276	limma-trend (quantile)	3	3	6	425	409	0	0.0		yes
+2	mouse__CORTEX__AD__Amyloid	GSE55589__c1	CTX	Amyloid	GSE55589	voom	2	2	4	623	609	0	0.0		yes
+2	mouse__CORTEX__AD__Tau	GSE89983__c2	CTX	Tau	GSE89983	limma-trend	33	34	66.99	635	635	32	0.05		yes
+2	mouse__CORTEX__AD__Tau	GSE333358__c1	PFC	Tau	GSE333358	limma-trend (quantile)	8	8	16	1182	793	1	0.001		yes
+2	mouse__HIPPOCAMPUS__AD__AD-all	GSE89983__c1	HIP	Tau	GSE89983	limma-trend	32	35	66.87	636	636	15	0.024		yes
+2	mouse__HIPPOCAMPUS__AD__AD-all	GSE110743__c2	HIP	Tau	GSE110743	limma-trend	24	24	48	480	480	95	0.198		yes
+2	mouse__HIPPOCAMPUS__AD__AD-all	GSE110743__c1	HIP	Amyloid	GSE110743	limma-trend	24	22	45.91	482	482	58	0.12		no (second cell of the same study)
+2	mouse__HIPPOCAMPUS__AD__AD-all	GSE149243__c2	HIP	Amyloid	GSE149243	voom	8	9	16.94	36	0	0	0.0		yes
+2	mouse__HIPPOCAMPUS__AD__AD-all	GSE52023__c1	HIP	Amyloid	GSE52023	limma-trend (quantile)	4	4	8	350	342	3	0.009		yes
+2	mouse__HIPPOCAMPUS__AD__AD-all	GSE106945__c1	HIP	Tau	GSE106945	limma-trend (quantile)	3	3	6	504	491	64	0.127		yes
+2	mouse__HIPPOCAMPUS__AD__AD-all	GSE138382__c1	HIP	Amyloid	GSE138382	limma-trend (quantile)	3	3	6	857	848	0	0.0		yes
+2	mouse__HIPPOCAMPUS__AD__AD-all	GSE166393__c2	HIP	Amyloid	GSE166393	voom	3	3	6	703	703	0	0.0		yes
+2	mouse__HIPPOCAMPUS__AD__AD-all	GSE213122__c1	HIP	Tau	GSE213122	limma-trend (quantile)	3	3	6	494	487	0	0.0		yes
+2	mouse__HIPPOCAMPUS__AD__AD-all	GSE271276__c2	HIP	Amyloid	GSE271276	limma-trend (quantile)	3	3	6	432	412	0	0.0		yes
+2	mouse__HIPPOCAMPUS__AD__AD-all	GSE106946__c1	HIP	Tau	GSE106946	limma-trend (quantile)	2	4	5.33	538	520	0	0.0		yes
+2	mouse__HIPPOCAMPUS__AD__Amyloid	GSE110743__c1	HIP	Amyloid	GSE110743	limma-trend	24	22	45.91	482	482	58	0.12		yes
+2	mouse__HIPPOCAMPUS__AD__Amyloid	GSE149243__c2	HIP	Amyloid	GSE149243	voom	8	9	16.94	36	0	0	0.0		yes
+2	mouse__HIPPOCAMPUS__AD__Amyloid	GSE52023__c1	HIP	Amyloid	GSE52023	limma-trend (quantile)	4	4	8	350	342	3	0.009		yes
+2	mouse__HIPPOCAMPUS__AD__Amyloid	GSE138382__c1	HIP	Amyloid	GSE138382	limma-trend (quantile)	3	3	6	857	848	0	0.0		yes
+2	mouse__HIPPOCAMPUS__AD__Amyloid	GSE166393__c2	HIP	Amyloid	GSE166393	voom	3	3	6	703	703	0	0.0		yes
+2	mouse__HIPPOCAMPUS__AD__Amyloid	GSE271276__c2	HIP	Amyloid	GSE271276	limma-trend (quantile)	3	3	6	432	412	0	0.0		yes
+2	mouse__HIPPOCAMPUS__AD__Tau	GSE89983__c1	HIP	Tau	GSE89983	limma-trend	32	35	66.87	636	636	15	0.024		yes
+2	mouse__HIPPOCAMPUS__AD__Tau	GSE110743__c2	HIP	Tau	GSE110743	limma-trend	24	24	48	480	480	95	0.198		yes
+2	mouse__HIPPOCAMPUS__AD__Tau	GSE106945__c1	HIP	Tau	GSE106945	limma-trend (quantile)	3	3	6	504	491	64	0.127		yes
+2	mouse__HIPPOCAMPUS__AD__Tau	GSE213122__c1	HIP	Tau	GSE213122	limma-trend (quantile)	3	3	6	494	487	0	0.0		yes
+2	mouse__HIPPOCAMPUS__AD__Tau	GSE106946__c1	HIP	Tau	GSE106946	limma-trend (quantile)	2	4	5.33	538	520	0	0.0		yes
+2	mouse__MIDBRAIN-BRAINSTEM__AD__AD-all	GSE89983__c4	BS	Tau	GSE89983	limma-trend	35	35	70	633	633	6	0.009		yes
+2	mouse__MIDBRAIN-BRAINSTEM__AD__Tau	GSE89983__c4	BS	Tau	GSE89983	limma-trend	35	35	70	633	633	6	0.009		yes
+2	mouse__STRIATUM__NIC__chronic	GSE117069__c12	NAc	Nic-repeated	GSE117069	limma-trend (quantile)	5	5	10	952	952	0	0.0		yes
+2	mouse__STRIATUM__NIC__withdrawal	GSE117069__c15	NAc	Nic-withdrawal	GSE117069	limma-trend (quantile)	5	5	10	915	915	1	0.001		yes
+2	mouse__STRIATUM__NIC__withdrawal	GSE117069__c18	NAc	Nic-withdrawal	GSE117069	limma-trend (quantile)	5	5	10	1044	1044	2	0.002		no (second cell of the same study)
+2	mouse__STRIATUM__NIC__withdrawal	GSE280738__c1	STR	Nic-withdrawal	GSE280738	limma-trend (quantile)	3	3	6	566	566	24	0.042		yes
+2	mouse__WHOLEBRAIN__AD__AD-all	GSE104514__c4	WB	Amyloid	GSE104514	limma-trend	6	6	12	1080	379	0	0.0		yes
+2	mouse__WHOLEBRAIN__AD__Amyloid	GSE104514__c4	WB	Amyloid	GSE104514	limma-trend	6	6	12	1080	379	0	0.0		yes
+2	rat__HIPPOCAMPUS__AD__AD-all	GSE129053__c1	HIP	Abeta-inj	GSE129053	limma-trend (quantile)	3	3	6	547	547	341	0.623	MANY_DE	yes
+2	rat__HIPPOCAMPUS__AD__Abeta-inj	GSE129053__c1	HIP	Abeta-inj	GSE129053	limma-trend (quantile)	3	3	6	547	547	341	0.623	MANY_DE	yes
+3	mouse__BRAIN__AD__AD-all	GSE89983__c3	CB	Tau	GSE89983	limma-trend	36	36	72	629	629	11	0.017		yes
+3	mouse__BRAIN__AD__AD-all	GSE89983__c4	BS	Tau	GSE89983	limma-trend	35	35	70	633	633	6	0.009		no (second cell of the same study)
+3	mouse__BRAIN__AD__AD-all	GSE89983__c2	CTX	Tau	GSE89983	limma-trend	33	34	66.99	635	635	32	0.05		no (second cell of the same study)
+3	mouse__BRAIN__AD__AD-all	GSE89983__c1	HIP	Tau	GSE89983	limma-trend	32	35	66.87	636	636	15	0.024		no (second cell of the same study)
+3	mouse__BRAIN__AD__AD-all	GSE110743__c2	HIP	Tau	GSE110743	limma-trend	24	24	48	480	480	95	0.198		yes
+3	mouse__BRAIN__AD__AD-all	GSE110743__c1	HIP	Amyloid	GSE110743	limma-trend	24	22	45.91	482	482	58	0.12		no (second cell of the same study)
+3	mouse__BRAIN__AD__AD-all	GSE194137__c1	CTX	Amyloid	GSE194137	voom	12	12	24	381	381	2	0.005		yes
+3	mouse__BRAIN__AD__AD-all	GSE122663__c1	WB-microglia	Tau	GSE122663	voom	8	10	17.78	515	515	0	0.0		yes
+3	mouse__BRAIN__AD__AD-all	GSE149243__c2	HIP	Amyloid	GSE149243	voom	8	9	16.94	36	0	0	0.0		yes
+3	mouse__BRAIN__AD__AD-all	GSE333358__c1	PFC	Tau	GSE333358	limma-trend (quantile)	8	8	16	1182	793	1	0.001		yes
+3	mouse__BRAIN__AD__AD-all	GSE104514__c3	CTX	Amyloid	GSE104514	limma-trend	6	6	12	1080	379	0	0.0		yes
+3	mouse__BRAIN__AD__AD-all	GSE132177__c2	CTX	Amyloid	GSE132177	voom	6	6	12	529	524	0	0.0		yes
+3	mouse__BRAIN__AD__AD-all	GSE104514__c4	WB	Amyloid	GSE104514	limma-trend	6	6	12	1080	379	0	0.0		no (second cell of the same study)
+3	mouse__BRAIN__AD__AD-all	GSE52023__c1	HIP	Amyloid	GSE52023	limma-trend (quantile)	4	4	8	350	342	3	0.009		yes
+3	mouse__BRAIN__AD__AD-all	GSE106945__c1	HIP	Tau	GSE106945	limma-trend (quantile)	3	3	6	504	491	64	0.127		yes
+3	mouse__BRAIN__AD__AD-all	GSE138382__c1	HIP	Amyloid	GSE138382	limma-trend (quantile)	3	3	6	857	848	0	0.0		yes
+3	mouse__BRAIN__AD__AD-all	GSE166393__c2	HIP	Amyloid	GSE166393	voom	3	3	6	703	703	0	0.0		yes
+3	mouse__BRAIN__AD__AD-all	GSE213122__c1	HIP	Tau	GSE213122	limma-trend (quantile)	3	3	6	494	487	0	0.0		yes
+3	mouse__BRAIN__AD__AD-all	GSE271276__c2	HIP	Amyloid	GSE271276	limma-trend (quantile)	3	3	6	432	412	0	0.0		yes
+3	mouse__BRAIN__AD__AD-all	GSE271276__c1	CTX	Amyloid	GSE271276	limma-trend (quantile)	3	3	6	425	409	0	0.0		no (second cell of the same study)
+3	mouse__BRAIN__AD__AD-all	GSE106946__c1	HIP	Tau	GSE106946	limma-trend (quantile)	2	4	5.33	538	520	0	0.0		yes
+3	mouse__BRAIN__AD__AD-all	GSE55589__c1	CTX	Amyloid	GSE55589	voom	2	2	4	623	609	0	0.0		yes
+3	mouse__BRAIN__AD__Amyloid	GSE110743__c1	HIP	Amyloid	GSE110743	limma-trend	24	22	45.91	482	482	58	0.12		yes
+3	mouse__BRAIN__AD__Amyloid	GSE194137__c1	CTX	Amyloid	GSE194137	voom	12	12	24	381	381	2	0.005		yes
+3	mouse__BRAIN__AD__Amyloid	GSE149243__c2	HIP	Amyloid	GSE149243	voom	8	9	16.94	36	0	0	0.0		yes
+3	mouse__BRAIN__AD__Amyloid	GSE104514__c3	CTX	Amyloid	GSE104514	limma-trend	6	6	12	1080	379	0	0.0		yes
+3	mouse__BRAIN__AD__Amyloid	GSE132177__c2	CTX	Amyloid	GSE132177	voom	6	6	12	529	524	0	0.0		yes
+3	mouse__BRAIN__AD__Amyloid	GSE104514__c4	WB	Amyloid	GSE104514	limma-trend	6	6	12	1080	379	0	0.0		no (second cell of the same study)
+3	mouse__BRAIN__AD__Amyloid	GSE52023__c1	HIP	Amyloid	GSE52023	limma-trend (quantile)	4	4	8	350	342	3	0.009		yes
+3	mouse__BRAIN__AD__Amyloid	GSE138382__c1	HIP	Amyloid	GSE138382	limma-trend (quantile)	3	3	6	857	848	0	0.0		yes
+3	mouse__BRAIN__AD__Amyloid	GSE166393__c2	HIP	Amyloid	GSE166393	voom	3	3	6	703	703	0	0.0		yes
+3	mouse__BRAIN__AD__Amyloid	GSE271276__c2	HIP	Amyloid	GSE271276	limma-trend (quantile)	3	3	6	432	412	0	0.0		yes
+3	mouse__BRAIN__AD__Amyloid	GSE271276__c1	CTX	Amyloid	GSE271276	limma-trend (quantile)	3	3	6	425	409	0	0.0		no (second cell of the same study)
+3	mouse__BRAIN__AD__Amyloid	GSE55589__c1	CTX	Amyloid	GSE55589	voom	2	2	4	623	609	0	0.0		yes
+3	mouse__BRAIN__AD__Tau	GSE89983__c3	CB	Tau	GSE89983	limma-trend	36	36	72	629	629	11	0.017		yes
+3	mouse__BRAIN__AD__Tau	GSE89983__c4	BS	Tau	GSE89983	limma-trend	35	35	70	633	633	6	0.009		no (second cell of the same study)
+3	mouse__BRAIN__AD__Tau	GSE89983__c2	CTX	Tau	GSE89983	limma-trend	33	34	66.99	635	635	32	0.05		no (second cell of the same study)
+3	mouse__BRAIN__AD__Tau	GSE89983__c1	HIP	Tau	GSE89983	limma-trend	32	35	66.87	636	636	15	0.024		no (second cell of the same study)
+3	mouse__BRAIN__AD__Tau	GSE110743__c2	HIP	Tau	GSE110743	limma-trend	24	24	48	480	480	95	0.198		yes
+3	mouse__BRAIN__AD__Tau	GSE122663__c1	WB-microglia	Tau	GSE122663	voom	8	10	17.78	515	515	0	0.0		yes
+3	mouse__BRAIN__AD__Tau	GSE333358__c1	PFC	Tau	GSE333358	limma-trend (quantile)	8	8	16	1182	793	1	0.001		yes
+3	mouse__BRAIN__AD__Tau	GSE106945__c1	HIP	Tau	GSE106945	limma-trend (quantile)	3	3	6	504	491	64	0.127		yes
+3	mouse__BRAIN__AD__Tau	GSE213122__c1	HIP	Tau	GSE213122	limma-trend (quantile)	3	3	6	494	487	0	0.0		yes
+3	mouse__BRAIN__AD__Tau	GSE106946__c1	HIP	Tau	GSE106946	limma-trend (quantile)	2	4	5.33	538	520	0	0.0		yes
+3	mouse__BRAIN__NIC__chronic	GSE117069__c12	NAc	Nic-repeated	GSE117069	limma-trend (quantile)	5	5	10	952	952	0	0.0		yes
+3	mouse__BRAIN__NIC__chronic	GSE117069__c11	IPN	Nic-repeated	GSE117069	limma-trend (quantile)	5	5	10	957	957	0	0.0		no (second cell of the same study)
+3	mouse__BRAIN__NIC__chronic	GSE117069__c10	MHb	Nic-repeated	GSE117069	limma-trend (quantile)	5	5	10	832	832	0	0.0		no (second cell of the same study)
+3	mouse__BRAIN__NIC__withdrawal	GSE117069__c15	NAc	Nic-withdrawal	GSE117069	limma-trend (quantile)	5	5	10	915	915	1	0.001		yes
+3	mouse__BRAIN__NIC__withdrawal	GSE117069__c18	NAc	Nic-withdrawal	GSE117069	limma-trend (quantile)	5	5	10	1044	1044	2	0.002		no (second cell of the same study)
+3	mouse__BRAIN__NIC__withdrawal	GSE117069__c14	IPN	Nic-withdrawal	GSE117069	limma-trend (quantile)	5	5	10	1017	1017	88	0.087		no (second cell of the same study)
+3	mouse__BRAIN__NIC__withdrawal	GSE117069__c17	IPN	Nic-withdrawal	GSE117069	limma-trend (quantile)	5	5	10	1034	1034	0	0.0		no (second cell of the same study)
+3	mouse__BRAIN__NIC__withdrawal	GSE117069__c13	MHb	Nic-withdrawal	GSE117069	limma-trend (quantile)	5	5	10	918	918	26	0.028		no (second cell of the same study)
+3	mouse__BRAIN__NIC__withdrawal	GSE117069__c16	MHb	Nic-withdrawal	GSE117069	limma-trend (quantile)	5	5	10	1039	1039	0	0.0		no (second cell of the same study)
+3	mouse__BRAIN__NIC__withdrawal	GSE280738__c1	STR	Nic-withdrawal	GSE280738	limma-trend (quantile)	3	3	6	566	566	24	0.042		yes
+3	rat__BRAIN__AD__AD-all	GSE129053__c1	HIP	Abeta-inj	GSE129053	limma-trend (quantile)	3	3	6	547	547	341	0.623	MANY_DE	yes
+3	rat__BRAIN__AD__Abeta-inj	GSE129053__c1	HIP	Abeta-inj	GSE129053	limma-trend (quantile)	3	3	6	547	547	341	0.623	MANY_DE	yes

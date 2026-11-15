@@ -1,0 +1,38 @@
+Family	Module	Module_genes	AD_t	AD_associated	Preserved	Experiments_tested	miRNAs_tested	miRNAs_called	Called_in_2plus	Called_brain	Top_miRNAs
+HIPPOCAMPUS	HIPPOCAMPUS_M1	2246	19.651	True	True	12	412	2	0	0	mmu-miR-34a-5p (1.1x, 719; 1/5); mmu-miR-10a-5p (1.3x, 143; 1/3)
+HIPPOCAMPUS	HIPPOCAMPUS_M2	1416	-4.551	True	True	12	412	9	0	0	mmu-miR-30d-5p (1.3x, 201; 1/7); mmu-miR-30b-5p (1.5x, 101; 1/5); mmu-miR-30c-5p (1.5x, 104; 1/5); mmu-miR-30e-5p (1.3x, 157; 1/5); mmu-miR-30a-5p (1.2x, 209; 1/7); mmu-miR-19b-3p (1.1x, 594; 1/7)
+HIPPOCAMPUS	HIPPOCAMPUS_M3	1242	-2.091	False	False	12	412	2	0	0	mmu-miR-652-3p (2.0x, 37; 1/3); mmu-miR-15a-5p (1.2x, 291; 1/8)
+HIPPOCAMPUS	HIPPOCAMPUS_M4	1070	3.461	True	True	12	412	1	0	1	mmu-miR-124-3p (1.5x, 67; 1/3 B)
+HIPPOCAMPUS	HIPPOCAMPUS_M5	866	-2.21	True	True	12	412	2	0	0	mmu-miR-151-3p (1.6x, 55; 1/4); mmu-miR-142a-5p (1.1x, 330; 1/6)
+HIPPOCAMPUS	HIPPOCAMPUS_M6	853	-0.082	False	False	12	412	1	0	0	mmu-miR-23a-3p (1.2x, 232; 1/6)
+HIPPOCAMPUS	HIPPOCAMPUS_M7	652	-7.835	True	False	12	412	0	0	0	
+HIPPOCAMPUS	HIPPOCAMPUS_M8	568	-0.371	False	True	12	412	1	0	0	mmu-miR-12181-5p (6.1x, 5; 1/2)
+HIPPOCAMPUS	HIPPOCAMPUS_M9	517	-1.616	False	True	12	412	3	0	0	mmu-miR-762 (2.0x, 39; 1/1); mmu-miR-122-5p (1.5x, 81; 1/1); mmu-miR-30c-1-3p (1.5x, 65; 1/2)
+HIPPOCAMPUS	HIPPOCAMPUS_M10	440	1.863	False	True	11	412	1	0	0	mmu-miR-322-5p (1.3x, 108; 1/7)
+HIPPOCAMPUS	HIPPOCAMPUS_M11	365	-0.997	False	False	11	412	1	0	0	mmu-miR-5099 (6.6x, 6; 1/2)
+HIPPOCAMPUS	HIPPOCAMPUS_M12	314	-4.263	True	True	11	412	0	0	0	
+HIPPOCAMPUS	HIPPOCAMPUS_M13	196	-7.277	True	False	11	412	3	0	0	mmu-miR-130b-3p (8.5x, 6; 1/4); mmu-miR-23a-3p (1.8x, 38; 1/6); mmu-let-7b-3p (3.4x, 9; 1/3)
+HIPPOCAMPUS	HIPPOCAMPUS_M14	183	3.404	True	True	7	343	0	0	0	
+HIPPOCAMPUS	HIPPOCAMPUS_M15	146	-5.056	True	False	9	412	0	0	0	
+CORTEX	CORTEX_M1	3527	-1.13	False	False	12	414	8	0	0	mmu-miR-142a-5p (1.1x, 777; 1/6); mmu-miR-30b-5p (1.3x, 211; 1/5); mmu-miR-30c-5p (1.3x, 222; 1/5); mmu-miR-30e-5p (1.2x, 352; 1/6); mmu-let-7b-3p (1.3x, 118; 1/3); mmu-miR-467f (1.3x, 105; 1/2)
+CORTEX	CORTEX_M2	1940	-0.669	False	False	12	414	3	0	0	mmu-let-7g-5p (2.1x, 31; 1/7); mmu-miR-34c-5p (1.4x, 102; 1/3); mmu-miR-322-5p (1.1x, 816; 1/7)
+CORTEX	CORTEX_M3	1597	-0.037	False	True	12	414	1	0	0	mmu-miR-1249-3p (4.3x, 7; 1/1)
+CORTEX	CORTEX_M4	1587	-0.287	False	False	12	414	2	0	0	mmu-let-7e-5p (1.1x, 374; 1/7); mmu-miR-17-3p (1.9x, 33; 1/2)
+CORTEX	CORTEX_M5	1144	-0.568	False	True	12	414	3	1	0	mmu-miR-26a-5p (1.1x, 320; 2/9); mmu-miR-194-5p (1.6x, 88; 1/3); mmu-miR-26b-5p (1.2x, 295; 1/8)
+CORTEX	CORTEX_M6	1112	-0.078	False	True	11	414	3	0	0	mmu-miR-92a-3p (1.6x, 69; 1/9); mmu-let-7f-2-3p (1.9x, 33; 1/3); mmu-miR-7006-5p (4.5x, 6; 1/2)
+CORTEX	CORTEX_M7	755	-1.064	False	False	12	414	5	0	0	mmu-miR-26a-5p (1.3x, 137; 1/9); mmu-miR-30a-5p (1.2x, 248; 1/7); mmu-miR-30d-5p (1.2x, 232; 1/7); mmu-miR-421-3p (2.6x, 20; 1/3); mmu-miR-106b-5p (5.0x, 6; 1/6)
+CORTEX	CORTEX_M8	708	-0.042	False	False	12	414	0	0	0	
+CORTEX	CORTEX_M9	691	12.712	True	True	11	414	1	0	0	mmu-miR-34a-5p (1.1x, 287; 1/5)
+CORTEX	CORTEX_M10	303	0.188	False	True	9	413	0	0	0	
+CORTEX	CORTEX_M11	271	-1.187	False	False	11	414	0	0	0	
+CORTEX	CORTEX_M12	246	2.893	True	False	11	414	0	0	0	
+CORTEX	CORTEX_M13	199	5.4	True	True	9	413	0	0	0	
+CORTEX	CORTEX_M14	197	-1.056	False	False	6	344	0	0	0	
+CORTEX	CORTEX_M15	167	-1.084	False	False	11	414	1	0	0	mmu-miR-330-5p (4.3x, 7; 1/1)
+CORTEX	CORTEX_M16	150	-1.385	False	True	1	153	0	0	0	
+CORTEX	CORTEX_M17	146	-0.858	False	False	10	414	0	0	0	
+CORTEX	CORTEX_M18	138	-2.055	False	False	6	344	1	0	0	mmu-miR-143-3p (5.3x, 6; 1/2)
+CORTEX	CORTEX_M19	127	7.456	True	True	9	413	0	0	0	
+CORTEX	CORTEX_M20	75	-2.28	False	False	1	137	0	0	0	
+CORTEX	CORTEX_M21	64	-0.357	False	True	6	344	0	0	0	
+CORTEX	CORTEX_M22	50	-0.03	False	True	0	0	0	0	0	

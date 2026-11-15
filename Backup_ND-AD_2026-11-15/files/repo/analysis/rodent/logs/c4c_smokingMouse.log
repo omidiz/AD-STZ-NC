@@ -1,0 +1,45 @@
+smokingMouse records:
+      id                                 title
+1 EH8313         rse_gene_mouse_RNAseq_nic-smo
+2 EH8314           rse_tx_mouse_RNAseq_nic-smo
+3 EH8315           rse_jx_mouse_RNAseq_nic-smo
+4 EH8316         rse_exon_mouse_RNAseq_nic-smo
+5 EH8317 de_genes_prenatal_human_brain_smoking
+6 EH8318    de_genes_adult_human_brain_smoking
+smokingMouse not installed.
+  Full functionality, documentation, and loading of data might not be possible without installing
+downloading 1 resources
+retrieving 1 resource
+loading from cache
+
+colData columns: SAMPLE_ID, FQCbasicStats, perBaseQual, perTileQual, perSeqQual, perBaseContent, GCcontent, Ncontent, SeqLengthDist, SeqDuplication, OverrepSeqs, AdapterContent, KmerContent, SeqLength_R1, percentGC_R1, phred15.19_R1, phred65.69_R1, phred115.119_R1, phred150.151_R1, phredGT30_R1, phredGT35_R1, Adapter65.69_R1, Adapter100.104_R1, Adapter140_R1, SeqLength_R2, percentGC_R2, phred15.19_R2, phred65.69_R2, phred115.119_R2, phred150.151_R2, phredGT30_R2, phredGT35_R2, Adapter65.69_R2, Adapter100.104_R2, Adapter140_R2, ERCCsumLogErr, bamFile, trimmed, numReads, numMapped, numUnmapped, overallMapRate, concordMapRate, totalMapped, mitoMapped, mitoRate, totalAssignedGene, rRNA_rate, Tissue, Age, Sex, Expt, Group, Pregnant, plate, location, concentration, medium, date, Pregnancy, flowcell, sum, detected, subsets_Mito_sum, subsets_Mito_detected, subsets_Mito_percent, subsets_Ribo_sum, subsets_Ribo_detected, subsets_Ribo_percent, retained_after_QC_sample_filtering, retained_after_manual_sample_filtering 
+
+adult brain samples by experiment and group:
+          
+           control experimental
+  nicotine      11           12
+  smoking       12           12
+                  Cell_id Genes
+3       PMID_39289039__c1 40853
+4       PMID_39289039__c2 40853
+5 SUPP_eLife24771-HIP__c1 22497
+6       PMID_39545064__c1 20057
+7           GSE293440__c1 56748
+1       PMID_39574597__c1 55401
+2       PMID_39574597__c2 55401
+                                                     Example_IDs N_data   Kind
+3                      0610005C13Rik;0610006L08Rik;0610009B22Rik    6v6 counts
+4                      0610005C13Rik;0610006L08Rik;0610009B22Rik    6v6 counts
+5                      0610005C13Rik;0610007N19Rik;0610007P14Rik    8v7 values
+6       ENSRNOG00000018735;ENSRNOG00000032844;ENSRNOG00000046834    4v4 counts
+7       ENSMUSG00000064351;ENSMUSG00000064341;ENSMUSG00000064370  28v30 values
+1 ENSMUSG00000102693.1;ENSMUSG00000064842.1;ENSMUSG00000051951.5  11v12 counts
+2 ENSMUSG00000102693.1;ENSMUSG00000064842.1;ENSMUSG00000051951.5  12v12 counts
+  Lib_median       Status
+3   21125176        ready
+4   19994897        ready
+5     993593 ready-values
+6    9839736        ready
+7     238826 ready-values
+1   30845870        ready
+2   28833260        ready

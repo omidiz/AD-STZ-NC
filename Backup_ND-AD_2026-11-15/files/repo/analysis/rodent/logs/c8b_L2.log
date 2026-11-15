@@ -1,0 +1,84 @@
+mouse__CORTEX__AD__AD-all                     sets= 403  axes p<0.05: 3  KEGG+hallmark FDR<0.05: 264
+mouse__CORTEX__AD__Abeta-inj                  sets= 404  axes p<0.05: 0  KEGG+hallmark FDR<0.05: 0
+mouse__CORTEX__AD__Amyloid                    sets= 402  axes p<0.05: 3  KEGG+hallmark FDR<0.05: 262
+mouse__CORTEX__AD__Combined                   sets= 404  axes p<0.05: 0  KEGG+hallmark FDR<0.05: 0
+mouse__CORTEX__AD__Tau                        sets= 403  axes p<0.05: 2  KEGG+hallmark FDR<0.05: 58
+mouse__CORTEX__NIC__chronic                   sets= 400  axes p<0.05: 0  KEGG+hallmark FDR<0.05: 0
+mouse__CORTEX__NIC__withdrawal                sets= 402  axes p<0.05: 0  KEGG+hallmark FDR<0.05: 0
+mouse__HIPPOCAMPUS__AD__AD-all                sets= 403  axes p<0.05: 4  KEGG+hallmark FDR<0.05: 310
+mouse__HIPPOCAMPUS__AD__Abeta-inj             sets= 404  axes p<0.05: 1  KEGG+hallmark FDR<0.05: 0
+mouse__HIPPOCAMPUS__AD__Amyloid               sets= 403  axes p<0.05: 3  KEGG+hallmark FDR<0.05: 286
+mouse__HIPPOCAMPUS__AD__Combined              sets= 404  axes p<0.05: 2  KEGG+hallmark FDR<0.05: 65
+mouse__HIPPOCAMPUS__AD__ICV-STZ               sets= 404  axes p<0.05: 0  KEGG+hallmark FDR<0.05: 0
+mouse__HIPPOCAMPUS__AD__Tau                   sets= 403  axes p<0.05: 4  KEGG+hallmark FDR<0.05: 262
+mouse__HIPPOCAMPUS__AD__Tau-seed              sets= 402  axes p<0.05: 1  KEGG+hallmark FDR<0.05: 0
+mouse__HIPPOCAMPUS__NIC__chronic              sets= 400  axes p<0.05: 0  KEGG+hallmark FDR<0.05: 0
+mouse__HIPPOCAMPUS__NIC__withdrawal           sets= 402  axes p<0.05: 0  KEGG+hallmark FDR<0.05: 0
+mouse__MIDBRAIN-BRAINSTEM__AD__AD-all         sets= 400  axes p<0.05: 0  KEGG+hallmark FDR<0.05: 0
+mouse__MIDBRAIN-BRAINSTEM__AD__Amyloid        sets= 382  axes p<0.05: 0  KEGG+hallmark FDR<0.05: 0
+mouse__MIDBRAIN-BRAINSTEM__AD__Tau            sets= 404  axes p<0.05: 0  KEGG+hallmark FDR<0.05: 0
+mouse__MIDBRAIN-BRAINSTEM__NIC__chronic       sets= 404  axes p<0.05: 1  KEGG+hallmark FDR<0.05: 0
+mouse__MIDBRAIN-BRAINSTEM__NIC__withdrawal    sets= 403  axes p<0.05: 0  KEGG+hallmark FDR<0.05: 0
+mouse__STRIATUM__AD__AD-all                   sets= 403  axes p<0.05: 0  KEGG+hallmark FDR<0.05: 0
+mouse__STRIATUM__AD__Amyloid                  sets= 403  axes p<0.05: 0  KEGG+hallmark FDR<0.05: 0
+mouse__STRIATUM__NIC__chronic                 sets= 401  axes p<0.05: 1  KEGG+hallmark FDR<0.05: 0
+mouse__STRIATUM__NIC__withdrawal              sets= 403  axes p<0.05: 0  KEGG+hallmark FDR<0.05: 0
+mouse__WHOLEBRAIN__AD__AD-all                 sets= 404  axes p<0.05: 2  KEGG+hallmark FDR<0.05: 131
+mouse__WHOLEBRAIN__AD__Amyloid                sets= 404  axes p<0.05: 0  KEGG+hallmark FDR<0.05: 102
+mouse__WHOLEBRAIN__AD__Combined               sets= 401  axes p<0.05: 1  KEGG+hallmark FDR<0.05: 0
+mouse__WHOLEBRAIN__AD__Tau                    sets= 404  axes p<0.05: 3  KEGG+hallmark FDR<0.05: 25
+mouse__WHOLEBRAIN__NIC__chronic               sets= 404  axes p<0.05: 0  KEGG+hallmark FDR<0.05: 0
+rat__CORTEX__NIC__chronic                     sets= 400  axes p<0.05: 0  KEGG+hallmark FDR<0.05: 0
+rat__HIPPOCAMPUS__AD__AD-all                  sets= 398  axes p<0.05: 0  KEGG+hallmark FDR<0.05: 6
+rat__HIPPOCAMPUS__AD__Abeta-inj               sets= 403  axes p<0.05: 0  KEGG+hallmark FDR<0.05: 0
+rat__HIPPOCAMPUS__AD__Amyloid                 sets= 399  axes p<0.05: 0  KEGG+hallmark FDR<0.05: 2
+rat__HIPPOCAMPUS__AD__ICV-STZ                 sets= 399  axes p<0.05: 2  KEGG+hallmark FDR<0.05: 61
+rat__HIPPOCAMPUS__NIC__chronic                sets= 400  axes p<0.05: 0  KEGG+hallmark FDR<0.05: 0
+rat__MIDBRAIN-BRAINSTEM__NIC__chronic         sets= 403  axes p<0.05: 0  KEGG+hallmark FDR<0.05: 0
+rat__STRIATUM__NIC__chronic                   sets= 400  axes p<0.05: 2  KEGG+hallmark FDR<0.05: 1
+rat__WHOLEBRAIN__NIC__chronic                 sets= 345  axes p<0.05: 0  KEGG+hallmark FDR<0.05: 0
+mouse__CORTEX__NIC__chronic__x__AD-all                               axes min p_conj=0.437  sets FDR<0.05:   0  rho=-0.299
+mouse__CORTEX__NIC__chronic__x__Abeta-inj                            axes min p_conj=0.663  sets FDR<0.05:   0  rho=-0.154
+mouse__CORTEX__NIC__chronic__x__Amyloid                              axes min p_conj=0.437  sets FDR<0.05:   0  rho=-0.300
+mouse__CORTEX__NIC__chronic__x__Combined                             axes min p_conj=0.546  sets FDR<0.05:   0  rho=-0.247
+mouse__CORTEX__NIC__chronic__x__Tau                                  axes min p_conj=0.437  sets FDR<0.05:   0  rho=-0.218
+mouse__CORTEX__NIC__withdrawal__x__AD-all                            axes min p_conj=0.0988  sets FDR<0.05:   0  rho=-0.304
+mouse__CORTEX__NIC__withdrawal__x__Abeta-inj                         axes min p_conj=0.663  sets FDR<0.05:   0  rho=-0.444
+mouse__CORTEX__NIC__withdrawal__x__Amyloid                           axes min p_conj=0.0988  sets FDR<0.05:   0  rho=-0.300
+mouse__CORTEX__NIC__withdrawal__x__Combined                          axes min p_conj=0.546  sets FDR<0.05:   0  rho=-0.266
+mouse__CORTEX__NIC__withdrawal__x__Tau                               axes min p_conj=0.0988  sets FDR<0.05:   0  rho=-0.191
+mouse__HIPPOCAMPUS__NIC__chronic__x__AD-all                          axes min p_conj=0.344  sets FDR<0.05:   0  rho=-0.109
+mouse__HIPPOCAMPUS__NIC__chronic__x__Abeta-inj                       axes min p_conj=0.344  sets FDR<0.05:   0  rho=-0.185
+mouse__HIPPOCAMPUS__NIC__chronic__x__Amyloid                         axes min p_conj=0.344  sets FDR<0.05:   0  rho=-0.103
+mouse__HIPPOCAMPUS__NIC__chronic__x__Combined                        axes min p_conj=0.344  sets FDR<0.05:   0  rho=-0.076
+mouse__HIPPOCAMPUS__NIC__chronic__x__ICV-STZ                         axes min p_conj=0.455  sets FDR<0.05:   0  rho=-0.293
+mouse__HIPPOCAMPUS__NIC__chronic__x__Tau                             axes min p_conj=0.344  sets FDR<0.05:   0  rho=-0.114
+mouse__HIPPOCAMPUS__NIC__chronic__x__Tau-seed                        axes min p_conj=0.374  sets FDR<0.05:   0  rho=-0.112
+mouse__HIPPOCAMPUS__NIC__withdrawal__x__AD-all                       axes min p_conj=0.314  sets FDR<0.05:   0  rho=0.180
+mouse__HIPPOCAMPUS__NIC__withdrawal__x__Abeta-inj                    axes min p_conj=0.706  sets FDR<0.05:   0  rho=0.062
+mouse__HIPPOCAMPUS__NIC__withdrawal__x__Amyloid                      axes min p_conj=0.314  sets FDR<0.05:   0  rho=0.164
+mouse__HIPPOCAMPUS__NIC__withdrawal__x__Combined                     axes min p_conj=0.314  sets FDR<0.05:   0  rho=0.162
+mouse__HIPPOCAMPUS__NIC__withdrawal__x__ICV-STZ                      axes min p_conj=0.46  sets FDR<0.05:   0  rho=-0.015
+mouse__HIPPOCAMPUS__NIC__withdrawal__x__Tau                          axes min p_conj=0.647  sets FDR<0.05:   0  rho=0.203
+mouse__HIPPOCAMPUS__NIC__withdrawal__x__Tau-seed                     axes min p_conj=0.314  sets FDR<0.05:   0  rho=0.136
+mouse__MIDBRAIN-BRAINSTEM__NIC__chronic__x__AD-all                   axes min p_conj=0.13  sets FDR<0.05:   0  rho=-0.330
+mouse__MIDBRAIN-BRAINSTEM__NIC__chronic__x__Amyloid                  axes min p_conj=0.109  sets FDR<0.05:   0  rho=-0.245
+mouse__MIDBRAIN-BRAINSTEM__NIC__chronic__x__Tau                      axes min p_conj=0.13  sets FDR<0.05:   0  rho=-0.305
+mouse__MIDBRAIN-BRAINSTEM__NIC__withdrawal__x__AD-all                axes min p_conj=0.666  sets FDR<0.05:   0  rho=0.269
+mouse__MIDBRAIN-BRAINSTEM__NIC__withdrawal__x__Amyloid               axes min p_conj=0.331  sets FDR<0.05:   0  rho=0.340
+mouse__MIDBRAIN-BRAINSTEM__NIC__withdrawal__x__Tau                   axes min p_conj=0.666  sets FDR<0.05:   0  rho=0.215
+mouse__STRIATUM__NIC__chronic__x__AD-all                             axes min p_conj=0.26  sets FDR<0.05:   0  rho=-0.007
+mouse__STRIATUM__NIC__chronic__x__Amyloid                            axes min p_conj=0.26  sets FDR<0.05:   0  rho=-0.007
+mouse__STRIATUM__NIC__withdrawal__x__AD-all                          axes min p_conj=0.26  sets FDR<0.05:   0  rho=0.170
+mouse__STRIATUM__NIC__withdrawal__x__Amyloid                         axes min p_conj=0.26  sets FDR<0.05:   0  rho=0.170
+mouse__WHOLEBRAIN__NIC__chronic__x__AD-all                           axes min p_conj=0.089  sets FDR<0.05:   0  rho=0.449
+mouse__WHOLEBRAIN__NIC__chronic__x__Amyloid                          axes min p_conj=0.295  sets FDR<0.05:   0  rho=0.319
+mouse__WHOLEBRAIN__NIC__chronic__x__Combined                         axes min p_conj=0.089  sets FDR<0.05:   0  rho=0.422
+mouse__WHOLEBRAIN__NIC__chronic__x__Tau                              axes min p_conj=0.089  sets FDR<0.05:   0  rho=0.562
+rat__HIPPOCAMPUS__NIC__chronic__x__AD-all                            axes min p_conj=0.0607  sets FDR<0.05:   0  rho=0.376
+rat__HIPPOCAMPUS__NIC__chronic__x__Abeta-inj                         axes min p_conj=0.172  sets FDR<0.05:   0  rho=0.321
+rat__HIPPOCAMPUS__NIC__chronic__x__Amyloid                           axes min p_conj=0.416  sets FDR<0.05:   0  rho=-0.152
+rat__HIPPOCAMPUS__NIC__chronic__x__ICV-STZ                           axes min p_conj=0.0532  sets FDR<0.05:   0  rho=0.506
+
+F2: 210 axis x pair tests in 42 pairs; Holm (all) < 0.05: 0; Holm inside the pair < 0.05: 0; nominal p_conj < 0.05: 0
+Written: /kaggle/temp/AD-STZ-NC/analysis/rodent/C8b_F2_axes.tsv, C8b_axes_signatures.tsv, C8b_pathway_pairs.tsv, C8b_pathway_hits.tsv, C8b_pathway_signatures.tsv

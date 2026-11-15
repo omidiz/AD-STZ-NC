@@ -1,0 +1,2 @@
+Cell_id	Record	Species	Tissue	Class	n_control	n_case	Genes	Mapped_median	Mapped_min	Flag	Source	Status	Date
+GSE333191__c1	GSE333191	Mus musculus	PFC	Tau	8	8	33679	92.1	88.7		FASTQ (ENA), salmon 1.10 + Ensembl 112, lengthScaledTPM	ready	2026-11-11

@@ -1,0 +1,15 @@
+08:12:55 salmon 1.10.0
+08:12:55 26 samples still to quantify in 2 unfinished cells; this notebook (p123_s4of9): 2
+08:12:58 building salmon index rat
+08:14:44 index ready rat
+08:35:28 CRA007157::NIC3-NAC                      done mapped 77.24% 666 s  [1/2 samples, 0.4 h]
+08:46:52 CRA007157::SAL2-NAC                      done mapped 78.64% 679 s  [2/2 samples, 0.6 h]
+To https://github.com/omidiz/AD-STZ-NC.git
+ ! [rejected]        protocol-nd-ad-v1 -> protocol-nd-ad-v1 (fetch first)
+error: failed to push some refs to 'https://github.com/omidiz/AD-STZ-NC.git'
+hint: Updates were rejected because the remote contains work that you do not
+hint: have locally. This is usually caused by another repository pushing to
+hint: the same ref. If you want to integrate the remote changes, use
+hint: 'git pull' before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.
+08:47:04 finished: 2 of 2 samples of this notebook quantified

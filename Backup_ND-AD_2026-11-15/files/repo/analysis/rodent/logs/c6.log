@@ -1,0 +1,36 @@
+263 primary cells; flagged: 26
+         Cell_id                       Signature Used     n  DE_share Markers_mean_t  Rho_with_others           Flags
+   GSE234109__c1       mouse__CTX__AD__Abeta-inj  yes   8v8     0.000           3.66           -0.117        OPPOSITE
+   GSE146400__c1       mouse__CTX__AD__Abeta-inj  yes   4v5     0.001           0.09           -0.117        OPPOSITE
+   GSE261698__c1         mouse__CTX__AD__Amyloid  yes 23v24     0.521          16.72           -0.057         MANY_DE
+   GSE270100__c1         mouse__CTX__AD__Amyloid  yes   5v5     0.030           8.32           -0.119        OPPOSITE
+   GSE223840__c1             mouse__CTX__AD__Tau  yes 32v32     0.811           7.57            0.200         MANY_DE
+   GSE118523__c1             mouse__CTX__AD__Tau  yes   6v6     0.000           0.67           -0.114        OPPOSITE
+   GSE211162__c1             mouse__FCX__AD__Tau  yes   3v3     0.021           8.81           -0.055         SEXCONF
+   GSE119215__c1         mouse__HIP__AD__Amyloid  yes 71v88     0.538          29.78            0.867         MANY_DE
+   GSE263411__c1         mouse__HIP__AD__Amyloid  yes   3v3     0.000            3.6           -0.222        OPPOSITE
+   GSE327618__c1         mouse__HIP__AD__Amyloid  yes   3v3     0.647          23.93            0.553 SEXCONF;MANY_DE
+   GSE145907__c1         mouse__HIP__AD__Amyloid  yes   3v3     0.005           3.78           -0.104        OPPOSITE
+   GSE296390__c1         mouse__HIP__AD__Amyloid  yes   3v3     0.001           0.61           -0.068         SEXCONF
+   GSE109055__c1        mouse__HIP__AD__Combined  yes   4v4     0.038           2.25            0.166         SEXCONF
+   GSE227292__c1        mouse__HIP__AD__Combined  yes   3v3     0.000           -0.6           -0.129        OPPOSITE
+   GSE301092__c1             mouse__HIP__AD__Tau  yes  8v10     0.608          16.34            0.490         MANY_DE
+   GSE294331__c1        mouse__HIP__AD__Tau-seed  yes   3v3     0.000          -0.19           -0.190        OPPOSITE
+   GSE117069__c8 mouse__IPN__NIC__Nic-withdrawal   no   3v2     0.001            NaN           -0.392        OPPOSITE
+   GSE181547__c1   mouse__NAc__NIC__Nic-repeated  yes 12v11     0.000            NaN           -0.143        OPPOSITE
+PRJNA1533848__c9 mouse__NAc__NIC__Nic-withdrawal  yes   6v5     0.000            NaN           -0.410        OPPOSITE
+   GSE117069__c9 mouse__NAc__NIC__Nic-withdrawal  yes   5v5     0.071            NaN           -0.173        OPPOSITE
+   GSE117069__c6 mouse__NAc__NIC__Nic-withdrawal   no   5v4     0.055            NaN           -0.310        OPPOSITE
+   GSE211983__c1   mouse__PFC__NIC__Nic-repeated  yes   4v4     0.001            NaN              NaN         SEXCONF
+    GSE10908__c1          mouse__WB__AD__Amyloid  yes   3v3     0.463           -2.1            0.061    MARKERS_DOWN
+   GSE104249__c1          mouse__WB__AD__Amyloid  yes   3v3     0.001           6.98            0.124         SEXCONF
+   GSE165111__c2         mouse__WB__AD__Combined  yes   3v2     0.023          -0.69           -0.120        OPPOSITE
+   GSE129015__c1         rat__HIP__AD__Abeta-inj   no   3v3     0.017          -0.63           -0.116        OPPOSITE
+
+used cells with fewer than half of the rows mapped to genes: 3
+      Cell_id               Signature Genes_mapped Mapped_share
+GSE206562__c1 mouse__CTX__AD__Amyloid         9049        0.419
+ GSE87550__c1 mouse__CTX__AD__Amyloid        16368        0.492
+GSE206562__c2 mouse__HIP__AD__Amyloid         8984        0.418
+
+Written: /kaggle/temp/AD-STZ-NC/analysis/rodent/C6_audit.tsv

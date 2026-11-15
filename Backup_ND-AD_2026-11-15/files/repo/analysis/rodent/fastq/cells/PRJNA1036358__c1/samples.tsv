@@ -1,0 +1,11 @@
+Sample	Group	GSM	GEO_char	Runs	Percent_mapped
+FAD_Saline_01	case			SRR26705615	87.06
+FAD_Saline_02	case			SRR26705614	88.95
+FAD_Saline_03	case			SRR26705613	88.62
+FAD_Saline_04	case			SRR26705612	87.86
+FAD_Saline_05	case			SRR26705611	87.81
+WT_Saline_01	control			SRR26705623	85.63
+WT_Saline_02	control			SRR26705622	87.57
+WT_Saline_03	control			SRR26705621	85.36
+WT_Saline_04	control			SRR26705620	84.79
+WT_Saline_05	control			SRR26705619	87.01

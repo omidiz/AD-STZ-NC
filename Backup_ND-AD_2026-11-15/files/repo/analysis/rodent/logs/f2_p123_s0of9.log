@@ -1,0 +1,10 @@
+08:12:16 salmon 1.10.0
+08:12:16 26 samples still to quantify in 2 unfinished cells; this notebook (p123_s0of9): 5
+08:12:19 building salmon index rat
+08:14:09 index ready rat
+08:35:36 CRA007157::NIC4-NAC                      done mapped 76.25% 616 s  [1/5 samples, 0.4 h]
+08:46:49 CRA007157::NIC1-NAC                      done mapped 79.74% 668 s  [2/5 samples, 0.6 h]
+08:59:50 CRA007157::NIC5-NAC                      done mapped 78.3% 776 s  [3/5 samples, 0.8 h]
+09:10:36 CRA007157::SAL5-NAC                      done mapped 77.89% 642 s  [4/5 samples, 1.0 h]
+09:22:02 CRA007157::SAL1-NAC                      done mapped 79.01% 683 s  [5/5 samples, 1.2 h]
+09:22:05 finished: 5 of 5 samples of this notebook quantified
