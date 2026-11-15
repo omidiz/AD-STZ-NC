@@ -34,7 +34,7 @@ p.add_argument("--shard", default="", help="i/n: the samples whose stable hash f
 p.add_argument("--assemble", action="store_true", help="only build the cells whose samples are all quantified")
 p.add_argument("--hours", type=float, default=10.5, help="no new sample is started after this many hours")
 p.add_argument("--helper", default="", help="i/n: a helper notebook beside a running round of n notebooks (SHARD=0/n ... n-1/n); see HELPER below")
-p.add_argument("--forward-ref", default="5f208f1", help="helper: commit whose F1_fastq_runs.tsv the running round read when it started")
+p.add_argument("--forward-ref", default="5f208f1c50c74a08220feafeddbec584ad2d1283", help="helper: commit whose F1_fastq_runs.tsv the running round read when it started")
 p.add_argument("--since", default="2026-11-15T11:00:00Z", help="helper: start of the running round (its commits are read after this time)")
 p.add_argument("--threads", type=int, default=os.cpu_count() or 4)
 p.add_argument("--work", default="/kaggle/temp/fastq_work"); p.add_argument("--ref", default="/kaggle/temp/ref")
@@ -311,8 +311,7 @@ class Helper:
     def __init__(self, R):
         self.i, self.n = (int(x) for x in a.helper.split("/"))
         self.tag = "p" + a.priority.replace(",", "") + f"_s{self.i}of{self.n}"
-        F = pd.read_csv(io.StringIO(subprocess.run(["git", "-C", ROOT, "show", f"{a.forward_ref}:analysis/rodent/F1_fastq_runs.tsv"],
-                                                   capture_output=True, text=True, check=True).stdout), sep="\t", dtype=str).fillna("")
+        F = self.forward_list()
         F = F[F.Priority.isin(a.priority.split(","))]
         fkeys = set(F.Record + "::" + F.Sample)
         share = lambda k: int(hashlib.md5(k.encode()).hexdigest(), 16) % self.n == self.i
@@ -323,6 +322,20 @@ class Helper:
         self.path = {k: f"{safe(r)}/{safe(s_)}.tsv.gz" for k, r, s_ in zip(U.key, U.Record, U.Sample)}
         self.taken = set()
         log(f"helper {a.helper} beside {self.tag}: {len(self.late)} samples of new cells, {len(self.fwd)} samples in share {self.i}")
+
+    @staticmethod
+    def forward_list():
+        """F1_fastq_runs.tsv as the running round read it. A shallow clone may not hold that commit: it is fetched by its full id;
+        if that fails too, the current list is used (every sample then counts as the running round's: more protection, never less)."""
+        show = lambda: subprocess.run(["git", "-C", ROOT, "show", f"{a.forward_ref}:analysis/rodent/F1_fastq_runs.tsv"], capture_output=True, text=True)
+        r = show()
+        if r.returncode != 0:
+            subprocess.run(["git", "-C", ROOT, "fetch", "-q", "--depth=1", "origin", a.forward_ref], capture_output=True)
+            r = show()
+        if r.returncode != 0:
+            log(f"helper: {a.forward_ref} not available; the current run list is taken as the running round's")
+            return pd.read_csv(a.runs, sep="\t", dtype=str).fillna("")
+        return pd.read_csv(io.StringIO(r.stdout), sep="\t", dtype=str).fillna("")
 
     def next(self):
         """(key, None) to quantify, (None, 'wait') when only protected samples are left, (None, None) when all is done."""
