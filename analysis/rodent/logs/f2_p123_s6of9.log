@@ -1,10 +1,88 @@
-08:12:59 salmon 1.10.0
-08:12:59 26 samples still to quantify in 2 unfinished cells; this notebook (p123_s6of9): 5
-08:13:01 building salmon index rat
-08:14:50 index ready rat
-08:35:20 CRA007157::SAL4-NAC                      done mapped 77.12% 598 s  [1/5 samples, 0.4 h]
-08:46:47 CRA007157::SAL3-NAC                      done mapped 78.91% 682 s  [2/5 samples, 0.6 h]
-08:58:39 PRJCA024389::S1_PVN                      done mapped 77.76% 709 s  [3/5 samples, 0.8 h]
-09:07:29 PRJCA024389::N2_PVN                      done mapped 79.36% 526 s  [4/5 samples, 0.9 h]
-09:17:50 PRJCA024389::S4_PVN                      done mapped 78.29% 618 s  [5/5 samples, 1.1 h]
-09:17:53 finished: 5 of 5 samples of this notebook quantified
+12:16:27 salmon 1.10.0
+12:16:28 990 samples still to quantify in 63 unfinished cells; this notebook (p123_s6of9): 102
+12:16:42 building salmon index mouse
+12:20:16 index ready mouse
+12:22:40 GSE101144::GSM2699783                    done mapped 86.9% 143 s  [1/102 samples, 0.1 h]
+12:25:47 GSE101144::GSM2699810                    done mapped 90.76% 183 s  [2/102 samples, 0.2 h]
+12:29:05 GSE101144::GSM2699839                    done mapped 90.27% 195 s  [3/102 samples, 0.2 h]
+12:33:13 GSE101144::GSM2699792                    done mapped 89.35% 245 s  [4/102 samples, 0.3 h]
+12:37:23 GSE101144::GSM2699894                    done mapped 89.34% 248 s  [5/102 samples, 0.3 h]
+To https://github.com/omidiz/AD-STZ-NC.git
+ ! [rejected]        protocol-nd-ad-v1 -> protocol-nd-ad-v1 (fetch first)
+error: failed to push some refs to 'https://github.com/omidiz/AD-STZ-NC.git'
+hint: Updates were rejected because the remote contains work that you do not
+hint: have locally. This is usually caused by another repository pushing to
+hint: the same ref. If you want to integrate the remote changes, use
+hint: 'git pull' before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.
+12:42:22 GSE101144::GSM2699870                    done mapped 90.23% 277 s  [6/102 samples, 0.4 h]
+12:46:11 download retry SRR5817177_2.fastq.gz Command '['/kaggle/temp/fenv/bin/aria2c', '-q', '-x', '8', '-s', '8', '-c', '--file-allocation=none', '--max-tries=10', '--retry-wait=10', '-d', '/kaggle/temp/fastq_work/dl', '-o', 'SRR5817177_2.fastq.gz', 'https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR581/007/SRR5817177/SRR5817177_2.fastq.gz']' returned non-zero exit status 1.
+12:46:44 GSE101144::GSM2699852                    done mapped 91.82% 260 s  [7/102 samples, 0.5 h]
+12:51:46 GSE101144::GSM2699911                    done mapped 90.8% 270 s  [8/102 samples, 0.6 h]
+12:56:47 GSE101144::GSM2699856                    done mapped 89.89% 297 s  [9/102 samples, 0.7 h]
+13:01:28 GSE101144::GSM2699789                    done mapped 90.17% 278 s  [10/102 samples, 0.8 h]
+13:08:19 GSE101144::GSM2699865                    done mapped 89.87% 333 s  [11/102 samples, 0.9 h]
+13:13:43 GSE101144::GSM2699913                    done mapped 91.11% 320 s  [12/102 samples, 1.0 h]
+13:19:17 GSE101144::GSM2699814                    done mapped 90.3% 322 s  [13/102 samples, 1.0 h]
+13:25:52 GSE101144::GSM2699844                    done mapped 89.8% 391 s  [14/102 samples, 1.2 h]
+13:32:01 GSE101144::GSM2699800                    done mapped 90.42% 360 s  [15/102 samples, 1.3 h]
+13:34:14 GSE116199::GSM3213844                    done mapped 93.94% 130 s  [16/102 samples, 1.3 h]
+13:35:44 download retry SRR7689153_1.fastq.gz Command '['/kaggle/temp/fenv/bin/aria2c', '-q', '-x', '8', '-s', '8', '-c', '--file-allocation=none', '--max-tries=10', '--retry-wait=10', '-d', '/kaggle/temp/fastq_work/dl', '-o', 'SRR7689153_1.fastq.gz', 'https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR768/003/SRR7689153/SRR7689153_1.fastq.gz']' returned non-zero exit status 22.
+13:36:59 GSE116199::GSM3213851                    done mapped 91.45% 163 s  [17/102 samples, 1.3 h]
+13:40:11 GSE116199::GSM3213857                    done mapped 92.72% 190 s  [18/102 samples, 1.4 h]
+13:41:40 download retry SRR7689153_2.fastq.gz Command '['/kaggle/temp/fenv/bin/aria2c', '-q', '-x', '8', '-s', '8', '-c', '--file-allocation=none', '--max-tries=10', '--retry-wait=10', '-d', '/kaggle/temp/fastq_work/dl', '-o', 'SRR7689153_2.fastq.gz', 'https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR768/003/SRR7689153/SRR7689153_2.fastq.gz']' returned non-zero exit status 22.
+14:12:05 GSE118473::GSM3330649                    done mapped 79.79% 1404 s  [19/102 samples, 1.9 h]
+14:24:59 download retry SRR7689145_2.fastq.gz MD5 mismatch SRR7689145_2.fastq.gz
+14:25:32 download retry SRR7689145_2.fastq.gz MD5 mismatch SRR7689145_2.fastq.gz
+14:38:05 GSE118473::GSM3330656                    done mapped 78.08% 1554 s  [20/102 samples, 2.4 h]
+14:44:14 download retry SRR7689156_1.fastq.gz MD5 mismatch SRR7689156_1.fastq.gz
+14:44:47 download retry SRR7689156_1.fastq.gz MD5 mismatch SRR7689156_1.fastq.gz
+15:04:53 GSE118473::GSM3330654                    done mapped 76.21% 1603 s  [21/102 samples, 2.8 h]
+15:30:17 GSE118473::GSM3330641                    done mapped 82.58% 1520 s  [22/102 samples, 3.2 h]
+15:30:21 download retry SRR9671085.fastq.gz Command '['/kaggle/temp/fenv/bin/aria2c', '-q', '-x', '8', '-s', '8', '-c', '--file-allocation=none', '--max-tries=10', '--retry-wait=10', '-d', '/kaggle/temp/fastq_work/dl', '-o', 'SRR9671085.fastq.gz', 'https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR967/005/SRR9671085/SRR9671085.fastq.gz']' returned non-zero exit status 22.
+15:56:19 GSE118473::GSM3330652                    done mapped 79.57% 1559 s  [23/102 samples, 3.7 h]
+16:22:29 GSE118473::GSM3330645                    done mapped 73.69% 1567 s  [24/102 samples, 4.1 h]
+16:30:09 GSE134151::GSM3938012                    done mapped 53.52% 457 s  [25/102 samples, 4.2 h]
+16:38:14 GSE134151::GSM3938035                    done mapped 46.7% 482 s  [26/102 samples, 4.4 h]
+16:48:10 GSE134151::GSM3938027                    done mapped 45.55% 593 s  [27/102 samples, 4.5 h]
+17:00:24 GSE134151::GSM3938007                    done mapped 47.39% 732 s  [28/102 samples, 4.7 h]
+17:06:58 GSE137313::GSM4075242                    done mapped 84.72% 391 s  [29/102 samples, 4.8 h]
+17:12:47 GSE137313::GSM4075171                    done mapped 87.14% 346 s  [30/102 samples, 4.9 h]
+17:19:55 GSE137313::GSM4075239                    done mapped 85.7% 426 s  [31/102 samples, 5.1 h]
+17:26:57 GSE137313::GSM4075247                    done mapped 83.31% 419 s  [32/102 samples, 5.2 h]
+17:33:53 GSE137313::GSM4075213                    done mapped 82.11% 413 s  [33/102 samples, 5.3 h]
+17:41:42 GSE137313::GSM4075232                    done mapped 83.21% 467 s  [34/102 samples, 5.4 h]
+17:50:14 GSE137313::GSM4075192                    done mapped 83.25% 509 s  [35/102 samples, 5.6 h]
+18:31:03 GSE164618::GSM5014907                    done mapped 84.12% 2297 s  [36/102 samples, 6.2 h]
+18:57:16 GSE164618::GSM5014913                    done mapped 87.74% 1569 s  [37/102 samples, 6.7 h]
+19:24:53 GSE164618::GSM5014957                    done mapped 87.69% 1654 s  [38/102 samples, 7.1 h]
+19:42:48 GSE168428::GSM5139730                    done mapped 86.57% 1071 s  [39/102 samples, 7.4 h]
+19:54:52 GSE168430::GSM5139784                    done mapped 89.05% 720 s  [40/102 samples, 7.6 h]
+20:09:27 GSE168430::GSM5139796                    done mapped 87.48% 872 s  [41/102 samples, 7.9 h]
+20:23:46 GSE168430::GSM5139794                    done mapped 87.87% 856 s  [42/102 samples, 8.1 h]
+20:40:49 GSE168430::GSM5139792                    done mapped 87.99% 1020 s  [43/102 samples, 8.4 h]
+20:57:02 GSE168430::GSM5139793                    done mapped 87.84% 969 s  [44/102 samples, 8.7 h]
+21:22:02 GSE168430::GSM5139817                    done mapped 86.22% 1497 s  [45/102 samples, 9.1 h]
+21:31:21 GSE176504::GSM5366712                    done mapped 69.81% 555 s  [46/102 samples, 9.2 h]
+21:31:31 download retry SRR14769860.fastq.gz MD5 mismatch SRR14769860.fastq.gz
+21:31:52 download retry SRR14769860.fastq.gz MD5 mismatch SRR14769860.fastq.gz
+21:32:32 download retry SRR14769860.fastq.gz MD5 mismatch SRR14769860.fastq.gz
+21:33:33 download retry SRR14769860.fastq.gz MD5 mismatch SRR14769860.fastq.gz
+21:38:51 GSE176504::GSM5366708                    done mapped 78.37% 447 s  [47/102 samples, 9.4 h]
+21:48:10 GSE176504::GSM5366713                    done mapped 71.53% 556 s  [48/102 samples, 9.5 h]
+21:48:12 GSE176504::GSM5366714                    ERROR download failed: https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR147/060/SRR14769860/SRR14769860.fastq.gz mapped %  s  [48/102 samples, 9.5 h]
+21:48:12 download retry SRR16287198_1.fastq.gz Command '['/kaggle/temp/fenv/bin/aria2c', '-q', '-x', '8', '-s', '8', '-c', '--file-allocation=none', '--max-tries=10', '--retry-wait=10', '-d', '/kaggle/temp/fastq_work/dl', '-o', 'SRR16287198_1.fastq.gz', 'https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR162/098/SRR16287198/SRR16287198_1.fastq.gz']' returned non-zero exit status 22.
+21:48:33 download retry SRR16287198_1.fastq.gz Command '['/kaggle/temp/fenv/bin/aria2c', '-q', '-x', '8', '-s', '8', '-c', '--file-allocation=none', '--max-tries=10', '--retry-wait=10', '-d', '/kaggle/temp/fastq_work/dl', '-o', 'SRR16287198_1.fastq.gz', 'https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR162/098/SRR16287198/SRR16287198_1.fastq.gz']' returned non-zero exit status 22.
+22:00:23 GSE176505::GSM5366777                    done mapped 56.2% 728 s  [49/102 samples, 9.7 h]
+22:08:48 GSE185622::GSM5620797                    done mapped 91.04% 502 s  [50/102 samples, 9.9 h]
+22:17:36 GSE186140::GSM5639255                    done mapped 85.85% 525 s  [51/102 samples, 10.0 h]
+22:26:06 GSE186140::GSM5639279                    done mapped 89.21% 507 s  [52/102 samples, 10.2 h]
+22:34:27 GSE186140::GSM5639277                    done mapped 88.74% 498 s  [53/102 samples, 10.3 h]
+22:36:32 GSE223593::GSM6965131                    done mapped 77.53% 122 s  [54/102 samples, 10.3 h]
+22:39:08 GSE223593::GSM6965138                    done mapped 72.85% 154 s  [55/102 samples, 10.4 h]
+22:45:42 GSE227193::GSM7092989                    done mapped 92.08% 389 s  [56/102 samples, 10.5 h]
+22:53:09 GSE227193::GSM7092985                    done mapped 91.62% 444 s  [57/102 samples, 10.6 h]
+22:53:11 time budget reached: no new downloads
+23:04:25 GSE253510::GSM8022407                    done mapped 89.68% 673 s  [58/102 samples, 10.8 h]
+23:14:03 GSE269222::GSM8308873                    done mapped 84.92% 574 s  [59/102 samples, 11.0 h]
+23:14:05 finished: 59 of 102 samples of this notebook quantified
