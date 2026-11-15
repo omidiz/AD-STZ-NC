@@ -58,8 +58,8 @@ R("GSE152539", 1, C=r"^wild-type mouse fed with control diet", K=r"^App\[NL-F/NL
 R("GSE153109", 1, C=r"WT control", K=r"^APP control", note="anti-miR arm not used")
 R("GSE160151", 1, C=r"treatment: (HA )?control$", K=r"treatment: PS19 (transgene|control)$", note="Lsd1 and rescue arms not used; cohort covariate")
 R("GSE161848", 1, drop=True, C=r"^N-Tg Vehicle", K=r"^Tg Vehicle", note="NanoString nCounter panel (GPL28383): targeted panel, not genome-wide -> supporting only (PANEL), not in the DE meta-analysis")
-R("GSE163878", 1, C=r"^WT_\d", K=r"^TG_\d", assign="transgene",
-  note="count columns are Sample1-8 with no key to the GEO samples: genotype from App transgene expression in C4")
+R("GSE163878", 1, fastq=True, C=r"^WT_\d", K=r"^TG_\d",
+  note="Ion Torrent; the GEO count columns Sample1-8 have no key to the GEO samples -> counts from FASTQ (changed 2026-11-15; was C4-ASSIGN)")
 R("GSE164798", 1, C=r"^Brain WT sedentary", K=r"^Brain 5xFAD sedentary", CC=r"_wt_A_", KC=r"_tg_A_",
   note="wheel-running arms not used; sedentary = group A in the column names (GEO description)")
 R("GSE165111", 1, C=r"^HIPP_WT_F_H", K=r"^HIPP_3XTGAD_F_H", note="females; JHT arms and males not used")
@@ -111,15 +111,16 @@ R("GSE242902", 1, C=r"^C57_\d+M", K=r"^APP/PS1_\d+M", note="3/6/12 mo; age covar
 R("GSE242902", 2, C=r"^C57_\d+M", K=r"^P301S_\d+M")
 R("GSE243110", 1, C=r"^(?=.*genotype: WT)(?=.*\bnoSTIM\b)(?=.*treatment: VEH)", K=r"^(?=.*genotype: T41B)(?=.*\bnoSTIM\b)(?=.*treatment: VEH)",
   note="unstimulated vehicle slices; batch covariate")
-R("GSE243650", 1, C=r"^Littermate Controls", K=r"^rTg4510\s+\[", CC=r"^LM[FM]\d", KC=r"^C[FM]\d", note="3TC arm not used")
+R("GSE243650", 1, fastq=True, C=r"^Littermate Controls", K=r"^rTg4510\s+\[",
+  note="3TC arm not used; the GEO xlsx count file could not be read -> counts from FASTQ (changed 2026-11-15)")
 R("GSE245658", 1, fastq=True, C=r"^WT_HP", K=r"^5xFAD_HP", note="light arms, meninges and LEC not used; GEO holds FPKM only -> counts from FASTQ")
 R("GSE245979", 1, C=r"^WT\d", K=r"^Tg\d", F="WT_TG", note="DZ/DIB file not used")
 for k, t in ((1, "Cortex"), (2, "Hippocampus"), (3, "Brain_stem"), (4, "Hippocampus_Cortex")):
     R("GSE246244", k, W=rf"tissue: {t} \|\|", C=r"genotype: WT \|\| treatment: saline", K=r"genotype: 5xFAD \|\| treatment: saline", note="2E-treated arm not used")
 R("GSE246670", 1, C=r"^Sham irradiated hippocampus from 9-month-old WT", K=r"^Sham irradiated hippocampus from 9-month-old 3xTg", note="X-ray arms not used")
 R("GSE246671", 1, C=r"^Sham irradiated hippocampus from\s+17-month-old WT", K=r"^Sham irradiated hippocampus from\s+17-month-old 3xTg")
-R("GSE246774", 1, C=r"^Wt_CSP", K=r"^Tau_CSP", special=True,
-  note="count columns NSLC434-445 have no key to the GEO samples; needs the key (GEO/authors) before use")
+R("GSE246774", 1, fastq=True, C=r"^Wt_CSP", K=r"^Tau_CSP",
+  note="the GEO count columns NSLC434-445 have no key to the GEO samples -> counts from FASTQ (changed 2026-11-15; was special)")
 R("GSE248068", 1, fastq=True, C=r"^WT_\d", K=r"^PS19_\d", CC=r'^"?WT_\d_?"?$', KC=r'^"?PS19_\d"?$', note="GEO table holds lncRNA/repeat features only (lncRNA-seq) -> gene counts from FASTQ; column 'WT_2_' = WT_2")
 R("GSE248245", 1, C=r"genotype: WT( \|\||$)", K=r"genotype: APP/PS1( \|\||$)", note="A2A arms not used")
 R("GSE249924", 1, C=r"^Brain, WTCtrl", K=r"^Brain, CAACtrl", CC=r"^WTCtrl\d$", KC=r"^CAACtrl\d$", note="restraint-stress arms not used")
@@ -221,8 +222,8 @@ R("GSE149248", 1, C=r"^(?=.*non-transgenic)(?=.*non-treated)", K=r"^(?=.*APP/PS1
 for k, src in ((1, "ventral tegmental area"), (2, "nucleus accumbens core"), (3, "nucleus accumbens shell")):
     R("GSE157726", k, W=src, C=r"treatment: saline", K=r"treatment: nicotine", note="F1 reciprocal crosses; sex and prep-batch covariates")
 R("GSE161904", 1, C=r"_Cortex_WT", K=r"_Cortex_3xTgAD", note="2/7/8/11/14 mo")
-R("GSE171095", 1, C=r"^WTV_", K=r"^TGV_", note="SAM arms not used")
-R("GSE171095", 2, C=r"^WV[FM]", K=r"^dV[FM]")
+R("GSE171095", 1, fastq=True, C=r"^WTV_", K=r"^TGV_", note="SAM arms not used; the GEO per-sample tables were skipped in C4a -> counts from FASTQ (changed 2026-11-15)")
+R("GSE171095", 2, fastq=True, C=r"^WV[FM]", K=r"^dV[FM]", note="sex covariate; counts from FASTQ (changed 2026-11-15)")
 R("GSE181547", 1, C=r"^(C57BL/6J|DBA/2J) chronic saline", K=r"^(C57BL/6J|DBA/2J) chronic nicotine", note="strain covariate")
 R("GSE181547", 2, C=r"withdrawal (saline|slaine)", K=r"withdrawal nicotine", note="'slaine' = saline (typo in GEO)")
 R("GSE185407", 1, C=r"^Male_NonTg_Vehicle", K=r"^Male_Tg_Vehicle", note="NovaSeq (GPL24247) male subset; antibiotic arms not used")

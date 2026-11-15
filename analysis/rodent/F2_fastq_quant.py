@@ -17,7 +17,7 @@ written to fastq/cells/<cell>/counts.tsv.gz with samples.tsv and cell.tsv. Mappi
 Run (Kaggle, via run_fastq_kaggle.sh):  python analysis/rodent/F2_fastq_quant.py --priority 1,2,3 --shard 0/5 --hours 10.5
 Assemble (any machine, no salmon):      python analysis/rodent/F2_fastq_quant.py --assemble --priority 1,2,3 [--no-push]
 Local test:  --work DIR --ref DIR --outdir DIR --runs FILE --no-push"""
-import argparse, gzip, hashlib, json, os, queue, random, re, shutil, subprocess, sys, threading, time
+import argparse, gzip, hashlib, io, json, os, queue, random, re, shutil, subprocess, sys, threading, time
 from datetime import date
 import numpy as np
 import pandas as pd
@@ -33,6 +33,9 @@ p.add_argument("--priority", default="1,2,3", help="priorities to work on (F1: 1
 p.add_argument("--shard", default="", help="i/n: the samples whose stable hash falls in share i of n (parallel notebooks)")
 p.add_argument("--assemble", action="store_true", help="only build the cells whose samples are all quantified")
 p.add_argument("--hours", type=float, default=10.5, help="no new sample is started after this many hours")
+p.add_argument("--helper", default="", help="i/n: a helper notebook beside a running round of n notebooks (SHARD=0/n ... n-1/n); see HELPER below")
+p.add_argument("--forward-ref", default="5f208f1", help="helper: commit whose F1_fastq_runs.tsv the running round read when it started")
+p.add_argument("--since", default="2026-11-15T11:00:00Z", help="helper: start of the running round (its commits are read after this time)")
 p.add_argument("--threads", type=int, default=os.cpu_count() or 4)
 p.add_argument("--work", default="/kaggle/temp/fastq_work"); p.add_argument("--ref", default="/kaggle/temp/ref")
 p.add_argument("--no-push", action="store_true")
@@ -41,7 +44,7 @@ a = p.parse_args()
 T0 = time.time()
 OUT = os.path.join(a.outdir, "")
 FQ, SM = OUT + "fastq/cells/", OUT + "fastq/samples/"
-TAG = "p" + a.priority.replace(",", "") + (("_s" + a.shard.replace("/", "of")) if a.shard else "")
+TAG = "p" + a.priority.replace(",", "") + (("_s" + a.shard.replace("/", "of")) if a.shard else "") + (("_h" + a.helper.replace("/", "of")) if a.helper else "")
 QC = OUT + f"fastq/F2_fastq_qc_{TAG}.tsv"
 DL = os.path.join(a.work, "dl")
 
@@ -205,9 +208,17 @@ def merge_tsv(path, rows, keys):
     new.to_csv(path, sep="\t", index=False)
 
 
+GIT = threading.Lock()  # helper mode: the downloader thread reads the remote branch while the main thread pushes
+
+
 def push(msg):
     if a.no_push:
         return
+    with GIT:
+        _push(msg)
+
+
+def _push(msg):
     # every notebook writes only its own files (its samples and its own QC table), so parallel notebooks never conflict
     subprocess.run(f"cd {ROOT} && git add analysis/rodent/fastq && git commit -qm '{msg}'", shell=True, stdout=subprocess.DEVNULL)
     for i in range(8):  # another notebook may push at the same moment: fetch its commits and try again after a random wait
@@ -256,6 +267,81 @@ def assemble(R):
     return made
 
 
+# ---- HELPER mode (added 2026-11-15): more notebooks beside a round that is already running ----
+# A running round of n notebooks (SHARD=i/n) works through its own fixed list from the front and cannot see new notebooks. Helper i
+# takes, from the back, the samples of the same share i that notebook i will not reach before its time budget ends:
+#   - the first PROTECT samples still to do of share i (in notebook i's own order) are never taken while notebook i runs. PROTECT is
+#     twice the number of samples notebook i can still start at its observed rate, plus 6 (the sample in salmon, the one waiting, margin);
+#   - when notebook i has pushed its 'FASTQ stage run' commit (or 12 h after its first sample, when Kaggle has stopped it), the
+#     protection ends and the helper finishes the share;
+#   - samples of cells added to F1 after the running round started (not in --forward-ref) are free: notebook i never had them; they
+#     are split among the helpers by the same hash and done first.
+# Before every sample the helper reads the remote branch, so nothing is taken twice. Two notebooks writing the same sample would
+# make the push of one of them fail for the rest of its run: this is what the protection prevents.
+FWD_HOURS = 10.5  # time budget of the running round (run_fastq_kaggle.sh default)
+
+
+def remote_state():
+    with GIT:
+        subprocess.run(f"cd {ROOT} && git fetch -q origin protocol-nd-ad-v1", shell=True, stderr=subprocess.DEVNULL)
+        ls = subprocess.run(f"cd {ROOT} && git ls-tree -r --name-only origin/protocol-nd-ad-v1 analysis/rodent/fastq/samples",
+                            shell=True, capture_output=True, text=True).stdout.split()
+        lg = subprocess.run(f"cd {ROOT} && git log origin/protocol-nd-ad-v1 --since='{a.since}' --format='%ct|%s'",
+                            shell=True, capture_output=True, text=True).stdout.splitlines()
+    done = {x.split("analysis/rodent/fastq/samples/", 1)[1] for x in ls if "fastq/samples/" in x}
+    return done, [(int(t), m) for t, m in (l.split("|", 1) for l in lg if "|" in l)]
+
+
+def protect_n(commits, tag, now):
+    """How many samples at the front of share i the running notebook may still start (0 when it has finished)."""
+    if any(m.startswith(f"FASTQ stage run ({tag},") for _, m in commits):
+        return 0
+    mine = [t for t, m in commits if m.startswith("FASTQ sample") and f"({tag}," in m]
+    if not mine:
+        return 10 ** 6  # no sample of that notebook seen yet: protect the whole share
+    first = min(mine)
+    if now > first + 12.0 * 3600:  # Kaggle stops a run 12 h after its start, which was well before its first sample
+        return 0
+    t0 = first - 900  # its time budget started before the first sample (late estimate: more protection)
+    rate = len(mine) / max(1800.0, now - t0) * 3600  # samples per hour so far
+    return int(np.ceil(2 * rate * max(0.0, t0 + FWD_HOURS * 3600 - now) / 3600)) + 6
+
+
+class Helper:
+    def __init__(self, R):
+        self.i, self.n = (int(x) for x in a.helper.split("/"))
+        self.tag = "p" + a.priority.replace(",", "") + f"_s{self.i}of{self.n}"
+        F = pd.read_csv(io.StringIO(subprocess.run(["git", "-C", ROOT, "show", f"{a.forward_ref}:analysis/rodent/F1_fastq_runs.tsv"],
+                                                   capture_output=True, text=True, check=True).stdout), sep="\t", dtype=str).fillna("")
+        F = F[F.Priority.isin(a.priority.split(","))]
+        fkeys = set(F.Record + "::" + F.Sample)
+        share = lambda k: int(hashlib.md5(k.encode()).hexdigest(), 16) % self.n == self.i
+        order = lambda d: d.assign(P=d.Priority.astype(int), B=pd.to_numeric(d.Bytes, errors="coerce").fillna(0)).sort_values(["P", "Record", "B"])
+        U = R.drop_duplicates("key")
+        self.late = list(order(U[~U.key.isin(fkeys) & U.key.map(share)]).key)
+        self.fwd = list(order(U[U.key.isin(fkeys) & U.key.map(share)]).key)
+        self.path = {k: f"{safe(r)}/{safe(s_)}.tsv.gz" for k, r, s_ in zip(U.key, U.Record, U.Sample)}
+        self.taken = set()
+        log(f"helper {a.helper} beside {self.tag}: {len(self.late)} samples of new cells, {len(self.fwd)} samples in share {self.i}")
+
+    def next(self):
+        """(key, None) to quantify, (None, 'wait') when only protected samples are left, (None, None) when all is done."""
+        done, commits = remote_state()
+        todo = lambda keys: [k for k in keys if k not in self.taken and self.path[k] not in done and not os.path.exists(os.path.join(SM, self.path[k]))]
+        late = todo(self.late)
+        if late:
+            return late[0], None
+        fwd = todo(self.fwd)
+        if not fwd:
+            return None, None
+        prot = protect_n(commits, self.tag, time.time())
+        free = fwd[prot:]
+        if free:
+            log(f"share {self.i}: {len(fwd)} to do, first {min(prot, len(fwd))} protected; taking from the back")
+            return free[-1], None
+        return None, "wait"
+
+
 def main():
     for d in (FQ, SM):
         os.makedirs(d, exist_ok=True)
@@ -283,6 +369,9 @@ def main():
         todo = todo[np.array([int(hashlib.md5(k.encode()).hexdigest(), 16) % n == i for k in todo.key], dtype=bool)]
     todo = todo.assign(P=todo.Priority.astype(int), B=pd.to_numeric(todo.Bytes, errors="coerce").fillna(0)).sort_values(["P", "Record", "B"])
     keys = list(todo.key)
+    H = Helper(R[~R.Cell_id.isin(cells_done)]) if a.helper else None  # as the running round: assembled cells are not redone
+    if H:  # the helper chooses each sample when it starts it (see HELPER above)
+        keys = [k for k in H.late + H.fwd if not os.path.exists(os.path.join(SM, H.path[k]))]  # for the log and the references only
     log(f"{n_all} samples still to quantify in {R.Cell_id.nunique() - len(cells_done)} unfinished cells; this notebook ({TAG}): {len(keys)}")
     if not keys:
         return 0
@@ -291,8 +380,20 @@ def main():
         threading.Thread(target=ensure_ref, args=(sp,), daemon=True).start()
     Q = queue.Queue(maxsize=1)
 
+    def next_key():
+        if not H:
+            yield from keys; return
+        while not STOP.is_set() and time.time() - T0 <= a.hours * 3600:
+            k, wait = H.next()
+            if k:
+                H.taken.add(k); yield k
+            elif wait:
+                log("only samples that the running notebook may still start are left: waiting 10 min"); time.sleep(600)
+            else:
+                return
+
     def downloader():
-        for k in keys:
+        for k in next_key():
             while not STOP.is_set() and sum(os.path.getsize(os.path.join(dp, f)) for dp, _, fs in os.walk(DL) for f in fs) > 40e9:
                 time.sleep(30)  # disk guard: at most ~40 GB of FASTQ on disk
             if STOP.is_set():

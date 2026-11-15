@@ -5,12 +5,14 @@
 # Started by run_pipeline_kaggle.sh when analysis/rodent/NEXT_RUN says 'fastq <priorities> <shard>'; PRIORITY, SHARD and HOURS can
 # also be set directly, e.g. a second notebook: !SHARD=1/5 bash /kaggle/temp/AD-STZ-NC/analysis/rodent/run_fastq_kaggle.sh
 # Parallel notebooks take different shards of the same split (SHARD=0/5 ... 4/5): each writes only its own samples, QC table and logs.
+# Helper notebooks (2026-11-15) run beside a round that is already running: HELPER=i/n next to SHARD=i/n takes share i from the
+# back, never the samples that notebook i can still reach (F2_fastq_quant.py, HELPER). Start no new SHARD notebooks while helpers run.
 set -u
 cd "$(dirname "$0")/../.."
 LOG=/kaggle/working/logs; mkdir -p "$LOG"
 PY=$(command -v python)
 step() { echo; echo "=== $(date '+%H:%M') $1"; }
-P="${PRIORITY:-1,2,3}"; SH="${SHARD:-}"; TAG="p${P//,/}${SH:+_s${SH/\//of}}"
+P="${PRIORITY:-1,2,3}"; SH="${SHARD:-}"; HL="${HELPER:-}"; TAG="p${P//,/}${SH:+_s${SH/\//of}}${HL:+_h${HL/\//of}}"
 
 step "setup (salmon, aria2, sra-tools)"
 printf 'connect-timeout = 30\nspeed-limit = 1000\nspeed-time = 120\n' > ~/.curlrc  # a stalled download must not hold the run
@@ -33,7 +35,7 @@ df -h /kaggle/temp | tail -1
 
 step "F2 salmon quantification (priority $P${SH:+, shard $SH}, ${HOURS:-10.5} h budget)"
 if [ -n "$SALMON" ]; then
-  SALMON=$SALMON PATH=/kaggle/temp/fenv/bin:$PATH $PY analysis/rodent/F2_fastq_quant.py --priority "$P" --shard "$SH" --hours "${HOURS:-10.5}" \
+  SALMON=$SALMON PATH=/kaggle/temp/fenv/bin:$PATH $PY analysis/rodent/F2_fastq_quant.py --priority "$P" --shard "$SH" --helper "$HL" --hours "${HOURS:-10.5}" \
     > "$LOG/f2_$TAG.log" 2>&1
 else
   echo "no working salmon binary: FASTQ stage skipped" > "$LOG/f2_$TAG.log"

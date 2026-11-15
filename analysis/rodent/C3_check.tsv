@@ -98,7 +98,7 @@ GSE152539	1	Primary-eligible	HIP	3v3	3v3	3v3	OK	high-fat arms not used
 GSE1556	1	Primary-eligible	HIP	2v2	2v2	2v2	OK	
 GSE157161	1	Primary-eligible	HIP	3v3	3v3	3v3	OK	
 GSE158995	1	Primary-eligible	HIP	3v3	3v3	3v3	OK	
-GSE163878	1	Primary-eligible	HIP	4v4	4v4	0v0	C4-ASSIGN	count columns are Sample1-8 with no key to the GEO samples: genotype from App transgene expression in C4
+GSE163878	1	Primary-eligible	HIP	4v4	4v4		FASTQ	Ion Torrent; the GEO count columns Sample1-8 have no key to the GEO samples -> counts from FASTQ (changed 2026-11-15; was C4-ASSIGN)
 GSE166393	1	Primary-eligible	HIP	3v3	3v3	3v3	OK	'Expression_Summary' files: check in C4 that they hold raw counts
 GSE166393	2	miRNA stream	HIP	3v3	3v3	3v3	OK	
 GSE168137	1	Primary-eligible	CTX	50v46	50v46	50v46	OK	
@@ -146,8 +146,8 @@ GSE110741	1	Primary-eligible	HIP	24v24	24v24	24v22	OK	count file lacks 2 APP-TG 
 GSE110741	2	Primary-eligible	HIP	24v24	24v24	24v24	OK	
 GSE135999	1	Primary-eligible	CTX	6v7	6v7	6v7	OK	nicotinamide riboside arms not used
 GSE135999	2	Primary-eligible	HIP	6v7	6v7	6v7	OK	
-GSE171095	1	Primary-eligible	CTX+HIP	4v4	4v4	4v4	OK	SAM arms not used
-GSE171095	2	Primary-eligible	CTX+HIP	4v4	4v4	4v4	OK	
+GSE171095	1	Primary-eligible	CTX+HIP	4v4	4v4		FASTQ	SAM arms not used; the GEO per-sample tables were skipped in C4a -> counts from FASTQ (changed 2026-11-15)
+GSE171095	2	Primary-eligible	CTX+HIP	4v4	4v4		FASTQ	sex covariate; counts from FASTQ (changed 2026-11-15)
 GSE197591	1	Primary-eligible	HIP	33v32	33v32	33v32	OK	C5aR1-KO and C5a-GFAP arms not used; age and sex as covariates
 GSE197591	2	Primary-eligible	CTX	33v32	33v32	33v32	OK	
 GSE261698	1	Primary-eligible	CTX	23v24	23v24	23v24	OK	12 circadian time points (time covariate); aged arm not used
@@ -204,7 +204,7 @@ GSE186414	1	Primary-eligible	HIP	5v4	5v4	5v4	FASTQ	GEO count matrix has no gene 
 GSE198667	1	Primary-eligible	CTX	9v11	9v11	0v0	FASTQ	2/4/6 mo; GEO holds DE tables only -> counts from FASTQ
 GSE223840	1	Primary-eligible	CTX	32v32	32v32	32v32	OK	B6 + CAST/PWK/WSB (strain covariate); columns end in the animal number
 GSE226380	1	Primary-eligible	HIP	7v6	7v6	7v6	OK	columns are animal numbers (GEO description cGAS_##); microglia samples not used
-GSE246774	1	Primary-eligible	HIP	4v4			SPECIAL	count columns NSLC434-445 have no key to the GEO samples; needs the key (GEO/authors) before use
+GSE246774	1	Primary-eligible	HIP	4v4	4v4		FASTQ	the GEO count columns NSLC434-445 have no key to the GEO samples -> counts from FASTQ (changed 2026-11-15; was special)
 GSE279334	1	Primary-eligible	HIP	4v4	4v4	4v4	OK	NR arms not used
 GSE298505	1	Primary-eligible	HIP	4v7	4v7	4v7	OK	high- and low-pathology PS19 combined; CK2a' arms not used
 GSE301092	1	Primary-eligible	HIP	8v10	8v10	8v10	OK	P2rx7-KO arms not used
@@ -218,7 +218,7 @@ GSE90693	3	Primary-eligible	CB	35v34	35v34	35v34	OK	FVB/B6/DBA F1 (strain covari
 GSE90693	4	Primary-eligible	BS	34v33	34v33	34v33	OK	FVB/B6/DBA F1 (strain covariate); 3 & 6 mo
 GSE118628	1	Primary-eligible	CTX	4v4	4v4	4v4	OK	TREM2+/- and -/- arms not used
 GSE121264	1	Primary-eligible	CTX	3v4	3v4	3v4	OK	doxycycline arms not used
-GSE243650	1	Primary-eligible	HIP	4v4	4v4	0v0	MISMATCH	3TC arm not used
+GSE243650	1	Primary-eligible	HIP	4v4	4v4		FASTQ	3TC arm not used; the GEO xlsx count file could not be read -> counts from FASTQ (changed 2026-11-15)
 GSE248068	1	Primary-eligible	HIP	3v3	3v3	3v3	FASTQ	GEO table holds lncRNA/repeat features only (lncRNA-seq) -> gene counts from FASTQ; column 'WT_2_' = WT_2
 GSE251888	1	Primary-eligible	HIP	4v4	4v4	4v4	OK	GEO lists littermates under genotype rTg4510 with treatment 'Littermate control'; nanoligomer and young WT arms not used
 GSE263411	1	Primary-eligible	HIP	3v3	3v3	3v3	OK	ULK1 arms not used
