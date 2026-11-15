@@ -6,3 +6,4 @@ PRJNA929111	A11	Mus musculus	SRR23366625	PAIRED	32408603	81.61	IU	843	done	2026-
 PRJNA712946	B2	Mus musculus	SRR13921802	SINGLE					ERROR salmon exit 1: inimum number of required assigned fragments (--minAssignedFrags) was 10. This could be indicative of a mismatch between the reference and sample, or a very bad sample.  You can change 	2026-11-15
 PRJNA1482722	Cor-54	Mus musculus	SRR39351561	PAIRED	97550887	19.06	IU	3273	done	2026-11-15
 PRJNA1482722	Cor-43	Mus musculus	SRR39351562	PAIRED	88000467	28.16	IU	3074	done	2026-11-15
+PRJNA1482722	Cor-74	Mus musculus	SRR39351554	PAIRED	60042982	50.59	IU	1877	done	2026-11-15
