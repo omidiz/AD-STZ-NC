@@ -32,6 +32,39 @@ TITLE = {  # record: (ENA accession, [(cell, group, regex on 'sample alias | sam
     # replication data for the rat nicotine x ICV-STZ result (2026-11-12): hippocampus of the HIV-1Tg arm, nicotine v saline
     "GSE47474:HIV1Tg": ("SRP023266", [(1, "case", r"\bHIV-1Tg_HIP_Nicotine\b"), (1, "control", r"\bHIV-1Tg_HIP_Saline\b")]),
 }
+# ---- batch 3 (2026-11-15): primary AD-model cells outside GEO, groups from the ENA sample names ----
+TITLE.update({
+    "PRJNA929111": ("PRJNA929111", [(1, "case", r"^A\d+ \| App/ps_biological"), (1, "control", r"^w\d+ \| wild_type")]),  # water arms
+    "PRJEB37858": ("PRJEB37858", [(1, "case", r":APPh_[MF]_\d+ \|"), (1, "control", r":NTG_[MF]_\d+ \|")]),
+    "PRJEB20583": ("PRJEB20583", [(1, "case", r":APP/PS1 mouse\d+ \|"), (1, "control", r":wt mouse\d+ \|")]),  # IL-18 KO arms not used
+    "PRJNA1010141": ("PRJNA1010141", [(1, "case", r"_TG_NoDrug_[MF] \|"), (1, "control", r"_WT_NoDrug_[MF] \|")]),
+    "PRJNA1012900": ("PRJNA1012900", [(1, "case", r"^AD_\d+ \|"), (1, "control", r"^WT_\d+ \|")]),
+    "PRJNA1036418": ("PRJNA1036418", [(1, "case", r"^5xFAD\d+ \|"), (1, "control", r"^WT\d+ \|")]),
+    "PRJNA1369206": ("PRJNA1369206", [(1, "case", r"^TG[FM]\d+ \|"), (1, "control", r"^WT[FM]\d+ \|")]),  # GFAP-IL6 arm not used
+    "PRJNA1471440": ("PRJNA1471440", [(1, "case", r"^APP-GFP-\d+ \|"), (1, "control", r"^WT-GFP-\d+ \|")]),  # AAV-GFP arms
+    "PRJNA482728": ("PRJNA482728", [(1, "case", r"^young_Tg_NaCl_"), (1, "control", r"^young_nTg_NaCl_")]),  # young placebo arm only
+    "PRJNA638746": ("PRJNA638746", [(1, "case", r"^APP/PS1-MEM-\d+ \|"), (1, "control", r"^WT-MEM-\d+ \|")]),  # medium-injected arms
+    "PRJNA712946": ("PRJNA712946", [(1, "case", r"^[AB]\d+ \|.*: mRNA-seq"), (1, "control", r"^C\d+ \|.*: mRNA-seq")]),  # mRNA libraries only; the third model sample is named B2
+    "PRJNA770060": ("PRJNA770060", [(1, "case", r"^ADNS_LncRNA_"), (1, "control", r"^WT_LncRNA_")]),  # saline arm; rRNA-depleted libraries
+    "PRJNA1073040": ("PRJNA1073040", [(1, "case", r"\dmo-5FAD-\d+$"), (1, "control", r"\dmo-CTL-\d+$")]),  # one BioSample per age: by run
+    "PRJDB40931": ("PRJDB40931", [(1, "case", r"\| RNAseq_AD_\d"), (1, "control", r"\| RNAseq_WT_\d")]),  # MeRIP libraries not used
+    "PRJNA1181514": ("PRJNA1181514", [(1, "case", r"^FAD_\d+M_[A-Z] \|"), (1, "control", r"^WT_\d+M_[A-Z] \|")]),  # no-PTZ arms
+    "PRJNA1462145": ("PRJNA1462145", [(1, "case", r"^V\d+ \|"), (1, "control", r"^C\d+ \|")]),  # vehicle APP/PS1 v 'C' (inventory: C57BL/6; SRA text is ambiguous)
+    "PRJNA677972": ("PRJNA677972", [(1, "case", r"RNA-Seq Tg2576 rep\d"), (1, "control", r"and B6 SJL \|.*RNA-Seq Wt rep\d")]),  # RNA-seq runs; by run
+    "PRJEB106899": ("PRJEB106899", [(1, "case", r"_rTg4510_\dM_\d+ \|"), (1, "control", r"_WT_\dM_\d+ \|")]),
+    "PRJNA1293667": ("PRJNA1293667", [(1, "case", r"^Tau\d+HIP\d+mPS19"), (1, "control", r"^Tau\d+HIP\d+mWT"),
+                                      (2, "case", r"^Tau\d+OB\d+mPS19"), (2, "control", r"^Tau\d+OB\d+mWT")]),
+    "PRJNA1018595": ("PRJNA1018595", [(1, "case", r"^TG\d+WT_\d+ \|"), (1, "control", r"^WG\d+WT_\d+ \|")]),  # galectin-3 wild-type arms
+    "PRJNA1417811": ("PRJNA1417811", [(1, "case", r"3xTg-AD_\d+$"), (1, "control", r"\bWT_\d+$")]),  # one BioSample: by run; CRSE arm not used
+    "PRJNA1050005": ("PRJNA1050005", [(1, "case", r"\| AD_\d"), (1, "control", r"\| WT_\d")]),
+    "PRJNA1173896": ("PRJNA1173896", [(1, "case", r"^\d+f-veh-\d"), (1, "control", r"^wt-veh-\d")]),  # vehicle-diet arms
+    "PRJNA1327335": ("PRJNA1327335", [(1, "case", r"^A\d+ \(Mus"), (1, "control", r"^W\d+ \(Mus")]),
+})
+BY_RUN = {"PRJNA1073040", "PRJNA677972", "PRJNA1417811"}  # replicates share one BioSample: every run is one sample
+# groups that the ENA names do not carry: explicit sample lists (extra_sources/sample_lists/sample_lists.tsv, with their source)
+_L = pd.read_csv(HERE + "extra_sources/sample_lists/sample_lists.tsv", sep="\t", dtype=str)
+for _rec, _g in _L.groupby("Record"):
+    TITLE[_rec] = (_rec, [(int(k), grp, r"^(?:E-MTAB-\d+(?:_\d+)?:)?(?:" + "|".join(map(re.escape, x.Sample)) + r") \|") for (k, grp), x in _g.groupby(["Cell", "Group"])])
 EXTRA = {"GSE47474_HIV1Tg__c1", "PRJCA074229__c1"}  # secondary cells that are quantified all the same (replication set)
 # Records of the Genome Sequence Archive (GSA, China): not in ENA. Runs, samples, file sizes and MD5 come from the record's own
 # metadata table, kept in extra_sources/ (CRA050070: downloaded from the GSA page by the researcher on 2026-11-12); files are public
@@ -117,9 +150,15 @@ def main():
         {f"{r.replace(':', '_')}__c{k}" for r, (_, rules) in TITLE.items() for k, _, _ in rules} | \
         {f"{r.replace(':', '_')}__c{k}" for r, (_, _, rules) in GSA.items() for k, _, _ in rules}
     C = C[C.Cell_id.isin(want)].copy()
+    old_rows = None
+    if "--add-new" in sys.argv:  # only the cells that are not in the run list yet; the existing rows are kept as they are
+        old_rows = pd.read_csv(HERE + "F1_fastq_runs.tsv", sep="\t", dtype=str).fillna("")
+        C = C[~C.Cell_id.isin(old_rows.Cell_id)].copy()
     C["Priority"] = np.where(C.Arm == "NIC", np.where([(s, t) in ad_tis for s, t in zip(C.Species, C.Tissue_code)], 1, 2), 3)
     rows, warn = [], []
     rows += gsa_rows(C)
+    if old_rows is not None:
+        rows = []
     if "--gsa-only" in sys.argv:  # add or refresh the GSA rows without asking ENA again for the other records
         F = pd.read_csv(HERE + "F1_fastq_runs.tsv", sep="\t", dtype=str).fillna("")
         G = pd.DataFrame(rows).astype(str)
@@ -140,7 +179,7 @@ def main():
             for k, grp, pat in TITLE[rec][1]:
                 m = E[E.label.str.contains(pat, regex=True)]
                 for r in m.itertuples():
-                    sheet.append({"Cell": str(k), "Group": grp, "Sample": r.sample_alias or r.run_accession, "GSM": "", "run": r.run_accession})
+                    sheet.append({"Cell": str(k), "Group": grp, "Sample": r.run_accession if rec in BY_RUN else (r.sample_alias or r.run_accession), "GSM": "", "run": r.run_accession})
             sheet = pd.DataFrame(sheet)
         else:
             s = S3[(S3.Record == rec) & S3.Cell_id.isin(g.Cell_id) & S3.Group.isin(["control", "case"])]
@@ -178,11 +217,16 @@ def main():
                          "Layout": e.library_layout, "Strategy": e.library_strategy, "Reads": e.read_count, "Bytes": nb, "URLs": urls, "MD5": md5})
         print(f"{rec:16s} {len(sheet):4d} cell-sample-run rows", flush=True)
     R = pd.DataFrame(rows)
-    R = R.assign(_c=R.Cell.astype(int)).sort_values(["Priority", "Record", "_c", "Group", "Sample"]).drop(columns="_c")
+    if old_rows is not None:
+        R = pd.concat([old_rows, R.astype(str)], ignore_index=True)
+        R["Priority"] = R.Priority.astype(int); R["Bytes"] = pd.to_numeric(R.Bytes, errors="coerce").fillna(0).astype("int64")
+    R = R.assign(_c=R.Cell.astype(int)).sort_values(["Priority", "Record", "_c", "Group", "Sample"], kind="stable").drop(columns="_c")
     R.to_csv(HERE + "F1_fastq_runs.tsv", sep="\t", index=False)
     n = R.drop_duplicates(["Cell_id", "Sample"]).groupby(["Cell_id", "Group"]).size().unstack(fill_value=0)
     inv = C.set_index("Cell_id")[["n_control", "n_case"]]
     for cid, x in n.iterrows():
+        if cid not in inv.index:
+            continue
         exp = inv.loc[cid]
         if str(x.get("control", 0)) != exp.n_control or str(x.get("case", 0)) != exp.n_case:
             warn.append(f"{cid}: found {x.get('control', 0)}v{x.get('case', 0)}, inventory {exp.n_control}v{exp.n_case}")

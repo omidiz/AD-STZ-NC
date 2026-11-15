@@ -5044,3 +5044,697 @@ GSE293440	1	Primary-eligible	FCX	case	GSM8882117	Male, Old, B6, APP-PSEN1-Mapt, 
 GSE293440	1	Primary-eligible	FCX	case	GSM8882118	Male, Young, B6, APP-PSEN1-Mapt, Het, rep1		rule
 GSE293440	1	Primary-eligible	FCX	case	GSM8882119	Male, Young, B6, APP-PSEN1-Mapt, Het, rep2		rule
 GSE293440	1	Primary-eligible	FCX	case	GSM8882120	Male, Old, B6, APP-PSEN1-Mapt, Het, rep2		rule
+GSE176504	1	Primary-eligible	WB	control	GSM5366705	P206		rule
+GSE176504	1	Primary-eligible	WB	control	GSM5366706	P207		rule
+GSE176504	1	Primary-eligible	WB	control	GSM5366711	P212		rule
+GSE176504	1	Primary-eligible	WB	control	GSM5366713	P214		rule
+GSE176504	1	Primary-eligible	WB	control	GSM5366714	P215		rule
+GSE176504	1	Primary-eligible	WB	control	GSM5366715	P216		rule
+GSE176504	1	Primary-eligible	WB	case	GSM5366707	P208		rule
+GSE176504	1	Primary-eligible	WB	case	GSM5366708	P209		rule
+GSE176504	1	Primary-eligible	WB	case	GSM5366709	P210		rule
+GSE176504	1	Primary-eligible	WB	case	GSM5366710	P211		rule
+GSE176504	1	Primary-eligible	WB	case	GSM5366712	P213		rule
+GSE176504	1	Primary-eligible	WB	case	GSM5366716	P217		rule
+GSE176504	1	Primary-eligible	WB	case	GSM5366717	P218		rule
+GSE176504	1	Primary-eligible	WB	case	GSM5366718	P219		rule
+GSE176504	1	Primary-eligible	WB	case	GSM5366719	P220		rule
+GSE176505	1	Primary-eligible	WB	control	GSM5366765	O824		rule
+GSE176505	1	Primary-eligible	WB	control	GSM5366766	O825		rule
+GSE176505	1	Primary-eligible	WB	control	GSM5366767	O826		rule
+GSE176505	1	Primary-eligible	WB	control	GSM5366768	O827		rule
+GSE176505	1	Primary-eligible	WB	control	GSM5366772	O831		rule
+GSE176505	1	Primary-eligible	WB	control	GSM5366773	O832		rule
+GSE176505	1	Primary-eligible	WB	control	GSM5366774	O833		rule
+GSE176505	1	Primary-eligible	WB	case	GSM5366769	O828		rule
+GSE176505	1	Primary-eligible	WB	case	GSM5366770	O829		rule
+GSE176505	1	Primary-eligible	WB	case	GSM5366771	O830		rule
+GSE176505	1	Primary-eligible	WB	case	GSM5366775	O834		rule
+GSE176505	1	Primary-eligible	WB	case	GSM5366776	O835		rule
+GSE176505	1	Primary-eligible	WB	case	GSM5366777	O836		rule
+GSE176505	1	Primary-eligible	WB	case	GSM5366778	O837		rule
+GSE271154	1	Primary-eligible	WB	control	GSM8370870	Wild-type mice, 6-month-old, Vehicle-treated, Control [16_WT_vehicle_6M_rep1]		rule
+GSE271154	1	Primary-eligible	WB	control	GSM8370871	Wild-type mice, 6-month-old, Vehicle-treated, Control [17_WT_vehicle_6M_rep2]		rule
+GSE271154	1	Primary-eligible	WB	control	GSM8370872	Wild-type mice, 6-month-old, Vehicle-treated, Control [18_WT_vehicle_6M_rep3]		rule
+GSE271154	1	Primary-eligible	WB	control	GSM8370873	Wild-type mice, 6-month-old, Vehicle-treated, Control [19_WT_vehicle_6M_rep4]		rule
+GSE271154	1	Primary-eligible	WB	case	GSM8370874	AppNLGF mice, 6-month-old, Vehicle-treated, Alzheimer's disease [20_AppNLGF_vehicle_6M_rep1]		rule
+GSE271154	1	Primary-eligible	WB	case	GSM8370875	AppNLGF mice, 6-month-old, Vehicle-treated, Alzheimer's disease [21_AppNLGF_vehicle_6M_rep2]		rule
+GSE271154	1	Primary-eligible	WB	case	GSM8370876	AppNLGF mice, 6-month-old, Vehicle-treated, Alzheimer's disease [22_AppNLGF_vehicle_6M_rep3]		rule
+GSE271154	1	Primary-eligible	WB	case	GSM8370877	AppNLGF mice, 6-month-old, Vehicle-treated, Alzheimer's disease [23_AppNLGF_vehicle_6M_rep4]		rule
+GSE271154	1	Primary-eligible	WB	case	GSM8370878	AppNLGF mice, 6-month-old, Vehicle-treated, Alzheimer's disease [24_AppNLGF_vehicle_6M_rep5]		rule
+GSE271154	1	Primary-eligible	WB	case	GSM8370879	AppNLGF mice, 6-month-old, Vehicle-treated, Alzheimer's disease [25_AppNLGF_vehicle_6M_rep6]		rule
+GSE271154	1	Primary-eligible	WB	case	GSM8370880	AppNLGF mice, 6-month-old, Vehicle-treated, Alzheimer's disease [26_AppNLGF_vehicle_6M_rep7]		rule
+GSE271154	1	Primary-eligible	WB	case	GSM8370881	AppNLGF mice, 6-month-old, Vehicle-treated, Alzheimer's disease [27_AppNLGF_vehicle_6M_rep8]		rule
+GSE271154	1	Primary-eligible	WB	case	GSM8370882	AppNLGF mice, 6-month-old, Vehicle-treated, Alzheimer's disease [28_AppNLGF_vehicle_6M_rep9]		rule
+GSE271154	1	Primary-eligible	WB	case	GSM8370883	AppNLGF mice, 6-month-old, Vehicle-treated, Alzheimer's disease [29_AppNLGF_vehicle_6M_rep10]		rule
+GSE271154	1	Primary-eligible	WB	case	GSM8370884	AppNLGF mice, 6-month-old, Vehicle-treated, Alzheimer's disease [30_AppNLGF_vehicle_6M_rep11]		rule
+GSE271154	2	Primary-eligible	WB	control	GSM8370855	Wild-type mice, 11-month-old, Vehicle-treated, Control [01_WT_vehicle_11M_rep1]		rule
+GSE271154	2	Primary-eligible	WB	control	GSM8370856	Wild-type mice, 11-month-old, Vehicle-treated, Control [02_WT_vehicle_11M_rep2]		rule
+GSE271154	2	Primary-eligible	WB	control	GSM8370857	Wild-type mice, 11-month-old, Vehicle-treated, Control [03_WT_vehicle_11M_rep3]		rule
+GSE271154	2	Primary-eligible	WB	control	GSM8370858	Wild-type mice, 11-month-old, Vehicle-treated, Control [04_WT_vehicle_11M_rep4]		rule
+GSE271154	2	Primary-eligible	WB	control	GSM8370859	Wild-type mice, 11-month-old, Vehicle-treated, Control [05_WT_vehicle_11M_rep5]		rule
+GSE271154	2	Primary-eligible	WB	case	GSM8370860	APP/TAU mice, 11-month-old, Vehicle-treated, Alzheimer's disease [06_APP_TAU_vehicle_11M_rep1]		rule
+GSE271154	2	Primary-eligible	WB	case	GSM8370861	APP/TAU mice, 11-month-old, Vehicle-treated, Alzheimer's disease [07_APP_TAU_vehicle_11M_rep2]		rule
+GSE271154	2	Primary-eligible	WB	case	GSM8370862	APP/TAU mice, 11-month-old, Vehicle-treated, Alzheimer's disease [08_APP_TAU_vehicle_11M_rep3]		rule
+GSE271154	2	Primary-eligible	WB	case	GSM8370863	APP/TAU mice, 11-month-old, Vehicle-treated, Alzheimer's disease [09_APP_TAU_vehicle_11M_rep4]		rule
+GSE271154	2	Primary-eligible	WB	case	GSM8370864	APP/TAU mice, 11-month-old, Vehicle-treated, Alzheimer's disease [10_APP_TAU_vehicle_11M_rep5]		rule
+GSE276471	1	Primary-eligible	WB	control	GSM8499110	S19, WT_V_F, rep 1		rule
+GSE276471	1	Primary-eligible	WB	control	GSM8499111	S20, WT_V_F, rep 2		rule
+GSE276471	1	Primary-eligible	WB	control	GSM8499112	S21, WT_V_F, rep 3		rule
+GSE276471	1	Primary-eligible	WB	control	GSM8499113	S22, WT_V_M, rep 1		rule
+GSE276471	1	Primary-eligible	WB	control	GSM8499114	S23, WT_V_M, rep 2		rule
+GSE276471	1	Primary-eligible	WB	control	GSM8499115	S24, WT_V_M, rep 3		rule
+GSE276471	1	Primary-eligible	WB	case	GSM8499098	S07, AD_V_F_rep 1		rule
+GSE276471	1	Primary-eligible	WB	case	GSM8499099	S08, AD_V_F_rep 2		rule
+GSE276471	1	Primary-eligible	WB	case	GSM8499100	S09, AD_V_F_rep 3		rule
+GSE276471	1	Primary-eligible	WB	case	GSM8499101	S10, AD_V_M_rep 1		rule
+GSE276471	1	Primary-eligible	WB	case	GSM8499102	S11, AD_V_M_rep 2		rule
+GSE276471	1	Primary-eligible	WB	case	GSM8499103	S12, AD_V_M_rep 3		rule
+GSE101144	1	Primary-eligible	HIP	control	GSM2699850	S10		rule
+GSE101144	1	Primary-eligible	HIP	control	GSM2699851	S105		rule
+GSE101144	1	Primary-eligible	HIP	control	GSM2699852	S107		rule
+GSE101144	1	Primary-eligible	HIP	control	GSM2699853	S122		rule
+GSE101144	1	Primary-eligible	HIP	control	GSM2699854	S124		rule
+GSE101144	1	Primary-eligible	HIP	control	GSM2699855	S127		rule
+GSE101144	1	Primary-eligible	HIP	control	GSM2699856	S129		rule
+GSE101144	1	Primary-eligible	HIP	control	GSM2699857	S14		rule
+GSE101144	1	Primary-eligible	HIP	control	GSM2699858	S144		rule
+GSE101144	1	Primary-eligible	HIP	control	GSM2699859	S163		rule
+GSE101144	1	Primary-eligible	HIP	control	GSM2699860	S18		rule
+GSE101144	1	Primary-eligible	HIP	control	GSM2699861	S23		rule
+GSE101144	1	Primary-eligible	HIP	control	GSM2699862	S24		rule
+GSE101144	1	Primary-eligible	HIP	control	GSM2699863	S25		rule
+GSE101144	1	Primary-eligible	HIP	control	GSM2699864	S27		rule
+GSE101144	1	Primary-eligible	HIP	control	GSM2699865	S33		rule
+GSE101144	1	Primary-eligible	HIP	control	GSM2699866	S40		rule
+GSE101144	1	Primary-eligible	HIP	control	GSM2699867	S43		rule
+GSE101144	1	Primary-eligible	HIP	control	GSM2699868	S46		rule
+GSE101144	1	Primary-eligible	HIP	control	GSM2699869	S49		rule
+GSE101144	1	Primary-eligible	HIP	control	GSM2699870	S5		rule
+GSE101144	1	Primary-eligible	HIP	control	GSM2699871	S57		rule
+GSE101144	1	Primary-eligible	HIP	control	GSM2699872	S62		rule
+GSE101144	1	Primary-eligible	HIP	control	GSM2699873	S63		rule
+GSE101144	1	Primary-eligible	HIP	control	GSM2699874	S64		rule
+GSE101144	1	Primary-eligible	HIP	control	GSM2699875	S65		rule
+GSE101144	1	Primary-eligible	HIP	control	GSM2699876	S70		rule
+GSE101144	1	Primary-eligible	HIP	control	GSM2699877	S71		rule
+GSE101144	1	Primary-eligible	HIP	control	GSM2699878	S75		rule
+GSE101144	1	Primary-eligible	HIP	control	GSM2699879	S79		rule
+GSE101144	1	Primary-eligible	HIP	control	GSM2699880	S80		rule
+GSE101144	1	Primary-eligible	HIP	control	GSM2699881	S89		rule
+GSE101144	1	Primary-eligible	HIP	control	GSM2699882	S93		rule
+GSE101144	1	Primary-eligible	HIP	control	GSM2699883	S100		rule
+GSE101144	1	Primary-eligible	HIP	control	GSM2699884	S103		rule
+GSE101144	1	Primary-eligible	HIP	control	GSM2699885	S106		rule
+GSE101144	1	Primary-eligible	HIP	control	GSM2699886	S108		rule
+GSE101144	1	Primary-eligible	HIP	control	GSM2699887	S109		rule
+GSE101144	1	Primary-eligible	HIP	control	GSM2699888	S11		rule
+GSE101144	1	Primary-eligible	HIP	control	GSM2699889	S13		rule
+GSE101144	1	Primary-eligible	HIP	control	GSM2699890	S130		rule
+GSE101144	1	Primary-eligible	HIP	control	GSM2699891	S132		rule
+GSE101144	1	Primary-eligible	HIP	control	GSM2699892	S133		rule
+GSE101144	1	Primary-eligible	HIP	control	GSM2699893	S140		rule
+GSE101144	1	Primary-eligible	HIP	control	GSM2699894	S147		rule
+GSE101144	1	Primary-eligible	HIP	control	GSM2699895	S149		rule
+GSE101144	1	Primary-eligible	HIP	control	GSM2699896	S153		rule
+GSE101144	1	Primary-eligible	HIP	control	GSM2699897	S162		rule
+GSE101144	1	Primary-eligible	HIP	control	GSM2699898	S166		rule
+GSE101144	1	Primary-eligible	HIP	control	GSM2699899	S17		rule
+GSE101144	1	Primary-eligible	HIP	control	GSM2699900	S2		rule
+GSE101144	1	Primary-eligible	HIP	control	GSM2699901	S22		rule
+GSE101144	1	Primary-eligible	HIP	control	GSM2699902	S26		rule
+GSE101144	1	Primary-eligible	HIP	control	GSM2699903	S3		rule
+GSE101144	1	Primary-eligible	HIP	control	GSM2699904	S37		rule
+GSE101144	1	Primary-eligible	HIP	control	GSM2699905	S47		rule
+GSE101144	1	Primary-eligible	HIP	control	GSM2699906	S50		rule
+GSE101144	1	Primary-eligible	HIP	control	GSM2699907	S51		rule
+GSE101144	1	Primary-eligible	HIP	control	GSM2699908	S56		rule
+GSE101144	1	Primary-eligible	HIP	control	GSM2699909	S77		rule
+GSE101144	1	Primary-eligible	HIP	control	GSM2699910	S82		rule
+GSE101144	1	Primary-eligible	HIP	control	GSM2699911	S84		rule
+GSE101144	1	Primary-eligible	HIP	control	GSM2699912	S91		rule
+GSE101144	1	Primary-eligible	HIP	control	GSM2699913	S96		rule
+GSE101144	1	Primary-eligible	HIP	case	GSM2699781	S101		rule
+GSE101144	1	Primary-eligible	HIP	case	GSM2699782	S102		rule
+GSE101144	1	Primary-eligible	HIP	case	GSM2699783	S104		rule
+GSE101144	1	Primary-eligible	HIP	case	GSM2699784	S112		rule
+GSE101144	1	Primary-eligible	HIP	case	GSM2699785	S12		rule
+GSE101144	1	Primary-eligible	HIP	case	GSM2699786	S134		rule
+GSE101144	1	Primary-eligible	HIP	case	GSM2699787	S138		rule
+GSE101144	1	Primary-eligible	HIP	case	GSM2699788	S139		rule
+GSE101144	1	Primary-eligible	HIP	case	GSM2699789	S142		rule
+GSE101144	1	Primary-eligible	HIP	case	GSM2699790	S157		rule
+GSE101144	1	Primary-eligible	HIP	case	GSM2699791	S161		rule
+GSE101144	1	Primary-eligible	HIP	case	GSM2699792	S167		rule
+GSE101144	1	Primary-eligible	HIP	case	GSM2699793	S31		rule
+GSE101144	1	Primary-eligible	HIP	case	GSM2699794	S32		rule
+GSE101144	1	Primary-eligible	HIP	case	GSM2699795	S34		rule
+GSE101144	1	Primary-eligible	HIP	case	GSM2699796	S39		rule
+GSE101144	1	Primary-eligible	HIP	case	GSM2699797	S42		rule
+GSE101144	1	Primary-eligible	HIP	case	GSM2699798	S58		rule
+GSE101144	1	Primary-eligible	HIP	case	GSM2699799	S61		rule
+GSE101144	1	Primary-eligible	HIP	case	GSM2699800	S66		rule
+GSE101144	1	Primary-eligible	HIP	case	GSM2699801	S67		rule
+GSE101144	1	Primary-eligible	HIP	case	GSM2699802	S69		rule
+GSE101144	1	Primary-eligible	HIP	case	GSM2699803	S73		rule
+GSE101144	1	Primary-eligible	HIP	case	GSM2699804	S74		rule
+GSE101144	1	Primary-eligible	HIP	case	GSM2699805	S76		rule
+GSE101144	1	Primary-eligible	HIP	case	GSM2699806	S78		rule
+GSE101144	1	Primary-eligible	HIP	case	GSM2699807	S87		rule
+GSE101144	1	Primary-eligible	HIP	case	GSM2699808	S90		rule
+GSE101144	1	Primary-eligible	HIP	case	GSM2699809	S92		rule
+GSE101144	1	Primary-eligible	HIP	case	GSM2699810	S94		rule
+GSE101144	1	Primary-eligible	HIP	case	GSM2699811	S99		rule
+GSE101144	1	Primary-eligible	HIP	case	GSM2699812	S110		rule
+GSE101144	1	Primary-eligible	HIP	case	GSM2699813	S111		rule
+GSE101144	1	Primary-eligible	HIP	case	GSM2699814	S114		rule
+GSE101144	1	Primary-eligible	HIP	case	GSM2699815	S118		rule
+GSE101144	1	Primary-eligible	HIP	case	GSM2699816	S120		rule
+GSE101144	1	Primary-eligible	HIP	case	GSM2699817	S128		rule
+GSE101144	1	Primary-eligible	HIP	case	GSM2699818	S136		rule
+GSE101144	1	Primary-eligible	HIP	case	GSM2699819	S145		rule
+GSE101144	1	Primary-eligible	HIP	case	GSM2699820	S148		rule
+GSE101144	1	Primary-eligible	HIP	case	GSM2699821	S15		rule
+GSE101144	1	Primary-eligible	HIP	case	GSM2699822	S152		rule
+GSE101144	1	Primary-eligible	HIP	case	GSM2699823	S154		rule
+GSE101144	1	Primary-eligible	HIP	case	GSM2699824	S155		rule
+GSE101144	1	Primary-eligible	HIP	case	GSM2699825	S158		rule
+GSE101144	1	Primary-eligible	HIP	case	GSM2699826	S16		rule
+GSE101144	1	Primary-eligible	HIP	case	GSM2699827	S160		rule
+GSE101144	1	Primary-eligible	HIP	case	GSM2699828	S164		rule
+GSE101144	1	Primary-eligible	HIP	case	GSM2699829	S165		rule
+GSE101144	1	Primary-eligible	HIP	case	GSM2699830	S19		rule
+GSE101144	1	Primary-eligible	HIP	case	GSM2699831	S20		rule
+GSE101144	1	Primary-eligible	HIP	case	GSM2699832	S21		rule
+GSE101144	1	Primary-eligible	HIP	case	GSM2699833	S28		rule
+GSE101144	1	Primary-eligible	HIP	case	GSM2699834	S36		rule
+GSE101144	1	Primary-eligible	HIP	case	GSM2699835	S38		rule
+GSE101144	1	Primary-eligible	HIP	case	GSM2699836	S4		rule
+GSE101144	1	Primary-eligible	HIP	case	GSM2699837	S41		rule
+GSE101144	1	Primary-eligible	HIP	case	GSM2699838	S44		rule
+GSE101144	1	Primary-eligible	HIP	case	GSM2699839	S53		rule
+GSE101144	1	Primary-eligible	HIP	case	GSM2699840	S60		rule
+GSE101144	1	Primary-eligible	HIP	case	GSM2699841	S68		rule
+GSE101144	1	Primary-eligible	HIP	case	GSM2699842	S8		rule
+GSE101144	1	Primary-eligible	HIP	case	GSM2699843	S81		rule
+GSE101144	1	Primary-eligible	HIP	case	GSM2699844	S83		rule
+GSE101144	1	Primary-eligible	HIP	case	GSM2699845	S85		rule
+GSE101144	1	Primary-eligible	HIP	case	GSM2699846	S9		rule
+GSE101144	1	Primary-eligible	HIP	case	GSM2699847	S95		rule
+GSE101144	1	Primary-eligible	HIP	case	GSM2699848	S97		rule
+GSE101144	1	Primary-eligible	HIP	case	GSM2699849	S98		rule
+GSE116199	1	Primary-eligible	HIP	control	GSM3213842	119-0_S1		rule
+GSE116199	1	Primary-eligible	HIP	control	GSM3213843	119-2_S2		rule
+GSE116199	1	Primary-eligible	HIP	control	GSM3213844	120-0_S5		rule
+GSE116199	1	Primary-eligible	HIP	control	GSM3213845	120-2_S6		rule
+GSE116199	1	Primary-eligible	HIP	control	GSM3213846	140-0_S4		rule
+GSE116199	1	Primary-eligible	HIP	control	GSM3213847	C57-50-4_S7		rule
+GSE116199	1	Primary-eligible	HIP	control	GSM3213848	C57-51-4_S3		rule
+GSE116199	1	Primary-eligible	HIP	control	GSM3213849	69-0_S13		rule
+GSE116199	1	Primary-eligible	HIP	control	GSM3213850	69-2_S14		rule
+GSE116199	1	Primary-eligible	HIP	control	GSM3213851	70-0_S15		rule
+GSE116199	1	Primary-eligible	HIP	control	GSM3213852	70-2_S16		rule
+GSE116199	1	Primary-eligible	HIP	control	GSM3213853	71-0_S9		rule
+GSE116199	1	Primary-eligible	HIP	control	GSM3213854	71-2_S10		rule
+GSE116199	1	Primary-eligible	HIP	control	GSM3213855	71-4_S11		rule
+GSE116199	1	Primary-eligible	HIP	control	GSM3213856	71-7_S12		rule
+GSE116199	1	Primary-eligible	HIP	case	GSM3213857	175-0_S17		rule
+GSE116199	1	Primary-eligible	HIP	case	GSM3213858	175-2_S18		rule
+GSE116199	1	Primary-eligible	HIP	case	GSM3213859	176-0_S21		rule
+GSE116199	1	Primary-eligible	HIP	case	GSM3213860	176-2_S22		rule
+GSE116199	1	Primary-eligible	HIP	case	GSM3213861	209-0_S19		rule
+GSE116199	1	Primary-eligible	HIP	case	GSM3213862	209-2_S20		rule
+GSE116199	1	Primary-eligible	HIP	case	GSM3213863	56-4_S23		rule
+GSE116199	1	Primary-eligible	HIP	case	GSM3213864	60-4_S24		rule
+GSE116199	1	Primary-eligible	HIP	case	GSM3213865	41-2-4_S27		rule
+GSE116199	1	Primary-eligible	HIP	case	GSM3213866	66-0_S25		rule
+GSE116199	1	Primary-eligible	HIP	case	GSM3213867	66-2_S26		rule
+GSE116199	1	Primary-eligible	HIP	case	GSM3213868	67-0_S29		rule
+GSE116199	1	Primary-eligible	HIP	case	GSM3213869	67-2_S30		rule
+GSE116199	1	Primary-eligible	HIP	case	GSM3213870	85A-7_S31		rule
+GSE134151	1	Primary-eligible	CTX	control	GSM3938027	Wild-type Cortex 1		rule
+GSE134151	1	Primary-eligible	CTX	control	GSM3938028	Wild-type Cortex 2		rule
+GSE134151	1	Primary-eligible	CTX	control	GSM3938029	Wild-type Cortex 3		rule
+GSE134151	1	Primary-eligible	CTX	control	GSM3938030	Wild-type Cortex 4		rule
+GSE134151	1	Primary-eligible	CTX	case	GSM3938003	5xfAD Cortex 1		rule
+GSE134151	1	Primary-eligible	CTX	case	GSM3938004	5xfAD Cortex 2		rule
+GSE134151	1	Primary-eligible	CTX	case	GSM3938005	5xfAD Cortex 3		rule
+GSE134151	1	Primary-eligible	CTX	case	GSM3938006	5xfAD Cortex 4		rule
+GSE134151	2	Primary-eligible	HIP	control	GSM3938031	Wild-type Hip 1		rule
+GSE134151	2	Primary-eligible	HIP	control	GSM3938032	Wild-type Hip 2		rule
+GSE134151	2	Primary-eligible	HIP	control	GSM3938033	Wild-type Hip 3		rule
+GSE134151	2	Primary-eligible	HIP	control	GSM3938034	Wild-type Hip 4		rule
+GSE134151	2	Primary-eligible	HIP	case	GSM3938007	5xfAD Hip 1		rule
+GSE134151	2	Primary-eligible	HIP	case	GSM3938008	5xfAD Hip 2		rule
+GSE134151	2	Primary-eligible	HIP	case	GSM3938009	5xfAD Hip 3		rule
+GSE134151	2	Primary-eligible	HIP	case	GSM3938010	5xfAD Hip 4		rule
+GSE134151	3	Primary-eligible	THAL	control	GSM3938035	Wild-type Thal 1		rule
+GSE134151	3	Primary-eligible	THAL	control	GSM3938036	Wild-type Thal 2		rule
+GSE134151	3	Primary-eligible	THAL	control	GSM3938037	Wild-type Thal 3		rule
+GSE134151	3	Primary-eligible	THAL	control	GSM3938038	Wild-type Thal 4		rule
+GSE134151	3	Primary-eligible	THAL	case	GSM3938011	5xfAD Thal 1		rule
+GSE134151	3	Primary-eligible	THAL	case	GSM3938012	5xfAD Thal 2		rule
+GSE134151	3	Primary-eligible	THAL	case	GSM3938013	5xfAD Thal 3		rule
+GSE134151	3	Primary-eligible	THAL	case	GSM3938014	5xfAD Thal 4		rule
+GSE137313	1	Primary-eligible	HIP	control	GSM4075152	1145_HIP		rule
+GSE137313	1	Primary-eligible	HIP	control	GSM4075153	1838_HIP		rule
+GSE137313	1	Primary-eligible	HIP	control	GSM4075165	1151_HIP		rule
+GSE137313	1	Primary-eligible	HIP	control	GSM4075166	1462_HIP		rule
+GSE137313	1	Primary-eligible	HIP	control	GSM4075167	1808_HIP		rule
+GSE137313	1	Primary-eligible	HIP	control	GSM4075178	1472_HIP		rule
+GSE137313	1	Primary-eligible	HIP	control	GSM4075179	1810_HIP		rule
+GSE137313	1	Primary-eligible	HIP	control	GSM4075191	1161_HIP		rule
+GSE137313	1	Primary-eligible	HIP	control	GSM4075192	1839_HIP		rule
+GSE137313	1	Primary-eligible	HIP	control	GSM4075202	1473_HIP		rule
+GSE137313	1	Primary-eligible	HIP	control	GSM4075203	2330_HIP		rule
+GSE137313	1	Primary-eligible	HIP	control	GSM4075213	2098_HIP		rule
+GSE137313	1	Primary-eligible	HIP	control	GSM4075214	2338_HIP		rule
+GSE137313	1	Primary-eligible	HIP	control	GSM4075215	1824_HIP		rule
+GSE137313	1	Primary-eligible	HIP	control	GSM4075220	2337_HIP		rule
+GSE137313	1	Primary-eligible	HIP	control	GSM4075221	2351_HIP		rule
+GSE137313	1	Primary-eligible	HIP	control	GSM4075222	2423_HIP		rule
+GSE137313	1	Primary-eligible	HIP	control	GSM4075228	2152_HIP		rule
+GSE137313	1	Primary-eligible	HIP	control	GSM4075229	2342_HIP		rule
+GSE137313	1	Primary-eligible	HIP	control	GSM4075230	2360_HIP		rule
+GSE137313	1	Primary-eligible	HIP	control	GSM4075236	2153_HIP		rule
+GSE137313	1	Primary-eligible	HIP	control	GSM4075237	2416_HIP		rule
+GSE137313	1	Primary-eligible	HIP	control	GSM4075238	2392_HIP		rule
+GSE137313	1	Primary-eligible	HIP	control	GSM4075239	2376_HIP		rule
+GSE137313	1	Primary-eligible	HIP	control	GSM4075244	2417_HIP		rule
+GSE137313	1	Primary-eligible	HIP	control	GSM4075245	2155_HIP		rule
+GSE137313	1	Primary-eligible	HIP	control	GSM4075246	2418_HIP		rule
+GSE137313	1	Primary-eligible	HIP	control	GSM4075247	2393A_HIP		rule
+GSE137313	1	Primary-eligible	HIP	control	GSM4075248	2434_HIP		rule
+GSE137313	1	Primary-eligible	HIP	control	GSM4075249	2398_HIP		rule
+GSE137313	1	Primary-eligible	HIP	control	GSM4075250	2438_HIP		rule
+GSE137313	1	Primary-eligible	HIP	case	GSM4075162	492_HIP		rule
+GSE137313	1	Primary-eligible	HIP	case	GSM4075163	832_HIP		rule
+GSE137313	1	Primary-eligible	HIP	case	GSM4075164	1105_HIP		rule
+GSE137313	1	Primary-eligible	HIP	case	GSM4075176	460_HIP		rule
+GSE137313	1	Primary-eligible	HIP	case	GSM4075177	833_HIP		rule
+GSE137313	1	Primary-eligible	HIP	case	GSM4075189	493_HIP		rule
+GSE137313	1	Primary-eligible	HIP	case	GSM4075190	834_HIP		rule
+GSE137313	1	Primary-eligible	HIP	case	GSM4075200	475_HIP		rule
+GSE137313	1	Primary-eligible	HIP	case	GSM4075201	1106_HIP		rule
+GSE137313	1	Primary-eligible	HIP	case	GSM4075211	509_HIP		rule
+GSE137313	1	Primary-eligible	HIP	case	GSM4075212	1107_HIP		rule
+GSE137313	1	Primary-eligible	HIP	case	GSM4075227	476_HIP		rule
+GSE137313	1	Primary-eligible	HIP	case	GSM4075235	835_HIP		rule
+GSE137313	1	Primary-eligible	HIP	case	GSM4075242	510_HIP		rule
+GSE137313	1	Primary-eligible	HIP	case	GSM4075243	1108_HIP		rule
+GSE137313	1	Primary-eligible	HIP	case	GSM4075254	478_HIP		rule
+GSE137313	2	Primary-eligible	HIP	control	GSM4075152	1145_HIP		rule
+GSE137313	2	Primary-eligible	HIP	control	GSM4075153	1838_HIP		rule
+GSE137313	2	Primary-eligible	HIP	control	GSM4075165	1151_HIP		rule
+GSE137313	2	Primary-eligible	HIP	control	GSM4075166	1462_HIP		rule
+GSE137313	2	Primary-eligible	HIP	control	GSM4075167	1808_HIP		rule
+GSE137313	2	Primary-eligible	HIP	control	GSM4075178	1472_HIP		rule
+GSE137313	2	Primary-eligible	HIP	control	GSM4075179	1810_HIP		rule
+GSE137313	2	Primary-eligible	HIP	control	GSM4075191	1161_HIP		rule
+GSE137313	2	Primary-eligible	HIP	control	GSM4075192	1839_HIP		rule
+GSE137313	2	Primary-eligible	HIP	control	GSM4075202	1473_HIP		rule
+GSE137313	2	Primary-eligible	HIP	control	GSM4075203	2330_HIP		rule
+GSE137313	2	Primary-eligible	HIP	control	GSM4075213	2098_HIP		rule
+GSE137313	2	Primary-eligible	HIP	control	GSM4075214	2338_HIP		rule
+GSE137313	2	Primary-eligible	HIP	control	GSM4075215	1824_HIP		rule
+GSE137313	2	Primary-eligible	HIP	control	GSM4075220	2337_HIP		rule
+GSE137313	2	Primary-eligible	HIP	control	GSM4075221	2351_HIP		rule
+GSE137313	2	Primary-eligible	HIP	control	GSM4075222	2423_HIP		rule
+GSE137313	2	Primary-eligible	HIP	control	GSM4075228	2152_HIP		rule
+GSE137313	2	Primary-eligible	HIP	control	GSM4075229	2342_HIP		rule
+GSE137313	2	Primary-eligible	HIP	control	GSM4075230	2360_HIP		rule
+GSE137313	2	Primary-eligible	HIP	control	GSM4075236	2153_HIP		rule
+GSE137313	2	Primary-eligible	HIP	control	GSM4075237	2416_HIP		rule
+GSE137313	2	Primary-eligible	HIP	control	GSM4075238	2392_HIP		rule
+GSE137313	2	Primary-eligible	HIP	control	GSM4075239	2376_HIP		rule
+GSE137313	2	Primary-eligible	HIP	control	GSM4075244	2417_HIP		rule
+GSE137313	2	Primary-eligible	HIP	control	GSM4075245	2155_HIP		rule
+GSE137313	2	Primary-eligible	HIP	control	GSM4075246	2418_HIP		rule
+GSE137313	2	Primary-eligible	HIP	control	GSM4075247	2393A_HIP		rule
+GSE137313	2	Primary-eligible	HIP	control	GSM4075248	2434_HIP		rule
+GSE137313	2	Primary-eligible	HIP	control	GSM4075249	2398_HIP		rule
+GSE137313	2	Primary-eligible	HIP	control	GSM4075250	2438_HIP		rule
+GSE137313	2	Primary-eligible	HIP	case	GSM4075156	1149_HIP		rule
+GSE137313	2	Primary-eligible	HIP	case	GSM4075157	1816_HIP		rule
+GSE137313	2	Primary-eligible	HIP	case	GSM4075170	1461_HIP		rule
+GSE137313	2	Primary-eligible	HIP	case	GSM4075171	1809_HIP		rule
+GSE137313	2	Primary-eligible	HIP	case	GSM4075182	1817_HIP		rule
+GSE137313	2	Primary-eligible	HIP	case	GSM4075195	1150_HIP		rule
+GSE137313	2	Primary-eligible	HIP	case	GSM4075196	1818_HIP		rule
+GSE137313	2	Primary-eligible	HIP	case	GSM4075206	1463_HIP		rule
+GSE137313	2	Primary-eligible	HIP	case	GSM4075207	1811_HIP		rule
+GSE137313	2	Primary-eligible	HIP	case	GSM4075217	1474_HIP		rule
+GSE137313	2	Primary-eligible	HIP	case	GSM4075218	1825_HIP		rule
+GSE137313	2	Primary-eligible	HIP	case	GSM4075224	1494_HIP		rule
+GSE137313	2	Primary-eligible	HIP	case	GSM4075232	1819_HIP		rule
+GSE137313	2	Primary-eligible	HIP	case	GSM4075240	1826_HIP		rule
+GSE168429	1	Primary-eligible	HIP	control	GSM5139748	WT294: Hippocampal sample from WT not-treated mouse		rule
+GSE168429	1	Primary-eligible	HIP	control	GSM5139753	WT321: Hippocampal sample from WT not-treated mouse		rule
+GSE168429	1	Primary-eligible	HIP	control	GSM5139756	WT295: Hippocampal sample from WT not-treated mouse		rule
+GSE168429	1	Primary-eligible	HIP	control	GSM5139761	WT322: Hippocampal sample from WT not-treated mouse		rule
+GSE168429	1	Primary-eligible	HIP	control	GSM5139764	WT296: Hippocampal sample from WT not-treated mouse		rule
+GSE168429	1	Primary-eligible	HIP	control	GSM5139769	WT333: Hippocampal sample from WT not-treated mouse		rule
+GSE168429	1	Primary-eligible	HIP	control	GSM5139772	WT297: Hippocampal sample from WT not-treated mouse		rule
+GSE168429	1	Primary-eligible	HIP	control	GSM5139776	WT394: Hippocampal sample from WT not-treated mouse		rule
+GSE168429	1	Primary-eligible	HIP	case	GSM5139749	NLGF380: Hippocampal sample from AppNL-G-F not-treated mouse		rule
+GSE168429	1	Primary-eligible	HIP	case	GSM5139754	NLGF494: Hippocampal sample from AppNL-G-F not-treated mouse		rule
+GSE168429	1	Primary-eligible	HIP	case	GSM5139757	NLGF385: Hippocampal sample from AppNL-G-F not-treated mouse		rule
+GSE168429	1	Primary-eligible	HIP	case	GSM5139762	NLGF520: Hippocampal sample from AppNL-G-F not-treated mouse		rule
+GSE168429	1	Primary-eligible	HIP	case	GSM5139765	NLGF377: Hippocampal sample from AppNL-G-F not-treated mouse		rule
+GSE168429	1	Primary-eligible	HIP	case	GSM5139770	NLGF756: Hippocampal sample from AppNL-G-F not-treated mouse		rule
+GSE168429	1	Primary-eligible	HIP	case	GSM5139773	NLGF379: Hippocampal sample from AppNL-G-F not-treated mouse		rule
+GSE168429	1	Primary-eligible	HIP	case	GSM5139777	NLGF757: Hippocampal sample from AppNL-G-F not-treated mouse		rule
+GSE168430	1	Primary-eligible	HIP	control	GSM5139780	AD2624_wt_3m: Hippocampal sample from WT mouse		rule
+GSE168430	1	Primary-eligible	HIP	control	GSM5139781	AD2625_wt_6m: Hippocampal sample from WT mouse		rule
+GSE168430	1	Primary-eligible	HIP	control	GSM5139782	AD2626_wt_9m: Hippocampal sample from WT mouse		rule
+GSE168430	1	Primary-eligible	HIP	control	GSM5139786	AD2630_wt_3m: Hippocampal sample from WT mouse		rule
+GSE168430	1	Primary-eligible	HIP	control	GSM5139787	AD2631_wt_6m: Hippocampal sample from WT mouse		rule
+GSE168430	1	Primary-eligible	HIP	control	GSM5139788	AD2632_wt_9m: Hippocampal sample from WT mouse		rule
+GSE168430	1	Primary-eligible	HIP	control	GSM5139792	AD2636_wt_3m: Hippocampal sample from WT mouse		rule
+GSE168430	1	Primary-eligible	HIP	control	GSM5139793	AD2637_wt_6m: Hippocampal sample from WT mouse		rule
+GSE168430	1	Primary-eligible	HIP	control	GSM5139794	AD2638_wt_9m: Hippocampal sample from WT mouse		rule
+GSE168430	1	Primary-eligible	HIP	control	GSM5139798	AD2642_wt_3m: Hippocampal sample from WT mouse		rule
+GSE168430	1	Primary-eligible	HIP	control	GSM5139799	AD2643_wt_6m: Hippocampal sample from WT mouse		rule
+GSE168430	1	Primary-eligible	HIP	control	GSM5139800	AD2644_wt_9m: Hippocampal sample from WT mouse		rule
+GSE168430	1	Primary-eligible	HIP	control	GSM5139804	AD2648_wt_3m: Hippocampal sample from WT mouse		rule
+GSE168430	1	Primary-eligible	HIP	control	GSM5139805	AD2649_wt_9m: Hippocampal sample from WT mouse		rule
+GSE168430	1	Primary-eligible	HIP	control	GSM5139806	AD2650_wt_18m: Hippocampal sample from WT mouse		rule
+GSE168430	1	Primary-eligible	HIP	control	GSM5139810	AD2654_wt_3m: Hippocampal sample from WT mouse		rule
+GSE168430	1	Primary-eligible	HIP	control	GSM5139811	AD2655_wt_9m: Hippocampal sample from WT mouse		rule
+GSE168430	1	Primary-eligible	HIP	control	GSM5139812	AD2656_wt_18m: Hippocampal sample from WT mouse		rule
+GSE168430	1	Primary-eligible	HIP	control	GSM5139816	AD2660_wt_3m: Hippocampal sample from WT mouse		rule
+GSE168430	1	Primary-eligible	HIP	control	GSM5139817	AD2661_wt_9m: Hippocampal sample from WT mouse		rule
+GSE168430	1	Primary-eligible	HIP	control	GSM5139818	AD2662_wt_18m: Hippocampal sample from WT mouse		rule
+GSE168430	1	Primary-eligible	HIP	control	GSM5139822	AD2666_wt_3m: Hippocampal sample from WT mouse		rule
+GSE168430	1	Primary-eligible	HIP	control	GSM5139823	AD2667_wt_9m: Hippocampal sample from WT mouse		rule
+GSE168430	1	Primary-eligible	HIP	control	GSM5139824	AD2668_wt_18m: Hippocampal sample from WT mouse		rule
+GSE168430	1	Primary-eligible	HIP	case	GSM5139783	AD2627_KI_3m: Hippocampal sample from App-NL-G-F mouse		rule
+GSE168430	1	Primary-eligible	HIP	case	GSM5139784	AD2628_KI_6m: Hippocampal sample from App-NL-G-F mouse		rule
+GSE168430	1	Primary-eligible	HIP	case	GSM5139785	AD2629_KI_9m: Hippocampal sample from App-NL-G-F mouse		rule
+GSE168430	1	Primary-eligible	HIP	case	GSM5139789	AD2633_KI_3m: Hippocampal sample from App-NL-G-F mouse		rule
+GSE168430	1	Primary-eligible	HIP	case	GSM5139790	AD2634_KI_6m: Hippocampal sample from App-NL-G-F mouse		rule
+GSE168430	1	Primary-eligible	HIP	case	GSM5139791	AD2635_KI_9m: Hippocampal sample from App-NL-G-F mouse		rule
+GSE168430	1	Primary-eligible	HIP	case	GSM5139795	AD2639_KI_3m: Hippocampal sample from App-NL-G-F mouse		rule
+GSE168430	1	Primary-eligible	HIP	case	GSM5139796	AD2640_KI_6m: Hippocampal sample from App-NL-G-F mouse		rule
+GSE168430	1	Primary-eligible	HIP	case	GSM5139797	AD2641_KI_9m: Hippocampal sample from App-NL-G-F mouse		rule
+GSE168430	1	Primary-eligible	HIP	case	GSM5139801	AD2645_KI_3m: Hippocampal sample from App-NL-G-F mouse		rule
+GSE168430	1	Primary-eligible	HIP	case	GSM5139802	AD2646_KI_6m: Hippocampal sample from App-NL-G-F mouse		rule
+GSE168430	1	Primary-eligible	HIP	case	GSM5139803	AD2647_KI_9m: Hippocampal sample from App-NL-G-F mouse		rule
+GSE296886	1	Primary-eligible	CTX	control	GSM8979402	WT, Veh, brain, 1		rule
+GSE296886	1	Primary-eligible	CTX	control	GSM8979403	WT, Veh, brain, 2		rule
+GSE296886	1	Primary-eligible	CTX	control	GSM8979404	WT, Veh, brain, 3		rule
+GSE296886	1	Primary-eligible	CTX	control	GSM8979405	WT, Veh, brain, 4		rule
+GSE296886	1	Primary-eligible	CTX	control	GSM8979406	WT, Veh, brain, 5		rule
+GSE296886	1	Primary-eligible	CTX	case	GSM8979412	AD, Veh, brain, 1		rule
+GSE296886	1	Primary-eligible	CTX	case	GSM8979413	AD, Veh, brain, 2		rule
+GSE296886	1	Primary-eligible	CTX	case	GSM8979414	AD, Veh, brain, 3		rule
+GSE296886	1	Primary-eligible	CTX	case	GSM8979415	AD, Veh, brain, 4		rule
+GSE296886	1	Primary-eligible	CTX	case	GSM8979416	AD, Veh, brain, 5		rule
+GSE303458	1	Primary-eligible	HIP	control	GSM9127168	WTF1		rule
+GSE303458	1	Primary-eligible	HIP	control	GSM9127169	WTF2		rule
+GSE303458	1	Primary-eligible	HIP	control	GSM9127170	WTF3		rule
+GSE303458	1	Primary-eligible	HIP	control	GSM9127171	WTM1		rule
+GSE303458	1	Primary-eligible	HIP	control	GSM9127172	WTM2		rule
+GSE303458	1	Primary-eligible	HIP	control	GSM9127173	WTM3		rule
+GSE303458	1	Primary-eligible	HIP	case	GSM9127138	ABCF1		rule
+GSE303458	1	Primary-eligible	HIP	case	GSM9127139	ABCF2		rule
+GSE303458	1	Primary-eligible	HIP	case	GSM9127140	ABCF3		rule
+GSE303458	1	Primary-eligible	HIP	case	GSM9127141	ABCM1		rule
+GSE303458	1	Primary-eligible	HIP	case	GSM9127142	ABCM2		rule
+GSE303458	1	Primary-eligible	HIP	case	GSM9127143	ABCM3		rule
+GSE223593	1	Primary-eligible	HIP	control	GSM6965128	5-D_WT_Ipp		rule
+GSE223593	1	Primary-eligible	HIP	control	GSM6965129	7 S_Wt_Ipp		rule
+GSE223593	1	Primary-eligible	HIP	control	GSM6965130	18 D_Wt_Ipp		rule
+GSE223593	1	Primary-eligible	HIP	control	GSM6965131	19 D_Wt_Ipp		rule
+GSE223593	1	Primary-eligible	HIP	control	GSM6965132	20_S_Wt_Ipp		rule
+GSE223593	1	Primary-eligible	HIP	case	GSM6965134	13D_Tg_Hip		rule
+GSE223593	1	Primary-eligible	HIP	case	GSM6965135	24D_Tg_hip		rule
+GSE223593	1	Primary-eligible	HIP	case	GSM6965136	24S_Tg_Hip		rule
+GSE223593	1	Primary-eligible	HIP	case	GSM6965137	25D_Tg_Hip		rule
+GSE223593	1	Primary-eligible	HIP	case	GSM6965138	25S_tg_Hip		rule
+GSE253510	1	Primary-eligible	HIP	control	GSM8022406	nTg_1 [N14]		rule
+GSE253510	1	Primary-eligible	HIP	control	GSM8022407	nTg_2 [N77]		rule
+GSE253510	1	Primary-eligible	HIP	control	GSM8022408	nTg_3 [N82]		rule
+GSE253510	1	Primary-eligible	HIP	case	GSM8022409	Tg_1 [T1]		rule
+GSE253510	1	Primary-eligible	HIP	case	GSM8022410	Tg_2 [T79]		rule
+GSE253510	1	Primary-eligible	HIP	case	GSM8022411	Tg_3 [T817]		rule
+GSE269222	1	Primary-eligible	HIP	control	GSM8308867	control1		rule
+GSE269222	1	Primary-eligible	HIP	control	GSM8308868	control2		rule
+GSE269222	1	Primary-eligible	HIP	control	GSM8308869	control3		rule
+GSE269222	1	Primary-eligible	HIP	control	GSM8308870	control4		rule
+GSE269222	1	Primary-eligible	HIP	case	GSM8308871	Sham1		rule
+GSE269222	1	Primary-eligible	HIP	case	GSM8308872	Sham3		rule
+GSE269222	1	Primary-eligible	HIP	case	GSM8308873	Sham4		rule
+GSE346759	1	Primary-eligible	HIP	control	GSM10040110	WT+Veh1		rule
+GSE346759	1	Primary-eligible	HIP	control	GSM10040111	WT+Veh2		rule
+GSE346759	1	Primary-eligible	HIP	control	GSM10040112	WT+Veh3		rule
+GSE346759	1	Primary-eligible	HIP	case	GSM10040113	APP/PS1+Veh1		rule
+GSE346759	1	Primary-eligible	HIP	case	GSM10040114	APP/PS1+Veh2		rule
+GSE346759	1	Primary-eligible	HIP	case	GSM10040115	APP/PS1+Veh3		rule
+GSE185622	1	Primary-eligible	HIP	control	GSM5620774	4mo Apoe(fl/fl) Hippocampus 1		rule
+GSE185622	1	Primary-eligible	HIP	control	GSM5620775	4mo Apoe(fl/fl) Hippocampus 2		rule
+GSE185622	1	Primary-eligible	HIP	control	GSM5620776	4mo Apoe(fl/fl) Hippocampus 3		rule
+GSE185622	1	Primary-eligible	HIP	control	GSM5620777	4mo Apoe(fl/fl) Hippocampus 4		rule
+GSE185622	1	Primary-eligible	HIP	control	GSM5620778	4mo Apoe(fl/fl) Hippocampus 5		rule
+GSE185622	1	Primary-eligible	HIP	control	GSM5620779	4mo Apoe(fl/fl) Hippocampus 6		rule
+GSE185622	1	Primary-eligible	HIP	control	GSM5620780	4mo Apoe(fl/fl) Hippocampus 7		rule
+GSE185622	1	Primary-eligible	HIP	control	GSM5620781	4mo Apoe(fl/fl) Hippocampus 8		rule
+GSE185622	1	Primary-eligible	HIP	control	GSM5620797	12mo Apoe(fl/fl) Hippocampus 1		rule
+GSE185622	1	Primary-eligible	HIP	control	GSM5620798	12mo Apoe(fl/fl) Hippocampus 2		rule
+GSE185622	1	Primary-eligible	HIP	control	GSM5620799	12mo Apoe(fl/fl) Hippocampus 3		rule
+GSE185622	1	Primary-eligible	HIP	case	GSM5620788	4mo Apoe(fl/fl) 5xFAD Hippocampus 1		rule
+GSE185622	1	Primary-eligible	HIP	case	GSM5620789	4mo Apoe(fl/fl) 5xFAD Hippocampus 2		rule
+GSE185622	1	Primary-eligible	HIP	case	GSM5620790	4mo Apoe(fl/fl) 5xFAD Hippocampus 3		rule
+GSE185622	1	Primary-eligible	HIP	case	GSM5620791	4mo Apoe(fl/fl) 5xFAD Hippocampus 4		rule
+GSE185622	1	Primary-eligible	HIP	case	GSM5620792	4mo Apoe(fl/fl) 5xFAD Hippocampus 5		rule
+GSE227193	1	Primary-eligible	HIP	control	GSM7092996	WT.F1		rule
+GSE227193	1	Primary-eligible	HIP	control	GSM7092997	WT.F2		rule
+GSE227193	1	Primary-eligible	HIP	control	GSM7092998	WT.F3		rule
+GSE227193	1	Primary-eligible	HIP	control	GSM7092999	WT.M1		rule
+GSE227193	1	Primary-eligible	HIP	control	GSM7093000	WT.M2		rule
+GSE227193	1	Primary-eligible	HIP	control	GSM7093001	WT.M3		rule
+GSE227193	1	Primary-eligible	HIP	case	GSM7092984	AD.F1		rule
+GSE227193	1	Primary-eligible	HIP	case	GSM7092985	AD.F2		rule
+GSE227193	1	Primary-eligible	HIP	case	GSM7092986	AD.F3		rule
+GSE227193	1	Primary-eligible	HIP	case	GSM7092987	AD.M1		rule
+GSE227193	1	Primary-eligible	HIP	case	GSM7092988	AD.M2		rule
+GSE227193	1	Primary-eligible	HIP	case	GSM7092989	AD.M3		rule
+GSE314159	1	Primary-eligible	CTX	control	GSM9382966	WT_cortex, CTRL, 2weeks, rep1		rule
+GSE314159	1	Primary-eligible	CTX	control	GSM9382967	WT_cortex, CTRL, 2weeks, rep2		rule
+GSE314159	1	Primary-eligible	CTX	control	GSM9382968	WT_cortex, CTRL, 2weeks, rep3		rule
+GSE314159	1	Primary-eligible	CTX	control	GSM9382969	WT_cortex, CTRL, 2weeks, rep4		rule
+GSE314159	1	Primary-eligible	CTX	control	GSM9382970	WT_cortex, CTRL, 2weeks, rep5		rule
+GSE314159	1	Primary-eligible	CTX	control	GSM9382971	WT_cortex, CTRL, 2weeks, rep6		rule
+GSE314159	1	Primary-eligible	CTX	case	GSM9382972	APP_cortex, CTRL, 2weeks, rep1		rule
+GSE314159	1	Primary-eligible	CTX	case	GSM9382973	APP_cortex, CTRL, 2weeks, rep2		rule
+GSE314159	1	Primary-eligible	CTX	case	GSM9382974	APP_cortex, CTRL, 2weeks, rep3		rule
+GSE118473	1	Primary-eligible	CTX	control	GSM3330648	WT03M_rep1		rule
+GSE118473	1	Primary-eligible	CTX	control	GSM3330649	WT03M_rep2		rule
+GSE118473	1	Primary-eligible	CTX	control	GSM3330650	WT03M_rep3		rule
+GSE118473	1	Primary-eligible	CTX	control	GSM3330651	WT03M_rep4		rule
+GSE118473	1	Primary-eligible	CTX	control	GSM3330652	WT03M_rep5		rule
+GSE118473	1	Primary-eligible	CTX	control	GSM3330653	WT10M_rep1		rule
+GSE118473	1	Primary-eligible	CTX	control	GSM3330654	WT10M_rep2		rule
+GSE118473	1	Primary-eligible	CTX	control	GSM3330655	WT10M_rep3		rule
+GSE118473	1	Primary-eligible	CTX	control	GSM3330656	WT10M_rep4		rule
+GSE118473	1	Primary-eligible	CTX	control	GSM3330657	WT10M_rep5		rule
+GSE118473	1	Primary-eligible	CTX	case	GSM3330638	TG03M_rep1		rule
+GSE118473	1	Primary-eligible	CTX	case	GSM3330639	TG03M_rep2		rule
+GSE118473	1	Primary-eligible	CTX	case	GSM3330640	TG03M_rep3		rule
+GSE118473	1	Primary-eligible	CTX	case	GSM3330641	TG03M_rep4		rule
+GSE118473	1	Primary-eligible	CTX	case	GSM3330642	TG03M_rep5		rule
+GSE118473	1	Primary-eligible	CTX	case	GSM3330643	TG10M_rep1		rule
+GSE118473	1	Primary-eligible	CTX	case	GSM3330644	TG10M_rep2		rule
+GSE118473	1	Primary-eligible	CTX	case	GSM3330645	TG10M_rep3		rule
+GSE118473	1	Primary-eligible	CTX	case	GSM3330646	TG10M_rep4		rule
+GSE118473	1	Primary-eligible	CTX	case	GSM3330647	TG10M_rep5		rule
+GSE186140	1	Primary-eligible	HIP	control	GSM5639259	Tg4510_3mo_Sample_175-13-Tg3		rule
+GSE186140	1	Primary-eligible	HIP	control	GSM5639260	nTg_3mo_Sample_176-14-Tg3		rule
+GSE186140	1	Primary-eligible	HIP	control	GSM5639261	nTg_3mo_Sample_177-15-Tg3		rule
+GSE186140	1	Primary-eligible	HIP	control	GSM5639262	Tg4510_3mo_Sample_178-16-Tg3		rule
+GSE186140	1	Primary-eligible	HIP	control	GSM5639263	Tg4510_3mo_Sample_179-17-Tg3		rule
+GSE186140	1	Primary-eligible	HIP	control	GSM5639264	nTg_3mo_Sample_180-18-Tg3		rule
+GSE186140	1	Primary-eligible	HIP	control	GSM5639265	nTg_6mo_Sample_181-1-Tg6		rule
+GSE186140	1	Primary-eligible	HIP	control	GSM5639266	nTg_6mo_Sample_183-3-Tg6		rule
+GSE186140	1	Primary-eligible	HIP	control	GSM5639267	nTg_6mo_Sample_184-4-Tg6		rule
+GSE186140	1	Primary-eligible	HIP	control	GSM5639268	Tg4510_6mo_Sample_186-6-Tg6		rule
+GSE186140	1	Primary-eligible	HIP	control	GSM5639269	Tg4510_6mo_Sample_189-9-Tg6		rule
+GSE186140	1	Primary-eligible	HIP	control	GSM5639270	Tg4510_6mo_Sample_191-11-Tg6		rule
+GSE186140	1	Primary-eligible	HIP	control	GSM5639277	Tg4510_9mo_Sample_199-1-Tg9		rule
+GSE186140	1	Primary-eligible	HIP	control	GSM5639279	Tg4510_9mo_Sample_203-5-Tg9		rule
+GSE186140	1	Primary-eligible	HIP	control	GSM5639280	nTg_9mo_Sample_204-6-Tg9		rule
+GSE186140	1	Primary-eligible	HIP	control	GSM5639281	Tg4510_9mo_Sample_205-7-Tg9		rule
+GSE186140	1	Primary-eligible	HIP	control	GSM5639282	nTg_9mo_Sample_206-8-Tg9		rule
+GSE186140	1	Primary-eligible	HIP	control	GSM5639284	Tg4510_9mo_Sample_208-10-Tg9		rule
+GSE186140	1	Primary-eligible	HIP	case	GSM5639253	Tg4510_3mo_Sample_166-4-Tg3		rule
+GSE186140	1	Primary-eligible	HIP	case	GSM5639254	nTg_3mo_Sample_167-5-Tg3		rule
+GSE186140	1	Primary-eligible	HIP	case	GSM5639255	Tg4510_3mo_Sample_170-8-Tg3		rule
+GSE186140	1	Primary-eligible	HIP	case	GSM5639256	nTg_3mo_Sample_172-10-Tg3		rule
+GSE186140	1	Primary-eligible	HIP	case	GSM5639257	nTg_3mo_Sample_173-11-Tg3		rule
+GSE186140	1	Primary-eligible	HIP	case	GSM5639258	Tg4510_3mo_Sample_174-12-Tg3		rule
+GSE186140	1	Primary-eligible	HIP	case	GSM5639271	nTg_6mo_Sample_192-12-Tg6		rule
+GSE186140	1	Primary-eligible	HIP	case	GSM5639272	nTg_6mo_Sample_193-13-Tg6		rule
+GSE186140	1	Primary-eligible	HIP	case	GSM5639273	nTg_6mo_Sample_195-15-Tg6		rule
+GSE186140	1	Primary-eligible	HIP	case	GSM5639274	Tg4510_6mo_Sample_196-16-Tg6		rule
+GSE186140	1	Primary-eligible	HIP	case	GSM5639275	Tg4510_6mo_Sample_197-17-Tg6		rule
+GSE186140	1	Primary-eligible	HIP	case	GSM5639276	Tg4510_6mo_Sample_198-18-Tg6		rule
+GSE186140	1	Primary-eligible	HIP	case	GSM5639278	nTg_9mo_Sample_202-4-Tg9		rule
+GSE186140	1	Primary-eligible	HIP	case	GSM5639283	nTg_9mo_Sample_207-9-Tg9		rule
+GSE186140	1	Primary-eligible	HIP	case	GSM5639285	Tg4510_9mo_Sample_211-13-Tg9		rule
+GSE186140	1	Primary-eligible	HIP	case	GSM5639286	nTg_9mo_Sample_213-15-Tg9		rule
+GSE186140	1	Primary-eligible	HIP	case	GSM5639287	nTg_9_mo_Sample_214-16-Tg9		rule
+GSE326626	1	Primary-eligible	HIP	control	GSM9635867	Untreated Age-matched control mice 1		rule
+GSE326626	1	Primary-eligible	HIP	control	GSM9635868	Untreated Age-matched control mice 2		rule
+GSE326626	1	Primary-eligible	HIP	control	GSM9635869	Untreated Age-matched control mice 3		rule
+GSE326626	1	Primary-eligible	HIP	case	GSM9635870	Untreated PS19 mice 1		rule
+GSE326626	1	Primary-eligible	HIP	case	GSM9635871	Untreated PS19 mice 2		rule
+GSE326626	1	Primary-eligible	HIP	case	GSM9635872	Untreated PS19 mice 3		rule
+GSE306753	1	Primary-eligible	HIP	control	GSM9207244	WT,10month,rep1		rule
+GSE306753	1	Primary-eligible	HIP	control	GSM9207245	WT,10month,rep2		rule
+GSE306753	1	Primary-eligible	HIP	control	GSM9207246	WT,10month,rep3		rule
+GSE306753	1	Primary-eligible	HIP	case	GSM9207247	PS19,10month,rep1		rule
+GSE306753	1	Primary-eligible	HIP	case	GSM9207248	PS19,10month,rep2		rule
+GSE306753	1	Primary-eligible	HIP	case	GSM9207249	PS19,10month,rep3		rule
+GSE306761	1	Primary-eligible	HIP	control	GSM9207325	WT,10month,rep1		rule
+GSE306761	1	Primary-eligible	HIP	control	GSM9207326	WT,10month,rep2		rule
+GSE306761	1	Primary-eligible	HIP	control	GSM9207327	WT,10month,rep3		rule
+GSE306761	1	Primary-eligible	HIP	case	GSM9207328	PS19,10month,rep1		rule
+GSE306761	1	Primary-eligible	HIP	case	GSM9207329	PS19,10month,rep2		rule
+GSE306761	1	Primary-eligible	HIP	case	GSM9207330	PS19,10month,rep3		rule
+GSE168428	1	Primary-eligible	HIP	control	GSM5139724	AB7682_wt_3m: Hippocampal sample from WT mouse		rule
+GSE168428	1	Primary-eligible	HIP	control	GSM5139725	AB7683_wt_8m: Hippocampal sample from WT mouse		rule
+GSE168428	1	Primary-eligible	HIP	control	GSM5139726	AB7684_wt_15m: Hippocampal sample from WT mouse		rule
+GSE168428	1	Primary-eligible	HIP	control	GSM5139730	AB7688_wt_3m: Hippocampal sample from WT mouse		rule
+GSE168428	1	Primary-eligible	HIP	control	GSM5139731	AB7689_wt_8m: Hippocampal sample from WT mouse		rule
+GSE168428	1	Primary-eligible	HIP	control	GSM5139732	AB7690_wt_15m: Hippocampal sample from WT mouse		rule
+GSE168428	1	Primary-eligible	HIP	control	GSM5139736	AB7694_wt_3m: Hippocampal sample from WT mouse		rule
+GSE168428	1	Primary-eligible	HIP	control	GSM5139737	AB7695_wt_8m: Hippocampal sample from WT mouse		rule
+GSE168428	1	Primary-eligible	HIP	control	GSM5139738	AB7696_wt_15m: Hippocampal sample from WT mouse		rule
+GSE168428	1	Primary-eligible	HIP	control	GSM5139742	AB7700_wt_3m: Hippocampal sample from WT mouse		rule
+GSE168428	1	Primary-eligible	HIP	control	GSM5139743	AB7701_wt_8m: Hippocampal sample from WT mouse		rule
+GSE168428	1	Primary-eligible	HIP	control	GSM5139744	AB7702_wt_15m: Hippocampal sample from WT mouse		rule
+GSE168428	1	Primary-eligible	HIP	case	GSM5139727	AB7685_3xTg_3m: Hippocampal sample from 3xTg mouse		rule
+GSE168428	1	Primary-eligible	HIP	case	GSM5139728	AB7686_3xTg_8m: Hippocampal sample from 3xTg mouse		rule
+GSE168428	1	Primary-eligible	HIP	case	GSM5139729	AB7687_3xTg_15m: Hippocampal sample from 3xTg mouse		rule
+GSE168428	1	Primary-eligible	HIP	case	GSM5139733	AB7708_3xTg_3m: Hippocampal sample from 3xTg mouse		rule
+GSE168428	1	Primary-eligible	HIP	case	GSM5139734	AB7692_3xTg_8m: Hippocampal sample from 3xTg mouse		rule
+GSE168428	1	Primary-eligible	HIP	case	GSM5139735	AB7693_3xTg_15m: Hippocampal sample from 3xTg mouse		rule
+GSE168428	1	Primary-eligible	HIP	case	GSM5139739	AB7697_3xTg_3m: Hippocampal sample from 3xTg mouse		rule
+GSE168428	1	Primary-eligible	HIP	case	GSM5139740	AB7698_3xTg_8m: Hippocampal sample from 3xTg mouse		rule
+GSE168428	1	Primary-eligible	HIP	case	GSM5139741	AB7699_3xTg_15m: Hippocampal sample from 3xTg mouse		rule
+GSE168428	1	Primary-eligible	HIP	case	GSM5139745	AB7707_3xTg_3m: Hippocampal sample from 3xTg mouse		rule
+GSE168428	1	Primary-eligible	HIP	case	GSM5139746	AB7704_3xTg_8m: Hippocampal sample from 3xTg mouse		rule
+GSE168428	1	Primary-eligible	HIP	case	GSM5139747	AB7705_3xTg_15m: Hippocampal sample from 3xTg mouse		rule
+GSE305112	1	Primary-eligible	CTX+HIP	control	GSM9162387	WT brain, 11months, rep1		rule
+GSE305112	1	Primary-eligible	CTX+HIP	control	GSM9162388	WT brain, 11months, rep2		rule
+GSE305112	1	Primary-eligible	CTX+HIP	control	GSM9162389	WT brain, 11months, rep3		rule
+GSE305112	1	Primary-eligible	CTX+HIP	case	GSM9162390	3xTG brain, 11months, rep1		rule
+GSE305112	1	Primary-eligible	CTX+HIP	case	GSM9162391	3xTG brain, 11months, rep2		rule
+GSE305112	1	Primary-eligible	CTX+HIP	case	GSM9162392	3xTG brain, 11months, rep3		rule
+GSE164461	1	Primary-eligible	HIP	control	GSM5011285	FWT1		rule
+GSE164461	1	Primary-eligible	HIP	control	GSM5011286	FWT10		rule
+GSE164461	1	Primary-eligible	HIP	control	GSM5011287	FWT2		rule
+GSE164461	1	Primary-eligible	HIP	control	GSM5011288	FWT4		rule
+GSE164461	1	Primary-eligible	HIP	control	GSM5011289	FWT5		rule
+GSE164461	1	Primary-eligible	HIP	control	GSM5011290	FWT6		rule
+GSE164461	1	Primary-eligible	HIP	control	GSM5011291	FWT7		rule
+GSE164461	1	Primary-eligible	HIP	control	GSM5011292	FWT9		rule
+GSE164461	1	Primary-eligible	HIP	control	GSM5011314	MWT1		rule
+GSE164461	1	Primary-eligible	HIP	control	GSM5011315	MWT10		rule
+GSE164461	1	Primary-eligible	HIP	control	GSM5011316	MWT2		rule
+GSE164461	1	Primary-eligible	HIP	control	GSM5011317	MWT4		rule
+GSE164461	1	Primary-eligible	HIP	control	GSM5011318	MWT6		rule
+GSE164461	1	Primary-eligible	HIP	control	GSM5011319	MWT8		rule
+GSE164461	1	Primary-eligible	HIP	control	GSM5011320	MWT9		rule
+GSE164461	1	Primary-eligible	HIP	case	GSM5011266	FAD10		rule
+GSE164461	1	Primary-eligible	HIP	case	GSM5011267	FAD3		rule
+GSE164461	1	Primary-eligible	HIP	case	GSM5011268	FAD4		rule
+GSE164461	1	Primary-eligible	HIP	case	GSM5011269	FAD5		rule
+GSE164461	1	Primary-eligible	HIP	case	GSM5011270	FAD7		rule
+GSE164461	1	Primary-eligible	HIP	case	GSM5011271	FAD8		rule
+GSE164461	1	Primary-eligible	HIP	case	GSM5011272	FAD9		rule
+GSE164461	1	Primary-eligible	HIP	case	GSM5011293	MAD10		rule
+GSE164461	1	Primary-eligible	HIP	case	GSM5011294	MAD2		rule
+GSE164461	1	Primary-eligible	HIP	case	GSM5011295	MAD3		rule
+GSE164461	1	Primary-eligible	HIP	case	GSM5011296	MAD4		rule
+GSE164461	1	Primary-eligible	HIP	case	GSM5011297	MAD6		rule
+GSE164461	1	Primary-eligible	HIP	case	GSM5011298	MAD7		rule
+GSE164461	1	Primary-eligible	HIP	case	GSM5011299	MAD8		rule
+GSE164618	1	Primary-eligible	HIP	control	GSM5014895	MWT(male control mice + standard feed) A1		rule
+GSE164618	1	Primary-eligible	HIP	control	GSM5014896	MWT(male control mice + standard feed) A10		rule
+GSE164618	1	Primary-eligible	HIP	control	GSM5014897	MWT(male control mice + standard feed) A11		rule
+GSE164618	1	Primary-eligible	HIP	control	GSM5014898	MWT(male control mice + standard feed) A2		rule
+GSE164618	1	Primary-eligible	HIP	control	GSM5014899	MWT(male control mice + standard feed) A3		rule
+GSE164618	1	Primary-eligible	HIP	control	GSM5014900	MWT(male control mice + standard feed) A4		rule
+GSE164618	1	Primary-eligible	HIP	control	GSM5014901	MWT(male control mice + standard feed) A5		rule
+GSE164618	1	Primary-eligible	HIP	control	GSM5014902	MWT(male control mice + standard feed) A6		rule
+GSE164618	1	Primary-eligible	HIP	control	GSM5014903	MWT(male control mice + standard feed) A7		rule
+GSE164618	1	Primary-eligible	HIP	control	GSM5014904	MWT(male control mice + standard feed) A8		rule
+GSE164618	1	Primary-eligible	HIP	control	GSM5014905	MWT(male control mice + standard feed) A9		rule
+GSE164618	1	Primary-eligible	HIP	control	GSM5014938	FWT(female control mice + standard feed) E1		rule
+GSE164618	1	Primary-eligible	HIP	control	GSM5014939	FWT(female control mice + standard feed) E10		rule
+GSE164618	1	Primary-eligible	HIP	control	GSM5014940	FWT(female control mice + standard feed) E11		rule
+GSE164618	1	Primary-eligible	HIP	control	GSM5014941	FWT(female control mice + standard feed) E2		rule
+GSE164618	1	Primary-eligible	HIP	control	GSM5014942	FWT(female control mice + standard feed) E3		rule
+GSE164618	1	Primary-eligible	HIP	control	GSM5014943	FWT(female control mice + standard feed) E4		rule
+GSE164618	1	Primary-eligible	HIP	control	GSM5014944	FWT(female control mice + standard feed) E5		rule
+GSE164618	1	Primary-eligible	HIP	control	GSM5014945	FWT(female control mice + standard feed) E6		rule
+GSE164618	1	Primary-eligible	HIP	control	GSM5014946	FWT(female control mice + standard feed) E7		rule
+GSE164618	1	Primary-eligible	HIP	control	GSM5014947	FWT(female control mice + standard feed) E9		rule
+GSE164618	1	Primary-eligible	HIP	case	GSM5014906	MAD(male AD mice + standard feed) B1		rule
+GSE164618	1	Primary-eligible	HIP	case	GSM5014907	MAD(male AD mice + standard feed) B10		rule
+GSE164618	1	Primary-eligible	HIP	case	GSM5014908	MAD(male AD mice + standard feed) B11		rule
+GSE164618	1	Primary-eligible	HIP	case	GSM5014909	MAD(male AD mice + standard feed) B12		rule
+GSE164618	1	Primary-eligible	HIP	case	GSM5014910	MAD(male AD mice + standard feed) B2		rule
+GSE164618	1	Primary-eligible	HIP	case	GSM5014911	MAD(male AD mice + standard feed) B4		rule
+GSE164618	1	Primary-eligible	HIP	case	GSM5014912	MAD(male AD mice + standard feed) B5		rule
+GSE164618	1	Primary-eligible	HIP	case	GSM5014913	MAD(male AD mice + standard feed) B6		rule
+GSE164618	1	Primary-eligible	HIP	case	GSM5014914	MAD(male AD mice + standard feed) B7		rule
+GSE164618	1	Primary-eligible	HIP	case	GSM5014915	MAD(male AD mice + standard feed) B8		rule
+GSE164618	1	Primary-eligible	HIP	case	GSM5014916	MAD(male AD mice + standard feed) B9		rule
+GSE164618	1	Primary-eligible	HIP	case	GSM5014948	FAD(female AD mice + standard feed) F1		rule
+GSE164618	1	Primary-eligible	HIP	case	GSM5014949	FAD(female AD mice + standard feed) F10		rule
+GSE164618	1	Primary-eligible	HIP	case	GSM5014950	FAD(female AD mice + standard feed) F11		rule
+GSE164618	1	Primary-eligible	HIP	case	GSM5014951	FAD(female AD mice + standard feed) F2		rule
+GSE164618	1	Primary-eligible	HIP	case	GSM5014952	FAD(female AD mice + standard feed) F3		rule
+GSE164618	1	Primary-eligible	HIP	case	GSM5014953	FAD(female AD mice + standard feed) F4		rule
+GSE164618	1	Primary-eligible	HIP	case	GSM5014954	FAD(female AD mice + standard feed) F5		rule
+GSE164618	1	Primary-eligible	HIP	case	GSM5014955	FAD(female AD mice + standard feed) F6		rule
+GSE164618	1	Primary-eligible	HIP	case	GSM5014956	FAD(female AD mice + standard feed) F7		rule
+GSE164618	1	Primary-eligible	HIP	case	GSM5014957	FAD(female AD mice + standard feed) F8		rule
+GSE164618	1	Primary-eligible	HIP	case	GSM5014958	FAD(female AD mice + standard feed) F9		rule
+GSE236731	1	Primary-eligible	HIP	control	GSM7574673	WT_ALF_0_1		rule
+GSE236731	1	Primary-eligible	HIP	control	GSM7574674	WT_ALF_0_134		rule
+GSE236731	1	Primary-eligible	HIP	control	GSM7574675	WT_ALF_0_136		rule
+GSE236731	1	Primary-eligible	HIP	control	GSM7574676	WT_ALF_0_3		rule
+GSE236731	1	Primary-eligible	HIP	control	GSM7574677	WT_ALF_12_122		rule
+GSE236731	1	Primary-eligible	HIP	control	GSM7574678	WT_ALF_12_135		rule
+GSE236731	1	Primary-eligible	HIP	control	GSM7574679	WT_ALF_12_22		rule
+GSE236731	1	Primary-eligible	HIP	control	GSM7574680	WT_ALF_18_325		rule
+GSE236731	1	Primary-eligible	HIP	control	GSM7574681	WT_ALF_0_101		rule
+GSE236731	1	Primary-eligible	HIP	control	GSM7574682	WT_ALF_0_107		rule
+GSE236731	1	Primary-eligible	HIP	control	GSM7574683	WT_ALF_0_120		rule
+GSE236731	1	Primary-eligible	HIP	control	GSM7574684	WT_ALF_12_106		rule
+GSE236731	1	Primary-eligible	HIP	control	GSM7574685	WT_ALF_12_26		rule
+GSE236731	1	Primary-eligible	HIP	control	GSM7574686	WT_ALF_12_322		rule
+GSE236731	1	Primary-eligible	HIP	control	GSM7574687	WT_ALF_18_328		rule
+GSE236731	1	Primary-eligible	HIP	control	GSM7574688	WT_ALF_6_301		rule
+GSE236731	1	Primary-eligible	HIP	case	GSM7574636	TG_ALF_0_124		rule
+GSE236731	1	Primary-eligible	HIP	case	GSM7574637	TG_ALF_0_127		rule
+GSE236731	1	Primary-eligible	HIP	case	GSM7574638	TG_ALF_0_13		rule
+GSE236731	1	Primary-eligible	HIP	case	GSM7574639	TG_ALF_12_125		rule
+GSE236731	1	Primary-eligible	HIP	case	GSM7574640	TG_ALF_12_19		rule
+GSE236731	1	Primary-eligible	HIP	case	GSM7574641	TG_ALF_12_23		rule
+GSE236731	1	Primary-eligible	HIP	case	GSM7574642	TG_ALF_18_329		rule
+GSE236731	1	Primary-eligible	HIP	case	GSM7574643	TG_ALF_6_310		rule
+GSE236731	1	Primary-eligible	HIP	case	GSM7574644	TG_ALF_6_319		rule
+GSE236731	1	Primary-eligible	HIP	case	GSM7574645	TG_ALF_0_16		rule
+GSE236731	1	Primary-eligible	HIP	case	GSM7574646	TG_ALF_0_234		rule
+GSE236731	1	Primary-eligible	HIP	case	GSM7574647	TG_ALF_0_5		rule
+GSE236731	1	Primary-eligible	HIP	case	GSM7574648	TG_ALF_12_109		rule
+GSE236731	1	Primary-eligible	HIP	case	GSM7574649	TG_ALF_12_115		rule
+GSE236731	1	Primary-eligible	HIP	case	GSM7574650	TG_ALF_12_117		rule
+GSE236731	1	Primary-eligible	HIP	case	GSM7574651	TG_ALF_18_303		rule
+GSE236731	1	Primary-eligible	HIP	case	GSM7574652	TG_ALF_18_314		rule
+GSE236731	1	Primary-eligible	HIP	case	GSM7574653	TG_ALF_6_304		rule
+GSE236731	1	Primary-eligible	HIP	case	GSM7574654	TG_ALF_6_332		rule

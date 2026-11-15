@@ -271,3 +271,36 @@ GSE237258	2	Secondary	FCX-synaptosomes	6v8	6v8	0v0	FASTQ	synaptosome RNA of the 
 GSE327752	1	Primary-eligible	HIP	3v3	3v3	0v0	FASTQ	PBS arms; HM-EV arm not used; GEO holds FPKM only -> counts from FASTQ
 GSE327752	2	Primary-eligible	PFC	3v3	3v3	0v0	FASTQ	PBS arms; HM-EV arm not used; GEO holds FPKM only -> counts from FASTQ
 GSE293440	1	Primary-eligible	FCX	28v30	28v30	0v0	C4c	APP-PSEN1-Mapt knock-in (het) v WT; 6 & 12 mo (age covariate); B6 and three F1 backgrounds (background covariate); reads are not in ENA: the GEO FPKM table is used as processed values (cell built by C4c)
+GSE176504	1	Primary-eligible	WB	6v9	6v9		FASTQ	anaesthesia (sham) arms; CLP arms not used
+GSE176505	1	Primary-eligible	WB	7v7	7v7		FASTQ	unoperated arms; CLP and anaesthesia arms not used
+GSE271154	1	Primary-eligible	WB	4v11	4v11		FASTQ	vehicle arms, 6 mo; CDDO-2P-Im arms not used
+GSE271154	2	Primary-eligible	WB	5v5	5v5		FASTQ	vehicle arms, 11 mo
+GSE276471	1	Primary-eligible	WB	6v6	6v6		FASTQ	vehicle arms; lactate arms not used
+GSE101144	1	Primary-eligible	HIP	64v69	64v69		FASTQ	6 & 14 mo (age covariate); BXD F1 backgrounds
+GSE116199	1	Primary-eligible	HIP	15v14	15v14		FASTQ	2 & 22 mo (age covariate)
+GSE134151	1	Primary-eligible	CTX	4v4	4v4		FASTQ	vehicle arms; PLX5622 arms not used
+GSE134151	2	Primary-eligible	HIP	4v4	4v4		FASTQ	vehicle arms; PLX5622 arms not used
+GSE134151	3	Primary-eligible	THAL	4v4	4v4		FASTQ	vehicle arms; PLX5622 arms not used
+GSE137313	1	Primary-eligible	HIP	31v16	31v16		FASTQ	2-18 mo (age covariate); heterozygous TASTPM; HO, TAS10 and TPM lines not used; WT shared with cell 2
+GSE137313	2	Primary-eligible	HIP	31v14	31v14		FASTQ	2-18 mo (age covariate); WT shared with cell 1
+GSE168429	1	Primary-eligible	HIP	8v8	8v8		FASTQ	not-treated arms; drug arms not used
+GSE168430	1	Primary-eligible	HIP	24v12	24v12		FASTQ	3-18 mo (age covariate); App-NL-G-F v WT; the App-NL-F line is not used
+GSE296886	1	Primary-eligible	CTX	5v5	5v5		FASTQ	vehicle arms
+GSE303458	1	Primary-eligible	HIP	6v6	6v6		FASTQ	control arms, 4 mo; nanoligomer arms and the ageing C57BL/6 samples not used
+GSE223593	1	Primary-eligible	HIP	5v5	5v5		FASTQ	hippocampus, naive arms; retina and antibody arms not used
+GSE253510	1	Primary-eligible	HIP	3v3	3v3		FASTQ	vehicle arms; JW-65 arm not used
+GSE269222	1	Primary-eligible	HIP	4v3	4v3		FASTQ	WT v sham-exposed APP/PS1; field-exposed arm not used
+GSE346759	1	Primary-eligible	HIP	3v3	3v3		FASTQ	vehicle arms
+GSE185622	1	Primary-eligible	HIP	11v5	11v5		FASTQ	Cre-negative arms; 4 & 12 mo (age covariate)
+GSE227193	1	Primary-eligible	HIP	6v6	6v6		FASTQ	C4-KO arms not used
+GSE314159	1	Primary-eligible	CTX	6v3	6v3		FASTQ	water arms; trazodone arm not used
+GSE118473	1	Primary-eligible	CTX	10v10	10v10		FASTQ	3 & 10 mo (age covariate)
+GSE186140	1	Primary-eligible	HIP	18v17	18v17		FASTQ	3/6/9 mo (age covariate)
+GSE326626	1	Primary-eligible	HIP	3v3	3v3		FASTQ	untreated arms; BCG arm not used
+GSE306753	1	Primary-eligible	HIP	3v3	3v3		FASTQ	Zbp1 arm not used
+GSE306761	1	Primary-eligible	HIP	3v3	3v3		FASTQ	Zbp1 arm not used
+GSE168428	1	Primary-eligible	HIP	12v12	12v12		FASTQ	3, 8, 15 mo (age covariate)
+GSE305112	1	Primary-eligible	CTX+HIP	3v3	3v3		FASTQ	
+GSE164461	1	Primary-eligible	HIP	15v14	15v14		FASTQ	standard-feed arms; both sexes
+GSE164618	1	Primary-eligible	HIP	21v22	21v22		FASTQ	standard-feed arms; both sexes
+GSE236731	1	Primary-eligible	HIP	16v19	16v19		FASTQ	ad-libitum arms; time of day as covariate

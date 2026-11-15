@@ -277,3 +277,40 @@ R("GSE327752", 2, fastq=True, C=r"^Wildtype_PBS_\d+_PFC", K=r"^5xFAD_PBS_\d+_PFC
 R("GSE293440", 1, extra=True, C=r", Control, WT", K=r", APP-PSEN1-Mapt, Het",
   note="APP-PSEN1-Mapt knock-in (het) v WT; 6 & 12 mo (age covariate); B6 and three F1 backgrounds (background covariate); reads are not in "
        "ENA: the GEO FPKM table is used as processed values (cell built by C4c)")
+
+# ---- batch 3 (2026-11-15): the primary AD-model cells that were still unanalysed; GEO holds no per-sample raw counts in a form
+# the pipeline reads, so counts come from FASTQ. Groups follow the inventory (Screen3_Cells); other arms are left out by the regexes.
+FQ = dict(fastq=True)
+R("GSE176504", 1, **FQ, C=r"group: WtAnesthesia", K=r"group: 5xFADAnesthesia", note="anaesthesia (sham) arms; CLP arms not used")
+R("GSE176505", 1, **FQ, C=r"group: WT_Unop", K=r"group: 5xFAD_Unop", note="unoperated arms; CLP and anaesthesia arms not used")
+R("GSE271154", 1, **FQ, C=r"_WT_vehicle_6M", K=r"_AppNLGF_vehicle_", note="vehicle arms, 6 mo; CDDO-2P-Im arms not used")
+R("GSE271154", 2, **FQ, C=r"_WT_vehicle_11M", K=r"^APP/TAU mice.*Vehicle-treated", note="vehicle arms, 11 mo")
+R("GSE276471", 1, **FQ, C=r"WT_V_[FM]", K=r"AD_V_[FM]", note="vehicle arms; lactate arms not used")
+R("GSE101144", 1, **FQ, C=r"genotype: Ntg", K=r"genotype: 5XFAD", note="6 & 14 mo (age covariate); BXD F1 backgrounds")
+R("GSE116199", 1, **FQ, C=r"genotype: Wildtype", K=r"genotype: hAbKI", note="2 & 22 mo (age covariate)")
+for k, t in ((1, "Cortex"), (2, "Hippocampus"), (3, "Thalamus")):
+    R("GSE134151", k, **FQ, W=rf"tissue region: {t}", C=r"^(?=.*genotype: Wild-Type)(?=.*treatment: Vehicle)", K=r"^(?=.*genotype: 5xFAD)(?=.*treatment: Vehicle)",
+      note="vehicle arms; PLX5622 arms not used")
+R("GSE137313", 1, **FQ, C=r"genotype: WILD", K=r"genotype: HET_TASTPM", note="2-18 mo (age covariate); heterozygous TASTPM; HO, TAS10 and TPM lines not used; WT shared with cell 2")
+R("GSE137313", 2, **FQ, C=r"genotype: WILD", K=r"genotype: TAU( \|\||$)", note="2-18 mo (age covariate); WT shared with cell 1")
+R("GSE168429", 1, **FQ, C=r"condition: WT", K=r"condition: AppNL-G-F_Not\.treated", note="not-treated arms; drug arms not used")
+R("GSE168430", 1, **FQ, C=r"genotype: WT", K=r"genotype: App-NL-G-F", note="3-18 mo (age covariate); App-NL-G-F v WT; the App-NL-F line is not used")
+R("GSE296886", 1, **FQ, C=r"^WT, Veh", K=r"^AD, Veh", note="vehicle arms")
+R("GSE303458", 1, **FQ, C=r"^(?=.*non-carrier)(?=.*treatment: control)", K=r"^(?=.*genotype: APP/PS1)(?=.*treatment: control)", note="control arms, 4 mo; nanoligomer arms and the ageing C57BL/6 samples not used")
+R("GSE223593", 1, **FQ, W=r"tissue: Hippocampus", C=r"genotype: WT", K=r"genotype: Heterozygous Tg2576", note="hippocampus, naive arms; retina and antibody arms not used")
+R("GSE253510", 1, **FQ, C=r"^nTg_\d", K=r"^Tg_\d", note="vehicle arms; JW-65 arm not used")
+R("GSE269222", 1, **FQ, C=r"^control\d", K=r"^Sham\d", note="WT v sham-exposed APP/PS1; field-exposed arm not used")
+R("GSE346759", 1, **FQ, C=r"sample group: WT\+Veh", K=r"sample group: APP/PS1\+Veh", note="vehicle arms")
+R("GSE185622", 1, **FQ, C=r"strain: C57BL/6, Apoe\(fl/fl\)( \|\||$)", K=r"strain: C57BL/6, Apoe\(fl/fl\), 5xFAD( \|\||$)", note="Cre-negative arms; 4 & 12 mo (age covariate)")
+R("GSE227193", 1, **FQ, C=r"genotype: WT", K=r"genotype: 5xFAD( \|\||$)", note="C4-KO arms not used")
+R("GSE314159", 1, **FQ, C=r"^WT_cortex, CTRL", K=r"^APP_cortex, CTRL", note="water arms; trazodone arm not used")
+R("GSE118473", 1, **FQ, C=r"^WT\d+M_rep", K=r"^TG\d+M_rep", note="3 & 10 mo (age covariate)")
+R("GSE186140", 1, **FQ, C=r"genotype: non-transgenic", K=r"genotype: rTg4510", note="3/6/9 mo (age covariate)")
+R("GSE326626", 1, **FQ, C=r"^Untreated Age-matched control", K=r"^Untreated PS", note="untreated arms; BCG arm not used")
+R("GSE306753", 1, **FQ, C=r"^WT,\d+month", K=r"^PS\d+,\d+month", note="Zbp1 arm not used")
+R("GSE306761", 1, **FQ, C=r"^WT,\d+month", K=r"^PS\d+,\d+month", note="Zbp1 arm not used")
+R("GSE168428", 1, **FQ, C=r"genotype: WT", K=r"genotype: 3xTg", note="3, 8, 15 mo (age covariate)")
+R("GSE305112", 1, **FQ, C=r"genotype: WT", K=r"genotype: 3xTG")
+R("GSE164461", 1, **FQ, C=r"^[FM]WT\d", K=r"^[FM]AD\d", note="standard-feed arms; both sexes")
+R("GSE164618", 1, **FQ, C=r"^[FM]WT\(", K=r"^[FM]AD\(", note="standard-feed arms; both sexes")
+R("GSE236731", 1, **FQ, C=r"^WT_ALF_", K=r"^TG_ALF_", note="ad-libitum arms; time of day as covariate")
