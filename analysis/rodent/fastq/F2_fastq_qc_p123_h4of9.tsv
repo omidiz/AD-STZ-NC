@@ -3,3 +3,4 @@ GSE243650	GSM7792325	Mus musculus	SRR26126435	PAIRED	108456568	65.24	ISF	3719	do
 GSE246774	GSM7876611	Mus musculus	SRR26628900	SINGLE	39450467	94.17	U	393	done	2026-11-15
 GSE246774	GSM7876609	Mus musculus	SRR26628902	SINGLE	41691242	93.97	U	371	done	2026-11-15
 PRJNA929111	A11	Mus musculus	SRR23366625	PAIRED	32408603	81.61	IU	843	done	2026-11-15
+PRJNA712946	B2	Mus musculus	SRR13921802	SINGLE					ERROR salmon exit 1: inimum number of required assigned fragments (--minAssignedFrags) was 10. This could be indicative of a mismatch between the reference and sample, or a very bad sample.  You can change 	2026-11-15
