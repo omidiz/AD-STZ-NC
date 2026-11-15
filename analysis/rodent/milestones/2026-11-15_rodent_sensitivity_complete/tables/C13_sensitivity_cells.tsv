@@ -1,0 +1,296 @@
+Variant	Cell_id	Arm	Species	Tissue	Class	Study	Method	Flags	ND_tier
+rnaseq-only	GSE59927__c1	NIC	rat	WB	Nic-repeated	GSE59927	limma-trend	NOPAPER, BORDER, BATCH	R-2 (3-6 d daily; borderline, D-26)
+rnaseq-only	GSE181547__c1	NIC	mouse	NAc	Nic-repeated	GSE181547	limma-trend		R-2
+rnaseq-only	GSE181547__c2	NIC	mouse	NAc	Nic-withdrawal	GSE181547	limma-trend		R-2
+rnaseq-only	GSE104249__c1	AD	mouse	WB	Amyloid	GSE104249	limma-trend	NONLIT, REGION	
+rnaseq-only	GSE104514__c1	AD	mouse	CTX	Amyloid	GSE104514	limma-trend	NONLIT, BGMIS, AGE	
+rnaseq-only	GSE104514__c2	AD	mouse	WB	Amyloid	GSE104514	limma-trend	NONLIT, BGMIS, AGE	
+rnaseq-only	GSE10908__c1	AD	mouse	WB	Amyloid	GSE10908	limma-trend		
+rnaseq-only	GSE109479__c1	AD	mouse	WB	Amyloid	GSE109479	limma-trend	NOPAPER, REGION	
+rnaseq-only	GSE129015__c1	AD	rat	HIP	Abeta-inj	GSE129015	limma-trend	BEHAV, OVERLAP	
+rnaseq-only	GSE129051__c1	AD	rat	HIP	Abeta-inj	GSE129051	limma-trend	OVERLAP	
+rnaseq-only	GSE165111__c1	AD	mouse	HIP	Combined	GSE165111	limma-trend	BGMIS, NONLIT, SMALLN	
+rnaseq-only	GSE165111__c2	AD	mouse	WB	Combined	GSE165111	limma-trend	BGMIS, NONLIT, SMALLN	
+rnaseq-only	GSE36237__c1	AD	mouse	HIP	Amyloid	GSE36237	limma-trend	NOPAPER, INDUSTRY	
+rnaseq-only	GSE36237__c2	AD	mouse	PFC	Amyloid	GSE36237	limma-trend	NOPAPER, INDUSTRY	
+rnaseq-only	GSE60911__c1	AD	mouse	PFC	Combined	GSE60911	limma-trend		
+rnaseq-only	GSE74437__c1	AD	mouse	FCX	Amyloid	GSE74437	limma-trend	NOPAPER, INDUSTRY	
+rnaseq-only	GSE74437__c2	AD	mouse	HIP	Amyloid	GSE74437	limma-trend	NOPAPER, INDUSTRY	
+rnaseq-only	GSE74438__c1	AD	mouse	FCX	Amyloid	GSE74438	limma-trend	NOPAPER, INDUSTRY	
+rnaseq-only	GSE74438__c2	AD	mouse	HIP	Amyloid	GSE74438	limma-trend	NOPAPER, INDUSTRY	
+rnaseq-only	GSE77574__c1	AD	mouse	WB	Amyloid	GSE77574	limma-trend	ABS	
+rnaseq-only	GSE85162__c1	AD	mouse	FCX	Amyloid	GSE85162	limma-trend	ABS, INDUSTRY, SEX	
+rnaseq-only	GSE85162__c2	AD	mouse	HIP	Amyloid	GSE85162	limma-trend	ABS, INDUSTRY, SEX	
+rnaseq-only	GSE103835__c1	AD	mouse	OB	Amyloid	GSE103835	limma-trend		
+rnaseq-only	GSE106643__c1	AD	mouse	OB	Amyloid	GSE106643	limma-trend	AGE	
+rnaseq-only	GSE111737__c1	AD	mouse	HIP	Amyloid	GSE111737	limma-trend	ABS	
+rnaseq-only	GSE113141__c1	AD	mouse	CTX	Amyloid	GSE113141	limma-trend		
+rnaseq-only	GSE113141__c2	AD	mouse	HIP	Amyloid	GSE113141	limma-trend		
+rnaseq-only	GSE119756__c1	AD	mouse	CTX	Amyloid	GSE119756	limma-trend	ABS	
+rnaseq-only	GSE152539__c1	AD	mouse	HIP	Amyloid	GSE152539	limma-trend		
+rnaseq-only	GSE1556__c1	AD	mouse	HIP	Amyloid	GSE1556	limma-trend	SMALLN, PROC, ABS	
+rnaseq-only	GSE157161__c1	AD	mouse	HIP	Amyloid	GSE157161	limma-trend		
+rnaseq-only	GSE242902__c1	AD	mouse	HIP	Amyloid	GSE242902	limma-trend	AGE, NONLIT, BGMIS	
+rnaseq-only	GSE242902__c2	AD	mouse	HIP	Tau	GSE242902	limma-trend	AGE, NONLIT, BGMIS	
+rnaseq-only	GSE31624__c1	AD	mouse	HIP	Amyloid	GSE31624	limma-trend	NOPAPER, INDUSTRY	
+rnaseq-only	GSE50521__c1	AD	mouse	HIP	Amyloid	GSE50521	limma-trend		
+rnaseq-only	GSE52022__c1	AD	mouse	HIP	Amyloid	GSE52022	limma-trend	AGE	
+rnaseq-only	GSE64398__c1	AD	mouse	HIP	Amyloid	Matarin-Salih TASTPM/TAU (GSE64398, GSE137313)	limma-trend	AGE, INDUSTRY	
+rnaseq-only	GSE64398__c2	AD	mouse	HIP	Tau	Matarin-Salih TASTPM/TAU (GSE64398, GSE137313)	limma-trend	AGE, INDUSTRY	
+rnaseq-only	GSE64398__c3	AD	mouse	CTX	Amyloid	Matarin-Salih TASTPM/TAU (GSE64398, GSE137313)	limma-trend	AGE, INDUSTRY	
+rnaseq-only	GSE64398__c4	AD	mouse	CTX	Tau	Matarin-Salih TASTPM/TAU (GSE64398, GSE137313)	limma-trend	AGE, INDUSTRY	
+rnaseq-only	GSE64398__c5	AD	mouse	CB	Amyloid	Matarin-Salih TASTPM/TAU (GSE64398, GSE137313)	limma-trend	AGE, INDUSTRY	
+rnaseq-only	GSE64398__c6	AD	mouse	CB	Tau	Matarin-Salih TASTPM/TAU (GSE64398, GSE137313)	limma-trend	AGE, INDUSTRY	
+rnaseq-only	GSE67306__c1	AD	mouse	HIP	Amyloid	GSE67306	limma-trend	ABS	
+rnaseq-only	GSE74995__c1	AD	mouse	CTX	Amyloid	GSE74995	limma-trend	AGE, INDUSTRY	
+rnaseq-only	GSE135999__c1	AD	mouse	CTX	Amyloid	GSE135999	limma-trend	ABS	
+rnaseq-only	GSE135999__c2	AD	mouse	HIP	Amyloid	GSE135999	limma-trend	ABS	
+rnaseq-only	GSE14499__c1	AD	mouse	ENT	Amyloid	GSE14499	limma-trend	ABS	
+rnaseq-only	GSE14499__c2	AD	mouse	HIP	Amyloid	GSE14499	limma-trend	ABS	
+rnaseq-only	GSE31372__c1	AD	mouse	FB	Amyloid	GSE31372	limma-trend	NOPAPER, AGE	
+rnaseq-only	GSE77373__c1	AD	mouse	CTX	Amyloid	GSE77373	limma-trend	ABS, NONLIT	
+rnaseq-only	GSE53480__c1	AD	mouse	HIP	Tau	GSE53480	limma-trend	REGION	
+rnaseq-only	GSE56772__c1	AD	mouse	HIP	Tau	Polito rTg4510 (GSE56772/57528/57583)	limma-trend	AGE, INDUSTRY	
+rnaseq-only	GSE89979__c1	AD	mouse	HIP	Tau	GSE89979	limma-trend	AGE, INDUSTRY	
+rnaseq-only	GSE121264__c1	AD	mouse	CTX	Tau	GSE121264	limma-trend		
+rnaseq-only	GSE109055__c1	AD	mouse	HIP	Combined	GSE109055	limma-trend	ABS, AGE	
+rnaseq-only	GSE109055__c2	AD	mouse	CTX	Combined	GSE109055	limma-trend	ABS, AGE	
+rnaseq-only	GSE144459__c1	AD	mouse	HIP	Combined	GSE144459	limma-trend	NONLIT	
+rnaseq-only	GSE36981__c1	AD	mouse	HIP	Combined	GSE36981	limma-trend		
+rnaseq-only	GSE60460__c1	AD	mouse	SVZ	Combined	GSE60460	limma-trend	ABS	
+rnaseq-only	GSE83996__c1	AD	mouse	HIP	Combined	GSE83996	limma-trend		
+rnaseq-only	GSE92926__c1	AD	mouse	CTX	Combined	GSE92926	limma-trend		
+rnaseq-only	GSE92926__c2	AD	mouse	CTX	Amyloid	GSE92926	limma-trend		
+rnaseq-only	GSE146400__c1	AD	mouse	CTX	Abeta-inj	GSE146400	limma-trend	LABEL, INDUSTRY	
+rnaseq-only	GSE212972__c1	AD	mouse	HIP	Amyloid	GSE212972	limma-trend	AGE	
+rnaseq-only	GSE234109__c1	AD	mouse	CTX	Abeta-inj	GSE234109	limma-trend	INDUSTRY	
+rnaseq-only	GSE234109__c2	AD	mouse	HIP	Abeta-inj	GSE234109	limma-trend	INDUSTRY	
+arrays-only	PRJCA024389__c1	NIC	rat	PVN	Nic-repeated	PRJCA024389	voom	TOB, ABS, NREPORT, NOREG	R-3 (chronic per the depositors; dose, route and duration not reported; D-30)
+arrays-only	GSE47474__c1	NIC	rat	HIP	Nic-repeated	GSE47474	voom	BEHAV, NREPORT, FPKM	R-2
+arrays-only	GSE47474__c2	NIC	rat	PFC	Nic-repeated	GSE47474	voom	BEHAV, NREPORT, FPKM	R-2
+arrays-only	GSE47474__c3	NIC	rat	STR	Nic-repeated	GSE47474	voom	BEHAV, NREPORT, FPKM	R-2
+arrays-only	PMID_39289039__c1	NIC	mouse	mPFC	Nic-repeated	PMID:39289039	voom	ACUTE, SALT, SEX, BORDER	R-2 (18 d) / R-2 borderline (3 d, D-26)
+arrays-only	PMID_39574597__c1	NIC	mouse	FCX	Nic-repeated	PMID:39574597	voom	PREG, QCN, NREPORT, BORDER	R-2 (5 d/wk; borderline)
+arrays-only	GSE211983__c1	NIC	mouse	PFC	Nic-repeated	GSE211983	voom	TOB, BEHAV, ABS, NREPORT	R-2
+arrays-only	PRJNA910147__c1	NIC	mouse	WB	Nic-repeated	PRJNA910147	voom	NREPORT	R-2
+arrays-only	GSE115188__c1	NIC	mouse	WB	Nic-repeated	GSE115188	voom		R-2
+arrays-only	GSE117069__c1	NIC	mouse	MHb	Nic-repeated	GSE117069	voom	POOL, FPKM	R-2
+arrays-only	GSE117069__c2	NIC	mouse	IPN	Nic-repeated	GSE117069	voom	POOL, FPKM	R-2
+arrays-only	GSE117069__c3	NIC	mouse	NAc	Nic-repeated	GSE117069	voom	POOL, FPKM	R-2
+arrays-only	GSE117069__c4	NIC	mouse	MHb	Nic-withdrawal	GSE117069	voom	POOL, FPKM	R-2
+arrays-only	GSE117069__c5	NIC	mouse	IPN	Nic-withdrawal	GSE117069	voom	POOL, FPKM	R-2
+arrays-only	GSE117069__c6	NIC	mouse	NAc	Nic-withdrawal	GSE117069	voom	POOL, FPKM	R-2
+arrays-only	GSE117069__c7	NIC	mouse	MHb	Nic-withdrawal	GSE117069	voom	POOL, FPKM	R-2
+arrays-only	GSE117069__c8	NIC	mouse	IPN	Nic-withdrawal	GSE117069	voom	POOL, FPKM	R-2
+arrays-only	GSE117069__c9	NIC	mouse	NAc	Nic-withdrawal	GSE117069	voom	POOL, FPKM	R-2
+arrays-only	CRA007157__c1	NIC	rat	NAc	Nic-SA	CRA007157	voom	TOB, ACUTE, FOOD	R-1
+arrays-only	PRJNA1521358__c1	NIC	mouse	VTA	Nic-CPP	Zhengzhou nicotine CPP (PRJNA1521358, PRJNA1533848)	voom	TOB, NOPAPER, NREPORT, NOREG	R-3 (CPP paradigm; dose, route, schedule and withdrawal length not reported; D-30)
+arrays-only	PRJNA1521358__c2	NIC	mouse	NAc	Nic-CPP	Zhengzhou nicotine CPP (PRJNA1521358, PRJNA1533848)	voom	TOB, NOPAPER, NREPORT, NOREG	R-3 (CPP paradigm; dose, route, schedule and withdrawal length not reported; D-30)
+arrays-only	PRJNA1533848__c1	NIC	mouse	HIP	Nic-CPP	Zhengzhou nicotine CPP (PRJNA1521358, PRJNA1533848)	voom	TOB, NOPAPER, NREPORT, NOREG	R-3 (CPP paradigm; dose, route, schedule and withdrawal length not reported; D-30)
+arrays-only	PRJNA1533848__c2	NIC	mouse	PFC	Nic-CPP	Zhengzhou nicotine CPP (PRJNA1521358, PRJNA1533848)	voom	TOB, NOPAPER, NREPORT, NOREG	R-3 (CPP paradigm; dose, route, schedule and withdrawal length not reported; D-30)
+arrays-only	PRJNA1533848__c3	NIC	mouse	SN	Nic-CPP	Zhengzhou nicotine CPP (PRJNA1521358, PRJNA1533848)	voom	TOB, NOPAPER, NREPORT, NOREG	R-3 (CPP paradigm; dose, route, schedule and withdrawal length not reported; D-30)
+arrays-only	PRJNA1533848__c4	NIC	mouse	STR	Nic-CPP	Zhengzhou nicotine CPP (PRJNA1521358, PRJNA1533848)	voom	TOB, NOPAPER, NREPORT, NOREG	R-3 (CPP paradigm; dose, route, schedule and withdrawal length not reported; D-30)
+arrays-only	PRJNA1533848__c5	NIC	mouse	HIP	Nic-withdrawal	Zhengzhou nicotine CPP (PRJNA1521358, PRJNA1533848)	voom	TOB, NOPAPER, NREPORT, NOREG	R-3 (CPP paradigm; dose, route, schedule and withdrawal length not reported; D-30)
+arrays-only	PRJNA1533848__c6	NIC	mouse	PFC	Nic-withdrawal	Zhengzhou nicotine CPP (PRJNA1521358, PRJNA1533848)	voom	TOB, NOPAPER, NREPORT, NOREG	R-3 (CPP paradigm; dose, route, schedule and withdrawal length not reported; D-30)
+arrays-only	PRJNA1533848__c7	NIC	mouse	SN	Nic-withdrawal	Zhengzhou nicotine CPP (PRJNA1521358, PRJNA1533848)	voom	TOB, NOPAPER, NREPORT, NOREG	R-3 (CPP paradigm; dose, route, schedule and withdrawal length not reported; D-30)
+arrays-only	PRJNA1533848__c8	NIC	mouse	STR	Nic-withdrawal	Zhengzhou nicotine CPP (PRJNA1521358, PRJNA1533848)	voom	TOB, NOPAPER, NREPORT, NOREG	R-3 (CPP paradigm; dose, route, schedule and withdrawal length not reported; D-30)
+arrays-only	PRJNA1533848__c9	NIC	mouse	NAc	Nic-withdrawal	Zhengzhou nicotine CPP (PRJNA1521358, PRJNA1533848)	voom	TOB, NOPAPER, NREPORT, NOREG	R-3 (CPP paradigm; dose, route, schedule and withdrawal length not reported; D-30)
+arrays-only	PRJNA1533848__c10	NIC	mouse	VTA	Nic-withdrawal	Zhengzhou nicotine CPP (PRJNA1521358, PRJNA1533848)	voom	TOB, NOPAPER, NREPORT, NOREG	R-3 (CPP paradigm; dose, route, schedule and withdrawal length not reported; D-30)
+arrays-only	SUPP_eLife24771-HIP__c1	NIC	mouse	HIP	Nic-withdrawal	SUPP:eLife24771-HIP	limma-trend (quantile)	PROC, BORDER	R-2 (3-6 d daily; borderline, D-26)
+arrays-only	GSE280272__c1	NIC	mouse	NAc	Nic-repeated	GSE280272	voom	ABS, FPKM, NREPORT, BORDER	R-2 (3-6 d daily; borderline, D-26)
+arrays-only	GSE157726__c1	NIC	rat	VTA	Nic-repeated	GSE157726	voom	SEX, BORDER	R-2 (3-6 d daily; borderline, D-26)
+arrays-only	GSE157726__c2	NIC	rat	NAc-core	Nic-repeated	GSE157726	voom	SEX, BORDER	R-2 (3-6 d daily; borderline, D-26)
+arrays-only	GSE157726__c3	NIC	rat	NAc-shell	Nic-repeated	GSE157726	voom	SEX, BORDER	R-2 (3-6 d daily; borderline, D-26)
+arrays-only	GSE109226__c1	AD	mouse	CTX	Tau	GSE109226	voom	RECODE	
+arrays-only	GSE131659__c1	AD	mouse	WB	Amyloid	GSE131659	voom	SEX	
+arrays-only	GSE132177__c1	AD	mouse	CTX	Amyloid	GSE132177	voom	RECODE, AGE	
+arrays-only	GSE136861__c1	AD	mouse	WB	Amyloid	GSE136861	voom	NOPAPER, AGE	
+arrays-only	GSE142633__c1	AD	mouse	FCX	Amyloid	GSE142633	voom	NOPAPER, AGE, INDUSTRY	
+arrays-only	GSE149248__c1	AD	mouse	CTX+HIP	Amyloid	GSE149248	voom	RECODE	
+arrays-only	GSE149661__c1	AD	mouse	WB	Amyloid	GSE149661	voom	ABS, REGION, SEXIMB	
+arrays-only	GSE164798__c1	AD	mouse	WB	Amyloid	GSE164798	voom		
+arrays-only	GSE167739__c1	AD	mouse	HIP	Amyloid	GSE167739	voom	AGE	
+arrays-only	GSE167739__c2	AD	mouse	PFC	Amyloid	GSE167739	voom	AGE	
+arrays-only	GSE167739__c3	AD	mouse	STR	Amyloid	GSE167739	voom	AGE	
+arrays-only	GSE167739__c4	AD	mouse	AMY	Amyloid	GSE167739	voom	AGE	
+arrays-only	GSE169478__c1	AD	mouse	HIP	Tau	GSE169478	voom	RECODE, BEHAV	
+arrays-only	GSE174314__c1	AD	mouse	FCX	Amyloid	GSE174314	voom	BEHAV, SEX	
+arrays-only	GSE211162__c1	AD	mouse	FCX	Tau	GSE211162	voom	ABS, FPKM	
+arrays-only	GSE223376__c1	AD	mouse	WB	Tau	GSE223376	voom	BEHAV, SEX, REGION	
+arrays-only	GSE237258__c1	AD	mouse	FCX	Amyloid	GSE237258	voom		
+arrays-only	GSE245979__c1	AD	rat	HIP	Amyloid	GSE245979	voom		
+arrays-only	GSE249924__c1	AD	mouse	WB	Amyloid	GSE249924	voom	NONLIT, SMALLN	
+arrays-only	GSE250277__c1	AD	mouse	HIP	Tau	GSE250277	voom	RECODE	
+arrays-only	GSE254650__c1	AD	rat	HIP	Amyloid	GSE254650	voom	ABS, SEX	
+arrays-only	GSE254970__c1	AD	mouse	WB	Combined	GSE254970	voom	NONLIT, AGE, SEX	
+arrays-only	GSE271286__c1	AD	mouse	HIP	Amyloid	GSE271286	voom	RECODE, SEX	
+arrays-only	GSE274459__c1	AD	mouse	PFC	Tau	GSE274459	voom	SEX	
+arrays-only	GSE281218__c1	AD	mouse	FCX	Tau	GSE281218	voom		
+arrays-only	GSE281803__c1	AD	rat	HIP	ICV-STZ	GSE281803	voom		
+arrays-only	GSE283678__c1	AD	mouse	mPFC	Amyloid	GSE283678	voom	LABEL, SEX	
+arrays-only	GSE283790__c1	AD	mouse	mPFC	Amyloid	GSE283790	voom	NOPAPER	
+arrays-only	GSE293440__c1	AD	mouse	FCX	Combined	GSE293440	limma-trend (quantile)	NOPAPER, AGE, FPKM, SEX	
+arrays-only	GSE304212__c1	AD	mouse	WB	Combined	GSE304212	voom	NONLIT, REGION	
+arrays-only	GSE305471__c1	AD	mouse	WB	Tau	GSE305471	voom	SEX, REGION	
+arrays-only	GSE309404__c1	AD	mouse	WB	Amyloid	GSE309404	voom	SEX	
+arrays-only	GSE327752__c1	AD	mouse	HIP	Amyloid	GSE327752	voom	NOPAPER, FPKM	
+arrays-only	GSE327752__c2	AD	mouse	PFC	Amyloid	GSE327752	voom	NOPAPER, FPKM	
+arrays-only	GSE342347__c1	AD	mouse	WB	Amyloid	GSE342347	voom	NOPAPER, REGION	
+arrays-only	PMID_39545064__c1	AD	rat	HIP	ICV-STZ	PMID:39545064	voom		
+arrays-only	PRJNA1036358__c1	AD	mouse	PFC	Amyloid	PRJNA1036358	voom	LABEL	
+arrays-only	GSE169686__c1	AD	mouse	HIP	Tau-seed	GSE169686	voom	AGE	
+arrays-only	GSE294331__c1	AD	mouse	HIP	Tau-seed	GSE294331	voom		
+arrays-only	GSE294261__c1	AD	mouse	HIP	Tau-seed	GSE294261	voom		
+arrays-only	GSE104424__c1	AD	mouse	HIP	Amyloid	GSE104424	voom		
+arrays-only	GSE104775__c1	AD	mouse	CTX	Amyloid	GSE104775	voom	AGE, SEX, ABS	
+arrays-only	GSE115437__c1	AD	mouse	HIP	Amyloid	GSE115437	voom		
+arrays-only	GSE119215__c1	AD	mouse	HIP	Amyloid	GSE119215	voom	AGE, SEX, BEHAV	
+arrays-only	GSE125957__c1	AD	mouse	ENT	Amyloid	GSE125957	voom	AGE, INDUSTRY	
+arrays-only	GSE125957__c2	AD	mouse	ENT	Tau	GSE125957	voom	AGE, INDUSTRY	
+arrays-only	GSE145907__c1	AD	mouse	HIP	Amyloid	GSE145907	voom	NONLIT	
+arrays-only	GSE158995__c1	AD	mouse	HIP	Amyloid	GSE158995	voom	ABS	
+arrays-only	GSE166393__c1	AD	mouse	HIP	Amyloid	GSE166393	voom		
+arrays-only	GSE168137__c1	AD	mouse	CTX	Amyloid	GSE168137	voom	AGE, SEX	
+arrays-only	GSE168137__c2	AD	mouse	HIP	Amyloid	GSE168137	voom	AGE, SEX	
+arrays-only	GSE198226__c1	AD	mouse	CTX	Amyloid	GSE198226	voom	AGE	
+arrays-only	GSE198226__c2	AD	mouse	HIP	Amyloid	GSE198226	voom	AGE	
+arrays-only	GSE206562__c1	AD	mouse	CTX	Amyloid	GSE206562	voom	SEX	
+arrays-only	GSE206562__c2	AD	mouse	HIP	Amyloid	GSE206562	voom	SEX	
+arrays-only	GSE216081__c1	AD	mouse	CTX	Amyloid	GSE216081	voom		
+arrays-only	GSE217430__c1	AD	mouse	HIP	Amyloid	GSE217430	voom	BEHAV	
+arrays-only	GSE223417__c1	AD	mouse	HIP+CTX	Amyloid	GSE223417	voom	SEX	
+arrays-only	GSE226053__c1	AD	mouse	CTX	Amyloid	GSE226053	voom	SMALLN	
+arrays-only	GSE272662__c1	AD	mouse	CTX	Amyloid	Crnic-T21-atlas (GSE272851)	voom		
+arrays-only	GSE272663__c1	AD	mouse	HIP	Amyloid	Crnic-T21-atlas (GSE272851)	voom		
+arrays-only	GSE272690__c1	AD	mouse	CTX	Amyloid	Crnic-T21-atlas (GSE272851)	voom		
+arrays-only	GSE272691__c1	AD	mouse	HIP	Amyloid	Crnic-T21-atlas (GSE272851)	voom		
+arrays-only	GSE272693__c1	AD	mouse	CTX	Amyloid	Crnic-T21-atlas (GSE272851)	voom		
+arrays-only	GSE272694__c1	AD	mouse	HIP	Amyloid	Crnic-T21-atlas (GSE272851)	voom		
+arrays-only	GSE286035__c1	AD	mouse	HIP	Amyloid	GSE286035	voom		
+arrays-only	GSE290305__c1	AD	mouse	HIP	Amyloid	GSE290305	voom	AGE, SEX	
+arrays-only	GSE292277__c1	AD	mouse	FB	Amyloid	GSE292277	voom	ABS, SEX	
+arrays-only	GSE300348__c1	AD	mouse	HIP	Amyloid	GSE300348	voom	BEHAV	
+arrays-only	GSE316829__c1	AD	mouse	CTX	Amyloid	GSE316829	voom	NONLIT	
+arrays-only	GSE318217__c1	AD	mouse	FB	Amyloid	GSE318217	voom	REGION	
+arrays-only	GSE63943__c1	AD	mouse	CA1	Amyloid	GSE63943	voom	ABS	
+arrays-only	GSE75357__c1	AD	mouse	CTX	Amyloid	GSE75357	voom	AGE, INDUSTRY	
+arrays-only	GSE80465__c1	AD	mouse	FB	Amyloid	GSE80465	voom	AGE, ABS	
+arrays-only	GSE87550__c1	AD	mouse	CTX	Amyloid	GSE87550	voom	SMALLN, NONLIT	
+arrays-only	GSE110741__c1	AD	mouse	HIP	Amyloid	GSE110741	voom	AGE	
+arrays-only	GSE110741__c2	AD	mouse	HIP	Tau	GSE110741	voom	AGE	
+arrays-only	GSE197591__c1	AD	mouse	HIP	Amyloid	GSE197591	voom	AGE, SEX	
+arrays-only	GSE197591__c2	AD	mouse	CTX	Amyloid	GSE197591	voom	AGE, SEX	
+arrays-only	GSE261698__c1	AD	mouse	CTX	Amyloid	GSE261698	voom	ABS, SEX	
+arrays-only	GSE149243__c1	AD	mouse	HIP	Amyloid	GSE149243	voom	AGE	
+arrays-only	GSE184855__c1	AD	mouse	CTX	Amyloid	GSE184855	voom		
+arrays-only	GSE184855__c2	AD	mouse	HIP	Amyloid	GSE184855	voom		
+arrays-only	GSE186710__c1	AD	mouse	HIP	Amyloid	GSE186710	voom	SEX	
+arrays-only	GSE203554__c1	AD	mouse	DG	Amyloid	GSE203554	voom	INDUSTRY	
+arrays-only	GSE245658__c1	AD	mouse	HIP	Amyloid	GSE245658	voom		
+arrays-only	GSE246244__c1	AD	mouse	CTX	Amyloid	GSE246244	voom	NOPAPER	
+arrays-only	GSE246244__c2	AD	mouse	HIP	Amyloid	GSE246244	voom	NOPAPER	
+arrays-only	GSE246244__c3	AD	mouse	BS	Amyloid	GSE246244	voom	NOPAPER	
+arrays-only	GSE246244__c4	AD	mouse	HIP+CTX	Amyloid	GSE246244	voom	NOPAPER	
+arrays-only	GSE248245__c1	AD	mouse	HIP	Amyloid	GSE248245	voom		
+arrays-only	GSE270100__c1	AD	mouse	CTX	Amyloid	GSE270100	voom	BGMIS, NONLIT	
+arrays-only	GSE272744__c1	AD	mouse	HIP	Amyloid	GSE272744	voom	FPKM	
+arrays-only	GSE275435__c1	AD	mouse	HIP	Amyloid	GSE275435	voom		
+arrays-only	GSE278571__c1	AD	mouse	HIP	Amyloid	GSE278571	voom		
+arrays-only	GSE281343__c1	AD	mouse	HIP	Amyloid	GSE281343	voom		
+arrays-only	GSE296390__c1	AD	mouse	HIP	Amyloid	GSE296390	voom		
+arrays-only	GSE304521__c1	AD	mouse	HIP	Amyloid	GSE304521	voom		
+arrays-only	GSE314708__c1	AD	mouse	CTX	Amyloid	GSE314708	voom		
+arrays-only	GSE314708__c2	AD	mouse	HIP	Amyloid	GSE314708	voom		
+arrays-only	GSE329819__c1	AD	mouse	HIP	Amyloid	GSE329819	voom	ABS	
+arrays-only	GSE347042__c1	AD	mouse	HIP	Amyloid	GSE347042	voom	ABS, SEX	
+arrays-only	GSE93678__c1	AD	mouse	HIP	Amyloid	GSE93678	voom		
+arrays-only	GSE140286__c1	AD	mouse	CTX	Amyloid	GSE140286	voom	ABS, AGE	
+arrays-only	GSE185407__c1	AD	mouse	CTX	Amyloid	GSE185407	voom	BATCH, SEX	
+arrays-only	GSE217885__c1	AD	mouse	CTX	Amyloid	GSE217885	voom	SMALLN	
+arrays-only	GSE217885__c2	AD	mouse	HIP	Amyloid	GSE217885	voom	SMALLN	
+arrays-only	GSE242751__c1	AD	mouse	HIP	Amyloid	GSE242751	voom	NONLIT	
+arrays-only	GSE243110__c1	AD	mouse	HIP	Amyloid	GSE243110	voom		
+arrays-only	GSE266470__c1	AD	mouse	HIP	Amyloid	GSE266470	voom	INDUSTRY	
+arrays-only	GSE290076__c1	AD	mouse	CTX	Amyloid	GSE290076	voom	LABEL	
+arrays-only	GSE290076__c2	AD	mouse	HIP	Amyloid	GSE290076	voom	LABEL	
+arrays-only	GSE306976__c1	AD	mouse	HIP	Amyloid	GSE306976	voom	ABS, AGE	
+arrays-only	GSE324992__c1	AD	mouse	FB	Amyloid	GSE324992	voom	ABS	
+arrays-only	GSE327618__c1	AD	mouse	HIP	Amyloid	GSE327618	voom		
+arrays-only	GSE348644__c1	AD	mouse	CTX	Amyloid	GSE348644	voom	NOPAPER	
+arrays-only	GSE103359__c1	AD	mouse	HIP	Tau	GSE103359	voom	SMALLN	
+arrays-only	GSE107183__c1	AD	mouse	HIP	Tau	GSE107183	voom		
+arrays-only	GSE114910__c1	AD	mouse	HIP	Tau	GSE114910	voom	ABS	
+arrays-only	GSE118523__c1	AD	mouse	CTX	Tau	GSE118523	voom	ABS, AGE	
+arrays-only	GSE160151__c1	AD	mouse	HIP	Tau	GSE160151	voom	BATCH	
+arrays-only	GSE186414__c1	AD	mouse	HIP	Tau	GSE186414	voom	INDUSTRY	
+arrays-only	GSE198667__c1	AD	mouse	CTX	Tau	GSE198667	voom	AGE	
+arrays-only	GSE223840__c1	AD	mouse	CTX	Tau	GSE223840	voom	SEX, INDUSTRY	
+arrays-only	GSE226380__c1	AD	mouse	HIP	Tau	GSE226380	voom	SEX	
+arrays-only	GSE279334__c1	AD	mouse	HIP	Tau	GSE279334	voom		
+arrays-only	GSE298505__c1	AD	mouse	HIP	Tau	GSE298505	voom	BGMIS	
+arrays-only	GSE301092__c1	AD	mouse	HIP	Tau	GSE301092	voom	ABS, SEX	
+arrays-only	GSE333191__c1	AD	mouse	PFC	Tau	GSE333191	voom	RECODE, SEX	
+arrays-only	GSE90693__c1	AD	mouse	HIP	Tau	GSE90693	voom	AGE, INDUSTRY	
+arrays-only	GSE90693__c2	AD	mouse	CTX	Tau	GSE90693	voom	AGE, INDUSTRY	
+arrays-only	GSE90693__c3	AD	mouse	CB	Tau	GSE90693	voom	AGE, INDUSTRY	
+arrays-only	GSE90693__c4	AD	mouse	BS	Tau	GSE90693	voom	AGE, INDUSTRY	
+arrays-only	GSE118628__c1	AD	mouse	CTX	Tau	GSE118628	voom		
+arrays-only	GSE251888__c1	AD	mouse	HIP	Tau	GSE251888	voom	SEX, INDUSTRY	
+arrays-only	GSE263411__c1	AD	mouse	HIP	Amyloid	GSE263411	voom	SEX	
+arrays-only	GSE314950__c1	AD	mouse	BS	Tau	GSE314950	voom	ABS	
+arrays-only	GSE198013__c1	AD	mouse	CTX	Tau	GSE198013	voom		
+arrays-only	GSE218728__c1	AD	mouse	HIP	Tau	GSE218728	voom	ABS, AGE	
+arrays-only	GSE255975__c1	AD	mouse	HIP	Tau	GSE255975	voom		
+arrays-only	GSE294816__c1	AD	mouse	HIP	Tau	GSE294816	voom	ABS	
+arrays-only	GSE144746__c1	AD	mouse	HIP	Amyloid	GSE144746	voom		
+arrays-only	GSE144746__c2	AD	mouse	HIP	Tau	GSE144746	voom		
+arrays-only	GSE144746__c3	AD	mouse	HIP	Combined	GSE144746	voom		
+arrays-only	GSE161904__c1	AD	mouse	INS	Combined	GSE161904	voom	AGE	
+arrays-only	GSE167601__c1	AD	mouse	HIP	Combined	SCD 3xTg (GSE167601, GSE189693)	voom	NONLIT, BATCH	
+arrays-only	GSE189693__c1	AD	mouse	HIP	Combined	SCD 3xTg (GSE167601, GSE189693)	voom	NONLIT	
+arrays-only	GSE246670__c1	AD	mouse	HIP	Combined	LDR X-ray 3xTg (GSE246670, GSE246671)	voom		
+arrays-only	GSE246671__c1	AD	mouse	HIP	Combined	LDR X-ray 3xTg (GSE246670, GSE246671)	voom		
+arrays-only	GSE227292__c1	AD	mouse	HIP	Combined	GSE227292	voom	BGMIS, NONLIT	
+arrays-only	GSE231332__c1	AD	mouse	HIP	Combined	GSE231332	voom		
+arrays-only	GSE286571__c1	AD	mouse	HIP	Combined	GSE286571	voom	NONLIT	
+arrays-only	GSE129586__c1	AD	mouse	PIN	Amyloid	GSE129586	voom	NONLIT	
+arrays-only	GSE153109__c1	AD	mouse	HIP	Amyloid	GSE153109	voom		
+arrays-only	GSE235489__c1	AD	mouse	HIP	Amyloid	GSE235489	voom		
+arrays-only	GSE236683__c1	AD	mouse	CTX	Amyloid	GSE236683	voom	AGE	
+arrays-only	GSE290949__c1	AD	mouse	HIP	Amyloid	GSE290949	voom		
+arrays-only	GSE317499__c1	AD	mouse	CA2	Amyloid	GSE317499	voom	AGE	
+arrays-only	GSE231604__c1	AD	mouse	HIP	Amyloid	GSE231604	voom	SEX, LABEL, ABS	
+arrays-only	GSE277245__c1	AD	mouse	HIP	Amyloid	GSE277245	voom	AGE	
+arrays-only	GSE137782__c1	AD	mouse	HIP	ICV-STZ	GSE137782	voom		
+exposure-7d	GSE59927__c1	NIC	rat	WB	Nic-repeated	GSE59927	limma-trend	NOPAPER, BORDER, BATCH	R-2 (3-6 d daily; borderline, D-26)
+exposure-7d	PMID_39289039__c1	NIC	mouse	mPFC	Nic-repeated	PMID:39289039	voom	ACUTE, SALT, SEX, BORDER	R-2 (18 d) / R-2 borderline (3 d, D-26)
+exposure-7d	PMID_39574597__c1	NIC	mouse	FCX	Nic-repeated	PMID:39574597	voom	PREG, QCN, NREPORT, BORDER	R-2 (5 d/wk; borderline)
+exposure-7d	SUPP_eLife24771-HIP__c1	NIC	mouse	HIP	Nic-withdrawal	SUPP:eLife24771-HIP	limma-trend (quantile)	PROC, BORDER	R-2 (3-6 d daily; borderline, D-26)
+exposure-7d	GSE280272__c1	NIC	mouse	NAc	Nic-repeated	GSE280272	voom	ABS, FPKM, NREPORT, BORDER	R-2 (3-6 d daily; borderline, D-26)
+exposure-7d	GSE157726__c1	NIC	rat	VTA	Nic-repeated	GSE157726	voom	SEX, BORDER	R-2 (3-6 d daily; borderline, D-26)
+exposure-7d	GSE157726__c2	NIC	rat	NAc-core	Nic-repeated	GSE157726	voom	SEX, BORDER	R-2 (3-6 d daily; borderline, D-26)
+exposure-7d	GSE157726__c3	NIC	rat	NAc-shell	Nic-repeated	GSE157726	voom	SEX, BORDER	R-2 (3-6 d daily; borderline, D-26)
+tier-R1R2	PRJCA024389__c1	NIC	rat	PVN	Nic-repeated	PRJCA024389	voom	TOB, ABS, NREPORT, NOREG	R-3 (chronic per the depositors; dose, route and duration not reported; D-30)
+tier-R1R2	PRJNA1521358__c1	NIC	mouse	VTA	Nic-CPP	Zhengzhou nicotine CPP (PRJNA1521358, PRJNA1533848)	voom	TOB, NOPAPER, NREPORT, NOREG	R-3 (CPP paradigm; dose, route, schedule and withdrawal length not reported; D-30)
+tier-R1R2	PRJNA1521358__c2	NIC	mouse	NAc	Nic-CPP	Zhengzhou nicotine CPP (PRJNA1521358, PRJNA1533848)	voom	TOB, NOPAPER, NREPORT, NOREG	R-3 (CPP paradigm; dose, route, schedule and withdrawal length not reported; D-30)
+tier-R1R2	PRJNA1533848__c1	NIC	mouse	HIP	Nic-CPP	Zhengzhou nicotine CPP (PRJNA1521358, PRJNA1533848)	voom	TOB, NOPAPER, NREPORT, NOREG	R-3 (CPP paradigm; dose, route, schedule and withdrawal length not reported; D-30)
+tier-R1R2	PRJNA1533848__c2	NIC	mouse	PFC	Nic-CPP	Zhengzhou nicotine CPP (PRJNA1521358, PRJNA1533848)	voom	TOB, NOPAPER, NREPORT, NOREG	R-3 (CPP paradigm; dose, route, schedule and withdrawal length not reported; D-30)
+tier-R1R2	PRJNA1533848__c3	NIC	mouse	SN	Nic-CPP	Zhengzhou nicotine CPP (PRJNA1521358, PRJNA1533848)	voom	TOB, NOPAPER, NREPORT, NOREG	R-3 (CPP paradigm; dose, route, schedule and withdrawal length not reported; D-30)
+tier-R1R2	PRJNA1533848__c4	NIC	mouse	STR	Nic-CPP	Zhengzhou nicotine CPP (PRJNA1521358, PRJNA1533848)	voom	TOB, NOPAPER, NREPORT, NOREG	R-3 (CPP paradigm; dose, route, schedule and withdrawal length not reported; D-30)
+tier-R1R2	PRJNA1533848__c5	NIC	mouse	HIP	Nic-withdrawal	Zhengzhou nicotine CPP (PRJNA1521358, PRJNA1533848)	voom	TOB, NOPAPER, NREPORT, NOREG	R-3 (CPP paradigm; dose, route, schedule and withdrawal length not reported; D-30)
+tier-R1R2	PRJNA1533848__c6	NIC	mouse	PFC	Nic-withdrawal	Zhengzhou nicotine CPP (PRJNA1521358, PRJNA1533848)	voom	TOB, NOPAPER, NREPORT, NOREG	R-3 (CPP paradigm; dose, route, schedule and withdrawal length not reported; D-30)
+tier-R1R2	PRJNA1533848__c7	NIC	mouse	SN	Nic-withdrawal	Zhengzhou nicotine CPP (PRJNA1521358, PRJNA1533848)	voom	TOB, NOPAPER, NREPORT, NOREG	R-3 (CPP paradigm; dose, route, schedule and withdrawal length not reported; D-30)
+tier-R1R2	PRJNA1533848__c8	NIC	mouse	STR	Nic-withdrawal	Zhengzhou nicotine CPP (PRJNA1521358, PRJNA1533848)	voom	TOB, NOPAPER, NREPORT, NOREG	R-3 (CPP paradigm; dose, route, schedule and withdrawal length not reported; D-30)
+tier-R1R2	PRJNA1533848__c9	NIC	mouse	NAc	Nic-withdrawal	Zhengzhou nicotine CPP (PRJNA1521358, PRJNA1533848)	voom	TOB, NOPAPER, NREPORT, NOREG	R-3 (CPP paradigm; dose, route, schedule and withdrawal length not reported; D-30)
+tier-R1R2	PRJNA1533848__c10	NIC	mouse	VTA	Nic-withdrawal	Zhengzhou nicotine CPP (PRJNA1521358, PRJNA1533848)	voom	TOB, NOPAPER, NREPORT, NOREG	R-3 (CPP paradigm; dose, route, schedule and withdrawal length not reported; D-30)
+no-batch	GSE59927__c1	NIC	rat	WB	Nic-repeated	GSE59927	limma-trend	NOPAPER, BORDER, BATCH	R-2 (3-6 d daily; borderline, D-26)
+no-batch	GSE185407__c1	AD	mouse	CTX	Amyloid	GSE185407	voom	BATCH, SEX	
+no-batch	GSE160151__c1	AD	mouse	HIP	Tau	GSE160151	voom	BATCH	
+no-batch	GSE167601__c1	AD	mouse	HIP	Combined	SCD 3xTg (GSE167601, GSE189693)	voom	NONLIT, BATCH	
+adults-only	GSE115188__c1	NIC	mouse	WB	Nic-repeated	GSE115188	voom		R-2
+no-sexconf	GSE211983__c1	NIC	mouse	PFC	Nic-repeated	GSE211983	voom	TOB, BEHAV, ABS, NREPORT	R-2
+no-sexconf	GSE104249__c1	AD	mouse	WB	Amyloid	GSE104249	limma-trend	NONLIT, REGION	
+no-sexconf	GSE211162__c1	AD	mouse	FCX	Tau	GSE211162	voom	ABS, FPKM	
+no-sexconf	GSE296390__c1	AD	mouse	HIP	Amyloid	GSE296390	voom		
+no-sexconf	GSE327618__c1	AD	mouse	HIP	Amyloid	GSE327618	voom		
+no-sexconf	GSE109055__c1	AD	mouse	HIP	Combined	GSE109055	limma-trend	ABS, AGE	

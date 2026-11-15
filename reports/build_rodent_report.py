@@ -1,18 +1,18 @@
 """Builds the Persian progress report of the rodent arm (HTML; PDF with protocol_ND-AD/render.js).
 Every number is read from the result tables of the frozen run (analysis/rodent/milestones/<run>/tables), not typed by hand.
 Run from the repository root:   python reports/build_rodent_report.py
-Then:  node protocol_ND-AD/render.js reports/ND-AD_Rodent_Report_2026-11-13_FA.html reports/ND-AD_Rodent_Report_2026-11-13_FA.pdf "ND x AD - rodent arm - report 2026-11-13"
+Then:  node protocol_ND-AD/render.js reports/ND-AD_Rodent_Report_2026-11-15_FA.html reports/ND-AD_Rodent_Report_2026-11-13_FA.pdf "ND x AD - rodent arm - report 2026-11-13"
 """
 import os, re, shutil
 import numpy as np
 import pandas as pd
 
 ROOT = os.path.dirname(os.path.abspath(__file__)) + "/../"
-RUN = "2026-11-13_rodent_network_modules"
+RUN = "2026-11-15_rodent_sensitivity_complete"
 M = ROOT + f"analysis/rodent/milestones/{RUN}/tables/"
 FIG = ROOT + f"analysis/rodent/milestones/{RUN}/figures/"
 OUT = ROOT + "reports/"
-FD = "figures_2026-11-13/"
+FD = "figures_2026-11-15/"
 FA = str.maketrans("0123456789.", "۰۱۲۳۴۵۶۷۸۹٫")
 
 
@@ -157,6 +157,59 @@ def main():
     rc = rp[rp.Unit == "combined"].iloc[0]; rh = rp[rp.Unit == "GSE47474_HIV1Tg__c1"].iloc[0]; rg = rp[rp.Unit == "PRJCA074229__c1"].iloc[0]
     ok = rc.Outcome == "replicated"
 
+
+    # ---------- miRNA layer and sensitivity ----------
+    MS = pd.read_csv(M + "C11_mirna_summary.tsv", sep="\t").fillna(""); MC = pd.read_csv(M + "C11_mirna_calls.tsv", sep="\t")
+    GS = pd.read_csv(M + "C12_mirna_signatures.tsv", sep="\t").fillna(""); GP = pd.read_csv(M + "C12_mirna_pairs.tsv", sep="\t")
+    GL = pd.read_csv(M + "C12_mirna_module_link.tsv", sep="\t"); GK = pd.read_csv(M + "C12_mirna_cells.tsv", sep="\t").fillna("")
+    GH = pd.read_csv(M + "C12_mirna_shared.tsv", sep="\t")
+    SS = pd.read_csv(M + "C13_sensitivity_summary.tsv", sep="\t"); SPR = pd.read_csv(M + "C13_sensitivity_pairs.tsv", sep="\t")
+    SL = pd.read_csv(M + "C13_sensitivity_loso.tsv", sep="\t"); SC = pd.read_csv(M + "C13_sensitivity_cells.tsv", sep="\t")
+    n_mir_tests = sum(int(x) for x in re.findall(r"': (\d+)", re.search(r"tests per family: (\{[^}]*\})", open(M + "c11.log").read()).group(1)))
+    gk1 = GK[GK.Level == 1].drop_duplicates("Cell_id"); gk1 = gk1.assign(arm=np.where(gk1.Signature.str.contains("__NIC__"), "NIC", "AD"))
+    mir_names = {"mouse__HIPPOCAMPUS__AD__AD-all": "آلزایمر، خانوادهٔ هیپوکامپ (همهٔ مدل‌ها)", "mouse__CORTEX__AD__AD-all": "آلزایمر، خانوادهٔ قشر (همهٔ مدل‌ها)",
+                 "mouse__BRAIN__AD__AD-all": "آلزایمر، کل مغز (همهٔ مدل‌ها)", "mouse__BRAIN__AD__Amyloid": "آلزایمر، کل مغز، آمیلوئید",
+                 "mouse__BRAIN__AD__Tau": "آلزایمر، کل مغز، تاو", "mouse__BRAIN__NIC__chronic": "نیکوتین مزمن، کل مغز",
+                 "mouse__BRAIN__NIC__withdrawal": "ترک نیکوتین، کل مغز"}
+    g2 = GS[((GS.Level == 2) & GS.Signature.isin(list(mir_names)[:2])) | ((GS.Level == 3) & GS.Signature.isin(list(mir_names)[2:]))]
+    g2 = g2.set_index("Signature").reindex([k_ for k_ in mir_names if k_ in set(g2.Signature)]).reset_index()
+    t_mir = table(pd.DataFrame([{"امضای miRNA (موش)": mir_names[r.Signature], "تعداد مطالعه": fa(int(r.k)), "miRNA سنجیده‌شده": fa(int(r.miRNAs)),
+                                 "معنی‌دار": fa(int(r.FDR05)), "بالا / پایین": f"{fa(int(r.FDR05_up))} / {fa(int(r.FDR05_down))}",
+                                 "قوی‌ترین‌ها (Z)": en("; ".join(x.replace("mmu-", "") for x in str(r.Top).split("; ")[:4])) if r.Top else "—"} for r in g2.itertuples()]))
+    hipm = GS[(GS.Level == 2) & (GS.Signature == "mouse__HIPPOCAMPUS__AD__AD-all")].iloc[0]; ctxm = GS[(GS.Level == 2) & (GS.Signature == "mouse__CORTEX__AD__AD-all")].iloc[0]
+    gly = GL[GL.Supported == "yes"]
+    t_link = table(pd.DataFrame([{"miRNA": en(r.miRNA.replace("mmu-", "")), "ماژول هدف": en(r.Module.replace("HIPPOCAMPUS", "HIP").replace("CORTEX", "CTX")),
+                                  "جهت ماژول در آلزایمر (t)": sg(r.AD_t_module, 1), "Z خودِ miRNA در آلزایمر": sg(r.Z_AD_miRNA, 1),
+                                  "تعداد مطالعه": fa(int(r.k_AD)), "Z در نیکوتین مزمن": sg(r.Z_chronic, 1) if pd.notna(r.get("Z_chronic")) else "—",
+                                  "Z در ترک نیکوتین": sg(r.Z_withdrawal, 1) if pd.notna(r.get("Z_withdrawal")) else "—"} for _, r in gly.iterrows()]))
+    vname = {"primary": "تحلیل اصلی (بدون تغییر)", "rnaseq-only": "فقط داده‌های توالی‌یابی (RNA-seq)", "arrays-only": "فقط آرایه‌ها",
+             "exposure-7d": "فقط مواجههٔ نیکوتین ۷ روز به بالا", "tier-R1R2": "فقط ردهٔ شواهد R-1 و R-2", "no-batch": "بدون سلول‌های دارای برچسب BATCH",
+             "adults-only": "فقط حیوان بالغ", "no-sexconf": "بدون سلول‌های با جنسیتِ هم‌راستا با گروه", "no-strain": "بدون ژن‌های وابسته به سویه",
+             "leave-one-study-out": "حذف تک‌تک مطالعه‌ها"}
+    sv = []
+    for v in vname:
+        g = SS[SS.Variant == v]
+        if not len(g):
+            continue
+        d = SC[SC.Variant == v]
+        sv.append({"تغییر": vname[v], "سلول حذف‌شده (نیکوتین / آلزایمر)": "—" if v in ("primary", "no-strain", "leave-one-study-out") else f"{fa(int((d.Arm == 'NIC').sum()))} / {fa(int((d.Arm == 'AD').sum()))}",
+                   "جفت (سه سطح)": fa(int(g.Pairs.sum())), "جفت با ۱۰ ژن مشترک یا بیشتر": fa(int(g.Pairs_F1_10plus.sum())), "بیشترین ژن مشترک": fa(int(g.Max_F1_BH.max())),
+                   "با اصلاح BY": fa(int(g.Max_F1_BY.max())), "بیشترین تغییر همبستگی": "—" if v == "primary" else fa(float(g.Max_abs_change_of_rho.max()), 2),
+                   "جفت با تغییر علامت": "—" if v == "primary" else fa(int(g.Pairs_sign_of_rho_changed.sum()))})
+    t_sens = table(pd.DataFrame(sv))
+    kp = SPR[SPR.Pair == "rat__BRAIN__NIC__chronic__x__ICV-STZ"]
+    t_key = table(pd.DataFrame([{"حالت": vname[r.Variant], "تعداد مطالعه (نیکوتین / ICV-STZ)": f"{fa(int(r.k_nic))} / {fa(int(r.k_ad))}", "ژن مشترک": fa(int(r.F1_BH)),
+                                 "همبستگی": sg(r.Spearman_Z)} for r in kp.itertuples()] +
+                               [{"حالت": f"بدون مطالعهٔ {en(r.Study_left_out)} ({'نیکوتین' if r.Side == 'nicotine' else 'ICV-STZ'})",
+                                 "تعداد مطالعه (نیکوتین / ICV-STZ)": "—", "ژن مشترک": fa(int(r.F1_BH)), "همبستگی": sg(r.Spearman_Z)}
+                                for r in SL[SL.Pair == "rat__BRAIN__NIC__chronic__x__ICV-STZ"].itertuples()]))
+    slk = SL[SL.Pair == "rat__BRAIN__NIC__chronic__x__ICV-STZ"]; sl_n = slk[slk.Side == "nicotine"].Spearman_Z; sl_a = slk[slk.Side == "AD"].Spearman_Z
+    ss_noloso = SS[SS.Variant != "leave-one-study-out"]; ss_loso = SS[SS.Variant == "leave-one-study-out"]
+    strain_max = int(SS[SS.Variant == "no-strain"].Max_F1_BH.max())
+    pvn = AUD[AUD.Cell_id == "PRJCA024389__c1"]; pvn_share = float(pvn.DE_share.iloc[0]) if len(pvn) else float("nan")
+    new_nic = C5[C5.Cell_id.isin(["CRA007157__c1", "PRJCA024389__c1"])]
+    rb = S[3][S[3].Signature == "rat__BRAIN__NIC__chronic"].iloc[0]
+
     r1 = H1[1][H1[1].Pair == "rat__HIP__NIC__Nic-repeated__x__ICV-STZ"].iloc[0]
     r3 = H1[3][H1[3].Pair == "rat__BRAIN__NIC__chronic__x__ICV-STZ"].iloc[0]
     mb = S[3][S[3].Signature == "mouse__BRAIN__NIC__chronic"].iloc[0]
@@ -169,11 +222,11 @@ def main():
     body = f"""
 <section class="cover">
 <div class="eyebrow">NICOTINE DEPENDENCE × ALZHEIMER'S DISEASE</div>
-<h1>گزارش پیشرفت و نتایج</h1>
-<p class="sub">بازوی جونده (موش و موش صحرایی): همهٔ مراحل انجام‌شده و نتایج آن‌ها تا این تاریخ</p>
-<p class="meta">تاریخ گزارش: ۱۳ نوامبر ۲۰۲۶ (۲۲ آبان ۱۴۰۵) · نتایج از اجرای کامل ۱۲ و ۱۳ نوامبر ۲۰۲۶ · مخزن {en("omidiz/AD-STZ-NC")}، شاخهٔ {en("protocol-nd-ad-v1")}</p>
+<h1>گزارش نهایی بازوی جونده</h1>
+<p class="sub">بازوی جونده (موش و موش صحرایی): همهٔ مراحل و نتایج</p>
+<p class="meta">تاریخ گزارش: ۱۵ نوامبر ۲۰۲۶ (۲۴ آبان ۱۴۰۵) · نتایج از اجرای کامل ۱۴ نوامبر ۲۰۲۶ · مخزن {en("omidiz/AD-STZ-NC")}، شاخهٔ {en("protocol-nd-ad-v1")}</p>
 <div class="box"><b>این گزارش چه چیزی را نشان می‌دهد:</b> همهٔ عددها مستقیم از جدول‌های نتیجهٔ همان اجرا خوانده شده‌اند.
-این نسخه نتیجهٔ آزمون تکرار (بخش ۱۲) و مرحلهٔ شبکه و هاب (بخش ۱۳) را هم دارد.</div>
+این نسخه همهٔ مراحل بازوی جونده را دارد، از جمله لایهٔ miRNA (بخش ۱۴)، تحلیل‌های حساسیت (بخش ۱۵) و دو رکورد نیکوتینِ تازه از پایگاه GSA.</div>
 </section>
 
 <h2>۱. خلاصه در یک صفحه</h2>
@@ -189,6 +242,8 @@ def main():
 <li><b>محور و مسیر مشترک (F2):</b> هیچ‌کدام تأیید نشد.</li>
 <li><b>شباهت کلی (H1):</b> فقط «نیکوتین مزمن × ICV-STZ در موش صحرایی» از آزمون جایگشت رد شد (همبستگی {sg(r3.Spearman)}، p = {fa(float(r3.P_perm), 3)})، آن هم فقط در سطح ثانویه.</li>
 <li><b>شبکه و هاب:</b> در داده‌های بزرگ آلزایمر {fa(len(MO))} ماژول ساخته شد؛ {fa(int(MO.AD_associated.sum()))} تا با آلزایمر مرتبط‌اند و {fa(int((MO.AD_associated & MO.Preserved).sum()))} تا از آن‌ها در مطالعه‌های دیگر هم پایدارند. هیچ ماژولی با نیکوتین مشترک نشد.</li>
+<li><b>لایهٔ miRNA:</b> در مدل‌های آلزایمر {fa(int(hipm.FDR05))} miRNA در هیپوکامپ و {fa(int(ctxm.FDR05))} miRNA در قشر تغییر کرده‌اند (به‌ویژه miRNAهای التهابی). بین نیکوتین و آلزایمر {fa(len(GH))} miRNA مشترک پیدا شد.</li>
+<li><b>تحلیل‌های حساسیت:</b> تحلیل با {fa(len(vname) - 2)} تغییر و با حذف تک‌تک مطالعه‌ها تکرار شد؛ در هیچ حالتی جفتی به ۱۰ ژن مشترک نرسید (بیشترین: {fa(int(SS.Max_F1_BH.max()))}).</li>
 <li><b>آزمون تکرار:</b> همان یافته در دو دادهٔ مستقل سنجیده شد و {"تکرار شد" if ok else "تکرار نشد"} (همبستگی ترکیبی {sg(rc.Spearman)}، p = {fa(float(rc.P_one_sided), 2)}).</li>
 </ul>
 
@@ -220,8 +275,10 @@ def main():
 <tr><td>۱۱</td><td>H1: شباهت کلی</td><td>آیا دو امضا در کل بیشتر از تصادف شبیه‌اند؟</td><td>یک مورد در موش صحرایی</td><td class="ok">انجام شد</td></tr>
 <tr><td>۱۲</td><td>آزمون تکرار</td><td>سنجش همان یک یافته در دادهٔ مستقل</td><td>{"تکرار شد" if ok else "تکرار نشد"}</td><td class="ok">انجام شد</td></tr>
 <tr><td>۱۳</td><td>شبکه و ژن‌های هاب</td><td>ماژول‌ها و ژن‌های مرکزی آلزایمر؛ جای نیکوتین در آن‌ها</td><td>{fa(len(MO))} ماژول؛ ماژول مشترک: {fa(n_sh)}</td><td class="ok">انجام شد</td></tr>
-<tr><td>۱۴</td><td>لایهٔ miRNA</td><td>تنظیم‌کننده‌های ژن‌های مهم</td><td>—</td><td class="todo">پیش رو</td></tr>
-<tr><td>۱۵</td><td>تحلیل‌های حساسیت و تکمیل داده</td><td>پایداری نتیجه؛ داده‌های باقی‌مانده</td><td>—</td><td class="todo">پیش رو</td></tr>
+<tr><td>۱۴</td><td>لایهٔ miRNA</td><td>تنظیم‌کننده‌های ژن‌های مهم؛ بیان خودِ miRNAها</td><td>{fa(len(gk1))} سلول miRNA؛ miRNA مشترک: {fa(len(GH))}</td><td class="ok">انجام شد</td></tr>
+<tr><td>۱۵</td><td>تحلیل‌های حساسیت</td><td>آیا نتیجه به انتخاب‌های ما وابسته است؟</td><td>نتیجهٔ منفی در همهٔ حالت‌ها پابرجا ماند</td><td class="ok">انجام شد</td></tr>
+<tr><td>۱۶</td><td>تکمیل دادهٔ نیکوتین</td><td>دو رکورد نیکوتین موش صحرایی در پایگاه GSA</td><td>{fa(int(new_nic.n_control.sum() + new_nic.n_case.sum()))} نمونه در {fa(len(new_nic))} سلول اضافه شد</td><td class="ok">انجام شد</td></tr>
+<tr><td>۱۷</td><td>سلول‌های آلزایمرِ باقی‌مانده</td><td>کامل‌شدن پوشش داده‌های آلزایمر</td><td>۸۸ سلول؛ طبق تصمیم شما به پایان کار موکول شد</td><td class="todo">در صورت وقت</td></tr>
 </tbody></table>
 
 <h2>۴. داده‌ها: جستجو و غربال</h2>
@@ -261,7 +318,7 @@ def main():
 <tr><td>۴</td><td>یک خطای محاسبه در ترکیب مطالعه‌ها (ژن‌های خیلی کاهش‌یافته کم‌وزن می‌شدند)</td><td>اصلاح شد</td></tr>
 <tr><td>۵</td><td>وابستگی اجرا به دانلود از سرورهای ناپایدار</td><td>فایل‌های کوچک در مخزن ذخیره شدند؛ همهٔ دانلودها سقف زمانی گرفتند</td></tr>
 </tbody></table>
-<p>مرحلهٔ کنترل خودکار (C6) در هر اجرا برای هر سلول سه چیز را می‌سنجد و فقط برچسب می‌زند (چیزی را حذف نمی‌کند). در اجرای ۱۱ نوامبر از {fa(len(AUD))} سلول اصلی:</p>
+<p>مرحلهٔ کنترل خودکار (C6) در هر اجرا برای هر سلول سه چیز را می‌سنجد و فقط برچسب می‌زند (چیزی را حذف نمی‌کند). در آخرین اجرا از {fa(len(AUD))} سلول اصلی:</p>
 <table><thead><tr><th>برچسب</th><th>معنی</th><th>تعداد سلول</th></tr></thead><tbody>
 <tr><td>{en("SEXCONF")}</td><td>جنسیت کاملاً هم‌راستا با گروه</td><td>{fa(int(flags.get('SEXCONF',0)))}</td></tr>
 <tr><td>{en("MARKERS_DOWN")}</td><td>ژن‌های شناخته‌شدهٔ آلزایمر در جهت برعکس</td><td>{fa(int(flags.get('MARKERS_DOWN',0)))}</td></tr>
@@ -327,7 +384,8 @@ def main():
 <li>در موش تکرار نشد.</li>
 <li>هیچ ژن تکی مشترک نیست؛ هم‌جهتی کلی می‌تواند از یک محور عمومی بیاید.</li>
 </ul>
-<p>به همین دلیل‌ها این یافته با دادهٔ مستقل آزموده شد؛ نتیجه در بخش ۱۲ است.</p></div>
+<p>به همین دلیل‌ها این یافته با دادهٔ مستقل آزموده شد (بخش ۱۲) و در تحلیل‌های حساسیت هم محک خورد (بخش ۱۵).</p></div>
+<p class="note">در این اجرا دو رکورد نیکوتین موش صحرایی از پایگاه GSA اضافه شد (هستهٔ اکومبنس و هستهٔ PVN). امضای «نیکوتین مزمن، کل مغز موش صحرایی» حالا {fa(int(rb.k))} مطالعه دارد.</p>
 <h3>جدول مرجع: همبستگی‌ها در مقایسه با هم (سطح ۱)</h3>
 {t_ref}
 <p class="note">مدل‌های آلزایمر با هم همبستگی‌های بزرگی دارند (کنترل مثبت). نیکوتین × آلزایمر در «همان بافت» بیشتر از «بافت دیگر» نیست، یعنی در کل نشانه‌ای از اشتراک ویژهٔ بافت دیده نمی‌شود.</p>
@@ -363,44 +421,88 @@ def main():
 {fig("14_modules_CORTEX.png", "خانوادهٔ قشر، با همان چیدمان.")}
 <p class="note">موش صحرایی شبکه ندارد، چون هیچ مطالعهٔ آلزایمر موش صحرایی به ۲۰ حیوان (حداقلِ پروتکل) نمی‌رسد. شبکهٔ پروتئینی (STRING) هم ساخته نشد، چون پروتکل آن را روی ژن‌ها یا ماژول‌های مشترک می‌خواهد و چنین چیزی پیدا نشد. به‌جای آزمون پایداری کامل WGCNA (Zsummary)، دو جزء اصلی آن مستقیم حساب شده است.</p>
 
-<h2>۱۴. محدودیت‌ها و نکته‌های شفافیت</h2>
+<h2>۱۴. لایهٔ miRNA</h2>
+<p><b>چرا این مرحله:</b> miRNAها مولکول‌های کوچکی‌اند که بیان ژن‌ها را پایین می‌آورند. پروتکل دو کار خواسته بود: (الف) پیدا کردن miRNAهایی که ژن‌های ماژول‌های مهم را هدف می‌گیرند، و (ب) تحلیل داده‌های بیان خودِ miRNAها.</p>
+<h3>الف) هدف‌های miRNA در ماژول‌های آلزایمر</h3>
+<p><b>روش:</b> از پایگاه {en("DIANA-TarBase v9")} فقط جفت‌های miRNA–ژن با شاهد آزمایشگاهی برداشته شد. برای هر ماژول شبکهٔ آلزایمر (بخش ۱۳) سنجیده شد که هدف‌های یک miRNA بیش از حد انتظار در آن ماژول هستند یا نه. چون ژن یا ماژول مشترکی با نیکوتین پیدا نشده بود، این بخش فقط روی ماژول‌های طرف آلزایمر اجرا شد.</p>
+<div class="box warn"><b>اصلاح روش پس از دیدن نتیجهٔ اول:</b> در اجرای اول همهٔ آزمایش‌های پایگاه روی هم ریخته شده بودند و miRNAهای «معنی‌دار» برای ماژول‌های التهابی تقریباً همه هدف‌هایشان را از آزمایش روی ماکروفاژ داشتند. یعنی نتیجه فقط می‌گفت «ژن‌های ماکروفاژی در ماژول میکروگلیا هستند». آزمون عوض شد: هر miRNA فقط با miRNAهای دیگرِ همان آزمایش مقایسه می‌شود (۱۲ آزمایش بزرگ). پروتکل پایگاه {en("miRTarBase")} را هم نام برده بود که حالا ورود با حساب می‌خواهد و استفاده نشد.</div>
+<p><b>نتیجه:</b> از {fa(n_mir_tests)} آزمون، {fa(len(MC))} جفت miRNA × ماژول معنی‌دار شد؛ فقط {fa(int((MC.Called_in >= 2).sum()))} مورد در دو آزمایش مستقل تکرار شد و {fa(int(MC.Called_brain.sum()))} مورد در آزمایش روی مغز یا نورون بود. پس شواهد این بخش ضعیف است و فقط فرضیه می‌سازد.</p>
+{fig("15_mirna_targets_HIPPOCAMPUS.png", "miRNAهایی که هدف‌هایشان در ماژول‌های مرتبط با آلزایمر (هیپوکامپ) بیش از انتظار است. میله = نسبت مشاهده‌شده به مورد انتظار؛ قرمز = ماژول در آلزایمر بالا، آبی = پایین. این‌ها فرضیه‌اند، نه اثبات تنظیم.", "92%")}
+<h3>ب) بیان miRNA</h3>
+<p><b>داده:</b> {fa(len(gk1))} سلول miRNA تحلیل شد ({fa(int((gk1.arm == "NIC").sum()))} نیکوتین و {fa(int((gk1.arm == "AD").sum()))} آلزایمر)، بیشتر از جدول‌های آمادهٔ {en("GEO")}. نام miRNAها که بین نسخه‌های پایگاه {en("miRBase")} عوض شده، با شناسهٔ ثابت یکی شد. ۸ سلول دیگرِ فهرست جدول آماده ندارند و تحلیل نشدند.</p>
+{t_mir}
+<p class="note">طرف آلزایمر روشن و تکرارشونده است: miR-146a، miR-155 و miR-142a (miRNAهای شناخته‌شدهٔ التهاب عصبی) بالا رفته‌اند و miR-128 در مدل‌های آمیلوئید پایین آمده است. طرف نیکوتین مثل لایهٔ ژن‌ها ضعیف است و نیکوتین مزمن فقط یک مطالعه دارد.</p>
+<p><b>نیکوتین × آلزایمر:</b> داده‌های miRNA دو بازو تقریباً بافت مشترک ندارند (نیکوتین: هابنولا، هستهٔ بین‌پایه‌ای و استریاتوم؛ آلزایمر: هیپوکامپ و قشر)، پس مقایسه عمدتاً در سطح «کل مغز» ممکن بود و اکتشافی است. در {fa(len(GP))} جفت، همبستگی بین {sg(GP.Spearman_rho.min())} و {sg(GP.Spearman_rho.max())} بود و {fa(len(GH))} miRNA مشترک پیدا شد.</p>
+{fig("16_mirna_expression.png", "چپ: miRNAهایی که در مدل‌های آلزایمر بیشترین تغییر را دارند و Z آن‌ها در امضاهای آلزایمر و نیکوتین (قرمز = بالا، آبی = پایین، ستاره = معنی‌دار، خاکستری = سنجیده‌نشده). راست: همهٔ miRNAهای مشترک دو بازو در سطح کل مغز؛ ابر نقطه‌ها گرد است، یعنی رابطه‌ای دیده نمی‌شود.")}
+<h3>اتصال دو بخش</h3>
+<p>بخش «الف» فقط می‌گوید یک miRNA <i>می‌تواند</i> تنظیم‌کنندهٔ یک ماژول باشد. بخش «ب» نشان می‌دهد آن miRNA واقعاً تغییر کرده یا نه. اگر miRNA تنظیم‌کننده باشد، باید در جهت مخالف ماژول تغییر کند. از {fa(len(GL))} miRNA پیشنهادی برای ماژول‌های آلزایمر، {fa(len(gly))} تا در مدل‌های آلزایمر در جهت مخالف ماژولشان تغییر کرده‌اند، {fa(int((GL.Supported == "same direction").sum()))} مورد هم‌جهت بود و {fa(int((GL.Supported == "no change").sum()))} مورد تغییری نداشت:</p>
+{t_link}
+<p class="note">هیچ‌کدام از این miRNAها در امضاهای نیکوتین معنی‌دار نیستند. این جدول فرضیه‌هایی برای طرف آلزایمر می‌دهد، نه شاهدی برای اشتراک با نیکوتین.</p>
+
+<h2>۱۵. تحلیل‌های حساسیت</h2>
+<p><b>چرا این مرحله:</b> نتیجهٔ اصلی ما منفی است. باید نشان داد که این نتیجه به انتخاب‌های ما (کدام مطالعه‌ها، کدام فناوری، کدام معیار آماری) وابسته نیست. پس تحلیل اصلی چند بار، هر بار با یک تغییر، در هر سه سطح تکرار شد (بند ۹٫۱۴ پروتکل).</p>
+{t_sens}
+<p class="note">راهنما: «جفت با تغییر علامت» = جفت‌هایی که همبستگی‌شان از مثبت به منفی یا برعکس رفت. «فقط آرایه‌ها» فقط در سطح ۳ جفت می‌سازد. «فقط بالغ» تنها یک سلول (موش نوجوان) را حذف می‌کند. فهرست «ژن‌های وابسته به سویه» همان ژن‌های مشترکِ تحلیل اصلی است و پس از دیدن آن نتیجه تعریف شد. آزمون جایگشت فقط برای تحلیل اصلی انجام شده و این‌جا مقدار همبستگی‌ها مقایسه می‌شود.</p>
+<ul>
+<li><b>نتیجهٔ منفی پابرجاست:</b> در هیچ حالت و هیچ سطحی، جفتی به آستانهٔ ۱۰ ژن مشترک نرسید (بیشترین: {fa(int(SS.Max_F1_BH.max()))}).</li>
+<li><b>ژن‌های مشترکِ اندک، اثر سویه بودند:</b> با کنار گذاشتن ژن‌های وابسته به سویه، بیشترین تعداد ژن مشترک به {fa(strain_max)} می‌رسد.</li>
+<li><b>همبستگی‌ها ناپایدارند:</b> با حذف تک‌تک مطالعه‌ها، علامت همبستگی در {fa(int(ss_loso.Pairs_sign_of_rho_changed.sum()))} جفت از {fa(int(ss_loso.Pairs.sum()))} عوض می‌شود. این با «نبودِ رابطهٔ واقعی» سازگار است.</li>
+</ul>
+{fig("17_sensitivity.png", "همبستگی هر جفت سطح ۲ و ۳ در هر حالت. هر ردیف یک جفت و هر ستون یک تغییر است؛ دو ستون آخر کمترین و بیشترین مقدار هنگام حذف تک‌تک مطالعه‌هاست. رنگ‌ها کم‌رنگ و بدون الگوی ثابت‌اند.", "92%")}
+<h3>تنها یافتهٔ مثبت در تحلیل حساسیت</h3>
+<p>جفت «موش صحرایی، کل مغز، نیکوتین مزمن × ICV-STZ» در همهٔ حالت‌ها:</p>
+{t_key}
+<div class="box warn"><b>برداشت:</b>
+<ul>
+<li>این همبستگی به مطالعه‌های نیکوتین حساس نیست: با حذف هر یک از آن‌ها بین {sg(sl_n.min())} و {sg(sl_n.max())} می‌ماند.</li>
+<li>اما به طرف آلزایمر وابسته است: با حذف یکی از دو مطالعهٔ ICV-STZ به {sg(sl_a.min())} می‌افتد و با حذف دیگری به {sg(sl_a.max())} می‌رسد. یعنی عمدتاً روی یک مطالعهٔ کوچک ICV-STZ سوار است.</li>
+<li>هیچ ژن مشترکی در این جفت نیست و آزمون تکرار (بخش ۱۲) آن را تأیید نکرد.</li>
+</ul>
+<p>پس این یافته همچنان «یافتهٔ اولیهٔ تکرارنشده» است.</p></div>
+
+<h2>۱۶. محدودیت‌ها و نکته‌های شفافیت</h2>
 <ul>
 <li><b>تصمیم‌های پس از دیدن نتایج:</b> سطح ۲ و ۳، خواندن جنسیت از روی داده، آستانهٔ حداقل ژن و اضافه شدن ۸ سلول آلزایمر در بافت‌های مشترک، همه پس از نتایج اول تصمیم‌گیری شدند. تاریخ و دلیل هر کدام در کد و تاریخچهٔ مخزن ثبت است و باید در مقاله گفته شود.</li>
 <li><b>سلول‌های برچسب‌خورده در تحلیل مانده‌اند:</b> طبق تصمیم شما، سلول‌های با جنسیت هم‌راستا با گروه و مطالعهٔ {en("GSE217885")} (برچسب ژنوتیپ ناسازگار با داده) حذف نشده‌اند.</li>
-<li><b>همهٔ دادهٔ آلزایمر تحلیل نشده است:</b> از ۳۱۲ سلول اصلی آلزایمر، حدود ۹۰ سلول هنوز تحلیل نشده‌اند (بیشتر در هیپوکامپ و قشر، که همین حالا پرداده‌اند).</li>
+<li><b>همهٔ دادهٔ آلزایمر تحلیل نشده است:</b> ۸۸ سلول اصلی آلزایمر هنوز تحلیل نشده‌اند. تقریباً همه فقط دادهٔ خام (FASTQ) دارند و بیشترشان هیپوکامپ و آمیلوئید موش‌اند که همین حالا ده‌ها مطالعه دارد. طبق تصمیم شما به پایان کار موکول شدند. بعید است نتیجه را عوض کنند، ولی برای ادعای «بازتحلیل نظام‌مندِ کامل» لازم‌اند.</li>
+<li><b>یک سلول نیکوتینِ مشکوک:</b> در رکورد تازهٔ {en("PRJCA024389")} (هستهٔ PVN موش صحرایی، ۶ در برابر ۶) {fa(pvn_share * 100, 0)}٪ ژن‌ها معنی‌دار شده‌اند، که برای اثر نیکوتین بعید است و می‌تواند اثر دسته یا تفاوت نمونه‌برداری باشد. دوز و مدت مواجهه هم در این رکورد گزارش نشده است. طبق روال، حذف نشد؛ با حذف آن، همبستگی جفت اصلی موش صحرایی تقریباً همان می‌ماند (بخش ۱۵).</li>
+<li><b>لایهٔ miRNA:</b> داده‌های miRNA دو بازو بافت مشترک ندارند؛ نیکوتین مزمن فقط یک مطالعه دارد؛ روش آزمون هدف‌ها پس از دیدن نتیجهٔ اول عوض شد؛ یک سلول موش صحرایی ({en("GSE129053")}) با ۳ در برابر ۳ نمونه بیش از نیمی از miRNAها را معنی‌دار نشان می‌دهد و برچسب خورده است.</li>
+<li><b>تحلیل‌های حساسیت:</b> فهرست «ژن‌های وابسته به سویه» پس از دیدن نتایج تعریف شد. برای محورهای مسیر (F2) تکرار جداگانه انجام نشد؛ حساسیت آن همان «اعضای اختصاصی محورها» است.</li>
+<li><b>ثبت تغییرها:</b> تغییرهای روش با تاریخ و دلیل در تاریخچهٔ مخزن ثبت شده‌اند، ولی هنوز به برگهٔ {en("Decision_Log")} فهرست منتقل نشده‌اند.</li>
 <li><b>ثبت پیشین:</b> پروتکل در OSF ثبت نشده و تحلیل‌ها پیش از قفل شدن برنامهٔ آماری انجام شده‌اند.</li>
 <li><b>داور دوم:</b> غربال را یک نفر انجام داده است.</li>
 <li><b>بازوی انسان:</b> بازوی اصلی پروتکل است و شروع نشده.</li>
 </ul>
 
-<h2>۱۵. جمع‌بندی و مسیر پیش رو</h2>
+<h2>۱۷. جمع‌بندی و مسیر پیش رو</h2>
 <div class="box key">
-<p>در جونده، با سه روش (ژن، محور و مسیر، شباهت کلی) و در سه سطح، اشتراک تأییدشده‌ای بین نیکوتین و آلزایمر نداریم. تنها یافتهٔ مثبت (نیکوتین مزمن × ICV-STZ در موش صحرایی) در آزمون با دادهٔ مستقل {"تأیید شد" if ok else "تکرار نشد"}. دلیل اصلی نتیجهٔ منفی این است که داده‌های نیکوتین کم و ناهمگون‌اند.</p>
+<p>در جونده، با چهار روش (ژن، محور و مسیر، شباهت کلی، ماژول) و در لایهٔ miRNA، در سه سطح و در همهٔ تحلیل‌های حساسیت، اشتراک تأییدشده‌ای بین نیکوتین و آلزایمر نداریم. تنها یافتهٔ مثبت (نیکوتین مزمن × ICV-STZ در موش صحرایی) در آزمون با دادهٔ مستقل {"تأیید شد" if ok else "تکرار نشد"}. دلیل اصلی نتیجهٔ منفی این است که داده‌های نیکوتین کم و ناهمگون‌اند.</p>
 </div>
-<p><b>مسیر مقاله با این نتایج:</b> بازتحلیل نظام‌مند با نتیجهٔ عمدتاً منفی، به‌همراه اطلس امضاها، ماژول‌ها و هاب‌های مدل‌های آلزایمر که خودش ارزش مستقل دارد.</p>
-<table><thead><tr><th>قدم بعدی (طبق ترتیب توافق‌شده)</th><th>هدف</th></tr></thead><tbody>
-<tr><td>لایهٔ miRNA</td><td>miRNAهایی که ژن‌های هاب و ماژول‌های مهم را تنظیم می‌کنند؛ داده‌های بیان miRNA موجود</td></tr>
-<tr><td>تحلیل‌های حساسیت</td><td>آیا نتیجه با حذف مطالعه‌های مرزی یا برچسب‌خورده عوض می‌شود</td></tr>
-<tr><td>تکمیل داده</td><td>سلول‌های آلزایمر تحلیل‌نشده و دو رکورد نیکوتین در GSA</td></tr>
-<tr><td>گزارش نهایی بازوی جونده</td><td>بستن این بازو</td></tr>
+<p><b>مسیر مقاله با این نتایج:</b> بازتحلیل نظام‌مند با نتیجهٔ عمدتاً منفی، به‌همراه اطلس امضاها، ماژول‌ها، هاب‌ها و miRNAهای مدل‌های آلزایمر که خودش ارزش مستقل دارد.</p>
+<table><thead><tr><th>آنچه باقی مانده</th><th>هدف</th></tr></thead><tbody>
+<tr><td>۸۸ سلول آلزایمرِ تحلیل‌نشده (در صورت وقت)</td><td>کامل‌شدن پوشش داده‌ها؛ حدود ۲ تا ۳ روز اجرای نوت‌بوک‌های FASTQ</td></tr>
+<tr><td>ثبت تغییرهای روش در {en("Decision_Log")}</td><td>شفافیت: تاریخ، دلیل و برچسب «پس از دیدن نتیجه» برای هر تغییر</td></tr>
+<tr><td>پروتکل نسخهٔ ۱٫۷، ثبت در OSF، برنامهٔ تحلیل آماری و نمودار PRISMA</td><td>مستندسازی برای مقاله</td></tr>
+<tr><td>بازوی انسان</td><td>بازوی اصلی پروتکل؛ هنوز شروع نشده</td></tr>
+<tr><td>نوشتن مقاله</td><td>—</td></tr>
 </tbody></table>
 <p>عنوان فعلی («ژن‌های هاب و نشانگرهای زیستی مشترک») با نتایج جونده پشتیبانی نمی‌شود و باید یا عوض شود یا با بازوی انسان تکمیل گردد.</p>
 
-<h2>۱۶. نتایج کجا ذخیره شده‌اند</h2>
+<h2>۱۸. نتایج کجا ذخیره شده‌اند</h2>
 <table><thead><tr><th>چه چیزی</th><th>کجا</th></tr></thead><tbody>
 <tr><td>نسخهٔ ثابت نمودارها و جدول‌های این گزارش</td><td>{en("analysis/rodent/milestones/" + RUN + "/")}</td></tr>
 <tr><td>نمودارها و جدول‌های آخرین اجرا</td><td>{en("analysis/rodent/report/")} و {en("analysis/rodent/*.tsv")}</td></tr>
-<tr><td>کد همهٔ مراحل</td><td>{en("analysis/rodent/")} (فایل‌های C1 تا C9 و F1 تا F3)</td></tr>
+<tr><td>کد همهٔ مراحل</td><td>{en("analysis/rodent/")} (فایل‌های C1 تا C13 و F1 تا F3)</td></tr>
 <tr><td>فهرست داده‌ها و تصمیم‌ها</td><td>{en("inventory/ND-AD_Inventory_v1.xlsx")}</td></tr>
 <tr><td>جدول‌های کامل ژن‌به‌ژن</td><td>تب Output نسخه‌های نوت‌بوک {en("AD-NC-pipeline")} در Kaggle (در GitHub نیستند)</td></tr>
 </tbody></table>
 """
     html = f"""<!doctype html>
 <html lang="fa" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ND × AD — گزارش بازوی جونده — 2026-11-13</title><style>{CSS}</style></head><body>{body}</body></html>"""
-    with open(OUT + "ND-AD_Rodent_Report_2026-11-13_FA.html", "w", encoding="utf-8") as h:
+<title>ND × AD — گزارش نهایی بازوی جونده — 2026-11-15</title><style>{CSS}</style></head><body>{body}</body></html>"""
+    with open(OUT + "ND-AD_Rodent_Report_2026-11-15_FA.html", "w", encoding="utf-8") as h:
         h.write(html)
-    print("written", OUT + "ND-AD_Rodent_Report_2026-11-13_FA.html", len(html))
+    print("written", OUT + "ND-AD_Rodent_Report_2026-11-15_FA.html", len(html))
 
 
 CSS = """
