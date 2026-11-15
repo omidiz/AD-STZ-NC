@@ -231,9 +231,9 @@ R("GSE198013", 1, W=r"cell type: na", C=r"genotype: ikbkb\+/\+$", K=r"genotype: 
 R("GSE198013", 2, fastq=True, C=r"^(?=.*adult microglia)(?=.*genotype: (WT|NTG))", K=r"^(?=.*adult microglia)(?=.*genotype: P301S\+$)")
 R("GSE198667", 1, fastq=True, C=r"genotype: nontransgenic", K=r"genotype: By line of tau SPAM", note="2/4/6 mo; GEO holds DE tables only -> counts from FASTQ")
 # ---- records that need their own handling ----
-R("GSE219384", 1, special=True, note="ENCODE (Wold lab): 5xFAD x CAST F1 here, B6CASTF1/J controls in GSE219551; map by ENCODE donor/biosample in C4")
-R("GSE220012", 1, special=True, note="ENCODE (Wold lab): controls in GSE219462; map by ENCODE donor/biosample in C4")
-R("GSE35210", 1, special=True, note="two-colour direct-design arrays (sample v sample): analyse with limma two-colour model in C4, not as control v case columns")
+R("GSE219384", 1, special=True, note="ENCODE (Wold lab): 5xFAD/CAST here, B6CASTF1/J controls in GSE219551; 8-10 mo, 2F+2M per group; built by C4c from the ENCODE gene quantifications (2026-11-15)")
+R("GSE220012", 1, special=True, note="ENCODE (Wold lab): 5xFAD/CAST, B6CASTF1/J controls in GSE219462; 8-10 mo, 2F+2M per group; built by C4c from the ENCODE gene quantifications (2026-11-15)")
+R("GSE35210", 1, special=True, note="two-colour slides (sample v sample, dye swaps, animals on several slides): separate channels averaged per animal, built by C4h (2026-11-15); female; 3 & 12 mo (age covariate)")
 # ---- remaining records ----
 R("GSE59927", 1, C=r"^Brain_S\d+-\d+_WATER_(3|5) d", K=r"^Brain_S\d+-\d+_NICOTINE_75 mg/kg_WATER_(3|5) d",
   note="DrugMatrix: 3 & 5 d nicotine v time-matched water gavage (0.25 d and 1 d acute arms not used); BATCH (D-28)")

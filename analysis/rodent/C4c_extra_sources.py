@@ -20,6 +20,11 @@
                  reads are not in ENA, so the processed GEO table is used as values (GSE283155: WT_vs_FAD_TPM.csv, whose DESeq2 columns are
                  dropped; GSE296886: gene_fpkm_all.txt). Samples and groups from the C3 sheet (rules in c3_rules.py); each GEO sample
                  description names its column in the table. limma-trend on log2(x + 1) with quantile normalisation in C5.
+  GSE219384, GSE220012  5xFAD/CAST v B6CASTF1/J, 8-10 mo, 2 F + 2 M per group, hippocampus and left cortex (added 2026-11-15): ENCODE
+                 total RNA-seq of the Wold lab. GEO holds two case libraries per series and no read files; the controls are in other
+                 series. The eight biosamples per tissue and their RSEM gene quantifications (mm10, GENCODE M21) are listed in
+                 extra_sources/encode/ENCODE_5xFAD_CAST_8-10mo.tsv (ENCODE portal, 2026-11-15); expected_count of the Ensembl genes is
+                 used as counts (voom). The case background (5xFAD/CAST) is not identical to the control strain (B6CASTF1/J).
 The smokingMouse cells (PMID:39574597, FCX) are built by C4c_smokingMouse.R.
 
 Run (Kaggle / server), from the repository root:   python analysis/rodent/C4c_extra_sources.py
@@ -143,6 +148,27 @@ def gse296886():
                      lambda p: pd.read_csv(p, sep="\t", index_col=0))
 
 
+def encode():
+    L = pd.read_csv(HERE + "extra_sources/encode/ENCODE_5xFAD_CAST_8-10mo.tsv", sep="\t", dtype=str)
+    rows = []
+    for cid, g in L.groupby("Cell_id"):
+        cols = {}
+        for r in g.itertuples():
+            f = fetch(r.URL, f"{RAW}/ENCODE/{r.File}.tsv")
+            md5 = subprocess.run(["md5sum", f], capture_output=True, text=True).stdout.split()[0]
+            if md5 != r.MD5:
+                os.remove(f)
+                raise RuntimeError(f"{r.File}: MD5 differs")
+            X = pd.read_csv(f, sep="\t", usecols=["gene_id", "expected_count"])
+            X = X[X.gene_id.str.startswith("ENSMUSG")]
+            cols[r.Sample] = X.set_index(X.gene_id.str.replace(r"\.\d+$", "", regex=True)).expected_count
+        M = pd.DataFrame(cols).fillna(0)
+        M = M[~M.index.duplicated()]
+        chars = ("Sex: " + g.Sex + " || strain: " + g.Strain + " || ENCODE experiment: " + g.Experiment).values
+        rows.append(write_cell(cid, M[list(g.Sample)], list(g.Group), chars, "counts"))
+    return rows
+
+
 def excel_gene(x):
     """Excel turned some gene symbols into dates (Mar1 -> 2015-03-01, Sept5 -> 2015-09-05, Dec1 -> 2015-12-01): undo it."""
     if hasattr(x, "month") and hasattr(x, "day"):
@@ -167,7 +193,7 @@ def elife():
 
 def main():
     rows = []
-    for f in (ddbj, elife, pmid39545064, gse293440, gse283155, gse296886):
+    for f in (ddbj, elife, pmid39545064, gse293440, gse283155, gse296886, encode):
         try:
             rows += f()
         except Exception as e:

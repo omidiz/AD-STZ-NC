@@ -109,8 +109,8 @@ GSE206562	1	Primary-eligible	CTX	3v3	3v3	3v3	OK
 GSE206562	2	Primary-eligible	HIP	3v3	3v3	3v3	OK	
 GSE216081	1	Primary-eligible	CTX	3v3	3v3	3v3	OK	Sirt3-KO arms not used
 GSE217430	1	Primary-eligible	HIP	4v4	4v4	4v4	OK	DHA arms not used
-GSE219384	1	Primary-eligible	HIP	4v4			SPECIAL	ENCODE (Wold lab): 5xFAD x CAST F1 here, B6CASTF1/J controls in GSE219551; map by ENCODE donor/biosample in C4
-GSE220012	1	Primary-eligible	CTX	4v4			SPECIAL	ENCODE (Wold lab): controls in GSE219462; map by ENCODE donor/biosample in C4
+GSE219384	1	Primary-eligible	HIP	4v4			SPECIAL	ENCODE (Wold lab): 5xFAD/CAST here, B6CASTF1/J controls in GSE219551; 8-10 mo, 2F+2M per group; built by C4c from the ENCODE gene quantifications (2026-11-15)
+GSE220012	1	Primary-eligible	CTX	4v4			SPECIAL	ENCODE (Wold lab): 5xFAD/CAST, B6CASTF1/J controls in GSE219462; 8-10 mo, 2F+2M per group; built by C4c from the ENCODE gene quantifications (2026-11-15)
 GSE223417	1	Primary-eligible	HIP+CTX	5v7	5v7	5v7	FASTQ	GEO count matrix has no gene IDs (rows unlabelled) -> counts from FASTQ
 GSE226053	1	Primary-eligible	CTX	4v2	4v2	4v2	OK	Tet1+/- arms not used
 GSE242902	1	Primary-eligible	HIP	9v9	9v9	9v9	OK	3/6/12 mo; age covariate
@@ -240,7 +240,7 @@ GSE167601	1	Primary-eligible	HIP	8v8	8v8	8v8	OK	SCD1-inhibitor arms not used; 'e
 GSE189693	1	Primary-eligible	HIP	4v4	4v4	4v4	OK	SCD1-inhibitor arms not used
 GSE246670	1	Primary-eligible	HIP	3v3	3v3	3v3	OK	X-ray arms not used
 GSE246671	1	Primary-eligible	HIP	6v3	6v3	6v3	OK	
-GSE35210	1	Primary-eligible	HIP	4v4			SPECIAL	two-colour direct-design arrays (sample v sample): analyse with limma two-colour model in C4, not as control v case columns
+GSE35210	1	Primary-eligible	HIP	4v4			SPECIAL	two-colour slides (sample v sample, dye swaps, animals on several slides): separate channels averaged per animal, built by C4h (2026-11-15); female; 3 & 12 mo (age covariate)
 GSE36981	1	Primary-eligible	HIP	3v3	3v3	3v3	OK	heterozygous arm not used
 GSE60460	1	Primary-eligible	SVZ	4v4	4v4	4v4	OK	
 GSE214406	1	Primary-eligible	HIP	7v8			DROPPED	NanoString nCounter panel (GPL32670): targeted panel -> supporting only (PANEL)

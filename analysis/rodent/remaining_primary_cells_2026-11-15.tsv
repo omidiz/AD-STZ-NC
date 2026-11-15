@@ -1,0 +1,89 @@
+Cell_id	Record_ID	Species	Tissue_code	Class	n	Route	Status_2026_11_15
+CNP0006258__c1	CNP0006258	Mus musculus	WB	Tau	4v4	not analysed	GSA / CNGB record: left out by the researcher's decision of 2026-11-15
+GSE176504__c1	GSE176504	Mus musculus	WB	Amyloid	6v9	FASTQ	in the FASTQ run list; quantified by the FASTQ notebooks, assembled in the next main run
+GSE176505__c1	GSE176505	Mus musculus	WB	Amyloid	7v7	FASTQ	in the FASTQ run list; quantified by the FASTQ notebooks, assembled in the next main run
+GSE271154__c1	GSE271154	Mus musculus	WB	Amyloid	4v11	FASTQ	in the FASTQ run list; quantified by the FASTQ notebooks, assembled in the next main run
+GSE271154__c2	GSE271154	Mus musculus	WB	Combined	5v5	FASTQ	in the FASTQ run list; quantified by the FASTQ notebooks, assembled in the next main run
+GSE276471__c1	GSE276471	Mus musculus	WB	Amyloid	6v6	FASTQ	in the FASTQ run list; quantified by the FASTQ notebooks, assembled in the next main run
+PRJCA006490__c1	PRJCA006490	Mus musculus	WB	Combined	3v5	not analysed	GSA / CNGB record: left out by the researcher's decision of 2026-11-15
+PRJCA046018__c1	PRJCA046018	Mus musculus	WB	Amyloid	7v8	not analysed	GSA / CNGB record: left out by the researcher's decision of 2026-11-15
+PRJNA1482722__c1	PRJNA1482722	Mus musculus	WB	Amyloid	10v12	FASTQ	in the FASTQ run list; quantified by the FASTQ notebooks, assembled in the next main run
+PRJNA1482722__c2	PRJNA1482722	Mus musculus	WB	Amyloid	12v12	FASTQ	in the FASTQ run list; quantified by the FASTQ notebooks, assembled in the next main run
+PRJNA929111__c1	PRJNA929111	Mus musculus	WB	Amyloid	6v6	FASTQ	in the FASTQ run list; quantified by the FASTQ notebooks, assembled in the next main run
+GSE283155__c1	GSE283155	Mus musculus	LC	Amyloid	3v3	C4c (GEO processed table)	code ready 2026-11-15; built in the next main run
+E-MTAB-1937__c1	E-MTAB-1937	Mus musculus	HIP	Amyloid	4v4	C4g (ArrayExpress)	code ready 2026-11-15; built in the next main run
+E-MTAB-1937__c2	E-MTAB-1937	Mus musculus	CTX	Amyloid	4v4	C4g (ArrayExpress)	code ready 2026-11-15; built in the next main run
+E-MTAB-2121__c1	E-MTAB-2121	Mus musculus	CTX	Amyloid	17v15	C4g (ArrayExpress)	code ready 2026-11-15; built in the next main run
+PRJEB37858__c1	PRJEB37858	Mus musculus	DG	Amyloid	4v4	FASTQ	in the FASTQ run list; quantified by the FASTQ notebooks, assembled in the next main run
+PRJEB77867__c1	PRJEB77867	Mus musculus	CTX	Amyloid	5v6	FASTQ	in the FASTQ run list; quantified by the FASTQ notebooks, assembled in the next main run
+GSE101144__c1	GSE101144	Mus musculus	HIP	Amyloid	64v69	FASTQ	in the FASTQ run list; quantified by the FASTQ notebooks, assembled in the next main run
+GSE116199__c1	GSE116199	Mus musculus	HIP	Amyloid	15v14	FASTQ	in the FASTQ run list; quantified by the FASTQ notebooks, assembled in the next main run
+GSE134151__c1	GSE134151	Mus musculus	CTX	Amyloid	4v4	FASTQ	in the FASTQ run list; quantified by the FASTQ notebooks, assembled in the next main run
+GSE134151__c2	GSE134151	Mus musculus	HIP	Amyloid	4v4	FASTQ	in the FASTQ run list; quantified by the FASTQ notebooks, assembled in the next main run
+GSE134151__c3	GSE134151	Mus musculus	THAL	Amyloid	4v4	FASTQ	in the FASTQ run list; quantified by the FASTQ notebooks, assembled in the next main run
+GSE137313__c1	GSE137313	Mus musculus	HIP	Amyloid	31v16	FASTQ	in the FASTQ run list; quantified by the FASTQ notebooks, assembled in the next main run
+GSE137313__c2	GSE137313	Mus musculus	HIP	Tau	31v14	FASTQ	in the FASTQ run list; quantified by the FASTQ notebooks, assembled in the next main run
+GSE163878__c1	GSE163878	Mus musculus	HIP	Amyloid	4v4	FASTQ	in the FASTQ run list; quantified by the FASTQ notebooks, assembled in the next main run
+GSE168429__c1	GSE168429	Mus musculus	HIP	Amyloid	8v8	FASTQ	in the FASTQ run list; quantified by the FASTQ notebooks, assembled in the next main run
+GSE168430__c1	GSE168430	Mus musculus	HIP	Amyloid	24v12	FASTQ	in the FASTQ run list; quantified by the FASTQ notebooks, assembled in the next main run
+GSE219384__c1	GSE219384	Mus musculus	HIP	Amyloid	4v4	C4c (ENCODE gene quantifications)	code ready 2026-11-15; built in the next main run
+GSE220012__c1	GSE220012	Mus musculus	CTX	Amyloid	4v4	C4c (ENCODE gene quantifications)	code ready 2026-11-15; built in the next main run
+GSE296886__c1	GSE296886	Mus musculus	CTX	Amyloid	5v5	C4c (GEO processed table)	code ready 2026-11-15; built in the next main run
+GSE303458__c1	GSE303458	Mus musculus	HIP	Amyloid	6v6	FASTQ	in the FASTQ run list; quantified by the FASTQ notebooks, assembled in the next main run
+PRJEB20583__c1	PRJEB20583	Mus musculus	HIP	Amyloid	4v4	FASTQ	in the FASTQ run list; quantified by the FASTQ notebooks, assembled in the next main run
+PRJNA1010141__c1	PRJNA1010141	Mus musculus	HIP	Amyloid	6v6	FASTQ	in the FASTQ run list; quantified by the FASTQ notebooks, assembled in the next main run
+PRJNA1012900__c1	PRJNA1012900	Mus musculus	CC	Amyloid	4v4	FASTQ	in the FASTQ run list; quantified by the FASTQ notebooks, assembled in the next main run
+PRJNA1036418__c1	PRJNA1036418	Mus musculus	ACC	Amyloid	3v3	FASTQ	in the FASTQ run list; quantified by the FASTQ notebooks, assembled in the next main run
+PRJNA1369206__c1	PRJNA1369206	Mus musculus	CTX	Amyloid	8v8	FASTQ	in the FASTQ run list; quantified by the FASTQ notebooks, assembled in the next main run
+PRJNA1471440__c1	PRJNA1471440	Mus musculus	HIP	Amyloid	5v5	FASTQ	in the FASTQ run list; quantified by the FASTQ notebooks, assembled in the next main run
+PRJNA482728__c1	PRJNA482728	Mus musculus	HIP	Amyloid	2v3	FASTQ	in the FASTQ run list; quantified by the FASTQ notebooks, assembled in the next main run
+PRJNA638746__c1	PRJNA638746	Mus musculus	HIP	Amyloid	3v3	FASTQ	in the FASTQ run list; quantified by the FASTQ notebooks, assembled in the next main run
+PRJNA712946__c1	PRJNA712946	Mus musculus	HIP	Amyloid	3v3	FASTQ	in the FASTQ run list; quantified by the FASTQ notebooks, assembled in the next main run
+PRJNA770060__c1	PRJNA770060	Mus musculus	HIP	Amyloid	3v3	FASTQ	in the FASTQ run list; quantified by the FASTQ notebooks, assembled in the next main run
+GSE171095__c1	GSE171095	Mus musculus	CTX+HIP	Amyloid	4v4	FASTQ	in the FASTQ run list; quantified by the FASTQ notebooks, assembled in the next main run
+GSE171095__c2	GSE171095	Mus musculus	CTX+HIP	Combined	4v4	FASTQ	in the FASTQ run list; quantified by the FASTQ notebooks, assembled in the next main run
+PRJEB47890__c1	PRJEB47890	Mus musculus	CTX	Amyloid	3v3	FASTQ	in the FASTQ run list; quantified by the FASTQ notebooks, assembled in the next main run
+PRJEB47890__c2	PRJEB47890	Mus musculus	HIP	Amyloid	3v3	FASTQ	in the FASTQ run list; quantified by the FASTQ notebooks, assembled in the next main run
+PRJEB47890__c3	PRJEB47890	Mus musculus	CTX	Tau	6v3	FASTQ	in the FASTQ run list; quantified by the FASTQ notebooks, assembled in the next main run
+PRJNA1073040__c1	PRJNA1073040	Mus musculus	HIP	Amyloid	9v9	FASTQ	in the FASTQ run list; quantified by the FASTQ notebooks, assembled in the next main run
+E-MTAB-6772__c1	E-MTAB-6772	Mus musculus	HIP	Amyloid	3v3	C4g (ArrayExpress)	code ready 2026-11-15; built in the next main run
+GSE223593__c1	GSE223593	Mus musculus	HIP	Amyloid	5v5	FASTQ	in the FASTQ run list; quantified by the FASTQ notebooks, assembled in the next main run
+GSE253510__c1	GSE253510	Mus musculus	HIP	Amyloid	3v3	FASTQ	in the FASTQ run list; quantified by the FASTQ notebooks, assembled in the next main run
+GSE269222__c1	GSE269222	Mus musculus	HIP	Amyloid	4v3	FASTQ	in the FASTQ run list; quantified by the FASTQ notebooks, assembled in the next main run
+GSE346759__c1	GSE346759	Mus musculus	HIP	Amyloid	3v3	FASTQ	in the FASTQ run list; quantified by the FASTQ notebooks, assembled in the next main run
+PRJDB40931__c1	PRJDB40931	Mus musculus	HIP	Amyloid	3v3	FASTQ	in the FASTQ run list; quantified by the FASTQ notebooks, assembled in the next main run
+PRJNA1181514__c1	PRJNA1181514	Mus musculus	HIP	Amyloid	6v6	FASTQ	in the FASTQ run list; quantified by the FASTQ notebooks, assembled in the next main run
+PRJNA1462145__c1	PRJNA1462145	Mus musculus	HIP	Amyloid	3v3	FASTQ	in the FASTQ run list; quantified by the FASTQ notebooks, assembled in the next main run
+PRJNA677972__c1	PRJNA677972	Mus musculus	CTX	Amyloid	3v3	FASTQ	in the FASTQ run list; quantified by the FASTQ notebooks, assembled in the next main run
+GSE161848__c1	GSE161848	Mus musculus	HIP	Amyloid	4v4	not analysed	NanoString nCounter panel, not genome-wide (PANEL): out by the protocol rule
+GSE185622__c1	GSE185622	Mus musculus	HIP	Amyloid	11v5	FASTQ	in the FASTQ run list; quantified by the FASTQ notebooks, assembled in the next main run
+GSE227193__c1	GSE227193	Mus musculus	HIP	Amyloid	6v6	FASTQ	in the FASTQ run list; quantified by the FASTQ notebooks, assembled in the next main run
+GSE314159__c1	GSE314159	Mus musculus	CTX	Amyloid	6v3	FASTQ	in the FASTQ run list; quantified by the FASTQ notebooks, assembled in the next main run
+GSE118473__c1	GSE118473	Mus musculus	CTX	Tau	10v10	FASTQ	in the FASTQ run list; quantified by the FASTQ notebooks, assembled in the next main run
+GSE186140__c1	GSE186140	Mus musculus	HIP	Tau	18v17	FASTQ	in the FASTQ run list; quantified by the FASTQ notebooks, assembled in the next main run
+GSE246774__c1	GSE246774	Mus musculus	HIP	Tau	4v4	FASTQ	in the FASTQ run list; quantified by the FASTQ notebooks, assembled in the next main run
+GSE326626__c1	GSE326626	Mus musculus	HIP	Tau	3v3	FASTQ	in the FASTQ run list; quantified by the FASTQ notebooks, assembled in the next main run
+PRJEB106899__c1	PRJEB106899	Mus musculus	HIP	Tau	6v6	FASTQ	in the FASTQ run list; quantified by the FASTQ notebooks, assembled in the next main run
+PRJNA1293667__c1	PRJNA1293667	Mus musculus	HIP	Tau	15v15	FASTQ	in the FASTQ run list; quantified by the FASTQ notebooks, assembled in the next main run
+PRJNA1293667__c2	PRJNA1293667	Mus musculus	OB	Tau	15v15	FASTQ	in the FASTQ run list; quantified by the FASTQ notebooks, assembled in the next main run
+E-MTAB-5078__c1	E-MTAB-5078	Mus musculus	HIP	Tau	3v3	C4g (ArrayExpress)	code ready 2026-11-15; built in the next main run
+GSE243650__c1	GSE243650	Mus musculus	HIP	Tau	4v4	FASTQ	in the FASTQ run list; quantified by the FASTQ notebooks, assembled in the next main run
+GSE248068__c1	GSE248068	Mus musculus	HIP	Tau	3v3	not analysed	FASTQ done 2026-11-08; 0.2 % of reads mapped (small-RNA library): out by the F3 mapping rule
+GSE306753__c1	GSE306753	Mus musculus	HIP	Tau	3v3	FASTQ	in the FASTQ run list; quantified by the FASTQ notebooks, assembled in the next main run
+GSE306761__c1	GSE306761	Mus musculus	HIP	Tau	3v3	FASTQ	in the FASTQ run list; quantified by the FASTQ notebooks, assembled in the next main run
+PRJNA1018595__c1	PRJNA1018595	Mus musculus	HIP	Tau	3v3	FASTQ	in the FASTQ run list; quantified by the FASTQ notebooks, assembled in the next main run
+GSE168428__c1	GSE168428	Mus musculus	HIP	Combined	12v12	FASTQ	in the FASTQ run list; quantified by the FASTQ notebooks, assembled in the next main run
+GSE305112__c1	GSE305112	Mus musculus	CTX+HIP	Combined	3v3	FASTQ	in the FASTQ run list; quantified by the FASTQ notebooks, assembled in the next main run
+GSE35210__c1	GSE35210	Mus musculus	HIP	Combined	4v4	C4h (two-colour slides)	code ready 2026-11-15; built in the next main run
+PRJNA1417811__c1	PRJNA1417811	Mus musculus	HIP	Combined	4v4	FASTQ	in the FASTQ run list; quantified by the FASTQ notebooks, assembled in the next main run
+PRJNA894145__c1	PRJNA894145	Mus musculus	HIP	Combined	6v6	not analysed	SOLiD colour-space reads only: salmon cannot read them
+GSE214406__c1	GSE214406	Mus musculus	HIP	Combined	7v8	not analysed	NanoString nCounter panel, not genome-wide (PANEL): out by the protocol rule
+GSE164461__c1	GSE164461	Mus musculus	HIP	Amyloid	15v14	FASTQ	in the FASTQ run list; quantified by the FASTQ notebooks, assembled in the next main run
+GSE164618__c1	GSE164618	Mus musculus	HIP	Amyloid	21v22	FASTQ	in the FASTQ run list; quantified by the FASTQ notebooks, assembled in the next main run
+GSE236731__c1	GSE236731	Mus musculus	HIP	Amyloid	16v19	FASTQ	in the FASTQ run list; quantified by the FASTQ notebooks, assembled in the next main run
+CNP0001317__c1	CNP0001317	Mus musculus	HIP	Amyloid	8v8	not analysed	GSA / CNGB record: left out by the researcher's decision of 2026-11-15
+CNP0004099__c1	CNP0004099	Mus musculus	HIP	Amyloid	3v3	not analysed	GSA / CNGB record: left out by the researcher's decision of 2026-11-15
+PRJNA1050005__c1	PRJNA1050005	Mus musculus	WB	Amyloid	3v3	FASTQ	in the FASTQ run list; quantified by the FASTQ notebooks, assembled in the next main run
+PRJNA1173896__c1	PRJNA1173896	Mus musculus	HIP	Amyloid	5v5	FASTQ	in the FASTQ run list; quantified by the FASTQ notebooks, assembled in the next main run
+PRJNA1327335__c1	PRJNA1327335	Mus musculus	HIP	Amyloid	3v3	FASTQ	in the FASTQ run list; quantified by the FASTQ notebooks, assembled in the next main run
+E-MTAB-2067__c1	E-MTAB-2067	Mus musculus	HIP	Amyloid	4v4	C4g (ArrayExpress)	code ready 2026-11-15; built in the next main run
