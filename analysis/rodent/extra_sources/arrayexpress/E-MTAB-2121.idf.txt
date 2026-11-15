@@ -1,0 +1,31 @@
+Comment[ArrayExpressAccession]	E-MTAB-2121
+MAGE-TAB Version	1.1																									
+Investigation Title	APP/PS1 mice characterization and time progression.																									
+Comment[Submitted Name]	APP/PS1 mice characterization and time progression.
+Experiment Description	RNA samples from the cerebral cortex of APP/PS1 and WT mouse littermates aged 3, 6 and 12 months were analyzed using the Affymetrix Genechip Mouse Gene 1.1 ST Array. The APP-PS1 transgenic mouse express the human mutated forms APPswe and PS1dE9. This is a good model of familial Alzheimer Disease because it reproduces several features of the disease as β-amyloid deposits throughout the brain and exhibit memory impairment by the end of the sixth month and is a simple model to study the molecular pathways. The aim of this study is to identify dysregulation of inflammation pathways in order to understand shifts of inflammation responses with disease progression. 																									
+Experimental Design	genotype_design	time_series_design	in_vivo_design	co-expression_design																						
+Comment[AEExperimentType]	transcription profiling by array																									
+Experimental Factor Name	age	genotype																								
+Experimental Factor Type	age	genotype																								
+Quality Control Type																										
+Quality Control Term Source REF	EFO																									
+Public Release Date	2014-04-30																									
+Person Last Name	Schluter																									
+Person First Name	Agatha																									
+Person Mid Initials																										
+Person Email	aschluter@idibell.org																									
+Person Phone																										
+Person Address																										
+Person Affiliation																										
+Person Roles	submitter																									
+PubMed ID																										
+Publication Author List																										
+Publication Title																										
+Publication Status																										
+Protocol Name	P-MTAB-36310	P-MTAB-36311	P-MTAB-36312
+Protocol Type	growth protocol	nucleic acid extraction protocol	nucleic acid labeling protocol																							
+Protocol Description	Mice were maintained under standard animal housing conditions in a 12h dark–light cycle with free access to food and water. 	The purification of RNA from cerebral cortex was carried out with RNeasy Lipid Tissue Mini Kit (Qiagen GmbH, Hilden, Germany) following the protocol provided by the manufacturer.	Sense ssDNA suitable for labeling was generated from total RNA with the Ambion WT Expression Kit from Ambion (Carlsbad, CA, US) according to the manufacturer’s instructions.																							
+Protocol Term Source REF	EFO	EFO	EFO																							
+Term Source Name	EFO	ArrayExpress
+Term Source File	http://www.ebi.ac.uk/efo	http://www.ebi.ac.uk/arrayexpress																								
+SDRF File	E-MTAB-2121.sdrf.txt

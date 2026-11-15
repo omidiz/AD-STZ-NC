@@ -16,6 +16,10 @@
                  is used as processed values (limma-trend in C5, as for the eLife table). Samples and groups come from the C3 sheet
                  (rule in c3_rules.py); columns are library names, given in the GEO sample description; the F1 background is
                  read from the sample title and written to the characteristics, so that C5 can use it as a covariate.
+  GSE283155, GSE296886  mouse locus coeruleus (5xFAD v WT) and cortex (vehicle arms, AD v WT), added 2026-11-15: as GSE293440, the
+                 reads are not in ENA, so the processed GEO table is used as values (GSE283155: WT_vs_FAD_TPM.csv, whose DESeq2 columns are
+                 dropped; GSE296886: gene_fpkm_all.txt). Samples and groups from the C3 sheet (rules in c3_rules.py); each GEO sample
+                 description names its column in the table. limma-trend on log2(x + 1) with quantile normalisation in C5.
 The smokingMouse cells (PMID:39574597, FCX) are built by C4c_smokingMouse.R.
 
 Run (Kaggle / server), from the repository root:   python analysis/rodent/C4c_extra_sources.py
@@ -108,6 +112,37 @@ def gse293440():
     return [write_cell("GSE293440__c1", M, list(s.Group), chars, "values")]
 
 
+
+def geo_table(rec, fname, colkey, read):
+    """A primary AD-model cell from a processed GEO table (values): the samples of the C3 sheet, their columns named in the GEO
+    sample description (regex colkey, group 1), gene IDs with an Ensembl version suffix cut."""
+    s = pd.read_csv(HERE + "C3_samples.tsv", sep="\t", dtype=str).fillna("")
+    s = s[(s.Record == rec) & s.Group.isin(["control", "case"])].drop_duplicates("GSM")
+    if not len(s):
+        raise RuntimeError(f"{rec} is not in C3_samples.tsv (run C3b first)")
+    G = pd.read_csv(HERE + "../../search/screen2/geo_samples.tsv.gz", sep="\t", dtype=str).fillna("").drop_duplicates("GSM").set_index("GSM")
+    col = G.description.reindex(s.GSM).str.extract(colkey, expand=False).str.strip()
+    p = fetch(f"https://ftp.ncbi.nlm.nih.gov/geo/series/{rec[:-3]}nnn/{rec}/suppl/{fname}", f"{RAW}/{rec}/{fname}")
+    X = read(p)
+    miss = [x for x in col if x not in X.columns]
+    if col.isna().any() or miss:
+        raise RuntimeError(f"{rec}: {int(col.isna().sum())} samples without a column name, {len(miss)} not in the table, e.g. {miss[:3]}")
+    M = X[list(col)].apply(pd.to_numeric, errors="coerce"); M.columns = s.GSM.values
+    M.index = M.index.astype(str).str.replace(r"^(ENS[A-Z]*G\d+)\.\d+$", r"\1", regex=True)
+    M = M[~M.index.duplicated() & M.notna().all(axis=1)]
+    return [write_cell(f"{rec}__c1", M, list(s.Group), G.char.reindex(s.GSM).values, "values")]
+
+
+def gse283155():
+    return geo_table("GSE283155", "GSE283155_WT_vs_FAD_TPM.csv.gz", r"Column name in \S+:\s*(\S+)",
+                     lambda p: pd.read_csv(p, index_col=0).set_index("Gene"))
+
+
+def gse296886():
+    return geo_table("GSE296886", "GSE296886_gene_fpkm_all.txt.gz", r"Library name:\s*(.+?)\s*$",
+                     lambda p: pd.read_csv(p, sep="\t", index_col=0))
+
+
 def excel_gene(x):
     """Excel turned some gene symbols into dates (Mar1 -> 2015-03-01, Sept5 -> 2015-09-05, Dec1 -> 2015-12-01): undo it."""
     if hasattr(x, "month") and hasattr(x, "day"):
@@ -132,7 +167,7 @@ def elife():
 
 def main():
     rows = []
-    for f in (ddbj, elife, pmid39545064, gse293440):
+    for f in (ddbj, elife, pmid39545064, gse293440, gse283155, gse296886):
         try:
             rows += f()
         except Exception as e:

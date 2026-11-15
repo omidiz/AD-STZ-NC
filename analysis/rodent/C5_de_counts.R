@@ -1,5 +1,5 @@
 # C5 - differential expression per analysis cell, RNA-seq counts (protocol 9.1: limma-voom primary; DESeq2 sensitivity in C5b_deseq2.R).
-# Input: the cells C4a / C4c marked 'ready' (~/ndad_data/cells/<cell>/counts.tsv.gz + samples.tsv).
+# Input: the cells C4a / C4c / C4b / C4d / C4f / C4g marked 'ready' or 'ready-values' (~/ndad_data/cells/<cell>/counts.tsv.gz or values.tsv.gz + samples.tsv).
 # Per cell: counts -> filterByExpr -> TMM -> voom -> lmFit -> eBayes; log-scale values (arrays, ppm tables; C4b/C4c) -> limma-trend.
 # Contrast case v control.
 # Stored per gene: logFC, SE, t, df, two-sided p, both one-sided p (up / down), BH FDR, mean log-CPM.
@@ -39,7 +39,7 @@ C4 <- read.delim(file.path(here, "C4a_cells.tsv"), colClasses = "character")
 C3 <- read.delim(file.path(here, "C3_check.tsv"), colClasses = "character")
 C4 <- C4[C4$Status == "ready", "Cell_id", drop = FALSE]
 extra_note <- c()  # covariate notes of cells that have no row in C3_check.tsv (miRNA tables of C4f)
-for (f in c("C4c_cells.tsv", "C4b_cells.tsv", "C4d_fastq_cells.tsv", "C4f_mirna_cells.tsv")) if (file.exists(file.path(here, f))) {  # outside GEO (C4c), arrays (C4b), FASTQ (C4d), miRNA tables (C4f)
+for (f in c("C4c_cells.tsv", "C4b_cells.tsv", "C4d_fastq_cells.tsv", "C4f_mirna_cells.tsv", "C4g_cells.tsv")) if (file.exists(file.path(here, f))) {  # outside GEO (C4c), arrays (C4b), FASTQ (C4d), miRNA tables (C4f), ArrayExpress arrays (C4g)
   C4x <- read.delim(file.path(here, f), colClasses = "character")
   C4x <- C4x[C4x$Status %in% c("ready", "ready-values"), , drop = FALSE]
   if ("Note" %in% names(C4x)) extra_note <- c(extra_note, setNames(C4x$Note, C4x$Cell_id))

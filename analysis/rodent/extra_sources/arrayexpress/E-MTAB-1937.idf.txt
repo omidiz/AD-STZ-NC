@@ -1,0 +1,33 @@
+Comment[ArrayExpressAccession]	E-MTAB-1937
+MAGE-TAB Version	1.1
+Investigation Title	Alzheimer's model and vitamin D
+Comment[Submitted Name]	Alzheimer's model and vitamin D
+Experiment Description	Little is known about the global molecular changes leading to neurodegeneration and brain dysfunction in Alzheimer's disease (AD). To study the molecular cascades involved, we chose to study the transcriptomic profile of an early-onset AD model, the 5xFAD mice, at different time points (1 month, 4 months, 6 months and 9 months) of the disease. We are also interested in the effects of vitamin D supplementation in AD. Vitamin D receptor belongs to the family of nuclear receptors and vitamin D can act as a neurosteroid by regulating the expression of over a 1000 genes. We therefore decided to evaluate the effect of vitamin D supplementation in this AD mouse model at the transcriptomic level, after 5 months of supplementation (i.e. from 1 month to 6 months and from 4 months to 9 months).
+Experimental Design	disease_state_design	in_vivo_design	comparative_genome_hybridization_design
+Comment[AEExperimentType]	comparative genomic hybridization by array
+Comment[AEExperimentDisplayName]	Comparative genomic hybridization by array of mouse hippocampus and cortex samples from 5xFAD transgenic mutants (a model for early-onset Alzheimer's diease)  against samplse from wild-type littermates
+Experimental Factor Name	genotype	diet	age
+Experimental Factor Type	genotype	diet	age
+Quality Control Type	biological replicate
+Quality Control Term Source REF	EFO
+Public Release Date	2014-04-30
+Person Last Name	Landel
+Person First Name	Verena
+Person Mid Initials	S.
+Person Email	verena.landel@univ-amu.fr
+Person Phone	491698770
+Person Address	51 bld Pierre Dramard, Faculte de Medecine Nord, NICN, UMR7259, 13015 Marseille
+Person Affiliation	NICN
+Person Roles	submitter
+PubMed ID	25213090
+Publication Author List	Landel V, Baranger K, Virard I, Loriod B, Khrestchatisky M, Rivera S, Benech P, FÃ©ron F.
+Publication Title	Temporal gene profiling of the 5XFAD transgenic mouse model highlights the importance of microglial activation in Alzheimers disease.
+Publication Status
+Protocol Name	P-MTAB-35138	P-MTAB-35139	P-MTAB-35140	P-MTAB-35141	P-MTAB-35142	P-MTAB-35143	P-MTAB-35144
+Protocol Type	growth protocol	treatment protocol	nucleic acid extraction protocol	nucleic acid labeling protocol	nucleic acid hybridization to array protocol	array scanning protocol	normalization data transformation protocol
+Protocol Description	Heterozygous female 5xFAD transgenic animals (Tg) and their wild type (Wt) littermates were obtained after breeding of progenitors purchased from Jackson laboratory. Genotyping was performed by PCR analysis of tail DNA. At different designated time points (beginning of month 1 (M1), month 4 (M4), month 6 (M6), and month 9  (M9)), mice were anesthetized with isoflurane and sacrificed to extract brain tissue. Hippocampus and somatosensory cortex samples were dissected, frozen in liquid nitrogen and stored at -80ÁC until use. 	Wt and Tg animals were fed a cholecalciferol (500UI/Kg/day) or control (100UI/KG/day)  diet for 4 months	Total RNA was then isolated from frozen hippocampi and cortices using RNeasy Mini kit (Qiagen), according to the manufacturerÍs instructions. RNA concentration was determined using a nanodrop 2000 spectrophotometer (Thermo Scientific) and RNA integrity assessed on an Agilent 2100 Bioanalyzer.	Total RNA was reverse-transcribed into cDNA using the T7 promoter primer. The reaction intending to synthesize cyanine-3-labeled cRNA from cDNA was performed in a solution containing dNTP mix, T7 RNA polymerase and cyanine 3-dCTP and then incubated at 40ÁC for 2 hours. 	Labeled cRNA was purified and fragmented before hybridization on Agilent 8x60k Mouse Gene Expression Arrays (Agilent Technologies, # 2354?), containing 62 975 oligonucleotide probes, at 65ÁC for 17 hours.	Raw microarray signals were scanned and extracted using Agilent Feature Extraction Software (Agilent Technologies).	AgiND R package was used for quality control and normalization. Quantile methods and a background correction were applied for data normalization.
+Protocol Term Source REF	EFO	EFO	EFO	EFO	EFO	EFO	EFO
+Term Source Name	EFO	ArrayExpress
+Term Source File	http://www.ebi.ac.uk/efo	http://www.ebi.ac.uk/arrayexpress
+SDRF File	E-MTAB-1937.sdrf.txt
+Publication DOI	10.1186/1750-1326-9-33

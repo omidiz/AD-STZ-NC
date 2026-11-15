@@ -285,7 +285,7 @@ GSE137313	1	Primary-eligible	HIP	31v16	31v16		FASTQ	2-18 mo (age covariate); het
 GSE137313	2	Primary-eligible	HIP	31v14	31v14		FASTQ	2-18 mo (age covariate); WT shared with cell 1
 GSE168429	1	Primary-eligible	HIP	8v8	8v8		FASTQ	not-treated arms; drug arms not used
 GSE168430	1	Primary-eligible	HIP	24v12	24v12		FASTQ	3-18 mo (age covariate); App-NL-G-F v WT; the App-NL-F line is not used
-GSE296886	1	Primary-eligible	CTX	5v5	5v5		FASTQ	vehicle arms
+GSE296886	1	Primary-eligible	CTX	5v5	5v5		C4c	vehicle arms; reads are not in ENA: the GEO FPKM table is used as processed values (cell built by C4c; changed from fastq on 2026-11-15)
 GSE303458	1	Primary-eligible	HIP	6v6	6v6		FASTQ	control arms, 4 mo; nanoligomer arms and the ageing C57BL/6 samples not used
 GSE223593	1	Primary-eligible	HIP	5v5	5v5		FASTQ	hippocampus, naive arms; retina and antibody arms not used
 GSE253510	1	Primary-eligible	HIP	3v3	3v3		FASTQ	vehicle arms; JW-65 arm not used
@@ -304,3 +304,4 @@ GSE305112	1	Primary-eligible	CTX+HIP	3v3	3v3		FASTQ
 GSE164461	1	Primary-eligible	HIP	15v14	15v14		FASTQ	standard-feed arms; both sexes
 GSE164618	1	Primary-eligible	HIP	21v22	21v22		FASTQ	standard-feed arms; both sexes
 GSE236731	1	Primary-eligible	HIP	16v19	16v19		FASTQ	ad-libitum arms; time of day as covariate
+GSE283155	1	Primary-eligible	LC	3v3	3v3		C4c	locus coeruleus punches; reads are not in ENA: the GEO TPM table (WT_vs_FAD_TPM.csv) is used as processed values (cell built by C4c)

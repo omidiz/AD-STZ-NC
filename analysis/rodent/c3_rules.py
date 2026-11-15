@@ -295,7 +295,8 @@ R("GSE137313", 1, **FQ, C=r"genotype: WILD", K=r"genotype: HET_TASTPM", note="2-
 R("GSE137313", 2, **FQ, C=r"genotype: WILD", K=r"genotype: TAU( \|\||$)", note="2-18 mo (age covariate); WT shared with cell 1")
 R("GSE168429", 1, **FQ, C=r"condition: WT", K=r"condition: AppNL-G-F_Not\.treated", note="not-treated arms; drug arms not used")
 R("GSE168430", 1, **FQ, C=r"genotype: WT", K=r"genotype: App-NL-G-F", note="3-18 mo (age covariate); App-NL-G-F v WT; the App-NL-F line is not used")
-R("GSE296886", 1, **FQ, C=r"^WT, Veh", K=r"^AD, Veh", note="vehicle arms")
+R("GSE296886", 1, extra=True, C=r"^WT, Veh", K=r"^AD, Veh",
+  note="vehicle arms; reads are not in ENA: the GEO FPKM table is used as processed values (cell built by C4c; changed from fastq on 2026-11-15)")
 R("GSE303458", 1, **FQ, C=r"^(?=.*non-carrier)(?=.*treatment: control)", K=r"^(?=.*genotype: APP/PS1)(?=.*treatment: control)", note="control arms, 4 mo; nanoligomer arms and the ageing C57BL/6 samples not used")
 R("GSE223593", 1, **FQ, W=r"tissue: Hippocampus", C=r"genotype: WT", K=r"genotype: Heterozygous Tg2576", note="hippocampus, naive arms; retina and antibody arms not used")
 R("GSE253510", 1, **FQ, C=r"^nTg_\d", K=r"^Tg_\d", note="vehicle arms; JW-65 arm not used")
@@ -314,3 +315,7 @@ R("GSE305112", 1, **FQ, C=r"genotype: WT", K=r"genotype: 3xTG")
 R("GSE164461", 1, **FQ, C=r"^[FM]WT\d", K=r"^[FM]AD\d", note="standard-feed arms; both sexes")
 R("GSE164618", 1, **FQ, C=r"^[FM]WT\(", K=r"^[FM]AD\(", note="standard-feed arms; both sexes")
 R("GSE236731", 1, **FQ, C=r"^WT_ALF_", K=r"^TG_ALF_", note="ad-libitum arms; time of day as covariate")
+
+# ---- batch 4 (2026-11-15): primary AD-model cells whose reads are not in ENA; built by C4c from the processed GEO table ----
+R("GSE283155", 1, extra=True, C=r"tissue, wildtype, \d+#", K=r"tissue, 5xFAD transgenic, \d+#",
+  note="locus coeruleus punches; reads are not in ENA: the GEO TPM table (WT_vs_FAD_TPM.csv) is used as processed values (cell built by C4c)")

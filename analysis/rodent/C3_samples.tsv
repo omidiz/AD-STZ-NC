@@ -5738,3 +5738,9 @@ GSE236731	1	Primary-eligible	HIP	case	GSM7574651	TG_ALF_18_303		rule
 GSE236731	1	Primary-eligible	HIP	case	GSM7574652	TG_ALF_18_314		rule
 GSE236731	1	Primary-eligible	HIP	case	GSM7574653	TG_ALF_6_304		rule
 GSE236731	1	Primary-eligible	HIP	case	GSM7574654	TG_ALF_6_332		rule
+GSE283155	1	Primary-eligible	LC	control	GSM8656909	Locus Coeruleus tissue, wildtype, 62#		rule
+GSE283155	1	Primary-eligible	LC	control	GSM8656910	Locus Coeruleus tissue, wildtype, 63#		rule
+GSE283155	1	Primary-eligible	LC	control	GSM8656911	Locus Coeruleus tissue, wildtype, 66#		rule
+GSE283155	1	Primary-eligible	LC	case	GSM8656912	Locus Coeruleus tissue, 5xFAD transgenic, 64#		rule
+GSE283155	1	Primary-eligible	LC	case	GSM8656913	Locus Coeruleus tissue, 5xFAD transgenic, 65#		rule
+GSE283155	1	Primary-eligible	LC	case	GSM8656914	Locus Coeruleus tissue, 5xFAD transgenic, 79#		rule

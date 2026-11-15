@@ -1,6 +1,6 @@
 #!/bin/bash
 # Whole rodent-arm pipeline in one go, for a Kaggle "Save & Run All (Commit)" run (no browser needed; up to 12 h).
-# Steps: environment -> C2b download -> C3b -> C4a / C4c / C4b -> C4e -> C5 (voom + camera) -> C5b (DESeq2 sensitivity) -> C7 -> C6 audit -> C8 -> C8b pathways -> C7/C8 with DESeq2
+# Steps: environment -> C2b download -> C3b -> C4a / C4c / C4b / C4g -> C4e -> C5 (voom + camera) -> C5b (DESeq2 sensitivity) -> C7 -> C6 audit -> C8 -> C8b pathways -> C7/C8 with DESeq2
 # -> C9 figures -> git push of the reports and figures.
 # Every step writes its log to /kaggle/working/logs (saved with the notebook version) and the run goes on after a failed step.
 # Usage (from a notebook cell, after cloning the repository into /kaggle/temp/AD-STZ-NC):
@@ -103,6 +103,10 @@ done
 step "C4b arrays"
 $RS analysis/rodent/C4b_arrays.R --resume > "$LOG/c4b.log" 2>&1; tail -10 "$LOG/c4b.log"
 
+step "C4g ArrayExpress array cells (6 primary AD-model cells outside GEO; added 2026-11-15)"
+python analysis/rodent/C4g_arrayexpress.py > "$LOG/c4g.log" 2>&1; tail -4 "$LOG/c4g.log"
+$RS analysis/rodent/C4g_arrayexpress.R --resume >> "$LOG/c4g.log" 2>&1; tail -8 "$LOG/c4g.log"
+
 step "C4e gene symbols of the table rows (for the gene-set tests in C5)"
 python analysis/rodent/C4e_gene_symbols.py > "$LOG/c4e.log" 2>&1; tail -1 "$LOG/c4e.log"
 
@@ -166,7 +170,7 @@ git add analysis/rodent/logs
 git add analysis/rodent/fastq 2>/dev/null
 git add -A analysis/rodent/report 2>/dev/null
 git checkout -- analysis/rodent/C2b_download_log.tsv 2>/dev/null
-for f in C4d_fastq_cells.tsv C3_check.tsv C3_samples.tsv C4a_cells.tsv C4a_samples_qc.tsv C4b_cells.tsv C4c_cells.tsv C5_summary.tsv C7_signatures.tsv \
+for f in C4d_fastq_cells.tsv C3_check.tsv C3_samples.tsv C4a_cells.tsv C4a_samples_qc.tsv C4b_cells.tsv C4c_cells.tsv C4g_cells.tsv C5_summary.tsv C7_signatures.tsv \
          C8_overlap.tsv C8_E1_genes.tsv C5b_deseq2_summary.tsv C7_signatures_deseq2.tsv C8_overlap_deseq2.tsv C8_E1_genes_deseq2.tsv \
          C7_cells.tsv C7_cells_deseq2.tsv C6_audit.tsv C8b_F2_axes.tsv C8b_axes_signatures.tsv C8b_pathway_pairs.tsv C8b_pathway_hits.tsv \
          C8b_pathway_signatures.tsv \
