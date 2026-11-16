@@ -1,0 +1,2 @@
+Record	Sample	Species	Runs	Layout	Reads_processed	Percent_mapped	Library_type	Seconds	Status	Date
+GSE168428	GSM5139747	Mus musculus	SRR13884002;SRR13884001	PAIRED	53466535	86.67	ISR	992	done	2026-11-16
