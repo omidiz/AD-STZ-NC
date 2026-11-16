@@ -1,0 +1,41 @@
+19:38:33 salmon 1.10.0
+19:38:34 helper 5/9 beside p123_s5of9: 6 samples of new cells, 111 samples in share 5
+19:38:34 693 samples still to quantify in 68 unfinished cells; this notebook (p123_h5of9): 76
+19:38:45 building salmon index mouse
+19:41:14 index ready mouse
+19:45:07 GSE163878::GSM4989051                    done mapped 41.74% 190 s  [1/76 samples, 0.1 h]
+19:49:06 download retry SRR19042230.fastq.gz Command '['/kaggle/temp/fenv/bin/aria2c', '-q', '-x', '8', '-s', '8', '-c', '--file-allocation=none', '--max-tries=10', '--retry-wait=10', '-d', '/kaggle/temp/fastq_work/dl', '-o', 'SRR19042230.fastq.gz', 'https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR190/030/SRR19042230/SRR19042230.fastq.gz']' returned non-zero exit status 22.
+19:49:27 download retry SRR19042230.fastq.gz Command '['/kaggle/temp/fenv/bin/aria2c', '-q', '-x', '8', '-s', '8', '-c', '--file-allocation=none', '--max-tries=10', '--retry-wait=10', '-d', '/kaggle/temp/fastq_work/dl', '-o', 'SRR19042230.fastq.gz', 'https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR190/030/SRR19042230/SRR19042230.fastq.gz']' returned non-zero exit status 22.
+20:28:19 download retry SRR19042279.fastq.gz Command '['/kaggle/temp/fenv/bin/aria2c', '-q', '-x', '8', '-s', '8', '-c', '--file-allocation=none', '--max-tries=10', '--retry-wait=10', '-d', '/kaggle/temp/fastq_work/dl', '-o', 'SRR19042279.fastq.gz', 'https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR190/079/SRR19042279/SRR19042279.fastq.gz']' returned non-zero exit status 22.
+00:27:08 GSE171095::GSM6093742                    done mapped 5.35% 14335 s  [2/76 samples, 4.8 h]
+02:29:26 GSE171095::GSM6093735                    done mapped 7.89% 7330 s  [3/76 samples, 6.8 h]
+03:09:00 GSE243650::GSM7792319                    done mapped 61.54% 2370 s  [4/76 samples, 7.5 h]
+03:09:08 share 5: 48 to do, first 0 protected; taking from the back
+03:13:54 GSE246774::GSM7876606                    done mapped 94.46% 288 s  [5/76 samples, 7.6 h]
+03:19:39 GSE246774::GSM7876610                    done mapped 94.46% 342 s  [6/76 samples, 7.7 h]
+03:22:06 share 5: 47 to do, first 0 protected; taking from the back
+03:32:50 share 5: 46 to do, first 0 protected; taking from the back
+03:34:28 PRJNA929111::w3                          done mapped 83.07% 743 s  [7/76 samples, 7.9 h]
+03:44:52 PRJNA929111::A5                          done mapped 89.02% 619 s  [8/76 samples, 8.1 h]
+03:56:28 share 5: 45 to do, first 0 protected; taking from the back
+04:11:12 share 5: 44 to do, first 0 protected; taking from the back
+04:40:35 PRJNA770060::ADNS_LncRNA_2_1             done mapped 41.01% 2648 s  [9/76 samples, 9.0 h]
+04:40:40 share 5: 43 to do, first 0 protected; taking from the back
+04:49:06 PRJNA638746::APP/PS1-MEM-1               done mapped 90.5% 506 s  [10/76 samples, 9.2 h]
+04:49:10 share 5: 42 to do, first 0 protected; taking from the back
+05:25:08 PRJNA1482722::WT-14                      done mapped 29.99% 2158 s  [11/76 samples, 9.8 h]
+05:25:13 share 5: 41 to do, first 0 protected; taking from the back
+05:33:25 PRJNA1482722::WT-7                       done mapped 83.84% 493 s  [12/76 samples, 9.9 h]
+05:33:29 share 5: 40 to do, first 0 protected; taking from the back
+05:42:02 PRJNA1482722::WT-143                     done mapped 83.4% 513 s  [13/76 samples, 10.1 h]
+05:42:06 share 5: 39 to do, first 0 protected; taking from the back
+05:50:15 PRJNA1482722::Cor-50                     done mapped 83.45% 489 s  [14/76 samples, 10.2 h]
+05:50:19 share 5: 38 to do, first 0 protected; taking from the back
+05:57:47 PRJNA1482722::Cor-124                    done mapped 83.48% 448 s  [15/76 samples, 10.3 h]
+05:57:51 share 5: 37 to do, first 0 protected; taking from the back
+06:04:55 PRJNA1482722::WT-114                     done mapped 84.23% 424 s  [16/76 samples, 10.4 h]
+06:05:00 share 5: 36 to do, first 0 protected; taking from the back
+06:15:53 PRJNA1471440::APP-GFP-1                  done mapped 86.08% 654 s  [17/76 samples, 10.6 h]
+06:22:00 PRJNA1417811::SRR37076870                done mapped 91.13% 362 s  [18/76 samples, 10.7 h]
+06:28:35 PRJNA1369206::WTM2                       done mapped 92.98% 391 s  [19/76 samples, 10.8 h]
+06:28:37 finished: 19 of 76 samples of this notebook quantified
