@@ -1,0 +1,16 @@
+18:41:08 salmon 1.10.0
+18:41:08 12 samples still to quantify in 60 unfinished cells; this notebook (p123_s0of6): 3
+18:42:20 building salmon index mouse
+18:46:02 index ready mouse
+19:03:04 GSE305112::GSM9162387                    done mapped 75.5% 688 s  [1/3 samples, 0.4 h]
+19:04:38 download retry ERR1950145_2.fastq.gz MD5 mismatch ERR1950145_2.fastq.gz
+19:05:01 download retry ERR1950145_2.fastq.gz MD5 mismatch ERR1950145_2.fastq.gz
+19:05:48 download retry ERR1950145_2.fastq.gz MD5 mismatch ERR1950145_2.fastq.gz
+19:06:49 download retry ERR1950145_2.fastq.gz MD5 mismatch ERR1950145_2.fastq.gz
+19:08:09 PRJEB20583::E-MTAB-5668:APP/PS1 mouse62  ERROR download failed: https://ftp.sra.ebi.ac.uk/vol1/fastq/ERR195/005/ERR1950145/ERR1950145_2.fastq.gz mapped %  s  [1/3 samples, 0.5 h]
+19:14:41 download retry SRR34587799_2.fastq.gz MD5 mismatch SRR34587799_2.fastq.gz
+19:15:06 download retry SRR34587799_2.fastq.gz MD5 mismatch SRR34587799_2.fastq.gz
+19:15:55 download retry SRR34587799_2.fastq.gz MD5 mismatch SRR34587799_2.fastq.gz
+19:16:56 download retry SRR34587799_2.fastq.gz MD5 mismatch SRR34587799_2.fastq.gz
+19:18:16 PRJNA1293667::Tau406OB9mWT               ERROR download failed: https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR345/099/SRR34587799/SRR34587799_2.fastq.gz mapped %  s  [1/3 samples, 0.6 h]
+19:18:19 finished: 1 of 3 samples of this notebook quantified
