@@ -1,0 +1,25 @@
+19:36:14 salmon 1.10.0
+19:36:14 helper 3/9 beside p123_s3of9: 7 samples of new cells, 126 samples in share 3
+19:36:14 694 samples still to quantify in 68 unfinished cells; this notebook (p123_h3of9): 93
+19:36:21 building salmon index mouse
+19:39:56 index ready mouse
+19:47:15 GSE163878::GSM4989052                    done mapped 51.58% 437 s  [1/93 samples, 0.2 h]
+19:54:40 GSE163878::GSM4989055                    done mapped 46.18% 441 s  [2/93 samples, 0.3 h]
+20:03:35 GSE163878::GSM4989057                    done mapped 43.95% 532 s  [3/93 samples, 0.5 h]
+20:50:36 download retry SRR26126434_2.fastq.gz Command '['/kaggle/temp/fenv/bin/aria2c', '-q', '-x', '8', '-s', '8', '-c', '--file-allocation=none', '--max-tries=10', '--retry-wait=10', '-d', '/kaggle/temp/fastq_work/dl', '-o', 'SRR26126434_2.fastq.gz', 'https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR261/034/SRR26126434/SRR26126434_2.fastq.gz']' returned non-zero exit status 22.
+20:50:57 download retry SRR26126434_2.fastq.gz MD5 mismatch SRR26126434_2.fastq.gz
+20:51:38 download retry SRR26126434_2.fastq.gz MD5 mismatch SRR26126434_2.fastq.gz
+20:52:43 download retry SRR26126434_2.fastq.gz MD5 mismatch SRR26126434_2.fastq.gz
+00:25:34 GSE171095::GSM6093724                    done mapped 7.44% 15325 s  [4/93 samples, 4.8 h]
+05:41:21 GSE171095::GSM6093733                    done mapped 11.99% 18942 s  [5/93 samples, 10.1 h]
+05:41:26 GSE243650::GSM7792326                    ERROR download failed: https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR261/034/SRR26126434/SRR26126434_2.fastq.gz mapped %  s  [5/93 samples, 10.1 h]
+05:41:26 share 3: 63 to do, first 0 protected; taking from the back
+05:48:38 GSE246774::GSM7876608                    done mapped 94.0% 429 s  [6/93 samples, 10.2 h]
+05:48:50 share 3: 62 to do, first 0 protected; taking from the back
+05:52:46 share 3: 61 to do, first 0 protected; taking from the back
+06:05:39 PRJNA929111::w10                         done mapped 88.92% 1010 s  [7/93 samples, 10.5 h]
+06:05:42 share 3: 60 to do, first 0 protected; taking from the back
+06:21:56 PRJNA929111::A2                          done mapped 85.56% 974 s  [8/93 samples, 10.8 h]
+07:20:25 PRJNA770060::WT_LncRNA_3_1               done mapped 38.55% 3506 s  [9/93 samples, 11.7 h]
+07:20:30 PRJNA712946::A2                          ERROR salmon exit 1: inimum number of required assigned fragments (--minAssignedFrags) was 10. This could be indicative of a mismatch between the reference and sample, or a very bad sample.  You can change  mapped %  s  [9/93 samples, 11.7 h]
+07:20:31 finished: 9 of 93 samples of this notebook quantified
