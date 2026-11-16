@@ -1,0 +1,31 @@
+07:58:14 salmon 1.10.0
+07:58:14 369 samples still to quantify in 60 unfinished cells; this notebook (p123_s14of18): 16
+07:58:21 building salmon index mouse
+07:58:39 download retry SRR5817142_2.fastq.gz MD5 mismatch SRR5817142_2.fastq.gz
+07:59:02 download retry SRR5817142_2.fastq.gz MD5 mismatch SRR5817142_2.fastq.gz
+07:59:46 download retry SRR5817142_2.fastq.gz MD5 mismatch SRR5817142_2.fastq.gz
+08:00:48 download retry SRR5817142_2.fastq.gz MD5 mismatch SRR5817142_2.fastq.gz
+08:01:35 index ready mouse
+08:02:08 GSE101144::GSM2699876                    ERROR download failed: https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR581/002/SRR5817142/SRR5817142_2.fastq.gz mapped %  s  [0/16 samples, 0.1 h]
+08:16:42 download retry ERR1950191_2.fastq.gz Command '['/kaggle/temp/fenv/bin/aria2c', '-q', '-x', '8', '-s', '8', '-c', '--file-allocation=none', '--max-tries=10', '--retry-wait=10', '-d', '/kaggle/temp/fastq_work/dl', '-o', 'ERR1950191_2.fastq.gz', 'https://ftp.sra.ebi.ac.uk/vol1/fastq/ERR195/001/ERR1950191/ERR1950191_2.fastq.gz']' returned non-zero exit status 1.
+08:24:28 GSE314159::GSM9382974                    done mapped 86.01% 1141 s  [1/16 samples, 0.4 h]
+08:31:21 download retry ERR6897089_1.fastq.gz Command '['/kaggle/temp/fenv/bin/aria2c', '-q', '-x', '8', '-s', '8', '-c', '--file-allocation=none', '--max-tries=10', '--retry-wait=10', '-d', '/kaggle/temp/fastq_work/dl', '-o', 'ERR6897089_1.fastq.gz', 'https://ftp.sra.ebi.ac.uk/vol1/fastq/ERR689/009/ERR6897089/ERR6897089_1.fastq.gz']' returned non-zero exit status 22.
+08:43:48 PRJEB20583::E-MTAB-5668:wt mouse20       done mapped 90.22% 1154 s  [2/16 samples, 0.8 h]
+09:08:28 PRJEB37858::E-MTAB-8963:NTG_M_2709       done mapped 77.15% 1475 s  [3/16 samples, 1.2 h]
+09:29:22 PRJEB47890::E-MTAB-10985:P3-4            done mapped 86.24% 1249 s  [4/16 samples, 1.5 h]
+09:37:03 PRJNA1010141::A1042_WT_NoDrug_M          done mapped 81.53% 456 s  [5/16 samples, 1.6 h]
+09:49:21 PRJNA1073040::SRR27862426                done mapped 85.82% 734 s  [6/16 samples, 1.9 h]
+10:00:31 PRJNA1073040::SRR27862415                done mapped 87.68% 666 s  [7/16 samples, 2.0 h]
+10:00:35 download retry SRR34587868_1.fastq.gz Command '['/kaggle/temp/fenv/bin/aria2c', '-q', '-x', '8', '-s', '8', '-c', '--file-allocation=none', '--max-tries=10', '--retry-wait=10', '-d', '/kaggle/temp/fastq_work/dl', '-o', 'SRR34587868_1.fastq.gz', 'https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR345/068/SRR34587868/SRR34587868_1.fastq.gz']' returned non-zero exit status 22.
+10:00:55 download retry SRR34587868_1.fastq.gz Command '['/kaggle/temp/fenv/bin/aria2c', '-q', '-x', '8', '-s', '8', '-c', '--file-allocation=none', '--max-tries=10', '--retry-wait=10', '-d', '/kaggle/temp/fastq_work/dl', '-o', 'SRR34587868_1.fastq.gz', 'https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR345/068/SRR34587868/SRR34587868_1.fastq.gz']' returned non-zero exit status 22.
+10:02:17 download retry SRR34587868_2.fastq.gz Command '['/kaggle/temp/fenv/bin/aria2c', '-q', '-x', '8', '-s', '8', '-c', '--file-allocation=none', '--max-tries=10', '--retry-wait=10', '-d', '/kaggle/temp/fastq_work/dl', '-o', 'SRR34587868_2.fastq.gz', 'https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR345/068/SRR34587868/SRR34587868_2.fastq.gz']' returned non-zero exit status 22.
+10:08:03 PRJNA1173896::5f-veh-5                   done mapped 93.18% 448 s  [8/16 samples, 2.2 h]
+10:20:20 PRJNA1293667::Tau437HIP6mPS19            done mapped 84.58% 732 s  [9/16 samples, 2.4 h]
+10:32:59 PRJNA1293667::Tau429HIP6mPS19            done mapped 83.58% 754 s  [10/16 samples, 2.6 h]
+10:46:43 PRJNA1293667::Tau402OB3mWT               done mapped 81.65% 820 s  [11/16 samples, 2.8 h]
+11:00:27 PRJNA1293667::Tau448HIP3mPS19            done mapped 84.65% 820 s  [12/16 samples, 3.0 h]
+11:05:36 download retry SRR34587858_2.fastq.gz Command '['/kaggle/temp/fenv/bin/aria2c', '-q', '-x', '8', '-s', '8', '-c', '--file-allocation=none', '--max-tries=10', '--retry-wait=10', '-d', '/kaggle/temp/fastq_work/dl', '-o', 'SRR34587858_2.fastq.gz', 'https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR345/058/SRR34587858/SRR34587858_2.fastq.gz']' returned non-zero exit status 22.
+11:16:06 PRJNA1293667::Tau326OB3mPS19             done mapped 81.93% 935 s  [13/16 samples, 3.3 h]
+11:31:54 PRJNA1293667::Tau404HIP9mWT              done mapped 84.34% 944 s  [14/16 samples, 3.6 h]
+11:52:19 PRJNA1293667::Tau341HIP9mPS19            done mapped 83.7% 1221 s  [15/16 samples, 3.9 h]
+11:52:23 finished: 15 of 16 samples of this notebook quantified
