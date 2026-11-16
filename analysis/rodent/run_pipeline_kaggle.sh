@@ -58,8 +58,10 @@ $MM list -p /kaggle/temp/renv 2>/dev/null | grep -q "r-wgcna" || \
   timeout 1200 $MM install -y -q -p /kaggle/temp/renv -c conda-forge -c bioconda r-wgcna >> "$LOG/r_install.log" 2>&1
 echo "   $(date '+%H:%M') WGCNA $(/kaggle/temp/renv/bin/Rscript -e 'cat(requireNamespace("WGCNA", quietly = TRUE))' 2>/dev/null)"
 RS=/kaggle/temp/renv/bin/Rscript
-$RS -e 'quit(status = !requireNamespace("DESeq2", quietly = TRUE))' 2>/dev/null || \
-  timeout 900 $MM install -y -q -p /kaggle/temp/renv -c conda-forge -c bioconda bioconductor-deseq2 >> "$LOG/r_install.log" 2>&1
+for i in 1 2; do  # the run of 2026-11-15/16 had no DESeq2 (install not finished in 15 min): two tries of 30 min
+  $RS -e 'quit(status = !requireNamespace("DESeq2", quietly = TRUE))' 2>/dev/null && break
+  timeout 1800 $MM install -y -q -p /kaggle/temp/renv -c conda-forge -c bioconda bioconductor-deseq2 >> "$LOG/r_install.log" 2>&1
+done
 echo "   $(date '+%H:%M') DESeq2 $($RS -e 'cat(requireNamespace("DESeq2", quietly = TRUE))' 2>/dev/null)"
 # preprocessCore (used by RMA) built with threads fails in this container ('pthread_create() is 22'): rebuild it without threads
 # (the env's conda compiler cannot link here, 2026-11-08 run: build with the system gcc through a user Makevars file)
