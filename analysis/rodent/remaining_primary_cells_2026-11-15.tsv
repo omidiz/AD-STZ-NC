@@ -38,12 +38,12 @@ PRJNA1369206__c1	PRJNA1369206	Mus musculus	CTX	Amyloid	8v8	FASTQ	in the FASTQ ru
 PRJNA1471440__c1	PRJNA1471440	Mus musculus	HIP	Amyloid	5v5	FASTQ	in the FASTQ run list; quantified by the FASTQ notebooks, assembled in the next main run
 PRJNA482728__c1	PRJNA482728	Mus musculus	HIP	Amyloid	2v3	FASTQ	in the FASTQ run list; quantified by the FASTQ notebooks, assembled in the next main run
 PRJNA638746__c1	PRJNA638746	Mus musculus	HIP	Amyloid	3v3	FASTQ	in the FASTQ run list; quantified by the FASTQ notebooks, assembled in the next main run
-PRJNA712946__c1	PRJNA712946	Mus musculus	HIP	Amyloid	3v3	FASTQ	in the FASTQ run list; quantified by the FASTQ notebooks, assembled in the next main run
+PRJNA712946__c1	PRJNA712946	Mus musculus	HIP	Amyloid	3v3	not analysed	its mRNA-seq runs hold 5 reads each in SRA/ENA (only circRNA-seq and miRNA-seq data deposited), found 2026-11-16: not used
 PRJNA770060__c1	PRJNA770060	Mus musculus	HIP	Amyloid	3v3	FASTQ	in the FASTQ run list; quantified by the FASTQ notebooks, assembled in the next main run
-GSE171095__c1	GSE171095	Mus musculus	CTX+HIP	Amyloid	4v4	FASTQ	in the FASTQ run list; quantified by the FASTQ notebooks, assembled in the next main run
-GSE171095__c2	GSE171095	Mus musculus	CTX+HIP	Combined	4v4	FASTQ	in the FASTQ run list; quantified by the FASTQ notebooks, assembled in the next main run
-PRJEB47890__c1	PRJEB47890	Mus musculus	CTX	Amyloid	3v3	FASTQ	in the FASTQ run list; quantified by the FASTQ notebooks, assembled in the next main run
-PRJEB47890__c2	PRJEB47890	Mus musculus	HIP	Amyloid	3v3	FASTQ	in the FASTQ run list; quantified by the FASTQ notebooks, assembled in the next main run
+GSE171095__c1	GSE171095	Mus musculus	CTX+HIP	Amyloid	4v4	not analysed	10x single-cell libraries (runs of 8, 28 and 91 bp; 5-12 % mapped as bulk), found 2026-11-16: not bulk RNA-seq, not used
+GSE171095__c2	GSE171095	Mus musculus	CTX+HIP	Combined	4v4	not analysed	10x single-cell libraries (runs of 8, 28 and 91 bp; 5-12 % mapped as bulk), found 2026-11-16: not bulk RNA-seq, not used
+PRJEB47890__c1	PRJEB47890	Mus musculus	CTX	Amyloid	3v3	FASTQ	in the FASTQ run list (ENA has only the submitted FASTQ files: their links used since 2026-11-16)
+PRJEB47890__c2	PRJEB47890	Mus musculus	HIP	Amyloid	3v3	FASTQ	in the FASTQ run list (ENA has only the submitted FASTQ files: their links used since 2026-11-16)
 PRJEB47890__c3	PRJEB47890	Mus musculus	CTX	Tau	6v3	FASTQ	in the FASTQ run list; quantified by the FASTQ notebooks, assembled in the next main run
 PRJNA1073040__c1	PRJNA1073040	Mus musculus	HIP	Amyloid	9v9	FASTQ	in the FASTQ run list; quantified by the FASTQ notebooks, assembled in the next main run
 E-MTAB-6772__c1	E-MTAB-6772	Mus musculus	HIP	Amyloid	3v3	C4g (ArrayExpress)	code ready 2026-11-15; built in the next main run

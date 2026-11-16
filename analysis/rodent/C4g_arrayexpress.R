@@ -9,15 +9,19 @@
 #   All samples of a record used in any of its cells are normalised together; probes -> genes by the highest mean (MaxMean).
 # Samples, groups and files: extra_sources/arrayexpress/AE_samples.tsv (built from the SDRFs by C4g_arrayexpress.py --sheet).
 # Files are downloaded from the BioStudies FTP into ~/ndad_data/raw/<record>/. A failure costs only the cells of that record.
-# Run after C4g_arrayexpress.py, from the repository root:   Rscript analysis/rodent/C4g_arrayexpress.R [--resume]
+# Run after C4g_arrayexpress.py, from the repository root:   Rscript analysis/rodent/C4g_arrayexpress.R [--resume] [--record E-MTAB-2121]
+# (the main driver runs one R process per record, so that a crash in one record does not lose the others)
 # Output: rows added to analysis/rodent/C4g_cells.tsv (rows of these cells are replaced, other rows kept).
 suppressPackageStartupMessages({ library(limma); library(data.table) })
 args <- commandArgs(trailingOnly = FALSE)
 here <- dirname(normalizePath(sub("^--file=", "", args[grep("^--file=", args)])))
-resume <- "--resume" %in% commandArgs(trailingOnly = TRUE)
+targs <- commandArgs(trailingOnly = TRUE)
+resume <- "--resume" %in% targs
+only <- if ("--record" %in% targs) targs[which(targs == "--record") + 1] else ""  # one record per R process (a crash costs one record)
 raw <- path.expand("~/ndad_data/raw"); out <- path.expand("~/ndad_data/cells")
 A <- fread(file.path(here, "extra_sources/arrayexpress/AE_samples.tsv"), colClasses = "character")
 A <- A[Kind %in% c("agilent", "affy", "illumina")]
+if (only != "") A <- A[Record == only]
 PLATFORM <- c(agilent = "A-MEXP-2171 (Agilent single-colour)", affy = "A-GEOD-11533 = GPL11533 (Affymetrix Mouse Gene 1.1 ST)",
               illumina = "A-MEXP-932 (Illumina; GenomeStudio probe tables)")
 
@@ -26,11 +30,23 @@ ae_url <- function(acc, f) {  # E-MTAB-1937 -> .../E-MTAB-/937/E-MTAB-1937/Files
   sprintf("https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/%03d/%s/Files/%s", n %% 1000, acc, f)
 }
 fetch <- function(url, dest) {
-  if (!file.exists(dest) || file.size(dest) == 0) for (i in 1:5) {
-    if (system2("curl", c("-sS", "-L", "-f", "--retry", "5", "--connect-timeout", "30", "-o", shQuote(dest), shQuote(url))) == 0) break
-    Sys.sleep(5 * i)
+  # the 2026-11-15 run got 403 / empty replies from the EBI server and a truncated CEL file then crashed R (segfault in affyio):
+  # each file goes to <dest>.part, is checked against the server's Content-Length and only then renamed
+  size_of <- function() {
+    h <- tryCatch(system2("curl", c("-sS", "-L", "-I", "--connect-timeout", "30", shQuote(url)), stdout = TRUE, stderr = FALSE), error = function(e) "")
+    v <- suppressWarnings(as.numeric(sub("(?i)^content-length:\\s*", "", grep("(?i)^content-length:", h, value = TRUE, perl = TRUE), perl = TRUE)))
+    if (length(v)) tail(v, 1) else NA
   }
-  file.exists(dest) && file.size(dest) > 0
+  if (file.exists(dest) && file.size(dest) > 0) return(TRUE)
+  part <- paste0(dest, ".part")
+  for (i in 1:6) {
+    unlink(part)
+    ok <- system2("curl", c("-sS", "-L", "-f", "--retry", "3", "--connect-timeout", "30", "-o", shQuote(part), shQuote(url))) == 0
+    want <- size_of()
+    if (ok && file.exists(part) && file.size(part) > 0 && (is.na(want) || file.size(part) == want)) { file.rename(part, dest); return(TRUE) }
+    Sys.sleep(20 * i)
+  }
+  unlink(part); FALSE
 }
 
 gpl_map <- function(gpl) {  # probe ID -> gene label from the GEO platform table (the C4b function, reduced to the columns used here)

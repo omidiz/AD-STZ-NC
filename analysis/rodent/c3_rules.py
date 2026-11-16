@@ -222,8 +222,8 @@ R("GSE149248", 1, C=r"^(?=.*non-transgenic)(?=.*non-treated)", K=r"^(?=.*APP/PS1
 for k, src in ((1, "ventral tegmental area"), (2, "nucleus accumbens core"), (3, "nucleus accumbens shell")):
     R("GSE157726", k, W=src, C=r"treatment: saline", K=r"treatment: nicotine", note="F1 reciprocal crosses; sex and prep-batch covariates")
 R("GSE161904", 1, C=r"_Cortex_WT", K=r"_Cortex_3xTgAD", note="2/7/8/11/14 mo")
-R("GSE171095", 1, fastq=True, C=r"^WTV_", K=r"^TGV_", note="SAM arms not used; the GEO per-sample tables were skipped in C4a -> counts from FASTQ (changed 2026-11-15)")
-R("GSE171095", 2, fastq=True, C=r"^WV[FM]", K=r"^dV[FM]", note="sex covariate; counts from FASTQ (changed 2026-11-15)")
+R("GSE171095", 1, drop=True, C=r"^WTV_", K=r"^TGV_", note="10x single-cell libraries (per sample three runs of 8, 28 and 91 bp: index, barcode+UMI, cDNA; 5-12 % mapped as bulk): not bulk RNA-seq, not in the DE meta-analysis (2026-11-16)")
+R("GSE171095", 2, drop=True, C=r"^WV[FM]", K=r"^dV[FM]", note="10x single-cell libraries (per sample three runs of 8, 28 and 91 bp: index, barcode+UMI, cDNA; 5-12 % mapped as bulk): not bulk RNA-seq, not in the DE meta-analysis (2026-11-16)")
 R("GSE181547", 1, C=r"^(C57BL/6J|DBA/2J) chronic saline", K=r"^(C57BL/6J|DBA/2J) chronic nicotine", note="strain covariate")
 R("GSE181547", 2, C=r"withdrawal (saline|slaine)", K=r"withdrawal nicotine", note="'slaine' = saline (typo in GEO)")
 R("GSE185407", 1, C=r"^Male_NonTg_Vehicle", K=r"^Male_Tg_Vehicle", note="NovaSeq (GPL24247) male subset; antibiotic arms not used")

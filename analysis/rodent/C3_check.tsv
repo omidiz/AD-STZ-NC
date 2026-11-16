@@ -146,8 +146,8 @@ GSE110741	1	Primary-eligible	HIP	24v24	24v24	24v22	OK	count file lacks 2 APP-TG 
 GSE110741	2	Primary-eligible	HIP	24v24	24v24	24v24	OK	
 GSE135999	1	Primary-eligible	CTX	6v7	6v7	6v7	OK	nicotinamide riboside arms not used
 GSE135999	2	Primary-eligible	HIP	6v7	6v7	6v7	OK	
-GSE171095	1	Primary-eligible	CTX+HIP	4v4	4v4	4v4	FASTQ	SAM arms not used; the GEO per-sample tables were skipped in C4a -> counts from FASTQ (changed 2026-11-15)
-GSE171095	2	Primary-eligible	CTX+HIP	4v4	4v4	4v4	FASTQ	sex covariate; counts from FASTQ (changed 2026-11-15)
+GSE171095	1	Primary-eligible	CTX+HIP	4v4			DROPPED	10x single-cell libraries (per sample three runs of 8, 28 and 91 bp: index, barcode+UMI, cDNA; 5-12 % mapped as bulk): not bulk RNA-seq, not in the DE meta-analysis (2026-11-16)
+GSE171095	2	Primary-eligible	CTX+HIP	4v4			DROPPED	10x single-cell libraries (per sample three runs of 8, 28 and 91 bp: index, barcode+UMI, cDNA; 5-12 % mapped as bulk): not bulk RNA-seq, not in the DE meta-analysis (2026-11-16)
 GSE197591	1	Primary-eligible	HIP	33v32	33v32	33v32	OK	C5aR1-KO and C5a-GFAP arms not used; age and sex as covariates
 GSE197591	2	Primary-eligible	CTX	33v32	33v32	33v32	OK	
 GSE261698	1	Primary-eligible	CTX	23v24	23v24	23v24	OK	12 circadian time points (time covariate); aged arm not used

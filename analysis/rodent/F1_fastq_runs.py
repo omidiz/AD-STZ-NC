@@ -44,7 +44,7 @@ TITLE.update({
     "PRJNA1471440": ("PRJNA1471440", [(1, "case", r"^APP-GFP-\d+ \|"), (1, "control", r"^WT-GFP-\d+ \|")]),  # AAV-GFP arms
     "PRJNA482728": ("PRJNA482728", [(1, "case", r"^young_Tg_NaCl_"), (1, "control", r"^young_nTg_NaCl_")]),  # young placebo arm only
     "PRJNA638746": ("PRJNA638746", [(1, "case", r"^APP/PS1-MEM-\d+ \|"), (1, "control", r"^WT-MEM-\d+ \|")]),  # medium-injected arms
-    "PRJNA712946": ("PRJNA712946", [(1, "case", r"^[AB]\d+ \|.*: mRNA-seq"), (1, "control", r"^C\d+ \|.*: mRNA-seq")]),  # mRNA libraries only; the third model sample is named B2
+    # PRJNA712946: not used (2026-11-16): its mRNA-seq runs hold 5 reads each in SRA/ENA; only circRNA-seq and miRNA-seq data are there
     "PRJNA770060": ("PRJNA770060", [(1, "case", r"^ADNS_LncRNA_"), (1, "control", r"^WT_LncRNA_")]),  # saline arm; rRNA-depleted libraries
     "PRJNA1073040": ("PRJNA1073040", [(1, "case", r"\dmo-5FAD-\d+$"), (1, "control", r"\dmo-CTL-\d+$")]),  # one BioSample per age: by run
     "PRJDB40931": ("PRJDB40931", [(1, "case", r"\| RNAseq_AD_\d"), (1, "control", r"\| RNAseq_WT_\d")]),  # MeRIP libraries not used

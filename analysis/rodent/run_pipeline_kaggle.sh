@@ -106,7 +106,9 @@ $RS analysis/rodent/C4b_arrays.R --resume > "$LOG/c4b.log" 2>&1; tail -10 "$LOG/
 
 step "C4g ArrayExpress array cells (6 primary AD-model cells outside GEO; added 2026-11-15)"
 python analysis/rodent/C4g_arrayexpress.py > "$LOG/c4g.log" 2>&1; tail -4 "$LOG/c4g.log"
-$RS analysis/rodent/C4g_arrayexpress.R --resume >> "$LOG/c4g.log" 2>&1; tail -8 "$LOG/c4g.log"
+for rec in E-MTAB-1937 E-MTAB-2121 E-MTAB-6772; do  # one R process per record: a crash (e.g. a bad CEL file) costs one record only
+  $RS analysis/rodent/C4g_arrayexpress.R --resume --record $rec >> "$LOG/c4g.log" 2>&1; tail -3 "$LOG/c4g.log"
+done
 $RS analysis/rodent/C4h_gse35210.R >> "$LOG/c4g.log" 2>&1; tail -2 "$LOG/c4g.log"  # GSE35210, two-colour slides
 
 step "C4e gene symbols of the table rows (for the gene-set tests in C5)"

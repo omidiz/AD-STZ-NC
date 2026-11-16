@@ -31,8 +31,18 @@ row <- tryCatch({
     if (!file.exists(gz)) stop("GPR file missing: ", basename(gz))
     system2("gunzip", c("-kf", shQuote(gz)))
   }
-  RG <- read.maimages(gpr, source = "genepix",
-                      columns = list(R = "F633 Median", G = "F543 Median", Rb = "B633 Median", Gb = "B543 Median"), verbose = FALSE)
+  # read.maimages cannot read these files: every data line ends with an extra tab, so read.table takes the first column (Block) as
+  # row names and stops on duplicates (test run of 2026-11-15). The files are read with fread: ATF line 2 gives the header length.
+  rd <- lapply(gpr, function(f) {
+    nh <- as.integer(strsplit(readLines(f, n = 2)[2], "\t")[[1]][1])
+    d <- fread(f, skip = 2 + nh, sep = "\t", header = TRUE, fill = TRUE, quote = "\"",
+               select = c("Block", "Column", "Row", "ID", "F633 Median", "F543 Median", "B633 Median", "B543 Median"))
+    d[order(Block, Row, Column)]
+  })
+  if (length(unique(sapply(rd, nrow))) != 1 || !all(sapply(rd, function(d) identical(d$ID, rd[[1]]$ID)))) stop("GPR files differ in layout")
+  m <- function(col) sapply(rd, function(d) as.numeric(d[[col]]))
+  RG <- new("RGList", list(R = m("F633 Median"), G = m("F543 Median"), Rb = m("B633 Median"), Gb = m("B543 Median"),
+                           genes = data.frame(ID = rd[[1]]$ID, stringsAsFactors = FALSE)))
   MA <- normalizeBetweenArrays(normalizeWithinArrays(backgroundCorrect(RG, method = "normexp", offset = 50), method = "loess"),
                                method = "Aquantile")
   E <- cbind(MA$A + MA$M / 2, MA$A - MA$M / 2)  # log2 Cy5 (R), log2 Cy3 (G)
