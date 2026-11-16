@@ -1,9 +1,9 @@
-mouse__BRAIN__AD__AD-all                      k=168  genes= 15408  FDR<0.05: 11205
+mouse__BRAIN__AD__AD-all                      k=176  genes= 15440  FDR<0.05: 11232
 mouse__BRAIN__AD__Abeta-inj                   k=  2  genes= 15533  FDR<0.05: 2
-mouse__BRAIN__AD__Amyloid                     k=113  genes= 15313  FDR<0.05: 9898
+mouse__BRAIN__AD__Amyloid                     k=120  genes= 15396  FDR<0.05: 9972
 mouse__BRAIN__AD__Combined                    k= 18  genes= 15653  FDR<0.05: 5904
 mouse__BRAIN__AD__ICV-STZ                     k=  1  genes= 20243  FDR<0.05: 127
-mouse__BRAIN__AD__Tau                         k= 38  genes= 15719  FDR<0.05: 10676
+mouse__BRAIN__AD__Tau                         k= 39  genes= 15591  FDR<0.05: 10581
 mouse__BRAIN__AD__Tau-seed                    k=  3  genes= 14719  FDR<0.05: 1
 mouse__BRAIN__NIC__chronic                    k=  9  genes= 16308  FDR<0.05: 0
 mouse__BRAIN__NIC__withdrawal                 k=  4  genes= 18597  FDR<0.05: 7

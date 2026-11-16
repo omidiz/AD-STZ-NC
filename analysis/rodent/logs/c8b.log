@@ -6,7 +6,7 @@ mouse__CA2__AD__Amyloid                       sets= 404  axes p<0.05: 0  KEGG+ha
 mouse__CB__AD__Amyloid                        sets= 389  axes p<0.05: 0  KEGG+hallmark FDR<0.05: 1
 mouse__CB__AD__Tau                            sets= 399  axes p<0.05: 0  KEGG+hallmark FDR<0.05: 37
 mouse__CTX__AD__Abeta-inj                     sets= 404  axes p<0.05: 0  KEGG+hallmark FDR<0.05: 0
-mouse__CTX__AD__Amyloid                       sets= 402  axes p<0.05: 3  KEGG+hallmark FDR<0.05: 225
+mouse__CTX__AD__Amyloid                       sets= 402  axes p<0.05: 3  KEGG+hallmark FDR<0.05: 239
 mouse__CTX__AD__Combined                      sets= 404  axes p<0.05: 0  KEGG+hallmark FDR<0.05: 0
 mouse__CTX__AD__Tau                           sets= 403  axes p<0.05: 0  KEGG+hallmark FDR<0.05: 20
 mouse__CTX+HIP__AD__Amyloid                   sets= 404  axes p<0.05: 0  KEGG+hallmark FDR<0.05: 0
@@ -22,7 +22,7 @@ mouse__HIP__AD__Abeta-inj                     sets= 404  axes p<0.05: 1  KEGG+ha
 mouse__HIP__AD__Amyloid                       sets= 402  axes p<0.05: 3  KEGG+hallmark FDR<0.05: 275
 mouse__HIP__AD__Combined                      sets= 404  axes p<0.05: 2  KEGG+hallmark FDR<0.05: 65
 mouse__HIP__AD__ICV-STZ                       sets= 404  axes p<0.05: 0  KEGG+hallmark FDR<0.05: 0
-mouse__HIP__AD__Tau                           sets= 403  axes p<0.05: 4  KEGG+hallmark FDR<0.05: 262
+mouse__HIP__AD__Tau                           sets= 403  axes p<0.05: 4  KEGG+hallmark FDR<0.05: 263
 mouse__HIP__AD__Tau-seed                      sets= 402  axes p<0.05: 1  KEGG+hallmark FDR<0.05: 0
 mouse__HIP__NIC__Nic-CPP                      sets= 400  axes p<0.05: 0  KEGG+hallmark FDR<0.05: 0
 mouse__HIP__NIC__Nic-withdrawal               sets= 402  axes p<0.05: 0  KEGG+hallmark FDR<0.05: 0
@@ -30,6 +30,7 @@ mouse__HIP+CTX__AD__Amyloid                   sets= 400  axes p<0.05: 1  KEGG+ha
 mouse__INS__AD__Combined                      sets= 404  axes p<0.05: 0  KEGG+hallmark FDR<0.05: 0
 mouse__IPN__NIC__Nic-repeated                 sets= 404  axes p<0.05: 1  KEGG+hallmark FDR<0.05: 0
 mouse__IPN__NIC__Nic-withdrawal               sets= 404  axes p<0.05: 0  KEGG+hallmark FDR<0.05: 0
+mouse__LC__AD__Amyloid                        sets= 404  axes p<0.05: 0  KEGG+hallmark FDR<0.05: 0
 mouse__MHb__NIC__Nic-repeated                 sets= 403  axes p<0.05: 0  KEGG+hallmark FDR<0.05: 0
 mouse__MHb__NIC__Nic-withdrawal               sets= 404  axes p<0.05: 0  KEGG+hallmark FDR<0.05: 0
 mouse__NAc__NIC__Nic-CPP                      sets= 399  axes p<0.05: 2  KEGG+hallmark FDR<0.05: 0
@@ -49,6 +50,7 @@ mouse__STR__AD__Amyloid                       sets= 403  axes p<0.05: 0  KEGG+ha
 mouse__STR__NIC__Nic-CPP                      sets= 399  axes p<0.05: 1  KEGG+hallmark FDR<0.05: 0
 mouse__STR__NIC__Nic-withdrawal               sets= 398  axes p<0.05: 0  KEGG+hallmark FDR<0.05: 0
 mouse__SVZ__AD__Combined                      sets= 404  axes p<0.05: 0  KEGG+hallmark FDR<0.05: 0
+mouse__THAL__AD__Amyloid                      sets= 401  axes p<0.05: 0  KEGG+hallmark FDR<0.05: 0
 mouse__VTA__NIC__Nic-CPP                      sets= 404  axes p<0.05: 0  KEGG+hallmark FDR<0.05: 0
 mouse__VTA__NIC__Nic-withdrawal               sets= 404  axes p<0.05: 0  KEGG+hallmark FDR<0.05: 0
 mouse__WB__AD__Amyloid                        sets= 404  axes p<0.05: 0  KEGG+hallmark FDR<0.05: 102
@@ -76,13 +78,13 @@ mouse__HIP__NIC__Nic-CPP__x__Abeta-inj                               axes min p_
 mouse__HIP__NIC__Nic-CPP__x__Amyloid                                 axes min p_conj=0.344  sets FDR<0.05:   0  rho=-0.102
 mouse__HIP__NIC__Nic-CPP__x__Combined                                axes min p_conj=0.344  sets FDR<0.05:   0  rho=-0.076
 mouse__HIP__NIC__Nic-CPP__x__ICV-STZ                                 axes min p_conj=0.455  sets FDR<0.05:   0  rho=-0.293
-mouse__HIP__NIC__Nic-CPP__x__Tau                                     axes min p_conj=0.344  sets FDR<0.05:   0  rho=-0.114
+mouse__HIP__NIC__Nic-CPP__x__Tau                                     axes min p_conj=0.344  sets FDR<0.05:   0  rho=-0.112
 mouse__HIP__NIC__Nic-CPP__x__Tau-seed                                axes min p_conj=0.374  sets FDR<0.05:   0  rho=-0.112
 mouse__HIP__NIC__Nic-withdrawal__x__Abeta-inj                        axes min p_conj=0.706  sets FDR<0.05:   0  rho=0.062
-mouse__HIP__NIC__Nic-withdrawal__x__Amyloid                          axes min p_conj=0.314  sets FDR<0.05:   0  rho=0.166
+mouse__HIP__NIC__Nic-withdrawal__x__Amyloid                          axes min p_conj=0.314  sets FDR<0.05:   0  rho=0.160
 mouse__HIP__NIC__Nic-withdrawal__x__Combined                         axes min p_conj=0.314  sets FDR<0.05:   0  rho=0.162
 mouse__HIP__NIC__Nic-withdrawal__x__ICV-STZ                          axes min p_conj=0.46  sets FDR<0.05:   0  rho=-0.015
-mouse__HIP__NIC__Nic-withdrawal__x__Tau                              axes min p_conj=0.647  sets FDR<0.05:   0  rho=0.203
+mouse__HIP__NIC__Nic-withdrawal__x__Tau                              axes min p_conj=0.668  sets FDR<0.05:   0  rho=0.208
 mouse__HIP__NIC__Nic-withdrawal__x__Tau-seed                         axes min p_conj=0.314  sets FDR<0.05:   0  rho=0.136
 mouse__PFC__NIC__Nic-CPP__x__Amyloid                                 axes min p_conj=0.303  sets FDR<0.05:   0  rho=-0.173
 mouse__PFC__NIC__Nic-CPP__x__Combined                                axes min p_conj=0.209  sets FDR<0.05:   0  rho=-0.006

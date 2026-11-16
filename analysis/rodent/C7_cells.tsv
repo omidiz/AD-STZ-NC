@@ -24,22 +24,25 @@ GSE140286__c1	mouse__CTX__AD__Amyloid	CTX	Amyloid	GSE140286	voom	14.93	19970	185
 GSE135999__c1	mouse__CTX__AD__Amyloid	CTX	Amyloid	GSE135999	limma-trend	12.92	20648	20143	0.976	yes	
 GSE113141__c1	mouse__CTX__AD__Amyloid	CTX	Amyloid	GSE113141	limma-trend	12	21275	20707	0.973	yes	
 GSE132177__c1	mouse__CTX__AD__Amyloid	CTX	Amyloid	GSE132177	voom	12	17961	17813	0.992	yes	
-GSE104514__c1	mouse__CTX__AD__Amyloid	CTX	Amyloid	GSE104514	limma-trend	12	18131	17823	0.983	yes	
 GSE236683__c1	mouse__CTX__AD__Amyloid	CTX	Amyloid	GSE236683	voom	12	17867	17712	0.991	yes	
+GSE104514__c1	mouse__CTX__AD__Amyloid	CTX	Amyloid	GSE104514	limma-trend	12	18131	17823	0.983	yes	
+GSE119756__c1	mouse__CTX__AD__Amyloid	CTX	Amyloid	GSE119756	limma-trend	10.91	24042	17010	0.708	yes	
 GSE348644__c1	mouse__CTX__AD__Amyloid	CTX	Amyloid	GSE348644	voom	10.91	16748	16569	0.989	yes	
 GSE246244__c1	mouse__CTX__AD__Amyloid	CTX	Amyloid	GSE246244	voom	10.91	9940	9905	0.996	yes	
-GSE119756__c1	mouse__CTX__AD__Amyloid	CTX	Amyloid	GSE119756	limma-trend	10.91	24042	17010	0.708	yes	
+GSE296886__c1	mouse__CTX__AD__Amyloid	CTX	Amyloid	GSE296886	limma-trend (quantile)	10	21487	21093	0.982	yes	
 GSE270100__c1	mouse__CTX__AD__Amyloid	CTX	Amyloid	GSE270100	voom	10	15861	15847	0.999	yes	
 GSE272693__c1	mouse__CTX__AD__Amyloid	CTX	Amyloid	Crnic-T21-atlas (GSE272851)	voom	8.89	15602	15517	0.995	yes	
 GSE272690__c1	mouse__CTX__AD__Amyloid	CTX	Amyloid	Crnic-T21-atlas (GSE272851)	voom	8	16473	16377	0.994	no	second cell of the same study
+GSE134151__c1	mouse__CTX__AD__Amyloid	CTX	Amyloid	GSE134151	voom	8	18624	18454	0.991	yes	
 GSE272662__c1	mouse__CTX__AD__Amyloid	CTX	Amyloid	Crnic-T21-atlas (GSE272851)	voom	8	15914	15822	0.994	no	second cell of the same study
-GSE216081__c1	mouse__CTX__AD__Amyloid	CTX	Amyloid	GSE216081	voom	6	16001	15758	0.985	yes	
-GSE92926__c2	mouse__CTX__AD__Amyloid	CTX	Amyloid	GSE92926	limma-trend	6	18692	18288	0.978	yes	
-GSE316829__c1	mouse__CTX__AD__Amyloid	CTX	Amyloid	GSE316829	voom	6	17074	16765	0.982	yes	
-GSE314708__c1	mouse__CTX__AD__Amyloid	CTX	Amyloid	GSE314708	voom	6	15824	15736	0.994	yes	
-GSE184855__c1	mouse__CTX__AD__Amyloid	CTX	Amyloid	GSE184855	voom	6	16008	15915	0.994	yes	
+GSE220012__c1	mouse__CTX__AD__Amyloid	CTX	Amyloid	ENCODE-Wold-5xFAD/CAST	voom	8	18464	18221	0.987	yes	
 GSE77373__c1	mouse__CTX__AD__Amyloid	CTX	Amyloid	GSE77373	limma-trend	6	16385	16298	0.995	yes	
+GSE316829__c1	mouse__CTX__AD__Amyloid	CTX	Amyloid	GSE316829	voom	6	17074	16765	0.982	yes	
+GSE184855__c1	mouse__CTX__AD__Amyloid	CTX	Amyloid	GSE184855	voom	6	16008	15915	0.994	yes	
+GSE216081__c1	mouse__CTX__AD__Amyloid	CTX	Amyloid	GSE216081	voom	6	16001	15758	0.985	yes	
+GSE314708__c1	mouse__CTX__AD__Amyloid	CTX	Amyloid	GSE314708	voom	6	15824	15736	0.994	yes	
 GSE206562__c1	mouse__CTX__AD__Amyloid	CTX	Amyloid	GSE206562	voom	6	21610	9049	0.419	yes	
+GSE92926__c2	mouse__CTX__AD__Amyloid	CTX	Amyloid	GSE92926	limma-trend	6	18692	18288	0.978	yes	
 GSE226053__c1	mouse__CTX__AD__Amyloid	CTX	Amyloid	GSE226053	voom	5.33	16621	16357	0.984	yes	
 GSE217885__c1	mouse__CTX__AD__Amyloid	CTX	Amyloid	GSE217885	voom	4.8	17523	17372	0.991	yes	
 GSE87550__c1	mouse__CTX__AD__Amyloid	CTX	Amyloid	GSE87550	voom	4	33289	16368	0.492	yes	
@@ -83,6 +86,8 @@ GSE110741__c1	mouse__HIP__AD__Amyloid	HIP	Amyloid	GSE110741	voom	48	16350	16230	
 GSE64398__c1	mouse__HIP__AD__Amyloid	HIP	Amyloid	Matarin-Salih TASTPM/TAU (GSE64398, GSE137313)	limma-trend	39.02	9549	9181	0.961	yes	
 GSE304521__c1	mouse__HIP__AD__Amyloid	HIP	Amyloid	GSE304521	voom	32	20916	20736	0.991	yes	
 GSE85162__c2	mouse__HIP__AD__Amyloid	HIP	Amyloid	GSE85162	limma-trend	30	13320	13256	0.995	yes	
+GSE116199__c1	mouse__HIP__AD__Amyloid	HIP	Amyloid	GSE116199	voom	28.97	16043	15942	0.994	yes	
+GSE164461__c1	mouse__HIP__AD__Amyloid	HIP	Amyloid	GSE164461	voom	28.97	19175	19001	0.991	yes	
 GSE167739__c1	mouse__HIP__AD__Amyloid	HIP	Amyloid	GSE167739	voom	24	18672	15245	0.816	yes	
 GSE31624__c1	mouse__HIP__AD__Amyloid	HIP	Amyloid	GSE31624	limma-trend	22	16114	15919	0.988	yes	
 GSE347042__c1	mouse__HIP__AD__Amyloid	HIP	Amyloid	GSE347042	voom	21.82	20485	20381	0.995	yes	
@@ -91,56 +96,59 @@ GSE74437__c2	mouse__HIP__AD__Amyloid	HIP	Amyloid	GSE74437	limma-trend	18.53	9981
 GSE198226__c2	mouse__HIP__AD__Amyloid	HIP	Amyloid	GSE198226	voom	18	16954	16575	0.978	yes	
 GSE242902__c1	mouse__HIP__AD__Amyloid	HIP	Amyloid	GSE242902	limma-trend	18	21886	21237	0.97	yes	
 GSE149243__c1	mouse__HIP__AD__Amyloid	HIP	Amyloid	GSE149243	voom	16.94	15550	15455	0.994	yes	
-GSE290076__c2	mouse__HIP__AD__Amyloid	HIP	Amyloid	GSE290076	voom	16	12371	12335	0.997	yes	
-GSE266470__c1	mouse__HIP__AD__Amyloid	HIP	Amyloid	GSE266470	voom	16	16029	15908	0.992	yes	
 GSE36237__c1	mouse__HIP__AD__Amyloid	HIP	Amyloid	GSE36237	limma-trend	16	16184	15986	0.988	yes	
+GSE266470__c1	mouse__HIP__AD__Amyloid	HIP	Amyloid	GSE266470	voom	16	16029	15908	0.992	yes	
+GSE290076__c2	mouse__HIP__AD__Amyloid	HIP	Amyloid	GSE290076	voom	16	12371	12335	0.997	yes	
 GSE212972__c1	mouse__HIP__AD__Amyloid	HIP	Amyloid	GSE212972	limma-trend	14.4	20545	20006	0.974	yes	
 GSE231604__c1	mouse__HIP__AD__Amyloid	HIP	Amyloid	GSE231604	voom	13.71	15209	15164	0.997	yes	
-GSE111737__c1	mouse__HIP__AD__Amyloid	HIP	Amyloid	GSE111737	limma-trend	12.92	20171	19683	0.976	yes	
 GSE135999__c2	mouse__HIP__AD__Amyloid	HIP	Amyloid	GSE135999	limma-trend	12.92	20636	20133	0.976	yes	
-GSE113141__c2	mouse__HIP__AD__Amyloid	HIP	Amyloid	GSE113141	limma-trend	12	20359	19840	0.975	yes	
+GSE111737__c1	mouse__HIP__AD__Amyloid	HIP	Amyloid	GSE111737	limma-trend	12.92	20171	19683	0.976	yes	
 GSE153109__c1	mouse__HIP__AD__Amyloid	HIP	Amyloid	GSE153109	voom	12	17433	17184	0.986	yes	
+GSE113141__c2	mouse__HIP__AD__Amyloid	HIP	Amyloid	GSE113141	limma-trend	12	20359	19840	0.975	yes	
 GSE277245__c1	mouse__HIP__AD__Amyloid	HIP	Amyloid	GSE277245	voom	12	19635	19462	0.991	yes	
-GSE300348__c1	mouse__HIP__AD__Amyloid	HIP	Amyloid	GSE300348	voom	10.91	18595	18445	0.992	yes	
 GSE144746__c1	mouse__HIP__AD__Amyloid	HIP	Amyloid	GSE144746	voom	10.91	16322	16218	0.994	yes	
+GSE300348__c1	mouse__HIP__AD__Amyloid	HIP	Amyloid	GSE300348	voom	10.91	18595	18445	0.992	yes	
 GSE186710__c1	mouse__HIP__AD__Amyloid	HIP	Amyloid	GSE186710	voom	10.67	18680	18359	0.983	yes	
-GSE235489__c1	mouse__HIP__AD__Amyloid	HIP	Amyloid	GSE235489	voom	10	15661	15523	0.991	yes	
-GSE104424__c1	mouse__HIP__AD__Amyloid	HIP	Amyloid	GSE104424	voom	10	16971	16750	0.987	yes	
 GSE248245__c1	mouse__HIP__AD__Amyloid	HIP	Amyloid	GSE248245	voom	10	17544	17356	0.989	yes	
-GSE115437__c1	mouse__HIP__AD__Amyloid	HIP	Amyloid	GSE115437	voom	9.6	14853	14773	0.995	yes	
+GSE104424__c1	mouse__HIP__AD__Amyloid	HIP	Amyloid	GSE104424	voom	10	16971	16750	0.987	yes	
+GSE235489__c1	mouse__HIP__AD__Amyloid	HIP	Amyloid	GSE235489	voom	10	15661	15523	0.991	yes	
 GSE271286__c1	mouse__HIP__AD__Amyloid	HIP	Amyloid	GSE271286	voom	9.6	18209	18077	0.993	yes	
-GSE67306__c1	mouse__HIP__AD__Amyloid	HIP	Amyloid	GSE67306	limma-trend	8.89	16307	16222	0.995	yes	
-GSE272694__c1	mouse__HIP__AD__Amyloid	HIP	Amyloid	Crnic-T21-atlas (GSE272851)	voom	8.89	15599	15519	0.995	yes	
+GSE115437__c1	mouse__HIP__AD__Amyloid	HIP	Amyloid	GSE115437	voom	9.6	14853	14773	0.995	yes	
 GSE14499__c2	mouse__HIP__AD__Amyloid	HIP	Amyloid	GSE14499	limma-trend	8.89	16255	16072	0.989	yes	
-GSE246244__c2	mouse__HIP__AD__Amyloid	HIP	Amyloid	GSE246244	voom	8	10195	10160	0.997	yes	
+GSE272694__c1	mouse__HIP__AD__Amyloid	HIP	Amyloid	Crnic-T21-atlas (GSE272851)	voom	8.89	15599	15519	0.995	yes	
+GSE67306__c1	mouse__HIP__AD__Amyloid	HIP	Amyloid	GSE67306	limma-trend	8.89	16307	16222	0.995	yes	
+GSE242751__c1	mouse__HIP__AD__Amyloid	HIP	Amyloid	GSE242751	voom	8	19327	19090	0.988	yes	
+GSE272663__c1	mouse__HIP__AD__Amyloid	HIP	Amyloid	Crnic-T21-atlas (GSE272851)	voom	8	16020	15937	0.995	no	second cell of the same study
 GSE243110__c1	mouse__HIP__AD__Amyloid	HIP	Amyloid	GSE243110	voom	8	17430	17271	0.991	yes	
 GSE306976__c1	mouse__HIP__AD__Amyloid	HIP	Amyloid	GSE306976	voom	8	17457	17274	0.99	yes	
-GSE272691__c1	mouse__HIP__AD__Amyloid	HIP	Amyloid	Crnic-T21-atlas (GSE272851)	voom	8	16373	16284	0.995	no	second cell of the same study
-GSE272663__c1	mouse__HIP__AD__Amyloid	HIP	Amyloid	Crnic-T21-atlas (GSE272851)	voom	8	16020	15937	0.995	no	second cell of the same study
-GSE242751__c1	mouse__HIP__AD__Amyloid	HIP	Amyloid	GSE242751	voom	8	19327	19090	0.988	yes	
 GSE245658__c1	mouse__HIP__AD__Amyloid	HIP	Amyloid	GSE245658	voom	8	17445	17319	0.993	yes	
+GSE134151__c2	mouse__HIP__AD__Amyloid	HIP	Amyloid	GSE134151	voom	8	19246	19054	0.99	yes	
 GSE217430__c1	mouse__HIP__AD__Amyloid	HIP	Amyloid	GSE217430	voom	8	18170	18060	0.994	yes	
+GSE246244__c2	mouse__HIP__AD__Amyloid	HIP	Amyloid	GSE246244	voom	8	10195	10160	0.997	yes	
 GSE52022__c1	mouse__HIP__AD__Amyloid	HIP	Amyloid	GSE52022	limma-trend	8	16247	16042	0.987	yes	
+E-MTAB-2067__c1	mouse__HIP__AD__Amyloid	HIP	Amyloid	E-MTAB-2067	limma-trend	8	3418	3247	0.95	yes	
+GSE272691__c1	mouse__HIP__AD__Amyloid	HIP	Amyloid	Crnic-T21-atlas (GSE272851)	voom	8	16373	16284	0.995	no	second cell of the same study
+GSE219384__c1	mouse__HIP__AD__Amyloid	HIP	Amyloid	ENCODE-Wold-5xFAD/CAST	voom	8	18673	18433	0.987	yes	
 GSE93678__c1	mouse__HIP__AD__Amyloid	HIP	Amyloid	GSE93678	voom	6.86	14921	13909	0.932	yes	
-GSE327752__c1	mouse__HIP__AD__Amyloid	HIP	Amyloid	GSE327752	voom	6	16519	16421	0.994	yes	
-GSE263411__c1	mouse__HIP__AD__Amyloid	HIP	Amyloid	GSE263411	voom	6	16484	16370	0.993	yes	
-GSE50521__c1	mouse__HIP__AD__Amyloid	HIP	Amyloid	GSE50521	limma-trend	6	79	77	0.975	no	fewer than 2000 rows mapped to genes
 GSE158995__c1	mouse__HIP__AD__Amyloid	HIP	Amyloid	GSE158995	voom	6	461	0	0.0	no	excluded: the deposited table holds circRNA back-splice counts (genomic coordinates), not gene counts
-GSE286035__c1	mouse__HIP__AD__Amyloid	HIP	Amyloid	GSE286035	voom	6	12952	12856	0.993	yes	
-GSE166393__c1	mouse__HIP__AD__Amyloid	HIP	Amyloid	GSE166393	voom	6	18060	18014	0.997	yes	
-GSE272744__c1	mouse__HIP__AD__Amyloid	HIP	Amyloid	GSE272744	voom	6	17737	17587	0.992	yes	
-GSE275435__c1	mouse__HIP__AD__Amyloid	HIP	Amyloid	GSE275435	voom	6	15296	15238	0.996	yes	
-GSE278571__c1	mouse__HIP__AD__Amyloid	HIP	Amyloid	GSE278571	voom	6	17415	17300	0.993	yes	
-GSE327618__c1	mouse__HIP__AD__Amyloid	HIP	Amyloid	GSE327618	voom	6	14258	14228	0.998	yes	
-GSE281343__c1	mouse__HIP__AD__Amyloid	HIP	Amyloid	GSE281343	voom	6	13937	13828	0.992	yes	
-GSE314708__c2	mouse__HIP__AD__Amyloid	HIP	Amyloid	GSE314708	voom	6	16083	15988	0.994	yes	
 GSE329819__c1	mouse__HIP__AD__Amyloid	HIP	Amyloid	GSE329819	voom	6	19329	19048	0.985	yes	
+GSE50521__c1	mouse__HIP__AD__Amyloid	HIP	Amyloid	GSE50521	limma-trend	6	79	77	0.975	no	fewer than 2000 rows mapped to genes
+GSE272744__c1	mouse__HIP__AD__Amyloid	HIP	Amyloid	GSE272744	voom	6	17737	17587	0.992	yes	
+GSE278571__c1	mouse__HIP__AD__Amyloid	HIP	Amyloid	GSE278571	voom	6	17415	17300	0.993	yes	
+GSE286035__c1	mouse__HIP__AD__Amyloid	HIP	Amyloid	GSE286035	voom	6	12952	12856	0.993	yes	
+GSE206562__c2	mouse__HIP__AD__Amyloid	HIP	Amyloid	GSE206562	voom	6	21514	8984	0.418	yes	
+GSE166393__c1	mouse__HIP__AD__Amyloid	HIP	Amyloid	GSE166393	voom	6	18060	18014	0.997	yes	
+GSE327752__c1	mouse__HIP__AD__Amyloid	HIP	Amyloid	GSE327752	voom	6	16519	16421	0.994	yes	
+GSE157161__c1	mouse__HIP__AD__Amyloid	HIP	Amyloid	GSE157161	limma-trend	6	18684	18266	0.978	yes	
 GSE145907__c1	mouse__HIP__AD__Amyloid	HIP	Amyloid	GSE145907	voom	6	14783	14766	0.999	yes	
 GSE152539__c1	mouse__HIP__AD__Amyloid	HIP	Amyloid	GSE152539	limma-trend	6	18679	18255	0.977	yes	
-GSE157161__c1	mouse__HIP__AD__Amyloid	HIP	Amyloid	GSE157161	limma-trend	6	18684	18266	0.978	yes	
-GSE206562__c2	mouse__HIP__AD__Amyloid	HIP	Amyloid	GSE206562	voom	6	21514	8984	0.418	yes	
 GSE290949__c1	mouse__HIP__AD__Amyloid	HIP	Amyloid	GSE290949	voom	6	16371	16337	0.998	yes	
+GSE263411__c1	mouse__HIP__AD__Amyloid	HIP	Amyloid	GSE263411	voom	6	16484	16370	0.993	yes	
+GSE314708__c2	mouse__HIP__AD__Amyloid	HIP	Amyloid	GSE314708	voom	6	16083	15988	0.994	yes	
+GSE275435__c1	mouse__HIP__AD__Amyloid	HIP	Amyloid	GSE275435	voom	6	15296	15238	0.996	yes	
 GSE296390__c1	mouse__HIP__AD__Amyloid	HIP	Amyloid	GSE296390	voom	6	12633	12611	0.998	yes	
+GSE281343__c1	mouse__HIP__AD__Amyloid	HIP	Amyloid	GSE281343	voom	6	13937	13828	0.992	yes	
+GSE327618__c1	mouse__HIP__AD__Amyloid	HIP	Amyloid	GSE327618	voom	6	14258	14228	0.998	yes	
 GSE184855__c2	mouse__HIP__AD__Amyloid	HIP	Amyloid	GSE184855	voom	4.8	16270	16174	0.994	yes	
 GSE217885__c2	mouse__HIP__AD__Amyloid	HIP	Amyloid	GSE217885	voom	4.8	17401	17255	0.992	yes	
 GSE1556__c1	mouse__HIP__AD__Amyloid	HIP	Amyloid	GSE1556	limma-trend	4	7021	6966	0.992	yes	
@@ -180,6 +188,7 @@ GSE250277__c1	mouse__HIP__AD__Tau	HIP	Tau	GSE250277	voom	8	17764	17632	0.993	yes
 GSE279334__c1	mouse__HIP__AD__Tau	HIP	Tau	GSE279334	voom	8	16375	16242	0.992	yes	
 GSE294816__c1	mouse__HIP__AD__Tau	HIP	Tau	GSE294816	voom	8	15876	15654	0.986	yes	
 GSE251888__c1	mouse__HIP__AD__Tau	HIP	Tau	GSE251888	voom	8	15114	15062	0.997	yes	
+E-MTAB-5078__c1	mouse__HIP__AD__Tau	HIP	Tau	E-MTAB-5078	limma-trend	6	25402	18398	0.724	yes	
 GSE103359__c1	mouse__HIP__AD__Tau	HIP	Tau	GSE103359	voom	4.8	16324	15635	0.958	yes	
 GSE169686__c1	mouse__HIP__AD__Tau-seed	HIP	Tau-seed	GSE169686	voom	66	18236	18085	0.992	yes	
 GSE294331__c1	mouse__HIP__AD__Tau-seed	HIP	Tau-seed	GSE294331	voom	6	14301	14281	0.999	yes	
@@ -193,6 +202,7 @@ GSE161904__c1	mouse__INS__AD__Combined	INS	Combined	GSE161904	voom	30	21998	2074
 GSE117069__c2	mouse__IPN__NIC__Nic-repeated	IPN	Nic-repeated	GSE117069	voom	10	17835	17686	0.992	yes	
 GSE117069__c5	mouse__IPN__NIC__Nic-withdrawal	IPN	Nic-withdrawal	GSE117069	voom	10	17837	17688	0.992	yes	
 GSE117069__c8	mouse__IPN__NIC__Nic-withdrawal	IPN	Nic-withdrawal	GSE117069	voom	4.8	15973	15870	0.994	no	second cell of the same study
+GSE283155__c1	mouse__LC__AD__Amyloid	LC	Amyloid	GSE283155	limma-trend (quantile)	6	23155	22917	0.99	yes	
 GSE117069__c1	mouse__MHb__NIC__Nic-repeated	MHb	Nic-repeated	GSE117069	voom	8	18242	18096	0.992	yes	
 GSE117069__c7	mouse__MHb__NIC__Nic-withdrawal	MHb	Nic-withdrawal	GSE117069	voom	10	18479	18328	0.992	yes	
 GSE117069__c4	mouse__MHb__NIC__Nic-withdrawal	MHb	Nic-withdrawal	GSE117069	voom	8	18262	18110	0.992	no	second cell of the same study
@@ -223,6 +233,7 @@ GSE167739__c3	mouse__STR__AD__Amyloid	STR	Amyloid	GSE167739	voom	24	18804	15314	
 PRJNA1533848__c4	mouse__STR__NIC__Nic-CPP	STR	Nic-CPP	Zhengzhou nicotine CPP (PRJNA1521358, PRJNA1533848)	voom	10	16593	16483	0.993	yes	
 PRJNA1533848__c8	mouse__STR__NIC__Nic-withdrawal	STR	Nic-withdrawal	Zhengzhou nicotine CPP (PRJNA1521358, PRJNA1533848)	voom	10.91	16706	16595	0.993	yes	
 GSE60460__c1	mouse__SVZ__AD__Combined	SVZ	Combined	GSE60460	limma-trend	8	17834	17576	0.986	yes	
+GSE134151__c3	mouse__THAL__AD__Amyloid	THAL	Amyloid	GSE134151	voom	8	18846	18667	0.991	yes	
 PRJNA1521358__c1	mouse__VTA__NIC__Nic-CPP	VTA	Nic-CPP	Zhengzhou nicotine CPP (PRJNA1521358, PRJNA1533848)	voom	10	17154	17035	0.993	yes	
 PRJNA1533848__c10	mouse__VTA__NIC__Nic-withdrawal	VTA	Nic-withdrawal	Zhengzhou nicotine CPP (PRJNA1521358, PRJNA1533848)	voom	10.91	17184	17066	0.993	yes	
 GSE131659__c1	mouse__WB__AD__Amyloid	WB	Amyloid	GSE131659	voom	92.99	20656	20211	0.978	yes	

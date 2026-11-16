@@ -1,4 +1,4 @@
-# Rodent arm: figures of the latest run (2026-11-14)
+# Rodent arm: figures of the latest run (2026-11-16)
 
 Descriptive figures made by `analysis/rodent/C9_report.py` from the tables of this run (C4a, C5, C5b, C7, C8, C8b). Main results are in the TSV tables of `analysis/rodent/`.
 

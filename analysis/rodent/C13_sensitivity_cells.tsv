@@ -52,6 +52,7 @@ rnaseq-only	GSE77373__c1	AD	mouse	CTX	Amyloid	GSE77373	limma-trend	ABS, NONLIT
 rnaseq-only	GSE53480__c1	AD	mouse	HIP	Tau	GSE53480	limma-trend	REGION	
 rnaseq-only	GSE56772__c1	AD	mouse	HIP	Tau	Polito rTg4510 (GSE56772/57528/57583)	limma-trend	AGE, INDUSTRY	
 rnaseq-only	GSE89979__c1	AD	mouse	HIP	Tau	GSE89979	limma-trend	AGE, INDUSTRY	
+rnaseq-only	E-MTAB-5078__c1	AD	mouse	HIP	Tau	E-MTAB-5078	limma-trend	BGMIS	
 rnaseq-only	GSE121264__c1	AD	mouse	CTX	Tau	GSE121264	limma-trend		
 rnaseq-only	GSE109055__c1	AD	mouse	HIP	Combined	GSE109055	limma-trend	ABS, AGE	
 rnaseq-only	GSE109055__c2	AD	mouse	CTX	Combined	GSE109055	limma-trend	ABS, AGE	
@@ -65,6 +66,7 @@ rnaseq-only	GSE146400__c1	AD	mouse	CTX	Abeta-inj	GSE146400	limma-trend	LABEL, IN
 rnaseq-only	GSE212972__c1	AD	mouse	HIP	Amyloid	GSE212972	limma-trend	AGE	
 rnaseq-only	GSE234109__c1	AD	mouse	CTX	Abeta-inj	GSE234109	limma-trend	INDUSTRY	
 rnaseq-only	GSE234109__c2	AD	mouse	HIP	Abeta-inj	GSE234109	limma-trend	INDUSTRY	
+rnaseq-only	E-MTAB-2067__c1	AD	mouse	HIP	Amyloid	E-MTAB-2067	limma-trend	ABS, BEHAV	
 arrays-only	PRJCA024389__c1	NIC	rat	PVN	Nic-repeated	PRJCA024389	voom	TOB, ABS, NREPORT, NOREG	R-3 (chronic per the depositors; dose, route and duration not reported; D-30)
 arrays-only	GSE47474__c1	NIC	rat	HIP	Nic-repeated	GSE47474	voom	BEHAV, NREPORT, FPKM	R-2
 arrays-only	GSE47474__c2	NIC	rat	PFC	Nic-repeated	GSE47474	voom	BEHAV, NREPORT, FPKM	R-2
@@ -139,14 +141,19 @@ arrays-only	GSE342347__c1	AD	mouse	WB	Amyloid	GSE342347	voom	NOPAPER, REGION
 arrays-only	PMID_39545064__c1	AD	rat	HIP	ICV-STZ	PMID:39545064	voom		
 arrays-only	PRJNA1036358__c1	AD	mouse	PFC	Amyloid	PRJNA1036358	voom	LABEL	
 arrays-only	GSE169686__c1	AD	mouse	HIP	Tau-seed	GSE169686	voom	AGE	
+arrays-only	GSE283155__c1	AD	mouse	LC	Amyloid	GSE283155	limma-trend (quantile)	NOPAPER, FPKM	
 arrays-only	GSE294331__c1	AD	mouse	HIP	Tau-seed	GSE294331	voom		
 arrays-only	GSE294261__c1	AD	mouse	HIP	Tau-seed	GSE294261	voom		
 arrays-only	GSE104424__c1	AD	mouse	HIP	Amyloid	GSE104424	voom		
 arrays-only	GSE104775__c1	AD	mouse	CTX	Amyloid	GSE104775	voom	AGE, SEX, ABS	
 arrays-only	GSE115437__c1	AD	mouse	HIP	Amyloid	GSE115437	voom		
+arrays-only	GSE116199__c1	AD	mouse	HIP	Amyloid	GSE116199	voom	AGE, SEX	
 arrays-only	GSE119215__c1	AD	mouse	HIP	Amyloid	GSE119215	voom	AGE, SEX, BEHAV	
 arrays-only	GSE125957__c1	AD	mouse	ENT	Amyloid	GSE125957	voom	AGE, INDUSTRY	
 arrays-only	GSE125957__c2	AD	mouse	ENT	Tau	GSE125957	voom	AGE, INDUSTRY	
+arrays-only	GSE134151__c1	AD	mouse	CTX	Amyloid	GSE134151	voom	FPKM, INDUSTRY	
+arrays-only	GSE134151__c2	AD	mouse	HIP	Amyloid	GSE134151	voom	FPKM, INDUSTRY	
+arrays-only	GSE134151__c3	AD	mouse	THAL	Amyloid	GSE134151	voom	FPKM, INDUSTRY	
 arrays-only	GSE145907__c1	AD	mouse	HIP	Amyloid	GSE145907	voom	NONLIT	
 arrays-only	GSE158995__c1	AD	mouse	HIP	Amyloid	GSE158995	voom	ABS	
 arrays-only	GSE166393__c1	AD	mouse	HIP	Amyloid	GSE166393	voom		
@@ -158,6 +165,8 @@ arrays-only	GSE206562__c1	AD	mouse	CTX	Amyloid	GSE206562	voom	SEX
 arrays-only	GSE206562__c2	AD	mouse	HIP	Amyloid	GSE206562	voom	SEX	
 arrays-only	GSE216081__c1	AD	mouse	CTX	Amyloid	GSE216081	voom		
 arrays-only	GSE217430__c1	AD	mouse	HIP	Amyloid	GSE217430	voom	BEHAV	
+arrays-only	GSE219384__c1	AD	mouse	HIP	Amyloid	ENCODE-Wold-5xFAD/CAST	voom	NONLIT	
+arrays-only	GSE220012__c1	AD	mouse	CTX	Amyloid	ENCODE-Wold-5xFAD/CAST	voom	NONLIT	
 arrays-only	GSE223417__c1	AD	mouse	HIP+CTX	Amyloid	GSE223417	voom	SEX	
 arrays-only	GSE226053__c1	AD	mouse	CTX	Amyloid	GSE226053	voom	SMALLN	
 arrays-only	GSE272662__c1	AD	mouse	CTX	Amyloid	Crnic-T21-atlas (GSE272851)	voom		
@@ -169,6 +178,7 @@ arrays-only	GSE272694__c1	AD	mouse	HIP	Amyloid	Crnic-T21-atlas (GSE272851)	voom
 arrays-only	GSE286035__c1	AD	mouse	HIP	Amyloid	GSE286035	voom		
 arrays-only	GSE290305__c1	AD	mouse	HIP	Amyloid	GSE290305	voom	AGE, SEX	
 arrays-only	GSE292277__c1	AD	mouse	FB	Amyloid	GSE292277	voom	ABS, SEX	
+arrays-only	GSE296886__c1	AD	mouse	CTX	Amyloid	GSE296886	limma-trend (quantile)	NOPAPER, FPKM, REGION	
 arrays-only	GSE300348__c1	AD	mouse	HIP	Amyloid	GSE300348	voom	BEHAV	
 arrays-only	GSE316829__c1	AD	mouse	CTX	Amyloid	GSE316829	voom	NONLIT	
 arrays-only	GSE318217__c1	AD	mouse	FB	Amyloid	GSE318217	voom	REGION	
@@ -253,6 +263,7 @@ arrays-only	GSE246671__c1	AD	mouse	HIP	Combined	LDR X-ray 3xTg (GSE246670, GSE24
 arrays-only	GSE227292__c1	AD	mouse	HIP	Combined	GSE227292	voom	BGMIS, NONLIT	
 arrays-only	GSE231332__c1	AD	mouse	HIP	Combined	GSE231332	voom		
 arrays-only	GSE286571__c1	AD	mouse	HIP	Combined	GSE286571	voom	NONLIT	
+arrays-only	GSE164461__c1	AD	mouse	HIP	Amyloid	GSE164461	voom	SEX	
 arrays-only	GSE129586__c1	AD	mouse	PIN	Amyloid	GSE129586	voom	NONLIT	
 arrays-only	GSE153109__c1	AD	mouse	HIP	Amyloid	GSE153109	voom		
 arrays-only	GSE235489__c1	AD	mouse	HIP	Amyloid	GSE235489	voom		

@@ -3,14 +3,8 @@
 Written: /kaggle/temp/AD-STZ-NC/analysis/rodent/C3_samples.tsv and C3_check.tsv
 
 Status
-OK           225
-FASTQ         38
-SPECIAL        4
-DROPPED        2
-C4-ASSIGN      1
-MISMATCH       1
-C4c            1
-
-To fix:
-   Record  Cell Expected Meta Columns   Status
-GSE243650     1      4v4  4v4     0v0 MISMATCH
+OK         223
+FASTQ       75
+SPECIAL      3
+C4c          3
+DROPPED      2

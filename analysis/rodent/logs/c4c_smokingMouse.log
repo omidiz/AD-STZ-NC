@@ -19,27 +19,39 @@ adult brain samples by experiment and group:
            control experimental
   nicotine      11           12
   smoking       12           12
-                  Cell_id Genes
-3       PMID_39289039__c1 40853
-4       PMID_39289039__c2 40853
-5 SUPP_eLife24771-HIP__c1 22497
-6       PMID_39545064__c1 20057
-7           GSE293440__c1 56748
-1       PMID_39574597__c1 55401
-2       PMID_39574597__c2 55401
-                                                     Example_IDs N_data   Kind
-3                      0610005C13Rik;0610006L08Rik;0610009B22Rik    6v6 counts
-4                      0610005C13Rik;0610006L08Rik;0610009B22Rik    6v6 counts
-5                      0610005C13Rik;0610007N19Rik;0610007P14Rik    8v7 values
-6       ENSRNOG00000018735;ENSRNOG00000032844;ENSRNOG00000046834    4v4 counts
-7       ENSMUSG00000064351;ENSMUSG00000064341;ENSMUSG00000064370  28v30 values
-1 ENSMUSG00000102693.1;ENSMUSG00000064842.1;ENSMUSG00000051951.5  11v12 counts
-2 ENSMUSG00000102693.1;ENSMUSG00000064842.1;ENSMUSG00000051951.5  12v12 counts
-  Lib_median       Status
-3   21125176        ready
-4   19994897        ready
-5     993593 ready-values
-6    9839736        ready
-7     238826 ready-values
-1   30845870        ready
-2   28833260        ready
+                   Cell_id Genes
+3        PMID_39289039__c1 40853
+4        PMID_39289039__c2 40853
+5  SUPP_eLife24771-HIP__c1 22497
+6        PMID_39545064__c1 20057
+7            GSE293440__c1 56748
+8            GSE283155__c1 56923
+9            GSE296886__c1 54532
+10           GSE219384__c1 55536
+11           GSE220012__c1 55536
+1        PMID_39574597__c1 55401
+2        PMID_39574597__c2 55401
+                                                      Example_IDs N_data   Kind
+3                       0610005C13Rik;0610006L08Rik;0610009B22Rik    6v6 counts
+4                       0610005C13Rik;0610006L08Rik;0610009B22Rik    6v6 counts
+5                       0610005C13Rik;0610007N19Rik;0610007P14Rik    8v7 values
+6        ENSRNOG00000018735;ENSRNOG00000032844;ENSRNOG00000046834    4v4 counts
+7        ENSMUSG00000064351;ENSMUSG00000064341;ENSMUSG00000064370  28v30 values
+8        ENSMUSG00000032011;ENSMUSG00000027820;ENSMUSG00000020932    3v3 values
+9        ENSMUSG00000064351;ENSMUSG00000064370;ENSMUSG00000064341    5v5 values
+10       ENSMUSG00000000001;ENSMUSG00000000003;ENSMUSG00000000028    4v4 counts
+11       ENSMUSG00000000001;ENSMUSG00000000003;ENSMUSG00000000028    4v4 counts
+1  ENSMUSG00000102693.1;ENSMUSG00000064842.1;ENSMUSG00000051951.5  11v12 counts
+2  ENSMUSG00000102693.1;ENSMUSG00000064842.1;ENSMUSG00000051951.5  12v12 counts
+   Lib_median       Status
+3    21125176        ready
+4    19994897        ready
+5      993593 ready-values
+6     9839736        ready
+7      238826 ready-values
+8    17621943 ready-values
+9      261550 ready-values
+10   28458852        ready
+11   29156506        ready
+1    30845870        ready
+2    28833260        ready

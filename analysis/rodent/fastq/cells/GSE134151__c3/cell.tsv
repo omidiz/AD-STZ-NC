@@ -1,0 +1,2 @@
+Cell_id	Record	Species	Tissue	Class	n_control	n_case	Genes	Mapped_median	Mapped_min	Flag	Source	Status	Date
+GSE134151__c3	GSE134151	Mus musculus	THAL	Amyloid	4	4	33997	46.8	44.8	LOWMAP	FASTQ (ENA), salmon 1.10 + Ensembl 112, lengthScaledTPM	ready	2026-11-15

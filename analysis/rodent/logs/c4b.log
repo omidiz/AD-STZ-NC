@@ -1,41 +1,62 @@
-Array 18 corrected
+Array 22GSE50521__c1  ready-values  CEL, oligo RMA (pd.moex.1.0.st.v1)
+Array 1 corrected
+Array 23 corrected
+Array 2 corrected
+Array 3 corrected
+Array 4 corrected
 Array 5 corrected
+Array 24 corrected
+Array 6 corrected
+Array 7 corrected
+Array 8 corrected
+Array 9 corrected
+Array 25 corrected
+Array 10 corrected
+Array 11 corrected
+Array 12 corrected
+Array 13 corrected
+Array 26 corrected
+Array 14 corrected
+Array 15 corrected
+Array 16 corrected
+Array 17 corrected
+Array 18 corrected
+Array 27 corrected
 Array 19 corrected
 Array 20 corrected
-Array 6 corrected
 Array 21 corrected
 Array 22 corrected
 Array 23 corrected
 Array 24 corrected
+ corrected
 Array 25 corrected
-Array 7 corrected
 Array 26 corrected
-Array 27Array 1 corrected
+Array 27 corrected
 Array 28 corrected
 Array 29 corrected
-Array 2 corrected
 Array 30 corrected
-Array 8 corrected
+GSE74995 Agilent failed: attempt to set an attribute on NULL
+GSE74995__c1  ready-values  series matrix (submitter-processed)
+
+Attaching package: ‘DBI’
+
+The following object is masked _by_ ‘.GlobalEnv’:
+
+    fetch
+
+Array 1 corrected
+Array 2 corrected
 Array 3 corrected
- corrected
 Array 4 corrected
 Array 5 corrected
-Array 9 corrected
-Array 6GSE74995 Agilent failed: attempt to set an attribute on NULL
- corrected
+Array 6 corrected
 Array 7 corrected
-Array 10 corrected
 Array 8 corrected
-Array 9 corrected
-Array 10 corrected
-Array 11 corrected
-Array 11 corrected
-Array 12 corrected
-Array 13 corrected
-Array 12 corrected
-Array 14GSE74995__c1  ready-values  series matrix (submitter-processed)
+Array 9GSE242902__c1  ready-values  Agilent FE, normexp + quantile
+GSE242902__c2  ready-values  Agilent FE, normexp + quantile
  corrected
-Array 15
+Array 10 corrected
+Array 11
 Attaching package: ‘DBI’
 
 The following object is masked _by_ ‘.GlobalEnv’:
@@ -43,32 +64,29 @@ The following object is masked _by_ ‘.GlobalEnv’:
     fetch
 
  corrected
+Array 12 corrected
 Array 13 corrected
+Array 14 corrected
+Array 15 corrected
 Array 16 corrected
 Array 17 corrected
 Array 18 corrected
-Array 14 corrected
 Array 19 corrected
-Array 20 corrected
+Array 20Calculating Expression
+ corrected
 Array 21 corrected
-Array 15 corrected
 Array 22 corrected
 Array 23 corrected
-Array 16 corrected
 Array 24 corrected
 Array 25 corrected
 Array 26 corrected
-Array 17 corrected
- corrected
-Array 18GSE135999 Agilent failed: attempt to set an attribute on NULL
- corrected
-Array 19 corrected
-Array 20 corrected
-Array 21 corrected
-Array 22GSE135999__c1  ready-values  series matrix (submitter-processed)
+Background correcting
+GSE135999 Agilent failed: attempt to set an attribute on NULL
+Normalizing
+Calculating Expression
+GSE135999__c1  ready-values  series matrix (submitter-processed)
 GSE135999__c2  ready-values  series matrix (submitter-processed)
- corrected
-Array 23
+
 Attaching package: ‘DBI’
 
 The following object is masked _by_ ‘.GlobalEnv’:
@@ -76,13 +94,6 @@ The following object is masked _by_ ‘.GlobalEnv’:
     fetch
 
 Background correcting
- corrected
-Array 24 corrected
-Array 25 corrected
-Array 26 corrected
-Array 27Normalizing
- corrected
-Calculating Expression
 GSE14499__c1  ready-values  CEL, oligo RMA (pd.mouse430.2)
 GSE14499__c2  ready-values  CEL, oligo RMA (pd.mouse430.2)
 
@@ -92,20 +103,11 @@ The following object is masked _by_ ‘.GlobalEnv’:
 
     fetch
 
-GSE242902__c1  ready-values  Agilent FE, normexp + quantile
-GSE242902__c2  ready-values  Agilent FE, normexp + quantile
-
-Attaching package: ‘DBI’
-
-The following object is masked _by_ ‘.GlobalEnv’:
-
-    fetch
-
 Background correcting
-Background correcting
+Normalizing
 Normalizing
 Calculating Expression
-Normalizing
+Calculating Expression
 GSE77373__c1  ready-values  CEL, oligo RMA (pd.mogene.1.0.st.v1)
 
 Attaching package: ‘DBI’
@@ -115,40 +117,33 @@ The following object is masked _by_ ‘.GlobalEnv’:
     fetch
 
 Background correcting
-Calculating Expression
+GSE31372__c1  ready-values  CEL, oligo RMA (pd.mouse430.2)
+
+Attaching package: ‘DBI’
+
+The following object is masked _by_ ‘.GlobalEnv’:
+
+    fetch
+
 Normalizing
 Calculating Expression
 Warning: found an incomplete line where not expected in /root/ndad_data/tmp_arrays/GSE56772/GSM1368841_5500144076463051910909_D03.cel.gz.
 The CEL file may be truncated. 
 Sucessfully read to cel intensity 553534 of 553536 expected
 GSE53480__c1  ready-values  CEL, oligo RMA (pd.mouse430.2)
-GSE31372__c1  ready-values  CEL, oligo RMA (pd.mouse430.2)
+
+Attaching package: ‘DBI’
+
+The following object is masked _by_ ‘.GlobalEnv’:
+
+    fetch
+
 Warning: found an incomplete line where not expected in /root/ndad_data/tmp_arrays/GSE56772/GSM1368855_5500144076463051910909_F04.cel.gz.
 The CEL file may be truncated. 
 Sucessfully read to cel intensity 553534 of 553536 expected
-
-Attaching package: ‘DBI’
-
-The following object is masked _by_ ‘.GlobalEnv’:
-
-    fetch
-
-
-Attaching package: ‘DBI’
-
-The following object is masked _by_ ‘.GlobalEnv’:
-
-    fetch
-
-Calculating Expression
+GSE181547__c1  ready-values  CEL, oligo RMA (pd.mta.1.0)
+GSE181547__c2  ready-values  CEL, oligo RMA (pd.mta.1.0)
 Background correcting
-Background correcting
-Normalizing
-Calculating Expression
-Normalizing
-GSE56772__c1  ready-values  CEL, oligo RMA (pd.ht.mg.430a)
-Calculating Expression
-GSE89979__c1  ready-values  CEL, oligo RMA (pd.mouse430.2)
 Background correcting
 Array 1 corrected
 Array 2 corrected
@@ -163,26 +158,25 @@ Array 10 corrected
 Array 11 corrected
 Array 12 corrected
 Array 13 corrected
-Array 14GSE181547__c1  ready-values  CEL, oligo RMA (pd.mta.1.0)
-GSE181547__c2  ready-values  CEL, oligo RMA (pd.mta.1.0)
- corrected
-Array 15
+Array 14 corrected
+Array 15 corrected
+Array 16 corrected
+Normalizing
+Normalizing
+GSE109055 Agilent failed: attempt to set an attribute on NULL
+GSE109055__c1  ready-values  series matrix (submitter-processed)
+GSE109055__c2  ready-values  series matrix (submitter-processed)
+Calculating Expression
+Calculating Expression
+GSE56772__c1  ready-values  CEL, oligo RMA (pd.ht.mg.430a)
+GSE89979__c1  ready-values  CEL, oligo RMA (pd.mouse430.2)
+
 Attaching package: ‘DBI’
 
 The following object is masked _by_ ‘.GlobalEnv’:
 
     fetch
 
- corrected
-Array 16 corrected
-GSE109055 Agilent failed: attempt to set an attribute on NULL
-GSE109055__c1  ready-values  series matrix (submitter-processed)
-GSE109055__c2  ready-values  series matrix (submitter-processed)
-Background correcting
-Normalizing
-Normalizing
-Calculating Expression
-GSE36981__c1  ready-values  CEL, oligo RMA (pd.mogene.1.0.st.v1)
 GSE60460__c1  ready-values  series matrix (submitter-processed)
 
 Attaching package: ‘DBI’
@@ -191,6 +185,14 @@ The following object is masked _by_ ‘.GlobalEnv’:
 
     fetch
 
+Background correcting
+Normalizing
+Background correcting
+Normalizing
+Calculating Expression
+Background correcting
+Calculating Expression
+GSE36981__c1  ready-values  CEL, oligo RMA (pd.mogene.1.0.st.v1)
 
 Attaching package: ‘DBI’
 
@@ -198,11 +200,6 @@ The following object is masked _by_ ‘.GlobalEnv’:
 
     fetch
 
-Background correcting
-Normalizing
-Background correcting
-Calculating Expression
-Calculating Expression
 GSE83996__c1  ready-values  CEL, oligo RMA (pd.mogene.1.0.st.v1)
 
 Attaching package: ‘DBI’
@@ -211,22 +208,14 @@ The following object is masked _by_ ‘.GlobalEnv’:
 
     fetch
 
+Background correcting
 Normalizing
 Calculating Expression
 Background correcting
 Normalizing
-Calculating Expression
-GSE121264__c1  ready-values  CEL, oligo RMA (pd.mta.1.0)
 GSE146400__c1  ready-values  CEL, oligo RMA (pd.clariom.s.mouse)
-
-Attaching package: ‘DBI’
-
-The following object is masked _by_ ‘.GlobalEnv’:
-
-    fetch
-
-GSE92926__c1  ready-values  CEL, oligo RMA (pd.mogene.2.0.st)
-GSE92926__c2  ready-values  CEL, oligo RMA (pd.mogene.2.0.st)
+Normalizing
+Calculating Expression
 Array 1 corrected
 Array 2 corrected
 Array 3 corrected
@@ -234,20 +223,31 @@ Array 4 corrected
 Array 5 corrected
 Array 6 corrected
 Array 7 corrected
-Array 8 corrected
-Array 9 corrected
-Array 10Array 1 corrected
-Array 11Background correcting
+Array 8Calculating Expression
+GSE92926__c1  ready-values  CEL, oligo RMA (pd.mogene.2.0.st)
+GSE92926__c2  ready-values  CEL, oligo RMA (pd.mogene.2.0.st)
  corrected
-Array 2 corrected
+Array 9
+Attaching package: ‘DBI’
+
+The following object is masked _by_ ‘.GlobalEnv’:
+
+    fetch
+
+ corrected
+Array 10 corrected
+Array 11 corrected
 Array 12 corrected
 Array 13 corrected
 Array 14 corrected
 Array 15 corrected
-Array 3 corrected
 GSE212972 Agilent failed: attempt to set an attribute on NULL
+Array 1 corrected
+Array 2 corrected
+Array 3GSE212972__c1  ready-values  series matrix (submitter-processed)
  corrected
-Array 4 corrected
+Array 4Background correcting
+ corrected
 Array 5 corrected
 Array 6 corrected
 Array 7 corrected
@@ -255,33 +255,33 @@ Array 8 corrected
 Array 9 corrected
 Array 10 corrected
 Array 11 corrected
-Array 12Normalizing
- corrected
+Array 12 corrected
 Array 13 corrected
 Array 14 corrected
 Array 15 corrected
 Array 16 corrected
 Array 17 corrected
 Array 18 corrected
-Array 19 corrected
-Array 20 corrected
-Array 21Calculating Expression
+Array 19Normalizing
  corrected
+Array 20GSE121264__c1  ready-values  CEL, oligo RMA (pd.mta.1.0)
+ corrected
+Array 21 corrected
 Array 22 corrected
 Array 23 corrected
 Array 24 corrected
 Array 25 corrected
 Array 26 corrected
-Array 27 corrected
-Array 28GSE212972__c1  ready-values  series matrix (submitter-processed)
+Array 27Calculating Expression
  corrected
+Array 28 corrected
 Array 29 corrected
 Array 30 corrected
 Array 31 corrected
 Array 32 corrected
+GSE144459__c1  ready-values  Agilent FE, normexp + quantile
 GSE234109__c1  ready-values  CEL, oligo RMA (pd.clariom.s.mouse)
 GSE234109__c2  ready-values  CEL, oligo RMA (pd.clariom.s.mouse)
-GSE144459__c1  ready-values  Agilent FE, normexp + quantile
 
 Written: /kaggle/temp/AD-STZ-NC/analysis/rodent/C4b_cells.tsv 
 

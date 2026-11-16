@@ -32,6 +32,8 @@ GSE304521__c1	mouse__BRAIN__AD__AD-all	HIP	Amyloid	GSE304521	voom	32	20916	20736
 GSE85162__c2	mouse__BRAIN__AD__AD-all	HIP	Amyloid	GSE85162	limma-trend	30	13320	13256	0.995	yes	
 GSE74995__c1	mouse__BRAIN__AD__AD-all	CTX	Amyloid	GSE74995	limma-trend	30	18563	18152	0.978	yes	
 GSE161904__c1	mouse__BRAIN__AD__AD-all	INS	Combined	GSE161904	voom	30	21998	20744	0.943	yes	
+GSE116199__c1	mouse__BRAIN__AD__AD-all	HIP	Amyloid	GSE116199	voom	28.97	16043	15942	0.994	yes	
+GSE164461__c1	mouse__BRAIN__AD__AD-all	HIP	Amyloid	GSE164461	voom	28.97	19175	19001	0.991	yes	
 GSE85162__c1	mouse__BRAIN__AD__AD-all	FCX	Amyloid	GSE85162	limma-trend	28	13305	13242	0.995	no	second cell of the same study
 GSE64398__c2	mouse__BRAIN__AD__AD-all	HIP	Tau	Matarin-Salih TASTPM/TAU (GSE64398, GSE137313)	limma-trend	27.86	9454	9088	0.961	no	second cell of the same study
 GSE64398__c4	mouse__BRAIN__AD__AD-all	CTX	Tau	Matarin-Salih TASTPM/TAU (GSE64398, GSE137313)	limma-trend	27.86	9465	9097	0.961	no	second cell of the same study
@@ -115,6 +117,7 @@ GSE235489__c1	mouse__BRAIN__AD__AD-all	HIP	Amyloid	GSE235489	voom	10	15661	15523
 GSE248245__c1	mouse__BRAIN__AD__AD-all	HIP	Amyloid	GSE248245	voom	10	17544	17356	0.989	yes	
 GSE255975__c1	mouse__BRAIN__AD__AD-all	HIP	Tau	GSE255975	voom	10	24747	24406	0.986	yes	
 GSE270100__c1	mouse__BRAIN__AD__AD-all	CTX	Amyloid	GSE270100	voom	10	15861	15847	0.999	yes	
+GSE296886__c1	mouse__BRAIN__AD__AD-all	CTX	Amyloid	GSE296886	limma-trend (quantile)	10	21487	21093	0.982	yes	
 PRJNA1036358__c1	mouse__BRAIN__AD__AD-all	PFC	Amyloid	PRJNA1036358	voom	10	16707	16598	0.993	yes	
 GSE246244__c4	mouse__BRAIN__AD__AD-all	HIP+CTX	Amyloid	GSE246244	voom	10	10293	10257	0.997	no	second cell of the same study
 GSE149661__c1	mouse__BRAIN__AD__AD-all	WB	Amyloid	GSE149661	voom	10	18371	18005	0.98	yes	
@@ -131,9 +134,12 @@ GSE146400__c1	mouse__BRAIN__AD__AD-all	CTX	Abeta-inj	GSE146400	limma-trend	8.89	
 GSE272693__c1	mouse__BRAIN__AD__AD-all	CTX	Amyloid	Crnic-T21-atlas (GSE272851)	voom	8.89	15602	15517	0.995	no	second cell of the same study
 GSE149248__c1	mouse__BRAIN__AD__AD-all	CTX+HIP	Amyloid	GSE149248	voom	8.89	22179	21286	0.96	yes	
 GSE14499__c1	mouse__BRAIN__AD__AD-all	ENT	Amyloid	GSE14499	limma-trend	8.89	16301	16114	0.989	no	second cell of the same study
+E-MTAB-2067__c1	mouse__BRAIN__AD__AD-all	HIP	Amyloid	E-MTAB-2067	limma-trend	8	3418	3247	0.95	yes	
 GSE109055__c1	mouse__BRAIN__AD__AD-all	HIP	Combined	GSE109055	limma-trend	8	16566	16297	0.984	yes	
+GSE134151__c2	mouse__BRAIN__AD__AD-all	HIP	Amyloid	GSE134151	voom	8	19246	19054	0.99	yes	
 GSE189693__c1	mouse__BRAIN__AD__AD-all	HIP	Combined	SCD 3xTg (GSE167601, GSE189693)	voom	8	15911	15822	0.994	no	second cell of the same study
 GSE217430__c1	mouse__BRAIN__AD__AD-all	HIP	Amyloid	GSE217430	voom	8	18170	18060	0.994	yes	
+GSE219384__c1	mouse__BRAIN__AD__AD-all	HIP	Amyloid	ENCODE-Wold-5xFAD/CAST	voom	8	18673	18433	0.987	yes	
 GSE242751__c1	mouse__BRAIN__AD__AD-all	HIP	Amyloid	GSE242751	voom	8	19327	19090	0.988	yes	
 GSE243110__c1	mouse__BRAIN__AD__AD-all	HIP	Amyloid	GSE243110	voom	8	17430	17271	0.991	yes	
 GSE245658__c1	mouse__BRAIN__AD__AD-all	HIP	Amyloid	GSE245658	voom	8	17445	17319	0.993	yes	
@@ -150,13 +156,16 @@ GSE52022__c1	mouse__BRAIN__AD__AD-all	HIP	Amyloid	GSE52022	limma-trend	8	16247	1
 GSE53480__c1	mouse__BRAIN__AD__AD-all	HIP	Tau	GSE53480	limma-trend	8	16186	15988	0.988	yes	
 GSE109055__c2	mouse__BRAIN__AD__AD-all	CTX	Combined	GSE109055	limma-trend	8	16629	16349	0.983	no	second cell of the same study
 GSE118628__c1	mouse__BRAIN__AD__AD-all	CTX	Tau	GSE118628	voom	8	14585	14516	0.995	yes	
+GSE134151__c1	mouse__BRAIN__AD__AD-all	CTX	Amyloid	GSE134151	voom	8	18624	18454	0.991	no	second cell of the same study
 GSE198013__c1	mouse__BRAIN__AD__AD-all	CTX	Tau	GSE198013	voom	8	15579	15392	0.988	yes	
+GSE220012__c1	mouse__BRAIN__AD__AD-all	CTX	Amyloid	ENCODE-Wold-5xFAD/CAST	voom	8	18464	18221	0.987	no	second cell of the same study
 GSE272662__c1	mouse__BRAIN__AD__AD-all	CTX	Amyloid	Crnic-T21-atlas (GSE272851)	voom	8	15914	15822	0.994	no	second cell of the same study
 GSE272690__c1	mouse__BRAIN__AD__AD-all	CTX	Amyloid	Crnic-T21-atlas (GSE272851)	voom	8	16473	16377	0.994	no	second cell of the same study
 GSE283678__c1	mouse__BRAIN__AD__AD-all	mPFC	Amyloid	GSE283678	voom	8	18722	18588	0.993	yes	
 GSE318217__c1	mouse__BRAIN__AD__AD-all	FB	Amyloid	GSE318217	voom	8	21588	21437	0.993	yes	
 GSE129586__c1	mouse__BRAIN__AD__AD-all	PIN	Amyloid	GSE129586	voom	8	19108	18927	0.991	yes	
 GSE60460__c1	mouse__BRAIN__AD__AD-all	SVZ	Combined	GSE60460	limma-trend	8	17834	17576	0.986	yes	
+GSE134151__c3	mouse__BRAIN__AD__AD-all	THAL	Amyloid	GSE134151	voom	8	18846	18667	0.991	no	second cell of the same study
 GSE164798__c1	mouse__BRAIN__AD__AD-all	WB	Amyloid	GSE164798	voom	8	14706	14677	0.998	yes	
 GSE342347__c1	mouse__BRAIN__AD__AD-all	WB	Amyloid	GSE342347	voom	8	16499	16459	0.998	yes	
 GSE77574__c1	mouse__BRAIN__AD__AD-all	WB	Amyloid	GSE77574	limma-trend	8	29273	27593	0.943	yes	
@@ -164,6 +173,7 @@ GSE286571__c1	mouse__BRAIN__AD__AD-all	HIP	Combined	GSE286571	voom	6.86	16568	16
 GSE93678__c1	mouse__BRAIN__AD__AD-all	HIP	Amyloid	GSE93678	voom	6.86	14921	13909	0.932	yes	
 GSE121264__c1	mouse__BRAIN__AD__AD-all	CTX	Tau	GSE121264	limma-trend	6.86	29091	27392	0.942	yes	
 GSE314950__c1	mouse__BRAIN__AD__AD-all	BS	Tau	GSE314950	voom	6.86	19197	19040	0.992	yes	
+E-MTAB-5078__c1	mouse__BRAIN__AD__AD-all	HIP	Tau	E-MTAB-5078	limma-trend	6	25402	18398	0.724	yes	
 GSE145907__c1	mouse__BRAIN__AD__AD-all	HIP	Amyloid	GSE145907	voom	6	14783	14766	0.999	yes	
 GSE152539__c1	mouse__BRAIN__AD__AD-all	HIP	Amyloid	GSE152539	limma-trend	6	18679	18255	0.977	yes	
 GSE157161__c1	mouse__BRAIN__AD__AD-all	HIP	Amyloid	GSE157161	limma-trend	6	18684	18266	0.978	yes	
@@ -202,6 +212,7 @@ GSE211162__c1	mouse__BRAIN__AD__AD-all	FCX	Tau	GSE211162	voom	6	20233	20023	0.99
 GSE281218__c1	mouse__BRAIN__AD__AD-all	FCX	Tau	GSE281218	voom	6	15381	15333	0.997	yes	
 GSE327752__c2	mouse__BRAIN__AD__AD-all	PFC	Amyloid	GSE327752	voom	6	16179	16078	0.994	no	second cell of the same study
 GSE324992__c1	mouse__BRAIN__AD__AD-all	FB	Amyloid	GSE324992	voom	6	17093	16997	0.994	yes	
+GSE283155__c1	mouse__BRAIN__AD__AD-all	LC	Amyloid	GSE283155	limma-trend (quantile)	6	23155	22917	0.99	yes	
 GSE103835__c1	mouse__BRAIN__AD__AD-all	OB	Amyloid	GSE103835	limma-trend	6	16749	15079	0.9	yes	
 GSE104249__c1	mouse__BRAIN__AD__AD-all	WB	Amyloid	GSE104249	limma-trend	6	16369	16282	0.995	yes	
 GSE10908__c1	mouse__BRAIN__AD__AD-all	WB	Amyloid	GSE10908	limma-trend	6	16351	16161	0.988	yes	
@@ -238,6 +249,8 @@ GSE104775__c1	mouse__BRAIN__AD__Amyloid	CTX	Amyloid	GSE104775	voom	36	16858	1674
 GSE304521__c1	mouse__BRAIN__AD__Amyloid	HIP	Amyloid	GSE304521	voom	32	20916	20736	0.991	yes	
 GSE85162__c2	mouse__BRAIN__AD__Amyloid	HIP	Amyloid	GSE85162	limma-trend	30	13320	13256	0.995	yes	
 GSE74995__c1	mouse__BRAIN__AD__Amyloid	CTX	Amyloid	GSE74995	limma-trend	30	18563	18152	0.978	yes	
+GSE116199__c1	mouse__BRAIN__AD__Amyloid	HIP	Amyloid	GSE116199	voom	28.97	16043	15942	0.994	yes	
+GSE164461__c1	mouse__BRAIN__AD__Amyloid	HIP	Amyloid	GSE164461	voom	28.97	19175	19001	0.991	yes	
 GSE85162__c1	mouse__BRAIN__AD__Amyloid	FCX	Amyloid	GSE85162	limma-trend	28	13305	13242	0.995	no	second cell of the same study
 GSE167739__c1	mouse__BRAIN__AD__Amyloid	HIP	Amyloid	GSE167739	voom	24	18672	15245	0.816	yes	
 GSE167739__c2	mouse__BRAIN__AD__Amyloid	PFC	Amyloid	GSE167739	voom	24	18585	15163	0.816	no	second cell of the same study
@@ -297,6 +310,7 @@ GSE104424__c1	mouse__BRAIN__AD__Amyloid	HIP	Amyloid	GSE104424	voom	10	16971	1675
 GSE235489__c1	mouse__BRAIN__AD__Amyloid	HIP	Amyloid	GSE235489	voom	10	15661	15523	0.991	yes	
 GSE248245__c1	mouse__BRAIN__AD__Amyloid	HIP	Amyloid	GSE248245	voom	10	17544	17356	0.989	yes	
 GSE270100__c1	mouse__BRAIN__AD__Amyloid	CTX	Amyloid	GSE270100	voom	10	15861	15847	0.999	yes	
+GSE296886__c1	mouse__BRAIN__AD__Amyloid	CTX	Amyloid	GSE296886	limma-trend (quantile)	10	21487	21093	0.982	yes	
 PRJNA1036358__c1	mouse__BRAIN__AD__Amyloid	PFC	Amyloid	PRJNA1036358	voom	10	16707	16598	0.993	yes	
 GSE246244__c4	mouse__BRAIN__AD__Amyloid	HIP+CTX	Amyloid	GSE246244	voom	10	10293	10257	0.997	no	second cell of the same study
 GSE149661__c1	mouse__BRAIN__AD__Amyloid	WB	Amyloid	GSE149661	voom	10	18371	18005	0.98	yes	
@@ -309,7 +323,10 @@ GSE67306__c1	mouse__BRAIN__AD__Amyloid	HIP	Amyloid	GSE67306	limma-trend	8.89	163
 GSE272693__c1	mouse__BRAIN__AD__Amyloid	CTX	Amyloid	Crnic-T21-atlas (GSE272851)	voom	8.89	15602	15517	0.995	no	second cell of the same study
 GSE149248__c1	mouse__BRAIN__AD__Amyloid	CTX+HIP	Amyloid	GSE149248	voom	8.89	22179	21286	0.96	yes	
 GSE14499__c1	mouse__BRAIN__AD__Amyloid	ENT	Amyloid	GSE14499	limma-trend	8.89	16301	16114	0.989	no	second cell of the same study
+E-MTAB-2067__c1	mouse__BRAIN__AD__Amyloid	HIP	Amyloid	E-MTAB-2067	limma-trend	8	3418	3247	0.95	yes	
+GSE134151__c2	mouse__BRAIN__AD__Amyloid	HIP	Amyloid	GSE134151	voom	8	19246	19054	0.99	yes	
 GSE217430__c1	mouse__BRAIN__AD__Amyloid	HIP	Amyloid	GSE217430	voom	8	18170	18060	0.994	yes	
+GSE219384__c1	mouse__BRAIN__AD__Amyloid	HIP	Amyloid	ENCODE-Wold-5xFAD/CAST	voom	8	18673	18433	0.987	yes	
 GSE242751__c1	mouse__BRAIN__AD__Amyloid	HIP	Amyloid	GSE242751	voom	8	19327	19090	0.988	yes	
 GSE243110__c1	mouse__BRAIN__AD__Amyloid	HIP	Amyloid	GSE243110	voom	8	17430	17271	0.991	yes	
 GSE245658__c1	mouse__BRAIN__AD__Amyloid	HIP	Amyloid	GSE245658	voom	8	17445	17319	0.993	yes	
@@ -318,11 +335,14 @@ GSE272663__c1	mouse__BRAIN__AD__Amyloid	HIP	Amyloid	Crnic-T21-atlas (GSE272851)	
 GSE272691__c1	mouse__BRAIN__AD__Amyloid	HIP	Amyloid	Crnic-T21-atlas (GSE272851)	voom	8	16373	16284	0.995	no	second cell of the same study
 GSE306976__c1	mouse__BRAIN__AD__Amyloid	HIP	Amyloid	GSE306976	voom	8	17457	17274	0.99	yes	
 GSE52022__c1	mouse__BRAIN__AD__Amyloid	HIP	Amyloid	GSE52022	limma-trend	8	16247	16042	0.987	yes	
+GSE134151__c1	mouse__BRAIN__AD__Amyloid	CTX	Amyloid	GSE134151	voom	8	18624	18454	0.991	no	second cell of the same study
+GSE220012__c1	mouse__BRAIN__AD__Amyloid	CTX	Amyloid	ENCODE-Wold-5xFAD/CAST	voom	8	18464	18221	0.987	no	second cell of the same study
 GSE272662__c1	mouse__BRAIN__AD__Amyloid	CTX	Amyloid	Crnic-T21-atlas (GSE272851)	voom	8	15914	15822	0.994	no	second cell of the same study
 GSE272690__c1	mouse__BRAIN__AD__Amyloid	CTX	Amyloid	Crnic-T21-atlas (GSE272851)	voom	8	16473	16377	0.994	no	second cell of the same study
 GSE283678__c1	mouse__BRAIN__AD__Amyloid	mPFC	Amyloid	GSE283678	voom	8	18722	18588	0.993	yes	
 GSE318217__c1	mouse__BRAIN__AD__Amyloid	FB	Amyloid	GSE318217	voom	8	21588	21437	0.993	yes	
 GSE129586__c1	mouse__BRAIN__AD__Amyloid	PIN	Amyloid	GSE129586	voom	8	19108	18927	0.991	yes	
+GSE134151__c3	mouse__BRAIN__AD__Amyloid	THAL	Amyloid	GSE134151	voom	8	18846	18667	0.991	no	second cell of the same study
 GSE164798__c1	mouse__BRAIN__AD__Amyloid	WB	Amyloid	GSE164798	voom	8	14706	14677	0.998	yes	
 GSE342347__c1	mouse__BRAIN__AD__Amyloid	WB	Amyloid	GSE342347	voom	8	16499	16459	0.998	yes	
 GSE77574__c1	mouse__BRAIN__AD__Amyloid	WB	Amyloid	GSE77574	limma-trend	8	29273	27593	0.943	yes	
@@ -355,6 +375,7 @@ GSE77373__c1	mouse__BRAIN__AD__Amyloid	CTX	Amyloid	GSE77373	limma-trend	6	16385	
 GSE92926__c2	mouse__BRAIN__AD__Amyloid	CTX	Amyloid	GSE92926	limma-trend	6	18692	18288	0.978	yes	
 GSE327752__c2	mouse__BRAIN__AD__Amyloid	PFC	Amyloid	GSE327752	voom	6	16179	16078	0.994	no	second cell of the same study
 GSE324992__c1	mouse__BRAIN__AD__Amyloid	FB	Amyloid	GSE324992	voom	6	17093	16997	0.994	yes	
+GSE283155__c1	mouse__BRAIN__AD__Amyloid	LC	Amyloid	GSE283155	limma-trend (quantile)	6	23155	22917	0.99	yes	
 GSE103835__c1	mouse__BRAIN__AD__Amyloid	OB	Amyloid	GSE103835	limma-trend	6	16749	15079	0.9	yes	
 GSE104249__c1	mouse__BRAIN__AD__Amyloid	WB	Amyloid	GSE104249	limma-trend	6	16369	16282	0.995	yes	
 GSE10908__c1	mouse__BRAIN__AD__Amyloid	WB	Amyloid	GSE10908	limma-trend	6	16351	16161	0.988	yes	
@@ -428,6 +449,7 @@ GSE118628__c1	mouse__BRAIN__AD__Tau	CTX	Tau	GSE118628	voom	8	14585	14516	0.995	y
 GSE198013__c1	mouse__BRAIN__AD__Tau	CTX	Tau	GSE198013	voom	8	15579	15392	0.988	yes	
 GSE121264__c1	mouse__BRAIN__AD__Tau	CTX	Tau	GSE121264	limma-trend	6.86	29091	27392	0.942	yes	
 GSE314950__c1	mouse__BRAIN__AD__Tau	BS	Tau	GSE314950	voom	6.86	19197	19040	0.992	yes	
+E-MTAB-5078__c1	mouse__BRAIN__AD__Tau	HIP	Tau	E-MTAB-5078	limma-trend	6	25402	18398	0.724	yes	
 GSE109226__c1	mouse__BRAIN__AD__Tau	CTX	Tau	GSE109226	voom	6	14581	14540	0.997	yes	
 GSE211162__c1	mouse__BRAIN__AD__Tau	FCX	Tau	GSE211162	voom	6	20233	20023	0.99	yes	
 GSE281218__c1	mouse__BRAIN__AD__Tau	FCX	Tau	GSE281218	voom	6	15381	15333	0.997	yes	

@@ -10,39 +10,42 @@ GSE90693__c3	mouse__CB__AD__Tau	yes	35v34	14899	0.962	age;strain		0.12	7.0	7.0	9
 GSE64398__c6	mouse__CB__AD__Tau	yes	13v15	9090	0.961			0.0	5.0	5.0	1.43	1.0	0.065		
 GSE234109__c1	mouse__CTX__AD__Abeta-inj	yes	8v8	15091	0.904		GEO	0.0	7.0	7.0	3.66	1.0	-0.117	OPPOSITE	
 GSE146400__c1	mouse__CTX__AD__Abeta-inj	yes	4v5	15159	0.902			0.001	7.0	3.0	0.09	1.0	-0.117	OPPOSITE	
-GSE168137__c1	mouse__CTX__AD__Amyloid	yes	50v46	16290	0.99	sex	GEO	0.089	10.0	10.0	13.11	30.0	0.567		
-GSE197591__c2	mouse__CTX__AD__Amyloid	yes	33v32	15080	0.992	sex	GEO	0.014	9.0	9.0	7.87	30.0	0.254		
-GSE261698__c1	mouse__CTX__AD__Amyloid	yes	23v24	17178	0.994	sex;age	GEO	0.521	10.0	10.0	16.72	30.0	-0.057	MANY_DE	
-GSE64398__c3	mouse__CTX__AD__Amyloid	yes	25v16	9157	0.961	age		0.007	5.0	5.0	2.74	30.0	0.293		
-GSE104775__c1	mouse__CTX__AD__Amyloid	yes	18v18	16740	0.993	sex;age	GEO	0.055	7.0	7.0	8.68	30.0	0.445		
-GSE74995__c1	mouse__CTX__AD__Amyloid	yes	15v15	18152	0.978	age		0.003	4.0	4.0	5.32	30.0	0.171		
-GSE75357__c1	mouse__CTX__AD__Amyloid	yes	11v13	16032	0.932	age		0.047	10.0	10.0	17.83	30.0	0.532		
-GSE290076__c1	mouse__CTX__AD__Amyloid	yes	9v8	12650	0.997			0.043	10.0	10.0	18.95	30.0	0.413		
-GSE198226__c1	mouse__CTX__AD__Amyloid	yes	9v7	16806	0.977	age		0.0	7.0	7.0	4.7	30.0	0.222		
-GSE185407__c1	mouse__CTX__AD__Amyloid	yes	11v6	16893	0.988		GEO	0.051	7.0	5.0	0.17	30.0	0.03		
-GSE140286__c1	mouse__CTX__AD__Amyloid	yes	7v8	18581	0.93	sex;age	data	0.068	10.0	10.0	9.22	30.0	0.526		
-GSE135999__c1	mouse__CTX__AD__Amyloid	yes	6v7	20143	0.976			0.059	10.0	10.0	18.64	30.0	0.227		
-GSE113141__c1	mouse__CTX__AD__Amyloid	yes	6v6	20707	0.973	sex	data	0.015	10.0	10.0	16.55	30.0	0.386		
-GSE132177__c1	mouse__CTX__AD__Amyloid	yes	6v6	17813	0.992	age		0.001	10.0	10.0	6.65	30.0	0.136		
-GSE104514__c1	mouse__CTX__AD__Amyloid	yes	6v6	17823	0.983		GEO	0.0	10.0	10.0	1.56	30.0	0.199		
-GSE236683__c1	mouse__CTX__AD__Amyloid	yes	6v6	17712	0.991	sex	data	0.204	9.0	9.0	4.52	30.0	0.27		
-GSE348644__c1	mouse__CTX__AD__Amyloid	yes	6v5	16569	0.989		GEO	0.053	10.0	10.0	11.15	30.0	0.431		
-GSE246244__c1	mouse__CTX__AD__Amyloid	yes	5v6	9905	0.996			0.0	8.0	8.0	4.05	30.0	0.087		
-GSE119756__c1	mouse__CTX__AD__Amyloid	yes	6v5	17010	0.708			0.066	10.0	10.0	19.83	30.0	0.384		
-GSE270100__c1	mouse__CTX__AD__Amyloid	yes	5v5	15847	0.999		GEO	0.03	10.0	10.0	8.32	30.0	-0.119	OPPOSITE	
-GSE272693__c1	mouse__CTX__AD__Amyloid	yes	5v4	15517	0.995	sex	GEO	0.086	9.0	8.0	2.89	30.0	0.048		
-GSE272690__c1	mouse__CTX__AD__Amyloid	no	4v4	16377	0.994	sex	GEO	0.008	10.0	10.0	10.61	31.0	0.497		second cell of the same study
-GSE272662__c1	mouse__CTX__AD__Amyloid	no	4v4	15822	0.994	sex	GEO	0.0	10.0	10.0	6.65	31.0	0.045		second cell of the same study
-GSE216081__c1	mouse__CTX__AD__Amyloid	yes	3v3	15758	0.985	sex	data	0.066	8.0	8.0	2.18	30.0	0.141		
-GSE92926__c2	mouse__CTX__AD__Amyloid	yes	3v3	18288	0.978		GEO	0.016	10.0	10.0	26.43	30.0	0.34		
-GSE316829__c1	mouse__CTX__AD__Amyloid	yes	3v3	16765	0.982	sex	data	0.005	8.0	8.0	1.81	30.0	0.175		
-GSE314708__c1	mouse__CTX__AD__Amyloid	yes	3v3	15736	0.994	sex	data	0.01	10.0	10.0	11.17	30.0	0.405		
-GSE184855__c1	mouse__CTX__AD__Amyloid	yes	3v3	15915	0.994			0.121	10.0	10.0	10.94	30.0	0.416		
-GSE77373__c1	mouse__CTX__AD__Amyloid	yes	3v3	16298	0.995			0.167	10.0	10.0	11.07	30.0	0.099		
-GSE206562__c1	mouse__CTX__AD__Amyloid	yes	3v3	9049	0.419			0.0	2.0	2.0	1.29	30.0	0.097		
-GSE226053__c1	mouse__CTX__AD__Amyloid	yes	4v2	16357	0.984		GEO	0.001	10.0	10.0	9.57	30.0	0.243		
-GSE217885__c1	mouse__CTX__AD__Amyloid	yes	2v3	17372	0.991	sex	data	0.001	10.0	3.0	-0.56	30.0	-0.019		
-GSE87550__c1	mouse__CTX__AD__Amyloid	yes	2v2	16368	0.492			0.011	9.0	9.0	14.69	30.0	0.427		
+GSE168137__c1	mouse__CTX__AD__Amyloid	yes	50v46	16290	0.99	sex	GEO	0.089	10.0	10.0	13.11	33.0	0.592		
+GSE197591__c2	mouse__CTX__AD__Amyloid	yes	33v32	15080	0.992	sex	GEO	0.014	9.0	9.0	7.87	33.0	0.27		
+GSE261698__c1	mouse__CTX__AD__Amyloid	yes	23v24	17178	0.994	sex;age	GEO	0.521	10.0	10.0	16.72	33.0	-0.055	MANY_DE	
+GSE64398__c3	mouse__CTX__AD__Amyloid	yes	25v16	9157	0.961	age		0.007	5.0	5.0	2.74	33.0	0.3		
+GSE104775__c1	mouse__CTX__AD__Amyloid	yes	18v18	16740	0.993	sex;age	GEO	0.055	7.0	7.0	8.68	33.0	0.467		
+GSE74995__c1	mouse__CTX__AD__Amyloid	yes	15v15	18152	0.978	age		0.003	4.0	4.0	5.32	33.0	0.166		
+GSE75357__c1	mouse__CTX__AD__Amyloid	yes	11v13	16032	0.932	age		0.047	10.0	10.0	17.83	33.0	0.525		
+GSE290076__c1	mouse__CTX__AD__Amyloid	yes	9v8	12650	0.997			0.043	10.0	10.0	18.95	33.0	0.414		
+GSE198226__c1	mouse__CTX__AD__Amyloid	yes	9v7	16806	0.977	age		0.0	7.0	7.0	4.7	33.0	0.255		
+GSE185407__c1	mouse__CTX__AD__Amyloid	yes	11v6	16893	0.988		GEO	0.051	7.0	5.0	0.17	33.0	0.068		
+GSE140286__c1	mouse__CTX__AD__Amyloid	yes	7v8	18581	0.93	sex;age	data	0.068	10.0	10.0	9.22	33.0	0.529		
+GSE135999__c1	mouse__CTX__AD__Amyloid	yes	6v7	20143	0.976			0.059	10.0	10.0	18.64	33.0	0.231		
+GSE113141__c1	mouse__CTX__AD__Amyloid	yes	6v6	20707	0.973	sex	data	0.015	10.0	10.0	16.55	33.0	0.391		
+GSE132177__c1	mouse__CTX__AD__Amyloid	yes	6v6	17813	0.992	age		0.001	10.0	10.0	6.65	33.0	0.14		
+GSE236683__c1	mouse__CTX__AD__Amyloid	yes	6v6	17712	0.991	sex	data	0.204	9.0	9.0	4.52	33.0	0.262		
+GSE104514__c1	mouse__CTX__AD__Amyloid	yes	6v6	17823	0.983		GEO	0.0	10.0	10.0	1.56	33.0	0.221		
+GSE119756__c1	mouse__CTX__AD__Amyloid	yes	6v5	17010	0.708			0.066	10.0	10.0	19.83	33.0	0.399		
+GSE348644__c1	mouse__CTX__AD__Amyloid	yes	6v5	16569	0.989		GEO	0.053	10.0	10.0	11.15	33.0	0.45		
+GSE246244__c1	mouse__CTX__AD__Amyloid	yes	5v6	9905	0.996			0.0	8.0	8.0	4.05	33.0	0.096		
+GSE296886__c1	mouse__CTX__AD__Amyloid	yes	5v5	21093	0.982	sex	data	0.018	10.0	10.0	17.26	33.0	0.419		
+GSE270100__c1	mouse__CTX__AD__Amyloid	yes	5v5	15847	0.999		GEO	0.03	10.0	10.0	8.32	33.0	-0.12	OPPOSITE	
+GSE272693__c1	mouse__CTX__AD__Amyloid	yes	5v4	15517	0.995	sex	GEO	0.086	9.0	8.0	2.89	33.0	0.048		
+GSE272690__c1	mouse__CTX__AD__Amyloid	no	4v4	16377	0.994	sex	GEO	0.008	10.0	10.0	10.61	34.0	0.507		second cell of the same study
+GSE134151__c1	mouse__CTX__AD__Amyloid	yes	4v4	18454	0.991	sex	data	0.0	10.0	10.0	7.06	33.0	0.278		
+GSE272662__c1	mouse__CTX__AD__Amyloid	no	4v4	15822	0.994	sex	GEO	0.0	10.0	10.0	6.65	34.0	0.028		second cell of the same study
+GSE220012__c1	mouse__CTX__AD__Amyloid	yes	4v4	18221	0.987	sex	GEO	0.133	10.0	10.0	17.72	33.0	0.503		
+GSE77373__c1	mouse__CTX__AD__Amyloid	yes	3v3	16298	0.995			0.167	10.0	10.0	11.07	33.0	0.089		
+GSE316829__c1	mouse__CTX__AD__Amyloid	yes	3v3	16765	0.982	sex	data	0.005	8.0	8.0	1.81	33.0	0.203		
+GSE184855__c1	mouse__CTX__AD__Amyloid	yes	3v3	15915	0.994			0.121	10.0	10.0	10.94	33.0	0.428		
+GSE216081__c1	mouse__CTX__AD__Amyloid	yes	3v3	15758	0.985	sex	data	0.066	8.0	8.0	2.18	33.0	0.141		
+GSE314708__c1	mouse__CTX__AD__Amyloid	yes	3v3	15736	0.994	sex	data	0.01	10.0	10.0	11.17	33.0	0.436		
+GSE206562__c1	mouse__CTX__AD__Amyloid	yes	3v3	9049	0.419			0.0	2.0	2.0	1.29	33.0	0.091		
+GSE92926__c2	mouse__CTX__AD__Amyloid	yes	3v3	18288	0.978		GEO	0.016	10.0	10.0	26.43	33.0	0.357		
+GSE226053__c1	mouse__CTX__AD__Amyloid	yes	4v2	16357	0.984		GEO	0.001	10.0	10.0	9.57	33.0	0.251		
+GSE217885__c1	mouse__CTX__AD__Amyloid	yes	2v3	17372	0.991	sex	data	0.001	10.0	3.0	-0.56	33.0	-0.037		
+GSE87550__c1	mouse__CTX__AD__Amyloid	yes	2v2	16368	0.492			0.011	9.0	9.0	14.69	33.0	0.43		
 GSE109055__c2	mouse__CTX__AD__Combined	yes	4v4	16349	0.983	sex	GEO	0.002	10.0	5.0	0.37	1.0	0.021		
 GSE92926__c1	mouse__CTX__AD__Combined	yes	3v3	18277	0.979		GEO	0.011	9.0	8.0	1.38	1.0	0.021		
 GSE90693__c2	mouse__CTX__AD__Tau	yes	35v35	15057	0.962	age;strain		0.412	7.0	7.0	9.79	8.0	0.28		
@@ -75,75 +78,80 @@ GSE211162__c1	mouse__FCX__AD__Tau	yes	3v3	20023	0.99		data	0.021	10.0	10.0	8.81	
 GSE281218__c1	mouse__FCX__AD__Tau	yes	3v3	15333	0.997			0.0	10.0	10.0	3.86	1.0	-0.055		
 PMID_39574597__c1	mouse__FCX__NIC__Nic-repeated	yes	11v12	16754	0.994	pregnancy	GEO	0.0							
 GSE234109__c2	mouse__HIP__AD__Abeta-inj	yes	8v8	15092	0.904		GEO	0.0	8.0	8.0	3.9				
-GSE119215__c1	mouse__HIP__AD__Amyloid	yes	71v88	12749	0.998	sex	GEO	0.538	8.0	8.0	29.78	64.0	0.867	MANY_DE	
-GSE168137__c2	mouse__HIP__AD__Amyloid	yes	50v46	16099	0.99	sex	GEO	0.241	10.0	10.0	13.17	64.0	0.796		
-GSE197591__c1	mouse__HIP__AD__Amyloid	yes	33v32	15725	0.99	sex;age	GEO	0.073	10.0	10.0	15.99	64.0	0.575		
-GSE290305__c1	mouse__HIP__AD__Amyloid	yes	30v30	16248	0.97	sex	data	0.089	7.0	7.0	2.64	64.0	0.034		
-GSE110741__c1	mouse__HIP__AD__Amyloid	yes	24v24	16230	0.993			0.068	10.0	10.0	7.92	64.0	0.599		
-GSE64398__c1	mouse__HIP__AD__Amyloid	yes	25v16	9181	0.961	age		0.073	5.0	5.0	3.36	64.0	0.078		
-GSE304521__c1	mouse__HIP__AD__Amyloid	yes	16v16	20736	0.991	sex;batch	data	0.012	10.0	10.0	8.11	64.0	0.356		
-GSE85162__c2	mouse__HIP__AD__Amyloid	yes	15v15	13256	0.995	sex	GEO	0.095	10.0	10.0	8.19	64.0	0.664		
-GSE167739__c1	mouse__HIP__AD__Amyloid	yes	12v12	15245	0.816	age		0.014	9.0	8.0	2.32	64.0	0.229		
-GSE31624__c1	mouse__HIP__AD__Amyloid	yes	11v11	15919	0.988			0.005	8.0	5.0	0.05	64.0	-0.009		
-GSE347042__c1	mouse__HIP__AD__Amyloid	yes	12v10	20381	0.995	sex;batch	data	0.008	10.0	10.0	7.63	64.0	0.302		
-GSE74438__c2	mouse__HIP__AD__Amyloid	yes	12v9	9494	0.999			0.039	6.0	6.0	17.57	64.0	0.23		
-GSE74437__c2	mouse__HIP__AD__Amyloid	yes	11v8	9971	0.999		GEO	0.017	7.0	7.0	11.21	64.0	0.305		
-GSE198226__c2	mouse__HIP__AD__Amyloid	yes	9v9	16575	0.978			0.0	7.0	7.0	2.83	64.0	0.189		
-GSE242902__c1	mouse__HIP__AD__Amyloid	yes	9v9	21237	0.97	age		0.202	9.0	9.0	3.18	64.0	0.221		
-GSE149243__c1	mouse__HIP__AD__Amyloid	yes	8v9	15455	0.994	sex	data	0.0	7.0	7.0	1.12	64.0	0.201		
-GSE290076__c2	mouse__HIP__AD__Amyloid	yes	8v8	12335	0.997			0.056	10.0	10.0	18.85	64.0	0.457		
-GSE266470__c1	mouse__HIP__AD__Amyloid	yes	8v8	15908	0.992	sex	data	0.041	10.0	10.0	13.06	64.0	0.429		
-GSE36237__c1	mouse__HIP__AD__Amyloid	yes	8v8	15986	0.988			0.0	8.0	6.0	0.88	64.0	-0.023		
-GSE212972__c1	mouse__HIP__AD__Amyloid	yes	9v6	20006	0.974	age	GEO	0.042	10.0	10.0	13.01	64.0	0.268		
-GSE231604__c1	mouse__HIP__AD__Amyloid	yes	6v8	15164	0.997	sex	data	0.351	10.0	10.0	13.01	64.0	0.415		
-GSE111737__c1	mouse__HIP__AD__Amyloid	yes	6v7	19683	0.976			0.013	10.0	10.0	12.76	64.0	0.498		
-GSE135999__c2	mouse__HIP__AD__Amyloid	yes	6v7	20133	0.976			0.005	10.0	10.0	9.75	64.0	0.322		
-GSE113141__c2	mouse__HIP__AD__Amyloid	yes	6v6	19840	0.975			0.004	10.0	10.0	10.68	64.0	0.199		
-GSE153109__c1	mouse__HIP__AD__Amyloid	yes	6v6	17184	0.986			0.021	10.0	10.0	5.28	64.0	0.655		
-GSE277245__c1	mouse__HIP__AD__Amyloid	yes	6v6	19462	0.991			0.086	10.0	10.0	12.73	64.0	0.731		
-GSE300348__c1	mouse__HIP__AD__Amyloid	yes	6v5	18445	0.992	sex	data	0.003	10.0	10.0	9.71	64.0	0.421		
-GSE144746__c1	mouse__HIP__AD__Amyloid	yes	6v5	16218	0.994	batch	GEO	0.003	10.0	10.0	9.22	64.0	0.435		
-GSE186710__c1	mouse__HIP__AD__Amyloid	yes	4v8	18359	0.983	sex	GEO	0.006	10.0	10.0	8.2	64.0	0.317		
-GSE235489__c1	mouse__HIP__AD__Amyloid	yes	5v5	15523	0.991			0.057	10.0	10.0	19.04	64.0	0.434		
-GSE104424__c1	mouse__HIP__AD__Amyloid	yes	5v5	16750	0.987	sex	data	0.001	10.0	10.0	5.57	64.0	0.042		
-GSE248245__c1	mouse__HIP__AD__Amyloid	yes	5v5	17356	0.989			0.0	10.0	10.0	4.4	64.0	0.106		
-GSE115437__c1	mouse__HIP__AD__Amyloid	yes	4v6	14773	0.995			0.003	10.0	10.0	6.89	64.0	0.099		
-GSE271286__c1	mouse__HIP__AD__Amyloid	yes	4v6	18077	0.993	sex	GEO	0.041	10.0	10.0	14.65	64.0	0.563		
-GSE67306__c1	mouse__HIP__AD__Amyloid	yes	4v5	16222	0.995			0.0	8.0	8.0	2.45	64.0	0.019		
-GSE272694__c1	mouse__HIP__AD__Amyloid	yes	5v4	15519	0.995	sex	GEO	0.0	10.0	10.0	4.78	64.0	0.221		
-GSE14499__c2	mouse__HIP__AD__Amyloid	yes	5v4	16072	0.989	sex	data	0.0	10.0	10.0	1.58	64.0	0.015		
-GSE246244__c2	mouse__HIP__AD__Amyloid	yes	3v6	10160	0.997			0.0	9.0	9.0	3.28	64.0	0.108		
-GSE243110__c1	mouse__HIP__AD__Amyloid	yes	4v4	17271	0.991	batch		0.001	10.0	10.0	7.89	64.0	0.438		
-GSE306976__c1	mouse__HIP__AD__Amyloid	yes	3v6	17274	0.99	sex;batch	data	0.0	7.0	6.0	1.55	64.0	0.171		
-GSE272691__c1	mouse__HIP__AD__Amyloid	no	4v4	16284	0.995	sex	GEO	0.029	10.0	10.0	11.15	65.0	0.656		second cell of the same study
-GSE272663__c1	mouse__HIP__AD__Amyloid	no	4v4	15937	0.995	sex	GEO	0.004	10.0	10.0	10.34	65.0	0.406		second cell of the same study
-GSE242751__c1	mouse__HIP__AD__Amyloid	yes	6v3	19090	0.988		GEO	0.0	10.0	8.0	3.24	64.0	0.056		
-GSE245658__c1	mouse__HIP__AD__Amyloid	yes	4v4	17319	0.993			0.031	10.0	10.0	11.2	64.0	0.577		
-GSE217430__c1	mouse__HIP__AD__Amyloid	yes	4v4	18060	0.994			0.0	10.0	10.0	3.43	64.0	0.326		
-GSE52022__c1	mouse__HIP__AD__Amyloid	yes	4v4	16042	0.987	age	GEO	0.002	10.0	10.0	3.25	64.0	0.042		
-GSE93678__c1	mouse__HIP__AD__Amyloid	yes	4v3	13909	0.932			0.034	9.0	9.0	16.29	64.0	0.366		
-GSE327752__c1	mouse__HIP__AD__Amyloid	yes	3v3	16421	0.994		GEO	0.035	10.0	10.0	14.74	64.0	0.628		
-GSE263411__c1	mouse__HIP__AD__Amyloid	yes	3v3	16370	0.993			0.0	10.0	9.0	3.6	64.0	-0.222	OPPOSITE	
-GSE50521__c1	mouse__HIP__AD__Amyloid	no	3v3	77	0.975			0.051	0.0	0.0					fewer than 2000 rows mapped to genes
+GSE119215__c1	mouse__HIP__AD__Amyloid	yes	71v88	12749	0.998	sex	GEO	0.538	8.0	8.0	29.78	69.0	0.87	MANY_DE	
+GSE168137__c2	mouse__HIP__AD__Amyloid	yes	50v46	16099	0.99	sex	GEO	0.241	10.0	10.0	13.17	69.0	0.791		
+GSE197591__c1	mouse__HIP__AD__Amyloid	yes	33v32	15725	0.99	sex;age	GEO	0.073	10.0	10.0	15.99	69.0	0.577		
+GSE290305__c1	mouse__HIP__AD__Amyloid	yes	30v30	16248	0.97	sex	data	0.089	7.0	7.0	2.64	69.0	0.026		
+GSE110741__c1	mouse__HIP__AD__Amyloid	yes	24v24	16230	0.993			0.068	10.0	10.0	7.92	69.0	0.598		
+GSE64398__c1	mouse__HIP__AD__Amyloid	yes	25v16	9181	0.961	age		0.073	5.0	5.0	3.36	69.0	0.073		
+GSE304521__c1	mouse__HIP__AD__Amyloid	yes	16v16	20736	0.991	sex;batch	data	0.012	10.0	10.0	8.11	69.0	0.361		
+GSE85162__c2	mouse__HIP__AD__Amyloid	yes	15v15	13256	0.995	sex	GEO	0.095	10.0	10.0	8.19	69.0	0.663		
+GSE116199__c1	mouse__HIP__AD__Amyloid	yes	15v14	15942	0.994	sex;age	GEO	0.003	8.0	6.0	0.93	69.0	-0.046		
+GSE164461__c1	mouse__HIP__AD__Amyloid	yes	15v14	19001	0.991	sex	GEO	0.015	10.0	10.0	8.18	69.0	0.191		
+GSE167739__c1	mouse__HIP__AD__Amyloid	yes	12v12	15245	0.816	age		0.014	9.0	8.0	2.32	69.0	0.23		
+GSE31624__c1	mouse__HIP__AD__Amyloid	yes	11v11	15919	0.988			0.005	8.0	5.0	0.05	69.0	-0.004		
+GSE347042__c1	mouse__HIP__AD__Amyloid	yes	12v10	20381	0.995	sex;batch	data	0.008	10.0	10.0	7.63	69.0	0.305		
+GSE74438__c2	mouse__HIP__AD__Amyloid	yes	12v9	9494	0.999			0.039	6.0	6.0	17.57	69.0	0.223		
+GSE74437__c2	mouse__HIP__AD__Amyloid	yes	11v8	9971	0.999		GEO	0.017	7.0	7.0	11.21	69.0	0.309		
+GSE198226__c2	mouse__HIP__AD__Amyloid	yes	9v9	16575	0.978			0.0	7.0	7.0	2.83	69.0	0.194		
+GSE242902__c1	mouse__HIP__AD__Amyloid	yes	9v9	21237	0.97	age		0.202	9.0	9.0	3.18	69.0	0.217		
+GSE149243__c1	mouse__HIP__AD__Amyloid	yes	8v9	15455	0.994	sex	data	0.0	7.0	7.0	1.12	69.0	0.204		
+GSE36237__c1	mouse__HIP__AD__Amyloid	yes	8v8	15986	0.988			0.0	8.0	6.0	0.88	69.0	-0.02		
+GSE266470__c1	mouse__HIP__AD__Amyloid	yes	8v8	15908	0.992	sex	data	0.041	10.0	10.0	13.06	69.0	0.427		
+GSE290076__c2	mouse__HIP__AD__Amyloid	yes	8v8	12335	0.997			0.056	10.0	10.0	18.85	69.0	0.448		
+GSE212972__c1	mouse__HIP__AD__Amyloid	yes	9v6	20006	0.974	age	GEO	0.042	10.0	10.0	13.01	69.0	0.272		
+GSE231604__c1	mouse__HIP__AD__Amyloid	yes	6v8	15164	0.997	sex	data	0.351	10.0	10.0	13.01	69.0	0.418		
+GSE135999__c2	mouse__HIP__AD__Amyloid	yes	6v7	20133	0.976			0.005	10.0	10.0	9.75	69.0	0.325		
+GSE111737__c1	mouse__HIP__AD__Amyloid	yes	6v7	19683	0.976			0.013	10.0	10.0	12.76	69.0	0.497		
+GSE153109__c1	mouse__HIP__AD__Amyloid	yes	6v6	17184	0.986			0.021	10.0	10.0	5.28	69.0	0.659		
+GSE113141__c2	mouse__HIP__AD__Amyloid	yes	6v6	19840	0.975			0.004	10.0	10.0	10.68	69.0	0.204		
+GSE277245__c1	mouse__HIP__AD__Amyloid	yes	6v6	19462	0.991			0.086	10.0	10.0	12.73	69.0	0.736		
+GSE144746__c1	mouse__HIP__AD__Amyloid	yes	6v5	16218	0.994	batch	GEO	0.003	10.0	10.0	9.22	69.0	0.441		
+GSE300348__c1	mouse__HIP__AD__Amyloid	yes	6v5	18445	0.992	sex	data	0.003	10.0	10.0	9.71	69.0	0.423		
+GSE186710__c1	mouse__HIP__AD__Amyloid	yes	4v8	18359	0.983	sex	GEO	0.006	10.0	10.0	8.2	69.0	0.323		
+GSE248245__c1	mouse__HIP__AD__Amyloid	yes	5v5	17356	0.989			0.0	10.0	10.0	4.4	69.0	0.106		
+GSE104424__c1	mouse__HIP__AD__Amyloid	yes	5v5	16750	0.987	sex	data	0.001	10.0	10.0	5.57	69.0	0.045		
+GSE235489__c1	mouse__HIP__AD__Amyloid	yes	5v5	15523	0.991			0.057	10.0	10.0	19.04	69.0	0.427		
+GSE271286__c1	mouse__HIP__AD__Amyloid	yes	4v6	18077	0.993	sex	GEO	0.041	10.0	10.0	14.65	69.0	0.557		
+GSE115437__c1	mouse__HIP__AD__Amyloid	yes	4v6	14773	0.995			0.003	10.0	10.0	6.89	69.0	0.096		
+GSE14499__c2	mouse__HIP__AD__Amyloid	yes	5v4	16072	0.989	sex	data	0.0	10.0	10.0	1.58	69.0	0.017		
+GSE272694__c1	mouse__HIP__AD__Amyloid	yes	5v4	15519	0.995	sex	GEO	0.0	10.0	10.0	4.78	69.0	0.211		
+GSE67306__c1	mouse__HIP__AD__Amyloid	yes	4v5	16222	0.995			0.0	8.0	8.0	2.45	69.0	0.015		
+GSE242751__c1	mouse__HIP__AD__Amyloid	yes	6v3	19090	0.988		GEO	0.0	10.0	8.0	3.24	69.0	0.055		
+GSE272663__c1	mouse__HIP__AD__Amyloid	no	4v4	15937	0.995	sex	GEO	0.004	10.0	10.0	10.34	70.0	0.413		second cell of the same study
+GSE243110__c1	mouse__HIP__AD__Amyloid	yes	4v4	17271	0.991	batch		0.001	10.0	10.0	7.89	69.0	0.441		
+GSE306976__c1	mouse__HIP__AD__Amyloid	yes	3v6	17274	0.99	sex;batch	data	0.0	7.0	6.0	1.55	69.0	0.181		
+GSE245658__c1	mouse__HIP__AD__Amyloid	yes	4v4	17319	0.993			0.031	10.0	10.0	11.2	69.0	0.581		
+GSE134151__c2	mouse__HIP__AD__Amyloid	yes	4v4	19054	0.99	sex	data	0.004	10.0	10.0	10.68	69.0	0.276		
+GSE217430__c1	mouse__HIP__AD__Amyloid	yes	4v4	18060	0.994			0.0	10.0	10.0	3.43	69.0	0.338		
+GSE246244__c2	mouse__HIP__AD__Amyloid	yes	3v6	10160	0.997			0.0	9.0	9.0	3.28	69.0	0.106		
+GSE52022__c1	mouse__HIP__AD__Amyloid	yes	4v4	16042	0.987	age	GEO	0.002	10.0	10.0	3.25	69.0	0.039		
+E-MTAB-2067__c1	mouse__HIP__AD__Amyloid	yes	4v4	3247	0.95	batch	GEO	0.0	1.0	1.0	2.45	69.0	0.257		
+GSE272691__c1	mouse__HIP__AD__Amyloid	no	4v4	16284	0.995	sex	GEO	0.029	10.0	10.0	11.15	70.0	0.671		second cell of the same study
+GSE219384__c1	mouse__HIP__AD__Amyloid	yes	4v4	18433	0.987	sex	GEO	0.152	10.0	10.0	25.82	69.0	0.668		
+GSE93678__c1	mouse__HIP__AD__Amyloid	yes	4v3	13909	0.932			0.034	9.0	9.0	16.29	69.0	0.359		
 GSE158995__c1	mouse__HIP__AD__Amyloid	no	3v3	0	0.0			0.0	0.0	0.0					excluded: the deposited table holds circRNA back-splice counts (genomic coordina
-GSE286035__c1	mouse__HIP__AD__Amyloid	yes	3v3	12856	0.993			0.006	9.0	9.0	9.23	64.0	0.427		
-GSE166393__c1	mouse__HIP__AD__Amyloid	yes	3v3	18014	0.997			0.0	10.0	3.0	-0.76	64.0	0.041		
-GSE272744__c1	mouse__HIP__AD__Amyloid	yes	3v3	17587	0.992	sex	data	0.0	8.0	8.0	2.34	64.0	0.376		
-GSE275435__c1	mouse__HIP__AD__Amyloid	yes	3v3	15238	0.996			0.025	10.0	10.0	6.41	64.0	0.534		
-GSE278571__c1	mouse__HIP__AD__Amyloid	yes	3v3	17300	0.993			0.001	10.0	10.0	6.71	64.0	0.564		
-GSE327618__c1	mouse__HIP__AD__Amyloid	yes	3v3	14228	0.998		data	0.647	9.0	9.0	23.93	64.0	0.553	SEXCONF;MANY_DE	
-GSE281343__c1	mouse__HIP__AD__Amyloid	yes	3v3	13828	0.992			0.007	9.0	9.0	12.61	64.0	0.044		
-GSE314708__c2	mouse__HIP__AD__Amyloid	yes	3v3	15988	0.994	sex	data	0.023	10.0	10.0	10.99	64.0	0.625		
-GSE329819__c1	mouse__HIP__AD__Amyloid	yes	3v3	19048	0.985			0.001	10.0	10.0	7.22	64.0	0.382		
-GSE145907__c1	mouse__HIP__AD__Amyloid	yes	3v3	14766	0.999			0.005	9.0	8.0	3.78	64.0	-0.104	OPPOSITE	
-GSE152539__c1	mouse__HIP__AD__Amyloid	yes	3v3	18255	0.977		GEO	0.0	10.0	10.0	3.93	64.0	0.039		
-GSE157161__c1	mouse__HIP__AD__Amyloid	yes	3v3	18266	0.978		GEO	0.001	10.0	10.0	9.61	64.0	0.355		
-GSE206562__c2	mouse__HIP__AD__Amyloid	yes	3v3	8984	0.418			0.0	2.0	2.0	2.01	64.0	0.122		
-GSE290949__c1	mouse__HIP__AD__Amyloid	yes	3v3	16337	0.998			0.076	10.0	10.0	13.4	64.0	0.597		
-GSE296390__c1	mouse__HIP__AD__Amyloid	yes	3v3	12611	0.998		data	0.001	8.0	4.0	0.61	64.0	-0.068	SEXCONF	
-GSE184855__c2	mouse__HIP__AD__Amyloid	yes	3v2	16174	0.994			0.044	10.0	10.0	17.72	64.0	0.564		
-GSE217885__c2	mouse__HIP__AD__Amyloid	yes	2v3	17255	0.992	sex	data	0.0	10.0	2.0	-1.3	64.0	0.152		
-GSE1556__c1	mouse__HIP__AD__Amyloid	yes	2v2	6966	0.992			0.0	7.0	4.0	0.59	64.0	0.124		
+GSE329819__c1	mouse__HIP__AD__Amyloid	yes	3v3	19048	0.985			0.001	10.0	10.0	7.22	69.0	0.385		
+GSE50521__c1	mouse__HIP__AD__Amyloid	no	3v3	77	0.975			0.051	0.0	0.0					fewer than 2000 rows mapped to genes
+GSE272744__c1	mouse__HIP__AD__Amyloid	yes	3v3	17587	0.992	sex	data	0.0	8.0	8.0	2.34	69.0	0.379		
+GSE278571__c1	mouse__HIP__AD__Amyloid	yes	3v3	17300	0.993			0.001	10.0	10.0	6.71	69.0	0.574		
+GSE286035__c1	mouse__HIP__AD__Amyloid	yes	3v3	12856	0.993			0.006	9.0	9.0	9.23	69.0	0.425		
+GSE206562__c2	mouse__HIP__AD__Amyloid	yes	3v3	8984	0.418			0.0	2.0	2.0	2.01	69.0	0.125		
+GSE166393__c1	mouse__HIP__AD__Amyloid	yes	3v3	18014	0.997			0.0	10.0	3.0	-0.76	69.0	0.041		
+GSE327752__c1	mouse__HIP__AD__Amyloid	yes	3v3	16421	0.994		GEO	0.035	10.0	10.0	14.74	69.0	0.635		
+GSE157161__c1	mouse__HIP__AD__Amyloid	yes	3v3	18266	0.978		GEO	0.001	10.0	10.0	9.61	69.0	0.356		
+GSE145907__c1	mouse__HIP__AD__Amyloid	yes	3v3	14766	0.999			0.005	9.0	8.0	3.78	69.0	-0.106	OPPOSITE	
+GSE152539__c1	mouse__HIP__AD__Amyloid	yes	3v3	18255	0.977		GEO	0.0	10.0	10.0	3.93	69.0	0.041		
+GSE290949__c1	mouse__HIP__AD__Amyloid	yes	3v3	16337	0.998			0.076	10.0	10.0	13.4	69.0	0.594		
+GSE263411__c1	mouse__HIP__AD__Amyloid	yes	3v3	16370	0.993			0.0	10.0	9.0	3.6	69.0	-0.228	OPPOSITE	
+GSE314708__c2	mouse__HIP__AD__Amyloid	yes	3v3	15988	0.994	sex	data	0.023	10.0	10.0	10.99	69.0	0.625		
+GSE275435__c1	mouse__HIP__AD__Amyloid	yes	3v3	15238	0.996			0.025	10.0	10.0	6.41	69.0	0.537		
+GSE296390__c1	mouse__HIP__AD__Amyloid	yes	3v3	12611	0.998		data	0.001	8.0	4.0	0.61	69.0	-0.073	SEXCONF	
+GSE281343__c1	mouse__HIP__AD__Amyloid	yes	3v3	13828	0.992			0.007	9.0	9.0	12.61	69.0	0.039		
+GSE327618__c1	mouse__HIP__AD__Amyloid	yes	3v3	14228	0.998		data	0.647	9.0	9.0	23.93	69.0	0.564	SEXCONF;MANY_DE	
+GSE184855__c2	mouse__HIP__AD__Amyloid	yes	3v2	16174	0.994			0.044	10.0	10.0	17.72	69.0	0.567		
+GSE217885__c2	mouse__HIP__AD__Amyloid	yes	2v3	17255	0.992	sex	data	0.0	10.0	2.0	-1.3	69.0	0.147		
+GSE1556__c1	mouse__HIP__AD__Amyloid	yes	2v2	6966	0.992			0.0	7.0	4.0	0.59	69.0	0.127		
 GSE144459__c1	mouse__HIP__AD__Combined	yes	16v16	21770	0.793	sex	data	0.372	10.0	10.0	5.72	10.0	0.316		
 GSE167601__c1	mouse__HIP__AD__Combined	yes	8v8	15348	0.995			0.056	8.0	7.0	2.15	10.0	0.35		
 GSE231332__c1	mouse__HIP__AD__Combined	yes	4v8	15963	0.997		GEO	0.069	10.0	10.0	6.82	10.0	0.201		
@@ -158,29 +166,30 @@ GSE227292__c1	mouse__HIP__AD__Combined	yes	3v3	16927	0.994			0.0	8.0	5.0	-0.6	10
 GSE36981__c1	mouse__HIP__AD__Combined	yes	3v3	16301	0.995		GEO	0.001	8.0	8.0	1.9	10.0	0.039		
 GSE165111__c1	mouse__HIP__AD__Combined	yes	3v2	16497	0.984		GEO	0.03	10.0	9.0	4.15	10.0	0.111		
 GSE137782__c1	mouse__HIP__AD__ICV-STZ	yes	2v3	20243	0.963			0.006	10.0	10.0	1.25				
-GSE90693__c1	mouse__HIP__AD__Tau	yes	36v35	15036	0.962	age;strain		0.398	7.0	7.0	7.89	22.0	0.595		
-GSE56772__c1	mouse__HIP__AD__Tau	yes	50v26	9517	0.997	age	GEO	0.38	9.0	9.0	18.4	22.0	0.733		
-GSE110741__c2	mouse__HIP__AD__Tau	yes	24v24	16218	0.993			0.025	8.0	8.0	4.65	22.0	0.43		
-GSE89979__c1	mouse__HIP__AD__Tau	yes	20v18	15935	0.987	age		0.218	9.0	9.0	4.6	22.0	0.628		
-GSE64398__c2	mouse__HIP__AD__Tau	yes	13v15	9088	0.961			0.0	5.0	5.0	0.88	22.0	0.587		
-GSE218728__c1	mouse__HIP__AD__Tau	yes	11v10	15335	0.996			0.001	6.0	6.0	2.03	22.0	0.589		
-GSE242902__c2	mouse__HIP__AD__Tau	yes	9v9	21212	0.97			0.112	9.0	9.0	1.14	22.0	0.226		
-GSE301092__c1	mouse__HIP__AD__Tau	yes	8v10	18397	0.972	sex	data	0.608	10.0	10.0	16.34	22.0	0.49	MANY_DE	
-GSE160151__c1	mouse__HIP__AD__Tau	yes	7v7	17941	0.987	sex	data	0.0	10.0	10.0	4.29	22.0	0.615		
-GSE226380__c1	mouse__HIP__AD__Tau	yes	7v6	16294	0.99	sex	data	0.001	10.0	10.0	3.36	22.0	0.688		
-GSE144746__c2	mouse__HIP__AD__Tau	yes	6v6	15910	0.994		GEO	0.0	8.0	4.0	0.4	22.0	0.139		
-GSE169478__c1	mouse__HIP__AD__Tau	yes	6v5	16983	0.987			0.018	6.0	2.0	0.1	22.0	-0.039		
-GSE107183__c1	mouse__HIP__AD__Tau	yes	6v5	15688	0.998			0.009	10.0	10.0	9.21	22.0	0.105		
-GSE298505__c1	mouse__HIP__AD__Tau	yes	4v7	17063	0.995	sex	GEO	0.0	10.0	10.0	2.94	22.0	0.422		
-GSE114910__c1	mouse__HIP__AD__Tau	yes	5v5	16228	0.997			0.095	10.0	10.0	6.39	22.0	0.707		
-GSE255975__c1	mouse__HIP__AD__Tau	yes	5v5	24406	0.986	sex	data	0.039	10.0	10.0	8.91	22.0	0.502		
-GSE186414__c1	mouse__HIP__AD__Tau	yes	5v4	19160	0.99			0.401	10.0	10.0	15.06	22.0	0.782		
-GSE53480__c1	mouse__HIP__AD__Tau	yes	4v4	15988	0.988	sex	data	0.114	10.0	10.0	13.64	22.0	0.728		
-GSE250277__c1	mouse__HIP__AD__Tau	yes	4v4	17632	0.993		GEO	0.21	10.0	10.0	15.25	22.0	0.684		
-GSE279334__c1	mouse__HIP__AD__Tau	yes	4v4	16242	0.992	sex	data	0.0	10.0	10.0	2.43	22.0	0.065		
-GSE294816__c1	mouse__HIP__AD__Tau	yes	4v4	15654	0.986		GEO	0.001	10.0	10.0	5.08	22.0	0.57		
-GSE251888__c1	mouse__HIP__AD__Tau	yes	4v4	15062	0.997	sex	data	0.015	9.0	9.0	4.84	22.0	0.489		
-GSE103359__c1	mouse__HIP__AD__Tau	yes	3v2	15635	0.958			0.0	10.0	10.0	3.79	22.0	-0.081		
+GSE90693__c1	mouse__HIP__AD__Tau	yes	36v35	15036	0.962	age;strain		0.398	7.0	7.0	7.89	23.0	0.594		
+GSE56772__c1	mouse__HIP__AD__Tau	yes	50v26	9517	0.997	age	GEO	0.38	9.0	9.0	18.4	23.0	0.733		
+GSE110741__c2	mouse__HIP__AD__Tau	yes	24v24	16218	0.993			0.025	8.0	8.0	4.65	23.0	0.43		
+GSE89979__c1	mouse__HIP__AD__Tau	yes	20v18	15935	0.987	age		0.218	9.0	9.0	4.6	23.0	0.626		
+GSE64398__c2	mouse__HIP__AD__Tau	yes	13v15	9088	0.961			0.0	5.0	5.0	0.88	23.0	0.587		
+GSE218728__c1	mouse__HIP__AD__Tau	yes	11v10	15335	0.996			0.001	6.0	6.0	2.03	23.0	0.589		
+GSE242902__c2	mouse__HIP__AD__Tau	yes	9v9	21212	0.97			0.112	9.0	9.0	1.14	23.0	0.217		
+GSE301092__c1	mouse__HIP__AD__Tau	yes	8v10	18397	0.972	sex	data	0.608	10.0	10.0	16.34	23.0	0.489	MANY_DE	
+GSE160151__c1	mouse__HIP__AD__Tau	yes	7v7	17941	0.987	sex	data	0.0	10.0	10.0	4.29	23.0	0.615		
+GSE226380__c1	mouse__HIP__AD__Tau	yes	7v6	16294	0.99	sex	data	0.001	10.0	10.0	3.36	23.0	0.687		
+GSE144746__c2	mouse__HIP__AD__Tau	yes	6v6	15910	0.994		GEO	0.0	8.0	4.0	0.4	23.0	0.139		
+GSE169478__c1	mouse__HIP__AD__Tau	yes	6v5	16983	0.987			0.018	6.0	2.0	0.1	23.0	-0.038		
+GSE107183__c1	mouse__HIP__AD__Tau	yes	6v5	15688	0.998			0.009	10.0	10.0	9.21	23.0	0.105		
+GSE298505__c1	mouse__HIP__AD__Tau	yes	4v7	17063	0.995	sex	GEO	0.0	10.0	10.0	2.94	23.0	0.422		
+GSE114910__c1	mouse__HIP__AD__Tau	yes	5v5	16228	0.997			0.095	10.0	10.0	6.39	23.0	0.706		
+GSE255975__c1	mouse__HIP__AD__Tau	yes	5v5	24406	0.986	sex	data	0.039	10.0	10.0	8.91	23.0	0.5		
+GSE186414__c1	mouse__HIP__AD__Tau	yes	5v4	19160	0.99			0.401	10.0	10.0	15.06	23.0	0.782		
+GSE53480__c1	mouse__HIP__AD__Tau	yes	4v4	15988	0.988	sex	data	0.114	10.0	10.0	13.64	23.0	0.727		
+GSE250277__c1	mouse__HIP__AD__Tau	yes	4v4	17632	0.993		GEO	0.21	10.0	10.0	15.25	23.0	0.683		
+GSE279334__c1	mouse__HIP__AD__Tau	yes	4v4	16242	0.992	sex	data	0.0	10.0	10.0	2.43	23.0	0.066		
+GSE294816__c1	mouse__HIP__AD__Tau	yes	4v4	15654	0.986		GEO	0.001	10.0	10.0	5.08	23.0	0.569		
+GSE251888__c1	mouse__HIP__AD__Tau	yes	4v4	15062	0.997	sex	data	0.015	9.0	9.0	4.84	23.0	0.491		
+E-MTAB-5078__c1	mouse__HIP__AD__Tau	yes	3v3	18398	0.724	sex	GEO	0.0	10.0	9.0	0.71	23.0	0.026		
+GSE103359__c1	mouse__HIP__AD__Tau	yes	3v2	15635	0.958			0.0	10.0	10.0	3.79	23.0	-0.08		
 GSE169686__c1	mouse__HIP__AD__Tau-seed	yes	33v33	18085	0.992	age		0.0	10.0	10.0	2.69	2.0	-0.005		
 GSE294331__c1	mouse__HIP__AD__Tau-seed	yes	3v3	14281	0.999		GEO	0.0	7.0	3.0	-0.19	2.0	-0.19	OPPOSITE	
 GSE294261__c1	mouse__HIP__AD__Tau-seed	yes	3v3	14674	0.998		GEO	0.0	8.0	7.0	1.52	2.0	0.053		
@@ -193,6 +202,7 @@ GSE161904__c1	mouse__INS__AD__Combined	yes	15v15	20744	0.943	age		0.099	7.0	7.0	
 GSE117069__c2	mouse__IPN__NIC__Nic-repeated	yes	5v5	17686	0.992			0.038							
 GSE117069__c5	mouse__IPN__NIC__Nic-withdrawal	yes	5v5	17688	0.992			0.121							
 GSE117069__c8	mouse__IPN__NIC__Nic-withdrawal	no	3v2	15870	0.994	sex	data	0.001				1.0	-0.392	OPPOSITE	second cell of the same study
+GSE283155__c1	mouse__LC__AD__Amyloid	yes	3v3	22917	0.99			0.0	10.0	8.0	1.1				
 GSE117069__c1	mouse__MHb__NIC__Nic-repeated	yes	4v4	18096	0.992			0.0							
 GSE117069__c7	mouse__MHb__NIC__Nic-withdrawal	yes	5v5	18328	0.992			0.0							
 GSE117069__c4	mouse__MHb__NIC__Nic-withdrawal	no	4v4	18110	0.992			0.012				1.0	0.11		second cell of the same study
@@ -223,6 +233,7 @@ GSE167739__c3	mouse__STR__AD__Amyloid	yes	12v12	15314	0.814	age		0.002	9.0	3.0	0
 PRJNA1533848__c4	mouse__STR__NIC__Nic-CPP	yes	5v5	16483	0.993			0.0							
 PRJNA1533848__c8	mouse__STR__NIC__Nic-withdrawal	yes	6v5	16595	0.993			0.0							
 GSE60460__c1	mouse__SVZ__AD__Combined	yes	4v4	17576	0.986		GEO	0.004	7.0	3.0	0.3				
+GSE134151__c3	mouse__THAL__AD__Amyloid	yes	4v4	18667	0.991	sex	data	0.0	10.0	10.0	7.28				
 PRJNA1521358__c1	mouse__VTA__NIC__Nic-CPP	yes	5v5	17035	0.993			0.0							
 PRJNA1533848__c10	mouse__VTA__NIC__Nic-withdrawal	yes	6v5	17066	0.993			0.0							
 GSE131659__c1	mouse__WB__AD__Amyloid	yes	47v46	20211	0.978	sex	GEO	0.006	10.0	10.0	8.94	10.0	0.268		

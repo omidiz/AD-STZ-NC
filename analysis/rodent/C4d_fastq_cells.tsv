@@ -4,6 +4,7 @@ GSE104775__c1	18	18	91.4	90.7		ready	GSE104775	Mus musculus	CTX	Amyloid	33991	FA
 GSE110741__c1	24	24	80.3	79.0		ready	GSE110741	Mus musculus	HIP	Amyloid	35549	FASTQ (ENA), salmon 1.10 + Ensembl 112, lengthScaledTPM	2026-11-11
 GSE110741__c2	24	24	80.4	79.0		ready	GSE110741	Mus musculus	HIP	Tau	35590	FASTQ (ENA), salmon 1.10 + Ensembl 112, lengthScaledTPM	2026-11-09
 GSE115437__c1	4	6	61.5	56.3		ready	GSE115437	Mus musculus	HIP	Amyloid	29438	FASTQ (ENA), salmon 1.10 + Ensembl 112, lengthScaledTPM	2026-11-11
+GSE116199__c1	15	14	92.3	90.2		ready	GSE116199	Mus musculus	HIP	Amyloid	37489	FASTQ (ENA), salmon 1.10 + Ensembl 112, lengthScaledTPM	2026-11-15
 GSE117069__c1	4	4	91.5	89.3		ready	GSE117069	Mus musculus	MHb	Nic-repeated	28249	FASTQ (ENA), salmon 1.10 + Ensembl 112, lengthScaledTPM	2026-11-11
 GSE117069__c2	5	5	92.6	92.0		ready	GSE117069	Mus musculus	IPN	Nic-repeated	30543	FASTQ (ENA), salmon 1.10 + Ensembl 112, lengthScaledTPM	2026-11-08
 GSE117069__c3	5	5	92.5	91.0		ready	GSE117069	Mus musculus	NAc	Nic-repeated	29730	FASTQ (ENA), salmon 1.10 + Ensembl 112, lengthScaledTPM	2026-11-08
@@ -17,17 +18,21 @@ GSE118523__c1	6	6	89.8	88.2		ready	GSE118523	Mus musculus	CTX	Tau	34365	FASTQ (E
 GSE118628__c1	4	4	90.5	83.4		ready	GSE118628	Mus musculus	CTX	Tau	27390	FASTQ (ENA), salmon 1.10 + Ensembl 112, lengthScaledTPM	2026-11-08
 GSE129586__c1	4	4	54.2	44.2		ready	GSE129586	Mus musculus	PIN	Amyloid	33673	FASTQ (ENA), salmon 1.10 + Ensembl 112, lengthScaledTPM	2026-11-11
 GSE132177__c1	6	6	66.4	61.1		ready	GSE132177	Mus musculus	CTX	Amyloid	32690	FASTQ (ENA), salmon 1.10 + Ensembl 112, lengthScaledTPM	2026-11-11
+GSE134151__c1	4	4	44.9	43.7	LOWMAP	ready	GSE134151	Mus musculus	CTX	Amyloid	33745	FASTQ (ENA), salmon 1.10 + Ensembl 112, lengthScaledTPM	2026-11-15
+GSE134151__c2	4	4	46.4	44.4	LOWMAP	ready	GSE134151	Mus musculus	HIP	Amyloid	33858	FASTQ (ENA), salmon 1.10 + Ensembl 112, lengthScaledTPM	2026-11-15
+GSE134151__c3	4	4	46.8	44.8	LOWMAP	ready	GSE134151	Mus musculus	THAL	Amyloid	33997	FASTQ (ENA), salmon 1.10 + Ensembl 112, lengthScaledTPM	2026-11-15
 GSE144746__c1	6	5	92.2	91.3		ready	GSE144746	Mus musculus	HIP	Amyloid	30593	FASTQ (ENA), salmon 1.10 + Ensembl 112, lengthScaledTPM	2026-11-08
 GSE144746__c2	6	6	92.6	91.3		ready	GSE144746	Mus musculus	HIP	Tau	30990	FASTQ (ENA), salmon 1.10 + Ensembl 112, lengthScaledTPM	2026-11-08
 GSE144746__c3	6	4	93.0	91.3		ready	GSE144746	Mus musculus	HIP	Combined	30336	FASTQ (ENA), salmon 1.10 + Ensembl 112, lengthScaledTPM	2026-11-08
 GSE149243__c1	8	9	41.8	37.3	LOWMAP	ready	GSE149243	Mus musculus	HIP	Amyloid	30309	FASTQ (ENA), salmon 1.10 + Ensembl 112, lengthScaledTPM	2026-11-09
+GSE164461__c1	15	14	86.8	80.2		ready	GSE164461	Mus musculus	HIP	Amyloid	36010	FASTQ (ENA), salmon 1.10 + Ensembl 112, lengthScaledTPM	2026-11-15
 GSE169686__c1	33	33	91.3	88.1		ready	GSE169686	Mus musculus	HIP	Tau-seed	35040	FASTQ (ENA), salmon 1.10 + Ensembl 112, lengthScaledTPM	2026-11-11
 GSE186414__c1	5	4	86.0	82.4		ready	GSE186414	Mus musculus	HIP	Tau	33624	FASTQ (ENA), salmon 1.10 + Ensembl 112, lengthScaledTPM	2026-11-11
 GSE198667__c1	9	11	84.6	82.4		ready	GSE198667	Mus musculus	CTX	Tau	39053	FASTQ (ENA), salmon 1.10 + Ensembl 112, lengthScaledTPM	2026-11-11
 GSE211162__c1	3	3	62.7	38.5		ready	GSE211162	Mus musculus	FCX	Tau	32820	FASTQ (ENA), salmon 1.10 + Ensembl 112, lengthScaledTPM	2026-11-11
 GSE211983__c1	4	4	90.8	89.7		ready							
 GSE217885__c1	2	3	52.0	45.2		ready	GSE217885	Mus musculus	CTX	Amyloid	29181	FASTQ (ENA), salmon 1.10 + Ensembl 112, lengthScaledTPM	2026-11-11
-GSE217885__c2	2	3	41.7	41.0	LOWMAP	ready	GSE217885	Mus musculus	HIP	Amyloid	29121	FASTQ (ENA), salmon 1.10 + Ensembl 112, lengthScaledTPM	2026-11-08
+GSE217885__c2	2	3	41.7	41.0	LOWMAP;GLIA_DOWN	ready	GSE217885	Mus musculus	HIP	Amyloid	29121	FASTQ (ENA), salmon 1.10 + Ensembl 112, lengthScaledTPM	2026-11-08
 GSE223417__c1	5	7	62.4	54.0		ready	GSE223417	Mus musculus	HIP+CTX	Amyloid	31038	FASTQ (ENA), salmon 1.10 + Ensembl 112, lengthScaledTPM	2026-11-08
 GSE223840__c1	32	32	81.8	73.0		ready	GSE223840	Mus musculus	CTX	Tau	38167	FASTQ (ENA), salmon 1.10 + Ensembl 112, lengthScaledTPM	2026-11-11
 GSE236683__c1	6	6	43.0	35.1	LOWMAP	ready	GSE236683	Mus musculus	CTX	Amyloid	31513	FASTQ (ENA), salmon 1.10 + Ensembl 112, lengthScaledTPM	2026-11-11

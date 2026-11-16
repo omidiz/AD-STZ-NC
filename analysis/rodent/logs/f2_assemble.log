@@ -1,3 +1,6 @@
-15:59:17 cell assembled: CRA007157__c1 14 samples x 22331 genes, mapped 77.6 %, ready
-15:59:18 cell assembled: PRJCA024389__c1 12 samples x 21466 genes, mapped 79.1 %, ready
-15:59:18 assembled 2 cells; done 63 of 63
+21:01:51 cell assembled: GSE116199__c1 29 samples x 37489 genes, mapped 92.3 %, ready
+21:01:52 cell assembled: GSE134151__c1 8 samples x 33745 genes, mapped 44.9 %, ready
+21:01:53 cell assembled: GSE134151__c2 8 samples x 33858 genes, mapped 46.4 %, ready
+21:01:54 cell assembled: GSE134151__c3 8 samples x 33997 genes, mapped 46.8 %, ready
+21:01:58 cell assembled: GSE164461__c1 29 samples x 36010 genes, mapped 86.8 %, ready
+21:01:58 assembled 5 cells; done 68 of 131

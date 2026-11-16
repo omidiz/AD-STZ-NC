@@ -1,60 +1,60 @@
-primary       level 1: cells 263, signatures  71, pairs  33
-primary       level 2: cells 263, signatures  39, pairs  42
-primary       level 3: cells 263, signatures  14, pairs  18
-rnaseq-only   level 1: cells 197, signatures  62, pairs  27
-rnaseq-only   level 2: cells 197, signatures  35, pairs  37
-rnaseq-only   level 3: cells 197, signatures  12, pairs  15
-arrays-only   level 1: cells  66, signatures  23, pairs   0
-arrays-only   level 2: cells  66, signatures  18, pairs   0
-arrays-only   level 3: cells  66, signatures  10, pairs  12
-exposure-7d   level 1: cells 255, signatures  65, pairs  29
-exposure-7d   level 2: cells 255, signatures  37, pairs  42
-exposure-7d   level 3: cells 255, signatures  14, pairs  18
-tier-R1R2     level 1: cells 250, signatures  60, pairs  19
-tier-R1R2     level 2: cells 250, signatures  35, pairs  24
-tier-R1R2     level 3: cells 250, signatures  14, pairs  18
-no-batch      level 1: cells 259, signatures  70, pairs  33
-no-batch      level 2: cells 259, signatures  38, pairs  42
-no-batch      level 3: cells 259, signatures  14, pairs  18
-adults-only   level 1: cells 262, signatures  71, pairs  33
-adults-only   level 2: cells 262, signatures  39, pairs  42
-adults-only   level 3: cells 262, signatures  14, pairs  18
-no-sexconf    level 1: cells 257, signatures  70, pairs  30
-no-sexconf    level 2: cells 257, signatures  39, pairs  42
-no-sexconf    level 3: cells 257, signatures  14, pairs  18
-no-strain     level 1: cells 263, signatures  71, pairs  33
-no-strain     level 2: cells 263, signatures  39, pairs  42
-no-strain     level 3: cells 263, signatures  14, pairs  18
+primary       level 1: cells 274, signatures  73, pairs  33
+primary       level 2: cells 274, signatures  39, pairs  42
+primary       level 3: cells 274, signatures  14, pairs  18
+rnaseq-only   level 1: cells 206, signatures  64, pairs  27
+rnaseq-only   level 2: cells 206, signatures  35, pairs  37
+rnaseq-only   level 3: cells 206, signatures  12, pairs  15
+arrays-only   level 1: cells  68, signatures  23, pairs   0
+arrays-only   level 2: cells  68, signatures  18, pairs   0
+arrays-only   level 3: cells  68, signatures  10, pairs  12
+exposure-7d   level 1: cells 266, signatures  67, pairs  29
+exposure-7d   level 2: cells 266, signatures  37, pairs  42
+exposure-7d   level 3: cells 266, signatures  14, pairs  18
+tier-R1R2     level 1: cells 261, signatures  62, pairs  19
+tier-R1R2     level 2: cells 261, signatures  35, pairs  24
+tier-R1R2     level 3: cells 261, signatures  14, pairs  18
+no-batch      level 1: cells 270, signatures  72, pairs  33
+no-batch      level 2: cells 270, signatures  38, pairs  42
+no-batch      level 3: cells 270, signatures  14, pairs  18
+adults-only   level 1: cells 273, signatures  73, pairs  33
+adults-only   level 2: cells 273, signatures  39, pairs  42
+adults-only   level 3: cells 273, signatures  14, pairs  18
+no-sexconf    level 1: cells 268, signatures  72, pairs  30
+no-sexconf    level 2: cells 268, signatures  39, pairs  42
+no-sexconf    level 3: cells 268, signatures  14, pairs  18
+no-strain     level 1: cells 274, signatures  73, pairs  33
+no-strain     level 2: cells 274, signatures  39, pairs  42
+no-strain     level 3: cells 274, signatures  14, pairs  18
 
             Variant  Level  Pairs  Pairs_in_primary  Pairs_with_changed_cells  Pairs_F1_10plus  Max_F1_BH  Max_F1_BY  Median_rho  Min_rho  Max_rho  Max_abs_change_of_rho  Pairs_sign_of_rho_changed
             primary      1     33                33                         0                0          3          2       0.001   -0.289    0.227                  0.000                          0
             primary      2     42                42                         0                0          5          3      -0.002   -0.194    0.227                  0.000                          0
-            primary      3     18                18                         0                0          3          3       0.010   -0.162    0.355                  0.000                          0
+            primary      3     18                18                         0                0          3          2       0.010   -0.166    0.355                  0.000                          0
         rnaseq-only      1     27                33                        12                0          3          2      -0.020   -0.344    0.227                  0.081                          1
-        rnaseq-only      2     37                42                        24                0          5          3       0.017   -0.194    0.232                  0.056                          0
-        rnaseq-only      3     15                18                        15                0          5          3       0.021   -0.146    0.358                  0.075                          1
-        arrays-only      3     12                18                        12                0          0          0      -0.088   -0.174    0.092                  0.226                          3
-        exposure-7d      1     29                33                         6                0          0          0       0.013   -0.121    0.227                  0.076                          0
-        exposure-7d      2     42                42                        14                0          0          0       0.005   -0.236    0.227                  0.289                          3
-        exposure-7d      3     18                18                        18                0          0          0       0.054   -0.200    0.312                  0.173                          2
+        rnaseq-only      2     37                42                        24                0          5          3       0.013   -0.194    0.232                  0.056                          0
+        rnaseq-only      3     15                18                        15                0          5          4       0.021   -0.146    0.358                  0.074                          1
+        arrays-only      3     12                18                        12                0          0          0      -0.088   -0.175    0.092                  0.226                          3
+        exposure-7d      1     29                33                         6                0          0          0       0.008   -0.121    0.227                  0.076                          0
+        exposure-7d      2     42                42                        14                0          0          0       0.001   -0.236    0.227                  0.289                          4
+        exposure-7d      3     18                18                        18                0          0          0       0.054   -0.203    0.312                  0.176                          2
           tier-R1R2      1     19                33                         6                0          4          3       0.036   -0.289    0.227                  0.074                          1
-          tier-R1R2      2     24                42                        16                0          5          5       0.052   -0.177    0.239                  0.186                          2
-          tier-R1R2      3     18                18                        18                0          4          3       0.005   -0.172    0.344                  0.067                          1
+          tier-R1R2      2     24                42                        16                0          6          5       0.053   -0.177    0.239                  0.186                          2
+          tier-R1R2      3     18                18                        18                0          5          2       0.005   -0.173    0.344                  0.067                          1
            no-batch      1     33                33                         2                0          3          2       0.001   -0.289    0.227                  0.025                          0
            no-batch      2     42                42                         8                0          5          3      -0.002   -0.194    0.227                  0.025                          0
-           no-batch      3     18                18                        10                0          3          3       0.010   -0.161    0.358                  0.007                          0
+           no-batch      3     18                18                        10                0          3          3       0.011   -0.166    0.358                  0.007                          0
         adults-only      1     33                33                         3                0          3          2       0.008   -0.289    0.250                  0.160                          0
-        adults-only      2     42                42                         4                0          5          3       0.007   -0.194    0.264                  0.160                          0
-        adults-only      3     18                18                         7                0          3          3      -0.033   -0.162    0.355                  0.059                          3
+        adults-only      2     42                42                         4                0          5          3       0.005   -0.194    0.264                  0.160                          0
+        adults-only      3     18                18                         7                0          3          2      -0.034   -0.166    0.355                  0.062                          3
          no-sexconf      1     30                33                         6                0          3          2       0.007   -0.268    0.227                  0.118                          0
-         no-sexconf      2     42                42                        15                0          5          3       0.001   -0.194    0.227                  0.025                          0
-         no-sexconf      3     18                18                        10                0          2          2      -0.008   -0.152    0.355                  0.024                          1
+         no-sexconf      2     42                42                        15                0          5          3       0.001   -0.200    0.227                  0.023                          0
+         no-sexconf      3     18                18                        10                0          3          3      -0.008   -0.158    0.355                  0.024                          1
           no-strain      1     33                33                         0                0          0          0       0.001   -0.289    0.227                  0.001                          0
           no-strain      2     42                42                         0                0          1          1      -0.002   -0.194    0.227                  0.001                          0
-          no-strain      3     18                18                         0                0          0          0       0.010   -0.161    0.355                  0.001                          0
-leave-one-study-out      1     24                33                        24                0          4          3       0.021   -0.292    0.361                  0.219                          7
-leave-one-study-out      2     37                42                        37                0          5          5      -0.010   -0.265    0.361                  0.233                         15
-leave-one-study-out      3     18                18                        18                0          4          3      -0.051   -0.200    0.470                  0.233                         11
+          no-strain      3     18                18                         0                0          0          0       0.010   -0.166    0.355                  0.001                          0
+leave-one-study-out      1     24                33                        24                0          5          3       0.017   -0.292    0.361                  0.219                          7
+leave-one-study-out      2     37                42                        37                0          6          5      -0.011   -0.270    0.361                  0.233                         16
+leave-one-study-out      3     18                18                        18                0          5          3      -0.051   -0.203    0.470                  0.233                         11
 
 rat nicotine x ICV-STZ pairs in every variant:
     Variant  Level                                       Pair  k_nic  k_ad  Common_genes  F1_BH  Spearman_Z  Spearman_Z_primary
@@ -83,4 +83,4 @@ adults-only      3       rat__BRAIN__NIC__chronic__x__ICV-STZ      5     2      
   no-strain      2 rat__HIPPOCAMPUS__NIC__chronic__x__ICV-STZ      1     2         12720      0       0.227               0.227
   no-strain      3       rat__BRAIN__NIC__chronic__x__ICV-STZ      5     2         12649      0       0.355               0.355
 
-Written: /kaggle/temp/AD-STZ-NC/analysis/rodent/C13_sensitivity_pairs.tsv (703 rows), C13_sensitivity_summary.tsv, C13_sensitivity_loso.tsv (1839 rows), C13_sensitivity_cells.tsv
+Written: /kaggle/temp/AD-STZ-NC/analysis/rodent/C13_sensitivity_pairs.tsv (703 rows), C13_sensitivity_summary.tsv, C13_sensitivity_loso.tsv (1919 rows), C13_sensitivity_cells.tsv

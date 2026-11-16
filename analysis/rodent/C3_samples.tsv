@@ -2933,22 +2933,22 @@ GSE135999	2	Primary-eligible	HIP	case	GSM4039222	Hippocampus_AD_REPLICATE4	GSE13
 GSE135999	2	Primary-eligible	HIP	case	GSM4039223	Hippocampus_AD_REPLICATE5	GSE135999_RAW.tar::GSM4039223_257480913645_1_1.txt.gz	rule
 GSE135999	2	Primary-eligible	HIP	case	GSM4039224	Hippocampus_AD_REPLICATE6	GSE135999_RAW.tar::GSM4039224_257480913645_1_2.txt.gz	rule
 GSE135999	2	Primary-eligible	HIP	case	GSM4039225	Hippocampus_AD_REPLICATE7	GSE135999_RAW.tar::GSM4039225_257480913645_1_3.txt.gz	rule
-GSE171095	1	Primary-eligible	CTX+HIP	control	GSM6093724	WTV_487		rule
-GSE171095	1	Primary-eligible	CTX+HIP	control	GSM6093725	WTV_951		rule
-GSE171095	1	Primary-eligible	CTX+HIP	control	GSM6093726	WTV_952		rule
-GSE171095	1	Primary-eligible	CTX+HIP	control	GSM6093727	WTV_957		rule
-GSE171095	1	Primary-eligible	CTX+HIP	case	GSM6093732	TGV_501		rule
-GSE171095	1	Primary-eligible	CTX+HIP	case	GSM6093733	TGV_502		rule
-GSE171095	1	Primary-eligible	CTX+HIP	case	GSM6093734	TGV_554		rule
-GSE171095	1	Primary-eligible	CTX+HIP	case	GSM6093735	TGV_955		rule
-GSE171095	2	Primary-eligible	CTX+HIP	control	GSM6093740	WVF_270		rule
-GSE171095	2	Primary-eligible	CTX+HIP	control	GSM6093741	WVF_271		rule
-GSE171095	2	Primary-eligible	CTX+HIP	control	GSM6093742	WVM_221		rule
-GSE171095	2	Primary-eligible	CTX+HIP	control	GSM6093743	WVM_976		rule
-GSE171095	2	Primary-eligible	CTX+HIP	case	GSM6093748	dVF_60		rule
-GSE171095	2	Primary-eligible	CTX+HIP	case	GSM6093749	dVF_59		rule
-GSE171095	2	Primary-eligible	CTX+HIP	case	GSM6093750	dVM_914		rule
-GSE171095	2	Primary-eligible	CTX+HIP	case	GSM6093751	dVM_913		rule
+GSE171095	1	Primary-eligible	CTX+HIP	control	GSM6093724	WTV_487	GSE171095_RAW.tar::GSM6093724_WTV_487.csv.gz	rule
+GSE171095	1	Primary-eligible	CTX+HIP	control	GSM6093725	WTV_951	GSE171095_RAW.tar::GSM6093725_WTV_951.csv.gz	rule
+GSE171095	1	Primary-eligible	CTX+HIP	control	GSM6093726	WTV_952	GSE171095_RAW.tar::GSM6093726_WTV_952.csv.gz	rule
+GSE171095	1	Primary-eligible	CTX+HIP	control	GSM6093727	WTV_957	GSE171095_RAW.tar::GSM6093727_WTV_957.csv.gz	rule
+GSE171095	1	Primary-eligible	CTX+HIP	case	GSM6093732	TGV_501	GSE171095_RAW.tar::GSM6093732_TGV_501.csv.gz	rule
+GSE171095	1	Primary-eligible	CTX+HIP	case	GSM6093733	TGV_502	GSE171095_RAW.tar::GSM6093733_TGV_502.csv.gz	rule
+GSE171095	1	Primary-eligible	CTX+HIP	case	GSM6093734	TGV_554	GSE171095_RAW.tar::GSM6093734_TGV_554.csv.gz	rule
+GSE171095	1	Primary-eligible	CTX+HIP	case	GSM6093735	TGV_955	GSE171095_RAW.tar::GSM6093735_TGV_955.csv.gz	rule
+GSE171095	2	Primary-eligible	CTX+HIP	control	GSM6093740	WVF_270	GSE171095_RAW.tar::GSM6093740_WVF_270.csv.gz	rule
+GSE171095	2	Primary-eligible	CTX+HIP	control	GSM6093741	WVF_271	GSE171095_RAW.tar::GSM6093741_WVF_271.csv.gz	rule
+GSE171095	2	Primary-eligible	CTX+HIP	control	GSM6093742	WVM_221	GSE171095_RAW.tar::GSM6093742_WVM_221.csv.gz	rule
+GSE171095	2	Primary-eligible	CTX+HIP	control	GSM6093743	WVM_976	GSE171095_RAW.tar::GSM6093743_WVM_976.csv.gz	rule
+GSE171095	2	Primary-eligible	CTX+HIP	case	GSM6093748	dVF_60	GSE171095_RAW.tar::GSM6093748_dVF_60.csv.gz	rule
+GSE171095	2	Primary-eligible	CTX+HIP	case	GSM6093749	dVF_59	GSE171095_RAW.tar::GSM6093749_dVF_59.csv.gz	rule
+GSE171095	2	Primary-eligible	CTX+HIP	case	GSM6093750	dVM_914	GSE171095_RAW.tar::GSM6093750_dVM_914.csv.gz	rule
+GSE171095	2	Primary-eligible	CTX+HIP	case	GSM6093751	dVM_913	GSE171095_RAW.tar::GSM6093751_dVM_913.csv.gz	rule
 GSE197591	1	Primary-eligible	HIP	control	GSM5922976	T2H_WT_M1	GSE197591_RAW.tar::GSM5922976_map_T2.0.2_rsem_mm10.genes.results.gz	rule
 GSE197591	1	Primary-eligible	HIP	control	GSM5922988	T2H_WT_M2	GSE197591_RAW.tar::GSM5922988_map_T2.A.2_rsem_mm10.genes.results.gz	rule
 GSE197591	1	Primary-eligible	HIP	control	GSM5922990	T2H_WT_F1	GSE197591_RAW.tar::GSM5922990_map_T2.A.4_rsem_mm10.genes.results.gz	rule
@@ -3865,6 +3865,14 @@ GSE226380	1	Primary-eligible	HIP	case			GSE226380_cGAS_PS19_readcount.csv.gz::65
 GSE226380	1	Primary-eligible	HIP	control			GSE226380_cGAS_PS19_readcount.csv.gz::68	rule-columns
 GSE226380	1	Primary-eligible	HIP	control			GSE226380_cGAS_PS19_readcount.csv.gz::71	rule-columns
 GSE226380	1	Primary-eligible	HIP	case			GSE226380_cGAS_PS19_readcount.csv.gz::77	rule-columns
+GSE246774	1	Primary-eligible	HIP	control	GSM7876606	Wt_CSP 1		rule
+GSE246774	1	Primary-eligible	HIP	control	GSM7876607	Wt_CSP 2		rule
+GSE246774	1	Primary-eligible	HIP	control	GSM7876608	Wt_CSP 3		rule
+GSE246774	1	Primary-eligible	HIP	control	GSM7876609	Wt_CSP 4		rule
+GSE246774	1	Primary-eligible	HIP	case	GSM7876610	Tau_CSP 1		rule
+GSE246774	1	Primary-eligible	HIP	case	GSM7876611	Tau_CSP 2		rule
+GSE246774	1	Primary-eligible	HIP	case	GSM7876612	Tau_CSP 3		rule
+GSE246774	1	Primary-eligible	HIP	case	GSM7876613	Tau_CSP 4		rule
 GSE279334	1	Primary-eligible	HIP	control	GSM8567452	WT1		rule
 GSE279334	1	Primary-eligible	HIP	control	GSM8567453	WT2		rule
 GSE279334	1	Primary-eligible	HIP	control	GSM8567454	WT3		rule
@@ -5744,11 +5752,3 @@ GSE283155	1	Primary-eligible	LC	control	GSM8656911	Locus Coeruleus tissue, wildt
 GSE283155	1	Primary-eligible	LC	case	GSM8656912	Locus Coeruleus tissue, 5xFAD transgenic, 64#		rule
 GSE283155	1	Primary-eligible	LC	case	GSM8656913	Locus Coeruleus tissue, 5xFAD transgenic, 65#		rule
 GSE283155	1	Primary-eligible	LC	case	GSM8656914	Locus Coeruleus tissue, 5xFAD transgenic, 79#		rule
-GSE246774	1	Primary-eligible	HIP	control	GSM7876606	Wt_CSP 1		rule
-GSE246774	1	Primary-eligible	HIP	control	GSM7876607	Wt_CSP 2		rule
-GSE246774	1	Primary-eligible	HIP	control	GSM7876608	Wt_CSP 3		rule
-GSE246774	1	Primary-eligible	HIP	control	GSM7876609	Wt_CSP 4		rule
-GSE246774	1	Primary-eligible	HIP	case	GSM7876610	Tau_CSP 1		rule
-GSE246774	1	Primary-eligible	HIP	case	GSM7876611	Tau_CSP 2		rule
-GSE246774	1	Primary-eligible	HIP	case	GSM7876612	Tau_CSP 3		rule
-GSE246774	1	Primary-eligible	HIP	case	GSM7876613	Tau_CSP 4		rule
