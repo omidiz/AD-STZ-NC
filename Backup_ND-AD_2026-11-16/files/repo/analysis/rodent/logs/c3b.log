@@ -1,0 +1,10 @@
+/usr/local/lib/python3.13/dist-packages/openpyxl/reader/workbook.py:84: UserWarning: File contains an invalid specification for 0. This will be removed
+  warn(msg)
+Written: /kaggle/temp/AD-STZ-NC/analysis/rodent/C3_samples.tsv and C3_check.tsv
+
+Status
+OK         223
+FASTQ       75
+SPECIAL      3
+C4c          3
+DROPPED      2

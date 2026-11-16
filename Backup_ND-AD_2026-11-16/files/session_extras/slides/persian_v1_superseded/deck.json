@@ -1,0 +1,96 @@
+{
+ "v": 5,
+ "createdOnFiles": {
+  "v": 1,
+  "at": "2026-11-16T10:01:34Z"
+ },
+ "lists": "css",
+ "format": {
+  "v": 1,
+  "shared": [
+   "project/deck.css"
+  ]
+ },
+ "title": "ارائهٔ بازوی جونده ND × AD",
+ "order": [
+  "cover",
+  "map",
+  "question",
+  "hypotheses",
+  "timeline",
+  "decisions",
+  "search",
+  "screening",
+  "used",
+  "infra",
+  "pipeline",
+  "sources",
+  "samples",
+  "de",
+  "review",
+  "signatures",
+  "ad",
+  "nicotine",
+  "f1",
+  "f2",
+  "levels",
+  "h1method",
+  "h1rat",
+  "replication",
+  "network",
+  "modnic",
+  "mirna_a",
+  "mirna_b",
+  "sensitivity",
+  "ratsens",
+  "posthoc",
+  "limits",
+  "mydecisions",
+  "conclusion",
+  "next",
+  "tools",
+  "glossary"
+ ],
+ "cover": "cover",
+ "sections": {
+  "s1": {
+   "description": "مقدمه: پرسش، طرح و مسیر کار",
+   "start": "cover"
+  },
+  "s2": {
+   "description": "پروتکل و تصمیم‌های طراحی",
+   "start": "timeline"
+  },
+  "s3": {
+   "description": "داده‌ها: جستجو و غربال",
+   "start": "search"
+  },
+  "s4": {
+   "description": "پردازش داده و ابزارها",
+   "start": "infra"
+  },
+  "s5": {
+   "description": "کنترل کیفیت",
+   "start": "review"
+  },
+  "s6": {
+   "description": "نتیجه‌ها",
+   "start": "signatures"
+  },
+  "s7": {
+   "description": "شفافیت، محدودیت‌ها و جمع‌بندی",
+   "start": "posthoc"
+  },
+  "s8": {
+   "description": "پیوست",
+   "start": "tools"
+  }
+ },
+ "faces": {
+  "vazirmatn": {
+   "family": "Vazirmatn",
+   "href": "https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300..800&display=swap"
+  }
+ },
+ "designSystems": []
+}

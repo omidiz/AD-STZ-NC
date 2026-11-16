@@ -1,0 +1,17 @@
+Cell_id	Group	Sample	Sex	Strain	Tissue	Experiment	File	Assembly	Annotation	MD5	URL
+GSE219384__c1	case	ENCBS125BDZ	female	5xFAD/CAST	layer of hippocampus	ENCSR886NLC	ENCFF006EWX	mm10	M21	810abdac1ffbdccfe35418318a15954b	https://www.encodeproject.org/files/ENCFF006EWX/@@download/ENCFF006EWX.tsv
+GSE219384__c1	case	ENCBS900NRB	female	5xFAD/CAST	layer of hippocampus	ENCSR886NLC	ENCFF291BHA	mm10	M21	09a63a944ff10e7adc467073ed268f19	https://www.encodeproject.org/files/ENCFF291BHA/@@download/ENCFF291BHA.tsv
+GSE219384__c1	case	ENCBS116ERU	male	5xFAD/CAST	layer of hippocampus	ENCSR549HQM	ENCFF315QLH	mm10	M21	6479fe9212b767bf8a8d29c663c849d1	https://www.encodeproject.org/files/ENCFF315QLH/@@download/ENCFF315QLH.tsv
+GSE219384__c1	case	ENCBS830OUL	male	5xFAD/CAST	layer of hippocampus	ENCSR549HQM	ENCFF917MSR	mm10	M21	c2eebcc70fb00e2f257ff59d2da9552d	https://www.encodeproject.org/files/ENCFF917MSR/@@download/ENCFF917MSR.tsv
+GSE219384__c1	control	ENCBS040JRN	female	B6CASTF1/J	layer of hippocampus	ENCSR637GLC	ENCFF461HYK	mm10	M21	95c8e72450ede4a8b848637718f94340	https://www.encodeproject.org/files/ENCFF461HYK/@@download/ENCFF461HYK.tsv
+GSE219384__c1	control	ENCBS812WTH	female	B6CASTF1/J	layer of hippocampus	ENCSR637GLC	ENCFF785NIB	mm10	M21	9bf64b18ff0b55ec3034f9fb4023b3f3	https://www.encodeproject.org/files/ENCFF785NIB/@@download/ENCFF785NIB.tsv
+GSE219384__c1	control	ENCBS090XCX	male	B6CASTF1/J	layer of hippocampus	ENCSR801JDZ	ENCFF278OSU	mm10	M21	842a367a6e91fd286683db3d50110fc9	https://www.encodeproject.org/files/ENCFF278OSU/@@download/ENCFF278OSU.tsv
+GSE219384__c1	control	ENCBS608BJZ	male	B6CASTF1/J	layer of hippocampus	ENCSR801JDZ	ENCFF760XUJ	mm10	M21	05b76e6c67222ae30a2d280ab37539e4	https://www.encodeproject.org/files/ENCFF760XUJ/@@download/ENCFF760XUJ.tsv
+GSE220012__c1	case	ENCBS505BIQ	female	5xFAD/CAST	left cerebral cortex	ENCSR723XFW	ENCFF907UUI	mm10	M21	bf2adab56723793efda1e7239250d42b	https://www.encodeproject.org/files/ENCFF907UUI/@@download/ENCFF907UUI.tsv
+GSE220012__c1	case	ENCBS869WPR	female	5xFAD/CAST	left cerebral cortex	ENCSR723XFW	ENCFF692XOT	mm10	M21	f7fa81ea6ec438e511ee9f6f50d46ce4	https://www.encodeproject.org/files/ENCFF692XOT/@@download/ENCFF692XOT.tsv
+GSE220012__c1	case	ENCBS264WGP	male	5xFAD/CAST	left cerebral cortex	ENCSR299GYD	ENCFF120SZB	mm10	M21	69e00b55bd82370b3e1f8003fe5cb7c1	https://www.encodeproject.org/files/ENCFF120SZB/@@download/ENCFF120SZB.tsv
+GSE220012__c1	case	ENCBS328ZHX	male	5xFAD/CAST	left cerebral cortex	ENCSR299GYD	ENCFF076AUQ	mm10	M21	49453ef13e3395bcf2b53631d0f0249c	https://www.encodeproject.org/files/ENCFF076AUQ/@@download/ENCFF076AUQ.tsv
+GSE220012__c1	control	ENCBS379IPL	female	B6CASTF1/J	left cerebral cortex	ENCSR588BJN	ENCFF494NWW	mm10	M21	b1825fcf0e338b849f19a9674f7570fe	https://www.encodeproject.org/files/ENCFF494NWW/@@download/ENCFF494NWW.tsv
+GSE220012__c1	control	ENCBS779EQI	female	B6CASTF1/J	left cerebral cortex	ENCSR588BJN	ENCFF439FAY	mm10	M21	7625a87112eac501a92461150a94e5c4	https://www.encodeproject.org/files/ENCFF439FAY/@@download/ENCFF439FAY.tsv
+GSE220012__c1	control	ENCBS154EVO	male	B6CASTF1/J	left cerebral cortex	ENCSR879VZJ	ENCFF751WSF	mm10	M21	5da630ab4804cda9fa4ed615161979d4	https://www.encodeproject.org/files/ENCFF751WSF/@@download/ENCFF751WSF.tsv
+GSE220012__c1	control	ENCBS902QEZ	male	B6CASTF1/J	left cerebral cortex	ENCSR879VZJ	ENCFF707MBR	mm10	M21	17c7c32e5efb0a2e0aa0549bf22e4ef9	https://www.encodeproject.org/files/ENCFF707MBR/@@download/ENCFF707MBR.tsv

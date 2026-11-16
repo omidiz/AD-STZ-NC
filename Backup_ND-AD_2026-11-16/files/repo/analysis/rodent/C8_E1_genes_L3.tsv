@@ -1,0 +1,8 @@
+Pair	symbol	human	Z_nic	Z_ad	FDR_conj	FDR_conj_BY	pattern
+mouse__BRAIN__NIC__withdrawal__x__AD-all	Marchf1	MARCHF1	4.589	-4.494	0.03589720278364347	0.3668025155934274	up/down
+mouse__BRAIN__NIC__withdrawal__x__AD-all	Rnaset2b	RNASET2	-6.497	13.158	1.258411545549994e-06	1.2858620860839695e-05	down/up
+mouse__BRAIN__NIC__withdrawal__x__AD-all	Syne1	SYNE1	5.308	-10.57	0.0008514084441427486	0.00869980764215269	up/down
+mouse__BRAIN__NIC__withdrawal__x__Amyloid	Rnaset2b	RNASET2	-6.497	10.909	1.254484378643655e-06	1.2814571628555596e-05	down/up
+mouse__BRAIN__NIC__withdrawal__x__Amyloid	Syne1	SYNE1	5.308	-7.52	0.0008487514253976182	0.008670005079980317	up/down
+mouse__BRAIN__NIC__withdrawal__x__Tau	Rnaset2b	RNASET2	-6.497	7.825	1.2690476225879955e-06	1.2977982300301231e-05	down/up
+mouse__BRAIN__NIC__withdrawal__x__Tau	Syne1	SYNE1	5.308	-8.294	0.000858604536577477	0.008780564480264954	up/down

@@ -1,0 +1,43 @@
+07:54:26 salmon 1.10.0
+07:54:26 369 samples still to quantify in 60 unfinished cells; this notebook (p123_s11of18): 33
+07:54:36 building salmon index mouse
+07:57:30 index ready mouse
+08:06:37 GSE186140::GSM5639278                    done mapped 87.72% 302 s  [1/33 samples, 0.2 h]
+08:11:58 GSE186140::GSM5639287                    done mapped 87.98% 315 s  [2/33 samples, 0.3 h]
+08:21:04 GSE186140::GSM5639268                    done mapped 86.99% 542 s  [3/33 samples, 0.4 h]
+08:32:06 GSE236731::GSM7574637                    done mapped 85.48% 657 s  [4/33 samples, 0.6 h]
+08:44:24 GSE236731::GSM7574644                    done mapped 85.8% 734 s  [5/33 samples, 0.8 h]
+08:54:48 GSE269222::GSM8308871                    done mapped 84.19% 618 s  [6/33 samples, 1.0 h]
+09:19:29 GSE271154::GSM8370863                    done mapped 37.39% 1474 s  [7/33 samples, 1.4 h]
+09:44:40 GSE271154::GSM8370876                    done mapped 46.36% 1506 s  [8/33 samples, 1.8 h]
+10:15:20 GSE271154::GSM8370882                    done mapped 41.86% 1834 s  [9/33 samples, 2.3 h]
+10:21:28 GSE276471::GSM8499101                    done mapped 90.09% 363 s  [10/33 samples, 2.5 h]
+10:35:03 GSE306761::GSM9207325                    done mapped 84.08% 810 s  [11/33 samples, 2.7 h]
+10:38:29 download retry ERR4029359_2.fastq.gz Command '['/kaggle/temp/fenv/bin/aria2c', '-q', '-x', '8', '-s', '8', '-c', '--file-allocation=none', '--max-tries=10', '--retry-wait=10', '-d', '/kaggle/temp/fastq_work/dl', '-o', 'ERR4029359_2.fastq.gz', 'https://ftp.sra.ebi.ac.uk/vol1/fastq/ERR402/009/ERR4029359/ERR4029359_2.fastq.gz']' returned non-zero exit status 22.
+10:55:47 download retry ERR4029360_2.fastq.gz Command '['/kaggle/temp/fenv/bin/aria2c', '-q', '-x', '8', '-s', '8', '-c', '--file-allocation=none', '--max-tries=10', '--retry-wait=10', '-d', '/kaggle/temp/fastq_work/dl', '-o', 'ERR4029360_2.fastq.gz', 'https://ftp.sra.ebi.ac.uk/vol1/fastq/ERR402/000/ERR4029360/ERR4029360_2.fastq.gz']' returned non-zero exit status 22.
+10:56:19 download retry ERR4029360_2.fastq.gz Command '['/kaggle/temp/fenv/bin/aria2c', '-q', '-x', '8', '-s', '8', '-c', '--file-allocation=none', '--max-tries=10', '--retry-wait=10', '-d', '/kaggle/temp/fastq_work/dl', '-o', 'ERR4029360_2.fastq.gz', 'https://ftp.sra.ebi.ac.uk/vol1/fastq/ERR402/000/ERR4029360/ERR4029360_2.fastq.gz']' returned non-zero exit status 1.
+10:57:12 download retry ERR4029360_2.fastq.gz MD5 mismatch ERR4029360_2.fastq.gz
+10:58:29 download retry ERR4029360_2.fastq.gz MD5 mismatch ERR4029360_2.fastq.gz
+11:25:32 GSE326626::GSM9635868                    done mapped 61.09% 3024 s  [12/33 samples, 3.5 h]
+11:25:38 PRJEB37858::E-MTAB-8963:NTG_F_2698       ERROR download failed: https://ftp.sra.ebi.ac.uk/vol1/fastq/ERR402/000/ERR4029360/ERR4029360_2.fastq.gz mapped %  s  [12/33 samples, 3.5 h]
+11:39:08 PRJEB77867::E-MTAB-14231_2:534c          done mapped 90.76% 807 s  [13/33 samples, 3.7 h]
+12:05:31 PRJNA1012900::AD_2                       done mapped 76.88% 1249 s  [14/33 samples, 4.2 h]
+12:26:16 PRJNA1050005::SAMN38723990               done mapped 72.82% 1239 s  [15/33 samples, 4.5 h]
+12:37:01 PRJNA1073040::SRR27862425                done mapped 84.1% 640 s  [16/33 samples, 4.7 h]
+12:46:55 PRJNA1293667::Tau432HIP6mWT              done mapped 85.28% 589 s  [17/33 samples, 4.9 h]
+12:57:01 PRJNA1293667::Tau339OB9mWT               done mapped 86.28% 601 s  [18/33 samples, 5.0 h]
+13:07:16 PRJNA1293667::Tau424HIP6mPS19            done mapped 84.58% 611 s  [19/33 samples, 5.2 h]
+13:17:06 PRJNA1293667::Tau438HIP6mWT              done mapped 85.29% 585 s  [20/33 samples, 5.4 h]
+13:29:41 PRJNA1293667::Tau429OB6mPS19             done mapped 80.66% 751 s  [21/33 samples, 5.6 h]
+13:42:09 PRJNA1293667::Tau341OB9mPS19             done mapped 80.58% 743 s  [22/33 samples, 5.8 h]
+13:54:25 PRJNA1293667::Tau403HIP9mWT              done mapped 84.38% 731 s  [23/33 samples, 6.0 h]
+14:07:41 PRJNA1293667::Tau345HIP9mPS19            done mapped 84.18% 792 s  [24/33 samples, 6.2 h]
+14:16:36 PRJNA1369206::WTF1                       done mapped 92.86% 530 s  [25/33 samples, 6.4 h]
+14:26:02 PRJNA1417811::SRR37076861                done mapped 91.9% 561 s  [26/33 samples, 6.5 h]
+14:32:12 PRJNA1462145::V3                         done mapped 93.07% 366 s  [27/33 samples, 6.6 h]
+14:44:55 PRJNA1471440::WT-GFP-3                   done mapped 86.03% 758 s  [28/33 samples, 6.8 h]
+14:59:32 PRJNA1471440::APP-GFP-3                  done mapped 84.91% 873 s  [29/33 samples, 7.1 h]
+15:07:52 PRJNA1482722::Cor-1                      done mapped 83.54% 495 s  [30/33 samples, 7.2 h]
+15:24:06 PRJNA677972::SRR13068344                 done mapped 35.12% 971 s  [31/33 samples, 7.5 h]
+16:30:28 PRJNA770060::WT_LncRNA_2_1               done mapped 38.52% 3976 s  [32/33 samples, 8.6 h]
+16:30:34 finished: 32 of 33 samples of this notebook quantified

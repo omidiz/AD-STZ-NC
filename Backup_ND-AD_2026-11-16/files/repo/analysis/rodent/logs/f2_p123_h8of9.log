@@ -1,0 +1,12 @@
+19:41:09 salmon 1.10.0
+19:41:09 helper 8/9 beside p123_s8of9: 4 samples of new cells, 109 samples in share 8
+19:41:09 692 samples still to quantify in 68 unfinished cells; this notebook (p123_h8of9): 73
+19:41:25 building salmon index mouse
+19:44:43 index ready mouse
+20:48:36 download retry SRR19042299.fastq.gz MD5 mismatch SRR19042299.fastq.gz
+20:49:34 download retry SRR19042299.fastq.gz MD5 mismatch SRR19042299.fastq.gz
+01:03:49 GSE171095::GSM6093727                    done mapped 4.6% 17503 s  [1/73 samples, 5.4 h]
+06:17:01 GSE171095::GSM6093732                    done mapped 4.59% 18784 s  [2/73 samples, 10.6 h]
+07:08:38 GSE243650::GSM7792320                    done mapped 64.04% 3091 s  [3/73 samples, 11.5 h]
+07:15:40 GSE246774::GSM7876612                    done mapped 94.92% 416 s  [4/73 samples, 11.6 h]
+07:15:42 finished: 4 of 73 samples of this notebook quantified

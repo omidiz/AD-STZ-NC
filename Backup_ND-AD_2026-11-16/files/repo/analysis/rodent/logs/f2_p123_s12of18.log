@@ -1,0 +1,47 @@
+07:54:34 salmon 1.10.0
+07:54:34 369 samples still to quantify in 60 unfinished cells; this notebook (p123_s12of18): 29
+07:54:47 building salmon index mouse
+07:56:53 download retry SRR10103086_2.fastq.gz Command '['/kaggle/temp/fenv/bin/aria2c', '-q', '-x', '8', '-s', '8', '-c', '--file-allocation=none', '--max-tries=10', '--retry-wait=10', '-d', '/kaggle/temp/fastq_work/dl', '-o', 'SRR10103086_2.fastq.gz', 'https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR101/086/SRR10103086/SRR10103086_2.fastq.gz']' returned non-zero exit status 22.
+07:57:39 index ready mouse
+08:03:14 GSE137313::GSM4075167                    done mapped 79.51% 237 s  [1/29 samples, 0.1 h]
+08:05:40 download retry SRR29305557_2.fastq.gz Command '['/kaggle/temp/fenv/bin/aria2c', '-q', '-x', '8', '-s', '8', '-c', '--file-allocation=none', '--max-tries=10', '--retry-wait=10', '-d', '/kaggle/temp/fastq_work/dl', '-o', 'SRR29305557_2.fastq.gz', 'https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR293/057/SRR29305557/SRR29305557_2.fastq.gz']' returned non-zero exit status 22.
+08:15:22 GSE269222::GSM8308868                    done mapped 85.03% 453 s  [2/29 samples, 0.3 h]
+08:42:08 GSE271154::GSM8370864                    done mapped 41.74% 1369 s  [3/29 samples, 0.8 h]
+08:55:56 download retry ERR1950206_2.fastq.gz Command '['/kaggle/temp/fenv/bin/aria2c', '-q', '-x', '8', '-s', '8', '-c', '--file-allocation=none', '--max-tries=10', '--retry-wait=10', '-d', '/kaggle/temp/fastq_work/dl', '-o', 'ERR1950206_2.fastq.gz', 'https://ftp.sra.ebi.ac.uk/vol1/fastq/ERR195/006/ERR1950206/ERR1950206_2.fastq.gz']' returned non-zero exit status 22.
+09:06:01 GSE303458::GSM9127142                    done mapped 71.35% 1427 s  [4/29 samples, 1.2 h]
+09:12:42 download retry ERR1950145_2.fastq.gz MD5 mismatch ERR1950145_2.fastq.gz
+09:13:05 download retry ERR1950145_2.fastq.gz MD5 mismatch ERR1950145_2.fastq.gz
+09:13:39 PRJDB40931::SAMD01872402                 done mapped 85.89% 454 s  [5/29 samples, 1.3 h]
+09:13:46 download retry ERR1950145_2.fastq.gz MD5 mismatch ERR1950145_2.fastq.gz
+09:14:48 download retry ERR1950145_2.fastq.gz MD5 mismatch ERR1950145_2.fastq.gz
+09:26:34 PRJEB20583::E-MTAB-5668:wt mouse64       done mapped 91.23% 771 s  [6/29 samples, 1.5 h]
+To https://github.com/omidiz/AD-STZ-NC.git
+ ! [remote rejected] protocol-nd-ad-v1 -> protocol-nd-ad-v1 (cannot lock ref 'refs/heads/protocol-nd-ad-v1': is at 762efbb3e3ecf23abf6cab105df1ba98e5101a5a but expected e7f1d7f2c52ed9111e46783e107a86e486c2fb80)
+error: failed to push some refs to 'https://github.com/omidiz/AD-STZ-NC.git'
+09:26:59 PRJEB20583::E-MTAB-5668:APP/PS1 mouse62  ERROR download failed: https://ftp.sra.ebi.ac.uk/vol1/fastq/ERR195/005/ERR1950145/ERR1950145_2.fastq.gz mapped %  s  [6/29 samples, 1.5 h]
+09:55:40 PRJEB37858::E-MTAB-8963:APPh_F_2703      done mapped 51.23% 1552 s  [7/29 samples, 2.0 h]
+10:08:08 PRJEB47890::E-MTAB-10985:APP_CO_S11      done mapped 77.08% 743 s  [8/29 samples, 2.2 h]
+10:19:47 PRJEB77867::E-MTAB-14231_2:459c          done mapped 92.28% 694 s  [9/29 samples, 2.4 h]
+10:32:59 PRJEB77867::E-MTAB-14231_2:576c          done mapped 91.39% 788 s  [10/29 samples, 2.6 h]
+To https://github.com/omidiz/AD-STZ-NC.git
+ ! [remote rejected] protocol-nd-ad-v1 -> protocol-nd-ad-v1 (cannot lock ref 'refs/heads/protocol-nd-ad-v1': is at 131cb49b6a84612624f3eef3cdc1f65af605311c but expected fb37fd19fcd3218f21aa79362bcfc68eac680b85)
+error: failed to push some refs to 'https://github.com/omidiz/AD-STZ-NC.git'
+10:48:55 PRJEB77867::E-MTAB-14231_2:521c          done mapped 90.82% 942 s  [11/29 samples, 2.9 h]
+11:09:49 PRJNA1012900::AD_4                       done mapped 77.59% 1249 s  [12/29 samples, 3.3 h]
+11:27:19 PRJNA1018595::TG3WT_1                    done mapped 88.52% 1045 s  [13/29 samples, 3.5 h]
+11:44:22 PRJNA1036418::WT3                        done mapped 54.43% 1018 s  [14/29 samples, 3.8 h]
+12:03:56 PRJNA1050005::SAMN38723987               done mapped 70.48% 1169 s  [15/29 samples, 4.2 h]
+12:10:41 PRJNA1173896::5f-veh-3                   done mapped 92.04% 400 s  [16/29 samples, 4.3 h]
+12:18:27 PRJNA1173896::wt-veh-5                   done mapped 90.64% 462 s  [17/29 samples, 4.4 h]
+12:27:25 PRJNA1293667::Tau426HIP6mPS19            done mapped 84.85% 534 s  [18/29 samples, 4.5 h]
+12:34:38 PRJNA1327335::A5 (Mus musculus)          done mapped 92.31% 429 s  [19/29 samples, 4.7 h]
+12:41:33 PRJNA1417811::SRR37076869                done mapped 92.17% 410 s  [20/29 samples, 4.8 h]
+12:49:23 PRJNA1417811::SRR37076865                done mapped 91.5% 465 s  [21/29 samples, 4.9 h]
+12:55:11 PRJNA1462145::C2                         done mapped 92.42% 344 s  [22/29 samples, 5.0 h]
+13:06:23 PRJNA1471440::APP-GFP-2                  done mapped 85.52% 667 s  [23/29 samples, 5.2 h]
+13:32:24 PRJNA1482722::WTAP-6                     done mapped 58.05% 1556 s  [24/29 samples, 5.6 h]
+13:59:39 PRJNA1482722::Cor-47                     done mapped 52.63% 1630 s  [25/29 samples, 6.1 h]
+14:30:10 PRJNA1482722::Cor-120                    done mapped 63.91% 1827 s  [26/29 samples, 6.6 h]
+14:34:13 PRJNA482728::young_nTg_NaCl_19           done mapped 92.75% 237 s  [27/29 samples, 6.7 h]
+14:43:20 PRJNA638746::APP/PS1-MEM-2               done mapped 90.59% 543 s  [28/29 samples, 6.8 h]
+14:43:23 finished: 28 of 29 samples of this notebook quantified

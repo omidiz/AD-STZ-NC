@@ -1,0 +1,35 @@
+mouse__FCX__NIC__Nic-repeated__x__Amyloid                              rho=-0.268  p_perm=0.418
+mouse__FCX__NIC__Nic-repeated__x__Combined                             rho=-0.166  p_perm=0.254
+mouse__FCX__NIC__Nic-repeated__x__Tau                                  rho=-0.289  p_perm=0.0945
+mouse__HIP__NIC__Nic-CPP__x__Abeta-inj                                 rho=-0.005  p_perm=0.975
+mouse__HIP__NIC__Nic-CPP__x__Amyloid                                   rho=-0.024  p_perm=0.891
+mouse__HIP__NIC__Nic-CPP__x__Combined                                  rho=+0.050  p_perm=0.711
+mouse__HIP__NIC__Nic-CPP__x__ICV-STZ                                   rho=-0.073  p_perm=0.547
+mouse__HIP__NIC__Nic-CPP__x__Tau                                       rho=-0.011  p_perm=0.94
+mouse__HIP__NIC__Nic-CPP__x__Tau-seed                                  rho=+0.057  p_perm=0.731
+mouse__HIP__NIC__Nic-withdrawal__x__Abeta-inj                          rho=+0.033  p_perm=0.701
+mouse__HIP__NIC__Nic-withdrawal__x__Amyloid                            rho=+0.020  p_perm=0.876
+mouse__HIP__NIC__Nic-withdrawal__x__Combined                           rho=+0.082  p_perm=0.448
+mouse__HIP__NIC__Nic-withdrawal__x__ICV-STZ                            rho=-0.020  p_perm=0.851
+mouse__HIP__NIC__Nic-withdrawal__x__Tau                                rho=+0.082  p_perm=0.637
+mouse__HIP__NIC__Nic-withdrawal__x__Tau-seed                           rho=+0.110  p_perm=0.318
+mouse__PFC__NIC__Nic-CPP__x__Amyloid                                   rho=+0.008  p_perm=0.92
+mouse__PFC__NIC__Nic-CPP__x__Combined                                  rho=-0.078  p_perm=0.0896
+mouse__PFC__NIC__Nic-CPP__x__Tau                                       rho=-0.103  p_perm=0.204
+mouse__PFC__NIC__Nic-repeated__x__Amyloid                              rho=-0.060  p_perm=0.637
+mouse__PFC__NIC__Nic-repeated__x__Combined                             rho=+0.031  p_perm=0.458
+mouse__PFC__NIC__Nic-repeated__x__Tau                                  rho=-0.081  p_perm=0.473
+mouse__PFC__NIC__Nic-withdrawal__x__Amyloid                            rho=-0.121  p_perm=0.199
+mouse__PFC__NIC__Nic-withdrawal__x__Combined                           rho=+0.034  p_perm=0.572
+mouse__PFC__NIC__Nic-withdrawal__x__Tau                                rho=-0.047  p_perm=0.692
+mouse__STR__NIC__Nic-CPP__x__Amyloid                                   rho=+0.162  p_perm=0.289
+mouse__STR__NIC__Nic-withdrawal__x__Amyloid                            rho=-0.031  p_perm=0.836
+mouse__WB__NIC__Nic-repeated__x__Amyloid                               rho=+0.001  p_perm=0.98
+mouse__WB__NIC__Nic-repeated__x__Combined                              rho=+0.180  p_perm=0.194
+mouse__WB__NIC__Nic-repeated__x__Tau                                   rho=+0.176  p_perm=0.393
+mouse__mPFC__NIC__Nic-repeated__x__Amyloid                             rho=-0.200  p_perm=0.423
+rat__HIP__NIC__Nic-repeated__x__Abeta-inj                              rho=+0.037  p_perm=0.552
+rat__HIP__NIC__Nic-repeated__x__Amyloid                                rho=+0.122  p_perm=0.229
+rat__HIP__NIC__Nic-repeated__x__ICV-STZ                                rho=+0.227  p_perm=0.00995
+
+Written: /kaggle/temp/AD-STZ-NC/analysis/rodent/C8c_rrho.tsv (33 pairs); permutation p < 0.05: 1; BH < 0.05: 0

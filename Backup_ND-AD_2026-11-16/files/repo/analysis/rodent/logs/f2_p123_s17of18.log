@@ -1,0 +1,36 @@
+07:57:29 salmon 1.10.0
+07:57:29 369 samples still to quantify in 60 unfinished cells; this notebook (p123_s17of18): 25
+07:57:35 building salmon index mouse
+08:01:35 index ready mouse
+08:27:43 GSE303458::GSM9127168                    done mapped 70.83% 1568 s  [1/25 samples, 0.5 h]
+08:57:22 GSE303458::GSM9127138                    done mapped 71.6% 1773 s  [2/25 samples, 1.0 h]
+09:00:09 download retry SRR35173874_2.fastq.gz Command '['/kaggle/temp/fenv/bin/aria2c', '-q', '-x', '8', '-s', '8', '-c', '--file-allocation=none', '--max-tries=10', '--retry-wait=10', '-d', '/kaggle/temp/fastq_work/dl', '-o', 'SRR35173874_2.fastq.gz', 'https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR351/074/SRR35173874/SRR35173874_2.fastq.gz']' returned non-zero exit status 1.
+09:12:42 GSE305112::GSM9162388                    done mapped 72.91% 915 s  [3/25 samples, 1.3 h]
+09:58:55 GSE306753::GSM9207248                    done mapped 47.65% 2768 s  [4/25 samples, 2.0 h]
+10:09:12 download retry ERR1950196_2.fastq.gz Command '['/kaggle/temp/fenv/bin/aria2c', '-q', '-x', '8', '-s', '8', '-c', '--file-allocation=none', '--max-tries=10', '--retry-wait=10', '-d', '/kaggle/temp/fastq_work/dl', '-o', 'ERR1950196_2.fastq.gz', 'https://ftp.sra.ebi.ac.uk/vol1/fastq/ERR195/006/ERR1950196/ERR1950196_2.fastq.gz']' returned non-zero exit status 22.
+10:19:33 GSE306761::GSM9207326                    done mapped 83.2% 1233 s  [5/25 samples, 2.4 h]
+10:35:15 PRJEB106899::E-MTAB-16551:S10_rTg4510_4M_356 done mapped 93.69% 938 s  [6/25 samples, 2.6 h]
+10:53:09 PRJEB20583::E-MTAB-5668:wt mouse21       done mapped 90.07% 1068 s  [7/25 samples, 2.9 h]
+10:59:29 PRJNA1010141::A1044_TG_NoDrug_F          done mapped 78.13% 376 s  [8/25 samples, 3.0 h]
+11:06:44 PRJNA1010141::A1033_TG_NoDrug_M          done mapped 85.64% 431 s  [9/25 samples, 3.2 h]
+11:08:29 download retry SRR34587821_2.fastq.gz Command '['/kaggle/temp/fenv/bin/aria2c', '-q', '-x', '8', '-s', '8', '-c', '--file-allocation=none', '--max-tries=10', '--retry-wait=10', '-d', '/kaggle/temp/fastq_work/dl', '-o', 'SRR34587821_2.fastq.gz', 'https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR345/021/SRR34587821/SRR34587821_2.fastq.gz']' returned non-zero exit status 22.
+11:28:12 PRJNA1012900::WT_2                       done mapped 78.83% 1285 s  [10/25 samples, 3.5 h]
+11:38:22 PRJNA1073040::SRR27862422                done mapped 85.05% 605 s  [11/25 samples, 3.7 h]
+11:52:07 PRJNA1293667::Tau488OB3mWT               done mapped 84.07% 820 s  [12/25 samples, 3.9 h]
+12:06:23 PRJNA1293667::Tau327HIP3mPS19            done mapped 85.21% 852 s  [13/25 samples, 4.1 h]
+12:20:11 PRJNA1293667::Tau431HIP6mWT              done mapped 84.39% 824 s  [14/25 samples, 4.4 h]
+12:36:15 PRJNA1293667::Tau327OB3mPS19             done mapped 80.43% 959 s  [15/25 samples, 4.6 h]
+12:50:25 PRJNA1293667::Tau432OB6mWT               done mapped 82.76% 846 s  [16/25 samples, 4.9 h]
+To https://github.com/omidiz/AD-STZ-NC.git
+ ! [remote rejected]   protocol-nd-ad-v1 -> protocol-nd-ad-v1 (cannot lock ref 'refs/heads/protocol-nd-ad-v1': is at 87c96f3991424d75e065ec4d4b77ccd53710a8de but expected d2a98478f78a992c8c177cd251770f7eea6837e5)
+error: failed to push some refs to 'https://github.com/omidiz/AD-STZ-NC.git'
+13:06:44 PRJNA1293667::Tau339HIP9mWT              done mapped 84.26% 955 s  [17/25 samples, 5.2 h]
+13:24:22 PRJNA1293667::Tau447OB3mPS19             done mapped 81.84% 1054 s  [18/25 samples, 5.4 h]
+13:34:35 PRJNA1327335::A4 (Mus musculus)          done mapped 91.89% 609 s  [19/25 samples, 5.6 h]
+13:43:27 PRJNA1369206::TGM3                       done mapped 92.66% 529 s  [20/25 samples, 5.8 h]
+13:59:28 PRJNA1471440::WT-GFP-1                   done mapped 88.43% 957 s  [21/25 samples, 6.0 h]
+14:10:35 PRJNA638746::WT-MEM-2                    done mapped 90.92% 663 s  [22/25 samples, 6.2 h]
+14:22:13 PRJNA638746::APP/PS1-MEM-3               done mapped 91.08% 695 s  [23/25 samples, 6.4 h]
+14:34:30 PRJNA929111::A6                          done mapped 85.04% 733 s  [24/25 samples, 6.6 h]
+14:57:11 PRJNA929111::w8                          done mapped 83.27% 1357 s  [25/25 samples, 7.0 h]
+14:57:15 finished: 25 of 25 samples of this notebook quantified

@@ -1,0 +1,77 @@
+{
+ "v": 5,
+ "createdOnFiles": {
+  "v": 1,
+  "at": "2026-11-16T10:32:05Z"
+ },
+ "lists": "css",
+ "format": {
+  "v": 1,
+  "shared": [
+   "project/deck.css"
+  ]
+ },
+ "title": "ارائهٔ بازوی جونده ND × AD",
+ "order": [
+  "search",
+  "data",
+  "voom",
+  "qc",
+  "signatures",
+  "ad",
+  "nicotine",
+  "f1pairs",
+  "f1genes",
+  "f2",
+  "f2ad",
+  "hallmark",
+  "levels",
+  "level3",
+  "h1l1",
+  "h1rat",
+  "rrho",
+  "h1ref",
+  "replication",
+  "modhip",
+  "modctx",
+  "modtable",
+  "modnic",
+  "mirt",
+  "mire",
+  "mirtable",
+  "mirlink",
+  "sens",
+  "ratsens",
+  "summary"
+ ],
+ "cover": "search",
+ "sections": {
+  "s1": {
+   "description": "داده‌ها و پردازش",
+   "start": "search"
+  },
+  "s2": {
+   "description": "امضاها و ژن و مسیر مشترک",
+   "start": "signatures"
+  },
+  "s3": {
+   "description": "شباهت کلی و آزمون تکرار",
+   "start": "levels"
+  },
+  "s4": {
+   "description": "شبکه و miRNA",
+   "start": "modhip"
+  },
+  "s5": {
+   "description": "حساسیت و جمع‌بندی",
+   "start": "sens"
+  }
+ },
+ "faces": {
+  "vazirmatn": {
+   "family": "Vazirmatn",
+   "href": "https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300..800&display=swap"
+  }
+ },
+ "designSystems": []
+}

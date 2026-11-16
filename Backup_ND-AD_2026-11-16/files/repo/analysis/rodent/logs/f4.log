@@ -1,0 +1,3 @@
+Written: /kaggle/temp/AD-STZ-NC/analysis/rodent/F4_label_check.tsv (36 AD-model FASTQ cells; flagged 1)
+      Cell_id  Transgene_diff  Glia_diff     Flags Note
+GSE217885__c2           -0.09      -1.03 GLIA_DOWN     

@@ -1,0 +1,30 @@
+07:54:23 salmon 1.10.0
+07:54:23 369 samples still to quantify in 60 unfinished cells; this notebook (p123_s10of18): 16
+07:54:53 building salmon index mouse
+07:57:51 index ready mouse
+08:10:09 GSE168430::GSM5139783                    done mapped 89.73% 532 s  [1/16 samples, 0.3 h]
+08:20:20 GSE168430::GSM5139780                    done mapped 89.62% 606 s  [2/16 samples, 0.4 h]
+08:40:40 GSE168430::GSM5139806                    done mapped 87.24% 1216 s  [3/16 samples, 0.8 h]
+08:47:04 GSE176504::GSM5366715                    done mapped 76.13% 379 s  [4/16 samples, 0.9 h]
+08:49:54 download retry SRR16287191_1.fastq.gz MD5 mismatch SRR16287191_1.fastq.gz
+08:50:28 download retry SRR16287191_1.fastq.gz MD5 mismatch SRR16287191_1.fastq.gz
+08:54:03 GSE176505::GSM5366774                    done mapped 56.87% 413 s  [5/16 samples, 1.0 h]
+09:02:32 GSE185622::GSM5620779                    done mapped 80.09% 505 s  [6/16 samples, 1.1 h]
+09:12:27 GSE185622::GSM5620790                    done mapped 77.31% 591 s  [7/16 samples, 1.3 h]
+09:19:46 GSE186140::GSM5639261                    done mapped 86.76% 435 s  [8/16 samples, 1.4 h]
+09:27:04 GSE186140::GSM5639263                    done mapped 87.48% 434 s  [9/16 samples, 1.5 h]
+09:44:07 download retry SRR36486935_2.fastq.gz MD5 mismatch SRR36486935_2.fastq.gz
+09:44:43 download retry SRR36486935_2.fastq.gz MD5 mismatch SRR36486935_2.fastq.gz
+09:53:24 GSE271154::GSM8370870                    done mapped 45.0% 1576 s  [10/16 samples, 2.0 h]
+09:59:56 download retry SRR37885174_1.fastq.gz MD5 mismatch SRR37885174_1.fastq.gz
+10:00:34 download retry SRR37885174_1.fastq.gz MD5 mismatch SRR37885174_1.fastq.gz
+10:11:34 GSE314159::GSM9382972                    done mapped 84.28% 1085 s  [11/16 samples, 2.3 h]
+10:16:14 download retry SRR37885174_2.fastq.gz MD5 mismatch SRR37885174_2.fastq.gz
+10:17:10 download retry SRR37885174_2.fastq.gz MD5 mismatch SRR37885174_2.fastq.gz
+10:30:06 GSE314159::GSM9382971                    done mapped 84.55% 1107 s  [12/16 samples, 2.6 h]
+11:14:07 GSE326626::GSM9635872                    done mapped 59.03% 2636 s  [13/16 samples, 3.3 h]
+11:18:56 download retry ERR16121816_2.fastq.gz Command '['/kaggle/temp/fenv/bin/aria2c', '-q', '-x', '8', '-s', '8', '-c', '--file-allocation=none', '--max-tries=10', '--retry-wait=10', '-d', '/kaggle/temp/fastq_work/dl', '-o', 'ERR16121816_2.fastq.gz', 'https://ftp.sra.ebi.ac.uk/vol1/fastq/ERR161/016/ERR16121816/ERR16121816_2.fastq.gz']' returned non-zero exit status 22.
+11:57:18 GSE326626::GSM9635869                    done mapped 60.14% 2586 s  [14/16 samples, 4.0 h]
+12:09:44 PRJEB106899::E-MTAB-16551:S2_WT_2M_360   done mapped 92.75% 739 s  [15/16 samples, 4.3 h]
+12:23:29 PRJEB106899::E-MTAB-16551:S8_rTg4510_2M_409 done mapped 91.82% 821 s  [16/16 samples, 4.5 h]
+12:23:32 finished: 16 of 16 samples of this notebook quantified

@@ -1,0 +1,300 @@
+++ echo '"https://bioconductor.org/packages/3.22/data/annotation/src/contrib/pd.ragene.1.0.st.v1_3.14.1.tar.gz"'
+++ tr -d '"'
++ URL=https://bioconductor.org/packages/3.22/data/annotation/src/contrib/pd.ragene.1.0.st.v1_3.14.1.tar.gz
+++ echo '"122cb69603e705218d01d70f48e90cad"'
+++ tr -d '"'
++ MD5=122cb69603e705218d01d70f48e90cad
++ curl -L https://bioconductor.org/packages/3.22/data/annotation/src/contrib/pd.ragene.1.0.st.v1_3.14.1.tar.gz
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0 31 49.70M  31 15.65M   0      0 15.14M      0   00:03   00:01   00:02 15.65M100 49.70M 100 49.70M   0      0 28.49M      0   00:01   00:01         15.65M100 49.70M 100 49.70M   0      0 28.49M      0   00:01   00:01         15.65M100 49.70M 100 49.70M   0      0 28.48M      0   00:01   00:01         15.65M
++ [[ 0 == 0 ]]
+++ uname -s
++ [[ Linux == \L\i\n\u\x ]]
++ md5sum -c
+/kaggle/temp/renv/share/pd.ragene.1.0.st.v1-3.14.1/"pd.ragene.1.0.st.v1_3.14.1.tar.gz": OK
++ SUCCESS=1
++ break
++ [[ 1 != 1 ]]
++ R CMD INSTALL --library=/kaggle/temp/renv/lib/R/library '/kaggle/temp/renv/share/pd.ragene.1.0.st.v1-3.14.1/"pd.ragene.1.0.st.v1_3.14.1.tar.gz"'
+* installing *source* package ‘pd.ragene.1.0.st.v1’ ...
+** using staged installation
+** R
+** data
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* DONE (pd.ragene.1.0.st.v1)
++ rm '/kaggle/temp/renv/share/pd.ragene.1.0.st.v1-3.14.1/"pd.ragene.1.0.st.v1_3.14.1.tar.gz"'
++ rmdir /kaggle/temp/renv/share/pd.ragene.1.0.st.v1-3.14.1
+++ dirname -- /kaggle/temp/renv/bin/installBiocDataPackage.sh
++ SCRIPT_DIR=/kaggle/temp/renv/bin/../share/bioconductor-data-packages
++ json=/kaggle/temp/renv/bin/../share/bioconductor-data-packages/dataURLs.json
+++ yq '."pd.rat230.2-3.12.0".fn' /kaggle/temp/renv/bin/../share/bioconductor-data-packages/dataURLs.json
++ FN='"pd.rat230.2_3.12.0.tar.gz"'
++ IFS=
++ read -r value
+++ yq '."pd.rat230.2-3.12.0".urls[]' /kaggle/temp/renv/bin/../share/bioconductor-data-packages/dataURLs.json
++ URLS+=($value)
++ IFS=
++ read -r value
++ URLS+=($value)
++ IFS=
++ read -r value
++ URLS+=($value)
++ IFS=
++ read -r value
++ URLS+=($value)
++ IFS=
++ read -r value
+++ yq '."pd.rat230.2-3.12.0".md5' /kaggle/temp/renv/bin/../share/bioconductor-data-packages/dataURLs.json
++ MD5='"286b1a7868ef6c795ebeb6dd8a5d5920"'
++ STAGING=/kaggle/temp/renv/share/pd.rat230.2-3.12.0
++ mkdir -p /kaggle/temp/renv/share/pd.rat230.2-3.12.0
++ TARBALL='/kaggle/temp/renv/share/pd.rat230.2-3.12.0/"pd.rat230.2_3.12.0.tar.gz"'
++ SUCCESS=0
++ for URL in ${URLS[@]}
+++ echo '"https://bioconductor.org/packages/3.22/data/annotation/src/contrib/pd.rat230.2_3.12.0.tar.gz"'
+++ tr -d '"'
++ URL=https://bioconductor.org/packages/3.22/data/annotation/src/contrib/pd.rat230.2_3.12.0.tar.gz
+++ echo '"286b1a7868ef6c795ebeb6dd8a5d5920"'
+++ tr -d '"'
++ MD5=286b1a7868ef6c795ebeb6dd8a5d5920
++ curl -L https://bioconductor.org/packages/3.22/data/annotation/src/contrib/pd.rat230.2_3.12.0.tar.gz
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0100 13.02M 100 13.02M   0      0 13.94M      0                              0100 13.02M 100 13.02M   0      0 13.94M      0                              0100 13.02M 100 13.02M   0      0 13.93M      0                              0
++ [[ 0 == 0 ]]
+++ uname -s
++ [[ Linux == \L\i\n\u\x ]]
++ md5sum -c
+/kaggle/temp/renv/share/pd.rat230.2-3.12.0/"pd.rat230.2_3.12.0.tar.gz": OK
++ SUCCESS=1
++ break
++ [[ 1 != 1 ]]
++ R CMD INSTALL --library=/kaggle/temp/renv/lib/R/library '/kaggle/temp/renv/share/pd.rat230.2-3.12.0/"pd.rat230.2_3.12.0.tar.gz"'
+* installing *source* package ‘pd.rat230.2’ ...
+** using staged installation
+** R
+** data
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* DONE (pd.rat230.2)
++ rm '/kaggle/temp/renv/share/pd.rat230.2-3.12.0/"pd.rat230.2_3.12.0.tar.gz"'
++ rmdir /kaggle/temp/renv/share/pd.rat230.2-3.12.0
+++ dirname -- /kaggle/temp/renv/bin/installBiocDataPackage.sh
++ SCRIPT_DIR=/kaggle/temp/renv/bin/../share/bioconductor-data-packages
++ json=/kaggle/temp/renv/bin/../share/bioconductor-data-packages/dataURLs.json
+++ yq '."pd.mogene.1.1.st.v1-3.14.1".fn' /kaggle/temp/renv/bin/../share/bioconductor-data-packages/dataURLs.json
++ FN='"pd.mogene.1.1.st.v1_3.14.1.tar.gz"'
++ IFS=
++ read -r value
+++ yq '."pd.mogene.1.1.st.v1-3.14.1".urls[]' /kaggle/temp/renv/bin/../share/bioconductor-data-packages/dataURLs.json
++ URLS+=($value)
++ IFS=
++ read -r value
++ URLS+=($value)
++ IFS=
++ read -r value
++ URLS+=($value)
++ IFS=
++ read -r value
++ URLS+=($value)
++ IFS=
++ read -r value
+++ yq '."pd.mogene.1.1.st.v1-3.14.1".md5' /kaggle/temp/renv/bin/../share/bioconductor-data-packages/dataURLs.json
++ MD5='"3d6c5d29e4d8a0b0152e109b68f82c37"'
++ STAGING=/kaggle/temp/renv/share/pd.mogene.1.1.st.v1-3.14.1
++ mkdir -p /kaggle/temp/renv/share/pd.mogene.1.1.st.v1-3.14.1
++ TARBALL='/kaggle/temp/renv/share/pd.mogene.1.1.st.v1-3.14.1/"pd.mogene.1.1.st.v1_3.14.1.tar.gz"'
++ SUCCESS=0
++ for URL in ${URLS[@]}
+++ echo '"https://bioconductor.org/packages/3.22/data/annotation/src/contrib/pd.mogene.1.1.st.v1_3.14.1.tar.gz"'
+++ tr -d '"'
++ URL=https://bioconductor.org/packages/3.22/data/annotation/src/contrib/pd.mogene.1.1.st.v1_3.14.1.tar.gz
+++ echo '"3d6c5d29e4d8a0b0152e109b68f82c37"'
+++ tr -d '"'
++ MD5=3d6c5d29e4d8a0b0152e109b68f82c37
++ curl -L https://bioconductor.org/packages/3.22/data/annotation/src/contrib/pd.mogene.1.1.st.v1_3.14.1.tar.gz
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0  7 68.89M   7  5.32M   0      0  5.13M      0   00:13   00:01   00:12  5.33M100 68.89M 100 68.89M   0      0 35.92M      0   00:01   00:01          5.33M100 68.89M 100 68.89M   0      0 35.92M      0   00:01   00:01          5.33M100 68.89M 100 68.89M   0      0 35.92M      0   00:01   00:01          5.33M
++ [[ 0 == 0 ]]
+++ uname -s
++ [[ Linux == \L\i\n\u\x ]]
++ md5sum -c
+/kaggle/temp/renv/share/pd.mogene.1.1.st.v1-3.14.1/"pd.mogene.1.1.st.v1_3.14.1.tar.gz": OK
++ SUCCESS=1
++ break
++ [[ 1 != 1 ]]
++ R CMD INSTALL --library=/kaggle/temp/renv/lib/R/library '/kaggle/temp/renv/share/pd.mogene.1.1.st.v1-3.14.1/"pd.mogene.1.1.st.v1_3.14.1.tar.gz"'
+* installing *source* package ‘pd.mogene.1.1.st.v1’ ...
+** using staged installation
+** R
+** data
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* DONE (pd.mogene.1.1.st.v1)
++ rm '/kaggle/temp/renv/share/pd.mogene.1.1.st.v1-3.14.1/"pd.mogene.1.1.st.v1_3.14.1.tar.gz"'
++ rmdir /kaggle/temp/renv/share/pd.mogene.1.1.st.v1-3.14.1
+++ dirname -- /kaggle/temp/renv/bin/installBiocDataPackage.sh
++ SCRIPT_DIR=/kaggle/temp/renv/bin/../share/bioconductor-data-packages
++ json=/kaggle/temp/renv/bin/../share/bioconductor-data-packages/dataURLs.json
+++ yq '."go.db-3.20.0".fn' /kaggle/temp/renv/bin/../share/bioconductor-data-packages/dataURLs.json
++ FN='"GO.db_3.20.0.tar.gz"'
++ IFS=
++ read -r value
+++ yq '."go.db-3.20.0".urls[]' /kaggle/temp/renv/bin/../share/bioconductor-data-packages/dataURLs.json
++ URLS+=($value)
++ IFS=
++ read -r value
++ URLS+=($value)
++ IFS=
++ read -r value
++ URLS+=($value)
++ IFS=
++ read -r value
+++ yq '."go.db-3.20.0".md5' /kaggle/temp/renv/bin/../share/bioconductor-data-packages/dataURLs.json
++ MD5='"a41513069bb1ff4a2ecfa1a538110699"'
++ STAGING=/kaggle/temp/renv/share/go.db-3.20.0
++ mkdir -p /kaggle/temp/renv/share/go.db-3.20.0
++ TARBALL='/kaggle/temp/renv/share/go.db-3.20.0/"GO.db_3.20.0.tar.gz"'
++ SUCCESS=0
++ for URL in ${URLS[@]}
+++ echo '"https://bioconductor.org/packages/3.20/data/annotation/src/contrib/GO.db_3.20.0.tar.gz"'
+++ tr -d '"'
++ URL=https://bioconductor.org/packages/3.20/data/annotation/src/contrib/GO.db_3.20.0.tar.gz
+++ echo '"a41513069bb1ff4a2ecfa1a538110699"'
+++ tr -d '"'
++ MD5=a41513069bb1ff4a2ecfa1a538110699
++ curl -L https://bioconductor.org/packages/3.20/data/annotation/src/contrib/GO.db_3.20.0.tar.gz
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0100 25.12M 100 25.12M   0      0 43.67M      0                              0100 25.12M 100 25.12M   0      0 43.65M      0                              0100 25.12M 100 25.12M   0      0 43.64M      0                              0
++ [[ 0 == 0 ]]
+++ uname -s
++ [[ Linux == \L\i\n\u\x ]]
++ md5sum -c
+/kaggle/temp/renv/share/go.db-3.20.0/"GO.db_3.20.0.tar.gz": OK
++ SUCCESS=1
++ break
++ [[ 1 != 1 ]]
++ R CMD INSTALL --library=/kaggle/temp/renv/lib/R/library '/kaggle/temp/renv/share/go.db-3.20.0/"GO.db_3.20.0.tar.gz"'
+* installing *source* package ‘GO.db’ ...
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* DONE (GO.db)
++ rm '/kaggle/temp/renv/share/go.db-3.20.0/"GO.db_3.20.0.tar.gz"'
++ rmdir /kaggle/temp/renv/share/go.db-3.20.0
+Bioconductor version 3.20 (BiocManager 1.30.27), R 4.4.3 (2025-02-28)
+Installing package(s) 'preprocessCore'
+trying URL 'https://bioconductor.org/packages/3.20/bioc/src/contrib/preprocessCore_1.68.0.tar.gz'
+Content type 'application/gzip' length 127397 bytes (124 KB)
+==================================================
+downloaded 124 KB
+
+* installing *source* package ‘preprocessCore’ ...
+** package ‘preprocessCore’ successfully unpacked and MD5 sums checked
+** using staged installation
+'config' variable 'CPP' is defunct
+checking for gcc... gcc
+checking whether the C compiler works... yes
+checking for C compiler default output file name... a.out
+checking for suffix of executables... 
+checking whether we are cross compiling... no
+checking for suffix of object files... o
+checking whether we are using the GNU C compiler... yes
+checking whether gcc accepts -g... yes
+checking for gcc option to accept ISO C89... none needed
+checking how to run the C preprocessor... gcc -E
+checking for library containing pthread_create... none required
+checking for grep that handles long lines and -e... /usr/bin/grep
+checking for egrep... /usr/bin/grep -E
+checking for ANSI C header files... yes
+checking for sys/types.h... yes
+checking for sys/stat.h... yes
+checking for stdlib.h... yes
+checking for string.h... yes
+checking for memory.h... yes
+checking for strings.h... yes
+checking for inttypes.h... yes
+checking for stdint.h... yes
+checking for unistd.h... yes
+checking for stdlib.h... (cached) yes
+checking if PTHREAD_STACK_MIN is defined... yes
+checking if R is using flexiblas... flexiblas not found. preprocessCore threading will not be disabled
+configure: Disabling threading for preprocessCore
+configure: creating ./config.status
+config.status: creating src/Makevars
+** libs
+using C compiler: ‘gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0’
+gcc -I"/kaggle/temp/renv/lib/R/include" -DNDEBUG -DNDEBUG -D_FORTIFY_SOURCE=2 -O2 -isystem /kaggle/temp/renv/include -I/kaggle/temp/renv/include -Wl,-rpath-link,/kaggle/temp/renv/lib  -DNDEBUG -D_FORTIFY_SOURCE=2 -O2 -isystem /kaggle/temp/renv/include -I/kaggle/temp/renv/include -Wl,-rpath-link,/kaggle/temp/renv/lib   -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -isystem /kaggle/temp/renv/include -fdebug-prefix-map=/home/conda/feedstock_root/build_artifacts/r-base-split_1766426077784/work=/usr/local/src/conda/r-base-4.4.3 -fdebug-prefix-map=/kaggle/temp/renv=/usr/local/src/conda-prefix  -DPACKAGE_NAME=\"\" -DPACKAGE_TARNAME=\"\" -DPACKAGE_VERSION=\"\" -DPACKAGE_STRING=\"\" -DPACKAGE_BUGREPORT=\"\" -DPACKAGE_URL=\"\" -DSTDC_HEADERS=1 -DHAVE_SYS_TYPES_H=1 -DHAVE_SYS_STAT_H=1 -DHAVE_STDLIB_H=1 -DHAVE_STRING_H=1 -DHAVE_MEMORY_H=1 -DHAVE_STRINGS_H=1 -DHAVE_INTTYPES_H=1 -DHAVE_STDINT_H=1 -DHAVE_UNISTD_H=1 -DHAVE_STDLIB_H=1 -fpic  -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -isystem /kaggle/temp/renv/include -fdebug-prefix-map=/home/conda/feedstock_root/build_artifacts/r-base-split_1766426077784/work=/usr/local/src/conda/r-base-4.4.3 -fdebug-prefix-map=/kaggle/temp/renv=/usr/local/src/conda-prefix  -c R_colSummarize.c -o R_colSummarize.o
+gcc -I"/kaggle/temp/renv/lib/R/include" -DNDEBUG -DNDEBUG -D_FORTIFY_SOURCE=2 -O2 -isystem /kaggle/temp/renv/include -I/kaggle/temp/renv/include -Wl,-rpath-link,/kaggle/temp/renv/lib  -DNDEBUG -D_FORTIFY_SOURCE=2 -O2 -isystem /kaggle/temp/renv/include -I/kaggle/temp/renv/include -Wl,-rpath-link,/kaggle/temp/renv/lib   -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -isystem /kaggle/temp/renv/include -fdebug-prefix-map=/home/conda/feedstock_root/build_artifacts/r-base-split_1766426077784/work=/usr/local/src/conda/r-base-4.4.3 -fdebug-prefix-map=/kaggle/temp/renv=/usr/local/src/conda-prefix  -DPACKAGE_NAME=\"\" -DPACKAGE_TARNAME=\"\" -DPACKAGE_VERSION=\"\" -DPACKAGE_STRING=\"\" -DPACKAGE_BUGREPORT=\"\" -DPACKAGE_URL=\"\" -DSTDC_HEADERS=1 -DHAVE_SYS_TYPES_H=1 -DHAVE_SYS_STAT_H=1 -DHAVE_STDLIB_H=1 -DHAVE_STRING_H=1 -DHAVE_MEMORY_H=1 -DHAVE_STRINGS_H=1 -DHAVE_INTTYPES_H=1 -DHAVE_STDINT_H=1 -DHAVE_UNISTD_H=1 -DHAVE_STDLIB_H=1 -fpic  -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -isystem /kaggle/temp/renv/include -fdebug-prefix-map=/home/conda/feedstock_root/build_artifacts/r-base-split_1766426077784/work=/usr/local/src/conda/r-base-4.4.3 -fdebug-prefix-map=/kaggle/temp/renv=/usr/local/src/conda-prefix  -c R_plmd_interfaces.c -o R_plmd_interfaces.o
+gcc -I"/kaggle/temp/renv/lib/R/include" -DNDEBUG -DNDEBUG -D_FORTIFY_SOURCE=2 -O2 -isystem /kaggle/temp/renv/include -I/kaggle/temp/renv/include -Wl,-rpath-link,/kaggle/temp/renv/lib  -DNDEBUG -D_FORTIFY_SOURCE=2 -O2 -isystem /kaggle/temp/renv/include -I/kaggle/temp/renv/include -Wl,-rpath-link,/kaggle/temp/renv/lib   -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -isystem /kaggle/temp/renv/include -fdebug-prefix-map=/home/conda/feedstock_root/build_artifacts/r-base-split_1766426077784/work=/usr/local/src/conda/r-base-4.4.3 -fdebug-prefix-map=/kaggle/temp/renv=/usr/local/src/conda-prefix  -DPACKAGE_NAME=\"\" -DPACKAGE_TARNAME=\"\" -DPACKAGE_VERSION=\"\" -DPACKAGE_STRING=\"\" -DPACKAGE_BUGREPORT=\"\" -DPACKAGE_URL=\"\" -DSTDC_HEADERS=1 -DHAVE_SYS_TYPES_H=1 -DHAVE_SYS_STAT_H=1 -DHAVE_STDLIB_H=1 -DHAVE_STRING_H=1 -DHAVE_MEMORY_H=1 -DHAVE_STRINGS_H=1 -DHAVE_INTTYPES_H=1 -DHAVE_STDINT_H=1 -DHAVE_UNISTD_H=1 -DHAVE_STDLIB_H=1 -fpic  -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -isystem /kaggle/temp/renv/include -fdebug-prefix-map=/home/conda/feedstock_root/build_artifacts/r-base-split_1766426077784/work=/usr/local/src/conda/r-base-4.4.3 -fdebug-prefix-map=/kaggle/temp/renv=/usr/local/src/conda-prefix  -c R_plmr_interfaces.c -o R_plmr_interfaces.o
+gcc -I"/kaggle/temp/renv/lib/R/include" -DNDEBUG -DNDEBUG -D_FORTIFY_SOURCE=2 -O2 -isystem /kaggle/temp/renv/include -I/kaggle/temp/renv/include -Wl,-rpath-link,/kaggle/temp/renv/lib  -DNDEBUG -D_FORTIFY_SOURCE=2 -O2 -isystem /kaggle/temp/renv/include -I/kaggle/temp/renv/include -Wl,-rpath-link,/kaggle/temp/renv/lib   -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -isystem /kaggle/temp/renv/include -fdebug-prefix-map=/home/conda/feedstock_root/build_artifacts/r-base-split_1766426077784/work=/usr/local/src/conda/r-base-4.4.3 -fdebug-prefix-map=/kaggle/temp/renv=/usr/local/src/conda-prefix  -DPACKAGE_NAME=\"\" -DPACKAGE_TARNAME=\"\" -DPACKAGE_VERSION=\"\" -DPACKAGE_STRING=\"\" -DPACKAGE_BUGREPORT=\"\" -DPACKAGE_URL=\"\" -DSTDC_HEADERS=1 -DHAVE_SYS_TYPES_H=1 -DHAVE_SYS_STAT_H=1 -DHAVE_STDLIB_H=1 -DHAVE_STRING_H=1 -DHAVE_MEMORY_H=1 -DHAVE_STRINGS_H=1 -DHAVE_INTTYPES_H=1 -DHAVE_STDINT_H=1 -DHAVE_UNISTD_H=1 -DHAVE_STDLIB_H=1 -fpic  -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -isystem /kaggle/temp/renv/include -fdebug-prefix-map=/home/conda/feedstock_root/build_artifacts/r-base-split_1766426077784/work=/usr/local/src/conda/r-base-4.4.3 -fdebug-prefix-map=/kaggle/temp/renv=/usr/local/src/conda-prefix  -c R_rlm_interfaces.c -o R_rlm_interfaces.o
+gcc -I"/kaggle/temp/renv/lib/R/include" -DNDEBUG -DNDEBUG -D_FORTIFY_SOURCE=2 -O2 -isystem /kaggle/temp/renv/include -I/kaggle/temp/renv/include -Wl,-rpath-link,/kaggle/temp/renv/lib  -DNDEBUG -D_FORTIFY_SOURCE=2 -O2 -isystem /kaggle/temp/renv/include -I/kaggle/temp/renv/include -Wl,-rpath-link,/kaggle/temp/renv/lib   -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -isystem /kaggle/temp/renv/include -fdebug-prefix-map=/home/conda/feedstock_root/build_artifacts/r-base-split_1766426077784/work=/usr/local/src/conda/r-base-4.4.3 -fdebug-prefix-map=/kaggle/temp/renv=/usr/local/src/conda-prefix  -DPACKAGE_NAME=\"\" -DPACKAGE_TARNAME=\"\" -DPACKAGE_VERSION=\"\" -DPACKAGE_STRING=\"\" -DPACKAGE_BUGREPORT=\"\" -DPACKAGE_URL=\"\" -DSTDC_HEADERS=1 -DHAVE_SYS_TYPES_H=1 -DHAVE_SYS_STAT_H=1 -DHAVE_STDLIB_H=1 -DHAVE_STRING_H=1 -DHAVE_MEMORY_H=1 -DHAVE_STRINGS_H=1 -DHAVE_INTTYPES_H=1 -DHAVE_STDINT_H=1 -DHAVE_UNISTD_H=1 -DHAVE_STDLIB_H=1 -fpic  -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -isystem /kaggle/temp/renv/include -fdebug-prefix-map=/home/conda/feedstock_root/build_artifacts/r-base-split_1766426077784/work=/usr/local/src/conda/r-base-4.4.3 -fdebug-prefix-map=/kaggle/temp/renv=/usr/local/src/conda-prefix  -c R_subColSummarize.c -o R_subColSummarize.o
+gcc -I"/kaggle/temp/renv/lib/R/include" -DNDEBUG -DNDEBUG -D_FORTIFY_SOURCE=2 -O2 -isystem /kaggle/temp/renv/include -I/kaggle/temp/renv/include -Wl,-rpath-link,/kaggle/temp/renv/lib  -DNDEBUG -D_FORTIFY_SOURCE=2 -O2 -isystem /kaggle/temp/renv/include -I/kaggle/temp/renv/include -Wl,-rpath-link,/kaggle/temp/renv/lib   -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -isystem /kaggle/temp/renv/include -fdebug-prefix-map=/home/conda/feedstock_root/build_artifacts/r-base-split_1766426077784/work=/usr/local/src/conda/r-base-4.4.3 -fdebug-prefix-map=/kaggle/temp/renv=/usr/local/src/conda-prefix  -DPACKAGE_NAME=\"\" -DPACKAGE_TARNAME=\"\" -DPACKAGE_VERSION=\"\" -DPACKAGE_STRING=\"\" -DPACKAGE_BUGREPORT=\"\" -DPACKAGE_URL=\"\" -DSTDC_HEADERS=1 -DHAVE_SYS_TYPES_H=1 -DHAVE_SYS_STAT_H=1 -DHAVE_STDLIB_H=1 -DHAVE_STRING_H=1 -DHAVE_MEMORY_H=1 -DHAVE_STRINGS_H=1 -DHAVE_INTTYPES_H=1 -DHAVE_STDINT_H=1 -DHAVE_UNISTD_H=1 -DHAVE_STDLIB_H=1 -fpic  -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -isystem /kaggle/temp/renv/include -fdebug-prefix-map=/home/conda/feedstock_root/build_artifacts/r-base-split_1766426077784/work=/usr/local/src/conda/r-base-4.4.3 -fdebug-prefix-map=/kaggle/temp/renv=/usr/local/src/conda-prefix  -c R_subrcModel_interfaces.c -o R_subrcModel_interfaces.o
+gcc -I"/kaggle/temp/renv/lib/R/include" -DNDEBUG -DNDEBUG -D_FORTIFY_SOURCE=2 -O2 -isystem /kaggle/temp/renv/include -I/kaggle/temp/renv/include -Wl,-rpath-link,/kaggle/temp/renv/lib  -DNDEBUG -D_FORTIFY_SOURCE=2 -O2 -isystem /kaggle/temp/renv/include -I/kaggle/temp/renv/include -Wl,-rpath-link,/kaggle/temp/renv/lib   -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -isystem /kaggle/temp/renv/include -fdebug-prefix-map=/home/conda/feedstock_root/build_artifacts/r-base-split_1766426077784/work=/usr/local/src/conda/r-base-4.4.3 -fdebug-prefix-map=/kaggle/temp/renv=/usr/local/src/conda-prefix  -DPACKAGE_NAME=\"\" -DPACKAGE_TARNAME=\"\" -DPACKAGE_VERSION=\"\" -DPACKAGE_STRING=\"\" -DPACKAGE_BUGREPORT=\"\" -DPACKAGE_URL=\"\" -DSTDC_HEADERS=1 -DHAVE_SYS_TYPES_H=1 -DHAVE_SYS_STAT_H=1 -DHAVE_STDLIB_H=1 -DHAVE_STRING_H=1 -DHAVE_MEMORY_H=1 -DHAVE_STRINGS_H=1 -DHAVE_INTTYPES_H=1 -DHAVE_STDINT_H=1 -DHAVE_UNISTD_H=1 -DHAVE_STDLIB_H=1 -fpic  -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -isystem /kaggle/temp/renv/include -fdebug-prefix-map=/home/conda/feedstock_root/build_artifacts/r-base-split_1766426077784/work=/usr/local/src/conda/r-base-4.4.3 -fdebug-prefix-map=/kaggle/temp/renv=/usr/local/src/conda-prefix  -c avg.c -o avg.o
+gcc -I"/kaggle/temp/renv/lib/R/include" -DNDEBUG -DNDEBUG -D_FORTIFY_SOURCE=2 -O2 -isystem /kaggle/temp/renv/include -I/kaggle/temp/renv/include -Wl,-rpath-link,/kaggle/temp/renv/lib  -DNDEBUG -D_FORTIFY_SOURCE=2 -O2 -isystem /kaggle/temp/renv/include -I/kaggle/temp/renv/include -Wl,-rpath-link,/kaggle/temp/renv/lib   -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -isystem /kaggle/temp/renv/include -fdebug-prefix-map=/home/conda/feedstock_root/build_artifacts/r-base-split_1766426077784/work=/usr/local/src/conda/r-base-4.4.3 -fdebug-prefix-map=/kaggle/temp/renv=/usr/local/src/conda-prefix  -DPACKAGE_NAME=\"\" -DPACKAGE_TARNAME=\"\" -DPACKAGE_VERSION=\"\" -DPACKAGE_STRING=\"\" -DPACKAGE_BUGREPORT=\"\" -DPACKAGE_URL=\"\" -DSTDC_HEADERS=1 -DHAVE_SYS_TYPES_H=1 -DHAVE_SYS_STAT_H=1 -DHAVE_STDLIB_H=1 -DHAVE_STRING_H=1 -DHAVE_MEMORY_H=1 -DHAVE_STRINGS_H=1 -DHAVE_INTTYPES_H=1 -DHAVE_STDINT_H=1 -DHAVE_UNISTD_H=1 -DHAVE_STDLIB_H=1 -fpic  -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -isystem /kaggle/temp/renv/include -fdebug-prefix-map=/home/conda/feedstock_root/build_artifacts/r-base-split_1766426077784/work=/usr/local/src/conda/r-base-4.4.3 -fdebug-prefix-map=/kaggle/temp/renv=/usr/local/src/conda-prefix  -c avg_log.c -o avg_log.o
+gcc -I"/kaggle/temp/renv/lib/R/include" -DNDEBUG -DNDEBUG -D_FORTIFY_SOURCE=2 -O2 -isystem /kaggle/temp/renv/include -I/kaggle/temp/renv/include -Wl,-rpath-link,/kaggle/temp/renv/lib  -DNDEBUG -D_FORTIFY_SOURCE=2 -O2 -isystem /kaggle/temp/renv/include -I/kaggle/temp/renv/include -Wl,-rpath-link,/kaggle/temp/renv/lib   -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -isystem /kaggle/temp/renv/include -fdebug-prefix-map=/home/conda/feedstock_root/build_artifacts/r-base-split_1766426077784/work=/usr/local/src/conda/r-base-4.4.3 -fdebug-prefix-map=/kaggle/temp/renv=/usr/local/src/conda-prefix  -DPACKAGE_NAME=\"\" -DPACKAGE_TARNAME=\"\" -DPACKAGE_VERSION=\"\" -DPACKAGE_STRING=\"\" -DPACKAGE_BUGREPORT=\"\" -DPACKAGE_URL=\"\" -DSTDC_HEADERS=1 -DHAVE_SYS_TYPES_H=1 -DHAVE_SYS_STAT_H=1 -DHAVE_STDLIB_H=1 -DHAVE_STRING_H=1 -DHAVE_MEMORY_H=1 -DHAVE_STRINGS_H=1 -DHAVE_INTTYPES_H=1 -DHAVE_STDINT_H=1 -DHAVE_UNISTD_H=1 -DHAVE_STDLIB_H=1 -fpic  -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -isystem /kaggle/temp/renv/include -fdebug-prefix-map=/home/conda/feedstock_root/build_artifacts/r-base-split_1766426077784/work=/usr/local/src/conda/r-base-4.4.3 -fdebug-prefix-map=/kaggle/temp/renv=/usr/local/src/conda-prefix  -c biweight.c -o biweight.o
+gcc -I"/kaggle/temp/renv/lib/R/include" -DNDEBUG -DNDEBUG -D_FORTIFY_SOURCE=2 -O2 -isystem /kaggle/temp/renv/include -I/kaggle/temp/renv/include -Wl,-rpath-link,/kaggle/temp/renv/lib  -DNDEBUG -D_FORTIFY_SOURCE=2 -O2 -isystem /kaggle/temp/renv/include -I/kaggle/temp/renv/include -Wl,-rpath-link,/kaggle/temp/renv/lib   -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -isystem /kaggle/temp/renv/include -fdebug-prefix-map=/home/conda/feedstock_root/build_artifacts/r-base-split_1766426077784/work=/usr/local/src/conda/r-base-4.4.3 -fdebug-prefix-map=/kaggle/temp/renv=/usr/local/src/conda-prefix  -DPACKAGE_NAME=\"\" -DPACKAGE_TARNAME=\"\" -DPACKAGE_VERSION=\"\" -DPACKAGE_STRING=\"\" -DPACKAGE_BUGREPORT=\"\" -DPACKAGE_URL=\"\" -DSTDC_HEADERS=1 -DHAVE_SYS_TYPES_H=1 -DHAVE_SYS_STAT_H=1 -DHAVE_STDLIB_H=1 -DHAVE_STRING_H=1 -DHAVE_MEMORY_H=1 -DHAVE_STRINGS_H=1 -DHAVE_INTTYPES_H=1 -DHAVE_STDINT_H=1 -DHAVE_UNISTD_H=1 -DHAVE_STDLIB_H=1 -fpic  -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -isystem /kaggle/temp/renv/include -fdebug-prefix-map=/home/conda/feedstock_root/build_artifacts/r-base-split_1766426077784/work=/usr/local/src/conda/r-base-4.4.3 -fdebug-prefix-map=/kaggle/temp/renv=/usr/local/src/conda-prefix  -c init_package.c -o init_package.o
+gcc -I"/kaggle/temp/renv/lib/R/include" -DNDEBUG -DNDEBUG -D_FORTIFY_SOURCE=2 -O2 -isystem /kaggle/temp/renv/include -I/kaggle/temp/renv/include -Wl,-rpath-link,/kaggle/temp/renv/lib  -DNDEBUG -D_FORTIFY_SOURCE=2 -O2 -isystem /kaggle/temp/renv/include -I/kaggle/temp/renv/include -Wl,-rpath-link,/kaggle/temp/renv/lib   -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -isystem /kaggle/temp/renv/include -fdebug-prefix-map=/home/conda/feedstock_root/build_artifacts/r-base-split_1766426077784/work=/usr/local/src/conda/r-base-4.4.3 -fdebug-prefix-map=/kaggle/temp/renv=/usr/local/src/conda-prefix  -DPACKAGE_NAME=\"\" -DPACKAGE_TARNAME=\"\" -DPACKAGE_VERSION=\"\" -DPACKAGE_STRING=\"\" -DPACKAGE_BUGREPORT=\"\" -DPACKAGE_URL=\"\" -DSTDC_HEADERS=1 -DHAVE_SYS_TYPES_H=1 -DHAVE_SYS_STAT_H=1 -DHAVE_STDLIB_H=1 -DHAVE_STRING_H=1 -DHAVE_MEMORY_H=1 -DHAVE_STRINGS_H=1 -DHAVE_INTTYPES_H=1 -DHAVE_STDINT_H=1 -DHAVE_UNISTD_H=1 -DHAVE_STDLIB_H=1 -fpic  -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -isystem /kaggle/temp/renv/include -fdebug-prefix-map=/home/conda/feedstock_root/build_artifacts/r-base-split_1766426077784/work=/usr/local/src/conda/r-base-4.4.3 -fdebug-prefix-map=/kaggle/temp/renv=/usr/local/src/conda-prefix  -c lm.c -o lm.o
+gcc -I"/kaggle/temp/renv/lib/R/include" -DNDEBUG -DNDEBUG -D_FORTIFY_SOURCE=2 -O2 -isystem /kaggle/temp/renv/include -I/kaggle/temp/renv/include -Wl,-rpath-link,/kaggle/temp/renv/lib  -DNDEBUG -D_FORTIFY_SOURCE=2 -O2 -isystem /kaggle/temp/renv/include -I/kaggle/temp/renv/include -Wl,-rpath-link,/kaggle/temp/renv/lib   -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -isystem /kaggle/temp/renv/include -fdebug-prefix-map=/home/conda/feedstock_root/build_artifacts/r-base-split_1766426077784/work=/usr/local/src/conda/r-base-4.4.3 -fdebug-prefix-map=/kaggle/temp/renv=/usr/local/src/conda-prefix  -DPACKAGE_NAME=\"\" -DPACKAGE_TARNAME=\"\" -DPACKAGE_VERSION=\"\" -DPACKAGE_STRING=\"\" -DPACKAGE_BUGREPORT=\"\" -DPACKAGE_URL=\"\" -DSTDC_HEADERS=1 -DHAVE_SYS_TYPES_H=1 -DHAVE_SYS_STAT_H=1 -DHAVE_STDLIB_H=1 -DHAVE_STRING_H=1 -DHAVE_MEMORY_H=1 -DHAVE_STRINGS_H=1 -DHAVE_INTTYPES_H=1 -DHAVE_STDINT_H=1 -DHAVE_UNISTD_H=1 -DHAVE_STDLIB_H=1 -fpic  -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -isystem /kaggle/temp/renv/include -fdebug-prefix-map=/home/conda/feedstock_root/build_artifacts/r-base-split_1766426077784/work=/usr/local/src/conda/r-base-4.4.3 -fdebug-prefix-map=/kaggle/temp/renv=/usr/local/src/conda-prefix  -c log_avg.c -o log_avg.o
+gcc -I"/kaggle/temp/renv/lib/R/include" -DNDEBUG -DNDEBUG -D_FORTIFY_SOURCE=2 -O2 -isystem /kaggle/temp/renv/include -I/kaggle/temp/renv/include -Wl,-rpath-link,/kaggle/temp/renv/lib  -DNDEBUG -D_FORTIFY_SOURCE=2 -O2 -isystem /kaggle/temp/renv/include -I/kaggle/temp/renv/include -Wl,-rpath-link,/kaggle/temp/renv/lib   -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -isystem /kaggle/temp/renv/include -fdebug-prefix-map=/home/conda/feedstock_root/build_artifacts/r-base-split_1766426077784/work=/usr/local/src/conda/r-base-4.4.3 -fdebug-prefix-map=/kaggle/temp/renv=/usr/local/src/conda-prefix  -DPACKAGE_NAME=\"\" -DPACKAGE_TARNAME=\"\" -DPACKAGE_VERSION=\"\" -DPACKAGE_STRING=\"\" -DPACKAGE_BUGREPORT=\"\" -DPACKAGE_URL=\"\" -DSTDC_HEADERS=1 -DHAVE_SYS_TYPES_H=1 -DHAVE_SYS_STAT_H=1 -DHAVE_STDLIB_H=1 -DHAVE_STRING_H=1 -DHAVE_MEMORY_H=1 -DHAVE_STRINGS_H=1 -DHAVE_INTTYPES_H=1 -DHAVE_STDINT_H=1 -DHAVE_UNISTD_H=1 -DHAVE_STDLIB_H=1 -fpic  -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -isystem /kaggle/temp/renv/include -fdebug-prefix-map=/home/conda/feedstock_root/build_artifacts/r-base-split_1766426077784/work=/usr/local/src/conda/r-base-4.4.3 -fdebug-prefix-map=/kaggle/temp/renv=/usr/local/src/conda-prefix  -c log_median.c -o log_median.o
+gcc -I"/kaggle/temp/renv/lib/R/include" -DNDEBUG -DNDEBUG -D_FORTIFY_SOURCE=2 -O2 -isystem /kaggle/temp/renv/include -I/kaggle/temp/renv/include -Wl,-rpath-link,/kaggle/temp/renv/lib  -DNDEBUG -D_FORTIFY_SOURCE=2 -O2 -isystem /kaggle/temp/renv/include -I/kaggle/temp/renv/include -Wl,-rpath-link,/kaggle/temp/renv/lib   -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -isystem /kaggle/temp/renv/include -fdebug-prefix-map=/home/conda/feedstock_root/build_artifacts/r-base-split_1766426077784/work=/usr/local/src/conda/r-base-4.4.3 -fdebug-prefix-map=/kaggle/temp/renv=/usr/local/src/conda-prefix  -DPACKAGE_NAME=\"\" -DPACKAGE_TARNAME=\"\" -DPACKAGE_VERSION=\"\" -DPACKAGE_STRING=\"\" -DPACKAGE_BUGREPORT=\"\" -DPACKAGE_URL=\"\" -DSTDC_HEADERS=1 -DHAVE_SYS_TYPES_H=1 -DHAVE_SYS_STAT_H=1 -DHAVE_STDLIB_H=1 -DHAVE_STRING_H=1 -DHAVE_MEMORY_H=1 -DHAVE_STRINGS_H=1 -DHAVE_INTTYPES_H=1 -DHAVE_STDINT_H=1 -DHAVE_UNISTD_H=1 -DHAVE_STDLIB_H=1 -fpic  -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -isystem /kaggle/temp/renv/include -fdebug-prefix-map=/home/conda/feedstock_root/build_artifacts/r-base-split_1766426077784/work=/usr/local/src/conda/r-base-4.4.3 -fdebug-prefix-map=/kaggle/temp/renv=/usr/local/src/conda-prefix  -c matrix_functions.c -o matrix_functions.o
+gcc -I"/kaggle/temp/renv/lib/R/include" -DNDEBUG -DNDEBUG -D_FORTIFY_SOURCE=2 -O2 -isystem /kaggle/temp/renv/include -I/kaggle/temp/renv/include -Wl,-rpath-link,/kaggle/temp/renv/lib  -DNDEBUG -D_FORTIFY_SOURCE=2 -O2 -isystem /kaggle/temp/renv/include -I/kaggle/temp/renv/include -Wl,-rpath-link,/kaggle/temp/renv/lib   -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -isystem /kaggle/temp/renv/include -fdebug-prefix-map=/home/conda/feedstock_root/build_artifacts/r-base-split_1766426077784/work=/usr/local/src/conda/r-base-4.4.3 -fdebug-prefix-map=/kaggle/temp/renv=/usr/local/src/conda-prefix  -DPACKAGE_NAME=\"\" -DPACKAGE_TARNAME=\"\" -DPACKAGE_VERSION=\"\" -DPACKAGE_STRING=\"\" -DPACKAGE_BUGREPORT=\"\" -DPACKAGE_URL=\"\" -DSTDC_HEADERS=1 -DHAVE_SYS_TYPES_H=1 -DHAVE_SYS_STAT_H=1 -DHAVE_STDLIB_H=1 -DHAVE_STRING_H=1 -DHAVE_MEMORY_H=1 -DHAVE_STRINGS_H=1 -DHAVE_INTTYPES_H=1 -DHAVE_STDINT_H=1 -DHAVE_UNISTD_H=1 -DHAVE_STDLIB_H=1 -fpic  -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -isystem /kaggle/temp/renv/include -fdebug-prefix-map=/home/conda/feedstock_root/build_artifacts/r-base-split_1766426077784/work=/usr/local/src/conda/r-base-4.4.3 -fdebug-prefix-map=/kaggle/temp/renv=/usr/local/src/conda-prefix  -c median.c -o median.o
+gcc -I"/kaggle/temp/renv/lib/R/include" -DNDEBUG -DNDEBUG -D_FORTIFY_SOURCE=2 -O2 -isystem /kaggle/temp/renv/include -I/kaggle/temp/renv/include -Wl,-rpath-link,/kaggle/temp/renv/lib  -DNDEBUG -D_FORTIFY_SOURCE=2 -O2 -isystem /kaggle/temp/renv/include -I/kaggle/temp/renv/include -Wl,-rpath-link,/kaggle/temp/renv/lib   -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -isystem /kaggle/temp/renv/include -fdebug-prefix-map=/home/conda/feedstock_root/build_artifacts/r-base-split_1766426077784/work=/usr/local/src/conda/r-base-4.4.3 -fdebug-prefix-map=/kaggle/temp/renv=/usr/local/src/conda-prefix  -DPACKAGE_NAME=\"\" -DPACKAGE_TARNAME=\"\" -DPACKAGE_VERSION=\"\" -DPACKAGE_STRING=\"\" -DPACKAGE_BUGREPORT=\"\" -DPACKAGE_URL=\"\" -DSTDC_HEADERS=1 -DHAVE_SYS_TYPES_H=1 -DHAVE_SYS_STAT_H=1 -DHAVE_STDLIB_H=1 -DHAVE_STRING_H=1 -DHAVE_MEMORY_H=1 -DHAVE_STRINGS_H=1 -DHAVE_INTTYPES_H=1 -DHAVE_STDINT_H=1 -DHAVE_UNISTD_H=1 -DHAVE_STDLIB_H=1 -fpic  -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -isystem /kaggle/temp/renv/include -fdebug-prefix-map=/home/conda/feedstock_root/build_artifacts/r-base-split_1766426077784/work=/usr/local/src/conda/r-base-4.4.3 -fdebug-prefix-map=/kaggle/temp/renv=/usr/local/src/conda-prefix  -c median_log.c -o median_log.o
+gcc -I"/kaggle/temp/renv/lib/R/include" -DNDEBUG -DNDEBUG -D_FORTIFY_SOURCE=2 -O2 -isystem /kaggle/temp/renv/include -I/kaggle/temp/renv/include -Wl,-rpath-link,/kaggle/temp/renv/lib  -DNDEBUG -D_FORTIFY_SOURCE=2 -O2 -isystem /kaggle/temp/renv/include -I/kaggle/temp/renv/include -Wl,-rpath-link,/kaggle/temp/renv/lib   -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -isystem /kaggle/temp/renv/include -fdebug-prefix-map=/home/conda/feedstock_root/build_artifacts/r-base-split_1766426077784/work=/usr/local/src/conda/r-base-4.4.3 -fdebug-prefix-map=/kaggle/temp/renv=/usr/local/src/conda-prefix  -DPACKAGE_NAME=\"\" -DPACKAGE_TARNAME=\"\" -DPACKAGE_VERSION=\"\" -DPACKAGE_STRING=\"\" -DPACKAGE_BUGREPORT=\"\" -DPACKAGE_URL=\"\" -DSTDC_HEADERS=1 -DHAVE_SYS_TYPES_H=1 -DHAVE_SYS_STAT_H=1 -DHAVE_STDLIB_H=1 -DHAVE_STRING_H=1 -DHAVE_MEMORY_H=1 -DHAVE_STRINGS_H=1 -DHAVE_INTTYPES_H=1 -DHAVE_STDINT_H=1 -DHAVE_UNISTD_H=1 -DHAVE_STDLIB_H=1 -fpic  -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -isystem /kaggle/temp/renv/include -fdebug-prefix-map=/home/conda/feedstock_root/build_artifacts/r-base-split_1766426077784/work=/usr/local/src/conda/r-base-4.4.3 -fdebug-prefix-map=/kaggle/temp/renv=/usr/local/src/conda-prefix  -c medianpolish.c -o medianpolish.o
+gcc -I"/kaggle/temp/renv/lib/R/include" -DNDEBUG -DNDEBUG -D_FORTIFY_SOURCE=2 -O2 -isystem /kaggle/temp/renv/include -I/kaggle/temp/renv/include -Wl,-rpath-link,/kaggle/temp/renv/lib  -DNDEBUG -D_FORTIFY_SOURCE=2 -O2 -isystem /kaggle/temp/renv/include -I/kaggle/temp/renv/include -Wl,-rpath-link,/kaggle/temp/renv/lib   -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -isystem /kaggle/temp/renv/include -fdebug-prefix-map=/home/conda/feedstock_root/build_artifacts/r-base-split_1766426077784/work=/usr/local/src/conda/r-base-4.4.3 -fdebug-prefix-map=/kaggle/temp/renv=/usr/local/src/conda-prefix  -DPACKAGE_NAME=\"\" -DPACKAGE_TARNAME=\"\" -DPACKAGE_VERSION=\"\" -DPACKAGE_STRING=\"\" -DPACKAGE_BUGREPORT=\"\" -DPACKAGE_URL=\"\" -DSTDC_HEADERS=1 -DHAVE_SYS_TYPES_H=1 -DHAVE_SYS_STAT_H=1 -DHAVE_STDLIB_H=1 -DHAVE_STRING_H=1 -DHAVE_MEMORY_H=1 -DHAVE_STRINGS_H=1 -DHAVE_INTTYPES_H=1 -DHAVE_STDINT_H=1 -DHAVE_UNISTD_H=1 -DHAVE_STDLIB_H=1 -fpic  -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -isystem /kaggle/temp/renv/include -fdebug-prefix-map=/home/conda/feedstock_root/build_artifacts/r-base-split_1766426077784/work=/usr/local/src/conda/r-base-4.4.3 -fdebug-prefix-map=/kaggle/temp/renv=/usr/local/src/conda-prefix  -c plmd.c -o plmd.o
+gcc -I"/kaggle/temp/renv/lib/R/include" -DNDEBUG -DNDEBUG -D_FORTIFY_SOURCE=2 -O2 -isystem /kaggle/temp/renv/include -I/kaggle/temp/renv/include -Wl,-rpath-link,/kaggle/temp/renv/lib  -DNDEBUG -D_FORTIFY_SOURCE=2 -O2 -isystem /kaggle/temp/renv/include -I/kaggle/temp/renv/include -Wl,-rpath-link,/kaggle/temp/renv/lib   -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -isystem /kaggle/temp/renv/include -fdebug-prefix-map=/home/conda/feedstock_root/build_artifacts/r-base-split_1766426077784/work=/usr/local/src/conda/r-base-4.4.3 -fdebug-prefix-map=/kaggle/temp/renv=/usr/local/src/conda-prefix  -DPACKAGE_NAME=\"\" -DPACKAGE_TARNAME=\"\" -DPACKAGE_VERSION=\"\" -DPACKAGE_STRING=\"\" -DPACKAGE_BUGREPORT=\"\" -DPACKAGE_URL=\"\" -DSTDC_HEADERS=1 -DHAVE_SYS_TYPES_H=1 -DHAVE_SYS_STAT_H=1 -DHAVE_STDLIB_H=1 -DHAVE_STRING_H=1 -DHAVE_MEMORY_H=1 -DHAVE_STRINGS_H=1 -DHAVE_INTTYPES_H=1 -DHAVE_STDINT_H=1 -DHAVE_UNISTD_H=1 -DHAVE_STDLIB_H=1 -fpic  -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -isystem /kaggle/temp/renv/include -fdebug-prefix-map=/home/conda/feedstock_root/build_artifacts/r-base-split_1766426077784/work=/usr/local/src/conda/r-base-4.4.3 -fdebug-prefix-map=/kaggle/temp/renv=/usr/local/src/conda-prefix  -c plmr.c -o plmr.o
+gcc -I"/kaggle/temp/renv/lib/R/include" -DNDEBUG -DNDEBUG -D_FORTIFY_SOURCE=2 -O2 -isystem /kaggle/temp/renv/include -I/kaggle/temp/renv/include -Wl,-rpath-link,/kaggle/temp/renv/lib  -DNDEBUG -D_FORTIFY_SOURCE=2 -O2 -isystem /kaggle/temp/renv/include -I/kaggle/temp/renv/include -Wl,-rpath-link,/kaggle/temp/renv/lib   -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -isystem /kaggle/temp/renv/include -fdebug-prefix-map=/home/conda/feedstock_root/build_artifacts/r-base-split_1766426077784/work=/usr/local/src/conda/r-base-4.4.3 -fdebug-prefix-map=/kaggle/temp/renv=/usr/local/src/conda-prefix  -DPACKAGE_NAME=\"\" -DPACKAGE_TARNAME=\"\" -DPACKAGE_VERSION=\"\" -DPACKAGE_STRING=\"\" -DPACKAGE_BUGREPORT=\"\" -DPACKAGE_URL=\"\" -DSTDC_HEADERS=1 -DHAVE_SYS_TYPES_H=1 -DHAVE_SYS_STAT_H=1 -DHAVE_STDLIB_H=1 -DHAVE_STRING_H=1 -DHAVE_MEMORY_H=1 -DHAVE_STRINGS_H=1 -DHAVE_INTTYPES_H=1 -DHAVE_STDINT_H=1 -DHAVE_UNISTD_H=1 -DHAVE_STDLIB_H=1 -fpic  -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -isystem /kaggle/temp/renv/include -fdebug-prefix-map=/home/conda/feedstock_root/build_artifacts/r-base-split_1766426077784/work=/usr/local/src/conda/r-base-4.4.3 -fdebug-prefix-map=/kaggle/temp/renv=/usr/local/src/conda-prefix  -c psi_fns.c -o psi_fns.o
+gcc -I"/kaggle/temp/renv/lib/R/include" -DNDEBUG -DNDEBUG -D_FORTIFY_SOURCE=2 -O2 -isystem /kaggle/temp/renv/include -I/kaggle/temp/renv/include -Wl,-rpath-link,/kaggle/temp/renv/lib  -DNDEBUG -D_FORTIFY_SOURCE=2 -O2 -isystem /kaggle/temp/renv/include -I/kaggle/temp/renv/include -Wl,-rpath-link,/kaggle/temp/renv/lib   -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -isystem /kaggle/temp/renv/include -fdebug-prefix-map=/home/conda/feedstock_root/build_artifacts/r-base-split_1766426077784/work=/usr/local/src/conda/r-base-4.4.3 -fdebug-prefix-map=/kaggle/temp/renv=/usr/local/src/conda-prefix  -DPACKAGE_NAME=\"\" -DPACKAGE_TARNAME=\"\" -DPACKAGE_VERSION=\"\" -DPACKAGE_STRING=\"\" -DPACKAGE_BUGREPORT=\"\" -DPACKAGE_URL=\"\" -DSTDC_HEADERS=1 -DHAVE_SYS_TYPES_H=1 -DHAVE_SYS_STAT_H=1 -DHAVE_STDLIB_H=1 -DHAVE_STRING_H=1 -DHAVE_MEMORY_H=1 -DHAVE_STRINGS_H=1 -DHAVE_INTTYPES_H=1 -DHAVE_STDINT_H=1 -DHAVE_UNISTD_H=1 -DHAVE_STDLIB_H=1 -fpic  -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -isystem /kaggle/temp/renv/include -fdebug-prefix-map=/home/conda/feedstock_root/build_artifacts/r-base-split_1766426077784/work=/usr/local/src/conda/r-base-4.4.3 -fdebug-prefix-map=/kaggle/temp/renv=/usr/local/src/conda-prefix  -c qnorm.c -o qnorm.o
+gcc -I"/kaggle/temp/renv/lib/R/include" -DNDEBUG -DNDEBUG -D_FORTIFY_SOURCE=2 -O2 -isystem /kaggle/temp/renv/include -I/kaggle/temp/renv/include -Wl,-rpath-link,/kaggle/temp/renv/lib  -DNDEBUG -D_FORTIFY_SOURCE=2 -O2 -isystem /kaggle/temp/renv/include -I/kaggle/temp/renv/include -Wl,-rpath-link,/kaggle/temp/renv/lib   -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -isystem /kaggle/temp/renv/include -fdebug-prefix-map=/home/conda/feedstock_root/build_artifacts/r-base-split_1766426077784/work=/usr/local/src/conda/r-base-4.4.3 -fdebug-prefix-map=/kaggle/temp/renv=/usr/local/src/conda-prefix  -DPACKAGE_NAME=\"\" -DPACKAGE_TARNAME=\"\" -DPACKAGE_VERSION=\"\" -DPACKAGE_STRING=\"\" -DPACKAGE_BUGREPORT=\"\" -DPACKAGE_URL=\"\" -DSTDC_HEADERS=1 -DHAVE_SYS_TYPES_H=1 -DHAVE_SYS_STAT_H=1 -DHAVE_STDLIB_H=1 -DHAVE_STRING_H=1 -DHAVE_MEMORY_H=1 -DHAVE_STRINGS_H=1 -DHAVE_INTTYPES_H=1 -DHAVE_STDINT_H=1 -DHAVE_UNISTD_H=1 -DHAVE_STDLIB_H=1 -fpic  -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -isystem /kaggle/temp/renv/include -fdebug-prefix-map=/home/conda/feedstock_root/build_artifacts/r-base-split_1766426077784/work=/usr/local/src/conda/r-base-4.4.3 -fdebug-prefix-map=/kaggle/temp/renv=/usr/local/src/conda-prefix  -c rlm.c -o rlm.o
+gcc -I"/kaggle/temp/renv/lib/R/include" -DNDEBUG -DNDEBUG -D_FORTIFY_SOURCE=2 -O2 -isystem /kaggle/temp/renv/include -I/kaggle/temp/renv/include -Wl,-rpath-link,/kaggle/temp/renv/lib  -DNDEBUG -D_FORTIFY_SOURCE=2 -O2 -isystem /kaggle/temp/renv/include -I/kaggle/temp/renv/include -Wl,-rpath-link,/kaggle/temp/renv/lib   -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -isystem /kaggle/temp/renv/include -fdebug-prefix-map=/home/conda/feedstock_root/build_artifacts/r-base-split_1766426077784/work=/usr/local/src/conda/r-base-4.4.3 -fdebug-prefix-map=/kaggle/temp/renv=/usr/local/src/conda-prefix  -DPACKAGE_NAME=\"\" -DPACKAGE_TARNAME=\"\" -DPACKAGE_VERSION=\"\" -DPACKAGE_STRING=\"\" -DPACKAGE_BUGREPORT=\"\" -DPACKAGE_URL=\"\" -DSTDC_HEADERS=1 -DHAVE_SYS_TYPES_H=1 -DHAVE_SYS_STAT_H=1 -DHAVE_STDLIB_H=1 -DHAVE_STRING_H=1 -DHAVE_MEMORY_H=1 -DHAVE_STRINGS_H=1 -DHAVE_INTTYPES_H=1 -DHAVE_STDINT_H=1 -DHAVE_UNISTD_H=1 -DHAVE_STDLIB_H=1 -fpic  -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -isystem /kaggle/temp/renv/include -fdebug-prefix-map=/home/conda/feedstock_root/build_artifacts/r-base-split_1766426077784/work=/usr/local/src/conda/r-base-4.4.3 -fdebug-prefix-map=/kaggle/temp/renv=/usr/local/src/conda-prefix  -c rlm_anova.c -o rlm_anova.o
+gcc -I"/kaggle/temp/renv/lib/R/include" -DNDEBUG -DNDEBUG -D_FORTIFY_SOURCE=2 -O2 -isystem /kaggle/temp/renv/include -I/kaggle/temp/renv/include -Wl,-rpath-link,/kaggle/temp/renv/lib  -DNDEBUG -D_FORTIFY_SOURCE=2 -O2 -isystem /kaggle/temp/renv/include -I/kaggle/temp/renv/include -Wl,-rpath-link,/kaggle/temp/renv/lib   -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -isystem /kaggle/temp/renv/include -fdebug-prefix-map=/home/conda/feedstock_root/build_artifacts/r-base-split_1766426077784/work=/usr/local/src/conda/r-base-4.4.3 -fdebug-prefix-map=/kaggle/temp/renv=/usr/local/src/conda-prefix  -DPACKAGE_NAME=\"\" -DPACKAGE_TARNAME=\"\" -DPACKAGE_VERSION=\"\" -DPACKAGE_STRING=\"\" -DPACKAGE_BUGREPORT=\"\" -DPACKAGE_URL=\"\" -DSTDC_HEADERS=1 -DHAVE_SYS_TYPES_H=1 -DHAVE_SYS_STAT_H=1 -DHAVE_STDLIB_H=1 -DHAVE_STRING_H=1 -DHAVE_MEMORY_H=1 -DHAVE_STRINGS_H=1 -DHAVE_INTTYPES_H=1 -DHAVE_STDINT_H=1 -DHAVE_UNISTD_H=1 -DHAVE_STDLIB_H=1 -fpic  -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -isystem /kaggle/temp/renv/include -fdebug-prefix-map=/home/conda/feedstock_root/build_artifacts/r-base-split_1766426077784/work=/usr/local/src/conda/r-base-4.4.3 -fdebug-prefix-map=/kaggle/temp/renv=/usr/local/src/conda-prefix  -c rlm_se.c -o rlm_se.o
+gcc -I"/kaggle/temp/renv/lib/R/include" -DNDEBUG -DNDEBUG -D_FORTIFY_SOURCE=2 -O2 -isystem /kaggle/temp/renv/include -I/kaggle/temp/renv/include -Wl,-rpath-link,/kaggle/temp/renv/lib  -DNDEBUG -D_FORTIFY_SOURCE=2 -O2 -isystem /kaggle/temp/renv/include -I/kaggle/temp/renv/include -Wl,-rpath-link,/kaggle/temp/renv/lib   -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -isystem /kaggle/temp/renv/include -fdebug-prefix-map=/home/conda/feedstock_root/build_artifacts/r-base-split_1766426077784/work=/usr/local/src/conda/r-base-4.4.3 -fdebug-prefix-map=/kaggle/temp/renv=/usr/local/src/conda-prefix  -DPACKAGE_NAME=\"\" -DPACKAGE_TARNAME=\"\" -DPACKAGE_VERSION=\"\" -DPACKAGE_STRING=\"\" -DPACKAGE_BUGREPORT=\"\" -DPACKAGE_URL=\"\" -DSTDC_HEADERS=1 -DHAVE_SYS_TYPES_H=1 -DHAVE_SYS_STAT_H=1 -DHAVE_STDLIB_H=1 -DHAVE_STRING_H=1 -DHAVE_MEMORY_H=1 -DHAVE_STRINGS_H=1 -DHAVE_INTTYPES_H=1 -DHAVE_STDINT_H=1 -DHAVE_UNISTD_H=1 -DHAVE_STDLIB_H=1 -fpic  -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -isystem /kaggle/temp/renv/include -fdebug-prefix-map=/home/conda/feedstock_root/build_artifacts/r-base-split_1766426077784/work=/usr/local/src/conda/r-base-4.4.3 -fdebug-prefix-map=/kaggle/temp/renv=/usr/local/src/conda-prefix  -c rma_background4.c -o rma_background4.o
+gcc -I"/kaggle/temp/renv/lib/R/include" -DNDEBUG -DNDEBUG -D_FORTIFY_SOURCE=2 -O2 -isystem /kaggle/temp/renv/include -I/kaggle/temp/renv/include -Wl,-rpath-link,/kaggle/temp/renv/lib  -DNDEBUG -D_FORTIFY_SOURCE=2 -O2 -isystem /kaggle/temp/renv/include -I/kaggle/temp/renv/include -Wl,-rpath-link,/kaggle/temp/renv/lib   -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -isystem /kaggle/temp/renv/include -fdebug-prefix-map=/home/conda/feedstock_root/build_artifacts/r-base-split_1766426077784/work=/usr/local/src/conda/r-base-4.4.3 -fdebug-prefix-map=/kaggle/temp/renv=/usr/local/src/conda-prefix  -DPACKAGE_NAME=\"\" -DPACKAGE_TARNAME=\"\" -DPACKAGE_VERSION=\"\" -DPACKAGE_STRING=\"\" -DPACKAGE_BUGREPORT=\"\" -DPACKAGE_URL=\"\" -DSTDC_HEADERS=1 -DHAVE_SYS_TYPES_H=1 -DHAVE_SYS_STAT_H=1 -DHAVE_STDLIB_H=1 -DHAVE_STRING_H=1 -DHAVE_MEMORY_H=1 -DHAVE_STRINGS_H=1 -DHAVE_INTTYPES_H=1 -DHAVE_STDINT_H=1 -DHAVE_UNISTD_H=1 -DHAVE_STDLIB_H=1 -fpic  -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -isystem /kaggle/temp/renv/include -fdebug-prefix-map=/home/conda/feedstock_root/build_artifacts/r-base-split_1766426077784/work=/usr/local/src/conda/r-base-4.4.3 -fdebug-prefix-map=/kaggle/temp/renv=/usr/local/src/conda-prefix  -c rma_common.c -o rma_common.o
+gcc -I"/kaggle/temp/renv/lib/R/include" -DNDEBUG -DNDEBUG -D_FORTIFY_SOURCE=2 -O2 -isystem /kaggle/temp/renv/include -I/kaggle/temp/renv/include -Wl,-rpath-link,/kaggle/temp/renv/lib  -DNDEBUG -D_FORTIFY_SOURCE=2 -O2 -isystem /kaggle/temp/renv/include -I/kaggle/temp/renv/include -Wl,-rpath-link,/kaggle/temp/renv/lib   -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -isystem /kaggle/temp/renv/include -fdebug-prefix-map=/home/conda/feedstock_root/build_artifacts/r-base-split_1766426077784/work=/usr/local/src/conda/r-base-4.4.3 -fdebug-prefix-map=/kaggle/temp/renv=/usr/local/src/conda-prefix  -DPACKAGE_NAME=\"\" -DPACKAGE_TARNAME=\"\" -DPACKAGE_VERSION=\"\" -DPACKAGE_STRING=\"\" -DPACKAGE_BUGREPORT=\"\" -DPACKAGE_URL=\"\" -DSTDC_HEADERS=1 -DHAVE_SYS_TYPES_H=1 -DHAVE_SYS_STAT_H=1 -DHAVE_STDLIB_H=1 -DHAVE_STRING_H=1 -DHAVE_MEMORY_H=1 -DHAVE_STRINGS_H=1 -DHAVE_INTTYPES_H=1 -DHAVE_STDINT_H=1 -DHAVE_UNISTD_H=1 -DHAVE_STDLIB_H=1 -fpic  -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -isystem /kaggle/temp/renv/include -fdebug-prefix-map=/home/conda/feedstock_root/build_artifacts/r-base-split_1766426077784/work=/usr/local/src/conda/r-base-4.4.3 -fdebug-prefix-map=/kaggle/temp/renv=/usr/local/src/conda-prefix  -c weightedkerneldensity.c -o weightedkerneldensity.o
+gcc -shared -L/kaggle/temp/renv/lib/R/lib -Wl,-O2 -Wl,--sort-common -Wl,--as-needed -Wl,-z,relro -Wl,-z,now -Wl,--disable-new-dtags -Wl,--gc-sections -Wl,--allow-shlib-undefined -Wl,-rpath,/kaggle/temp/renv/lib -Wl,-rpath-link,/kaggle/temp/renv/lib -L/kaggle/temp/renv/lib -o preprocessCore.so R_colSummarize.o R_plmd_interfaces.o R_plmr_interfaces.o R_rlm_interfaces.o R_subColSummarize.o R_subrcModel_interfaces.o avg.o avg_log.o biweight.o init_package.o lm.o log_avg.o log_median.o matrix_functions.o median.o median_log.o medianpolish.o plmd.o plmr.o psi_fns.o qnorm.o rlm.o rlm_anova.o rlm_se.o rma_background4.o rma_common.o weightedkerneldensity.o -llapack -lblas -lgfortran -lm -lquadmath -L/kaggle/temp/renv/lib/R/lib -lR
+installing to /kaggle/temp/renv/lib/R/library/00LOCK-preprocessCore/00new/preprocessCore/libs
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** checking absolute paths in shared objects and dynamic libraries
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* DONE (preprocessCore)
+
+The downloaded source packages are in
+	‘/tmp/RtmpwnHZTQ/downloaded_packages’
+Updating HTML index of packages in '.Library'
+Making 'packages.html' ... done

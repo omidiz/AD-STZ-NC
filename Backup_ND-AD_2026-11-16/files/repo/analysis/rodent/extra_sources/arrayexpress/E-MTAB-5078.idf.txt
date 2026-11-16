@@ -1,0 +1,68 @@
+MAGE-TAB Version	1.1
+Investigation Title	Whole genome gene expression analysis of a genomic mouse model of tauopathy
+
+Experimental Design	array specific design	genotype design
+Experimental Design Term Source REF	EFO	EFO
+Experimental Design Term Accession Number	EFO_0004668	EFO_0001748
+
+Experimental Factor Name	genetic modification	genotype
+Experimental Factor Type	genetic modification	genotype
+Experimental Factor Term Source REF	EFO	
+Experimental Factor Term Accession Number	EFO_0000510	
+
+Person Last Name	Bhaskar
+Person First Name	Kiran
+Person Mid Initials	
+Person Email	kbhaskar@salud.unm.edu
+Person Phone	+1-505-272-1230
+Person Fax	+1-505-272-6029
+Person Affiliation	University of New Mexico Health Sciences Center
+Person Address	Department of Molecular Genetics & Microbiology MSC08 4660, 1 University of New Mexico Albuquerque, NM 87113, USA
+Person Roles	submitter
+Person Roles Term Source REF	
+Person Roles Term Accession Number	
+
+Quality Control Type
+Quality Control Term Source REF
+Quality Control Term Accession Number
+
+Replicate Type
+Replicate Term Source REF
+Replicate Term Accession Number
+
+Normalization Type
+Normalization Term Source REF
+Normalization Term Accession Number
+
+Date of Experiment	2012-08-08
+Public Release Date	2017-03-15
+
+PubMed ID
+Publication DOI
+Publication Author List
+Publication Title
+Publication Status
+Publication Status Term Source REF
+Publication Status Term Accession Number
+
+Experiment Description	The goal of this study was to assess the number and types of differentially expressed genes in a transgenic (genomic) mouse model of tau pathology. Notably, we crossed previously described genomic mouse line called â8câ that expresses all isoforms of human tau protein (Duff et al., Neurobiology of Disease, 2000;7(2):87) with a mouse tau knockout line (Dawson et al., J Cell Sci 2001;114:1179) and generated humanized mice line called âhTau Dk/Dkâ. These mice are complete knockout of endogenous mouse tau and express all six isoforms of human tau driven by the endogenous human tau promoter. We performed microarray analysis in the hippocampal tissue from six-month old hTau Dk/Dk mice (n=3) and compared it with age-matched non-transgenic control group. Both the lines are in C57BL/6J genetic background.
+
+Protocol Name	P-MTAB-51869	P-MTAB-51872	P-MTAB-51873	P-MTAB-51871	P-MTAB-51870	P-MTAB-51868
+Protocol Type	normalization data transformation protocol	nucleic acid hybridization to array protocol	treatment protocol	sample collection protocol	nucleic acid labeling protocol	nucleic acid extraction protocol
+Protocol Term Source REF	EFO	EFO	EFO	EFO	EFO	EFO
+Protocol Term Accession Number	EFO_0003816	EFO_0003815	EFO_0003969	EFO_0005518	EFO_0003813	EFO_0002944
+Protocol Description	The raw data from iScanÂ® were pre-processed in GenomeStudio and exported for further data processing and analysis in R-LIMMA (Linear Models for Microarray and RNA-Seq) package. The normalized dataset was obtained based on the raw dataset after force-positive background correction, log2 transformation and quantile normalization.	Manufacturer's (Illumina Mouse WG6) protocol was followed. 3 Î¼g (30 Î¼l at 100 ng/Î¼l) of purified RNA converted to cRNA (High Capacity cDNA synthesis kit, Thermo Fisher Scientific) and hybridized on IlluminaÂ® Mouse Whole Genome 6 (WG6) microarray chip (Pool_ID: 11278593_A; Sentrix_ID: 6189772009; see the layout in Table 2). The Illumina Mouse WG6 chip was a single chip that contains six whole genome microarrays. Each of these six microarrays on the WG6 chip contained 30,854 oligonucleotides (Fig. 2A; corresponding to over 23,000 well-characterized genes and over 10,000 predicted genes). Microarray chips were scanned using Illuminaâs state-of-the-art iScanÂ®.	The HTau  mice (expressing human MAPT with partial deficiency for endogenous mouse Mapt, was generated via targeted insertion of enhanced green fluorescent protein into the Mapt locus hence referred to as Maptegfp/egfp) were bred and maintained in our colony. Mice with a complete knockout of endogenous mouse Mapt  (Mapt-/-) were obtained from Jackson Laboratory (B6.129X1-Mapttm1Hnd/J â Stock # 007251). Both HTau and Mapt-/- mice were maintained in the C57BL/6 background. We outbred HTau to the C57BL/6J (non-transgenic) mice to obtain the 8c line (HTau mice with Mapt+/+ background). The HTau/Mapt+/+ were then crossed to Mapt-/- mice  over at least 10 generations to develop hTau-Mapt-/- mice, which will be referred to as hTauDk/Dk mice (âDkâ refers to âDuke University tau knockout miceâ published in Dawson et al., (2001) study) . All comparisons were made to either 6- or 12-month old non-transgenic mice (referred to as wild-type or WT). We utilized mixed gender for all groups of mice in the present study (Table 1). All experimental protocols involving animals were performed in accordance with the US National Institute of Health guidelines on animal care and were approved by the Institutional Animal Care and Use Committee of the University of New Mexico.<br>Andorfer, C., Kress, Y., Espinoza, M., de Silva, R., Tucker, K.L., Barde, Y.A., et al. (2003). Hyperphosphorylation and aggregation of tau in mice expressing normal human tau isoforms. J Neurochem 86(3), 582-590. doi: 1879 [pii].<br>Dawson, H.N., Ferreira, A., Eyster, M.V., Ghoshal, N., Binder, L.I., and Vitek, M.P. (2001). Inhibition of neuronal maturation in primary hippocampal neurons from tau deficient mice. J Cell Sci 114(Pt 6), 1179-1187.	The mice were anaesthetized and transcardially perfused with 0.125 M phosphate buffer (PB).  Following perfusion, the brains were removed, the left hemisphere was immersion fixed in 4% paraformaldehyde in PB (4% PFA/PB), the right hemisphere was micro-dissected into the cortex and hippocampus, wet weights were recorded, and the tissues were snap frozen in liquid nitrogen for subsequent biochemical analysis. The rest of the right hemispheres were weighed and snap frozen in liquid nitrogen for subsequent mRNA extraction.  Hippocampi from six- and twelve-month old WT and hTauDk/Dk mice were used for biochemical (microarray, quantitative real-time PCR/qRT-PCR or Western blot) analysis.	TargetAmp Nano-g Biotin-aRNA Labeling Kit	RNA extraction and whole genome microarray analysis: RNA from the hippocampus of six-month old non-transgenic (or WT) and hTauDk/Dk mice was extracted using the TRIzolÂ® reagent as described by the manufacturer (Thermo Fisher Scientific) and quantitated.
+Protocol Parameters						
+Protocol Hardware	MouseWG-6_V2_0_R3_11278593_A					MouseWG-6_V2_0_R3_11278593_A
+Protocol Software	GenomeStudio					GenomeStudio
+Protocol Contact						
+
+Term Source Name	EFO	ArrayExpress
+Term Source File	http://www.ebi.ac.uk/efo/	http://www.ebi.ac.uk/arrayexpress/
+Term Source Version	2.81
+
+SDRF File	E-MTAB-5078.sdrf.txt
+Comment [Submitted Name]	Whole genome gene expression analysis of a genomic mouse model of tauopathy
+Comment [AEMIAMEScore]	4
+Comment [AEExperimentType]	transcription profiling by array
+Comment[ArrayExpressAccession]	E-MTAB-5078

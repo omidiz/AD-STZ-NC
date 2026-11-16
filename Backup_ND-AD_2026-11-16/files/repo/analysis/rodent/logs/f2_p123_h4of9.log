@@ -1,0 +1,90 @@
+19:37:02 salmon 1.10.0
+19:37:02 helper 4/9 beside p123_s4of9: 3 samples of new cells, 110 samples in share 4
+19:37:02 694 samples still to quantify in 68 unfinished cells; this notebook (p123_h4of9): 77
+19:37:08 building salmon index mouse
+19:41:24 index ready mouse
+19:42:10 download retry SRR26628902.fastq.gz Command '['/kaggle/temp/fenv/bin/aria2c', '-q', '-x', '8', '-s', '8', '-c', '--file-allocation=none', '--max-tries=10', '--retry-wait=10', '-d', '/kaggle/temp/fastq_work/dl', '-o', 'SRR26628902.fastq.gz', 'https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR266/002/SRR26628902/SRR26628902.fastq.gz']' returned non-zero exit status 22.
+20:43:34 GSE243650::GSM7792325                    done mapped 65.24% 3719 s  [1/77 samples, 1.1 h]
+20:43:41 share 4: 71 to do, first 25 protected; taking from the back
+20:50:13 GSE246774::GSM7876611                    done mapped 94.17% 393 s  [2/77 samples, 1.2 h]
+20:50:17 share 4: 70 to do, first 24 protected; taking from the back
+20:56:28 GSE246774::GSM7876609                    done mapped 93.97% 371 s  [3/77 samples, 1.3 h]
+To https://github.com/omidiz/AD-STZ-NC.git
+ ! [remote rejected] protocol-nd-ad-v1 -> protocol-nd-ad-v1 (cannot lock ref 'refs/heads/protocol-nd-ad-v1': is at dcc33e9057d0f38d47eb7bf741003236aa8bc81d but expected 138f4f63fec6a064c8106c11ec05c8d8e998c960)
+error: failed to push some refs to 'https://github.com/omidiz/AD-STZ-NC.git'
+20:56:49 share 4: 69 to do, first 22 protected; taking from the back
+20:56:49 download retry SRR39351561_1.fastq.gz Command '['/kaggle/temp/fenv/bin/aria2c', '-q', '-x', '8', '-s', '8', '-c', '--file-allocation=none', '--max-tries=10', '--retry-wait=10', '-d', '/kaggle/temp/fastq_work/dl', '-o', 'SRR39351561_1.fastq.gz', 'https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR393/061/SRR39351561/SRR39351561_1.fastq.gz']' returned non-zero exit status 22.
+21:10:52 PRJNA929111::A11                         done mapped 81.61% 843 s  [4/77 samples, 1.6 h]
+21:10:56 share 4: 67 to do, first 20 protected; taking from the back
+21:10:58 PRJNA712946::B2                          ERROR salmon exit 1: inimum number of required assigned fragments (--minAssignedFrags) was 10. This could be indicative of a mismatch between the reference and sample, or a very bad sample.  You can change  mapped %  s  [4/77 samples, 1.6 h]
+21:14:44 share 4: 66 to do, first 20 protected; taking from the back
+22:05:34 PRJNA1482722::Cor-54                     done mapped 19.06% 3273 s  [5/77 samples, 2.5 h]
+22:05:39 share 4: 62 to do, first 12 protected; taking from the back
+22:56:53 PRJNA1482722::Cor-43                     done mapped 28.16% 3074 s  [6/77 samples, 3.3 h]
+22:56:58 share 4: 58 to do, first 6 protected; taking from the back
+23:28:15 PRJNA1482722::Cor-74                     done mapped 50.59% 1877 s  [7/77 samples, 3.9 h]
+23:28:19 share 4: 55 to do, first 0 protected; taking from the back
+23:57:49 PRJNA1482722::WTAP-7                     done mapped 46.02% 1770 s  [8/77 samples, 4.3 h]
+23:57:52 share 4: 54 to do, first 0 protected; taking from the back
+00:26:41 PRJNA1482722::WT-16                      done mapped 37.17% 1729 s  [9/77 samples, 4.8 h]
+00:26:45 share 4: 53 to do, first 0 protected; taking from the back
+00:37:53 PRJNA1482722::WT-45                      done mapped 83.35% 668 s  [10/77 samples, 5.0 h]
+00:37:58 share 4: 52 to do, first 0 protected; taking from the back
+00:46:54 PRJNA1482722::Cor-3                      done mapped 82.38% 536 s  [11/77 samples, 5.2 h]
+00:46:57 share 4: 51 to do, first 0 protected; taking from the back
+00:56:02 PRJNA1369206::WTM3                       done mapped 93.27% 544 s  [12/77 samples, 5.3 h]
+00:56:05 share 4: 50 to do, first 0 protected; taking from the back
+01:04:38 PRJNA1369206::TGF1                       done mapped 92.45% 512 s  [13/77 samples, 5.5 h]
+01:04:41 share 4: 49 to do, first 0 protected; taking from the back
+01:12:36 PRJNA1369206::TGM1                       done mapped 92.63% 475 s  [14/77 samples, 5.6 h]
+01:12:39 share 4: 48 to do, first 0 protected; taking from the back
+01:25:41 PRJNA1293667::Tau342OB9mPS19             done mapped 81.56% 782 s  [15/77 samples, 5.8 h]
+01:25:44 share 4: 47 to do, first 0 protected; taking from the back
+01:37:01 PRJNA1293667::Tau433HIP6mWT              done mapped 85.73% 676 s  [16/77 samples, 6.0 h]
+01:37:04 share 4: 46 to do, first 0 protected; taking from the back
+01:49:03 PRJNA1293667::Tau438OB6mWT               done mapped 80.23% 719 s  [17/77 samples, 6.2 h]
+01:49:07 share 4: 45 to do, first 0 protected; taking from the back
+02:00:10 PRJNA1293667::Tau402HIP3mWT              done mapped 86.03% 664 s  [18/77 samples, 6.4 h]
+02:00:14 share 4: 44 to do, first 0 protected; taking from the back
+02:12:32 PRJNA1293667::Tau437OB6mPS19             done mapped 81.29% 738 s  [19/77 samples, 6.6 h]
+02:12:36 share 4: 43 to do, first 0 protected; taking from the back
+02:22:46 PRJNA1181514::FAD_3M_B                   done mapped 81.98% 610 s  [20/77 samples, 6.8 h]
+02:22:49 share 4: 42 to do, first 0 protected; taking from the back
+02:32:40 PRJNA1173896::wt-veh-3                   done mapped 89.18% 590 s  [21/77 samples, 6.9 h]
+02:32:43 share 4: 41 to do, first 0 protected; taking from the back
+02:41:08 PRJNA1173896::wt-veh-2                   done mapped 92.0% 505 s  [22/77 samples, 7.1 h]
+02:41:12 share 4: 40 to do, first 0 protected; taking from the back
+02:50:32 PRJNA1073040::SRR27862421                done mapped 88.73% 561 s  [23/77 samples, 7.2 h]
+02:50:36 share 4: 39 to do, first 0 protected; taking from the back
+03:01:28 PRJNA1073040::SRR27862411                done mapped 84.41% 652 s  [24/77 samples, 7.4 h]
+03:01:32 share 4: 38 to do, first 0 protected; taking from the back
+03:12:12 PRJNA1073040::SRR27862428                done mapped 83.22% 639 s  [25/77 samples, 7.6 h]
+03:12:15 share 4: 37 to do, first 0 protected; taking from the back
+03:21:37 PRJNA1073040::SRR27862427                done mapped 85.06% 561 s  [26/77 samples, 7.7 h]
+03:21:40 share 4: 36 to do, first 0 protected; taking from the back
+03:42:34 PRJNA1050005::SAMN38723986               done mapped 71.4% 1254 s  [27/77 samples, 8.1 h]
+03:42:38 share 4: 35 to do, first 0 protected; taking from the back
+03:59:37 PRJNA1036418::5xFAD1                     done mapped 55.49% 1019 s  [28/77 samples, 8.4 h]
+03:59:41 share 4: 34 to do, first 0 protected; taking from the back
+04:06:07 PRJNA1010141::A1039_TG_NoDrug_M          done mapped 81.81% 386 s  [29/77 samples, 8.5 h]
+04:06:10 share 4: 33 to do, first 0 protected; taking from the back
+04:19:28 PRJEB77867::E-MTAB-14231_2:456c          done mapped 91.61% 798 s  [30/77 samples, 8.7 h]
+04:19:32 share 4: 32 to do, first 0 protected; taking from the back
+spots read      : 42,617,282
+reads read      : 85,234,564
+reads written   : 42,617,282
+reads 0-length  : 42,617,282
+04:41:40 PRJEB47890::E-MTAB-10985:Con-3           done mapped 85.93% 1328 s  [31/77 samples, 9.1 h]
+04:41:44 share 4: 31 to do, first 0 protected; taking from the back
+05:03:04 PRJEB47890::E-MTAB-10985:Con-4           done mapped 86.11% 1280 s  [32/77 samples, 9.4 h]
+05:03:08 share 4: 30 to do, first 0 protected; taking from the back
+05:22:32 PRJEB47890::E-MTAB-10985:APP_CO_S15      done mapped 69.93% 1164 s  [33/77 samples, 9.8 h]
+05:22:35 share 4: 29 to do, first 0 protected; taking from the back
+05:45:19 PRJEB37858::E-MTAB-8963:APPh_M_2705      done mapped 80.22% 1364 s  [34/77 samples, 10.1 h]
+05:45:23 share 4: 28 to do, first 0 protected; taking from the back
+06:00:33 PRJEB20583::E-MTAB-5668:APP/PS1 mouse47  done mapped 88.51% 910 s  [35/77 samples, 10.4 h]
+06:00:37 share 4: 27 to do, first 0 protected; taking from the back
+06:16:51 PRJEB20583::E-MTAB-5668:wt mouse63       done mapped 92.19% 973 s  [36/77 samples, 10.7 h]
+06:31:49 PRJEB106899::E-MTAB-16551:S12_rTg4510_4M_358 done mapped 90.73% 894 s  [37/77 samples, 10.9 h]
+06:45:46 PRJEB106899::E-MTAB-16551:S4_WT_4M_284   done mapped 92.4% 833 s  [38/77 samples, 11.1 h]
+06:45:49 finished: 38 of 77 samples of this notebook quantified

@@ -1,0 +1,20 @@
+mouse__BRAIN__NIC__chronic__x__AD-all                                  shared= 15084  E1=   0  rho=0.018
+mouse__BRAIN__NIC__chronic__x__Abeta-inj                               shared= 12961  E1=   0  rho=0.052
+mouse__BRAIN__NIC__chronic__x__Amyloid                                 shared= 15085  E1=   0  rho=0.025
+mouse__BRAIN__NIC__chronic__x__Combined                                shared= 14902  E1=   0  rho=0.125
+mouse__BRAIN__NIC__chronic__x__ICV-STZ                                 shared= 15311  E1=   0  rho=0.025
+mouse__BRAIN__NIC__chronic__x__Tau                                     shared= 15178  E1=   0  rho=-0.053
+mouse__BRAIN__NIC__chronic__x__Tau-seed                                shared= 14427  E1=   0  rho=0.003
+mouse__BRAIN__NIC__withdrawal__x__AD-all                               shared= 15381  E1=   3  rho=-0.159
+mouse__BRAIN__NIC__withdrawal__x__Abeta-inj                            shared= 13706  E1=   0  rho=-0.097
+mouse__BRAIN__NIC__withdrawal__x__Amyloid                              shared= 15333  E1=   2  rho=-0.166
+mouse__BRAIN__NIC__withdrawal__x__Combined                             shared= 15435  E1=   0  rho=-0.146
+mouse__BRAIN__NIC__withdrawal__x__ICV-STZ                              shared= 16539  E1=   0  rho=-0.056
+mouse__BRAIN__NIC__withdrawal__x__Tau                                  shared= 15511  E1=   2  rho=-0.090
+mouse__BRAIN__NIC__withdrawal__x__Tau-seed                             shared= 14650  E1=   0  rho=-0.071
+rat__BRAIN__NIC__chronic__x__AD-all                                    shared= 11722  E1=   0  rho=0.318
+rat__BRAIN__NIC__chronic__x__Abeta-inj                                 shared= 11400  E1=   0  rho=0.147
+rat__BRAIN__NIC__chronic__x__Amyloid                                   shared= 11337  E1=   0  rho=0.089
+rat__BRAIN__NIC__chronic__x__ICV-STZ                                   shared= 12651  E1=   0  rho=0.355
+
+Written: /kaggle/temp/AD-STZ-NC/analysis/rodent/C8_overlap_L3.tsv (18 pairs) and C8_E1_genes_L3.tsv (7 gene rows; DE = voom)

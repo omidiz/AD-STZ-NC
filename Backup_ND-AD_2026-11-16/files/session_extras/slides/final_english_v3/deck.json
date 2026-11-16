@@ -1,0 +1,81 @@
+{
+ "v": 5,
+ "createdOnFiles": {
+  "v": 1,
+  "at": "2026-11-16T10:43:04Z"
+ },
+ "lists": "css",
+ "format": {
+  "v": 1,
+  "shared": [
+   "project/deck.css"
+  ]
+ },
+ "title": "ND × AD · Rodent arm: results",
+ "order": [
+  "search",
+  "data",
+  "voom",
+  "qc",
+  "signatures",
+  "ad",
+  "nicotine",
+  "f1pairs",
+  "f1genes",
+  "f2",
+  "f2ad",
+  "hallmark",
+  "levels",
+  "level3",
+  "h1l1",
+  "h1rat",
+  "rrho",
+  "h1ref",
+  "replication",
+  "modhip",
+  "modctx",
+  "modtable",
+  "modnic",
+  "mirt",
+  "mire",
+  "mirtable",
+  "mirlink",
+  "sens",
+  "ratsens",
+  "summary"
+ ],
+ "cover": "search",
+ "sections": {
+  "s1": {
+   "description": "Data and processing",
+   "start": "search"
+  },
+  "s2": {
+   "description": "Signatures, shared genes and pathways",
+   "start": "signatures"
+  },
+  "s3": {
+   "description": "Genome-wide agreement and replication",
+   "start": "levels"
+  },
+  "s4": {
+   "description": "Network and miRNA",
+   "start": "modhip"
+  },
+  "s5": {
+   "description": "Sensitivity and summary",
+   "start": "sens"
+  }
+ },
+ "faces": {
+  "space-grotesk": {
+   "family": "Space Grotesk",
+   "href": "https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&display=swap"
+  },
+  "inter": {
+   "family": "Inter",
+   "href": "https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap"
+  }
+ },
+ "designSystems": []
+}

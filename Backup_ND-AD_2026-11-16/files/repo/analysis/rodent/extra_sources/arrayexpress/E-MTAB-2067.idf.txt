@@ -1,0 +1,32 @@
+Comment[ArrayExpressAccession]	E-MTAB-2067
+MAGE-TAB Version	1.1																												
+Investigation Title	APPSw,Ind_learning																												
+Comment[Submitted Name]	APPSw,Ind_learning
+Experiment Description	Transcription profiling by array of WT and APPSw,Ind mice in basal conditions or after Morris Water Maze learning trials																												
+Experimental Design	innate behavior design	co-expression_design	genotyping design																										
+Comment[AEExperimentType]	transcription profiling by array																												
+Comment[AEExperimentDisplayName]	Transcription profiling by array of wild type genotype and APPSw,Ind mice in basal conditions or after Morris Water Maze learning trials																												
+Experimental Factor Name	genotype	behavior																											
+Experimental Factor Type	genotype	behavior																											
+Quality Control Type	biological replicate																												
+Quality Control Term Source REF	EFO																												
+Public Release Date	2014-05-01																												
+Person Last Name	Saura																												
+Person First Name	Carlos																												
+Person Mid Initials	A																												
+Person Email	Carlos.Saura@uab.cat																												
+Person Phone																													
+Person Address	Universitat Autonoma de Barcelona																												
+Person Affiliation	Institut de Neurociencias																												
+Person Roles	submitter																												
+PubMed ID																													
+Publication Author List																													
+Publication Title																													
+Publication Status																													
+Protocol Name	P-MTAB-36101	P-MTAB-36102	P-MTAB-36103	P-MTAB-36104	P-MTAB-36105	P-MTAB-36106	P-MTAB-36107
+Protocol Type	growth protocol	treatment protocol	nucleic acid extraction protocol	nucleic acid labeling protocol	nucleic acid hybridization to array protocol	array scanning protocol	normalization data transformation protocol																						
+Protocol Description	APPSw,Ind transgenic mice (line J9) expressing human APP695 harboring the FAD-linked Swedish (K670N/M671L) and Indiana (V717F) mutations under the neuronal PDGF promoter were obtained by crossing APPSw,Ind to non-transgenic (WT) mice. Mice used in this study were age-matched male littermate control and APPSw,Ind mice (C57BL/6 background).	Mice were trained for 5 days (4 trials daily) with maximum trial duration of 60 sec, and then tested 2.5 h after training in a probe trial. The behavior of the mice during the training and probe trials was recorded and analyzed automatically with the SMART software (PanLab S.L., Barcelona, Spain). 	To achieve maximum activity-induced gene expression, mice were sacrificed 30 min following spatial memory testing and hippocampus disected out. Mouse hippocampal RNA was purified using the RNAeasy mini kit (Qiagen, Valencia, CA) and quality tested by using the Agilent 2100 Bioanalyzer (Agilent Technologies Inc., Palo Alto, CA). 	RNA was amplified, reverse-transcribed and fluorescently labelled with either Cy3-CTP or Cy5-CTP using the Agilent Fluorescent Linear Amplification kit  (Agilent Technologies)	64°C, 20 h	Scanned images of the arrays were obtained with LuxScan 10K Microaarray Scanner (Capitalio) and image acquisition and hybridization intensities were analyzed with LuxScan 3.0 Imaging and Analysis software (LuxScan Technologies, Luxembourg). 	Normalization of the arrays was performed by the Global loess method. 																						
+Protocol Term Source REF	EFO	EFO	EFO	EFO	EFO	EFO	EFO																						
+Term Source Name	EFO
+Term Source File	http://www.ebi.ac.uk/efo																												
+SDRF File	E-MTAB-2067.sdrf.txt

@@ -1,0 +1,4 @@
+Cell_id	Genes	Example_IDs	N_data	Expected	Source	Platform	Range	Status	Note
+E-MTAB-5078__c1	30854	0610005C13RIK;0610005I04;0610006I08RIK	3v3	3v3	Processed.txt (submitter-processed, log2, quantile)	A-MEXP-933 (Illumina; submitter-processed table)	6.0-14.0	ready-values	hippocampus; 6 mo; 2F + 1M per group (sex from the SDRF, matching the data)
+E-MTAB-2067__c1	3974	Tmsb4x;mt-Nd1;Fth1	4v4	4v4	channels from loess M and A; M taken as APP over WT from the App probe (mean M +0.50 over 5 values); genes on all 4 arrays	A-GEOD-10984 (two-colour; loess-normalised M and A)	5.8-17.4	ready-values	hippocampus; naive arms (trained arms not used); male, 6 mo; two-colour direct design: array as block (batch covariate)
+GSE35210__c1		""	""	4v4	""	GPL6845	""	ERROR duplicate 'row.names' are not allowed	two-colour slides, separate channels; technical replicates averaged per animal; female; 3 and 12 mo (age covariate)
