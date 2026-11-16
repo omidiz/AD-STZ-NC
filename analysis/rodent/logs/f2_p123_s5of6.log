@@ -1,0 +1,10 @@
+18:41:48 salmon 1.10.0
+18:41:48 12 samples still to quantify in 60 unfinished cells; this notebook (p123_s5of6): 1
+18:41:56 building salmon index mouse
+18:45:50 index ready mouse
+18:52:43 download retry ERR4029360_2.fastq.gz MD5 mismatch ERR4029360_2.fastq.gz
+18:53:05 download retry ERR4029360_2.fastq.gz MD5 mismatch ERR4029360_2.fastq.gz
+18:53:45 download retry ERR4029360_2.fastq.gz MD5 mismatch ERR4029360_2.fastq.gz
+18:54:46 download retry ERR4029360_2.fastq.gz MD5 mismatch ERR4029360_2.fastq.gz
+18:56:06 PRJEB37858::E-MTAB-8963:NTG_F_2698       ERROR download failed: https://ftp.sra.ebi.ac.uk/vol1/fastq/ERR402/000/ERR4029360/ERR4029360_2.fastq.gz mapped %  s  [0/1 samples, 0.2 h]
+18:56:09 finished: 0 of 1 samples of this notebook quantified
