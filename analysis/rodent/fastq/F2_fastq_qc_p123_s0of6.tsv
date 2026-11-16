@@ -1,3 +1,4 @@
 Record	Sample	Species	Runs	Layout	Reads_processed	Percent_mapped	Library_type	Seconds	Status	Date
 GSE305112	GSM9162387	Mus musculus	SRR34943168	PAIRED	22121027	75.5	IU	688	done	2026-11-16
 PRJEB20583	E-MTAB-5668:APP/PS1 mouse62	Mus musculus	ERR1950145;ERR1950144;ERR1950146	PAIRED					ERROR download failed: https://ftp.sra.ebi.ac.uk/vol1/fastq/ERR195/005/ERR1950145/ERR1950145_2.fastq.gz	2026-11-16
+PRJNA1293667	Tau406OB9mWT	Mus musculus	SRR34587799	PAIRED					ERROR download failed: https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR345/099/SRR34587799/SRR34587799_2.fastq.gz	2026-11-16
