@@ -1,0 +1,94 @@
+19:33:24 salmon 1.10.0
+19:33:24 helper 0/9 beside p123_s0of9: 2 samples of new cells, 120 samples in share 0
+19:33:24 696 samples still to quantify in 68 unfinished cells; this notebook (p123_h0of9): 82
+19:34:32 building salmon index mouse
+19:37:28 index ready mouse
+19:45:56 GSE163878::GSM4989058                    done mapped 51.17% 367 s  [1/82 samples, 0.2 h]
+20:06:35 share 0: 79 to do, first 34 protected; taking from the back
+20:13:05 share 0: 78 to do, first 32 protected; taking from the back
+20:40:45 GSE243650::GSM7792328                    done mapped 64.77% 2051 s  [2/82 samples, 1.1 h]
+20:40:51 share 0: 76 to do, first 27 protected; taking from the back
+20:52:40 PRJNA929111::w5                          done mapped 88.26% 709 s  [3/82 samples, 1.3 h]
+20:52:45 share 0: 75 to do, first 24 protected; taking from the back
+21:05:48 PRJNA929111::w4                          done mapped 83.48% 783 s  [4/82 samples, 1.5 h]
+21:09:38 share 0: 73 to do, first 21 protected; taking from the back
+21:16:14 PRJNA929111::A7                          done mapped 86.09% 621 s  [5/82 samples, 1.7 h]
+21:24:34 share 0: 71 to do, first 19 protected; taking from the back
+22:22:58 PRJNA770060::ADNS_LncRNA_1_1             done mapped 35.87% 4001 s  [6/82 samples, 2.8 h]
+22:23:04 share 0: 67 to do, first 9 protected; taking from the back
+23:21:55 PRJNA770060::ADNS_LncRNA_3_1             done mapped 38.63% 3531 s  [7/82 samples, 3.8 h]
+23:22:02 share 0: 62 to do, first 0 protected; taking from the back
+23:56:03 PRJNA1482722::Cor-68                     done mapped 45.8% 2042 s  [8/82 samples, 4.4 h]
+23:56:08 share 0: 61 to do, first 0 protected; taking from the back
+00:19:54 PRJNA1482722::WT-4                       done mapped 56.35% 1426 s  [9/82 samples, 4.8 h]
+00:19:59 share 0: 60 to do, first 0 protected; taking from the back
+00:30:22 PRJNA1482722::WT-6                       done mapped 82.98% 624 s  [10/82 samples, 4.9 h]
+00:30:26 share 0: 59 to do, first 0 protected; taking from the back
+00:39:25 PRJNA1482722::WT-44                      done mapped 87.51% 539 s  [11/82 samples, 5.1 h]
+00:39:29 share 0: 58 to do, first 0 protected; taking from the back
+00:49:04 PRJNA1482722::WT-72                      done mapped 84.75% 575 s  [12/82 samples, 5.3 h]
+00:49:08 share 0: 57 to do, first 0 protected; taking from the back
+00:59:39 PRJNA1482722::Cor-229                    done mapped 81.14% 632 s  [13/82 samples, 5.4 h]
+00:59:43 share 0: 56 to do, first 0 protected; taking from the back
+01:14:07 PRJNA1471440::APP-GFP-4                  done mapped 84.73% 863 s  [14/82 samples, 5.7 h]
+01:14:11 share 0: 55 to do, first 0 protected; taking from the back
+01:25:44 PRJNA1471440::WT-GFP-2                   done mapped 85.75% 694 s  [15/82 samples, 5.9 h]
+01:25:48 share 0: 54 to do, first 0 protected; taking from the back
+01:31:44 PRJNA1462145::V1                         done mapped 91.8% 356 s  [16/82 samples, 6.0 h]
+01:31:48 share 0: 53 to do, first 0 protected; taking from the back
+01:40:17 PRJNA1369206::WTF4                       done mapped 93.4% 509 s  [17/82 samples, 6.1 h]
+01:40:21 share 0: 52 to do, first 0 protected; taking from the back
+01:48:02 PRJNA1369206::TGF2                       done mapped 91.35% 461 s  [18/82 samples, 6.2 h]
+01:48:06 share 0: 51 to do, first 0 protected; taking from the back
+01:54:26 PRJNA1369206::TGM4                       done mapped 92.41% 380 s  [19/82 samples, 6.4 h]
+01:54:30 share 0: 50 to do, first 0 protected; taking from the back
+02:01:24 PRJNA1327335::A7 (Mus musculus)          done mapped 91.44% 414 s  [20/82 samples, 6.5 h]
+02:01:29 share 0: 49 to do, first 0 protected; taking from the back
+02:14:05 PRJNA1293667::Tau447HIP3mPS19            done mapped 84.65% 757 s  [21/82 samples, 6.7 h]
+02:14:09 share 0: 48 to do, first 0 protected; taking from the back
+02:26:56 PRJNA1293667::Tau345OB9mPS19             done mapped 82.23% 766 s  [22/82 samples, 6.9 h]
+02:27:00 share 0: 47 to do, first 0 protected; taking from the back
+02:39:03 PRJNA1293667::Tau401HIP3mPS19            done mapped 85.08% 723 s  [23/82 samples, 7.1 h]
+02:39:08 share 0: 46 to do, first 0 protected; taking from the back
+02:48:50 PRJNA1293667::Tau326HIP3mPS19            done mapped 85.23% 582 s  [24/82 samples, 7.3 h]
+02:48:55 share 0: 45 to do, first 0 protected; taking from the back
+02:59:08 PRJNA1293667::Tau404OB9mWT               done mapped 83.2% 613 s  [25/82 samples, 7.4 h]
+02:59:13 share 0: 44 to do, first 0 protected; taking from the back
+03:09:45 PRJNA1293667::Tau426OB6mPS19             done mapped 80.74% 633 s  [26/82 samples, 7.6 h]
+03:09:50 share 0: 43 to do, first 0 protected; taking from the back
+03:18:52 PRJNA1181514::WT_12M_C                   done mapped 81.02% 543 s  [27/82 samples, 7.8 h]
+03:18:56 share 0: 42 to do, first 0 protected; taking from the back
+03:26:30 PRJNA1173896::5f-veh-2                   done mapped 92.91% 454 s  [28/82 samples, 7.9 h]
+03:26:35 share 0: 41 to do, first 0 protected; taking from the back
+03:34:17 PRJNA1173896::wt-veh-1                   done mapped 92.71% 462 s  [29/82 samples, 8.0 h]
+03:34:20 share 0: 40 to do, first 0 protected; taking from the back
+03:48:15 PRJNA1073040::SRR27862410                done mapped 83.66% 834 s  [30/82 samples, 8.2 h]
+03:48:19 share 0: 39 to do, first 0 protected; taking from the back
+03:53:51 download retry SRR27862416_2.fastq.gz MD5 mismatch SRR27862416_2.fastq.gz
+03:54:20 download retry SRR27862416_2.fastq.gz MD5 mismatch SRR27862416_2.fastq.gz
+03:59:18 PRJNA1073040::SRR27862409                done mapped 83.7% 659 s  [31/82 samples, 8.4 h]
+03:59:22 share 0: 38 to do, first 0 protected; taking from the back
+04:02:14 download retry SRR27862417_1.fastq.gz MD5 mismatch SRR27862417_1.fastq.gz
+04:02:42 download retry SRR27862417_1.fastq.gz MD5 mismatch SRR27862417_1.fastq.gz
+04:08:29 PRJNA1073040::SRR27862418                done mapped 88.4% 548 s  [32/82 samples, 8.6 h]
+04:09:11 download retry SRR27862417_2.fastq.gz MD5 mismatch SRR27862417_2.fastq.gz
+04:09:55 download retry SRR27862417_2.fastq.gz MD5 mismatch SRR27862417_2.fastq.gz
+04:13:33 share 0: 37 to do, first 0 protected; taking from the back
+04:17:45 PRJNA1073040::SRR27862416                done mapped 87.98% 552 s  [33/82 samples, 8.7 h]
+04:18:00 share 0: 36 to do, first 0 protected; taking from the back
+04:26:03 PRJNA1073040::SRR27862417                done mapped 89.99% 494 s  [34/82 samples, 8.9 h]
+04:29:02 share 0: 35 to do, first 0 protected; taking from the back
+04:45:29 PRJNA1050005::SAMN38723989               done mapped 71.21% 1161 s  [35/82 samples, 9.2 h]
+04:45:33 share 0: 34 to do, first 0 protected; taking from the back
+05:05:07 PRJNA1012900::WT_4                       done mapped 78.4% 1174 s  [36/82 samples, 9.5 h]
+05:05:12 share 0: 33 to do, first 0 protected; taking from the back
+05:10:31 PRJNA1010141::A1050_TG_NoDrug_F          done mapped 83.27% 319 s  [37/82 samples, 9.6 h]
+05:15:40 share 0: 32 to do, first 0 protected; taking from the back
+05:26:27 PRJEB77867::E-MTAB-14231_2:588c          done mapped 91.4% 952 s  [38/82 samples, 9.9 h]
+05:44:25 PRJEB47890::E-MTAB-10985:Con-5           done mapped 85.76% 1074 s  [39/82 samples, 10.2 h]
+spots read      : 73,386,410
+reads read      : 146,772,820
+reads written   : 73,386,410
+reads 0-length  : 73,386,410
+06:37:27 PRJEB47890::E-MTAB-10985:WT_CO_S32       done mapped 75.2% 1380 s  [40/82 samples, 11.1 h]
+06:37:31 finished: 40 of 82 samples of this notebook quantified
