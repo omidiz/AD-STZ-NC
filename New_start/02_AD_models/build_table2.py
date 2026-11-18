@@ -32,7 +32,7 @@ def family(t):
     t = str(t)
     if re.fullmatch(r"HIP|DG|CA\d|HIP-dorsal|HIP-ventral", t): return "HIP"
     if re.fullmatch(r"PFC|mPFC|FCX|ACC|OFC", t): return "PFC"
-    if t == "CTX": return "CTX"
+    if t == "CTX": return None   # cortex of unstated region: removed by the researcher's decision of 2026-11-18
     if t in ("CTX+HIP", "HIP+CTX"): return "CTX+HIP"
     return None
 
@@ -222,7 +222,7 @@ guide = pd.DataFrame({"Guide": [
     "Table 2: mouse AD-model datasets, hippocampus and prefrontal cortex only (2026-11-18).",
     "Sheet Projects: one row per comparison (AD model v control in one tissue of one project). Sheet Samples: name and accession of every sample.",
     "Family: HIP = hippocampus and its subregions; PFC = prefrontal cortex and its subregions (PFC, mPFC, ACC, frontal cortex FCX); "
-    "CTX = cortex, region not stated (flagged, for a later decision); CTX+HIP = cortex and hippocampus together (flagged).",
+    "CTX+HIP = cortex and hippocampus together (flagged). Cells labelled only 'cortex' (region not stated) were removed on 2026-11-18.",
     "Data: mRNA (bulk) = whole tissue; miRNA = miRNA data.",
     "Class: Amyloid; Tau; Combined (amyloid and tau); ICV-STZ (intracerebroventricular streptozotocin); Abeta-inj (Aβ injection); Tau-seed (tau seeding injection).",
     "Group: case = AD model; control = control.",
