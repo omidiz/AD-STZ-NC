@@ -60,6 +60,8 @@ def status(r):
         s = remain.loc[r.Cell_id, "Status_2026_11_15"]
         if NOT_USABLE.search(s):
             return False, s
+    if r.Cell_id == "GSE271276__c2":
+        return False, "NanoString miRNA panel, not the whole miRNome (removed by the researcher's decision of 2026-11-18)"
     if r.Cell_id == "PRJNA712946__c2":
         return False, "its miRNA-seq runs hold 10 reads each in SRA/ENA (checked 2026-11-18): not used"
     key = (r.Record_ID, r.k)
