@@ -98,3 +98,9 @@
 | `kaggle/quantify.py` | دانلود، fastp، salmon، STAR، featureCounts برای هر نمونه |
 | `kaggle/assemble_qc.py` | جدول‌های شمارش هر مقایسه و گزارش کیفیت (برچسب‌ها، جنس از روی داده، نمونهٔ پرت، PCA) |
 | `kaggle/setup_tools.sh`، `build_star_index.sh`، `build_salmon_index.sh`، `smokingmouse_coldata.sh` | نصب ابزارها، ساختن فهرست‌ها، اطلاعات آبستنی smokingMouse |
+
+### ۳-۳. دور ۱ Kaggle: فهرست‌های ژنوم (۱۸ نوامبر، تمام شد)
+
+- **STAR:** ساخته شد با `genomeSAsparseD 3` (۱۳ گیگ). تلاش اول با `sparse 2` به‌خاطر پر شدن فضای Output (۲۰ گیگ) شکست خورد و طبق برنامه با `sparse 3` ساخته شد. نتیجهٔ نگاشت همان است؛ فقط نگاشت کمی کندتر است.
+- **salmon:** فهرست کامل با ژنوم به‌عنوان decoy ساخته شد (۱۵ گیگ).
+- جدول ژن‌ها (`results/genes.tsv.gz`، ۵۷٬۱۸۶ ژن، با Xist و ژن‌های کروموزوم Y برای تعیین جنس) و جدول رونوشت به ژن (`results/tx2gene.tsv.gz`، ۱۴۵٬۹۱۸ رونوشت) ذخیره شد.
