@@ -180,6 +180,12 @@ S = S.sort_values(["Cell_id", "o"], kind="stable").drop(columns="o")
 S["Cell_id"] = pd.Categorical(S.Cell_id, categories=list(P.Cell_id), ordered=True)
 S = S.sort_values("Cell_id", kind="stable"); S["Cell_id"] = S.Cell_id.astype(str)
 
+# ---------------------------------------------------------------- unusable comparisons removed (researcher's decision of 2026-11-18)
+REMOVED = P[P.Usable == "no"][["Cell_id", "Record", "Tissue_code", "Status_note"]].copy()
+P = P[P.Usable == "yes"].reset_index(drop=True)
+P["No"] = range(1, len(P) + 1)
+S = S[S.Cell_id.isin(P.Cell_id)].reset_index(drop=True)
+
 # ---------------------------------------------------------------- texts (English, 2026-11-18: the researcher asked for the whole table in English)
 CLASS_EN = {"Amyloid": "Amyloid", "Tau": "Tau", "Combined": "Combined", "ICV-STZ": "ICV-STZ", "Abeta-inj": "Aβ injection", "Tau-seed": "Tau seeding"}
 PLAN_EN = {"GEO counts": "Count table (GEO)", "FASTQ": "FASTQ", "GEO CEL": "Array, CEL files", "series matrix": "Array, GEO series matrix",
@@ -219,7 +225,8 @@ guide = pd.DataFrame({"Guide": [
     "CTX = cortex, region not stated (flagged, for a later decision); CTX+HIP = cortex and hippocampus together (flagged).",
     "Data: mRNA (bulk) = whole tissue; miRNA = miRNA data.",
     "Class: Amyloid; Tau; Combined (amyloid and tau); ICV-STZ (intracerebroventricular streptozotocin); Abeta-inj (Aβ injection); Tau-seed (tau seeding injection).",
-    "Group: case = AD model; control = control. Usable = no: the earlier checks found the data unusable (reason in Status_note).",
+    "Group: case = AD model; control = control.",
+    "Removed (2026-11-18, researcher's decision): the comparisons the earlier checks found unusable; they are listed in the sheet Removed.",
     "Sample_accession: sample accession (GSM in GEO). Runs_or_files: sequencing run accession (SRR/ERR/DRR/CRR) or the array file name.",
     "Flags: Screen 3 flags; meanings in the sheet Flags.",
 ]})
@@ -229,6 +236,7 @@ with pd.ExcelWriter(OUT + "Table2_AD_Mouse_HIP_PFC.xlsx") as w:
     P.to_excel(w, sheet_name="Projects", index=False)
     S.to_excel(w, sheet_name="Samples", index=False)
     fl.to_excel(w, sheet_name="Flags", index=False)
+    REMOVED.assign(Status_note=REMOVED.Status_note.map(status_en)).to_excel(w, sheet_name="Removed", index=False)
 
 # ---------------------------------------------------------------- Word summary
 FONT, CS_FONT = "Times New RomanS", "B Nazanin"
@@ -298,12 +306,13 @@ def rec_url(rec):
 n_all = len(P); n_use = (P.Usable == "yes").sum()
 para("Table 2. Mouse AD-model datasets: hippocampus and prefrontal cortex", bold=True, size=12)
 para("Each row is one comparison: an AD model against its control, in one tissue of one project. The row colour shows the model class "
-     "(yellow = amyloid, green = tau, blue = combined, pink = injection models; grey = unusable). The name and accession of every sample "
+     "(yellow = amyloid, green = tau, blue = combined, pink = injection models). The name and accession of every sample "
      "are in the accompanying Excel file (Table2_AD_Mouse_HIP_PFC.xlsx, sheet Samples). The column n is control v model.", size=10)
 summ = P.groupby(["Family", "Data"]).size()
 order = [(f, d) for f in ["HIP", "PFC", "CTX", "CTX+HIP"] for d in ["mRNA (bulk)", "miRNA"] if (f, d) in summ.index]
 para("Summary: " + "; ".join(f"{FAM_EN[f].split(' (')[0]}, {DATA_EN[d]}: {summ[(f, d)]} comparisons" for f, d in order)
-     + f". In all {n_all} comparisons; {n_all - n_use} were found unusable in the earlier checks (column Notes).", size=10)
+     + f". In all {n_all} comparisons. Comparisons found unusable in the earlier checks are not listed "
+     f"({len(REMOVED)} comparisons of {REMOVED.Record.nunique()} projects: {', '.join(dict.fromkeys(REMOVED.Record))}; see the sheet Removed of the Excel file).", size=10)
 
 HEAD = ["#", "Project", "Tissue", "Class", "Model", "Control", "n", "Details", "Data type", "Notes"]
 WID = [500, 1350, 800, 950, 1800, 1400, 800, 2900, 1100, 2800]
