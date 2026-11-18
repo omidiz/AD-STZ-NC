@@ -1,0 +1,7 @@
+run	sample	name	title	attrs	instrument	strategy
+SRR22576528	SAMN32113230	N3	Model organism or animal sample from Mus musculus	strain=house mouse; breed=C57BL6J; age=12m; sex=male; tissue=Brain; sample_type=Total RNA; id=6	MGISEQ-2000RS	RNA-Seq
+SRR22576530	SAMN32113228	N1	Model organism or animal sample from Mus musculus	strain=house mouse; breed=C57BL6J; age=12m; sex=male; tissue=Brain; sample_type=Total RNA; id=4	MGISEQ-2000RS	RNA-Seq
+SRR22576529	SAMN32113229	N2	Model organism or animal sample from Mus musculus	strain=house mouse; breed=C57BL6J; age=12m; sex=male; tissue=Brain; sample_type=Total RNA; id=5	MGISEQ-2000RS	RNA-Seq
+SRR22576531	SAMN32113227	C3	Model organism or animal sample from Mus musculus	strain=house mouse; breed=C57BL6J; age=12m; sex=male; tissue=Brain; sample_type=Total RNA; id=3	MGISEQ-2000RS	RNA-Seq
+SRR22576532	SAMN32113226	C2	Model organism or animal sample from Mus musculus	strain=house mouse; breed=C57BL6J; age=12m; sex=male; tissue=Brain; sample_type=Total RNA; id=2	MGISEQ-2000RS	RNA-Seq
+SRR22576533	SAMN32113225	C1	Model organism or animal sample from Mus musculus	strain=house mouse; breed=C57BL6J; age=12m; sex=male; tissue=Brain; sample_type=Total RNA; id=1	MGISEQ-2000RS	RNA-Seq
