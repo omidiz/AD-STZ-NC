@@ -1,0 +1,56 @@
+-rw-r--r-- 1 root root 2773696683 Nov 18 18:29 genome.fa
+-rw-r--r-- 1 root root  880734547 Nov 18 18:30 /kaggle/working/star_index/genes.gtf
+	STAR --runMode genomeGenerate --runThreadN 4 --genomeDir /kaggle/working/star_index/idx --genomeFastaFiles /kaggle/temp/ref/genome.fa --sjdbGTFfile /kaggle/working/star_index/genes.gtf --sjdbOverhang 100 --genomeSAsparseD 2 --limitGenomeGenerateRAM 28000000000 --outTmpDir /kaggle/temp/ref/star_tmp_2 --outFileNamePrefix /kaggle/temp/ref/star_2_
+	STAR version: 2.7.11b   compiled: 2024-01-25T16:12:02-05:00 :/home/dobin/data/STAR/STARcode/STAR.master/source
+Nov 18 18:30:06 ..... started STAR run
+!!!!! WARNING: Could not move Log.out file from /kaggle/temp/ref/star_2_Log.out into /kaggle/working/star_index/idx/Log.out. Will keep /kaggle/temp/ref/star_2_Log.out
+
+Nov 18 18:30:06 ... starting to generate Genome files
+Nov 18 18:31:12 ..... processing annotations GTF
+Nov 18 18:31:36 ... starting to sort Suffix Array. This may take a long time...
+Nov 18 18:31:47 ... sorting Suffix Array chunks and saving them to disk...
+
+Genome_genomeGenerate.cpp:286:genomeGenerate: exiting because of *OUTPUT FILE* error: could not write the output file /kaggle/working/star_index/idx//SA_5
+fail()=1 ; bad()=1
+Error while trying to write chunk # 1; 2147483647 bytes
+File size full = 3372238192 bytes
+File size on disk = 2130706432 bytes
+Solution: check that you have enough space on the disk
+Empty space on disk = 180224 bytes
+
+Nov 18 18:52:00 ...... FATAL ERROR, exiting
+sparse 2 failed or too large: building with sparse 3
+	STAR --runMode genomeGenerate --runThreadN 4 --genomeDir /kaggle/working/star_index/idx --genomeFastaFiles /kaggle/temp/ref/genome.fa --sjdbGTFfile /kaggle/working/star_index/genes.gtf --sjdbOverhang 100 --genomeSAsparseD 3 --limitGenomeGenerateRAM 28000000000 --outTmpDir /kaggle/temp/ref/star_tmp_3 --outFileNamePrefix /kaggle/temp/ref/star_3_
+	STAR version: 2.7.11b   compiled: 2024-01-25T16:12:02-05:00 :/home/dobin/data/STAR/STARcode/STAR.master/source
+Nov 18 18:52:01 ..... started STAR run
+!!!!! WARNING: Could not move Log.out file from /kaggle/temp/ref/star_3_Log.out into /kaggle/working/star_index/idx/Log.out. Will keep /kaggle/temp/ref/star_3_Log.out
+
+Nov 18 18:52:01 ... starting to generate Genome files
+Nov 18 18:53:08 ..... processing annotations GTF
+Nov 18 18:53:29 ... starting to sort Suffix Array. This may take a long time...
+Nov 18 18:53:37 ... sorting Suffix Array chunks and saving them to disk...
+Nov 18 19:08:13 ... loading chunks from disk, packing SA...
+Nov 18 19:09:06 ... finished generating suffix array
+Nov 18 19:09:06 ... generating Suffix Array index
+Nov 18 19:12:40 ... completed Suffix Array index
+Nov 18 19:12:40 ..... inserting junctions into the genome indices
+Nov 18 19:18:49 ... writing Genome to disk ...
+Nov 18 19:18:51 ... writing Suffix Array to disk ...
+Nov 18 19:19:18 ... writing SAindex to disk
+Nov 18 19:19:22 ..... finished successfully
+13G	/kaggle/working/star_index
+chrLength.txt
+chrNameLength.txt
+chrName.txt
+chrStart.txt
+exonGeTrInfo.tab
+exonInfo.tab
+geneInfo.tab
+Genome
+genomeParameters.txt
+SA
+SAindex
+sjdbInfo.txt
+sjdbList.fromGTF.out.tab
+sjdbList.out.tab
+transcriptInfo.tab
