@@ -1,0 +1,71 @@
+#!/bin/bash
+# Nicotine side, processing stage (new start, 2026-11-18): one driver for every Kaggle notebook of this stage.
+# The notebook's second cell sets ROLE (and SHARD for the counting notebooks), e.g.
+#   !ROLE=index_star bash /kaggle/temp/AD-STZ-NC/New_start/03_nicotine/kaggle/run.sh
+#   !ROLE=index_salmon bash /kaggle/temp/AD-STZ-NC/New_start/03_nicotine/kaggle/run.sh
+#   !ROLE=quant SHARD=0 bash /kaggle/temp/AD-STZ-NC/New_start/03_nicotine/kaggle/run.sh        (SHARD = 0 ... 18)
+#   !ROLE=qc bash /kaggle/temp/AD-STZ-NC/New_start/03_nicotine/kaggle/run.sh
+# Roles:
+#   index_star    STAR genome index of GRCm39 (Ensembl 112), sparse suffix array so that it fits the 30 GB of a notebook;
+#                 written to /kaggle/working/star_index (the notebook's Output, added as Input to the counting notebooks)
+#   index_salmon  salmon index of the Ensembl 112 transcriptome with the genome as decoy (selective alignment);
+#                 written to /kaggle/working/salmon_index
+#   quant         the samples of one shard (runs.tsv): download (MD5 checked) -> fastp -> salmon and STAR -> featureCounts;
+#                 every finished sample is pushed at once to New_start/03_nicotine/results/samples/<run>/ (a rerun goes on)
+#   qc            all finished samples -> count tables per comparison (featureCounts and salmon) + quality-control report
+# Every tool runs on the 4 CPU cores of the notebook. Results are pushed to the branch New only.
+set -u
+REPO="$(cd "$(dirname "$0")/../../.." && pwd)"; cd "$REPO"
+K=New_start/03_nicotine/kaggle
+LOG=/kaggle/working/logs; mkdir -p "$LOG"
+export THREADS=4 BRANCH=New
+step() { echo; echo "=== $(date '+%H:%M') $1"; }
+printf 'connect-timeout = 30\nspeed-limit = 1000\nspeed-time = 180\nretry = 5\n' > ~/.curlrc   # a stalled download must not hold the run
+
+push() {  # push <message> <paths...>: commit the paths and push to the branch New (retries: 19 notebooks push to one branch)
+  local msg=$1; shift
+  for p in "$@"; do [ -e "$p" ] && git add "$p"; done
+  git diff --cached --quiet && return 0
+  git commit -qm "$msg"
+  for i in 1 2 3 4 5 6 7 8 9 10; do
+    git pull -q --rebase origin "$BRANCH" && git push -q origin "$BRANCH" && return 0
+    git rebase --abort 2>/dev/null; sleep $((RANDOM % 30 + 10 * i))
+  done
+  echo "push failed: $msg"; return 1
+}
+export -f push
+
+case "${ROLE:-}" in
+  index_star|index_salmon|quant)
+    step "tools"; bash $K/setup_tools.sh 2>&1 | tee "$LOG/tools_${ROLE}${SHARD:+_$SHARD}.log" | tail -8 ;;
+esac
+
+case "${ROLE:-}" in
+  index_star)
+    step "STAR index"; bash $K/build_star_index.sh 2>&1 | tee "$LOG/index_star.log" | tail -25
+    mkdir -p New_start/03_nicotine/results/logs; tail -n 200 "$LOG/index_star.log" > New_start/03_nicotine/results/logs/index_star.log
+    cp /kaggle/working/star_index/genes.tsv.gz New_start/03_nicotine/results/genes.tsv.gz 2>/dev/null
+    push "Nicotine stage (Kaggle): STAR index of GRCm39 / Ensembl 112 built; gene table" \
+      New_start/03_nicotine/results/logs/index_star.log New_start/03_nicotine/results/genes.tsv.gz ;;
+  index_salmon)
+    step "salmon index"; bash $K/build_salmon_index.sh 2>&1 | tee "$LOG/index_salmon.log" | tail -25
+    mkdir -p New_start/03_nicotine/results/logs; tail -n 200 "$LOG/index_salmon.log" > New_start/03_nicotine/results/logs/index_salmon.log
+    cp /kaggle/working/salmon_index/tx2gene.tsv.gz New_start/03_nicotine/results/tx2gene.tsv.gz 2>/dev/null
+    push "Nicotine stage (Kaggle): salmon index (Ensembl 112 transcriptome, genome decoys) built; transcript-to-gene table" \
+      New_start/03_nicotine/results/logs/index_salmon.log New_start/03_nicotine/results/tx2gene.tsv.gz ;;
+  quant)
+    step "counting, shard ${SHARD:?set SHARD=0..18}"
+    PATH=/kaggle/temp/tools/bin:/kaggle/temp/tenv/bin:$PATH python $K/quantify.py --shard "$SHARD" --hours "${HOURS:-11.2}" 2>&1 | tee "$LOG/quant_$SHARD.log" | tail -40
+    mkdir -p New_start/03_nicotine/results/logs; tail -n 400 "$LOG/quant_$SHARD.log" > New_start/03_nicotine/results/logs/quant_$SHARD.log
+    push "Nicotine stage (Kaggle): counting log of shard $SHARD" New_start/03_nicotine/results/logs/quant_$SHARD.log ;;
+  qc)
+    step "count tables and quality control"; pip install -q scikit-learn > /dev/null 2>&1
+    python $K/assemble_qc.py 2>&1 | tee "$LOG/qc.log" | tail -60
+    step "smokingMouse pregnancy (R, Bioconductor)"; bash $K/smokingmouse_coldata.sh 2>&1 | tee "$LOG/smokingmouse.log" | tail -8
+    python $K/assemble_qc.py --report-only 2>&1 | tail -5
+    mkdir -p New_start/03_nicotine/results/logs; cp "$LOG/qc.log" "$LOG/smokingmouse.log" New_start/03_nicotine/results/logs/ 2>/dev/null
+    push "Nicotine stage (Kaggle): count tables per comparison and quality-control report" \
+      New_start/03_nicotine/results/counts New_start/03_nicotine/results/qc New_start/03_nicotine/results/logs ;;
+  *) echo "set ROLE to index_star, index_salmon, quant or qc"; exit 1 ;;
+esac
+step "done"
