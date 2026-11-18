@@ -1,0 +1,12 @@
+salmon index (decoys) exit 0
+[2026-11-18 19:48:42.497] [puff::index::jointLog] [info] finished writing dense pufferfish index
+[2026-11-18 19:48:44.369] [jLog] [info] done building index
+for info, total work write each  : 2.331    total work inram from level 3 : 4.322  total work raw : 25.000 
+Bitarray     11905273024  bits (100.00 %)   (array + ranks )
+final hash        371280  bits (0.00 %) (nb in final hash 1105)
+15G	/kaggle/working/salmon_index
+ENSMUST00000196221.2	ENSMUSG00000096749.3
+ENSMUST00000179664.2	ENSMUSG00000096749.3
+ENSMUST00000177564.2	ENSMUSG00000096176.2
+
+gzip: stdout: Broken pipe
