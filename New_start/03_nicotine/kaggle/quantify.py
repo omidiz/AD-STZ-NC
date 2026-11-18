@@ -142,9 +142,13 @@ def main():
     star_idx = find_index("SAindex"); salmon_idx = find_index("versionInfo.json")
     gtf = glob.glob("/kaggle/input/**/genes.gtf", recursive=True)
     tx = glob.glob("/kaggle/input/**/tx2gene.tsv.gz", recursive=True)
+    if not tx and os.path.exists(os.path.join(REPO, "New_start/03_nicotine/results/tx2gene.tsv.gz")):
+        tx = [os.path.join(REPO, "New_start/03_nicotine/results/tx2gene.tsv.gz")]   # the copy pushed by the salmon index notebook
+    if not gtf:   # the GTF is not in the repository (880 MB): it must come with the STAR index
+        log("genes.gtf not found under /kaggle/input: add the STAR index (with its genes.gtf) as Input")
     log("STAR index:", star_idx, "| salmon index:", salmon_idx, "| GTF:", gtf[:1], "| tx2gene:", tx[:1])
     if not (star_idx and salmon_idx and gtf and tx):
-        log("an index is missing: add the Outputs of the two index notebooks as Input (Add Input -> Your Work)"); return 1
+        log("an index is missing: add the two index outputs or datasets as Input (Add Input)"); return 1
     tx2gene = pd.read_csv(tx[0], sep="\t", header=None, names=["tx", "gene"]).set_index("tx").gene
     runs = pd.read_csv(os.path.join(HERE, "runs.tsv"), sep="\t", dtype=str)
     mine = runs[runs.Shard.astype(int) == a.shard]
