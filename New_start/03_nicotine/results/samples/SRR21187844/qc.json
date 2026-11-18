@@ -1,0 +1,29 @@
+{
+ "Run": "SRR21187844",
+ "Sample": "DKO-B-1",
+ "Comparison": "PRJNA873087_PFC_DKO",
+ "Layout": "PAIRED",
+ "Started": "2026-11-18 20:55",
+ "Download_min": 12.8,
+ "Reads_in": 46263922,
+ "Reads_after_fastp": 46261684,
+ "Q30_after": 1,
+ "Duplication": 0.177781,
+ "Adapter_trimmed_reads": 2336588,
+ "Fastp_min": 4.3,
+ "Salmon_mapping_rate": 90.02,
+ "Library_type": "ISR",
+ "Salmon_min": 13.5,
+ "STAR_unique_pct": 92.4,
+ "STAR_multi_pct": 5.44,
+ "featureCounts_strand": 2,
+ "featureCounts_assigned_pct": 81.42,
+ "featureCounts_assigned": 19706402,
+ "STAR_featureCounts_min": 41.4,
+ "Total_min": 72.1,
+ "Finished": "2026-11-18 22:07",
+ "Versions": {
+  "STAR": "2.7.11b",
+  "salmon": "salmon 1.10.0"
+ }
+}
