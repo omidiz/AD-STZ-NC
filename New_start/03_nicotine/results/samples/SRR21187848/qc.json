@@ -1,0 +1,29 @@
+{
+ "Run": "SRR21187848",
+ "Sample": "WT-B-4",
+ "Comparison": "PRJNA873087_PFC_WT",
+ "Layout": "PAIRED",
+ "Started": "2026-11-18 22:12",
+ "Download_min": 10.8,
+ "Reads_in": 46425372,
+ "Reads_after_fastp": 46420852,
+ "Q30_after": 1,
+ "Duplication": 0.210561,
+ "Adapter_trimmed_reads": 2018020,
+ "Fastp_min": 5.0,
+ "Salmon_mapping_rate": 89.27,
+ "Library_type": "ISR",
+ "Salmon_min": 13.2,
+ "STAR_unique_pct": 93.58,
+ "STAR_multi_pct": 5.22,
+ "featureCounts_strand": 2,
+ "featureCounts_assigned_pct": 80.8,
+ "featureCounts_assigned": 19740834,
+ "STAR_featureCounts_min": 38.6,
+ "Total_min": 67.6,
+ "Finished": "2026-11-18 23:19",
+ "Versions": {
+  "STAR": "2.7.11b",
+  "salmon": "salmon 1.10.0"
+ }
+}
