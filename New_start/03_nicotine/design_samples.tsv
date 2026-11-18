@@ -1,0 +1,129 @@
+Comparison	Group	Sample	Run	Animal	Sex	Age	Pregnancy	Genotype
+PRJDB17923_mPFC_18d	treated	C1_Male_18days_Nicotine	DRR544683	C1	male	8-10 weeks at start		
+PRJDB17923_mPFC_18d	treated	C2_Male_18days_Nicotine	DRR544684	C2	male	8-10 weeks at start		
+PRJDB17923_mPFC_18d	treated	C5_Male_18days_Nicotine	DRR544687	C5	male	8-10 weeks at start		
+PRJDB17923_mPFC_18d	treated	D1_Female_18days_Nicotine	DRR544689	D1	female	8-10 weeks at start		
+PRJDB17923_mPFC_18d	treated	D2_Female_18days_Nicotine	DRR544690	D2	female	8-10 weeks at start		
+PRJDB17923_mPFC_18d	treated	D5_Female_18days_Nicotine	DRR544693	D5	female	8-10 weeks at start		
+PRJDB17923_mPFC_18d	control	C3_Male_18days_Saline	DRR544685	C3	male	8-10 weeks at start		
+PRJDB17923_mPFC_18d	control	C4_Male_18days_Saline	DRR544686	C4	male	8-10 weeks at start		
+PRJDB17923_mPFC_18d	control	C6_Male_18days_Saline	DRR544688	C6	male	8-10 weeks at start		
+PRJDB17923_mPFC_18d	control	D3_Female_18days_Saline	DRR544691	D3	female	8-10 weeks at start		
+PRJDB17923_mPFC_18d	control	D4_Female_18days_Saline	DRR544692	D4	female	8-10 weeks at start		
+PRJDB17923_mPFC_18d	control	D6_Female_18days_Saline	DRR544694	D6	female	8-10 weeks at start		
+PRJNA1175674_FCX_nicotine	treated	2914	SRR31063231	2914	female	adult	from smokingMouse colData (Kaggle)	
+PRJNA1175674_FCX_nicotine	treated	4045	SRR31063260	4045	female	adult	from smokingMouse colData (Kaggle)	
+PRJNA1175674_FCX_nicotine	treated	4047	SRR31063160	4047	female	adult	from smokingMouse colData (Kaggle)	
+PRJNA1175674_FCX_nicotine	treated	4048	SRR31063258	4048	female	adult	from smokingMouse colData (Kaggle)	
+PRJNA1175674_FCX_nicotine	treated	4049	SRR31063111	4049	female	adult	from smokingMouse colData (Kaggle)	
+PRJNA1175674_FCX_nicotine	treated	4054	SRR31063178	4054	female	adult	from smokingMouse colData (Kaggle)	
+PRJNA1175674_FCX_nicotine	treated	4055	SRR31063177	4055	female	adult	from smokingMouse colData (Kaggle)	
+PRJNA1175674_FCX_nicotine	treated	4056	SRR31063110	4056	female	adult	from smokingMouse colData (Kaggle)	
+PRJNA1175674_FCX_nicotine	treated	4057	SRR31063109	4057	female	adult	from smokingMouse colData (Kaggle)	
+PRJNA1175674_FCX_nicotine	treated	4065	SRR31063106	4065	female	adult	from smokingMouse colData (Kaggle)	
+PRJNA1175674_FCX_nicotine	treated	4066	SRR31063105	4066	female	adult	from smokingMouse colData (Kaggle)	
+PRJNA1175674_FCX_nicotine	treated	4067	SRR31063131	4067	female	adult	from smokingMouse colData (Kaggle)	
+PRJNA1175674_FCX_nicotine	control	4042	SRR31063161	4042	female	adult	from smokingMouse colData (Kaggle)	
+PRJNA1175674_FCX_nicotine	control	4043	SRR31063262	4043	female	adult	from smokingMouse colData (Kaggle)	
+PRJNA1175674_FCX_nicotine	control	4044	SRR31063261	4044	female	adult	from smokingMouse colData (Kaggle)	
+PRJNA1175674_FCX_nicotine	control	4046	SRR31063259	4046	female	adult	from smokingMouse colData (Kaggle)	
+PRJNA1175674_FCX_nicotine	control	4050	SRR31063159	4050	female	adult	from smokingMouse colData (Kaggle)	
+PRJNA1175674_FCX_nicotine	control	4052	SRR31063136	4052	female	adult	from smokingMouse colData (Kaggle)	
+PRJNA1175674_FCX_nicotine	control	4053	SRR31063135	4053	female	adult	from smokingMouse colData (Kaggle)	
+PRJNA1175674_FCX_nicotine	control	4058	SRR31063134	4058	female	adult	from smokingMouse colData (Kaggle)	
+PRJNA1175674_FCX_nicotine	control	4059	SRR31063108	4059	female	adult	from smokingMouse colData (Kaggle)	
+PRJNA1175674_FCX_nicotine	control	4060	SRR31063107	4060	female	adult	from smokingMouse colData (Kaggle)	
+PRJNA1175674_FCX_nicotine	control	4063	SRR31063132	4063	female	adult	from smokingMouse colData (Kaggle)	
+PRJNA1175674_FCX_smoking	treated	FE1P1	SRR31063180	FE1P1	female	adult	from smokingMouse colData (Kaggle)	
+PRJNA1175674_FCX_smoking	treated	FE1P2	SRR31063206	FE1P2	female	adult	from smokingMouse colData (Kaggle)	
+PRJNA1175674_FCX_smoking	treated	FE1P3	SRR31063179	FE1P3	female	adult	from smokingMouse colData (Kaggle)	
+PRJNA1175674_FCX_smoking	treated	FE2P1	SRR31063223	FE2P1	female	adult	from smokingMouse colData (Kaggle)	
+PRJNA1175674_FCX_smoking	treated	FE2P2	SRR31063086	FE2P2	female	adult	from smokingMouse colData (Kaggle)	
+PRJNA1175674_FCX_smoking	treated	FE3P1	SRR31063174	FE3P1	female	adult	from smokingMouse colData (Kaggle)	
+PRJNA1175674_FCX_smoking	treated	FE3P2	SRR31063173	FE3P2	female	adult	from smokingMouse colData (Kaggle)	
+PRJNA1175674_FCX_smoking	treated	FE3P3	SRR31063084	FE3P3	female	adult	from smokingMouse colData (Kaggle)	
+PRJNA1175674_FCX_smoking	treated	FE41	SRR31063083	FE41	female	adult	from smokingMouse colData (Kaggle)	
+PRJNA1175674_FCX_smoking	treated	FE42	SRR31063171	FE42	female	adult	from smokingMouse colData (Kaggle)	
+PRJNA1175674_FCX_smoking	treated	FE43	SRR31063082	FE43	female	adult	from smokingMouse colData (Kaggle)	
+PRJNA1175674_FCX_smoking	treated	FE44	SRR31063081	FE44	female	adult	from smokingMouse colData (Kaggle)	
+PRJNA1175674_FCX_smoking	control	FC1P1	SRR31063064	FC1P1	female	adult	from smokingMouse colData (Kaggle)	
+PRJNA1175674_FCX_smoking	control	FC1P2	SRR31063130	FC1P2	female	adult	from smokingMouse colData (Kaggle)	
+PRJNA1175674_FCX_smoking	control	FC1P3	SRR31063062	FC1P3	female	adult	from smokingMouse colData (Kaggle)	
+PRJNA1175674_FCX_smoking	control	FC2P1	SRR31063061	FC2P1	female	adult	from smokingMouse colData (Kaggle)	
+PRJNA1175674_FCX_smoking	control	FC2P2	SRR31063129	FC2P2	female	adult	from smokingMouse colData (Kaggle)	
+PRJNA1175674_FCX_smoking	control	FC2P3	SRR31063060	FC2P3	female	adult	from smokingMouse colData (Kaggle)	
+PRJNA1175674_FCX_smoking	control	FC2P4	SRR31063182	FC2P4	female	adult	from smokingMouse colData (Kaggle)	
+PRJNA1175674_FCX_smoking	control	FC31	SRR31063088	FC31	female	adult	from smokingMouse colData (Kaggle)	
+PRJNA1175674_FCX_smoking	control	FC32	SRR31063087	FC32	female	adult	from smokingMouse colData (Kaggle)	
+PRJNA1175674_FCX_smoking	control	FC41	SRR31063074	FC41	female	adult	from smokingMouse colData (Kaggle)	
+PRJNA1175674_FCX_smoking	control	FC42	SRR31063181	FC42	female	adult	from smokingMouse colData (Kaggle)	
+PRJNA1175674_FCX_smoking	control	FC43	SRR31063073	FC43	female	adult	from smokingMouse colData (Kaggle)	
+PRJNA1533848_HIP_CPP	treated	N1_HIP	SRR40811395	N1	not reported (from data)	not reported		
+PRJNA1533848_HIP_CPP	treated	N2_HIP	SRR40811345	N2	not reported (from data)	not reported		
+PRJNA1533848_HIP_CPP	treated	N3_HIP	SRR40811301	N3	not reported (from data)	not reported		
+PRJNA1533848_HIP_CPP	treated	N4_HIP	SRR40811385	N4	not reported (from data)	not reported		
+PRJNA1533848_HIP_CPP	treated	N5_HIP	SRR40811381	N5	not reported (from data)	not reported		
+PRJNA1533848_HIP_CPP	control	S1_HIP	SRR40811343	S1	not reported (from data)	not reported		
+PRJNA1533848_HIP_CPP	control	S2_HIP	SRR40811339	S2	not reported (from data)	not reported		
+PRJNA1533848_HIP_CPP	control	S3_HIP	SRR40811335	S3	not reported (from data)	not reported		
+PRJNA1533848_HIP_CPP	control	S4_HIP	SRR40811330	S4	not reported (from data)	not reported		
+PRJNA1533848_HIP_CPP	control	S5_HIP	SRR40811326	S5	not reported (from data)	not reported		
+PRJNA1533848_HIP_withdrawal	treated	NW1_HIP	SRR40811376	NW1	not reported (from data)	not reported		
+PRJNA1533848_HIP_withdrawal	treated	NW2_HIP	SRR40811370	NW2	not reported (from data)	not reported		
+PRJNA1533848_HIP_withdrawal	treated	NW3_HIP	SRR40811363	NW3	not reported (from data)	not reported		
+PRJNA1533848_HIP_withdrawal	treated	NW4_HIP	SRR40811357	NW4	not reported (from data)	not reported		
+PRJNA1533848_HIP_withdrawal	treated	NW5_HIP	SRR40811350	NW5	not reported (from data)	not reported		
+PRJNA1533848_HIP_withdrawal	control	SW1_HIP	SRR40811321	SW1	not reported (from data)	not reported		
+PRJNA1533848_HIP_withdrawal	control	SW2_HIP	SRR40811315	SW2	not reported (from data)	not reported		
+PRJNA1533848_HIP_withdrawal	control	SW3_HIP	SRR40811308	SW3	not reported (from data)	not reported		
+PRJNA1533848_HIP_withdrawal	control	SW4_HIP	SRR40811302	SW4	not reported (from data)	not reported		
+PRJNA1533848_HIP_withdrawal	control	SW5_HIP	SRR40811295	SW5	not reported (from data)	not reported		
+PRJNA1533848_HIP_withdrawal	control	SW6_HIP	SRR40811392	SW6	not reported (from data)	not reported		
+PRJNA1533848_PFC_CPP	treated	N1_PFC	SRR40811378	N1	not reported (from data)	not reported		
+PRJNA1533848_PFC_CPP	treated	N2_PFC	SRR40811334	N2	not reported (from data)	not reported		
+PRJNA1533848_PFC_CPP	treated	N3_PFC	SRR40811394	N3	not reported (from data)	not reported		
+PRJNA1533848_PFC_CPP	treated	N4_PFC	SRR40811384	N4	not reported (from data)	not reported		
+PRJNA1533848_PFC_CPP	treated	N5_PFC	SRR40811380	N5	not reported (from data)	not reported		
+PRJNA1533848_PFC_CPP	control	S1_PFC	SRR40811342	S1	not reported (from data)	not reported		
+PRJNA1533848_PFC_CPP	control	S2_PFC	SRR40811338	S2	not reported (from data)	not reported		
+PRJNA1533848_PFC_CPP	control	S3_PFC	SRR40811333	S3	not reported (from data)	not reported		
+PRJNA1533848_PFC_CPP	control	S4_PFC	SRR40811329	S4	not reported (from data)	not reported		
+PRJNA1533848_PFC_CPP	control	S5_PFC	SRR40811325	S5	not reported (from data)	not reported		
+PRJNA1533848_PFC_withdrawal	treated	NW1_PFC	SRR40811374	NW1	not reported (from data)	not reported		
+PRJNA1533848_PFC_withdrawal	treated	NW2_PFC	SRR40811368	NW2	not reported (from data)	not reported		
+PRJNA1533848_PFC_withdrawal	treated	NW3_PFC	SRR40811361	NW3	not reported (from data)	not reported		
+PRJNA1533848_PFC_withdrawal	treated	NW4_PFC	SRR40811354	NW4	not reported (from data)	not reported		
+PRJNA1533848_PFC_withdrawal	treated	NW5_PFC	SRR40811348	NW5	not reported (from data)	not reported		
+PRJNA1533848_PFC_withdrawal	control	SW1_PFC	SRR40811319	SW1	not reported (from data)	not reported		
+PRJNA1533848_PFC_withdrawal	control	SW2_PFC	SRR40811313	SW2	not reported (from data)	not reported		
+PRJNA1533848_PFC_withdrawal	control	SW3_PFC	SRR40811306	SW3	not reported (from data)	not reported		
+PRJNA1533848_PFC_withdrawal	control	SW4_PFC	SRR40811299	SW4	not reported (from data)	not reported		
+PRJNA1533848_PFC_withdrawal	control	SW5_PFC	SRR40811293	SW5	not reported (from data)	not reported		
+PRJNA1533848_PFC_withdrawal	control	SW6_PFC	SRR40811390	SW6	not reported (from data)	not reported		
+PRJNA342656_HIP_APPPS1	treated	18M+Nic-1	SRR4238607	18M+Nic-1	not in GEO (from data)	18 months		APP/PS1
+PRJNA342656_HIP_APPPS1	treated	18M+Nic-2	SRR4238603	18M+Nic-2	not in GEO (from data)	18 months		APP/PS1
+PRJNA342656_HIP_APPPS1	treated	18M+Nic-3	SRR4238608	18M+Nic-3	not in GEO (from data)	18 months		APP/PS1
+PRJNA342656_HIP_APPPS1	treated	7M+Nic-1	SRR4238598	7M+Nic-1	not in GEO (from data)	7 months		APP/PS1
+PRJNA342656_HIP_APPPS1	treated	7M+Nic-2	SRR4238602	7M+Nic-2	not in GEO (from data)	7 months		APP/PS1
+PRJNA342656_HIP_APPPS1	treated	7M+Nic-3	SRR4238601	7M+Nic-3	not in GEO (from data)	7 months		APP/PS1
+PRJNA342656_HIP_APPPS1	control	18M-1	SRR4238604	18M-1	not in GEO (from data)	18 months		APP/PS1
+PRJNA342656_HIP_APPPS1	control	18M-2	SRR4238605	18M-2	not in GEO (from data)	18 months		APP/PS1
+PRJNA342656_HIP_APPPS1	control	18M-3	SRR4238606	18M-3	not in GEO (from data)	18 months		APP/PS1
+PRJNA342656_HIP_APPPS1	control	7M-1	SRR4238596	7M-1	not in GEO (from data)	7 months		APP/PS1
+PRJNA342656_HIP_APPPS1	control	7M-2	SRR4238599	7M-2	not in GEO (from data)	7 months		APP/PS1
+PRJNA342656_HIP_APPPS1	control	7M-3	SRR4238600	7M-3	not in GEO (from data)	7 months		APP/PS1
+PRJNA873087_PFC_DKO	treated	DKO-N-1	SRR21187847	DKO-N-1	not in GEO (from data)	11 months		PS1/PS2 cDKO
+PRJNA873087_PFC_DKO	treated	DKO-N-2	SRR21187846	DKO-N-2	not in GEO (from data)	11 months		PS1/PS2 cDKO
+PRJNA873087_PFC_DKO	treated	DKO-N-3	SRR21187845	DKO-N-3	not in GEO (from data)	11 months		PS1/PS2 cDKO
+PRJNA873087_PFC_DKO	control	DKO-B-1	SRR21187844	DKO-B-1	not in GEO (from data)	11 months		PS1/PS2 cDKO
+PRJNA873087_PFC_DKO	control	DKO-B-2	SRR21187843	DKO-B-2	not in GEO (from data)	11 months		PS1/PS2 cDKO
+PRJNA873087_PFC_DKO	control	DKO-B-3	SRR21187842	DKO-B-3	not in GEO (from data)	11 months		PS1/PS2 cDKO
+PRJNA873087_PFC_DKO	control	DKO-B-4	SRR21187841	DKO-B-4	not in GEO (from data)	11 months		PS1/PS2 cDKO
+PRJNA873087_PFC_WT	treated	WT-N-1	SRR21187855	WT-N-1	not in GEO (from data)	11 months		wild type
+PRJNA873087_PFC_WT	treated	WT-N-2	SRR21187854	WT-N-2	not in GEO (from data)	11 months		wild type
+PRJNA873087_PFC_WT	treated	WT-N-3	SRR21187853	WT-N-3	not in GEO (from data)	11 months		wild type
+PRJNA873087_PFC_WT	treated	WT-N-4	SRR21187852	WT-N-4	not in GEO (from data)	11 months		wild type
+PRJNA873087_PFC_WT	control	WT-B-1	SRR21187851	WT-B-1	not in GEO (from data)	11 months		wild type
+PRJNA873087_PFC_WT	control	WT-B-2	SRR21187850	WT-B-2	not in GEO (from data)	11 months		wild type
+PRJNA873087_PFC_WT	control	WT-B-3	SRR21187849	WT-B-3	not in GEO (from data)	11 months		wild type
+PRJNA873087_PFC_WT	control	WT-B-4	SRR21187848	WT-B-4	not in GEO (from data)	11 months		wild type
