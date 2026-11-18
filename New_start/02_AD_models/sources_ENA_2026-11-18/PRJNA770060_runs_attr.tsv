@@ -1,0 +1,19 @@
+run	sample	name	title	attrs	instrument	strategy
+SRR16312729	SAMN22202722	WT_sRNA_2	Model organism or animal sample from Mus musculus	breed=c57bl/6; dev_stage=twelve month; sex=male; tissue=hippocampus08	Illumina HiSeq 2500	RNA-Seq
+SRR16312738	SAMN22202734	ADF_LncRNA_3_1	Model organism or animal sample from Mus musculus	breed=c57bl/6; dev_stage=twelve month; sex=male; tissue=hippocampus20	Illumina HiSeq 2500	RNA-Seq
+SRR16312740	SAMN22202730	ADF_LncRNA_1_1	Model organism or animal sample from Mus musculus	breed=c57bl/6; dev_stage=twelve month; sex=male; tissue=hippocampus16	Illumina HiSeq 2500	RNA-Seq
+SRR16312741	SAMN22202728	ADNS_LncRNA_3_1	Model organism or animal sample from Mus musculus	breed=c57bl/6; dev_stage=twelve month; sex=male; tissue=hippocampus14	Illumina HiSeq 2500	RNA-Seq
+SRR16312742	SAMN22202726	ADNS_LncRNA_2_1	Model organism or animal sample from Mus musculus	breed=c57bl/6; dev_stage=twelve month; sex=male; tissue=hippocampus12	Illumina HiSeq 2500	RNA-Seq
+SRR16312743	SAMN22202716	ADNS_sRNA_2	Model organism or animal sample from Mus musculus	breed=c57bl/6; dev_stage=twelve month; sex=male; tissue=hippocampus02	Illumina HiSeq 2500	RNA-Seq
+SRR16312727	SAMN22202724	ADNS_LncRNA_1_1	Model organism or animal sample from Mus musculus	breed=c57bl/6; dev_stage=twelve month; sex=male; tissue=hippocampus10	Illumina HiSeq 2500	RNA-Seq
+SRR16312735	SAMN22202738	WT_LncRNA_2_1	Model organism or animal sample from Mus musculus	breed=c57bl/6; dev_stage=twelve month; sex=male; tissue=hippocampus24	Illumina HiSeq 2500	RNA-Seq
+SRR16312731	SAMN22202720	ADF_sRNA_3	Model organism or animal sample from Mus musculus	breed=c57bl/6; dev_stage=twelve month; sex=male; tissue=hippocampus06	Illumina HiSeq 2500	RNA-Seq
+SRR16312733	SAMN22202718	ADF_sRNA_1	Model organism or animal sample from Mus musculus	breed=c57bl/6; dev_stage=twelve month; sex=male; tissue=hippocampus04	Illumina HiSeq 2500	RNA-Seq
+SRR16312728	SAMN22202723	WT_sRNA_3	Model organism or animal sample from Mus musculus	breed=c57bl/6; dev_stage=twelve month; sex=male; tissue=hippocampus09	Illumina HiSeq 2500	RNA-Seq
+SRR16312730	SAMN22202721	WT_sRNA_1	Model organism or animal sample from Mus musculus	breed=c57bl/6; dev_stage=twelve month; sex=male; tissue=hippocampus07	Illumina HiSeq 2500	RNA-Seq
+SRR16312732	SAMN22202719	ADF_sRNA_2	Model organism or animal sample from Mus musculus	breed=c57bl/6; dev_stage=twelve month; sex=male; tissue=hippocampus05	Illumina HiSeq 2500	RNA-Seq
+SRR16312734	SAMN22202740	WT_LncRNA_3_1	Model organism or animal sample from Mus musculus	breed=c57bl/6; dev_stage=twelve month; sex=male; tissue=hippocampus26	Illumina HiSeq 2500	RNA-Seq
+SRR16312736	SAMN22202736	WT_LncRNA_1_1	Model organism or animal sample from Mus musculus	breed=c57bl/6; dev_stage=twelve month; sex=male; tissue=hippocampus22	Illumina HiSeq 2500	RNA-Seq
+SRR16312737	SAMN22202717	ADNS_sRNA_3	Model organism or animal sample from Mus musculus	breed=c57bl/6; dev_stage=twelve month; sex=male; tissue=hippocampus03	Illumina HiSeq 2500	RNA-Seq
+SRR16312739	SAMN22202732	ADF_LncRNA_2_1	Model organism or animal sample from Mus musculus	breed=c57bl/6; dev_stage=twelve month; sex=male; tissue=hippocampus18	Illumina HiSeq 2500	RNA-Seq
+SRR16312744	SAMN22202715	ADNS_sRNA_1	Model organism or animal sample from Mus musculus	breed=c57bl/6; dev_stage=twelve month; sex=male; tissue=hippocampus01	Illumina HiSeq 2500	RNA-Seq

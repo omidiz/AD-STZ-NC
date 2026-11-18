@@ -33,7 +33,7 @@ def family(t):
     if re.fullmatch(r"HIP|DG|CA\d|HIP-dorsal|HIP-ventral", t): return "HIP"
     if re.fullmatch(r"PFC|mPFC|FCX|ACC|OFC", t): return "PFC"
     if t == "CTX": return None   # cortex of unstated region: removed by the researcher's decision of 2026-11-18
-    if t in ("CTX+HIP", "HIP+CTX"): return None   # cortex and hippocampus together: removed (each tissue analysed apart; 2026-11-18)
+    if t in ("CTX+HIP", "HIP+CTX"): return "BOTH"   # cortex and hippocampus together: listed under both tissues (2026-11-18)
     return None
 
 cells["Family"] = cells.Tissue_code.map(family)
@@ -41,7 +41,7 @@ x = cells[cells.Species.astype(str).str.contains("Mus") & ~cells.Class.astype(st
           & cells.Screen3_decision.astype(str).str.startswith("Include") & cells.Family.notna()
           & cells.Cell_role.isin(["Primary-eligible", "miRNA stream"])].copy()
 x["Cell_id"] = x.Record_ID.str.replace(":", "_") + "__c" + x.k.astype(str)
-FAM_ORDER = {"HIP": 0, "PFC": 1, "CTX": 2, "CTX+HIP": 3}
+FAM_ORDER = {"HIP": 0, "PFC": 1, "BOTH": 2}
 CLASS_ORDER = {"Amyloid": 0, "Tau": 1, "Combined": 2, "ICV-STZ": 3, "Abeta-inj": 4, "Tau-seed": 5}
 x["o1"] = x.Family.map(FAM_ORDER); x["o2"] = x.Class.map(CLASS_ORDER).fillna(9); x["o3"] = x.Cell_role.map({"Primary-eligible": 0, "miRNA stream": 1})
 x = x.sort_values(["o1", "o3", "o2", "Record_ID", "k"]).reset_index(drop=True)
@@ -60,6 +60,8 @@ def status(r):
         s = remain.loc[r.Cell_id, "Status_2026_11_15"]
         if NOT_USABLE.search(s):
             return False, s
+    if r.Cell_id == "PRJNA712946__c2":
+        return False, "its miRNA-seq runs hold 10 reads each in SRA/ENA (checked 2026-11-18): not used"
     key = (r.Record_ID, r.k)
     if key in check.index:
         c = check.loc[key]
@@ -76,9 +78,65 @@ enc = pd.read_csv(R + "extra_sources/encode/ENCODE_5xFAD_CAST_8-10mo.tsv", sep="
 g35 = pd.read_csv(R + "extra_sources/GSE35210/GSE35210_channels.tsv", sep="\t", dtype=str)
 f1_gsm = f1[f1.GSM.astype(str).str.startswith("GSM")].groupby("GSM").Run.apply(lambda s: ", ".join(sorted(set(s))))
 
+# ---- sample lists built on 2026-11-18 for the 14 miRNA cells that had none (rules from the GEO / ENA sample labels;
+#      each rule picks the samples of the inventory cell: tissue, model and control as recorded at Screen 3)
+geo = pd.read_csv("search/screen2/geo_samples.tsv.gz", sep="\t", dtype=str).fillna("")
+NEW_RULES = {  # cell -> (GEO series, extra regex every sample must match, case regex, control regex), searched in title || characteristics
+    "GSE110743__c1": ("GSE110743", r"^APP_", r"genotype: Transgenic", r"genotype: Wildtype"),
+    "GSE110743__c2": ("GSE110743", r"^TAU_", r"genotype: Transgenic", r"genotype: Wildtype"),
+    "GSE138382__c1": ("GSE138382", r"Hippocampus", r"^AD_", r"^WT_"),
+    "GSE271276__c2": ("GSE271276", r"Hippocampus", r"^AD ", r"^WT "),
+    "GSE52023__c1": ("GSE52023", r"Hippocampus", r"genotype: AD mutant", r"genotype: littermate"),
+    "GSE106945__c1": ("GSE106945", r"", r"\(tau\)", r"\(control\)"),
+    "GSE106946__c1": ("GSE106946", r"", r"\(tau\)", r"\(control\)"),
+    "GSE213122__c1": ("GSE213122", r"", r"^TgTau", r"^Ctrl\.WT"),
+    "GSE89983__c1": ("GSE89983", r"tissue: hippocampus", r"transgenic: TPR50", r"transgenic: Wt"),
+    "GSE277483__c1": ("GSE277483", r"traditional sncRNA-seq", r", ad,", r", wt,"),
+    "GSE333358__c1": ("GSE333358", r"", r"^Tau-", r"^WT-"),
+}
+
+def new_rule_samples(r):
+    if r.Cell_id in NEW_RULES:
+        gse, w, k, c = NEW_RULES[r.Cell_id]
+        y = geo[geo.GSE == gse].copy(); y["txt"] = y.title + " || " + y.char
+        if w: y = y[y.txt.str.contains(w, regex=True)]
+        out = []
+        for grp, rx in (("case", k), ("control", c)):
+            for _, s in y[y.txt.str.contains(rx, regex=True)].iterrows():
+                out.append(dict(Group=grp, Sample=s.title, Sample_acc=s.GSM, Runs="", Source="GEO sample labels (rule of 2026-11-18)"))
+        return out
+    if r.Cell_id == "PRJEB39314__c1":   # Tg4-42 hom v WT: 3 mo 4 v 4; 8 mo 4 Tg (each sequenced twice: runs merged) v 4 'OW23' (inventory)
+        d = list(csv.DictReader(open(ENA_DIR + "PRJEB39314_runs_detail.tsv"), delimiter="\t"))
+        out = {}
+        for row in d:
+            a = row["sample_alias"]
+            m = re.match(r"(\d+m)-(Tg4-42hom|WT|OW23)-(\d+)", a)
+            if not m or (m.group(1) == "8m" and m.group(2) == "WT"):
+                continue   # 8-month WT animals of other lines (5XFAD, MAPT, TBA42 colonies) are not the controls of this cell
+            key = f"{m.group(1)}-{m.group(2)}-{m.group(3)}"
+            grp = "case" if m.group(2) == "Tg4-42hom" else "control"
+            o = out.setdefault(key, dict(Group=grp, Sample=key, Sample_acc=row["sample_accession"], Runs=[], Source="ENA sample names (rule of 2026-11-18)"))
+            o["Runs"].append(row["run_accession"])
+        for o in out.values():
+            o["Runs"] = ", ".join(sorted(o["Runs"]))
+        return sorted(out.values(), key=lambda o: (o["Group"] != "case", o["Sample"]))
+    if r.Cell_id == "PRJNA770060__c2":   # small-RNA libraries: AD + saline (ADNS) v WT; the ADF (treated) arm is not used
+        d = list(csv.DictReader(open(ENA_DIR + "PRJNA770060_runs_attr.tsv"), delimiter="\t"))
+        out = []
+        for row in d:
+            m = re.match(r"(ADNS|WT)_sRNA_\d", row["name"])
+            if m:
+                out.append(dict(Group="case" if m.group(1) == "ADNS" else "control", Sample=row["name"], Sample_acc=row["sample"],
+                                Runs=row["run"], Source="ENA sample names (rule of 2026-11-18)"))
+        return sorted(out, key=lambda o: (o["Group"] != "case", o["Sample"]))
+    return None
+
 def samples(r):
     """list of dicts (Group, Sample, Sample_acc, Runs, Source) for a cell."""
     out = []
+    nr = new_rule_samples(r)
+    if nr is not None:
+        return nr
     y = c3[(c3.Record == r.Record_ID) & (c3.k == r.k)]
     if len(y):
         # C3 holds one row per GEO sample and, for count tables whose columns could not be linked to a GEO sample, one row per
@@ -175,13 +233,20 @@ for i, r in x.iterrows():
                               Runs_or_files=s["Runs"], Source=s["Source"]))
 
 P = pd.DataFrame(proj_rows); S = pd.DataFrame(samp_rows)
+# cortex + hippocampus together (researcher's decision of 2026-11-18): the comparison is listed under both tissues
+both = P[P.Family == "BOTH"]
+P = pd.concat([P[P.Family != "BOTH"], both.assign(Family="HIP"), both.assign(Family="PFC")], ignore_index=True)
+P["Mixed_tissue"] = P.Tissue_code.isin(["CTX+HIP", "HIP+CTX"]).map({True: "yes: cortex and hippocampus together", False: ""})
+P["o1"] = P.Family.map({"HIP": 0, "PFC": 1}); P["o2"] = P.Data.map({"mRNA (bulk)": 0, "miRNA": 1}); P["o3"] = P.Class.map(CLASS_ORDER).fillna(9)
+P = P.sort_values(["o1", "o2", "o3", "Record", "Cell_id"], kind="stable").drop(columns=["o1", "o2", "o3"]).reset_index(drop=True)
+S["Family"] = S.Family.replace({"BOTH": "HIP and PFC"})
 S["o"] = S.Group.map({"case": 0, "control": 1}).fillna(2)
 S = S.sort_values(["Cell_id", "o"], kind="stable").drop(columns="o")
-S["Cell_id"] = pd.Categorical(S.Cell_id, categories=list(P.Cell_id), ordered=True)
+S["Cell_id"] = pd.Categorical(S.Cell_id, categories=list(dict.fromkeys(P.Cell_id)), ordered=True)
 S = S.sort_values("Cell_id", kind="stable"); S["Cell_id"] = S.Cell_id.astype(str)
 
 # ---------------------------------------------------------------- unusable comparisons removed (researcher's decision of 2026-11-18)
-REMOVED = P[P.Usable == "no"][["Cell_id", "Record", "Tissue_code", "Status_note"]].copy()
+REMOVED = P[P.Usable == "no"][["Cell_id", "Record", "Tissue_code", "Status_note"]].drop_duplicates("Cell_id").copy()
 P = P[P.Usable == "yes"].reset_index(drop=True)
 P["No"] = range(1, len(P) + 1)
 S = S[S.Cell_id.isin(P.Cell_id)].reset_index(drop=True)
@@ -193,6 +258,7 @@ PLAN_EN = {"GEO counts": "Count table (GEO)", "FASTQ": "FASTQ", "GEO CEL": "Arra
 STATUS_EN = [(r"GSA / CNGB", "CNGB (China) record; left out in the earlier work by the researcher's decision of 2026-11-15"),
              (r"NanoString", "NanoString panel, not genome-wide"),
              (r"5 reads", "the mRNA-seq runs in SRA hold only 5 reads each (only circRNA and miRNA data released)"),
+             (r"10 reads", "the miRNA-seq runs in SRA hold only 10 reads each (only circRNA data usable)"),
              (r"small-RNA library", "a small-RNA library in fact (0.2 % of reads mapped)"),
              (r"SOLiD", "SOLiD colour-space reads only (salmon cannot read them)"),
              (r"single-cell", "10x single-cell libraries in fact, not bulk tissue")]
@@ -222,7 +288,7 @@ guide = pd.DataFrame({"Guide": [
     "Table 2: mouse AD-model datasets, hippocampus and prefrontal cortex only (2026-11-18).",
     "Sheet Projects: one row per comparison (AD model v control in one tissue of one project). Sheet Samples: name and accession of every sample.",
     "Family: HIP = hippocampus and its subregions; PFC = prefrontal cortex and its subregions (PFC, mPFC, ACC, frontal cortex FCX); "
-    "Removed on 2026-11-18: cells labelled only 'cortex' (region not stated) and cells of cortex and hippocampus together (each tissue is analysed apart).",
+    "Removed on 2026-11-18: cells labelled only 'cortex' (region not stated). Cells of cortex and hippocampus together are listed under both tissues (column Mixed_tissue).",
     "Data: mRNA (bulk) = whole tissue; miRNA = miRNA data.",
     "Class: Amyloid; Tau; Combined (amyloid and tau); ICV-STZ (intracerebroventricular streptozotocin); Abeta-inj (Aβ injection); Tau-seed (tau seeding injection).",
     "Group: case = AD model; control = control.",
@@ -311,7 +377,8 @@ para("Each row is one comparison: an AD model against its control, in one tissue
 summ = P.groupby(["Family", "Data"]).size()
 order = [(f, d) for f in ["HIP", "PFC", "CTX", "CTX+HIP"] for d in ["mRNA (bulk)", "miRNA"] if (f, d) in summ.index]
 para("Summary: " + "; ".join(f"{FAM_EN[f].split(' (')[0]}, {DATA_EN[d]}: {summ[(f, d)]} comparisons" for f, d in order)
-     + f". In all {n_all} comparisons. Comparisons found unusable in the earlier checks are not listed "
+     + f". In all {n_all} rows: {P.Cell_id.nunique()} comparisons, of which {P[P.Mixed_tissue != ''].Cell_id.nunique()} of cortex and hippocampus together "
+     f"are listed under both tissues. Comparisons found unusable in the earlier checks are not listed "
      f"({len(REMOVED)} comparisons of {REMOVED.Record.nunique()} projects: {', '.join(dict.fromkeys(REMOVED.Record))}; see the sheet Removed of the Excel file).", size=10)
 
 HEAD = ["#", "Project", "Tissue", "Class", "Model", "Control", "n", "Details", "Data type", "Notes"]
@@ -338,6 +405,8 @@ for fam_code in ["HIP", "PFC", "CTX", "CTX+HIP"]:
                 note.append("Unusable: " + p_.Status_note)
             if p_.Flags:
                 note.append("Flags: " + p_.Flags)
+            if p_.Mixed_tissue:
+                note.append("cortex and hippocampus together: listed under both tissues")
             if p_.Sample_source == "not built yet":
                 note.append("sample list not built yet")
             vals = [str(p_.No), None, p_.Tissue_code, CLASS_EN.get(p_.Class, p_.Class), str(p_.Model), str(p_.Control),
