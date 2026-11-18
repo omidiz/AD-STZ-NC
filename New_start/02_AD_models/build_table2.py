@@ -180,31 +180,60 @@ S = S.sort_values(["Cell_id", "o"], kind="stable").drop(columns="o")
 S["Cell_id"] = pd.Categorical(S.Cell_id, categories=list(P.Cell_id), ordered=True)
 S = S.sort_values("Cell_id", kind="stable"); S["Cell_id"] = S.Cell_id.astype(str)
 
+# ---------------------------------------------------------------- texts (English, 2026-11-18: the researcher asked for the whole table in English)
+CLASS_EN = {"Amyloid": "Amyloid", "Tau": "Tau", "Combined": "Combined", "ICV-STZ": "ICV-STZ", "Abeta-inj": "Aβ injection", "Tau-seed": "Tau seeding"}
+PLAN_EN = {"GEO counts": "Count table (GEO)", "FASTQ": "FASTQ", "GEO CEL": "Array, CEL files", "series matrix": "Array, GEO series matrix",
+           "other repo": "Other repository", "manual": "Count table (GEO)", "GEO sc-matrix": "Single-cell matrix"}
+STATUS_EN = [(r"GSA / CNGB", "CNGB (China) record; left out in the earlier work by the researcher's decision of 2026-11-15"),
+             (r"NanoString", "NanoString panel, not genome-wide"),
+             (r"5 reads", "the mRNA-seq runs in SRA hold only 5 reads each (only circRNA and miRNA data released)"),
+             (r"small-RNA library", "a small-RNA library in fact (0.2 % of reads mapped)"),
+             (r"SOLiD", "SOLiD colour-space reads only (salmon cannot read them)"),
+             (r"single-cell", "10x single-cell libraries in fact, not bulk tissue")]
+FLAG_EN = {"ABS": "Full text not accessible: abstract and repository metadata only", "AGE": "Several ages pooled (age as covariate)",
+           "BATCH": "Possible group-batch confounding", "BEHAV": "Animals had behavioural testing before tissue collection",
+           "BGMIS": "Genetic background differs between model and control", "FPKM": "Repository matrix is FPKM/TPM: reprocess raw reads",
+           "INDUSTRY": "Run or funded by a pharma or biotech company", "LABEL": "Repository labels inconsistent or incomplete",
+           "NONLIT": "Control animals not littermates (separate colony or vendor)", "NOPAPER": "No linked publication found",
+           "OVERLAP": "Possible shared animals with another record", "PANEL": "Targeted panel (not genome-wide)",
+           "PROC": "Processed scale only (no counts or raw reads)", "RECODE": "Tissue recoded at Screen 3 (the paper names a narrower region)",
+           "REGION": "Brain region of the RNA not stated precisely", "SEX": "Both sexes (sex as covariate)", "SMALLN": "Fewer than 3 animals in a group"}
+FAM_EN = {"HIP": "Hippocampus (HIP and its subregions)", "PFC": "Prefrontal cortex (PFC, mPFC, ACC and frontal cortex)",
+          "CTX": "Cortex, region not stated (flagged; for a later decision)", "CTX+HIP": "Cortex and hippocampus together (flagged; for a later decision)"}
+DATA_EN = {"mRNA (bulk)": "bulk tissue (mRNA)", "miRNA": "miRNA"}
+
+def status_en(s):
+    for rx, en in STATUS_EN:
+        if re.search(rx, s):
+            return en
+    return s
+
+used = sorted({f.strip() for s in P.Flags for f in str(s).split(",") if f.strip()})
+P["Status_note"] = P.Status_note.map(lambda s: status_en(s) if s else "")
+
 # ---------------------------------------------------------------- Excel
-guide = pd.DataFrame({"راهنما": [
-    "جدول ۲: داده‌های مدل آلزایمر در موش، فقط هیپوکامپ و قشر پیش‌پیشانی (۱۸ نوامبر ۲۰۲۶).",
-    "برگهٔ Projects: یک ردیف برای هر مقایسه (مدل در برابر کنترل در یک بافت). برگهٔ Samples: نام و کد هر نمونه.",
-    "Family: HIP = هیپوکامپ و زیربخش‌ها؛ PFC = قشر پیش‌پیشانی و زیربخش‌ها (PFC، mPFC، ACC، قشر پیشانی FCX)؛ "
-    "CTX = قشر با ناحیهٔ نامشخص (جدا علامت خورده، برای تصمیم بعدی)؛ CTX+HIP = قشر و هیپوکامپ با هم.",
-    "Data: mRNA (bulk) = بافت کامل؛ miRNA = داده‌های miRNA.",
-    "Class: Amyloid = آمیلوئید، Tau = تاو، Combined = آمیلوئید و تاو با هم، ICV-STZ = تزریق استرپتوزوتوسین در بطن مغز، "
-    "Abeta-inj = تزریق بتا-آمیلوئید، Tau-seed = تزریق تاو.",
-    "Group: case = مدل آلزایمر، control = کنترل. Usable = no یعنی در بررسی‌های قبلی معلوم شد داده قابل استفاده نیست (دلیل در Status_note).",
-    "Sample_accession: کد نمونه (GSM در GEO). Runs_or_files: کد اجرای توالی‌یابی (SRR/ERR/DRR/CRR) یا نام فایل آرایه.",
-    "Flags: برچسب‌های غربال ۳ (معنی در برگهٔ Codes فایل inventory/ND-AD_Rodent_Arm.xlsx).",
+guide = pd.DataFrame({"Guide": [
+    "Table 2: mouse AD-model datasets, hippocampus and prefrontal cortex only (2026-11-18).",
+    "Sheet Projects: one row per comparison (AD model v control in one tissue of one project). Sheet Samples: name and accession of every sample.",
+    "Family: HIP = hippocampus and its subregions; PFC = prefrontal cortex and its subregions (PFC, mPFC, ACC, frontal cortex FCX); "
+    "CTX = cortex, region not stated (flagged, for a later decision); CTX+HIP = cortex and hippocampus together (flagged).",
+    "Data: mRNA (bulk) = whole tissue; miRNA = miRNA data.",
+    "Class: Amyloid; Tau; Combined (amyloid and tau); ICV-STZ (intracerebroventricular streptozotocin); Abeta-inj (Aβ injection); Tau-seed (tau seeding injection).",
+    "Group: case = AD model; control = control. Usable = no: the earlier checks found the data unusable (reason in Status_note).",
+    "Sample_accession: sample accession (GSM in GEO). Runs_or_files: sequencing run accession (SRR/ERR/DRR/CRR) or the array file name.",
+    "Flags: Screen 3 flags; meanings in the sheet Flags.",
 ]})
+fl = pd.DataFrame({"Flag": used, "Meaning": [FLAG_EN.get(f, f) for f in used]})
 with pd.ExcelWriter(OUT + "Table2_AD_Mouse_HIP_PFC.xlsx") as w:
     guide.to_excel(w, sheet_name="Guide", index=False)
     P.to_excel(w, sheet_name="Projects", index=False)
     S.to_excel(w, sheet_name="Samples", index=False)
+    fl.to_excel(w, sheet_name="Flags", index=False)
 
 # ---------------------------------------------------------------- Word summary
 FONT, CS_FONT = "Times New RomanS", "B Nazanin"
 FILLS = {"Amyloid": "FFE599", "Tau": "C5E0B3", "Combined": "B4C6E7", "ICV-STZ": "FBD5EE", "Abeta-inj": "FBD5EE", "Tau-seed": "FBD5EE"}
-PERSIAN = re.compile(r"[\u0600-\u06FF]")
-CLASS_FA = {"Amyloid": "آمیلوئید", "Tau": "تاو", "Combined": "ترکیبی", "ICV-STZ": "ICV-STZ", "Abeta-inj": "تزریق Aβ", "Tau-seed": "تزریق تاو"}
-PLAN_FA = {"GEO counts": "جدول شمارش", "FASTQ": "FASTQ", "GEO CEL": "آرایه، فایل CEL", "series matrix": "آرایه، ماتریس GEO",
-           "other repo": "پایگاه دیگر", "manual": "جدول", "GEO sc-matrix": "تک‌سلولی"}
+PERSIAN = re.compile(r"[؀-ۿ]")
 
 doc = docx.Document()
 sec = doc.sections[0]
@@ -267,92 +296,61 @@ def rec_url(rec):
     return None
 
 n_all = len(P); n_use = (P.Usable == "yes").sum()
-para("جدول ۲. داده‌های مدل آلزایمر در موش: هیپوکامپ و قشر پیش‌پیشانی", bold=True, size=12)
-para("هر ردیف یک «مقایسه» است: مدل آلزایمر در برابر کنترل، در یک بافت از یک پروژه. رنگ ردیف کلاس مدل را نشان می‌دهد "
-     "(زرد = آمیلوئید، سبز = تاو، آبی = ترکیبی، صورتی = مدل‌های تزریقی). نام و کد تک‌تک نمونه‌ها در فایل اکسل همراه "
-     "(Table2_AD_Mouse_HIP_PFC.xlsx، برگهٔ Samples) آمده است. ستون «تعداد» به‌صورت کنترل در برابر مدل است.", size=10)
+para("Table 2. Mouse AD-model datasets: hippocampus and prefrontal cortex", bold=True, size=12)
+para("Each row is one comparison: an AD model against its control, in one tissue of one project. The row colour shows the model class "
+     "(yellow = amyloid, green = tau, blue = combined, pink = injection models; grey = unusable). The name and accession of every sample "
+     "are in the accompanying Excel file (Table2_AD_Mouse_HIP_PFC.xlsx, sheet Samples). The column n is control v model.", size=10)
 summ = P.groupby(["Family", "Data"]).size()
-para("خلاصه: " + "؛ ".join(f"{ {'HIP': 'هیپوکامپ', 'PFC': 'قشر پیش‌پیشانی', 'CTX': 'قشر نامشخص', 'CTX+HIP': 'قشر و هیپوکامپ با هم'}[f] }، { 'بافت کامل' if d.startswith('mRNA') else 'miRNA' }: {n} مقایسه"
-                             for (f, d), n in summ.items()) + f". در مجموع {n_all} مقایسه؛ {n_all - n_use} مقایسه در بررسی‌های قبلی غیرقابل‌استفاده شناخته شده‌اند (ستون نکته).", size=10)
+order = [(f, d) for f in ["HIP", "PFC", "CTX", "CTX+HIP"] for d in ["mRNA (bulk)", "miRNA"] if (f, d) in summ.index]
+para("Summary: " + "; ".join(f"{FAM_EN[f].split(' (')[0]}, {DATA_EN[d]}: {summ[(f, d)]} comparisons" for f, d in order)
+     + f". In all {n_all} comparisons; {n_all - n_use} were found unusable in the earlier checks (column Notes).", size=10)
 
-HEAD = ["#", "پروژه", "بافت", "کلاس", "مدل", "کنترل", "تعداد", "جزئیات", "نوع داده", "نکته"]
+HEAD = ["#", "Project", "Tissue", "Class", "Model", "Control", "n", "Details", "Data type", "Notes"]
 WID = [500, 1350, 800, 950, 1800, 1400, 800, 2900, 1100, 2800]
-STATUS_FA = [(r"GSA / CNGB", "پایگاه چینی CNGB؛ در کار قبلی با تصمیم تو (۱۵ نوامبر) کنار گذاشته شد"),
-             (r"NanoString", "پنل NanoString، نه کل ژنوم"),
-             (r"5 reads", "فایل‌های mRNA در SRA فقط ۵ خوانش دارند (فقط circRNA و miRNA منتشر شده)"),
-             (r"small-RNA library", "در واقع کتابخانهٔ RNA کوچک است (فقط ۰٫۲٪ خوانش‌ها نگاشت شدند)"),
-             (r"SOLiD", "فقط خوانش‌های SOLiD دارد که salmon نمی‌خواند"),
-             (r"single-cell", "در واقع تک‌سلولی 10x است، نه بافت کامل")]
-FLAG_FA = {"ABS": "متن کامل مقاله در دسترس نبود؛ فقط چکیده و اطلاعات پایگاه", "AGE": "چند سن با هم (سن در مدل آماری می‌آید)",
-           "BATCH": "احتمال قاطی شدن گروه با دستهٔ آزمایش", "BEHAV": "حیوان‌ها پیش از بافت‌برداری آزمون رفتاری داده‌اند",
-           "BGMIS": "زمینهٔ ژنتیکی مدل و کنترل یکی نیست", "FPKM": "جدول پایگاه FPKM یا TPM است؛ باید از دادهٔ خام دوباره پردازش شود",
-           "INDUSTRY": "انجام یا تأمین مالی توسط شرکت دارویی یا زیستی", "LABEL": "برچسب نمونه‌ها در پایگاه ناقص یا ناسازگار است",
-           "NONLIT": "کنترل‌ها هم‌بستر (littermate) مدل نیستند", "NOPAPER": "مقاله‌ای برای داده پیدا نشد",
-           "OVERLAP": "ممکن است حیوان‌ها با رکورد دیگری مشترک باشند", "PANEL": "پنل هدفمند، نه کل ژنوم",
-           "PROC": "فقط دادهٔ پردازش‌شده (بدون شمارش یا دادهٔ خام)", "RECODE": "بافت در غربال ۳ از روی مقاله دقیق‌تر شد",
-           "REGION": "ناحیهٔ دقیق مغز گفته نشده", "SEX": "هر دو جنس (جنس در مدل آماری می‌آید)", "SMALLN": "کمتر از ۳ حیوان در یک گروه"}
-
-def status_fa(s):
-    for rx, fa in STATUS_FA:
-        if re.search(rx, s):
-            return fa
-    return s
-FAM_FA = {"HIP": "هیپوکامپ (HIP و زیربخش‌ها)", "PFC": "قشر پیش‌پیشانی (PFC، mPFC، ACC و قشر پیشانی)",
-          "CTX": "قشر با ناحیهٔ نامشخص (جدا علامت خورده؛ برای تصمیم بعدی)", "CTX+HIP": "قشر و هیپوکامپ با هم (جدا علامت خورده؛ برای تصمیم بعدی)"}
 for fam_code in ["HIP", "PFC", "CTX", "CTX+HIP"]:
     for data in ["mRNA (bulk)", "miRNA"]:
         part = P[(P.Family == fam_code) & (P.Data == data)]
         if not len(part):
             continue
-        para(f"{FAM_FA[fam_code]} — {'بافت کامل (mRNA)' if data.startswith('mRNA') else 'miRNA'}: {len(part)} مقایسه", bold=True, size=11, space=4)
+        para(f"{FAM_EN[fam_code]}: {DATA_EN[data]}, {len(part)} comparisons", bold=True, size=11, space=4)
         t = doc.add_table(rows=1, cols=len(HEAD)); t.style = doc.styles["Table Grid"]
-        t._tbl.tblPr.append(OxmlElement("w:bidiVisual"))   # right-to-left table: the first column is on the right
         for j, gc in enumerate(t._tbl.tblGrid.findall(qn("w:gridCol"))):
             gc.set(qn("w:w"), str(WID[j]))
         hdr = t.rows[0]
-        trpr = hdr._tr.get_or_add_trPr(); th = OxmlElement("w:tblHeader"); trpr.append(th)   # header repeats on every page
+        trpr = hdr._tr.get_or_add_trPr(); trpr.append(OxmlElement("w:tblHeader"))   # header repeats on every page
         for j, h in enumerate(HEAD):
-            hdr.cells[j].width = Twips(WID[j]); para(h, bold=True, size=8, right=False, cell=hdr.cells[j]); shade(hdr.cells[j], "D9D9D9")
+            hdr.cells[j].width = Twips(WID[j]); para(h, bold=True, size=8, cell=hdr.cells[j]); shade(hdr.cells[j], "D9D9D9")
         for _, p_ in part.iterrows():
             row = t.add_row()
             for j in range(len(HEAD)):
                 row.cells[j].width = Twips(WID[j])
-            vals = [str(p_.No), None, p_.Tissue_code, CLASS_FA.get(p_.Class, p_.Class), str(p_.Model), str(p_.Control),
-                    f"{p_.n_control} v {p_.n_case}", str(p_.Details), PLAN_FA.get(p_.Plan, p_.Plan or str(p_.Files)[:40]), ""]
             note = []
             if p_.Usable == "no":
-                note.append("غیرقابل‌استفاده: " + status_fa(p_.Status_note))
+                note.append("Unusable: " + p_.Status_note)
             if p_.Flags:
-                note.append("برچسب: " + p_.Flags)
+                note.append("Flags: " + p_.Flags)
             if p_.Sample_source == "not built yet":
-                note.append("فهرست نمونه هنوز ساخته نشده")
-            vals[9] = " | ".join(note)
+                note.append("sample list not built yet")
+            vals = [str(p_.No), None, p_.Tissue_code, CLASS_EN.get(p_.Class, p_.Class), str(p_.Model), str(p_.Control),
+                    f"{p_.n_control} v {p_.n_case}", str(p_.Details), PLAN_EN.get(p_.Plan, p_.Plan or str(p_.Files)[:40]), "; ".join(note)]
             for j, v in enumerate(vals):
                 if j == 1:
                     u = rec_url(p_.Record)
                     if u: link(row.cells[1], p_.Record, u)
                     else: para(p_.Record, size=8, cell=row.cells[1])
                 else:
-                    para(v, size=8, cell=row.cells[j], right=True)
+                    para(v, size=8, cell=row.cells[j])
                 shade(row.cells[j], "F2F2F2" if p_.Usable == "no" else FILLS.get(p_.Class, "FFFFFF"))
         doc.add_paragraph()
 
-used = sorted({f.strip() for s in P.Flags for f in str(s).split(",") if f.strip()})
-para("معنی برچسب‌ها (ستون نکته)", bold=True, size=11, space=4)
-lt = doc.add_table(rows=0, cols=2); lt.style = doc.styles["Table Grid"]; lt._tbl.tblPr.append(OxmlElement("w:bidiVisual"))
+para("Meaning of the flags (column Notes)", bold=True, size=11, space=4)
+lt = doc.add_table(rows=0, cols=2); lt.style = doc.styles["Table Grid"]
 for j, gc in enumerate(lt._tbl.tblGrid.findall(qn("w:gridCol"))):
     gc.set(qn("w:w"), str([1300, 8000][j]))
 for f in used:
     row = lt.add_row(); row.cells[0].width = Twips(1300); row.cells[1].width = Twips(8000)
-    para(f, bold=True, size=8, cell=row.cells[0]); para(FLAG_FA.get(f, f), size=8, cell=row.cells[1])
+    para(f, bold=True, size=8, cell=row.cells[0]); para(FLAG_EN.get(f, f), size=8, cell=row.cells[1])
 doc.save(OUT + "Table2_AD_Mouse_HIP_PFC.docx")
-P["Status_note_fa"] = P.Status_note.map(lambda s: status_fa(s) if s else "")
-fl = pd.DataFrame({"Flag": used, "Meaning": [FLAG_FA.get(f, f) for f in used]})
-with pd.ExcelWriter(OUT + "Table2_AD_Mouse_HIP_PFC.xlsx") as w:
-    guide.to_excel(w, sheet_name="Guide", index=False)
-    P.to_excel(w, sheet_name="Projects", index=False)
-    S.to_excel(w, sheet_name="Samples", index=False)
-    fl.to_excel(w, sheet_name="Flags", index=False)
 
 print("cells", len(P), "usable", n_use, "records", P.Record.nunique(), "samples listed", len(S))
 print(P.groupby(["Family", "Data"]).size().to_string())
