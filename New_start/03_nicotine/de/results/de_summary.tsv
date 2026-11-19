@@ -1,0 +1,61 @@
+Analysis	Comparison	Tissue	Set	Counts	Method	n_treated	n_control	Covariates_used	Covariates_dropped	Genes_tested	DEG_FDR05	Up	Down	DEG_FDR10	Min_padj	Top_genes
+HIP_CPP	PRJNA1533848_HIP_CPP	HIP	main	featurecounts	DESeq2	5	5			16670	0	0	0	0	0.345	
+HIP_CPP	PRJNA1533848_HIP_CPP	HIP	main	featurecounts	limma-voom	5	5			16670	0	0	0	0	1	
+HIP_CPP	PRJNA1533848_HIP_CPP	HIP	main	salmon	DESeq2	5	5			15918	0	0	0	0	0.147	
+HIP_CPP	PRJNA1533848_HIP_CPP	HIP	main	salmon	limma-voom	5	5			15918	0	0	0	0	1	
+HIP_withdrawal	PRJNA1533848_HIP_withdrawal	HIP	main	featurecounts	DESeq2	5	6			16861	0	0	0	0	1	
+HIP_withdrawal	PRJNA1533848_HIP_withdrawal	HIP	main	featurecounts	limma-voom	5	6			16861	0	0	0	0	0.988	
+HIP_withdrawal	PRJNA1533848_HIP_withdrawal	HIP	main	salmon	DESeq2	5	6			16072	2	2	0	2	3.03e-17	Gm6793, 4933409K07Rik
+HIP_withdrawal	PRJNA1533848_HIP_withdrawal	HIP	main	salmon	limma-voom	5	6			16072	2	2	0	2	0.000723	Gm6793, 4933409K07Rik
+PFC_CPP	PRJNA1533848_PFC_CPP	PFC	main	featurecounts	DESeq2	5	5			16714	2	0	2	2	0.00848	mt-Nd3, Tmem47
+PFC_CPP	PRJNA1533848_PFC_CPP	PFC	main	featurecounts	limma-voom	5	5			16714	0	0	0	0	0.704	
+PFC_CPP	PRJNA1533848_PFC_CPP	PFC	main	salmon	DESeq2	5	5			15899	1	0	1	1	0.00492	Tmem47
+PFC_CPP	PRJNA1533848_PFC_CPP	PFC	main	salmon	limma-voom	5	5			15899	0	0	0	0	0.681	
+PFC_withdrawal	PRJNA1533848_PFC_withdrawal	PFC	main	featurecounts	DESeq2	5	6			16820	0	0	0	0	0.144	
+PFC_withdrawal	PRJNA1533848_PFC_withdrawal	PFC	main	featurecounts	limma-voom	5	6			16820	0	0	0	0	0.765	
+PFC_withdrawal	PRJNA1533848_PFC_withdrawal	PFC	main	salmon	DESeq2	5	6			15957	5	1	4	5	0.00318	Gm4540, Naa80, Rpl37rt, Cacna1b, ENSMUSG00000121779
+PFC_withdrawal	PRJNA1533848_PFC_withdrawal	PFC	main	salmon	limma-voom	5	6			15957	0	0	0	0	0.735	
+mPFC_18d	PRJDB17923_mPFC_18d	PFC	main	featurecounts	DESeq2	6	6	sex		15120	3	3	0	3	3.36e-05	Fos, Arl4d, Tiparp
+mPFC_18d	PRJDB17923_mPFC_18d	PFC	main	featurecounts	limma-voom	6	6	sex		15120	0	0	0	0	0.118	
+mPFC_18d	PRJDB17923_mPFC_18d	PFC	main	salmon	DESeq2	6	6	sex		15378	3	3	0	3	4.63e-05	Fos, Arl4d, Tiparp
+mPFC_18d	PRJDB17923_mPFC_18d	PFC	main	salmon	limma-voom	6	6	sex		15378	0	0	0	0	0.18	
+FCX_nicotine	PRJNA1175674_FCX_nicotine	PFC	main	featurecounts	DESeq2	12	8	pregnancy+flowcell		16920	0	0	0	0	1	
+FCX_nicotine	PRJNA1175674_FCX_nicotine	PFC	main	featurecounts	limma-voom	12	8	pregnancy+flowcell		16920	0	0	0	0	1	
+FCX_nicotine	PRJNA1175674_FCX_nicotine	PFC	main	salmon	DESeq2	12	8	pregnancy+flowcell		16621	0	0	0	0	0.299	
+FCX_nicotine	PRJNA1175674_FCX_nicotine	PFC	main	salmon	limma-voom	12	8	pregnancy+flowcell		16621	0	0	0	0	0.999	
+FCX_nicotine_all	PRJNA1175674_FCX_nicotine	PFC	sensitivity	featurecounts	DESeq2	12	11	pregnancy+flowcell		16682	0	0	0	0	0.27	
+FCX_nicotine_all	PRJNA1175674_FCX_nicotine	PFC	sensitivity	featurecounts	limma-voom	12	11	pregnancy+flowcell		16682	0	0	0	0	0.595	
+FCX_nicotine_all	PRJNA1175674_FCX_nicotine	PFC	sensitivity	salmon	DESeq2	12	11	pregnancy+flowcell		16415	0	0	0	0	0.221	
+FCX_nicotine_all	PRJNA1175674_FCX_nicotine	PFC	sensitivity	salmon	limma-voom	12	11	pregnancy+flowcell		16415	0	0	0	0	0.601	
+FCX_smoking	PRJNA1175674_FCX_smoking	PFC	main	featurecounts	DESeq2	10	12	pregnancy+flowcell		16454	0	0	0	0	1	
+FCX_smoking	PRJNA1175674_FCX_smoking	PFC	main	featurecounts	limma-voom	10	12	pregnancy+flowcell		16454	0	0	0	0	1	
+FCX_smoking	PRJNA1175674_FCX_smoking	PFC	main	salmon	DESeq2	10	12	pregnancy+flowcell		16221	1	1	0	1	0.00088	Gm2436
+FCX_smoking	PRJNA1175674_FCX_smoking	PFC	main	salmon	limma-voom	10	12	pregnancy+flowcell		16221	0	0	0	0	1	
+FCX_smoking_all	PRJNA1175674_FCX_smoking	PFC	sensitivity	featurecounts	DESeq2	12	12	pregnancy+flowcell		16397	0	0	0	0	1	
+FCX_smoking_all	PRJNA1175674_FCX_smoking	PFC	sensitivity	featurecounts	limma-voom	12	12	pregnancy+flowcell		16397	0	0	0	0	1	
+FCX_smoking_all	PRJNA1175674_FCX_smoking	PFC	sensitivity	salmon	DESeq2	12	12	pregnancy+flowcell		16144	0	0	0	0	0.18	
+FCX_smoking_all	PRJNA1175674_FCX_smoking	PFC	sensitivity	salmon	limma-voom	12	12	pregnancy+flowcell		16144	0	0	0	0	1	
+PFC_WT	PRJNA873087_PFC_WT	PFC	main	featurecounts	DESeq2	4	4			16174	132	76	56	200	9.52e-213	Xist, Ddx3y, Eif2s3y, Kdm5d, Eif2s3x, Serpinb6a, Gm28800, Uty, Klf4, Per2
+PFC_WT	PRJNA873087_PFC_WT	PFC	main	featurecounts	limma-voom	4	4			16174	66	32	34	118	3.53e-10	Uty, Xist, Kdm5d, Eif2s3y, Ddx3y, Gm29650, Eif2s3x, Serpinb6a, Npas4, Gabra2
+PFC_WT	PRJNA873087_PFC_WT	PFC	main	salmon	DESeq2	4	4			15900	131	77	54	198	7.73e-162	Xist, Ddx3y, Eif2s3y, Kdm5d, Eif2s3x, Serpinb6a, Gm28800, Uty, Klf4, Per2
+PFC_WT	PRJNA873087_PFC_WT	PFC	main	salmon	limma-voom	4	4			15900	39	19	20	68	8.7e-08	Uty, Kdm5d, Xist, Eif2s3y, Eif2s3x, Ddx3y, Gm29650, Serpinb6a, Npas4, Gabra2
+PFC_DKO	PRJNA873087_PFC_DKO	PFC	apart: nicotine within an AD model	featurecounts	DESeq2	3	4	sex		16766	58	36	22	96	5.65e-18	4833420G17Rik, Dbp, Atp1a3, Ciart, Col1a1, Cyp26b1, Lrrk2, mt-Rnr2, Pxdn, Per3
+PFC_DKO	PRJNA873087_PFC_DKO	PFC	apart: nicotine within an AD model	featurecounts	limma-voom	3	4	sex		16766	12	10	2	27	2.5e-05	4833420G17Rik, Gm6334, Atp1a3, Dbp, ENSMUSG00000095041, mt-Rnr2, Gm14267, Ciart, Pxdn, Ftx
+PFC_DKO	PRJNA873087_PFC_DKO	PFC	apart: nicotine within an AD model	salmon	DESeq2	3	4	sex		16454	54	34	20	95	1.82e-18	4833420G17Rik, Dbp, Atp1a3, Ciart, mt-Rnr2, Ftx, Gm10359, Lrrk2, Cyp26b1, Per1
+PFC_DKO	PRJNA873087_PFC_DKO	PFC	apart: nicotine within an AD model	salmon	limma-voom	3	4	sex		16454	4	1	3	8	0.000131	4833420G17Rik, Gm9794, Gm15429, ENSMUSG00000121675
+HIP_APPPS1	PRJNA342656_HIP_APPPS1	HIP	apart: nicotine within an AD model	featurecounts	DESeq2	6	6	age		17898	36	22	14	75	2.29e-12	Plin4, Hif3a, Gjb6, Npas4, 1700016P03Rik, Ezr, Fos, Xdh, Egr2, Igfbpl1
+HIP_APPPS1	PRJNA342656_HIP_APPPS1	HIP	apart: nicotine within an AD model	featurecounts	limma-voom	6	6	age		17898	2	2	0	5	0.0156	Plin4, Hif3a
+HIP_APPPS1	PRJNA342656_HIP_APPPS1	HIP	apart: nicotine within an AD model	salmon	DESeq2	6	6	age		17104	37	25	12	76	2.36e-11	Plin4, Hif3a, Gjb6, Npas4, Ezr, Fos, Rnaset2a, Xdh, Egr2, Igfbpl1
+HIP_APPPS1	PRJNA342656_HIP_APPPS1	HIP	apart: nicotine within an AD model	salmon	limma-voom	6	6	age		17104	1	1	0	3	0.0408	Plin4
+HIP_APPPS1_7mo	PRJNA342656_HIP_APPPS1	HIP	apart: per age	featurecounts	DESeq2	3	3			17435	87	41	46	125	8.13e-51	Plin4, Egr2, Egr1, Fos, Xdh, Hif3a, Tekt4, Arc, Agt, Lcn2
+HIP_APPPS1_7mo	PRJNA342656_HIP_APPPS1	HIP	apart: per age	featurecounts	limma-voom	3	3			17435	1	1	0	4	0.00543	Plin4
+HIP_APPPS1_7mo	PRJNA342656_HIP_APPPS1	HIP	apart: per age	salmon	DESeq2	3	3			17074	80	41	39	112	5.11e-44	Plin4, Egr2, Egr1, Fos, Xdh, Hif3a, Arc, Tekt4, Trib2, Erdr1y
+HIP_APPPS1_7mo	PRJNA342656_HIP_APPPS1	HIP	apart: per age	salmon	limma-voom	3	3			17074	1	1	0	1	0.0192	Plin4
+HIP_APPPS1_18mo	PRJNA342656_HIP_APPPS1	HIP	apart: per age	featurecounts	DESeq2	3	3			18154	53	31	22	65	2.97e-59	Rpl26, Tmem181c-ps, Gm15772, Scg5, Plin4, Tdg, P4ha3, Trim12a, Dio2, Fndc1
+HIP_APPPS1_18mo	PRJNA342656_HIP_APPPS1	HIP	apart: per age	featurecounts	limma-voom	3	3			18154	8	5	3	18	8.42e-05	Rpl26, Gm15772, Tmem181c-ps, Scg5, Gm36684, Trim12a, AA465934, P4ha3
+HIP_APPPS1_18mo	PRJNA342656_HIP_APPPS1	HIP	apart: per age	salmon	DESeq2	3	3			17126	62	40	22	78	7.73e-58	Rpl26, Gm15772, Scg5, Tmem181c-ps, Tdg, Gm3055, Gm36684, Zfp969, Plin4, P4ha3
+HIP_APPPS1_18mo	PRJNA342656_HIP_APPPS1	HIP	apart: per age	salmon	limma-voom	3	3			17126	11	7	4	13	0.000289	Rpl26, Gm15772, Scg5, Tmem181c-ps, Gm12397, Gm45713, Gm36684, Trim12a, Gm3055, Gm32687
+HIP_APPPS1_no7M2	PRJNA342656_HIP_APPPS1	HIP	apart: sensitivity	featurecounts	DESeq2	6	5	age		18158	56	36	20	79	1.49e-07	Hif3a, Gjb6, Plin4, Npas4, Ezr, 1700016P03Rik, Prodh, Mertk, Junb, Abcc4
+HIP_APPPS1_no7M2	PRJNA342656_HIP_APPPS1	HIP	apart: sensitivity	featurecounts	limma-voom	6	5	age		18158	0	0	0	6	0.0648	
+HIP_APPPS1_no7M2	PRJNA342656_HIP_APPPS1	HIP	apart: sensitivity	salmon	DESeq2	6	5	age		17316	54	38	16	85	2.67e-07	Hif3a, Gjb6, Plin4, Npas4, Ezr, Xdh, Rnaset2a, Abcc4, Junb, Mertk
+HIP_APPPS1_no7M2	PRJNA342656_HIP_APPPS1	HIP	apart: sensitivity	salmon	limma-voom	6	5	age		17316	0	0	0	0	0.111	
