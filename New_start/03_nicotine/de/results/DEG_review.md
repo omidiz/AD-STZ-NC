@@ -22,3 +22,11 @@ Reading: in the wild-type hippocampus and prefrontal cortex the public nicotine 
 are immediate-early genes (time since the last dose) or follow sex and time-of-day differences between groups. Single studies with 5-12
 animals per group are underpowered for small effects; the next planned step (signatures: combining the studies of one tissue) tests
 whether consistent small changes add up across studies.
+
+## FDR 0.05 v 0.10 (researcher's question of 2026-11-19)
+
+No fold-change filter was used at any point (DEG = adjusted p only). Raising the threshold from FDR 0.05 to 0.10 changes nothing in the
+nine wild-type nicotine analyses (STAR + DESeq2: 0, 0, 2, 0, 3, 0, 0 stay 0, 0, 2, 0, 3, 0, 0; same in the other three methods);
+it changes only the three analyses whose DEG follow sex, time of day or age (PRJNA873087 WT 132 -> 200, DKO 58 -> 96, APP/PS1 36 -> 75).
+The raw p-value distributions show why: in the hippocampus, smokingMouse and PRJDB17923 fewer genes have p < 0.05 than chance alone
+gives; in PRJNA1533848 PFC there is a small excess at p < 0.001 (31 and 51 genes v 17 expected), which reaches FDR < 0.2 for 8-9 genes.

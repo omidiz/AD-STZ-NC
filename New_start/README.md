@@ -122,3 +122,5 @@
 - ج. بقیهٔ نمونه‌ها همه می‌مانند (PRJDB17923، PRJNA1533848 با NW4، PRJNA873087).
 
 مرحلهٔ DEG (`de/`): ۱۵ تحلیل (`de_analyses.tsv`)، هر کدام با دو جدول شمارش (STAR + featureCounts، salmon) و دو روش (DESeq2، limma-voom). ژن‌ها با filterByExpr؛ DEG یعنی FDR کمتر از ۰٫۰۵ (بدون آستانهٔ log2FC). نتیجهٔ اصلی: STAR + featureCounts با DESeq2؛ سه ترکیب دیگر برای سنجش پایداری. اجرا در Kaggle با `ROLE=de`.
+
+- تصمیم ۱۹ نوامبر: آستانهٔ DEG بدون فیلتر log2FC؛ FDR < ۰٫۰۵ آستانهٔ اصلی و FDR < ۰٫۱۰ برای فهرست اکتشافی. در ۹ تحلیل نیکوتینِ موش سالم، FDR < ۰٫۱۰ هیچ ژن تازه‌ای اضافه نکرد (جزئیات در `de/results/DEG_review.md`).
