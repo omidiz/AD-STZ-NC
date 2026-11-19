@@ -1,0 +1,29 @@
+{
+ "Run": "SRR40811368",
+ "Sample": "NW2_PFC",
+ "Comparison": "PRJNA1533848_PFC_withdrawal",
+ "Layout": "PAIRED",
+ "Started": "2026-11-19 04:50",
+ "Download_min": 35.9,
+ "Reads_in": 44686564,
+ "Reads_after_fastp": 44686338,
+ "Q30_after": 0.89628,
+ "Duplication": 0.0174,
+ "Adapter_trimmed_reads": 2805391,
+ "Fastp_min": 6.1,
+ "Salmon_mapping_rate": 87.84,
+ "Library_type": "IU",
+ "Salmon_min": 14.4,
+ "STAR_unique_pct": 93.33,
+ "STAR_multi_pct": 4.87,
+ "featureCounts_strand": 0,
+ "featureCounts_assigned_pct": 79.33,
+ "featureCounts_assigned": 18451553,
+ "STAR_featureCounts_min": 47.2,
+ "Total_min": 103.6,
+ "Finished": "2026-11-19 06:34",
+ "Versions": {
+  "STAR": "2.7.11b",
+  "salmon": "salmon 1.10.0"
+ }
+}
