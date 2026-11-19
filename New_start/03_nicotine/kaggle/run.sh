@@ -66,6 +66,15 @@ case "${ROLE:-}" in
     mkdir -p New_start/03_nicotine/results/logs; cp "$LOG/qc.log" "$LOG/smokingmouse.log" New_start/03_nicotine/results/logs/ 2>/dev/null
     push "Nicotine stage (Kaggle): count tables per comparison and quality-control report" \
       New_start/03_nicotine/results/counts New_start/03_nicotine/results/qc New_start/03_nicotine/results/logs ;;
-  *) echo "set ROLE to index_star, index_salmon, quant or qc"; exit 1 ;;
+  de)
+    step "R (DESeq2, edgeR, limma)"; bash New_start/03_nicotine/de/setup_r.sh 2>&1 | tee "$LOG/de_setup.log" | tail -4
+    step "differential expression: DESeq2 and limma-voom on both count tables"
+    /kaggle/temp/renv_de/bin/Rscript New_start/03_nicotine/de/run_de.R 2>&1 | tee "$LOG/de.log" | tail -70
+    step "DEG report"; pip install -q openpyxl > /dev/null 2>&1
+    python New_start/03_nicotine/de/summarize_de.py 2>&1 | tee "$LOG/de_report.log" | tail -40
+    mkdir -p New_start/03_nicotine/de/results/logs; cp "$LOG"/de*.log New_start/03_nicotine/de/results/logs/ 2>/dev/null
+    push "Nicotine stage (Kaggle): differential expression (DESeq2, limma-voom; STAR and salmon counts) and DEG report" \
+      New_start/03_nicotine/de/results ;;
+  *) echo "set ROLE to index_star, index_salmon, quant, qc or de"; exit 1 ;;
 esac
 step "done"
