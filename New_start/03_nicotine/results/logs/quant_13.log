@@ -1,0 +1,15 @@
+20:55:40 STAR index: /kaggle/input/datasets/omidiz/nic-index-star-d/star_index/idx | salmon index: /kaggle/input/datasets/omidiz/nic-index-salmon-d/salmon_index/idx | GTF: ['/kaggle/input/datasets/omidiz/nic-index-star-d/star_index/genes.gtf'] | tx2gene: ['/kaggle/temp/AD-STZ-NC/New_start/03_nicotine/results/tx2gene.tsv.gz']
+20:55:47 shard 13: 7 samples, 7 to do; budget 11.2 h; 4 CPUs
+20:55:47 SRR21187844 (DKO-B-1, PRJNA873087_PFC_DKO, 2.6 GB)
+22:08:00    SRR21187844 done in 72.1 min (salmon 90.02 %, STAR unique 92.4 %, assigned 81.42 %, ISR); push exit 0
+22:08:00 SRR21187855 (WT-N-1, PRJNA873087_PFC_WT, 2.8 GB)
+22:14:04    download attempt 1 failed or MD5 mismatch: https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR211/055/SRR21187855/SRR21187855_2.fastq.gz
+23:25:30    SRR21187855 done in 77.4 min (salmon 88.9 %, STAR unique 92.22 %, assigned 79.98 %, ISR); push exit 0
+23:25:31 SRR31063087 (FC32, PRJNA1175674_FCX_smoking, 4.8 GB)
+01:25:53    SRR31063087 done in 120.3 min (salmon 90.58 %, STAR unique 90.75 %, assigned 78.7 %, ISR); push exit 0
+01:25:53 SRR31063108 (4059, PRJNA1175674_FCX_nicotine, 5.3 GB)
+03:38:28    SRR31063108 done in 132.5 min (salmon 90.28 %, STAR unique 90.01 %, assigned 77.14 %, ISR); push exit 0
+03:38:28 SRR40811321 (SW1_HIP, PRJNA1533848_HIP_withdrawal, 5.7 GB)
+05:37:54    SRR40811321 done in 119.3 min (salmon 88.31 %, STAR unique 93.26 %, assigned 80.06 %, IU); push exit 0
+05:37:54 time budget reached (8.7 h used): SRR40811330 and later samples left for the next run
+05:37:54 finished: 5 of 7 samples of shard 13 done; left: ['SRR40811330', 'SRR4238598']; failed in this run: []
