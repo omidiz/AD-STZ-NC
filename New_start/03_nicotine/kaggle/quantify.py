@@ -138,6 +138,7 @@ def one(row, star_idx, salmon_idx, gtf, tx2gene):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--shard", type=int, required=True); ap.add_argument("--hours", type=float, default=11.2)
+    ap.add_argument("--round", type=int, default=1, help="2: the samples left after round 1, spread again over the 19 notebooks (runs.tsv, Shard_round2)")
     a = ap.parse_args()
     star_idx = find_index("SAindex"); salmon_idx = find_index("versionInfo.json")
     gtf = glob.glob("/kaggle/input/**/genes.gtf", recursive=True)
@@ -151,14 +152,15 @@ def main():
         log("an index is missing: add the two index outputs or datasets as Input (Add Input)"); return 1
     tx2gene = pd.read_csv(tx[0], sep="\t", header=None, names=["tx", "gene"]).set_index("tx").gene
     runs = pd.read_csv(os.path.join(HERE, "runs.tsv"), sep="\t", dtype=str)
-    mine = runs[runs.Shard.astype(int) == a.shard]
+    col = "Shard_round2" if a.round == 2 else "Shard"
+    mine = runs[runs[col].fillna("").astype(str) == str(a.shard)]
     subprocess.run(["git", "-C", REPO, "pull", "-q", "--rebase", "origin", BRANCH])
     todo = [r for r in mine.itertuples() if not os.path.exists(os.path.join(RES, r.Run, "qc.json"))]
     log(f"shard {a.shard}: {len(mine)} samples, {len(todo)} to do; budget {a.hours} h; {os.cpu_count()} CPUs")
     times, failed = [], []
     for r in todo:
         spent = (time.time() - START) / 3600
-        need = 1.3 * (max(times) if times else 75) / 60
+        need = 1.15 * (sorted(times)[len(times) // 2] if times else 120) / 60   # median time of this run's samples (120 min before the first)
         if spent + need > a.hours:
             log(f"time budget reached ({spent:.1f} h used): {r.Run} and later samples left for the next run"); break
         log(f"{r.Run} ({r.Sample}, {r.Comparison}, {int(r.bytes) / 1e9:.1f} GB)")

@@ -55,9 +55,9 @@ case "${ROLE:-}" in
       New_start/03_nicotine/results/logs/index_salmon.log New_start/03_nicotine/results/tx2gene.tsv.gz ;;
   quant)
     step "counting, shard ${SHARD:?set SHARD=0..18}"
-    PATH=/kaggle/temp/tools/bin:/kaggle/temp/tenv/bin:$PATH python $K/quantify.py --shard "$SHARD" --hours "${HOURS:-11.2}" 2>&1 | tee "$LOG/quant_$SHARD.log" | tail -40
-    mkdir -p New_start/03_nicotine/results/logs; tail -n 400 "$LOG/quant_$SHARD.log" > New_start/03_nicotine/results/logs/quant_$SHARD.log
-    push "Nicotine stage (Kaggle): counting log of shard $SHARD" New_start/03_nicotine/results/logs/quant_$SHARD.log ;;
+    PATH=/kaggle/temp/tools/bin:/kaggle/temp/tenv/bin:$PATH python $K/quantify.py --shard "$SHARD" --round "${ROUND:-1}" --hours "${HOURS:-11.2}" 2>&1 | tee "$LOG/quant_$SHARD.log" | tail -40
+    mkdir -p New_start/03_nicotine/results/logs; L=quant_${SHARD}${ROUND:+_round$ROUND}.log; tail -n 400 "$LOG/quant_$SHARD.log" > New_start/03_nicotine/results/logs/$L
+    push "Nicotine stage (Kaggle): counting log of shard $SHARD${ROUND:+, round $ROUND}" New_start/03_nicotine/results/logs/$L ;;
   qc)
     step "count tables and quality control"; pip install -q scikit-learn > /dev/null 2>&1
     python $K/assemble_qc.py 2>&1 | tee "$LOG/qc.log" | tail -60
