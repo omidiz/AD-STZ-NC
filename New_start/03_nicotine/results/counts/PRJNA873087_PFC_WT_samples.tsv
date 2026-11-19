@@ -1,0 +1,9 @@
+Comparison	Group	Sample	Run	Animal	Sex	Age	Pregnancy	Genotype	Status	Reads_in	Reads_after_fastp	Q30_after	Duplication	Salmon_mapping_rate	Library_type	STAR_unique_pct	STAR_multi_pct	featureCounts_assigned_pct	featureCounts_assigned	Total_min	Xist_log2cpm	Ychr_log2cpm	Sex_from_data	Salmon_vs_featureCounts_rho	Median_corr	Flags
+PRJNA873087_PFC_WT	treated	WT-N-1	SRR21187855	WT-N-1	not in GEO (from data)	11 months		wild type	counted	50156678	50151826	1.0	0.22331	88.9	ISR	92.22	5.87	79.98	21090562	77.4	9.46	0.17	female	0.957	0.9935	
+PRJNA873087_PFC_WT	treated	WT-N-2	SRR21187854	WT-N-2	not in GEO (from data)	11 months		wild type	counted	47062306	47057486	1.0	0.221686	89.2	ISR	92.18	6.02	79.77	19800105	64.1	9.47	0.18	female	0.957	0.9947	
+PRJNA873087_PFC_WT	treated	WT-N-3	SRR21187853	WT-N-3	not in GEO (from data)	11 months		wild type	counted	46691828	46687136	1.0	0.216083	89.8	ISR	93.13	5.62	80.63	19873719	73.4	9.43	0.1	female	0.957	0.9953	
+PRJNA873087_PFC_WT	treated	WT-N-4	SRR21187852	WT-N-4	not in GEO (from data)	11 months		wild type	counted	47661846	47657258	1.0	0.223993	90.75	ISR	93.18	5.5	81.63	20496182	58.8	9.07	0.12	female	0.958	0.9931	
+PRJNA873087_PFC_WT	control	WT-B-1	SRR21187851	WT-B-1	not in GEO (from data)	11 months		wild type	counted	48295914	48290846	1.0	0.216195	90.37	ISR	93.36	5.55	81.02	20683682	73.5	0.52	4.96	male	0.957	0.9957	
+PRJNA873087_PFC_WT	control	WT-B-2	SRR21187850	WT-B-2	not in GEO (from data)	11 months		wild type	counted	46614966	46609968	1.0	0.218786	90.27	ISR	93.16	5.76	80.62	19907507	56.7	0.93	4.8	male	0.957	0.995	
+PRJNA873087_PFC_WT	control	WT-B-3	SRR21187849	WT-B-3	not in GEO (from data)	11 months		wild type	counted	49072126	49067316	1.0	0.214347	91.2	ISR	93.55	5.35	82.04	21231539	76.7	1.27	4.88	male	0.957	0.9945	
+PRJNA873087_PFC_WT	control	WT-B-4	SRR21187848	WT-B-4	not in GEO (from data)	11 months		wild type	counted	46425372	46420852	1.0	0.210561	89.27	ISR	93.58	5.22	80.8	19740834	67.6	0.59	4.98	male	0.956	0.994	
