@@ -1,2 +1,23 @@
-20:33:36 STAR index: /kaggle/input/datasets/omidiz/nic-index-star-d/star_index/idx | salmon index: /kaggle/input/datasets/omidiz/nic-index-salmon-d/salmon_index/idx | GTF: ['/kaggle/input/datasets/omidiz/nic-index-star-d/star_index/genes.gtf'] | tx2gene: []
-20:33:36 an index is missing: add the Outputs of the two index notebooks as Input (Add Input -> Your Work)
+20:49:09 STAR index: /kaggle/input/datasets/omidiz/nic-index-star-d/star_index/idx | salmon index: /kaggle/input/datasets/omidiz/nic-index-salmon-d/salmon_index/idx | GTF: ['/kaggle/input/datasets/omidiz/nic-index-star-d/star_index/genes.gtf'] | tx2gene: ['/kaggle/temp/AD-STZ-NC/New_start/03_nicotine/results/tx2gene.tsv.gz']
+20:49:10 shard 6: 8 samples, 8 to do; budget 11.2 h; 4 CPUs
+20:49:10 DRR544689 (D1_Female_18days_Nicotine, PRJDB17923_mPFC_18d, 1.3 GB)
+21:18:07    DRR544689 done in 28.9 min (salmon 92.5 %, STAR unique 89.59 %, assigned 74.64 %, SR); push exit 0
+21:18:07 DRR544694 (D6_Female_18days_Saline, PRJDB17923_mPFC_18d, 1.1 GB)
+21:42:04    DRR544694 done in 23.9 min (salmon 94.08 %, STAR unique 91.78 %, assigned 78.98 %, SR); push exit 0
+21:42:04 SRR21187847 (DKO-N-1, PRJNA873087_PFC_DKO, 2.7 GB)
+22:44:24    SRR21187847 done in 62.3 min (salmon 89.24 %, STAR unique 93.04 %, assigned 80.72 %, ISR); push exit 0
+22:44:24 SRR31063130 (FC1P2, PRJNA1175674_FCX_smoking, 4.7 GB)
+00:10:34    SRR31063130 done in 86.1 min (salmon 89.96 %, STAR unique 89.38 %, assigned 77.12 %, ISR); push exit 0
+00:10:34 SRR31063182 (FC2P4, PRJNA1175674_FCX_smoking, 5.3 GB)
+01:45:53    SRR31063182 done in 95.2 min (salmon 89.92 %, STAR unique 89.17 %, assigned 75.6 %, ISR); push exit 0
+01:45:54 SRR31063223 (FE2P1, PRJNA1175674_FCX_smoking, 6.4 GB)
+01:51:14    download attempt 1 failed or MD5 mismatch: https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR310/023/SRR31063223/SRR31063223_2.fastq.gz
+01:53:12    download attempt 2 failed or MD5 mismatch: https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR310/023/SRR31063223/SRR31063223_2.fastq.gz
+03:49:53    SRR31063223 done in 123.9 min (salmon 91.87 %, STAR unique 90.22 %, assigned 78.43 %, ISR); push exit 0
+03:49:53 SRR40811370 (NW2_HIP, PRJNA1533848_HIP_withdrawal, 5.7 GB)
+03:54:56    download attempt 1 failed or MD5 mismatch: https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR408/070/SRR40811370/SRR40811370_2.fastq.gz
+05:17:24    SRR40811370 done in 87.4 min (salmon 87.99 %, STAR unique 93.09 %, assigned 78.85 %, IU); push exit 0
+05:17:25 SRR40811392 (SW6_HIP, PRJNA1533848_HIP_withdrawal, 5.5 GB)
+05:21:04    download attempt 1 failed or MD5 mismatch: https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR408/092/SRR40811392/SRR40811392_2.fastq.gz
+06:37:11    SRR40811392 done in 79.7 min (salmon 86.97 %, STAR unique 93.64 %, assigned 78.28 %, IU); push exit 0
+06:37:11 finished: 8 of 8 samples of shard 6 done; left: []; failed in this run: []
