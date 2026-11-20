@@ -18,6 +18,7 @@ Notes:
 - Adapters were present in every project; the largest share in smokingMouse (about 40 % of the reads, i.e. many inserts shorter than
   151 bp; mean length 151 -> 139 bp after trimming). Trimming removed few reads (0-5 %), so it did not discard a large part of any library.
 - PRJNA873087: Q30 = 100 % and a mean read length below 150 before trimming: the deposited reads were already filtered and trimmed
-  ("clean data" of the sequencing provider, with re-coded quality values).
+  ("clean data" of the sequencing provider). Every base has quality 30, i.e. the quality values were replaced by one fixed value
+  before the upload, so the per-position quality of this project cannot be judged.
 - PRJNA1533848 carries MGI/BGI adapters although the instrument in SRA is "Illumina NovaSeq 6000"; fastp detected and removed them.
 - Lowest retention: PRJNA342656 (oldest data, HiSeq 2000): 94.8-97.7 % of reads kept.
