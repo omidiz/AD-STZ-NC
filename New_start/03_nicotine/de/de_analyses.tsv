@@ -1,8 +1,8 @@
 Analysis	Comparison	Set	Covariates	Leave_out	Note	Tissue
 HIP_CPP	PRJNA1533848_HIP_CPP	main			all male	HIP
-HIP_withdrawal	PRJNA1533848_HIP_withdrawal	main			all male (NW4 kept)	HIP
+HIP_withdrawal	PRJNA1533848_HIP_withdrawal	removed (supervisor 2026-11-22: only nicotine v its own control)			all male (NW4 kept)	HIP
 PFC_CPP	PRJNA1533848_PFC_CPP	main			all male	PFC
-PFC_withdrawal	PRJNA1533848_PFC_withdrawal	main			all male (NW4 kept)	PFC
+PFC_withdrawal	PRJNA1533848_PFC_withdrawal	removed (supervisor 2026-11-22: only nicotine v its own control)			all male (NW4 kept)	PFC
 mPFC_18d	PRJDB17923_mPFC_18d	main	sex		3 males + 3 females per group	PFC
 FCX_nicotine	PRJNA1175674_FCX_nicotine	main	pregnancy+flowcell	4053,4060,4063	QC decision a	PFC
 FCX_nicotine_all	PRJNA1175674_FCX_nicotine	sensitivity	pregnancy+flowcell		all samples	PFC

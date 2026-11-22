@@ -7,7 +7,8 @@ Pages of the PDF:
   3  all samples of the project, coloured by tissue (check that the tissues separate)
   4  the 10 genes with the largest loadings on PC1 and PC2 of each plot of pages 1 and 2
 Output: results/qc/pca_<project>/<project>_PCA.pdf, one PNG per plot, pca_coordinates.tsv, pca_top_genes.tsv
-Run:    python New_start/03_nicotine/kaggle/pca_project.py PRJNA1533848"""
+Run:    python New_start/03_nicotine/kaggle/pca_project.py PRJNA1533848 [CPP]
+        (optional 2nd argument: keep only that experiment; output then in results/qc/pca_<project>_<experiment>/)"""
 import os
 import sys
 
@@ -21,13 +22,15 @@ from pydeseq2.dds import DeseqDataSet
 from pydeseq2.default_inference import DefaultInference
 
 PROJ = sys.argv[1] if len(sys.argv) > 1 else "PRJNA1533848"
+EXP = sys.argv[2] if len(sys.argv) > 2 else ""
 NIC = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CNT = os.path.join(NIC, "results", "counts")
-OUT = os.path.join(NIC, "results", "qc", f"pca_{PROJ}"); os.makedirs(OUT, exist_ok=True)
+OUT = os.path.join(NIC, "results", "qc", f"pca_{PROJ}" + (f"_{EXP}" if EXP else "")); os.makedirs(OUT, exist_ok=True)
 G = pd.read_csv(os.path.join(NIC, "results", "genes.tsv.gz"), sep="\t", dtype=str).set_index("gene_id").gene_name
 NTOP = 500
 
-comps = sorted(f[:-len("_samples.tsv")] for f in os.listdir(CNT) if f.startswith(PROJ + "_") and f.endswith("_samples.tsv"))
+comps = sorted(f[:-len("_samples.tsv")] for f in os.listdir(CNT) if f.startswith(PROJ + "_") and f.endswith("_samples.tsv")
+               and (not EXP or f[:-len("_samples.tsv")].endswith("_" + EXP)))
 S, C = [], []
 for c in comps:
     s = pd.read_csv(os.path.join(CNT, f"{c}_samples.tsv"), sep="\t", dtype=str)
@@ -73,7 +76,8 @@ def draw(ax, runs, title, colour_by="Label"):
 
 
 coords, tops = [], []
-pdf = PdfPages(os.path.join(OUT, f"{PROJ}_PCA.pdf"))
+TAG = PROJ + (f"_{EXP}" if EXP else "")
+pdf = PdfPages(os.path.join(OUT, f"{TAG}_PCA.pdf"))
 note = (f"{PROJ}. Counts: STAR 2.7.11b + featureCounts (GRCm39, Ensembl 112). Transformation: DESeq2 variance stabilising transformation "
         f"(blind), the {NTOP} most variable genes, PCA on centred values (as DESeq2 plotPCA).")
 
@@ -94,23 +98,27 @@ def add_top(name, var, load):
 tis = sorted(S.Tissue.unique())
 fig, axs = plt.subplots(1, len(tis), figsize=(6.2 * len(tis), 5.4), squeeze=False)
 for ax, t in zip(axs[0], tis):
-    runs = list(S.index[S.Tissue == t]); pc, var, load = draw(ax, runs, f"{PROJ}: {t}, all samples")
-    coords.append(pc.assign(Plot=f"{t}_all")); add_top(f"{t}, all samples", var, load)
-fig.suptitle(f"{PROJ}: PCA per tissue (both experiments)", fontsize=11, weight="bold"); save(fig, f"{PROJ}_PCA_per_tissue")
-# page 2: each analysed comparison
-n = len(comps); ncol = 2; nrow = int(np.ceil(n / ncol))
+    runs = list(S.index[S.Tissue == t]); pc, var, load = draw(ax, runs, f"{PROJ}: {t}, " + (f"{EXP} (nicotine v saline)" if EXP else "all samples"))
+    coords.append(pc.assign(Plot=f"{t}_all")); add_top(f"{t}, " + (EXP or "all samples"), var, load)
+fig.suptitle(f"{PROJ}: PCA per tissue" + (f", {EXP} samples only" if EXP else " (all experiments)"), fontsize=11, weight="bold")
+save(fig, f"{TAG}_PCA_per_tissue")
+# page 2: each analysed comparison (with one experiment it equals page 1: skipped)
+n = len(comps) if not EXP else 0; ncol = 2; nrow = max(1, int(np.ceil(n / ncol)))
 fig, axs = plt.subplots(nrow, ncol, figsize=(12.4, 5.2 * nrow), squeeze=False)
-for ax, c in zip(axs.flat, comps):
+for ax, c in zip(axs.flat, comps[:n]):
     t, e = c[len(PROJ) + 1:].split("_", 1)
     runs = list(S.index[(S.Tissue == t) & (S.Experiment == e)]); pc, var, load = draw(ax, runs, f"{c}")
     coords.append(pc.assign(Plot=c)); add_top(c, var, load)
 for ax in list(axs.flat)[n:]:
     ax.axis("off")
-fig.suptitle(f"{PROJ}: PCA of each comparison analysed for DEG", fontsize=11, weight="bold"); save(fig, f"{PROJ}_PCA_per_comparison")
+if n:
+    fig.suptitle(f"{PROJ}: PCA of each comparison analysed for DEG", fontsize=11, weight="bold"); save(fig, f"{TAG}_PCA_per_comparison")
+else:
+    plt.close(fig)
 # page 3: whole project by tissue
 fig, ax = plt.subplots(figsize=(7.5, 6))
-pc, var, _ = draw(ax, list(S.index), f"{PROJ}: all samples", colour_by="Tissue"); coords.append(pc.assign(Plot="all"))
-fig.suptitle(f"{PROJ}: PCA of all samples (tissue check)", fontsize=11, weight="bold"); save(fig, f"{PROJ}_PCA_all_samples")
+pc, var, _ = draw(ax, list(S.index), f"{PROJ}: all {EXP} samples".replace("  ", " "), colour_by="Tissue"); coords.append(pc.assign(Plot="all"))
+fig.suptitle(f"{PROJ}: PCA of all samples (tissue check)", fontsize=11, weight="bold"); save(fig, f"{TAG}_PCA_all_samples")
 # page 4: top genes
 T = pd.DataFrame(tops)
 fig, ax = plt.subplots(figsize=(11.7, 8.3)); ax.axis("off")

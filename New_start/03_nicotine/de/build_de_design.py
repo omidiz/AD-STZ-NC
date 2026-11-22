@@ -5,6 +5,8 @@ Decisions of the researcher (2026-11-19, after the QC report):
   b. PRJNA342656: all 12 samples; age as covariate (nicotine compared within each age); each age also on its own; one sensitivity
      analysis without 7M-2.
   c. all other samples kept (PRJDB17923, PRJNA1533848 incl. NW4, PRJNA873087).
+Decision of the supervisor (2026-11-22): PRJNA1533848 withdrawal samples (NW, SW) are not needed; only nicotine v its own control
+(CPP: N v S). The two withdrawal analyses are kept in the table with Set = "removed ..." and are not used further.
 Covariates fixed before any differential-expression result: sex where it varies and is not equal to the group (PRJDB17923, PRJNA873087
 DKO); none where it is constant or equal to the group (PRJNA1533848, PRJNA873087 WT); pregnancy + flowcell (smokingMouse); age
 (PRJNA342656). The R script drops a covariate only if the design is not of full rank, and reports it.
@@ -31,9 +33,9 @@ S.to_csv(NIC + "de/de_samples.tsv", sep="\t", index=False)
 OUT_SM_NIC = ["4053", "4060", "4063"]; OUT_SM_SMK = ["FE1P3", "FE3P2"]
 A = [  # id, comparison, analysis set, covariates, samples left out, note
     ("HIP_CPP", "PRJNA1533848_HIP_CPP", "main", "", "", "all male"),
-    ("HIP_withdrawal", "PRJNA1533848_HIP_withdrawal", "main", "", "", "all male (NW4 kept)"),
+    ("HIP_withdrawal", "PRJNA1533848_HIP_withdrawal", "removed (supervisor 2026-11-22: only nicotine v its own control)", "", "", "all male (NW4 kept)"),
     ("PFC_CPP", "PRJNA1533848_PFC_CPP", "main", "", "", "all male"),
-    ("PFC_withdrawal", "PRJNA1533848_PFC_withdrawal", "main", "", "", "all male (NW4 kept)"),
+    ("PFC_withdrawal", "PRJNA1533848_PFC_withdrawal", "removed (supervisor 2026-11-22: only nicotine v its own control)", "", "", "all male (NW4 kept)"),
     ("mPFC_18d", "PRJDB17923_mPFC_18d", "main", "sex", "", "3 males + 3 females per group"),
     ("FCX_nicotine", "PRJNA1175674_FCX_nicotine", "main", "pregnancy+flowcell", ",".join(OUT_SM_NIC), "QC decision a"),
     ("FCX_nicotine_all", "PRJNA1175674_FCX_nicotine", "sensitivity", "pregnancy+flowcell", "", "all samples"),
