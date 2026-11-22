@@ -1,0 +1,13 @@
+Plot	PC	Genes
+HIP, all samples	PC1 (52%)	Ttr (-), Clic6 (-), F5 (-), Tmem72 (-), Enpp2 (-), Slc4a5 (-), Mfrp (-), Kcne2 (-), Ace (-), Sulf1 (-)
+HIP, all samples	PC2 (19%)	Atp6-ps (-), Gm28437 (-), Gm28661 (-), mt-Co2 (-), mt-Co3 (-), mt-Atp6 (-), Gm29216 (-), Gm12715 (-), mt-Tp (+), Rn18s-rs5 (-)
+PFC, all samples	PC1 (53%)	Gm28437 (-), mt-Co3 (-), Atp6-ps (-), Gm29216 (-), Gm12715 (-), mt-Co2 (-), Gm28661 (-), Atp6v0c-ps2 (-), mt-Atp6 (-), mt-Tp (+)
+PFC, all samples	PC2 (12%)	Egr2 (+), Scn4b (-), Fosb (+), Ighm (-), Nr4a3 (+), Xist (+), Arc (+), Fos (+), Fosl2 (+), Sik1 (+)
+PRJNA1533848_HIP_CPP	PC1 (47%)	Ttr (-), Enpp2 (-), Clic6 (-), Tmem72 (-), F5 (-), Slc4a5 (-), Mfrp (-), Prlr (-), Kcne2 (-), Ace (-)
+PRJNA1533848_HIP_CPP	PC2 (28%)	Ttr (+), Ccdc88a (-), Ankrd12 (-), Kcnh7 (-), Phip (-), Arhgap5 (-), Fut9 (-), Dok6 (-), A230103L15Rik (-), Atrx (-)
+PRJNA1533848_HIP_withdrawal	PC1 (50%)	Ttr (+), Clic6 (+), F5 (+), Enpp2 (+), Tmem72 (+), Mfrp (+), Slc4a5 (+), Ace (+), Kcne2 (+), Sulf1 (+)
+PRJNA1533848_HIP_withdrawal	PC2 (25%)	Atp6-ps (-), Gm28437 (-), Ttr (+), mt-Co2 (-), Gm28661 (-), mt-Co3 (-), mt-Atp6 (-), Gm29216 (-), Gm12715 (-), mt-Tp (+)
+PRJNA1533848_PFC_CPP	PC1 (36%)	Ttr (-), mt-Tp (+), Gm28437 (-), Rn18s-rs5 (-), Gm12715 (-), mt-Nd4 (+), mt-Nd1 (+), mt-Co3 (-), mt-Nd5 (+), Gm29216 (-)
+PRJNA1533848_PFC_CPP	PC2 (24%)	Ttr (-), Tmem72 (-), Kl (-), Clic6 (-), Prlr (-), Slc4a5 (-), Folr1 (-), Cldn2 (-), Mfrp (-), Otx2 (-)
+PRJNA1533848_PFC_withdrawal	PC1 (53%)	Gm28437 (-), mt-Co3 (-), Atp6-ps (-), mt-Co2 (-), Gm28661 (-), mt-Atp6 (-), Gm29216 (-), Gm12715 (-), Atp6v0c-ps2 (-), Gm28439 (-)
+PRJNA1533848_PFC_withdrawal	PC2 (22%)	Scn4b (+), Xist (-), Ighm (+), Nnat (-), Inf2 (+), Syt2 (+), Nr4a3 (-), Slc24a2 (+), Egr2 (-), Col23a1 (-)
