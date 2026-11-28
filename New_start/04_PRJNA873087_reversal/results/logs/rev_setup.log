@@ -1,0 +1,2 @@
+install try 1 exit 0
+DESeq2 1.42.0 | apeglm 1.24.0 | edgeR 4.0.16 | fgsea 1.28.0 | msigdbr 7.5.1 | openxlsx 4.2.8 | ggplot2 3.5.2 | BiocParallel 1.36.0 | R version 4.3.3 (2024-02-29) 
