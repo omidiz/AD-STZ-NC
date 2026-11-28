@@ -5,6 +5,7 @@
 #   !ROLE=index_salmon bash /kaggle/temp/AD-STZ-NC/New_start/03_nicotine/kaggle/run.sh
 #   !ROLE=quant SHARD=0 bash /kaggle/temp/AD-STZ-NC/New_start/03_nicotine/kaggle/run.sh        (SHARD = 0 ... 18)
 #   !ROLE=qc bash /kaggle/temp/AD-STZ-NC/New_start/03_nicotine/kaggle/run.sh
+#   !ROLE=reversal bash /kaggle/temp/AD-STZ-NC/New_start/03_nicotine/kaggle/run.sh  (PRJNA873087 plan, New_start/04_PRJNA873087_reversal)
 # Roles:
 #   index_star    STAR genome index of GRCm39 (Ensembl 112), sparse suffix array so that it fits the 30 GB of a notebook;
 #                 written to /kaggle/working/star_index (the notebook's Output, added as Input to the counting notebooks)
@@ -75,6 +76,14 @@ case "${ROLE:-}" in
     mkdir -p New_start/03_nicotine/de/results/logs; cp "$LOG"/de*.log New_start/03_nicotine/de/results/logs/ 2>/dev/null
     push "Nicotine stage (Kaggle): differential expression (DESeq2, limma-voom; STAR and salmon counts) and DEG report" \
       New_start/03_nicotine/de/results ;;
-  *) echo "set ROLE to index_star, index_salmon, quant, qc or de"; exit 1 ;;
+  reversal)   # PRJNA873087: disease, nicotine and reversal genes (New_start/04_PRJNA873087_reversal; plan of 2026-11-28)
+    R4=New_start/04_PRJNA873087_reversal
+    step "R (DESeq2, apeglm, fgsea, msigdbr)"; bash $R4/setup_r.sh 2>&1 | tee "$LOG/rev_setup.log" | tail -4
+    step "models, lists, reversal, interaction, pathways"
+    /kaggle/temp/renv_rev/bin/Rscript $R4/run_reversal.R 2>&1 | tee "$LOG/reversal.log" | tail -60
+    step "STRING network"; python $R4/string_network.py 2>&1 | tee "$LOG/string.log" | tail -10
+    mkdir -p $R4/results/logs; cp "$LOG"/rev_setup.log "$LOG"/reversal.log "$LOG"/string.log /kaggle/temp/renv_rev_install_*.log $R4/results/logs/ 2>/dev/null
+    push "PRJNA873087 (Kaggle): disease, nicotine and reversal genes, interaction, pathways, STRING network" $R4/results ;;
+  *) echo "set ROLE to index_star, index_salmon, quant, qc, de or reversal"; exit 1 ;;
 esac
 step "done"
