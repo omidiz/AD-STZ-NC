@@ -84,6 +84,14 @@ case "${ROLE:-}" in
     step "STRING network"; python $R4/string_network.py 2>&1 | tee "$LOG/string.log" | tail -10
     mkdir -p $R4/results/logs; cp "$LOG"/rev_setup.log "$LOG"/reversal.log "$LOG"/string.log /kaggle/temp/renv_rev_install_*.log $R4/results/logs/ 2>/dev/null
     push "PRJNA873087 (Kaggle): disease, nicotine and reversal genes, interaction, pathways, STRING network" $R4/results ;;
-  *) echo "set ROLE to index_star, index_salmon, quant, qc, de or reversal"; exit 1 ;;
+  five)   # five-project stage (supervisor's instructions of 2026-12-01): count tables, DESeq2, one Excel file, one PCA file
+    F5=New_start/05_five_projects
+    step "R (DESeq2, edgeR, ggplot2)"; bash New_start/04_PRJNA873087_reversal/setup_r.sh 2>&1 | tee "$LOG/five_setup.log" | tail -4
+    step "count and sample tables"; python $F5/assemble_five.py 2>&1 | tee "$LOG/five_assemble.log"
+    step "DESeq2 and PCA"; /kaggle/temp/renv_rev/bin/Rscript $F5/run_five.R 2>&1 | tee "$LOG/five_de.log" | tail -30
+    step "Excel"; pip install -q openpyxl > /dev/null 2>&1; python $F5/make_excel.py 2>&1 | tee "$LOG/five_excel.log" | tail -5
+    mkdir -p $F5/results/logs; cp "$LOG"/five_*.log $F5/results/logs/ 2>/dev/null
+    push "Five-project stage (Kaggle): count tables, DESeq2, Excel file and PCA file" $F5/results $F5/work ;;
+  *) echo "set ROLE to index_star, index_salmon, quant, qc, de, reversal or five"; exit 1 ;;
 esac
 step "done"
