@@ -1,0 +1,29 @@
+{
+ "Run": "SRR32571105",
+ "Sample": "PFC_LPS_2",
+ "Comparison": "PRJNA1231526_PFC_LPS",
+ "Layout": "PAIRED",
+ "Started": "2026-12-01 12:07",
+ "Download_min": 23.5,
+ "Reads_in": 109029250,
+ "Reads_after_fastp": 106746820,
+ "Q30_after": 0.901746,
+ "Duplication": 0.189262,
+ "Adapter_trimmed_reads": 65512084,
+ "Fastp_min": 13.1,
+ "Salmon_mapping_rate": 92.03,
+ "Library_type": "ISF",
+ "Salmon_min": 30.3,
+ "STAR_unique_pct": 92.15,
+ "STAR_multi_pct": 5.13,
+ "featureCounts_strand": 1,
+ "featureCounts_assigned_pct": 82.95,
+ "featureCounts_assigned": 46126774,
+ "STAR_featureCounts_min": 93.0,
+ "Total_min": 159.9,
+ "Finished": "2026-12-01 14:47",
+ "Versions": {
+  "STAR": "2.7.11b",
+  "salmon": "salmon 1.10.0"
+ }
+}
