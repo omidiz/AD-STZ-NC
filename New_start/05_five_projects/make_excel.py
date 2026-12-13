@@ -117,6 +117,7 @@ with pd.ExcelWriter(R + "Five_projects_COUNT_DEG.xlsx", engine="openpyxl") as xw
              "PRJNA1177499: Saline_3 and Nicotine_2 removed (Nicotine_2 carries olfactory-epithelium genes: Omp, Stoml3, Cyp2g1); PCA and DEG redone on 3 v 3.",
              "PRJNA480998: PC1 of nicotine v control follows library quality (STAR unique %, r = -0.95), which differs between the groups: part of the DEG may be technical.",
              "PRJNA342656: age dominates (PC1 74%); 7M-2 lies between the ages.",
+             "PRJNA1177499 (after the revision): the 3 nicotine samples have about 3-fold lower striatal projection-neuron genes (Drd1, Ppp1r1b, Penk, Tac1, Gpr88, Rgs9) and higher cortical Slc17a7 than the saline samples: a dissection difference between the groups; many of the 444 DEG are these genes.",
              "GSE66451: one array per group: no statistical test is possible; Changed_2fold_no_test marks |log2FC| >= 1."]
     start = ws.max_row + 2
     for i, t in enumerate(notes):
