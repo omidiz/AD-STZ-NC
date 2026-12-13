@@ -25,6 +25,10 @@ printf 'connect-timeout = 30\nspeed-limit = 1000\nspeed-time = 180\nretry = 5\n'
 
 push() {  # push <message> <paths...>: commit the paths and push to the branch New (retries: 19 notebooks push to one branch)
   local msg=$1; shift
+  if [ -n "${NOPUSH:-}" ]; then   # no GitHub token: keep the outputs in the notebook's Output (/kaggle/working/outputs) instead
+    for p in "$@"; do [ -e "$p" ] && mkdir -p "/kaggle/working/outputs/$(dirname "$p")" && cp -r "$p" "/kaggle/working/outputs/$(dirname "$p")/"; done
+    echo "NOPUSH: outputs copied to /kaggle/working/outputs"; return 0
+  fi
   for p in "$@"; do [ -e "$p" ] && git add "$p"; done
   git diff --cached --quiet && return 0
   git commit -qm "$msg"
