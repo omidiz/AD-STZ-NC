@@ -1,4 +1,5 @@
-# Five-project stage (supervisor's final instructions, 2026-12-01), step 2 of the final notebook: DESeq2 for every comparison of the
+# Five-project stage (supervisor's final instructions, 2026-12-01; revised 2026-12-13: PRJNA873087 and PRJNA1231526 removed,
+# PRJNA1177499 without Saline_3 and Nicotine_2), step 2 of the final notebook: DESeq2 for every comparison of the
 # instructions and one PCA file. Input: work/counts_<project>.tsv.gz and work/samples_<project>.tsv (assemble_five.py).
 # Every comparison: the samples of its two groups only (all replicates, none left out), edgeR filterByExpr, DESeq2 Wald test,
 # log2 fold change (MLE) and Benjamini-Hochberg padj; Significant = padj < 0.05 and |log2FC| > 0.5 (criterion of 2026-11-28).
@@ -20,11 +21,8 @@ load_p <- function(p) {
 }
 # comparisons of the instructions: project, name, groups (numerator, denominator), region
 CMP <- list(
-  list("PRJNA873087", "WT-Nicotine vs WT-Water", "WT-Nicotine", "WT-Water", NA),
   list("PRJNA1177499", "Nicotine vs Saline (NAc)", "Nicotine", "Saline", NA),
   list("PRJNA480998", "Nicotine vs Control (NAc)", "Nicotine", "Control (TA)", NA),
-  list("PRJNA1231526", "Nicotine vs Saline (HIP)", "Nicotine", "Saline", "HIP"),
-  list("PRJNA1231526", "LPS vs Saline (PFC; not a nicotine comparison)", "LPS", "Saline", "PFC"),
   list("PRJNA342656", "7M-Nicotine vs 7M-Control", "7M-Nicotine", "7M-Control", NA),
   list("PRJNA342656", "18M-Nicotine vs 18M-Control", "18M-Nicotine", "18M-Control", NA),
   list("PRJNA342656", "18M-Control vs 7M-Control", "18M-Control", "7M-Control", NA),
@@ -70,12 +68,9 @@ SUM <- do.call(rbind, S); print(SUM, row.names = FALSE)
 write.table(SUM, file.path(OUT, "deg_summary.tsv"), sep = "\t", quote = FALSE, row.names = FALSE)
 
 # PCA file
-PCA <- list(list("PRJNA873087", NA, NULL, "PFC, WT-Nicotine and WT-Water (all 8 samples)"),
-            list("PRJNA1177499", NA, NULL, "NAc, nicotine and saline (all 8 samples)"),
+PCA <- list(list("PRJNA1177499", NA, NULL, "NAc, nicotine and saline (without Saline_3 and Nicotine_2)"),
             list("PRJNA480998", NA, NULL, "NAc, all 5 groups (all 24 samples)"),
             list("PRJNA480998", NA, c("Nicotine", "Control (TA)"), "NAc, nicotine and its control (the compared samples)"),
-            list("PRJNA1231526", "HIP", NULL, "hippocampus, nicotine and saline (all 12 samples)"),
-            list("PRJNA1231526", "PFC", NULL, "PFC, LPS and saline (all 8 samples; not a nicotine comparison)"),
             list("PRJNA342656", NA, NULL, "APP/PS1 hippocampus, 7 and 18 months (all 12 samples)"))
 pdf(file.path(OUT, "PCA_five_projects.pdf"), width = 8.5, height = 6)
 for (i in seq_along(PCA)) {

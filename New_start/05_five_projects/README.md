@@ -23,3 +23,13 @@ Steps:
    nicotine stage; outputs in `03_nicotine/results/samples/<run>/`).
 3. Kaggle final notebook: `ROLE=five` -> `assemble_five.py` (count and sample tables, sex from the data), `run_five.R` (DESeq2,
    PCA), `make_excel.py`. Outputs: `results/Five_projects_COUNT_DEG.xlsx`, `results/PCA_five_projects.pdf`.
+
+## Revision of 2026-12-13 (supervisor)
+- PRJNA873087 and PRJNA1231526 removed from the Excel file.
+- PRJNA1177499 without Saline_3 and Nicotine_2 (3 v 3); PCA and DEG redone.
+- Microarray series added, one sheet each, in this order:
+  - GSE181547 (NAc, C57BL/6J chronic nicotine v saline, 5 v 6);
+  - GSE66451 (LHb, MHb; 1 v 1, log2FC only);
+  - GSE6388 (neocortex and hippocampus, nicotine v saline, 6 v 6).
+  `prep_micro.py` (GEO series matrices), `micro.R` (limma, as GEO2R), `setup_micro.sh`.
+- PCA file: `results/PCA_all.pdf` (RNA-seq and microarray pages).

@@ -37,6 +37,8 @@ age = a.Sample.str.extract(r"^(\d+)M")[0] + "M"
 P["PRJNA342656"] = pd.DataFrame({"Run": a.Run, "Sample": a.Sample, "Region": "HIP",
                                  "Group": age + np.where(a.Sample.str.contains("Nic"), "-Nicotine", "-Control"), "Age": age})
 
+# supervisor, 2026-12-13: PRJNA1177499 without Saline_3 and Nicotine_2 (both apart in the PCA; Nicotine_2: olfactory-epithelium genes)
+EXCLUDE = {"PRJNA1177499": ["Saline_3", "Nicotine_2"]}
 summary = []
 for proj, s in P.items():
     cols, qrows = {}, []
@@ -53,13 +55,14 @@ for proj, s in P.items():
         qrows.append(dict(Run=run, Status="counted", **{k: q.get(k) for k in QCK}, Xist_log2cpm=round(xi, 2), Y_genes_log2cpm=round(y, 2),
                           Sex_from_data=sex))
     S = s.merge(pd.DataFrame(qrows), on="Run", how="left")
+    S.loc[S.Sample.isin(EXCLUDE.get(proj, [])), "Status"] = "excluded (supervisor 2026-12-13)"
     S.to_csv(W + f"samples_{proj}.tsv", sep="\t", index=False)
     if cols:
         C = pd.DataFrame(cols).fillna(0).astype(int)
         C.index.name = "gene_id"
         C.to_csv(W + f"counts_{proj}.tsv.gz", sep="\t")
-    summary.append(dict(Project=proj, Runs=len(S), Counted=int((S.Status == "counted").sum())))
+    summary.append(dict(Project=proj, Runs=len(S), Counted=int((S.Status == "counted").sum()), Excluded=int(S.Status.str.startswith("excluded").sum())))
 print(pd.DataFrame(summary).to_string(index=False))
-missing = sum(x["Runs"] - x["Counted"] for x in summary)
+missing = sum(x["Runs"] - x["Counted"] - x["Excluded"] for x in summary)
 if missing:
     print(f"WARNING: {missing} runs not counted yet")

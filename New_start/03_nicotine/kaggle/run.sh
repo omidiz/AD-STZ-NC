@@ -84,14 +84,24 @@ case "${ROLE:-}" in
     step "STRING network"; python $R4/string_network.py 2>&1 | tee "$LOG/string.log" | tail -10
     mkdir -p $R4/results/logs; cp "$LOG"/rev_setup.log "$LOG"/reversal.log "$LOG"/string.log /kaggle/temp/renv_rev_install_*.log $R4/results/logs/ 2>/dev/null
     push "PRJNA873087 (Kaggle): disease, nicotine and reversal genes, interaction, pathways, STRING network" $R4/results ;;
-  five)   # five-project stage (supervisor's instructions of 2026-12-01): count tables, DESeq2, one Excel file, one PCA file
+  five)   # five-project stage (supervisor's instructions of 2026-12-01, revised 2026-12-13): RNA-seq count tables and DESeq2,
+          # microarray series (limma), one Excel file, one PCA file
     F5=New_start/05_five_projects
+    rm -rf $F5/results $F5/work   # rebuilt from scratch (removed projects must not stay in the outputs)
     step "R (DESeq2, edgeR, ggplot2)"; bash New_start/04_PRJNA873087_reversal/setup_r.sh 2>&1 | tee "$LOG/five_setup.log" | tail -4
+    step "R for the microarrays (limma, annotation packages)"; bash $F5/setup_micro.sh 2>&1 | tee "$LOG/five_setup_micro.log" | tail -4
     step "count and sample tables"; python $F5/assemble_five.py 2>&1 | tee "$LOG/five_assemble.log"
-    step "DESeq2 and PCA"; /kaggle/temp/renv_rev/bin/Rscript $F5/run_five.R 2>&1 | tee "$LOG/five_de.log" | tail -30
-    step "Excel"; pip install -q openpyxl > /dev/null 2>&1; python $F5/make_excel.py 2>&1 | tee "$LOG/five_excel.log" | tail -5
+    step "microarray series matrices (GEO)"; python $F5/prep_micro.py 2>&1 | tee "$LOG/five_prep_micro.log"
+    step "DESeq2 and PCA"; /kaggle/temp/renv_rev/bin/Rscript $F5/run_five.R 2>&1 | tee "$LOG/five_de.log" | tail -20
+    step "microarrays: limma and PCA"; /kaggle/temp/renv_micro/bin/Rscript $F5/micro.R 2>&1 | tee "$LOG/five_micro.log" | tail -20
+    step "Excel and PCA file"; pip install -q openpyxl pypdf > /dev/null 2>&1; python $F5/make_excel.py 2>&1 | tee "$LOG/five_excel.log" | tail -5
+    python -c "
+import pypdf; w = pypdf.PdfWriter()
+for f in ('$F5/results/PCA_five_projects.pdf', '$F5/results/PCA_microarray.pdf'):
+    for p in pypdf.PdfReader(f).pages: w.add_page(p)
+w.write('$F5/results/PCA_all.pdf'); print('PCA pages:', len(w.pages))"
     mkdir -p $F5/results/logs; cp "$LOG"/five_*.log $F5/results/logs/ 2>/dev/null
-    push "Five-project stage (Kaggle): count tables, DESeq2, Excel file and PCA file" $F5/results $F5/work ;;
+    push "Five-project stage (Kaggle, revision of 2026-12-13): RNA-seq and microarray DEG, Excel file and PCA file" $F5/results $F5/work ;;
   *) echo "set ROLE to index_star, index_salmon, quant, qc, de, reversal or five"; exit 1 ;;
 esac
 step "done"
