@@ -1,0 +1,24 @@
+GSE181547 (48088, 46) value range 2.58 - 19.89
+Region  Group                       
+NAc     C57BL/6J chronic nicotine       5
+        C57BL/6J chronic saline         6
+        C57BL/6J withdrawal nicotine    6
+        C57BL/6J withdrawal saline      6
+        DBA/2J chronic nicotine         6
+        DBA/2J chronic saline           6
+        DBA/2J withdrawal nicotine      5
+        DBA/2J withdrawal saline        6
+GSE66451 (41345, 4) value range 0.66 - 13.7
+Region  Group   
+LHb     Control     1
+        Nicotine    1
+MHb     Control     1
+        Nicotine    1
+GSE6388 (12488, 34) value range 0.2 - 205198.5
+Region       Group   
+hippocampus  Kainate     5
+             Nicotine    6
+             Saline      6
+neocortex    Kainate     5
+             Nicotine    6
+             Saline      6

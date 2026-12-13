@@ -1,25 +1,4 @@
-  Note: levels of factors in the design contain characters other than
-  letters, numbers, '_' and '.'. It is recommended (but not required) to use
-  only letters, numbers, and delimiters '_' or '.', as these are safe characters
-  for column names in R. [This is a message, not a warning or an error]
-  Note: levels of factors in the design contain characters other than
-  letters, numbers, '_' and '.'. It is recommended (but not required) to use
-  only letters, numbers, and delimiters '_' or '.', as these are safe characters
-  for column names in R. [This is a message, not a warning or an error]
-  Note: levels of factors in the design contain characters other than
-  letters, numbers, '_' and '.'. It is recommended (but not required) to use
-  only letters, numbers, and delimiters '_' or '.', as these are safe characters
-  for column names in R. [This is a message, not a warning or an error]
-  Note: levels of factors in the design contain characters other than
-  letters, numbers, '_' and '.'. It is recommended (but not required) to use
-  only letters, numbers, and delimiters '_' or '.', as these are safe characters
-  for column names in R. [This is a message, not a warning or an error]
-  Note: levels of factors in the design contain characters other than
-  letters, numbers, '_' and '.'. It is recommended (but not required) to use
-  only letters, numbers, and delimiters '_' or '.', as these are safe characters
-  for column names in R. [This is a message, not a warning or an error]
-PRJNA873087   WT-Nicotine vs WT-Water                           4 v  4  genes 16174  significant   29
-PRJNA1177499  Nicotine vs Saline (NAc)                          4 v  4  genes 17656  significant  311
+PRJNA1177499  Nicotine vs Saline (NAc)                          3 v  3  genes 17763  significant  444
   Note: levels of factors in the design contain characters other than
   letters, numbers, '_' and '.'. It is recommended (but not required) to use
   only letters, numbers, and delimiters '_' or '.', as these are safe characters
@@ -41,8 +20,6 @@ PRJNA1177499  Nicotine vs Saline (NAc)                          4 v  4  genes 17
   only letters, numbers, and delimiters '_' or '.', as these are safe characters
   for column names in R. [This is a message, not a warning or an error]
 PRJNA480998   Nicotine vs Control (NAc)                         5 v  5  genes 16979  significant 5001
-PRJNA1231526  Nicotine vs Saline (HIP)                          6 v  6  genes 18873  significant    8
-PRJNA1231526  LPS vs Saline (PFC; not a nicotine comparison)    4 v  4  genes 17844  significant    0
   Note: levels of factors in the design contain characters other than
   letters, numbers, '_' and '.'. It is recommended (but not required) to use
   only letters, numbers, and delimiters '_' or '.', as these are safe characters
@@ -127,27 +104,21 @@ PRJNA342656   18M-Control vs 7M-Control                         3 v  3  genes 18
   only letters, numbers, and delimiters '_' or '.', as these are safe characters
   for column names in R. [This is a message, not a warning or an error]
 PRJNA342656   18M-Nicotine vs 7M-Nicotine                       3 v  3  genes 18166  significant 7631
-      Project                                     Comparison n_numerator
-  PRJNA873087                        WT-Nicotine vs WT-Water           4
- PRJNA1177499                       Nicotine vs Saline (NAc)           4
-  PRJNA480998                      Nicotine vs Control (NAc)           5
- PRJNA1231526                       Nicotine vs Saline (HIP)           6
- PRJNA1231526 LPS vs Saline (PFC; not a nicotine comparison)           4
-  PRJNA342656                      7M-Nicotine vs 7M-Control           3
-  PRJNA342656                    18M-Nicotine vs 18M-Control           3
-  PRJNA342656                      18M-Control vs 7M-Control           3
-  PRJNA342656                    18M-Nicotine vs 7M-Nicotine           3
-  PRJNA342656                     Interaction age x nicotine          12
- n_denominator Genes_tested Significant   Up Down padj_below_0.05
-             4        16174          29   13   16             132
-             4        17656         311  114  197             337
-             5        16979        5001 2336 2665            5628
-             6        18873           8    5    3              17
-             4        17844           0    0    0               0
-             3        17435          82   39   43              87
-             3        18154          36   20   16              53
-             3        18128        4621 2524 2097            5979
-             3        18166        7631 4262 3369           10731
-            NA        19220          38   25   13              41
+      Project                  Comparison n_numerator n_denominator
+ PRJNA1177499    Nicotine vs Saline (NAc)           3             3
+  PRJNA480998   Nicotine vs Control (NAc)           5             5
+  PRJNA342656   7M-Nicotine vs 7M-Control           3             3
+  PRJNA342656 18M-Nicotine vs 18M-Control           3             3
+  PRJNA342656   18M-Control vs 7M-Control           3             3
+  PRJNA342656 18M-Nicotine vs 7M-Nicotine           3             3
+  PRJNA342656  Interaction age x nicotine          12            NA
+ Genes_tested Significant   Up Down padj_below_0.05
+        17763         444  154  290             513
+        16979        5001 2336 2665            5628
+        17435          82   39   43              87
+        18154          36   20   16              53
+        18128        4621 2524 2097            5979
+        18166        7631 4262 3369           10731
+        19220          38   25   13              41
 Fontconfig warning: using without calling FcInit()
 done

@@ -1,6 +1,6 @@
-     Project  Runs  Counted
- PRJNA873087     8        8
-PRJNA1177499     8        8
- PRJNA480998    24       24
-PRJNA1231526    20       20
- PRJNA342656    12       12
+     Project  Runs  Counted  Excluded
+ PRJNA873087     8        8         0
+PRJNA1177499     8        6         2
+ PRJNA480998    24       24         0
+PRJNA1231526    20       20         0
+ PRJNA342656    12       12         0

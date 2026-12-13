@@ -1,0 +1,6 @@
+Series	Comparison	n_case	n_control	Probes	Significant	Up	Down	Changed_2fold_no_test
+GSE181547	C57BL/6J chronic nicotine vs chronic saline (NAc)	5	6	48088	0	0	0	NA
+GSE66451	Nicotine vs Control (LHb; 1 v 1, no test)	1	1	41345	NA	NA	NA	1424
+GSE66451	Nicotine vs Control (MHb; 1 v 1, no test)	1	1	41345	NA	NA	NA	857
+GSE6388	Nicotine vs Saline (neocortex)	6	6	12488	0	0	0	NA
+GSE6388	Nicotine vs Saline (hippocampus)	6	6	12488	1	1	0	NA
