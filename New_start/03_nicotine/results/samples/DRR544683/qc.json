@@ -1,0 +1,29 @@
+{
+ "Run": "DRR544683",
+ "Sample": "C1_Male_18days_Nicotine",
+ "Comparison": "PRJDB17923_mPFC_18d",
+ "Layout": "SINGLE",
+ "Started": "2026-11-18 21:00",
+ "Download_min": 7.3,
+ "Reads_in": 26163925,
+ "Reads_after_fastp": 26132777,
+ "Q30_after": 0.956677,
+ "Duplication": 0.580738,
+ "Adapter_trimmed_reads": 591600,
+ "Fastp_min": 3.4,
+ "Salmon_mapping_rate": 94.32,
+ "Library_type": "SR",
+ "Salmon_min": 7.9,
+ "STAR_unique_pct": 91.3,
+ "STAR_multi_pct": 7.79,
+ "featureCounts_strand": 2,
+ "featureCounts_assigned_pct": 78.28,
+ "featureCounts_assigned": 22584300,
+ "STAR_featureCounts_min": 15.8,
+ "Total_min": 34.4,
+ "Finished": "2026-11-18 21:34",
+ "Versions": {
+  "STAR": "2.7.11b",
+  "salmon": "salmon 1.10.0"
+ }
+}

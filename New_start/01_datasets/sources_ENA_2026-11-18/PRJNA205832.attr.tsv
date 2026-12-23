@@ -1,0 +1,145 @@
+run	sample	name	title	attrs	instrument	strategy
+SRR868961	SAMN02182835	GSM1150715	F344_PFC_Nicotine rep2	source_name=F344_PFC_Nicotine; strain=F344; tissue=Prefrontal cortex (PFC); tissue type=Normal	Illumina HiSeq 2000	RNA-Seq
+SRR868962	SAMN02182836	GSM1150716	F344_PFC_Nicotine rep3	source_name=F344_PFC_Nicotine; strain=F344; tissue=Prefrontal cortex (PFC); tissue type=Normal	Illumina HiSeq 2000	RNA-Seq
+SRR868975	SAMN02182849	GSM1150729	F344_PFC_Saline rep4	source_name=F344_PFC_Saline; strain=F344; tissue=Prefrontal cortex (PFC); tissue type=Normal	Illumina HiSeq 2000	RNA-Seq
+SRR868978	SAMN02182852	GSM1150732	F344_PFC_Saline rep7	source_name=F344_PFC_Saline; strain=F344; tissue=Prefrontal cortex (PFC); tissue type=Normal	Illumina HiSeq 2000	RNA-Seq
+SRR868981	SAMN02182855	GSM1150735	F344_PFC_Saline rep10	source_name=F344_PFC_Saline; strain=F344; tissue=Prefrontal cortex (PFC); tissue type=Normal	Illumina HiSeq 2000	RNA-Seq
+SRR868984	SAMN02182858	GSM1150738	F344_STR_Nicotine rep1	source_name=F344_STR_Nicotine; strain=F344; tissue=Striatum (STR); tissue type=Normal	Illumina HiSeq 2000	RNA-Seq
+SRR868987	SAMN02182861	GSM1150741	F344_STR_Nicotine rep4	source_name=F344_STR_Nicotine; strain=F344; tissue=Striatum (STR); tissue type=Normal	Illumina HiSeq 2000	RNA-Seq
+SRR868988	SAMN02182862	GSM1150742	F344_STR_Nicotine rep5	source_name=F344_STR_Nicotine; strain=F344; tissue=Striatum (STR); tissue type=Normal	Illumina HiSeq 2000	RNA-Seq
+SRR868989	SAMN02182863	GSM1150743	F344_STR_Nicotine rep6	source_name=F344_STR_Nicotine; strain=F344; tissue=Striatum (STR); tissue type=Normal	Illumina HiSeq 2000	RNA-Seq
+SRR868990	SAMN02182712	GSM1150744	F344_STR_Nicotine rep7	source_name=F344_STR_Nicotine; strain=F344; tissue=Striatum (STR); tissue type=Normal	Illumina HiSeq 2000	RNA-Seq
+SRR869008	SAMN02182730	GSM1150762	F344_HIP_Nicotine rep1	source_name=F344_HIP_Nicotine; strain=F344; tissue=Hippocampus (HIP); tissue type=Normal	Illumina HiSeq 2000	RNA-Seq
+SRR869012	SAMN02182734	GSM1150766	F344_HIP_Nicotine rep5	source_name=F344_HIP_Nicotine; strain=F344; tissue=Hippocampus (HIP); tissue type=Normal	Illumina HiSeq 2000	RNA-Seq
+SRR869014	SAMN02182736	GSM1150768	F344_HIP_Nicotine rep7	source_name=F344_HIP_Nicotine; strain=F344; tissue=Hippocampus (HIP); tissue type=Normal	Illumina HiSeq 2000	RNA-Seq
+SRR869023	SAMN02182779	GSM1150777	F344_HIP_Saline rep4	source_name=F344_HIP_Saline; strain=F344; tissue=Hippocampus (HIP); tissue type=Normal	Illumina HiSeq 2000	RNA-Seq
+SRR869025	SAMN02182781	GSM1150779	F344_HIP_Saline rep6	source_name=F344_HIP_Saline; strain=F344; tissue=Hippocampus (HIP); tissue type=Normal	Illumina HiSeq 2000	RNA-Seq
+SRR869042	SAMN02182798	GSM1150796	HIV-1Tg_PFC_Nicotine rep11	source_name=HIV-1Tg_PFC_Nicotine; strain=HIV-1Tg; tissue=Prefrontal cortex (PFC); tissue type=Disease model	Illumina HiSeq 2000	RNA-Seq
+SRR869046	SAMN02182802	GSM1150800	HIV-1Tg_PFC_Saline rep3	source_name=HIV-1Tg_PFC_Saline; strain=HIV-1Tg; tissue=Prefrontal cortex (PFC); tissue type=Disease model	Illumina HiSeq 2000	RNA-Seq
+SRR869048	SAMN02182804	GSM1150802	HIV-1Tg_PFC_Saline rep5	source_name=HIV-1Tg_PFC_Saline; strain=HIV-1Tg; tissue=Prefrontal cortex (PFC); tissue type=Disease model	Illumina HiSeq 2000	RNA-Seq
+SRR869057	SAMN02182813	GSM1150811	HIV-1Tg_STR_Nicotine rep2	source_name=HIV-1Tg_STR_Nicotine; strain=HIV-1Tg; tissue=Striatum (STR); tissue type=Disease model	Illumina HiSeq 2000	RNA-Seq
+SRR869064	SAMN02182820	GSM1150818	HIV-1Tg_STR_Nicotine rep9	source_name=HIV-1Tg_STR_Nicotine; strain=HIV-1Tg; tissue=Striatum (STR); tissue type=Disease model	Illumina HiSeq 2000	RNA-Seq
+SRR869068	SAMN02182824	GSM1150822	HIV-1Tg_STR_Saline rep1	source_name=HIV-1Tg_STR_Saline; strain=HIV-1Tg; tissue=Striatum (STR); tissue type=Disease model	Illumina HiSeq 2000	RNA-Seq
+SRR869082	SAMN02182744	GSM1150836	HIV-1Tg_HIP_Nicotine rep3	source_name=HIV-1Tg_HIP_Nicotine; strain=HIV-1Tg; tissue=Hippocampus (HIP); tissue type=Disease model	Illumina HiSeq 2000	RNA-Seq
+SRR869083	SAMN02182745	GSM1150837	HIV-1Tg_HIP_Nicotine rep4	source_name=HIV-1Tg_HIP_Nicotine; strain=HIV-1Tg; tissue=Hippocampus (HIP); tissue type=Disease model	Illumina HiSeq 2000	RNA-Seq
+SRR869086	SAMN02182748	GSM1150840	HIV-1Tg_HIP_Nicotine rep7	source_name=HIV-1Tg_HIP_Nicotine; strain=HIV-1Tg; tissue=Hippocampus (HIP); tissue type=Disease model	Illumina HiSeq 2000	RNA-Seq
+SRR869092	SAMN02182754	GSM1150846	HIV-1Tg_HIP_Saline rep1	source_name=HIV-1Tg_HIP_Saline; strain=HIV-1Tg; tissue=Hippocampus (HIP); tissue type=Disease model	Illumina HiSeq 2000	RNA-Seq
+SRR869096	SAMN02182758	GSM1150850	HIV-1Tg_HIP_Saline rep5	source_name=HIV-1Tg_HIP_Saline; strain=HIV-1Tg; tissue=Hippocampus (HIP); tissue type=Disease model	Illumina HiSeq 2000	RNA-Seq
+SRR868963	SAMN02182837	GSM1150717	F344_PFC_Nicotine rep4	source_name=F344_PFC_Nicotine; strain=F344; tissue=Prefrontal cortex (PFC); tissue type=Normal	Illumina HiSeq 2000	RNA-Seq
+SRR868965	SAMN02182839	GSM1150719	F344_PFC_Nicotine rep6	source_name=F344_PFC_Nicotine; strain=F344; tissue=Prefrontal cortex (PFC); tissue type=Normal	Illumina HiSeq 2000	RNA-Seq
+SRR868966	SAMN02182840	GSM1150720	F344_PFC_Nicotine rep7	source_name=F344_PFC_Nicotine; strain=F344; tissue=Prefrontal cortex (PFC); tissue type=Normal	Illumina HiSeq 2000	RNA-Seq
+SRR868967	SAMN02182841	GSM1150721	F344_PFC_Nicotine rep8	source_name=F344_PFC_Nicotine; strain=F344; tissue=Prefrontal cortex (PFC); tissue type=Normal	Illumina HiSeq 2000	RNA-Seq
+SRR868972	SAMN02182846	GSM1150726	F344_PFC_Saline rep1	source_name=F344_PFC_Saline; strain=F344; tissue=Prefrontal cortex (PFC); tissue type=Normal	Illumina HiSeq 2000	RNA-Seq
+SRR868974	SAMN02182848	GSM1150728	F344_PFC_Saline rep3	source_name=F344_PFC_Saline; strain=F344; tissue=Prefrontal cortex (PFC); tissue type=Normal	Illumina HiSeq 2000	RNA-Seq
+SRR868979	SAMN02182853	GSM1150733	F344_PFC_Saline rep8	source_name=F344_PFC_Saline; strain=F344; tissue=Prefrontal cortex (PFC); tissue type=Normal	Illumina HiSeq 2000	RNA-Seq
+SRR868980	SAMN02182854	GSM1150734	F344_PFC_Saline rep9	source_name=F344_PFC_Saline; strain=F344; tissue=Prefrontal cortex (PFC); tissue type=Normal	Illumina HiSeq 2000	RNA-Seq
+SRR868992	SAMN02182714	GSM1150746	F344_STR_Nicotine rep9	source_name=F344_STR_Nicotine; strain=F344; tissue=Striatum (STR); tissue type=Normal	Illumina HiSeq 2000	RNA-Seq
+SRR868995	SAMN02182717	GSM1150749	F344_STR_Nicotine rep12	source_name=F344_STR_Nicotine; strain=F344; tissue=Striatum (STR); tissue type=Normal	Illumina HiSeq 2000	RNA-Seq
+SRR868996	SAMN02182718	GSM1150750	F344_STR_Saline rep1	source_name=F344_STR_Saline; strain=F344; tissue=Striatum (STR); tissue type=Normal	Illumina HiSeq 2000	RNA-Seq
+SRR868998	SAMN02182720	GSM1150752	F344_STR_Saline rep3	source_name=F344_STR_Saline; strain=F344; tissue=Striatum (STR); tissue type=Normal	Illumina HiSeq 2000	RNA-Seq
+SRR869009	SAMN02182731	GSM1150763	F344_HIP_Nicotine rep2	source_name=F344_HIP_Nicotine; strain=F344; tissue=Hippocampus (HIP); tissue type=Normal	Illumina HiSeq 2000	RNA-Seq
+SRR869017	SAMN02182739	GSM1150771	F344_HIP_Nicotine rep10	source_name=F344_HIP_Nicotine; strain=F344; tissue=Hippocampus (HIP); tissue type=Normal	Illumina HiSeq 2000	RNA-Seq
+SRR869028	SAMN02182784	GSM1150782	F344_HIP_Saline rep9	source_name=F344_HIP_Saline; strain=F344; tissue=Hippocampus (HIP); tissue type=Normal	Illumina HiSeq 2000	RNA-Seq
+SRR869040	SAMN02182796	GSM1150794	HIV-1Tg_PFC_Nicotine rep9	source_name=HIV-1Tg_PFC_Nicotine; strain=HIV-1Tg; tissue=Prefrontal cortex (PFC); tissue type=Disease model	Illumina HiSeq 2000	RNA-Seq
+SRR869049	SAMN02182805	GSM1150803	HIV-1Tg_PFC_Saline rep6	source_name=HIV-1Tg_PFC_Saline; strain=HIV-1Tg; tissue=Prefrontal cortex (PFC); tissue type=Disease model	Illumina HiSeq 2000	RNA-Seq
+SRR869050	SAMN02182806	GSM1150804	HIV-1Tg_PFC_Saline rep7	source_name=HIV-1Tg_PFC_Saline; strain=HIV-1Tg; tissue=Prefrontal cortex (PFC); tissue type=Disease model	Illumina HiSeq 2000	RNA-Seq
+SRR869052	SAMN02182808	GSM1150806	HIV-1Tg_PFC_Saline rep9	source_name=HIV-1Tg_PFC_Saline; strain=HIV-1Tg; tissue=Prefrontal cortex (PFC); tissue type=Disease model	Illumina HiSeq 2000	RNA-Seq
+SRR869053	SAMN02182809	GSM1150807	HIV-1Tg_PFC_Saline rep10	source_name=HIV-1Tg_PFC_Saline; strain=HIV-1Tg; tissue=Prefrontal cortex (PFC); tissue type=Disease model	Illumina HiSeq 2000	RNA-Seq
+SRR869061	SAMN02182817	GSM1150815	HIV-1Tg_STR_Nicotine rep6	source_name=HIV-1Tg_STR_Nicotine; strain=HIV-1Tg; tissue=Striatum (STR); tissue type=Disease model	Illumina HiSeq 2000	RNA-Seq
+SRR869069	SAMN02182825	GSM1150823	HIV-1Tg_STR_Saline rep2	source_name=HIV-1Tg_STR_Saline; strain=HIV-1Tg; tissue=Striatum (STR); tissue type=Disease model	Illumina HiSeq 2000	RNA-Seq
+SRR869071	SAMN02182827	GSM1150825	HIV-1Tg_STR_Saline rep4	source_name=HIV-1Tg_STR_Saline; strain=HIV-1Tg; tissue=Striatum (STR); tissue type=Disease model	Illumina HiSeq 2000	RNA-Seq
+SRR869074	SAMN02182830	GSM1150828	HIV-1Tg_STR_Saline rep7	source_name=HIV-1Tg_STR_Saline; strain=HIV-1Tg; tissue=Striatum (STR); tissue type=Disease model	Illumina HiSeq 2000	RNA-Seq
+SRR869076	SAMN02182832	GSM1150830	HIV-1Tg_STR_Saline rep9	source_name=HIV-1Tg_STR_Saline; strain=HIV-1Tg; tissue=Striatum (STR); tissue type=Disease model	Illumina HiSeq 2000	RNA-Seq
+SRR869081	SAMN02182743	GSM1150835	HIV-1Tg_HIP_Nicotine rep2	source_name=HIV-1Tg_HIP_Nicotine; strain=HIV-1Tg; tissue=Hippocampus (HIP); tissue type=Disease model	Illumina HiSeq 2000	RNA-Seq
+SRR869085	SAMN02182747	GSM1150839	HIV-1Tg_HIP_Nicotine rep6	source_name=HIV-1Tg_HIP_Nicotine; strain=HIV-1Tg; tissue=Hippocampus (HIP); tissue type=Disease model	Illumina HiSeq 2000	RNA-Seq
+SRR869087	SAMN02182749	GSM1150841	HIV-1Tg_HIP_Nicotine rep8	source_name=HIV-1Tg_HIP_Nicotine; strain=HIV-1Tg; tissue=Hippocampus (HIP); tissue type=Disease model	Illumina HiSeq 2000	RNA-Seq
+SRR869099	SAMN02182761	GSM1150853	HIV-1Tg_HIP_Saline rep8	source_name=HIV-1Tg_HIP_Saline; strain=HIV-1Tg; tissue=Hippocampus (HIP); tissue type=Disease model	Illumina HiSeq 2000	RNA-Seq
+SRR869103	SAMN02182765	GSM1150857	HIV-1Tg_HIP_Saline rep12	source_name=HIV-1Tg_HIP_Saline; strain=HIV-1Tg; tissue=Hippocampus (HIP); tissue type=Disease model	Illumina HiSeq 2000	RNA-Seq
+SRR868960	SAMN02182834	GSM1150714	F344_PFC_Nicotine rep1	source_name=F344_PFC_Nicotine; strain=F344; tissue=Prefrontal cortex (PFC); tissue type=Normal	Illumina HiSeq 2000	RNA-Seq
+SRR868968	SAMN02182842	GSM1150722	F344_PFC_Nicotine rep9	source_name=F344_PFC_Nicotine; strain=F344; tissue=Prefrontal cortex (PFC); tissue type=Normal	Illumina HiSeq 2000	RNA-Seq
+SRR868969	SAMN02182843	GSM1150723	F344_PFC_Nicotine rep10	source_name=F344_PFC_Nicotine; strain=F344; tissue=Prefrontal cortex (PFC); tissue type=Normal	Illumina HiSeq 2000	RNA-Seq
+SRR868976	SAMN02182850	GSM1150730	F344_PFC_Saline rep5	source_name=F344_PFC_Saline; strain=F344; tissue=Prefrontal cortex (PFC); tissue type=Normal	Illumina HiSeq 2000	RNA-Seq
+SRR869000	SAMN02182722	GSM1150754	F344_STR_Saline rep5	source_name=F344_STR_Saline; strain=F344; tissue=Striatum (STR); tissue type=Normal	Illumina HiSeq 2000	RNA-Seq
+SRR869004	SAMN02182726	GSM1150758	F344_STR_Saline rep9	source_name=F344_STR_Saline; strain=F344; tissue=Striatum (STR); tissue type=Normal	Illumina HiSeq 2000	RNA-Seq
+SRR869011	SAMN02182733	GSM1150765	F344_HIP_Nicotine rep4	source_name=F344_HIP_Nicotine; strain=F344; tissue=Hippocampus (HIP); tissue type=Normal	Illumina HiSeq 2000	RNA-Seq
+SRR869016	SAMN02182738	GSM1150770	F344_HIP_Nicotine rep9	source_name=F344_HIP_Nicotine; strain=F344; tissue=Hippocampus (HIP); tissue type=Normal	Illumina HiSeq 2000	RNA-Seq
+SRR869018	SAMN02182774	GSM1150772	F344_HIP_Nicotine rep11	source_name=F344_HIP_Nicotine; strain=F344; tissue=Hippocampus (HIP); tissue type=Normal	Illumina HiSeq 2000	RNA-Seq
+SRR869020	SAMN02182777	GSM1150774	F344_HIP_Saline rep1	source_name=F344_HIP_Saline; strain=F344; tissue=Hippocampus (HIP); tissue type=Normal	Illumina HiSeq 2000	RNA-Seq
+SRR869022	SAMN02182778	GSM1150776	F344_HIP_Saline rep3	source_name=F344_HIP_Saline; strain=F344; tissue=Hippocampus (HIP); tissue type=Normal	Illumina HiSeq 2000	RNA-Seq
+SRR869024	SAMN02182780	GSM1150778	F344_HIP_Saline rep5	source_name=F344_HIP_Saline; strain=F344; tissue=Hippocampus (HIP); tissue type=Normal	Illumina HiSeq 2000	RNA-Seq
+SRR869030	SAMN02182786	GSM1150784	F344_HIP_Saline rep11	source_name=F344_HIP_Saline; strain=F344; tissue=Hippocampus (HIP); tissue type=Normal	Illumina HiSeq 2000	RNA-Seq
+SRR869032	SAMN02182788	GSM1150786	HIV-1Tg_PFC_Nicotine rep1	source_name=HIV-1Tg_PFC_Nicotine; strain=HIV-1Tg; tissue=Prefrontal cortex (PFC); tissue type=Disease model	Illumina HiSeq 2000	RNA-Seq
+SRR869033	SAMN02182789	GSM1150787	HIV-1Tg_PFC_Nicotine rep2	source_name=HIV-1Tg_PFC_Nicotine; strain=HIV-1Tg; tissue=Prefrontal cortex (PFC); tissue type=Disease model	Illumina HiSeq 2000	RNA-Seq
+SRR869036	SAMN02182792	GSM1150790	HIV-1Tg_PFC_Nicotine rep5	source_name=HIV-1Tg_PFC_Nicotine; strain=HIV-1Tg; tissue=Prefrontal cortex (PFC); tissue type=Disease model	Illumina HiSeq 2000	RNA-Seq
+SRR869038	SAMN02182794	GSM1150792	HIV-1Tg_PFC_Nicotine rep7	source_name=HIV-1Tg_PFC_Nicotine; strain=HIV-1Tg; tissue=Prefrontal cortex (PFC); tissue type=Disease model	Illumina HiSeq 2000	RNA-Seq
+SRR869039	SAMN02182795	GSM1150793	HIV-1Tg_PFC_Nicotine rep8	source_name=HIV-1Tg_PFC_Nicotine; strain=HIV-1Tg; tissue=Prefrontal cortex (PFC); tissue type=Disease model	Illumina HiSeq 2000	RNA-Seq
+SRR869041	SAMN02182797	GSM1150795	HIV-1Tg_PFC_Nicotine rep10	source_name=HIV-1Tg_PFC_Nicotine; strain=HIV-1Tg; tissue=Prefrontal cortex (PFC); tissue type=Disease model	Illumina HiSeq 2000	RNA-Seq
+SRR869045	SAMN02182801	GSM1150799	HIV-1Tg_PFC_Saline rep2	source_name=HIV-1Tg_PFC_Saline; strain=HIV-1Tg; tissue=Prefrontal cortex (PFC); tissue type=Disease model	Illumina HiSeq 2000	RNA-Seq
+SRR869058	SAMN02182814	GSM1150812	HIV-1Tg_STR_Nicotine rep3	source_name=HIV-1Tg_STR_Nicotine; strain=HIV-1Tg; tissue=Striatum (STR); tissue type=Disease model	Illumina HiSeq 2000	RNA-Seq
+SRR869063	SAMN02182819	GSM1150817	HIV-1Tg_STR_Nicotine rep8	source_name=HIV-1Tg_STR_Nicotine; strain=HIV-1Tg; tissue=Striatum (STR); tissue type=Disease model	Illumina HiSeq 2000	RNA-Seq
+SRR869070	SAMN02182826	GSM1150824	HIV-1Tg_STR_Saline rep3	source_name=HIV-1Tg_STR_Saline; strain=HIV-1Tg; tissue=Striatum (STR); tissue type=Disease model	Illumina HiSeq 2000	RNA-Seq
+SRR869073	SAMN02182829	GSM1150827	HIV-1Tg_STR_Saline rep6	source_name=HIV-1Tg_STR_Saline; strain=HIV-1Tg; tissue=Striatum (STR); tissue type=Disease model	Illumina HiSeq 2000	RNA-Seq
+SRR869078	SAMN02182740	GSM1150832	HIV-1Tg_STR_Saline rep11	source_name=HIV-1Tg_STR_Saline; strain=HIV-1Tg; tissue=Striatum (STR); tissue type=Disease model	Illumina HiSeq 2000	RNA-Seq
+SRR869079	SAMN02182741	GSM1150833	HIV-1Tg_STR_Saline rep12	source_name=HIV-1Tg_STR_Saline; strain=HIV-1Tg; tissue=Striatum (STR); tissue type=Disease model	Illumina HiSeq 2000	RNA-Seq
+SRR869090	SAMN02182752	GSM1150844	HIV-1Tg_HIP_Nicotine rep11	source_name=HIV-1Tg_HIP_Nicotine; strain=HIV-1Tg; tissue=Hippocampus (HIP); tissue type=Disease model	Illumina HiSeq 2000	RNA-Seq
+SRR869094	SAMN02182756	GSM1150848	HIV-1Tg_HIP_Saline rep3	source_name=HIV-1Tg_HIP_Saline; strain=HIV-1Tg; tissue=Hippocampus (HIP); tissue type=Disease model	Illumina HiSeq 2000	RNA-Seq
+SRR869101	SAMN02182763	GSM1150855	HIV-1Tg_HIP_Saline rep10	source_name=HIV-1Tg_HIP_Saline; strain=HIV-1Tg; tissue=Hippocampus (HIP); tissue type=Disease model	Illumina HiSeq 2000	RNA-Seq
+SRR869102	SAMN02182764	GSM1150856	HIV-1Tg_HIP_Saline rep11	source_name=HIV-1Tg_HIP_Saline; strain=HIV-1Tg; tissue=Hippocampus (HIP); tissue type=Disease model	Illumina HiSeq 2000	RNA-Seq
+SRR868970	SAMN02182844	GSM1150724	F344_PFC_Nicotine rep11	source_name=F344_PFC_Nicotine; strain=F344; tissue=Prefrontal cortex (PFC); tissue type=Normal	Illumina HiSeq 2000	RNA-Seq
+SRR868973	SAMN02182847	GSM1150727	F344_PFC_Saline rep2	source_name=F344_PFC_Saline; strain=F344; tissue=Prefrontal cortex (PFC); tissue type=Normal	Illumina HiSeq 2000	RNA-Seq
+SRR868977	SAMN02182851	GSM1150731	F344_PFC_Saline rep6	source_name=F344_PFC_Saline; strain=F344; tissue=Prefrontal cortex (PFC); tissue type=Normal	Illumina HiSeq 2000	RNA-Seq
+SRR868983	SAMN02182857	GSM1150737	F344_PFC_Saline rep12	source_name=F344_PFC_Saline; strain=F344; tissue=Prefrontal cortex (PFC); tissue type=Normal	Illumina HiSeq 2000	RNA-Seq
+SRR868985	SAMN02182859	GSM1150739	F344_STR_Nicotine rep2	source_name=F344_STR_Nicotine; strain=F344; tissue=Striatum (STR); tissue type=Normal	Illumina HiSeq 2000	RNA-Seq
+SRR868991	SAMN02182713	GSM1150745	F344_STR_Nicotine rep8	source_name=F344_STR_Nicotine; strain=F344; tissue=Striatum (STR); tissue type=Normal	Illumina HiSeq 2000	RNA-Seq
+SRR868994	SAMN02182716	GSM1150748	F344_STR_Nicotine rep11	source_name=F344_STR_Nicotine; strain=F344; tissue=Striatum (STR); tissue type=Normal	Illumina HiSeq 2000	RNA-Seq
+SRR868999	SAMN02182721	GSM1150753	F344_STR_Saline rep4	source_name=F344_STR_Saline; strain=F344; tissue=Striatum (STR); tissue type=Normal	Illumina HiSeq 2000	RNA-Seq
+SRR869002	SAMN02182724	GSM1150756	F344_STR_Saline rep7	source_name=F344_STR_Saline; strain=F344; tissue=Striatum (STR); tissue type=Normal	Illumina HiSeq 2000	RNA-Seq
+SRR869003	SAMN02182725	GSM1150757	F344_STR_Saline rep8	source_name=F344_STR_Saline; strain=F344; tissue=Striatum (STR); tissue type=Normal	Illumina HiSeq 2000	RNA-Seq
+SRR869006	SAMN02182728	GSM1150760	F344_STR_Saline rep11	source_name=F344_STR_Saline; strain=F344; tissue=Striatum (STR); tissue type=Normal	Illumina HiSeq 2000	RNA-Seq
+SRR869010	SAMN02182732	GSM1150764	F344_HIP_Nicotine rep3	source_name=F344_HIP_Nicotine; strain=F344; tissue=Hippocampus (HIP); tissue type=Normal	Illumina HiSeq 2000	RNA-Seq
+SRR869019	SAMN02182775	GSM1150773	F344_HIP_Nicotine rep12	source_name=F344_HIP_Nicotine; strain=F344; tissue=Hippocampus (HIP); tissue type=Normal	Illumina HiSeq 2000	RNA-Seq
+SRR869021	SAMN02182776	GSM1150775	F344_HIP_Saline rep2	source_name=F344_HIP_Saline; strain=F344; tissue=Hippocampus (HIP); tissue type=Normal	Illumina HiSeq 2000	RNA-Seq
+SRR869029	SAMN02182785	GSM1150783	F344_HIP_Saline rep10	source_name=F344_HIP_Saline; strain=F344; tissue=Hippocampus (HIP); tissue type=Normal	Illumina HiSeq 2000	RNA-Seq
+SRR869037	SAMN02182793	GSM1150791	HIV-1Tg_PFC_Nicotine rep6	source_name=HIV-1Tg_PFC_Nicotine; strain=HIV-1Tg; tissue=Prefrontal cortex (PFC); tissue type=Disease model	Illumina HiSeq 2000	RNA-Seq
+SRR869054	SAMN02182810	GSM1150808	HIV-1Tg_PFC_Saline rep11	source_name=HIV-1Tg_PFC_Saline; strain=HIV-1Tg; tissue=Prefrontal cortex (PFC); tissue type=Disease model	Illumina HiSeq 2000	RNA-Seq
+SRR869055	SAMN02182811	GSM1150809	HIV-1Tg_PFC_Saline rep12	source_name=HIV-1Tg_PFC_Saline; strain=HIV-1Tg; tissue=Prefrontal cortex (PFC); tissue type=Disease model	Illumina HiSeq 2000	RNA-Seq
+SRR869056	SAMN02182812	GSM1150810	HIV-1Tg_STR_Nicotine rep1	source_name=HIV-1Tg_STR_Nicotine; strain=HIV-1Tg; tissue=Striatum (STR); tissue type=Disease model	Illumina HiSeq 2000	RNA-Seq
+SRR869059	SAMN02182815	GSM1150813	HIV-1Tg_STR_Nicotine rep4	source_name=HIV-1Tg_STR_Nicotine; strain=HIV-1Tg; tissue=Striatum (STR); tissue type=Disease model	Illumina HiSeq 2000	RNA-Seq
+SRR869060	SAMN02182816	GSM1150814	HIV-1Tg_STR_Nicotine rep5	source_name=HIV-1Tg_STR_Nicotine; strain=HIV-1Tg; tissue=Striatum (STR); tissue type=Disease model	Illumina HiSeq 2000	RNA-Seq
+SRR869062	SAMN02182818	GSM1150816	HIV-1Tg_STR_Nicotine rep7	source_name=HIV-1Tg_STR_Nicotine; strain=HIV-1Tg; tissue=Striatum (STR); tissue type=Disease model	Illumina HiSeq 2000	RNA-Seq
+SRR869066	SAMN02182822	GSM1150820	HIV-1Tg_STR_Nicotine rep11	source_name=HIV-1Tg_STR_Nicotine; strain=HIV-1Tg; tissue=Striatum (STR); tissue type=Disease model	Illumina HiSeq 2000	RNA-Seq
+SRR869072	SAMN02182828	GSM1150826	HIV-1Tg_STR_Saline rep5	source_name=HIV-1Tg_STR_Saline; strain=HIV-1Tg; tissue=Striatum (STR); tissue type=Disease model	Illumina HiSeq 2000	RNA-Seq
+SRR869080	SAMN02182742	GSM1150834	HIV-1Tg_HIP_Nicotine rep1	source_name=HIV-1Tg_HIP_Nicotine; strain=HIV-1Tg; tissue=Hippocampus (HIP); tissue type=Disease model	Illumina HiSeq 2000	RNA-Seq
+SRR869084	SAMN02182746	GSM1150838	HIV-1Tg_HIP_Nicotine rep5	source_name=HIV-1Tg_HIP_Nicotine; strain=HIV-1Tg; tissue=Hippocampus (HIP); tissue type=Disease model	Illumina HiSeq 2000	RNA-Seq
+SRR869088	SAMN02182750	GSM1150842	HIV-1Tg_HIP_Nicotine rep9	source_name=HIV-1Tg_HIP_Nicotine; strain=HIV-1Tg; tissue=Hippocampus (HIP); tissue type=Disease model	Illumina HiSeq 2000	RNA-Seq
+SRR869093	SAMN02182755	GSM1150847	HIV-1Tg_HIP_Saline rep2	source_name=HIV-1Tg_HIP_Saline; strain=HIV-1Tg; tissue=Hippocampus (HIP); tissue type=Disease model	Illumina HiSeq 2000	RNA-Seq
+SRR869095	SAMN02182757	GSM1150849	HIV-1Tg_HIP_Saline rep4	source_name=HIV-1Tg_HIP_Saline; strain=HIV-1Tg; tissue=Hippocampus (HIP); tissue type=Disease model	Illumina HiSeq 2000	RNA-Seq
+SRR869098	SAMN02182760	GSM1150852	HIV-1Tg_HIP_Saline rep7	source_name=HIV-1Tg_HIP_Saline; strain=HIV-1Tg; tissue=Hippocampus (HIP); tissue type=Disease model	Illumina HiSeq 2000	RNA-Seq
+SRR868964	SAMN02182838	GSM1150718	F344_PFC_Nicotine rep5	source_name=F344_PFC_Nicotine; strain=F344; tissue=Prefrontal cortex (PFC); tissue type=Normal	Illumina HiSeq 2000	RNA-Seq
+SRR868971	SAMN02182845	GSM1150725	F344_PFC_Nicotine rep12	source_name=F344_PFC_Nicotine; strain=F344; tissue=Prefrontal cortex (PFC); tissue type=Normal	Illumina HiSeq 2000	RNA-Seq
+SRR868982	SAMN02182856	GSM1150736	F344_PFC_Saline rep11	source_name=F344_PFC_Saline; strain=F344; tissue=Prefrontal cortex (PFC); tissue type=Normal	Illumina HiSeq 2000	RNA-Seq
+SRR868986	SAMN02182860	GSM1150740	F344_STR_Nicotine rep3	source_name=F344_STR_Nicotine; strain=F344; tissue=Striatum (STR); tissue type=Normal	Illumina HiSeq 2000	RNA-Seq
+SRR868993	SAMN02182715	GSM1150747	F344_STR_Nicotine rep10	source_name=F344_STR_Nicotine; strain=F344; tissue=Striatum (STR); tissue type=Normal	Illumina HiSeq 2000	RNA-Seq
+SRR868997	SAMN02182719	GSM1150751	F344_STR_Saline rep2	source_name=F344_STR_Saline; strain=F344; tissue=Striatum (STR); tissue type=Normal	Illumina HiSeq 2000	RNA-Seq
+SRR869001	SAMN02182723	GSM1150755	F344_STR_Saline rep6	source_name=F344_STR_Saline; strain=F344; tissue=Striatum (STR); tissue type=Normal	Illumina HiSeq 2000	RNA-Seq
+SRR869005	SAMN02182727	GSM1150759	F344_STR_Saline rep10	source_name=F344_STR_Saline; strain=F344; tissue=Striatum (STR); tissue type=Normal	Illumina HiSeq 2000	RNA-Seq
+SRR869007	SAMN02182729	GSM1150761	F344_STR_Saline rep12	source_name=F344_STR_Saline; strain=F344; tissue=Striatum (STR); tissue type=Normal	Illumina HiSeq 2000	RNA-Seq
+SRR869013	SAMN02182735	GSM1150767	F344_HIP_Nicotine rep6	source_name=F344_HIP_Nicotine; strain=F344; tissue=Hippocampus (HIP); tissue type=Normal	Illumina HiSeq 2000	RNA-Seq
+SRR869015	SAMN02182737	GSM1150769	F344_HIP_Nicotine rep8	source_name=F344_HIP_Nicotine; strain=F344; tissue=Hippocampus (HIP); tissue type=Normal	Illumina HiSeq 2000	RNA-Seq
+SRR869026	SAMN02182782	GSM1150780	F344_HIP_Saline rep7	source_name=F344_HIP_Saline; strain=F344; tissue=Hippocampus (HIP); tissue type=Normal	Illumina HiSeq 2000	RNA-Seq
+SRR869027	SAMN02182783	GSM1150781	F344_HIP_Saline rep8	source_name=F344_HIP_Saline; strain=F344; tissue=Hippocampus (HIP); tissue type=Normal	Illumina HiSeq 2000	RNA-Seq
+SRR869031	SAMN02182787	GSM1150785	F344_HIP_Saline rep12	source_name=F344_HIP_Saline; strain=F344; tissue=Hippocampus (HIP); tissue type=Normal	Illumina HiSeq 2000	RNA-Seq
+SRR869034	SAMN02182790	GSM1150788	HIV-1Tg_PFC_Nicotine rep3	source_name=HIV-1Tg_PFC_Nicotine; strain=HIV-1Tg; tissue=Prefrontal cortex (PFC); tissue type=Disease model	Illumina HiSeq 2000	RNA-Seq
+SRR869035	SAMN02182791	GSM1150789	HIV-1Tg_PFC_Nicotine rep4	source_name=HIV-1Tg_PFC_Nicotine; strain=HIV-1Tg; tissue=Prefrontal cortex (PFC); tissue type=Disease model	Illumina HiSeq 2000	RNA-Seq
+SRR869043	SAMN02182799	GSM1150797	HIV-1Tg_PFC_Nicotine rep12	source_name=HIV-1Tg_PFC_Nicotine; strain=HIV-1Tg; tissue=Prefrontal cortex (PFC); tissue type=Disease model	Illumina HiSeq 2000	RNA-Seq
+SRR869044	SAMN02182800	GSM1150798	HIV-1Tg_PFC_Saline rep1	source_name=HIV-1Tg_PFC_Saline; strain=HIV-1Tg; tissue=Prefrontal cortex (PFC); tissue type=Disease model	Illumina HiSeq 2000	RNA-Seq
+SRR869047	SAMN02182803	GSM1150801	HIV-1Tg_PFC_Saline rep4	source_name=HIV-1Tg_PFC_Saline; strain=HIV-1Tg; tissue=Prefrontal cortex (PFC); tissue type=Disease model	Illumina HiSeq 2000	RNA-Seq
+SRR869051	SAMN02182807	GSM1150805	HIV-1Tg_PFC_Saline rep8	source_name=HIV-1Tg_PFC_Saline; strain=HIV-1Tg; tissue=Prefrontal cortex (PFC); tissue type=Disease model	Illumina HiSeq 2000	RNA-Seq
+SRR869065	SAMN02182821	GSM1150819	HIV-1Tg_STR_Nicotine rep10	source_name=HIV-1Tg_STR_Nicotine; strain=HIV-1Tg; tissue=Striatum (STR); tissue type=Disease model	Illumina HiSeq 2000	RNA-Seq
+SRR869067	SAMN02182823	GSM1150821	HIV-1Tg_STR_Nicotine rep12	source_name=HIV-1Tg_STR_Nicotine; strain=HIV-1Tg; tissue=Striatum (STR); tissue type=Disease model	Illumina HiSeq 2000	RNA-Seq
+SRR869075	SAMN02182831	GSM1150829	HIV-1Tg_STR_Saline rep8	source_name=HIV-1Tg_STR_Saline; strain=HIV-1Tg; tissue=Striatum (STR); tissue type=Disease model	Illumina HiSeq 2000	RNA-Seq
+SRR869077	SAMN02182833	GSM1150831	HIV-1Tg_STR_Saline rep10	source_name=HIV-1Tg_STR_Saline; strain=HIV-1Tg; tissue=Striatum (STR); tissue type=Disease model	Illumina HiSeq 2000	RNA-Seq
+SRR869089	SAMN02182751	GSM1150843	HIV-1Tg_HIP_Nicotine rep10	source_name=HIV-1Tg_HIP_Nicotine; strain=HIV-1Tg; tissue=Hippocampus (HIP); tissue type=Disease model	Illumina HiSeq 2000	RNA-Seq
+SRR869091	SAMN02182753	GSM1150845	HIV-1Tg_HIP_Nicotine rep12	source_name=HIV-1Tg_HIP_Nicotine; strain=HIV-1Tg; tissue=Hippocampus (HIP); tissue type=Disease model	Illumina HiSeq 2000	RNA-Seq
+SRR869097	SAMN02182759	GSM1150851	HIV-1Tg_HIP_Saline rep6	source_name=HIV-1Tg_HIP_Saline; strain=HIV-1Tg; tissue=Hippocampus (HIP); tissue type=Disease model	Illumina HiSeq 2000	RNA-Seq
+SRR869100	SAMN02182762	GSM1150854	HIV-1Tg_HIP_Saline rep9	source_name=HIV-1Tg_HIP_Saline; strain=HIV-1Tg; tissue=Hippocampus (HIP); tissue type=Disease model	Illumina HiSeq 2000	RNA-Seq

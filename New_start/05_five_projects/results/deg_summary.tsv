@@ -1,0 +1,8 @@
+Project	Comparison	n_numerator	n_denominator	Genes_tested	Significant	Up	Down	padj_below_0.05
+PRJNA1177499	Nicotine vs Saline (NAc)	3	3	17763	444	154	290	513
+PRJNA480998	Nicotine vs Control (NAc)	5	5	16979	5001	2336	2665	5628
+PRJNA342656	7M-Nicotine vs 7M-Control	3	3	17435	82	39	43	87
+PRJNA342656	18M-Nicotine vs 18M-Control	3	3	18154	36	20	16	53
+PRJNA342656	18M-Control vs 7M-Control	3	3	18128	4621	2524	2097	5979
+PRJNA342656	18M-Nicotine vs 7M-Nicotine	3	3	18166	7631	4262	3369	10731
+PRJNA342656	Interaction age x nicotine	12	NA	19220	38	25	13	41

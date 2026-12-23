@@ -1,0 +1,45 @@
+run	sample	name	title	attrs	instrument	strategy
+SRR10092148	SAMN12721665		input1	source_name=Interpeduncular nucleus; background strain=B6J.Cg; fraction=Input	Illumina HiSeq 2500	RIP-Seq
+SRR10092155	SAMN12721695		IP1_2	source_name=Interpeduncular nucleus; background strain=B6J.Cg; fraction=IP	Illumina HiSeq 2500	RIP-Seq
+SRR10092156	SAMN12721700		IP2	source_name=Interpeduncular nucleus; background strain=B6J.Cg; fraction=IP	Illumina HiSeq 2500	RIP-Seq
+SRR10092166	SAMN12721676		IP-MHb-Nicotine-Saline	source_name=Medial Habenula; background strain=B6J.Cg; fraction=IP	Illumina HiSeq 2500	RIP-Seq
+SRR10092167	SAMN12721675		IP_wt_MHb_Saline	source_name=Medial Habenula; background strain=B6J.Cg; fraction=IP	Illumina HiSeq 2500	RIP-Seq
+SRR10092174	SAMN12721702		Chrna5 Input3	source_name=Interpeduncular nucleus; background strain=B6J.Cg; fraction=Input	Illumina HiSeq 2500	RIP-Seq
+SRR10092177	SAMN12721689		Epyc saline Input2	source_name=Interpeduncular nucleus; background strain=B6J.Cg; fraction=Input	Illumina HiSeq 2500	RIP-Seq
+SRR10092182	SAMN12721684		IP_CHAT_WT_SALINE Rep4	source_name=Medial Habenula; background strain=B6J.Cg; fraction=IP	Illumina HiSeq 2500	RIP-Seq
+SRR10092187	SAMN12721679		Amigo1-CRE_NP231 Rep1	source_name=Interpeduncular nucleus; background strain=B6J.Cg; fraction=IP	Illumina HiSeq 2500	RIP-Seq
+SRR10092147	SAMN12721666		Saccharin_saline_IP2	source_name=Medial Habenula; background strain=B6J.Cg; fraction=IP	Illumina HiSeq 2500	RIP-Seq
+SRR10092149	SAMN12721664		input2	source_name=Interpeduncular nucleus; background strain=B6J.Cg; fraction=Input	Illumina HiSeq 2500	RIP-Seq
+SRR10092150	SAMN12721663		input4	source_name=Interpeduncular nucleus; background strain=B6J.Cg; fraction=Input	Illumina HiSeq 2500	RIP-Seq
+SRR10092154	SAMN12721659		input2_2	source_name=Interpeduncular nucleus; background strain=B6J.Cg; fraction=Input	Illumina HiSeq 2500	RIP-Seq
+SRR10092162	SAMN12721693		Input_left_MHb	source_name=Medial Habenula; background strain=B6J.Cg; fraction=Input	Illumina HiSeq 2500	RIP-Seq
+SRR10092168	SAMN12721674		Chrna5_Input2	source_name=Interpeduncular nucleus; background strain=B6J.Cg; fraction=Input	Illumina HiSeq 2500	RIP-Seq
+SRR10092180	SAMN12721686		IP_CHAT_WT_SALINE Rep2	source_name=Medial Habenula; background strain=B6J.Cg; fraction=IP	Illumina HiSeq 2500	RIP-Seq
+SRR10092186	SAMN12721680		Chat-TRAP-MHb-Nicotine_2	source_name=Medial Habenula; background strain=B6J.Cg; fraction=IP	Illumina HiSeq 2500	RIP-Seq
+SRR10092146	SAMN12721667		Saccharin_saline_input2	source_name=Medial Habenula; background strain=B6J.Cg; fraction=Input	Illumina HiSeq 2500	RIP-Seq
+SRR10092160	SAMN12721696		Input1	source_name=Interpeduncular nucleus; background strain=B6J.Cg; fraction=Input	Illumina HiSeq 2500	RIP-Seq
+SRR10092163	SAMN12721692		Input_right_MHb	source_name=Medial Habenula; background strain=B6J.Cg; fraction=Input	Illumina HiSeq 2500	RIP-Seq
+SRR10092164	SAMN12721691		INPUT-MHb-Saccharin-Saline	source_name=Medial Habenula; background strain=B6J.Cg; fraction=Input	Illumina HiSeq 2500	RIP-Seq
+SRR10092165	SAMN12721690		IP-MHb-Saccharin-Saline	source_name=Medial Habenula; background strain=B6J.Cg; fraction=IP	Illumina HiSeq 2500	RIP-Seq
+SRR10092173	SAMN12721669		Epyc_Nicotine_IP1	source_name=Interpeduncular nucleus; background strain=B6J.Cg; fraction=IP	Illumina HiSeq 2500	RIP-Seq
+SRR10092178	SAMN12721688		Epyc nictoine IP2	source_name=Interpeduncular nucleus; background strain=B6J.Cg; fraction=IP	Illumina HiSeq 2500	RIP-Seq
+SRR10092183	SAMN12721683		Chat-TRAP-MHb-Sacchain	source_name=Medial Habenula; background strain=B6J.Cg; fraction=IP	Illumina HiSeq 2500	RIP-Seq
+SRR10092185	SAMN12721681		Chat-TRAP-MHb-Sacchain_2	source_name=Medial Habenula; background strain=B6J.Cg; fraction=IP	Illumina HiSeq 2500	RIP-Seq
+SRR10092188	SAMN12721678		Amigo1-CRE_NP231 Rep3	source_name=Interpeduncular nucleus; background strain=B6J.Cg; fraction=IP	Illumina HiSeq 2500	RIP-Seq
+SRR10092151	SAMN12721662		IP1_3	source_name=Interpeduncular nucleus; background strain=B6J.Cg; fraction=IP	Illumina HiSeq 2500	RIP-Seq
+SRR10092153	SAMN12721660		input1_2	source_name=Interpeduncular nucleus; background strain=B6J.Cg; fraction=Input	Illumina HiSeq 2500	RIP-Seq
+SRR10092159	SAMN12721697		IP4_2	source_name=Interpeduncular nucleus; background strain=B6J.Cg; fraction=IP	Illumina HiSeq 2500	RIP-Seq
+SRR10092161	SAMN12721694		IP1	source_name=Interpeduncular nucleus; background strain=B6J.Cg; fraction=IP	Illumina HiSeq 2500	RIP-Seq
+SRR10092170	SAMN12721672		Amigo1_Saline_Input1	source_name=Interpeduncular nucleus; background strain=B6J.Cg; fraction=Input	Illumina HiSeq 2500	RIP-Seq
+SRR10092171	SAMN12721671		Amigo1_Saline_IP1	source_name=Interpeduncular nucleus; background strain=B6J.Cg; fraction=IP	Illumina HiSeq 2500	RIP-Seq
+SRR10092179	SAMN12721687		IP_CHAT_WT_SALINE Rep1	source_name=Medial Habenula; background strain=B6J.Cg; fraction=IP	Illumina HiSeq 2500	RIP-Seq
+SRR10092152	SAMN12721661		IP4	source_name=Interpeduncular nucleus; background strain=B6J.Cg; fraction=IP	Illumina HiSeq 2500	RIP-Seq
+SRR10092157	SAMN12721699		Input4	source_name=Interpeduncular nucleus; background strain=B6J.Cg; fraction=Input	Illumina HiSeq 2500	RIP-Seq
+SRR10092158	SAMN12721698		IP3	source_name=Interpeduncular nucleus; background strain=B6J.Cg; fraction=IP	Illumina HiSeq 2500	RIP-Seq
+SRR10092169	SAMN12721673		Chrna5_IP2	source_name=Interpeduncular nucleus; background strain=B6J.Cg; fraction=IP	Illumina HiSeq 2500	RIP-Seq
+SRR10092172	SAMN12721670		Epyc_Saline_IP1	source_name=Interpeduncular nucleus; background strain=B6J.Cg; fraction=IP	Illumina HiSeq 2500	RIP-Seq
+SRR10092175	SAMN12721701		Chrna5 Input4	source_name=Interpeduncular nucleus; background strain=B6J.Cg; fraction=Input	Illumina HiSeq 2500	RIP-Seq
+SRR10092176	SAMN12721668		Chrna5 IP4	source_name=Interpeduncular nucleus; background strain=B6J.Cg; fraction=IP	Illumina HiSeq 2500	RIP-Seq
+SRR10092181	SAMN12721685		IP_CHAT_WT_SALINE Rep3	source_name=Medial Habenula; background strain=B6J.Cg; fraction=IP	Illumina HiSeq 2500	RIP-Seq
+SRR10092184	SAMN12721682		Chat-TRAP-MHb-Nicotine	source_name=Medial Habenula; background strain=B6J.Cg; fraction=IP	Illumina HiSeq 2500	RIP-Seq
+SRR10092189	SAMN12721677		Amigo1-CRE_NP231 Rep4	source_name=Interpeduncular nucleus; background strain=B6J.Cg; fraction=IP	Illumina HiSeq 2500	RIP-Seq

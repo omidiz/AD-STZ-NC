@@ -1,0 +1,9 @@
+10:49:02 STAR index: /kaggle/input/datasets/omidiz/nic-index-star-d/star_index/idx | salmon index: /kaggle/input/datasets/omidiz/nic-index-salmon-d/salmon_index/idx | GTF: ['/kaggle/input/datasets/omidiz/nic-index-star-d/star_index/genes.gtf'] | tx2gene: ['/kaggle/temp/AD-STZ-NC/New_start/03_nicotine/results/tx2gene.tsv.gz']
+10:49:03 shard 4: 3 samples, 3 to do; budget 11.2 h; 4 CPUs
+10:49:03 SRR32571091 (HIP_Nicotine_6, PRJNA1231526_HIP, 9.7 GB)
+14:23:29    SRR32571091 done in 214.3 min (salmon 86.61 %, STAR unique 91.27 %, assigned 77.41 %, ISF); push exit 0
+14:23:29 SRR7518553 (NAc_NAWD3, PRJNA480998_NAc, 3.2 GB)
+15:42:29    SRR7518553 done in 78.9 min (salmon 91.96 %, STAR unique 80.41 %, assigned 61.87 %, ISR); push exit 0
+15:42:29 SRR7518561 (NAc_TA2, PRJNA480998_NAc, 3.8 GB)
+17:08:52    SRR7518561 done in 86.3 min (salmon 91.65 %, STAR unique 87.86 %, assigned 72.22 %, ISR); push exit 0
+17:08:52 finished: 3 of 3 samples of shard 4 done; left: []; failed in this run: []

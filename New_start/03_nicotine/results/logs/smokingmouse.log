@@ -1,0 +1,38 @@
+Bioconductor version 3.18 (BiocManager 1.30.26), R 4.3.3 (2024-02-29)
+Installing package(s) 'smokingMouse'
+trying URL 'https://bioconductor.org/packages/3.18/data/experiment/src/contrib/smokingMouse_1.0.0.tar.gz'
+Content type 'application/gzip' length 5380005 bytes (5.1 MB)
+==================================================
+downloaded 5.1 MB
+
+* installing *source* package ‘smokingMouse’ ...
+** using staged installation
+** R
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+*** copying figures
+** building package indices
+** installing vignettes
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* DONE (smokingMouse)
+
+The downloaded source packages are in
+	‘/tmp/RtmpeELwbp/downloaded_packages’
+Updating HTML index of packages in '.Library'
+Making 'packages.html' ... done
+[1] "rse_gene_mouse_RNAseq_nic-smo"        
+[2] "rse_tx_mouse_RNAseq_nic-smo"          
+[3] "rse_jx_mouse_RNAseq_nic-smo"          
+[4] "rse_exon_mouse_RNAseq_nic-smo"        
+[5] "de_genes_prenatal_human_brain_smoking"
+[6] "de_genes_adult_human_brain_smoking"   
+see ?smokingMouse and browseVignettes('smokingMouse') for documentation
+downloading 1 resources
+retrieving 1 resource
+loading from cache
+columns: SAMPLE_ID, FQCbasicStats, perBaseQual, perTileQual, perSeqQual, perBaseContent, GCcontent, Ncontent, SeqLengthDist, SeqDuplication, OverrepSeqs, AdapterContent, KmerContent, SeqLength_R1, percentGC_R1, phred15.19_R1, phred65.69_R1, phred115.119_R1, phred150.151_R1, phredGT30_R1, phredGT35_R1, Adapter65.69_R1, Adapter100.104_R1, Adapter140_R1, SeqLength_R2, percentGC_R2, phred15.19_R2, phred65.69_R2, phred115.119_R2, phred150.151_R2, phredGT30_R2, phredGT35_R2, Adapter65.69_R2, Adapter100.104_R2, Adapter140_R2, ERCCsumLogErr, bamFile, trimmed, numReads, numMapped, numUnmapped, overallMapRate, concordMapRate, totalMapped, mitoMapped, mitoRate, totalAssignedGene, rRNA_rate, Tissue, Age, Sex, Expt, Group, Pregnant, plate, location, concentration, medium, date, Pregnancy, flowcell, sum, detected, subsets_Mito_sum, subsets_Mito_detected, subsets_Mito_percent, subsets_Ribo_sum, subsets_Ribo_detected, subsets_Ribo_percent, retained_after_QC_sample_filtering, retained_after_manual_sample_filtering 
+-rw-r--r-- 1 root root 125331 Nov 19 11:52 /kaggle/temp/AD-STZ-NC/New_start/03_nicotine/results/qc/smokingmouse_coldata.tsv

@@ -1,0 +1,2 @@
+install try 1 exit 0
+limma 3.68.5 | AnnotationDbi 1.72.0 | ggplot2 4.0.5 | mta10transcriptcluster.db 8.8.0 | mogene20sttranscriptcluster.db 8.8.0 | mgu74av2.db 3.13.0 | R version 4.5.3 (2026-03-11) 

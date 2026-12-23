@@ -1,0 +1,45 @@
+              
+               male female
+  WT_Water        4      0
+  WT_Nicotine     0      4
+  DKO_Water       4      0
+  DKO_Nicotine    2      1
+genes tested: 17297 of 57186
+models fitted
+leave-one-out without DKO-B-1 done
+leave-one-out without DKO-B-2 done
+leave-one-out without DKO-B-3 done
+leave-one-out without DKO-B-4 done
+gene sets: GO_BP 4762, KEGG 179, Reactome 1167
+GSEA done: 19452 rows
+using ntop=500 top features by variance
+                                                         Item           Value
+     Samples (WT-Water, WT-Nicotine, DKO-Water, DKO-Nicotine)      4, 4, 4, 3
+                                                 Genes tested           17297
+                                         List A DEG (up/down) 1684 (1211/473)
+                                   List A DEG with MLE log2FC            1919
+                                         List B DEG (up/down)         3 (3/0)
+                                   List B DEG with MLE log2FC               7
+                                         List C DEG (up/down)       19 (10/9)
+                             List C DEG, sex-chromosome genes               2
+                   List C DEG, circadian/glucocorticoid genes               0
+                                      Interaction padj < 0.05              15
+                Interaction padj < 0.05 with sex in the model              16
+                      Reversal strict (A and B DEG, opposite)               3
+                                              case 1 / case 2           0 / 3
+                             Same direction (case 3 / case 4)           0 / 0
+                     Reversal strict, robust in leave-one-out               3
+                Reversal lenient (A DEG, B p < 0.05 opposite)             130
+                    Reversal lenient, robust in leave-one-out              53
+                                  Strong candidates (group 1)               0
+                        Disease-associated reversal (group 2)               3
+                        General nicotine-responsive (group 3)               0
+ List B DEG without DKO-N-3 (padj < 0.05, |MLE log2FC| > 0.5)              12
+   Spearman rho of disease and DKO-nicotine log2FC, all genes          -0.205
+                                Set    n opposite same share_opposite fisher_p
+ Disease genes (List A), B p < 0.05  177      130   47          0.734   0.0033
+        All other genes, B p < 0.05 1959     1219  740          0.622       NA
+ odds_ratio
+       1.68
+         NA
+done

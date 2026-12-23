@@ -1,0 +1,6 @@
+08:07:27 STAR index: /kaggle/input/notebooks/omidiz/nic-index-star/star_index/idx | salmon index: /kaggle/input/notebooks/omidiz/nic-index-salmon/salmon_index/idx | GTF: ['/kaggle/input/notebooks/omidiz/nic-index-star/star_index/genes.gtf'] | tx2gene: ['/kaggle/input/notebooks/omidiz/nic-index-salmon/salmon_index/tx2gene.tsv.gz']
+08:07:28 shard 2: 1 samples, 1 to do; budget 11.2 h; 4 CPUs
+08:07:28 SRR4238600 (7M-3, PRJNA342656_HIP_APPPS1, 5.8 GB)
+08:18:27    download attempt 1 failed or MD5 mismatch: https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR423/000/SRR4238600/SRR4238600_1.fastq.gz
+09:44:25    SRR4238600 done in 96.9 min (salmon 87.46 %, STAR unique 92.92 %, assigned 79.09 %, IU); push exit 0
+09:44:25 finished: 1 of 1 samples of shard 2 done; left: []; failed in this run: []

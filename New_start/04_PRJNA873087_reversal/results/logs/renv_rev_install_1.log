@@ -1,0 +1,91 @@
+++ dirname -- /kaggle/temp/renv_rev/bin/installBiocDataPackage.sh
++ SCRIPT_DIR=/kaggle/temp/renv_rev/bin/../share/bioconductor-data-packages
++ json=/kaggle/temp/renv_rev/bin/../share/bioconductor-data-packages/dataURLs.json
+++ yq '."genomeinfodbdata-1.2.11".fn' /kaggle/temp/renv_rev/bin/../share/bioconductor-data-packages/dataURLs.json
++ FN='"GenomeInfoDbData_1.2.11.tar.gz"'
+++ echo '"GenomeInfoDbData_1.2.11.tar.gz"'
+++ tr -d '"'
++ FN=GenomeInfoDbData_1.2.11.tar.gz
++ IFS=
++ read -r value
+++ yq '."genomeinfodbdata-1.2.11".urls[]' /kaggle/temp/renv_rev/bin/../share/bioconductor-data-packages/dataURLs.json
++ URLS+=($value)
++ IFS=
++ read -r value
++ URLS+=($value)
++ IFS=
++ read -r value
++ URLS+=($value)
++ IFS=
++ read -r value
+++ yq '."genomeinfodbdata-1.2.11".md5' /kaggle/temp/renv_rev/bin/../share/bioconductor-data-packages/dataURLs.json
++ MD5='"2a4cbfc2031992fed3c9445f450890a2"'
+++ echo '"2a4cbfc2031992fed3c9445f450890a2"'
+++ tr -d '"'
++ MD5=2a4cbfc2031992fed3c9445f450890a2
++ STAGING=/kaggle/temp/renv_rev/share/genomeinfodbdata-1.2.11
++ mkdir -p /kaggle/temp/renv_rev/share/genomeinfodbdata-1.2.11
++ TARBALL=/kaggle/temp/renv_rev/share/genomeinfodbdata-1.2.11/GenomeInfoDbData_1.2.11.tar.gz
++ CACHE_DIR=/root/.conda/pkgs/bioc_data_cache/genomeinfodbdata-1.2.11/2a4cbfc2031992fed3c9445f450890a2
++ mkdir -p /root/.conda/pkgs/bioc_data_cache/genomeinfodbdata-1.2.11/2a4cbfc2031992fed3c9445f450890a2
+++ Rscript -e 'cat(R.version$platform)'
++ R_PLATFORM=x86_64-conda-linux-gnu
++ BINARY_TARBALL=GenomeInfoDbData_1.2.11_R_x86_64-conda-linux-gnu.tar.gz
++ CACHED_BINARY_TARBALL=/root/.conda/pkgs/bioc_data_cache/genomeinfodbdata-1.2.11/2a4cbfc2031992fed3c9445f450890a2/GenomeInfoDbData_1.2.11_R_x86_64-conda-linux-gnu.tar.gz
++ [[ -f /root/.conda/pkgs/bioc_data_cache/genomeinfodbdata-1.2.11/2a4cbfc2031992fed3c9445f450890a2/GenomeInfoDbData_1.2.11_R_x86_64-conda-linux-gnu.tar.gz ]]
++ BIOCONDUCTOR_URL=https://bioconductor.org
++ GALAXY_BIOARCHIVE_URL=https://bioarchive.galaxyproject.org
++ GALAXY_DEPOT_URL=https://depot.galaxyproject.org
+++ echo https://bioconductor.org
+++ sed 's#/$##'
++ BIOCONDUCTOR_URL=https://bioconductor.org
+++ echo https://bioarchive.galaxyproject.org
+++ sed 's#/$##'
++ GALAXY_BIOARCHIVE_URL=https://bioarchive.galaxyproject.org
+++ echo https://depot.galaxyproject.org
+++ sed -e 's#/$##'
++ GALAXY_DEPOT_URL=https://depot.galaxyproject.org
++ SUCCESS=0
++ for URL in ${URLS[@]}
+++ echo '"BIOCONDUCTOR/packages/3.18/data/annotation/src/contrib/GenomeInfoDbData_1.2.11.tar.gz"'
+++ tr -d '"'
++ URL=BIOCONDUCTOR/packages/3.18/data/annotation/src/contrib/GenomeInfoDbData_1.2.11.tar.gz
+++ echo BIOCONDUCTOR/packages/3.18/data/annotation/src/contrib/GenomeInfoDbData_1.2.11.tar.gz
+++ sed -e 's#^BIOCONDUCTOR#https://bioconductor.org# ; s#^GALAXY_BIOARCHIVE#https://bioarchive.galaxyproject.org# ; s#^GALAXY_DEPOT#https://depot.galaxyproject.org#'
++ URL=https://bioconductor.org/packages/3.18/data/annotation/src/contrib/GenomeInfoDbData_1.2.11.tar.gz
+++ echo 2a4cbfc2031992fed3c9445f450890a2
+++ tr -d '"'
++ MD5=2a4cbfc2031992fed3c9445f450890a2
++ curl -L https://bioconductor.org/packages/3.18/data/annotation/src/contrib/GenomeInfoDbData_1.2.11.tar.gz
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0100 11.71M 100 11.71M   0      0 20.31M      0                              0100 11.71M 100 11.71M   0      0 20.31M      0                              0100 11.71M 100 11.71M   0      0 20.31M      0                              0
++ [[ 0 == 0 ]]
+++ uname -s
++ [[ Linux == \L\i\n\u\x ]]
++ md5sum -c
+/kaggle/temp/renv_rev/share/genomeinfodbdata-1.2.11/GenomeInfoDbData_1.2.11.tar.gz: OK
++ SUCCESS=1
++ break
++ [[ 1 != 1 ]]
++ R CMD INSTALL --build /kaggle/temp/renv_rev/share/genomeinfodbdata-1.2.11/GenomeInfoDbData_1.2.11.tar.gz
+* installing to library ‘/kaggle/temp/renv_rev/lib/R/library’
+* installing *source* package ‘GenomeInfoDbData’ ...
+** using staged installation
+** data
+** inst
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* creating tarball
+packaged installation of ‘GenomeInfoDbData’ as ‘GenomeInfoDbData_1.2.11_R_x86_64-conda-linux-gnu.tar.gz’
+* DONE (GenomeInfoDbData)
++ rm /kaggle/temp/renv_rev/share/genomeinfodbdata-1.2.11/GenomeInfoDbData_1.2.11.tar.gz
++ R CMD INSTALL --library=/kaggle/temp/renv_rev/lib/R/library GenomeInfoDbData_1.2.11_R_x86_64-conda-linux-gnu.tar.gz
+* installing *binary* package ‘GenomeInfoDbData’ ...
+* DONE (GenomeInfoDbData)
++ mv GenomeInfoDbData_1.2.11_R_x86_64-conda-linux-gnu.tar.gz /root/.conda/pkgs/bioc_data_cache/genomeinfodbdata-1.2.11/2a4cbfc2031992fed3c9445f450890a2/GenomeInfoDbData_1.2.11_R_x86_64-conda-linux-gnu.tar.gz
++ rmdir /kaggle/temp/renv_rev/share/genomeinfodbdata-1.2.11

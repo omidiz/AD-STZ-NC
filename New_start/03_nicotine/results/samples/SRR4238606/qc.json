@@ -1,0 +1,29 @@
+{
+ "Run": "SRR4238606",
+ "Sample": "18M-3",
+ "Comparison": "PRJNA342656_HIP_APPPS1",
+ "Layout": "PAIRED",
+ "Started": "2026-11-19 08:10",
+ "Download_min": 18.4,
+ "Reads_in": 61526534,
+ "Reads_after_fastp": 60684798,
+ "Q30_after": 0.928648,
+ "Duplication": 0.0710474,
+ "Adapter_trimmed_reads": 1318669,
+ "Fastp_min": 7.4,
+ "Salmon_mapping_rate": 74.11,
+ "Library_type": "IU",
+ "Salmon_min": 14.2,
+ "STAR_unique_pct": 91.94,
+ "STAR_multi_pct": 3.91,
+ "featureCounts_strand": 0,
+ "featureCounts_assigned_pct": 70.57,
+ "featureCounts_assigned": 21778301,
+ "STAR_featureCounts_min": 38.4,
+ "Total_min": 78.5,
+ "Finished": "2026-11-19 09:29",
+ "Versions": {
+  "STAR": "2.7.11b",
+  "salmon": "salmon 1.10.0"
+ }
+}

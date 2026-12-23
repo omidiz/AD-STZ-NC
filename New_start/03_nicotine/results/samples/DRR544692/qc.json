@@ -1,0 +1,29 @@
+{
+ "Run": "DRR544692",
+ "Sample": "D4_Female_18days_Saline",
+ "Comparison": "PRJDB17923_mPFC_18d",
+ "Layout": "SINGLE",
+ "Started": "2026-11-18 20:42",
+ "Download_min": 4.3,
+ "Reads_in": 23488296,
+ "Reads_after_fastp": 23452359,
+ "Q30_after": 0.953954,
+ "Duplication": 0.555464,
+ "Adapter_trimmed_reads": 1344340,
+ "Fastp_min": 2.6,
+ "Salmon_mapping_rate": 93.48,
+ "Library_type": "SR",
+ "Salmon_min": 6.9,
+ "STAR_unique_pct": 90.52,
+ "STAR_multi_pct": 8.36,
+ "featureCounts_strand": 2,
+ "featureCounts_assigned_pct": 76.89,
+ "featureCounts_assigned": 20007399,
+ "STAR_featureCounts_min": 13.8,
+ "Total_min": 27.5,
+ "Finished": "2026-11-18 21:10",
+ "Versions": {
+  "STAR": "2.7.11b",
+  "salmon": "salmon 1.10.0"
+ }
+}

@@ -1,0 +1,10 @@
+11:25:13 STAR index: /kaggle/input/datasets/omidiz/nic-index-star-d/star_index/idx | salmon index: /kaggle/input/datasets/omidiz/nic-index-salmon-d/salmon_index/idx | GTF: ['/kaggle/input/datasets/omidiz/nic-index-star-d/star_index/genes.gtf'] | tx2gene: ['/kaggle/temp/AD-STZ-NC/New_start/03_nicotine/results/tx2gene.tsv.gz']
+11:25:16 shard 14: 3 samples, 3 to do; budget 11.2 h; 4 CPUs
+11:25:16 SRR32571109 (PFC_Saline_2, PRJNA1231526_PFC_LPS, 7.5 GB)
+12:13:12    download attempt 1 failed or MD5 mismatch: https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR325/009/SRR32571109/SRR32571109_2.fastq.gz
+14:59:18    SRR32571109 done in 213.9 min (salmon 91.9 %, STAR unique 91.64 %, assigned 81.5 %, ISF); push exit 0
+14:59:18 SRR7518554 (NAc_NAWD4, PRJNA480998_NAc, 3.2 GB)
+16:31:11    SRR7518554 done in 91.8 min (salmon 91.93 %, STAR unique 79.75 %, assigned 60.65 %, ISR); push exit 0
+16:31:11 SRR7518566 (NAc_NLWD2, PRJNA480998_NAc, 6.1 GB)
+19:44:24    SRR7518566 done in 193.1 min (salmon 92.12 %, STAR unique 85.77 %, assigned 70.12 %, ISR); push exit 0
+19:44:25 finished: 3 of 3 samples of shard 14 done; left: []; failed in this run: []

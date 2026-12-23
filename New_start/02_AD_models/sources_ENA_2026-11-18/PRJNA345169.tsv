@@ -1,0 +1,5 @@
+run_accession	sample_alias	experiment_alias	instrument_model	library_strategy
+SRR4340373	GSM2333673	GSM2333673	Illumina HiSeq 2500	RNA-Seq
+SRR4340371	GSM2333671	GSM2333671	Illumina HiSeq 2500	RNA-Seq
+SRR4340374	GSM2333674	GSM2333674	Illumina HiSeq 2500	RNA-Seq
+SRR4340372	GSM2333672	GSM2333672	Illumina HiSeq 2500	RNA-Seq
