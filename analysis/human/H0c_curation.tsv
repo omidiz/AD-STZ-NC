@@ -1,0 +1,93 @@
+id	tissue_regex	field	value	reason
+GSE30272	.	counts_smoking	42;119	BrainCloud DLPFC includes fetal, child and adolescent donors; adults (age >= 18) only, from the GEO sample ages: smoke at death yes 42 v no 119 (checked 2026-12-23)
+GSE30272	.	note	possible donor overlap with other LIBD / NIMH-collection DLPFC series (e.g. GSE253155); check donor IDs	same collection (NIMH brain bank / LIBD)
+GSE253155	.	study_focus	alcohol use disorder	series designed for AUD; smoking ('current smoker at death') is a covariate
+GSE253155	.	note	LIBD donors ('brain number'); possible donor overlap with GSE171936 (NAc smoking) and GSE30272; check donor IDs	same research group / brain bank
+GSE171936	.	note	same NAc donors as the methylation series GSE147040 (not an expression cohort); possible overlap with GSE253155	GEO series text
+GSE174409	.	study_focus	opioid use disorder	series designed for OUD; tobacco at time of death is a covariate
+GSE102556	.	study_focus	major depressive disorder	series designed for MDD (6 regions, same donors)
+GSE44456	.	study_focus	alcoholism	series designed for alcohol dependence (hippocampus)
+GSE181982	.	study_focus	alcohol use disorder	SuperSeries of GSE181520 (small RNA), GSE181741 and others; 7 regions, same donors
+GSE180722	.	study_focus	alcohol use disorder	same AUD donor set as GSE181982 (Clariom D array)
+GSE20568	.	study_focus	alcohol abuse and nicotine addiction	protocol Appendix B; 20 samples
+GSE90871	.	exclude	fetal brain, maternal smoking exposure in utero	not the donor's own smoking
+GSE213478	.	exclude	kidney cortex	not brain or blood
+GSE48350	.	dx_map	pathology_only=AD;other=control	AD samples carry Braak / MMSE / APOE fields, controls carry none (GEO series design: 80 AD, 173 control samples)
+GSE122063	.	note	vascular dementia samples (36) are not counted as AD	2026-12-23 rule fix
+GSE84422	.	note	MSBB: one donor set across 19 regions; U133A and U133B are the same samples	GEO series text
+GSE33000	.	note	shares 227 samples with GSE44770 (HBTRC)	GEO series text
+GSE44770	.	note	HBTRC PFC; 227 samples reused in GSE33000	GEO series text
+GSE44768	.	note	HBTRC cerebellum; probably the same donors as GSE44770 / GSE44771 (check)	GSE44770 is a SubSeries of GSE44772 (multi-tissue HBTRC)
+GSE44771	.	note	HBTRC visual cortex; probably the same donors as GSE44768 / GSE44770 (check)	GSE44770 is a SubSeries of GSE44772 (multi-tissue HBTRC)
+GSE97476	.	study_focus	rheumatoid arthritis (RA-MAP)	RA-MAP; GSE97810 and GSE97948 are the same programme
+GSE97810	.	study_focus	rheumatoid arthritis (RA-MAP)	RA-MAP
+GSE97948	.	study_focus	rheumatoid arthritis (RA-MAP)	RA-MAP
+GSE55962	.	study_focus	COPD	series designed for COPD
+GSE71220	.	study_focus	COPD (statin use)	series designed for COPD
+GSE135304	.	study_focus	non-small cell lung cancer	series designed for lung cancer
+GSE252168	.	study_focus	lung cancer	series designed for lung cancer
+GSE73408	.	study_focus	tuberculosis	series designed for TB
+GSE19738	.	study_focus	major depressive disorder	series designed for MDD
+GSE120906	.	study_focus	altitude hypoxia	series designed for hypoxia response
+GSE120908	.	study_focus	altitude hypoxia	series designed for hypoxia response
+GSE318816	.	study_focus	hypersensitivity pneumonitis	series designed for a lung disease
+GSE23515	.	study_focus	radiation response	smokers and non-smokers are the design; the series title says radiation responses (check whether samples were irradiated)
+GSE138974	.	study_focus	smoking	series designed for smoking
+GSE15289	.	study_focus	population sample	population cohort (smoking is one variable)
+GSE314342	.	exclude	perturb-seq of CD4 T cells	not a cohort
+GSE97476	.	group	RA-MAP	one programme (SuperSeries GSE97476 with GSE97810 and GSE97948); same donors
+GSE97810	.	group	RA-MAP	same programme
+GSE97948	.	group	RA-MAP	same programme
+GSE181982	.	group	AUD-7-region	same AUD donor set across series
+GSE180722	.	group	AUD-7-region	same research programme and design as GSE181982 (7 regions, AUD); treated as the same donors (conservative)
+GSE33000	.	group	HBTRC	HBTRC donors (227 samples shared with GSE44770)
+GSE44770	.	group	HBTRC	HBTRC donors
+GSE44768	.	group	HBTRC	HBTRC donors (conservative)
+GSE44771	.	group	HBTRC	HBTRC donors (conservative)
+GSE63060	.	group	AddNeuroMed	GSE63063 is the SuperSeries of GSE63060 and GSE63061
+GSE63061	.	group	AddNeuroMed	see GSE63060
+GSE63063	.	group	AddNeuroMed	see GSE63060
+GSE158699	.	counts_smoking	941;0	COPDGene (all enrolled with smoking history, apart from a small never-smoker control set); 'current smoker: 0' means former smoker, not non-smoker; the GEO series gives no never-smoker label, so current v never cannot be read from GEO
+GSE158699	.	group	COPDGene	same COPDGene participants as GSE171730
+GSE171730	.	counts_smoking	454;0	series design: 454 current and 767 FORMER smokers (COPDGene); no never-smoker arm
+GSE171730	.	group	COPDGene	same COPDGene participants as GSE158699
+GSE171730	.	study_focus	COPD cohort (COPDGene)	all participants are ever-smokers
+GSE158699	.	study_focus	COPD cohort (COPDGene)	all participants with a smoking history
+GSE274848	.	compartment	blood: PBMC / leukocyte subsets	samples are purified monocytes
+GSE274848	.	study_focus	HIV	people with HIV on ART; longitudinal (day 0 and week 12 per subject), so samples are not all independent donors
+GSE104640	.	study_focus	HIV-associated neurocognitive disorder	HIV+ and HIV- men; monocytes
+GSE132607	.	study_focus	idiopathic pulmonary fibrosis	all subjects have IPF; longitudinal
+GSE133298	.	study_focus	idiopathic pulmonary fibrosis	longitudinal
+GSE124326	.	study_focus	bipolar disorder	'assessment group A/B' is not an AD diagnosis (rule fixed 2026-12-23)
+GSE245823	.	exclude	iPSC-derived (isogenic) astrocytes and neurons in culture	not donor tissue
+GSE61242	.	exclude	buccal cells on a CpG island array	not blood and not expression
+GSE49160	.	exclude	MitoChip resequencing array	not expression
+GSE44770	.	compartment	brain: prefrontal / frontal cortex	HBTRC dorsolateral prefrontal cortex (BA9), from the series title
+GSE44768	.	compartment	brain: cerebellum	HBTRC cerebellum, from the series title
+GSE44771	.	compartment	brain: parietal / occipital / cingulate / insula	HBTRC visual cortex (BA17), from the series title
+GSE278723	.	note	AD+CAA (80) and CAA-only (30) are not counted as AD	conservative
+GSE33000	.	note	the 157 'other disease' samples are Huntington's disease	not counted as controls
+E-MTAB-11106	.	exclude	mouse N2A / APP-N2A cell-line exosomes	not human donor tissue
+E-MTAB-2325	.	study_focus	sporadic ALS	motor cortex of ALS patients and controls
+E-MTAB-5621	.	study_focus	coronary atherothrombosis	monocytes of patients with coronary disease
+E-MTAB-14179	.	note	includes Down syndrome AD samples (not counted as AD)	study title
+GSE15222	.	compartment	brain: other or unstated	AD samples are labelled only "cortical tissue"; controls come from temporal, frontal and parietal cortex, so the series is kept whole as mixed cortex
+GSE226901	.	counts_AD	10;8	laser-captured grey-matter microregions (plaque, tangle, close, far) of the same donors; about 10 AD and 8-10 control donors (check)
+GSE20681	.	study_focus	coronary artery disease (CATHGEN)	case-control pairs for coronary disease; smoking is a covariate
+GSE20686	.	study_focus	coronary artery disease (CATHGEN)	SuperSeries-like overlap with GSE20681 (shared samples)
+GSE45847	.	study_focus	aspirin-intolerant asthma	PBMC against a common reference RNA
+GSE106241	.	note	Braak-staged temporal cortex (Braak 0-6, 60 samples); no clinical diagnosis; usable as a pathology contrast in stage 2	hand review 2026-12-23
+GSE131617	.	note	Braak NFT-staged (0, I-II, III-IV, V-VI; 426 samples, several regions); no clinical diagnosis; usable as a pathology contrast in stage 2	hand review 2026-12-23
+GSE263468	.	note	Braak-staged resilience cohort (244 samples; disease group low / intermediate / high pathology); usable as a pathology contrast in stage 2	hand review 2026-12-23
+GSE29378	.	note	Braak-staged hippocampus (CA1, CA3; 63 samples); usable as a pathology contrast in stage 2	hand review 2026-12-23
+GSE264648	.	note	Braak-staged (49 samples); pathology contrast only	hand review 2026-12-23
+GSE273787	.	note	Braak 0-3 only (44 samples); no late-stage AD	hand review 2026-12-23
+GSE136243	.	note	plasma extracellular RNA; donor groups AD (74), C (49) and N (41): the meaning of C and N must be read from the paper before use	hand review 2026-12-23
+GSE114043	.	note	blood, 257 samples; 'categories of pack-years smoking' 0 (20), 1 (67), 2 (170) without a legend; probably 0 = no pack-years (never smoker); ever v never only if the paper confirms	hand review 2026-12-23
+GSE253782	.	note	blood, 77 samples (cardiac surgery, repeated time points); smoking coded 0 / 1 / 2 without a legend	hand review 2026-12-23
+GSE50011	.	note	PBMC of HIV+ subjects; smoking coded 1 / 2 / 3 without a legend	hand review 2026-12-23
+GSE63087	.	note	blood small RNA (truck drivers v office workers); smoker coded 1 / 2 / 3; 'cigarettes smoked' 0 for 177	hand review 2026-12-23
+GSE165604	.	note	lymphocytes, schizophrenia study (19) and controls (18); smoking only as cigarettes per week (0 for 18)	hand review 2026-12-23
+GSE54643	.	note	smokers only (pack-years > 0 for every sample): no non-smoker arm	hand review 2026-12-23
+GSE54690	.	note	smokers only (pack-years > 0 for every sample): no non-smoker arm	hand review 2026-12-23
+GSE181982	.	counts_smoking	15;5	the SuperSeries holds the mRNA and the small-RNA libraries of the same donors, so its 30 v 10 samples are 15 v 5 donors (the mRNA SubSeries per region have 15 v 5)

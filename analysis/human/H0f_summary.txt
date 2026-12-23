@@ -1,0 +1,6 @@
+H0f SRA BioSample projects without GEO: 39 BioProject x tissue rows in brain/blood; 4 with >= 2 v 2
+
+  PRJNA949611 blood n 138 | smoking cur 39 ever 0 never/non 99 former 0 | AD 11 ctl 0 | RNA-Seq/TRANSCRIPTOMIC(138) | blood(138) | Human peripheral whole blood 
+  PRJEB45628 blood n 76 | smoking cur 23 ever 0 never/non 18 former 35 | AD 0 ctl 0 | Targeted-Capture/GENOMIC(200) | plasma(76) | 76_cfDNA_AVENIO 
+  PRJNA217892 blood n 26 | smoking cur 12 ever 0 never/non 14 former 0 | AD 0 ctl 0 | WGS/GENOMIC(89); WXS/GENOMIC(64) | single leucocyte(13); bulk blood gdna(13 | Generic sample from Homo sapiens 
+  PRJNA422489 blood n 12 | smoking cur 6 ever 0 never/non 6 former 0 | AD 0 ctl 0 | WGS/GENOMIC(12) | blood(12) | Human sample from Homo sapiens isolate: 

@@ -1,55 +1,107 @@
-H0b GWAS availability (GWAS Catalog API v2), run 2026-12-23 17:44 UTC
-studies found: 215; with open full summary statistics: 22
+H0b GWAS availability (GWAS Catalog API v2, search by ontology trait with child traits), run 2026-12-23 20:09 UTC
+studies found: 4108; per group: AD 334, ND_dependence 42, ND_smoking 311, S1_other_SUD 250, not_primary 3134, unrelated 37
 
-AD: 87 studies, 14 with open full summary statistics (no GxE); largest 12:
-  GCST90444373 N~1,152,284 | Alzheimer's disease | PMID 39250132 | 1152284 European (Finland, U.S.)
-  GCST90444374 N~579,851 | Alzheimer's disease | PMID 39250132 | 579851 European (Finland, U.S.)
-  GCST90444375 N~574,088 | Alzheimer's disease | PMID 39250132 | 574088 European (Finland, U.S.)
-  GCST90027158 N~487,511 | Alzheimer's disease | PMID 35379992 | 487511 European (Belgium, Bulgaria, Czech Republic, Denmark,
-  GCST90012877 N~472,868 | Alzheimer's disease or family history of Alzheimer's di | PMID 33589840 | 472868 European (Canada, France, Germany, Greece, U.K., U.S.
-  GCST007320 N~455,258 | Alzheimer's disease or family history of Alzheimer's di | PMID 30617256 | 455258 European (NR, Norway, Sweden, U.K., U.S.)
-  GCST005922 N~388,324 | Alzheimer's disease or family history of Alzheimer's di | PMID 29777097 | 314278 European (U.K.); 74046 NR (NR)
-  GCST90444376 N~387,929 | Alzheimer's disease | PMID 39250132 | 387929 European (Finland, U.S.)
-  GCST90704648 N~147,103 | Alzheimer's disease | PMID 42237039 | 147103 European (Austria, Belgium, Bulgaria, Czech Republic,
-  GCST90565439 N~99,796 | Alzheimer's disease | PMID 40533518 | 99796 European (Austria, Belgium, Bulgaria, Czech Republic, 
-  GCST009019 N~28,644 | Alzheimer's disease | PMID 31473137 | 7409 European (Spain); 13826 NR (Canada, Spain, U.S.)
-  GCST009020 N~7,409 | Alzheimer's disease | PMID 31473137 | 7409 European (Spain)
+AD: 334 studies (no GxE), 123 with open full summary statistics; largest 15 open:
+  GCST91006198 N~2,449,210 | Alzheimer's disease or parental history of Alzheimer's disea | Uffelmann E 2026 Nature | PMID 42951976 | 129869 African unspecified (U.K., U.S.); 8542 Sout
+  GCST90449053 N~1,486,094 | Alzheimer's disease (MTAG) | Koskeridis F 2024 Nat Commun | PMID 39537608 | 455258 European (Norway, Sweden, U.K., U.S.)
+  GCST90449055 N~1,212,859 | Alzheimer's disease (MTAG) | Koskeridis F 2024 Nat Commun | PMID 39537608 | 455258 European (Norway, Sweden, U.K., U.S.)
+  GCST90444373 N~1,152,284 | Alzheimer's disease | Belloy ME 2024 JAMA Neurol | PMID 39250132 | 1152284 European (Finland, U.S.)
+  GCST90704647 N~1,119,443 | Alzheimer's disease or related dementias | EADB 2026 Nat Genet | PMID 42237039 | 1119443 European (Austria, Belgium, Bulgaria, Czec
+  GCST90704646 N~978,514 | Alzheimer's disease, proxy Alzheimer's disease or related de | EADB 2026 Nat Genet | PMID 42237039 | 978514 European (Austria, Belgium, Bulgaria, Czech
+  GCST90449062 N~901,954 | Alzheimer's disease (MTAG) | Koskeridis F 2024 Nat Commun | PMID 39537608 | 455258 European (Norway, Sweden, U.K., U.S.)
+  GCST90449045 N~870,173 | Alzheimer's disease (clinical and registry cases) (r-XCI ina | Le Borgne J 2024 Mol Psychiatry | PMID 39633006 | 870171 European (Austria, Belgium, Bulgaria, Czech
+  GCST90449048 N~868,014 | Alzheimer's disease (clinical and registry cases) (e-XCI ina | Le Borgne J 2024 Mol Psychiatry | PMID 39633006 | 868014 European (Austria, Belgium, Bulgaria, Czech
+  GCST013197 N~762,917 | Late-onset Alzheimer's disease | Wightman DP 2021 Nat Genet | PMID 34493870 | 762917 European (Finland, Iceland, NR, Norway, Spa
+  GCST90449046 N~729,512 | Alzheimer's disease or dementia (clinical, registry and prox | Le Borgne J 2024 Mol Psychiatry | PMID 39633006 | 729510 European (Austria, Belgium, Bulgaria, Czech
+  GCST90449058 N~640,258 | Alzheimer's disease (MTAG) | Koskeridis F 2024 Nat Commun | PMID 39537608 | 455258 European (Norway, Sweden, U.K., U.S.)
+  GCST90444374 N~579,851 | Alzheimer's disease | Belloy ME 2024 JAMA Neurol | PMID 39250132 | 579851 European (Finland, U.S.)
+  GCST90444375 N~574,088 | Alzheimer's disease | Belloy ME 2024 JAMA Neurol | PMID 39250132 | 574088 European (Finland, U.S.)
+  GCST90861031 N~568,304 | Alzheimer's disease in APOE e33 or e44 or e43 genotype | Thomassen JQ 2026 Nat Genet | PMID 42736378 | 568304 European (Belgium, Bulgaria, Czech Republic
   largest WITHOUT open summary statistics in the Catalog (may be on a consortium site or on request):
-    GCST91007320 N~1,877,617 | Alzheimer's disease | PMID 42951976
-    GCST91007323 N~1,763,419 | Alzheimer's disease | PMID 42951976
-    GCST90301303 N~644,188 | Alzheimer's disease | PMID 37198259
-    GCST90399479 N~488,904 | Alzheimer's disease | PMID 37985413
-    GCST012182 N~451,469 | Alzheimer's disease | PMID 34099642
+    GCST91007322 N~2,205,837 | Alzheimer's disease or parental history of Alzheimer's disea | Uffelmann E 2026 | PMID 42951976
+    GCST91007320 N~1,877,617 | Alzheimer's disease | Uffelmann E 2026 | PMID 42951976
+    GCST91007323 N~1,763,419 | Alzheimer's disease | Uffelmann E 2026 | PMID 42951976
+    GCST90013838 N~1,462,121 | Alzheimer's disease or systolic blood pressure (pleiotropy) | Bone WP 2021 | PMID 33541420
+    GCST90013835 N~1,462,121 | Alzheimer's disease or diastolic blood pressure (pleiotropy) | Bone WP 2021 | PMID 33541420
+    GCST007303 N~1,432,182 | Alzheimer's disease or cardiovascular risk factors (pleiotro | Broce IJ 2018 | PMID 30413934
+    GCST90013841 N~1,353,390 | Alzheimer's disease or type 2 diabetes (pleiotropy) | Bone WP 2021 | PMID 33541420
+    GCST90013833 N~1,136,533 | Alzheimer's disease or BMI (pleiotropy) | Bone WP 2021 | PMID 33541420
 
-ND_dependence: 18 studies, 0 with open full summary statistics (no GxE); largest 12:
+ND_dependence: 42 studies (no GxE), 15 with open full summary statistics; largest 15 open:
+  GCST90693050 N~409,725 | Tobacco use disorder (PheCode 318) | Karczewski KJ 2025 Nat Genet | PMID 40968291 | 2691 East Asian (U.K.); 407034 European (U.K.)
+  GCST90691956 N~407,034 | Tobacco use disorder (PheCode 318) | Karczewski KJ 2025 Nat Genet | PMID 40968291 | 407034 European (U.K.)
+  GCST90435893 N~399,135 | Tobacco use disorder (PheCode 318) | Zhou W 2018 Nat Genet | PMID 30104761 | 399135 European (U.K.)
+  GCST90085363 N~375,467 | ICD10 Z87.891.: Personal history of nicotine dependence (Gen | Backman JD 2021 Nature | PMID 34662886 | 375467 European (U.K.)
+  GCST90081377 N~375,467 | ICD10 Z87.891.: Personal history of nicotine dependence | Backman JD 2021 Nature | PMID 34662886 | 375467 European (U.K.)
+  GCST90079797 N~375,174 | ICD10 F17.2: Nicotine dependence | Backman JD 2021 Nature | PMID 34662886 | 375174 European (U.K.)
+  GCST90083783 N~375,174 | ICD10 F17.2: Nicotine dependence (Gene-based burden) | Backman JD 2021 Nature | PMID 34662886 | 375174 European (U.K.)
+  GCST90079795 N~375,139 | ICD10 F17.201.: Nicotine dependence, unspecified, in remissi | Backman JD 2021 Nature | PMID 34662886 | 375139 European (U.K.)
+  GCST90079796 N~375,139 | ICD10 F17.20: Nicotine dependence, unspecified | Backman JD 2021 Nature | PMID 34662886 | 375139 European (U.K.)
+  GCST90083781 N~375,139 | ICD10 F17.201.: Nicotine dependence, unspecified, in remissi | Backman JD 2021 Nature | PMID 34662886 | 375139 European (U.K.)
+  GCST90083782 N~375,139 | ICD10 F17.20: Nicotine dependence, unspecified (Gene-based b | Backman JD 2021 Nature | PMID 34662886 | 375139 European (U.K.)
+  GCST90079798 N~370,495 | ICD10 F17: Nicotine dependence | Backman JD 2021 Nature | PMID 34662886 | 370495 European (U.K.)
+  GCST90083784 N~370,495 | ICD10 F17: Nicotine dependence (Gene-based burden) | Backman JD 2021 Nature | PMID 34662886 | 370495 European (U.K.)
+  GCST009966 N~4,772 | Smoking intensity (cotinine levels/cigarettes per day) | Buchwald J 2020 Mol Psychiatry | PMID 32157176 | 4772 European (Australia, Canada, Finland, U.S.)
+  GCST90692511 N~2,691 | Tobacco use disorder (PheCode 318) | Karczewski KJ 2025 Nat Genet | PMID 40968291 | 2691 East Asian (U.K.)
   largest WITHOUT open summary statistics in the Catalog (may be on a consortium site or on request):
-    GCST90708780 N~898,680 | Tobacco use disorder | PMID 38632388
-    GCST90308686 N~532,543 | Nicotine dependence | PMID 37308787
-    GCST90308692 N~494,714 | Nicotine dependence | PMID 37308787
-    GCST011754 N~58,000 | Nicotine dependence | PMID 33144568
-    GCST008496 N~38,602 | Nicotine dependence | PMID 28972577
+    GCST90708780 N~898,680 | Tobacco use disorder | Toikumo S 2024 | PMID 38632388
+    GCST90480769 N~576,432 | Tobacco use disorder (PheCode 318) | Verma A 2024 | PMID 39024449
+    GCST90308686 N~532,543 | Nicotine dependence | Rajagopal VM 2023 | PMID 37308787
+    GCST90308692 N~494,714 | Nicotine dependence | Rajagopal VM 2023 | PMID 37308787
+    GCST90476528 N~404,617 | Tobacco use disorder (PheCode 318) | Verma A 2024 | PMID 39024449
+    GCST90651942 N~231,436 | Tobacco use disorder (PheCode 318) | Liu TY 2025 | PMID 40465716
+    GCST90476527 N~111,534 | Tobacco use disorder (PheCode 318) | Verma A 2024 | PMID 39024449
+    GCST011754 N~58,000 | Nicotine dependence | Quach BC 2020 | PMID 33144568
 
-ND_smoking: 57 studies, 8 with open full summary statistics (no GxE); largest 12:
-  GCST007460 N~547,219 | Smoking cessation | PMID 30643251 | 547219 European (NR)
-  GCST90029014 N~468,170 | Smoking status | PMID 29892013 | 468170 European (U.K.)
-  GCST007603 N~346,813 | Smoking initiation | PMID 30617275 | 324851 European (Australia, Canada, Croatia, Denmark, Estoni
-  GCST007458 N~341,427 | Age of smoking initiation | PMID 30643251 | 341427 European (NR)
-  GCST007604 N~121,543 | Smoking cessation | PMID 30617275 | 121543 European,South Asian (Australia, Bangladesh, Canada, 
-  GCST009408 N~30,418 | Age of smoking initiation | PMID 31089300 | 30418 East Asian (Japan)
-  GCST009410 N~23,039 | Age of smoking initiation | PMID 31089300 | 23039 East Asian (Japan)
-  GCST009409 N~7,379 | Age of smoking initiation | PMID 31089300 | 7379 East Asian (Japan)
+ND_smoking: 311 studies (no GxE), 186 with open full summary statistics; largest 15 open:
+  GCST007474 N~1,232,091 | Smoking initiation (ever regular vs never regular) | Liu M 2019 Nat Genet | PMID 30643251 | 1232091 European (NR)
+  GCST007460 N~547,219 | Smoking cessation | Liu M 2019 Nat Genet | PMID 30643251 | 547219 European (NR)
+  GCST007327 N~518,633 | Smoking status (ever vs never smokers) | Karlsson Linnér R 2019 Nat Genet | PMID 30643258 | 518633 European (NR, U.K.)
+  GCST90029014 N~468,170 | Smoking status | Loh PR 2018 Nat Genet | PMID 29892013 | 468170 European (U.K.)
+  GCST90042725 N~454,481 | Ever smoked (UKB data field 20160) | Jiang L 2021 Nat Genet | PMID 34737426 | 454481 European (U.K.)
+  GCST90042706 N~454,429 | Smoking status: Current (UKB data field 20116_2) | Jiang L 2021 Nat Genet | PMID 34737426 | 454429 European (U.K.)
+  GCST90042705 N~454,429 | Smoking status: Previous (UKB data field 20116_1) | Jiang L 2021 Nat Genet | PMID 34737426 | 454429 European (U.K.)
+  GCST90042704 N~454,429 | Smoking status: Never (UKB data field 20116_0) | Jiang L 2021 Nat Genet | PMID 34737426 | 454429 European (U.K.)
+  GCST90937949 N~442,634 | Pack years adult smoking as proportion of life span exposed  | Atanur SS 2026 Cell | PMID 42880286 | 442634 European (U.K.)
+  GCST90937948 N~442,634 | Pack years of smoking (UKB data field 20161) (structural var | Atanur SS 2026 Cell | PMID 42880286 | 442634 European (U.K.)
+  GCST90692670 N~436,935 | Current tobacco smoking (UKB data field 1239) | Karczewski KJ 2025 Nat Genet | PMID 40968291 | 1570 Greater Middle Eastern (Middle Eastern, North
+  GCST90692666 N~435,544 | Smoking status - Current (UKB data field 20116) | Karczewski KJ 2025 Nat Genet | PMID 40968291 | 418817 European (U.K.); 8632 Central Asian,South A
+  GCST90692690 N~434,027 | Ever smoked (UKB data field 20160) | Karczewski KJ 2025 Nat Genet | PMID 40968291 | 418860 European (U.K.); 6532 African unspecified (
+  GCST90692720 N~433,981 | Smoking status - Never (UKB data field 20116) | Karczewski KJ 2025 Nat Genet | PMID 40968291 | 418817 European (U.K.); 8632 Central Asian,South A
+  GCST90081570 N~430,498 | Current tobacco smoking on most or all days (UKB data field  | Backman JD 2021 Nature | PMID 34662886 | 430498 European (U.K.)
   largest WITHOUT open summary statistics in the Catalog (may be on a consortium site or on request):
-    GCST90243985 N~3,382,012 | Smoking initiation | PMID 36477530
-    GCST90243968 N~2,669,029 | Smoking initiation | PMID 36477530
-    GCST90243988 N~1,400,535 | Smoking cessation | PMID 36477530
-    GCST90243980 N~1,147,272 | Smoking cessation | PMID 36477530
-    GCST011703 N~842,717 | Smoking initiation | PMID 33082346
+    GCST90243985 N~3,382,012 | Smoking initiation | Saunders GRB 2022 | PMID 36477530
+    GCST90243968 N~2,669,029 | Smoking initiation | Saunders GRB 2022 | PMID 36477530
+    GCST90026534 N~2,433,011 | Smoking status (ever vs never smokers) | Heilbron K 2021 | PMID 34275906
+    GCST90243988 N~1,400,535 | Smoking cessation | Saunders GRB 2022 | PMID 36477530
+    GCST007468 N~1,359,002 | Smoking initiation (ever regular vs never regular) (MTAG) | Liu M 2019 | PMID 30643251
+    GCST90103990 N~1,184,943 | Peripheral artery disease or coronary artery disease or smok | Bellomo TR 2022 | PMID 35186008
+    GCST90243980 N~1,147,272 | Smoking cessation | Saunders GRB 2022 | PMID 36477530
+    GCST007462 N~931,815 | Age of smoking initiation (MTAG) | Liu M 2019 | PMID 30643251
 
-S1_other_SUD: 53 studies, 0 with open full summary statistics (no GxE); largest 12:
+S1_other_SUD: 250 studies (no GxE), 89 with open full summary statistics; largest 15 open:
+  GCST90704953 N~1,517,369 | Substance use disorder | Lai D 2025 Mol Psychiatry | PMID 41057643 | 58370 Hispanic or Latin American (NR); 1458999 Eur
+  GCST90704949 N~1,458,999 | Substance use disorder | Lai D 2025 Mol Psychiatry | PMID 41057643 | 1458999 European (NR, U.K.)
+  GCST90018924 N~662,582 | Substance dependence | Sakaue S 2021 Nat Genet | PMID 34594039 | 483856 European (Finland, U.K.); 178726 East Asian
+  GCST90473869 N~458,440 | ICD10 K70: Alcoholic liver disease | UK Biobank Whole-Genome Sequencing Consortium 2025 Nature | PMID 40770095 | 458440 European (U.K.)
+  GCST90043728 N~456,348 | Alcohol-related disorders (PheCode 317) | Jiang L 2021 Nat Genet | PMID 34737426 | 456348 European (U.K.)
+  GCST90043727 N~456,348 | Alcoholism (PheCode 317.1) | Jiang L 2021 Nat Genet | PMID 34737426 | 456348 European (U.K.)
+  GCST90043725 N~456,348 | Substance addiction and disorders (PheCode 316) | Jiang L 2021 Nat Genet | PMID 34737426 | 456348 European (U.K.)
+  GCST90043726 N~456,348 | Alcoholic liver damage (PheCode 317.11) | Jiang L 2021 Nat Genet | PMID 34737426 | 456348 European (U.K.)
+  GCST90692743 N~414,517 | Alcohol-related disorders (PheCode 317) | Karczewski KJ 2025 Nat Genet | PMID 40968291 | 6401 African unspecified (U.K.); 408116 European (
+  GCST90691955 N~408,116 | Alcohol-related disorders (PheCode 317) | Karczewski KJ 2025 Nat Genet | PMID 40968291 | 408116 European (U.K.)
+  GCST90435890 N~392,277 | Alcohol-related disorders (PheCode 317) | Zhou W 2018 Nat Genet | PMID 30104761 | 392277 European (U.K.)
+  GCST90080282 N~387,930 | ICD10 K70.9: Alcoholic liver disease, unspecified | Backman JD 2021 Nature | PMID 34662886 | 387930 European (U.K.)
+  GCST90084268 N~387,930 | ICD10 K70.9: Alcoholic liver disease, unspecified (Gene-base | Backman JD 2021 Nature | PMID 34662886 | 387930 European (U.K.)
+  GCST90084269 N~387,671 | ICD10 K70: Alcoholic liver disease (Gene-based burden) | Backman JD 2021 Nature | PMID 34662886 | 387671 European (U.K.)
+  GCST90080283 N~387,671 | ICD10 K70: Alcoholic liver disease | Backman JD 2021 Nature | PMID 34662886 | 387671 European (U.K.)
   largest WITHOUT open summary statistics in the Catalog (may be on a consortium site or on request):
-    GCST90320049 N~886,025 | Cannabis use disorder | PMID 37985822
-    GCST90134624 N~639,063 | Opioid use disorder | PMID 35879402
-    GCST90134622 N~554,186 | Opioid use disorder | PMID 35879402
-    GCST90244132 N~447,521 | Opioid use disorder | PMID 36171425
-    GCST90301659 N~409,630 | Alcohol use disorder | PMID 37282553
+    GCST010542 N~2,055,003 | Substance uses or psychiatric disorders (pleiotropy) | Jang SK 2020 | PMID 32762793
+    GCST90704954 N~1,757,665 | Substance use disorder | Lai D 2025 | PMID 41057643
+    GCST90704952 N~1,699,295 | Substance use disorder | Lai D 2025 | PMID 41057643
+    GCST010544 N~972,915 | Problematic alcohol use (MTAG) | Zhou H 2020 | PMID 32451486
+    GCST90320049 N~886,025 | Cannabis use disorder | Levey DF 2023 | PMID 37985822
+    GCST90274726 N~782,166 | Substance use disorder (pleiotropy) | Hatoum AS 2023 | PMID 37250466
+    GCST90455647 N~652,257 | Education attainment or cannabis use disorder | Chen D 2024 | PMID 38250258
+    GCST90134625 N~639,063 | Opioid use disorder (MTAG) | Deak JD 2022 | PMID 35879402
 

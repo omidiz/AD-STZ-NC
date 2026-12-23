@@ -1,0 +1,3 @@
+tissue_class	GSE	platform	tissue	n_samples	current	never	non_smoker	former	smaller_group	ever_smoker_unclear	coded_unclear_or_conflict	smoking_from_text	current_in_controls	nonsmokers_in_controls	current_in_AD	nonsmokers_in_AD	current_other_dx	nonsmokers_other_dx	type	strategy	found_by	smoking_keys	title
+blood	E-MTAB-5621	A-MEXP-930	monocyte	68	12	20	20	16	12	0	0	0	12	40	0	0	0	0	transcription profiling		ArrayExpress	smoking status	Novel coronary atherothrombosis genes identified by blood cell transcriptome profiling
+brain	E-MTAB-2325	A-AGIL-28	v4 cortex	41	8	0	10	0	8	0	0	0	0	2	0	0	7	7	transcription profiling		ArrayExpress	smoker or non smoker	Gene expression profiles in motor cortex of Control and Sporadic Amyotrphic Lateral Sclerosis patients

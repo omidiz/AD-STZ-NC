@@ -1,49 +1,49 @@
-H0 feasibility, run 2026-12-23 18:40 UTC
-series read: 1554 of 1554 (errors: 0); human samples: 139077
-series with a smoking field: 391
-series x tissue with >= 2 current and >= 2 non/never smokers: brain 64, blood 130
-  of these with >= 20 per group: brain 11, blood 50
-series x tissue with >= 2 AD and >= 2 controls: brain 136, blood 42
-  of these with >= 20 per group: brain 22, blood 21
+H0 feasibility, run 2026-12-23 21:01 UTC
+series read: 1606 of 1606 (errors: 0); human samples: 149142
+series with a smoking field: 394
+series x tissue with >= 2 current and >= 2 non/never smokers: brain 75, blood 183
+  of these with >= 20 per group: brain 10, blood 59
+series x tissue with >= 2 AD and >= 2 controls: brain 188, blood 63
+  of these with >= 20 per group: brain 41, blood 35
 
 brain, smoking (largest smaller group first):
-  GSE30272 GPL4611 | postmortem dorsolateral prefrontal cor | current 62, never 0, non 205, former 0 | Temporal Dynamics and Genetic Control of Transcription in th
-  GSE252501 GPL21145 | dlpfc | current 61, never 0, non 56, former 0 | 
-  GSE147040 GPL21145 | nucleus accumbens | current 53, never 0, non 168, former 0 | 
-  GSE252501 GPL21145 | nucleus accumbens | current 62, never 0, non 53, former 0 | 
-  GSE171936 GPL21290 | nucleus accumbens | current 50, never 0, non 171, former 0 | Genome-wide RNA-sequencing differences in nucleus accumbens 
-  GSE253155 GPL21290 | dlpfc | current 50, never 0, non 46, former 0 | Gene expression differences of alcohol use disorder in human
-  GSE253155 GPL21290 | nucleus accumbens | current 54, never 0, non 44, former 0 | Gene expression differences of alcohol use disorder in human
-  GSE254293 GPL21145 | postmortem brain | current 43, never 30, non 0, former 15 | 
-  GSE181982 GPL16791 | left | current 63, never 28, non 0, former 0 | Profiling of transcriptomic changes using seq in postmortem 
-  GSE137364 GPL11154 | brain | current 24, never 0, non 33, former 0 | 
-  GSE182585 GPL11154 | brain | current 24, never 0, non 34, former 0 | 
-  GSE180700 GPL21572 | right | current 24, never 18, non 0, former 6 | Profiling miRNA transcriptomic changes using Affymetrix miRN
-  GSE180722 GPL23126 | right | current 24, never 18, non 0, former 6 | Profiling mRNA transcriptomic changes using Affymetrix Clari
-  GSE174409 GPL18573 | dlpfc | current 20, never 0, non 17, former 0 | Transcriptional alterations in dorsolateral prefrontal corte
-  GSE102556 GPL11154 | orbitofrontal (ofc; ba11) | current 19, never 0, non 14, former 0 | Sex-specific Transcriptional Signatures in Human Depression
-  GSE102556 GPL11154 | dorsolateral prefrontal cortex (dlpfc; | current 19, never 0, non 14, former 0 | Sex-specific Transcriptional Signatures in Human Depression
-  GSE102556 GPL11154 | anterior insula (ains) | current 19, never 0, non 14, former 0 | Sex-specific Transcriptional Signatures in Human Depression
-  GSE102556 GPL11154 | nucleus accumbens (nac) | current 19, never 0, non 14, former 0 | Sex-specific Transcriptional Signatures in Human Depression
-  GSE102556 GPL11154 | subiculum (sub) | current 18, never 0, non 12, former 0 | Sex-specific Transcriptional Signatures in Human Depression
-  GSE44456 GPL6244 | postmortem hippocampus | current 18, never 0, non 12, former 0 | Stress-response pathways are altered in the hippocampus of c
-  GSE102556 GPL11154 | cingulate gyrus 25 (cg25) | current 13, never 0, non 11, former 0 | Sex-specific Transcriptional Signatures in Human Depression
-  GSE90871 GPL13534 | developing dorsolateral prefrontal cor | current 14, never 0, non 10, former 0 | 
-  GSE181982 GPL16791 | right | current 56, never 7, non 0, former 0 | Profiling of transcriptomic changes using seq in postmortem 
-  GSE148021 GPL13534 | brain_anterior cingulate gyrus | current 6, never 6, non 0, former 0 | 
-  GSE180700 GPL21572 | left | current 24, never 6, non 0, former 18 | Profiling miRNA transcriptomic changes using Affymetrix miRN
-  GSE180722 GPL23126 | left | current 24, never 6, non 0, former 18 | Profiling mRNA transcriptomic changes using Affymetrix Clari
-  GSE148021 GPL13534 | brain_orbitofrontal cortex | current 5, never 6, non 0, former 0 | 
-  GSE148021 GPL13534 | brain_caudate nucleus | current 5, never 5, non 0, former 0 | 
-  GSE148021 GPL13534 | brain_putamen | current 5, never 5, non 0, former 0 | 
-  GSE181520 GPL16791 | human postmortem amygdala | current 17, never 5, non 0, former 0 | Profiling of miRNA transcriptomic changes using small RNA-se
-  GSE181520 GPL16791 | human postmortem caudate | current 17, never 5, non 0, former 0 | Profiling of miRNA transcriptomic changes using small RNA-se
-  GSE181520 GPL16791 | human postmortem cerebellum | current 17, never 5, non 0, former 0 | Profiling of miRNA transcriptomic changes using small RNA-se
-  GSE181520 GPL16791 | human postmortem hippocampus | current 17, never 5, non 0, former 0 | Profiling of miRNA transcriptomic changes using small RNA-se
-  GSE181520 GPL16791 | human postmortem nucleus accumbens | current 17, never 5, non 0, former 0 | Profiling of miRNA transcriptomic changes using small RNA-se
-  GSE181520 GPL16791 | human postmortem prefrontal cortex | current 17, never 5, non 0, former 0 | Profiling of miRNA transcriptomic changes using small RNA-se
-  GSE181520 GPL16791 | human postmortem putamen | current 17, never 5, non 0, former 0 | Profiling of miRNA transcriptomic changes using small RNA-se
-  GSE181982 GPL16791 | human postmortem amygdala | current 17, never 5, non 0, former 0 | Profiling of transcriptomic changes using seq in postmortem 
-  GSE181982 GPL16791 | human postmortem caudate | current 17, never 5, non 0, former 0 | Profiling of transcriptomic changes using seq in postmortem 
-  GSE181982 GPL16791 | human postmortem cerebellum | current 17, never 5, non 0, former 0 | Profiling of transcriptomic changes using seq in postmortem 
-  GSE181982 GPL16791 | human postmortem hippocampus | current 17, never 5, non 0, former 0 | Profiling of transcriptomic changes using seq in postmortem 
+  GSE30272 GPL4611 | postmortem dorsolateral prefrontal cor | current 60, never 171, non 34, former 2, ever 0 | Temporal Dynamics and Genetic Control of Transcription in th
+  GSE252501 GPL21145 | dlpfc | current 61, never 0, non 56, former 0, ever 0 | 
+  GSE147040 GPL21145 | nucleus accumbens | current 53, never 0, non 168, former 0, ever 0 | 
+  GSE252501 GPL21145 | nucleus accumbens | current 62, never 0, non 53, former 0, ever 0 | 
+  GSE171936 GPL21290 | nucleus accumbens | current 50, never 0, non 171, former 0, ever 0 | Genome-wide RNA-sequencing differences in nucleus accumbens 
+  GSE253155 GPL21290 | dlpfc | current 50, never 0, non 46, former 0, ever 0 | Gene expression differences of alcohol use disorder in human
+  GSE253155 GPL21290 | nucleus accumbens | current 54, never 0, non 44, former 0, ever 0 | Gene expression differences of alcohol use disorder in human
+  GSE254293 GPL21145 | postmortem brain | current 43, never 30, non 0, former 15, ever 0 | 
+  GSE137364 GPL11154 | brain | current 24, never 0, non 33, former 0, ever 0 | 
+  GSE182585 GPL11154 | brain | current 24, never 0, non 34, former 0, ever 0 | 
+  GSE174409 GPL18573 | dlpfc | current 20, never 0, non 17, former 0, ever 0 | Transcriptional alterations in dorsolateral prefrontal corte
+  GSE102556 GPL11154 | orbitofrontal (ofc; ba11) | current 19, never 0, non 14, former 0, ever 0 | Sex-specific Transcriptional Signatures in Human Depression
+  GSE102556 GPL11154 | dorsolateral prefrontal cortex (dlpfc; | current 19, never 0, non 14, former 0, ever 0 | Sex-specific Transcriptional Signatures in Human Depression
+  GSE102556 GPL11154 | anterior insula (ains) | current 19, never 0, non 14, former 0, ever 0 | Sex-specific Transcriptional Signatures in Human Depression
+  GSE102556 GPL11154 | nucleus accumbens (nac) | current 19, never 0, non 14, former 0, ever 0 | Sex-specific Transcriptional Signatures in Human Depression
+  GSE102556 GPL11154 | subiculum (sub) | current 18, never 0, non 12, former 0, ever 0 | Sex-specific Transcriptional Signatures in Human Depression
+  GSE44456 GPL6244 | postmortem hippocampus | current 18, never 0, non 12, former 7, ever 0 | Stress-response pathways are altered in the hippocampus of c
+  GSE102556 GPL11154 | cingulate gyrus 25 (cg25) | current 13, never 0, non 11, former 0, ever 0 | Sex-specific Transcriptional Signatures in Human Depression
+  GSE181982 GPL16791 | human postmortem amygdala | current 30, never 10, non 0, former 4, ever 0 | Profiling of transcriptomic changes using seq in postmortem 
+  GSE181982 GPL16791 | human postmortem caudate | current 30, never 10, non 0, former 4, ever 0 | Profiling of transcriptomic changes using seq in postmortem 
+  GSE181982 GPL16791 | human postmortem cerebellum | current 30, never 10, non 0, former 4, ever 0 | Profiling of transcriptomic changes using seq in postmortem 
+  GSE181982 GPL16791 | human postmortem hippocampus | current 30, never 10, non 0, former 4, ever 0 | Profiling of transcriptomic changes using seq in postmortem 
+  GSE181982 GPL16791 | human postmortem nucleus accumbens | current 30, never 10, non 0, former 4, ever 0 | Profiling of transcriptomic changes using seq in postmortem 
+  GSE181982 GPL16791 | human postmortem prefrontal cortex | current 30, never 10, non 0, former 4, ever 0 | Profiling of transcriptomic changes using seq in postmortem 
+  GSE148021 GPL13534 | brain_anterior cingulate gyrus | current 6, never 6, non 0, former 4, ever 0 | 
+  GSE148021 GPL13534 | brain_orbitofrontal cortex | current 5, never 6, non 0, former 0, ever 0 | 
+  GSE148021 GPL13534 | brain_caudate nucleus | current 5, never 5, non 0, former 4, ever 0 | 
+  GSE148021 GPL13534 | brain_putamen | current 5, never 5, non 0, former 4, ever 0 | 
+  GSE181520 GPL16791 | human postmortem amygdala | current 15, never 5, non 0, former 2, ever 0 | Profiling of miRNA transcriptomic changes using small RNA-se
+  GSE181520 GPL16791 | human postmortem caudate | current 15, never 5, non 0, former 2, ever 0 | Profiling of miRNA transcriptomic changes using small RNA-se
+  GSE181520 GPL16791 | human postmortem cerebellum | current 15, never 5, non 0, former 2, ever 0 | Profiling of miRNA transcriptomic changes using small RNA-se
+  GSE181520 GPL16791 | human postmortem hippocampus | current 15, never 5, non 0, former 2, ever 0 | Profiling of miRNA transcriptomic changes using small RNA-se
+  GSE181520 GPL16791 | human postmortem nucleus accumbens | current 15, never 5, non 0, former 2, ever 0 | Profiling of miRNA transcriptomic changes using small RNA-se
+  GSE181520 GPL16791 | human postmortem prefrontal cortex | current 15, never 5, non 0, former 2, ever 0 | Profiling of miRNA transcriptomic changes using small RNA-se
+  GSE181520 GPL16791 | human postmortem putamen | current 15, never 5, non 0, former 2, ever 0 | Profiling of miRNA transcriptomic changes using small RNA-se
+  GSE181741 GPL16791 | human postmortem caudate | current 15, never 5, non 0, former 2, ever 0 | Profiling of mRNA transcriptomic changes using RNA-seq in po
+  GSE181804 GPL16791 | human postmortem hippocampus | current 15, never 5, non 0, former 2, ever 0 | Profiling of mRNA transcriptomic changes using RNA-seq in po
+  GSE181813 GPL16791 | human postmortem cerebellum | current 15, never 5, non 0, former 2, ever 0 | Profiling of mRNA transcriptomic changes using RNA-seq in po
+  GSE181981 GPL16791 | human postmortem amygdala | current 15, never 5, non 0, former 2, ever 0 | Profiling of mRNA transcriptomic changes using RNA-seq in po
+  GSE181982 GPL16791 | human postmortem putamen | current 15, never 5, non 0, former 2, ever 0 | Profiling of transcriptomic changes using seq in postmortem 

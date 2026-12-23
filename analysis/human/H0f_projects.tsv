@@ -1,0 +1,40 @@
+bioproject	tissue_class	n_samples	tissues	current	never	non	former	ever	smoking_from_text	AD	MCI	control	other_disease	smoking_keys	example_title	sra_experiments	library_strategies
+PRJNA949611	blood	138	blood(138)	39	0	99	0	0	0	11	0	0	0	smoking	Human peripheral whole blood 	138	RNA-Seq/TRANSCRIPTOMIC(138)
+PRJEB45628	blood	76	plasma(76)	23	18	0	35	0	0	0	0	0	0	smoking	76_cfDNA_AVENIO 	226	Targeted-Capture/GENOMIC(200)
+PRJNA217892	blood	26	single leucocyte(13); bulk blood gdna(13)	12	0	14	0	0	0	0	0	0	0	smoker	Generic sample from Homo sapiens 	153	WGS/GENOMIC(89); WXS/GENOMIC(64)
+PRJNA422489	blood	12	blood(12)	6	0	6	0	0	0	0	0	0	0	smoking	Human sample from Homo sapiens isolate: S10	12	WGS/GENOMIC(12)
+PRJNA639124	blood	29	plasma exosomes(29)	0	0	0	0	0	0	0	0	8	0		Human sample from Homo sapiens isolate: Plasma Evs		
+PRJNA1359008	blood	61	blood(61)	0	0	61	0	0	0	0	0	61	0	smoker	Human sample from Homo sapiens isolate: pooled: D1 - CE0008162, D2 - CE0010866, 		
+PRJNA1020204	blood	1	blood(1)	0	0	0	1	0	1	0	0	0	0		DNA, WES, CELL LINE, HUMAN isolate: A 67-year-old female former smoker with stag		
+PRJNA492155	brain	13	brain – choroid plexus(13)	0	5	0	3	0	0	0	0	13	0	tobacco	C25 isolate: Control		
+PRJNA438706	blood	1	blood(1)	0	0	1	0	0	1	0	0	0	0		Human sample from Homo sapiens 		
+PRJNA255225	blood	1	blood(1)	0	1	0	0	0	1	0	0	1	0		Blood sample of a patient diagnosed with stage IV non-small cell lung cancer iso		
+PRJNA1021558	brain	19	prefrontal cortex(19)	0	0	0	0	0	0	5	0	0	0		Human sample from Homo sapiens isolate: 118624		
+PRJNA1503594	blood	5	edta blood plasma(5)	0	0	0	0	0	0	0	5	0	0		Human sample from Homo sapiens isolate: 24-136-0116		
+PRJNA1067670	brain	5	parietal cortex(5)	0	0	0	0	0	0	5	0	0	0		Human sample from Homo sapiens isolate: Tetraploid-6		
+PRJNA1064226	blood	8	blood(8)	0	0	0	0	0	0	8	0	0	0		Human sample from Homo sapiens isolate: MCI08		
+PRJNA1016451	brain	9	brain - cortex - ba24;(6); brain - cortex - ba24(3)	0	0	0	0	0	0	0	0	0	0		Brain PairedTag Batch 11 isolate: nuclear; label: Homo sapiens; Mus musculus		
+PRJNA752983	brain	12	brain(12)	0	0	0	0	0	0	12	0	0	0		5SWM isolate: ID-25/20		
+(no BioProject) 	blood	306	blood(306)	0	306	0	0	0	306	0	0	306	0		Tumor DNA sample from Lung of a human female participant in the dbGaP study "Int		
+(no BioProject) EBI	brain	3	cortical neuron(3)	0	0	0	0	0	0	0	0	3	0	smoker	Sample 9 		
+(no BioProject) EBI	blood	42	germ-line (blood)(42)	0	42	0	0	0	42	0	0	0	0	smoker	Sample 9 		
+PRJNA263522	blood	8	plasma(8)	0	0	0	0	0	0	0	0	3	0		L35-M6 		
+PRJNA492374	blood	184	blood(184)	0	184	0	0	0	184	0	0	184	0		Non-tumor DNA sample from Blood of a human female participant in the dbGaP study		
+PRJNA858535	blood	190	peripheral blood(190)	190	0	0	0	0	190	0	0	0	0		Non-tumor DNA sample from Lung of a human female participant in the dbGaP study 		
+PRJNA263432	blood	3061	blood(3061)	0	0	0	0	0	0	0	0	2935	0		Non-tumor DNA sample from Blood of a human female participant in the dbGaP study		
+PRJNA242215	blood	204	blood(204)	204	0	0	0	0	204	0	0	204	0		Non-tumor DNA sample from blood of a human participant in the dbGaP study "Lung 		
+PRJEB37238	blood	38	blood(38)	0	0	0	0	0	0	0	0	12	26		Sample 9 		
+PRJEB28597	blood	30	blood(30)	0	0	0	0	0	0	0	0	0	0		Sample 9 		
+PRJEB20969	blood	231	blood(231)	73	0	0	158	0	0	0	0	0	0	smoking status	Sample 159 		
+PRJNA705758	blood	1195	peripheral blood(1195)	0	1195	0	0	0	1195	0	0	715	0		Non-tumor DNA sample from Peripheral blood of a human female participant in the 		
+PRJNA671424	brain	268	brain(268)	0	0	0	0	0	0	268	0	0	0		Non-tumor DNA sample from Brain of a human female participant in the dbGaP study		
+PRJNA671424	blood	37	blood(37)	0	0	0	0	0	0	37	0	0	0		Non-tumor DNA sample from Brain of a human female participant in the dbGaP study		
+PRJNA205518	brain	1469	brain(1469)	0	0	0	0	0	0	1469	0	0	0		Non-tumor DNA sample from Blood of a human male participant in the dbGaP study "		
+PRJNA205518	blood	4420	blood(4420)	0	0	0	0	0	0	4420	0	0	0		Non-tumor DNA sample from Blood of a human male participant in the dbGaP study "		
+PRJNA716859	blood	63	whole-blood(63)	0	0	0	0	0	0	0	63	0	0		Human sample from Homo sapiens 		
+PRJEB52506	blood	28	blood plasma(28)	0	0	0	0	0	0	28	0	0	0		Sample 6 		
+PRJEB53739	brain	16	neuron(16)	0	0	0	0	0	0	16	0	0	0		AD9 S 		
+PRJEB49130	blood	3	blood serum(3)	0	0	0	0	0	0	0	3	0	0		Sample 6 		
+PRJEB13739	brain	952	neuron(952)	0	0	0	0	0	0	952	0	0	0		HB160212_9_095 		
+PRJNA248028	brain	10	posterior cingulate cortex(10)	0	0	0	0	0	0	10	0	0	0		total RNA sample from Posterior cingulate cortex of a human female participant i		
+PRJNA231661	brain	2	brain - inferior parietal lob(2)	0	0	0	0	0	0	0	0	0	0		Human sample from Homo sapiens isolate: Human Brain Disease White Male age 88, B		

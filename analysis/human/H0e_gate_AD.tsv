@@ -1,0 +1,12 @@
+tissue_class	GSE	platform	tissue	n_samples	AD	control	MCI	smaller_group	other_disease	ambiguous	current_smokers	non_smokers	type	strategy	found_by	title
+blood	E-MTAB-16535	sequencing assay	blood component	149	76	73	0	73	0	0	0	0	RNA-seq		ArrayExpress	Bulk RNA-seq of Peripheral Blood Mononuclear Cells from AmaXhosa Children with Atopic Dermatitis and Healthy C
+blood	E-MTAB-11103	sequencing assay	blood plasma	48	28	20	0	20	0	0	0	0	RNA-seq		ArrayExpress	RNA-seq of human plasma microRNAs in Alzheimer Disease
+blood	E-MTAB-6094	A-MEXP-2183	mononuclear cell	35	22	13	0	13	0	0	0	0	transcription profiling		ArrayExpress	Whole genome transcriptional analysis of Alzheimer's disease patients compared with age-matched non-demented c
+blood	E-MTAB-13809	sequencing assay	mononuclear cell	26	18	8	0	8	0	0	0	0	RNA-seq of total RNA		ArrayExpress	Comparison between healthy individuals and Alzheimer's disease patients with covid
+blood	E-MTAB-11222	sequencing assay	blood serum	9	3	3	3	3	0	0	0	0	microRNA profiling		ArrayExpress	AD patients plasma exosome miRNA sequencing
+brain	E-MTAB-11983	A-MTAB-537	brain	20	10	10	0	10	0	0	0	0	transcription profiling		ArrayExpress	Synaptosomal microRNAs and Alzheimer's disease
+brain	E-MTAB-14179	sequencing assay	prefrontal cortex	21	7	7	0	7	7	0	0	0	RNA-seq		ArrayExpress	Bulk RNA-seq of sporadic Alzheimer's disease and Down syndrome with Alzheimer's disease brain tissue for prefr
+brain	E-MTAB-14179	sequencing assay	cerebellum	21	6	8	0	6	7	0	0	0	RNA-seq		ArrayExpress	Bulk RNA-seq of sporadic Alzheimer's disease and Down syndrome with Alzheimer's disease brain tissue for prefr
+brain	E-MEXP-2280	A-AFFY-44	medial temporal lobe	31	7	5	0	5	0	0	0	0	Transcription profiling		ArrayExpress	Transcription profiling of patients with four neurodegenerative disorders distinguishes tauopathies and identi
+brain	E-MTAB-8283	A-GEOD-20870	brain	15	5	10	0	5	0	0	0	0	transcription profiling		ArrayExpress	miRNA PCR Array of cortex tissue from Alzheimer disease (AD), high pathological control (HPC) and normal (CTL)
+brain	E-MTAB-11106	sequencing assay	neuroblast	6	3	3	0	3	0	0	0	0	microRNA profiling		ArrayExpress	miRNA sequencing of exosomes derived from N2A and APP-N2A cells

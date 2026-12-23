@@ -15,7 +15,7 @@ Steps:
 Categories come from regular expressions on the depositors' words; they are a first pass for screening and are checked by hand
 before any cohort is used.
 Run (Kaggle or any machine with internet), from the repository root:   python analysis/human/H0_feasibility.py
-Outputs (commit): analysis/human/H0_streams.tsv, H0_series.tsv.gz, H0_cells.tsv.gz, H0_fields.tsv.gz, H0_gate_smoking.tsv,
+Outputs (commit): analysis/human/H0_streams.tsv, H0_series.tsv.gz, H0_samples.tsv.gz, H0_cells.tsv.gz, H0_fields.tsv.gz, H0_gate_smoking.tsv,
                   H0_gate_AD.tsv and H0_summary.txt."""
 import collections, datetime, gzip, json, os, re, sys, time, urllib.parse, urllib.request
 from concurrent.futures import ThreadPoolExecutor
@@ -27,10 +27,16 @@ from run_geo_counts import Q  # noqa: E402  the search strings logged in the Sea
 E = "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/"
 STREAMS = ["A_human_AD_brain", "B_human_smoking_brain", "C1_human_AD_blood", "C2_human_smoking_blood", "D_human_other_SUD_brain", "H1_miRNA_human"]
 HS = '"Homo sapiens"[Organism]'
-SMOKE = '(smoker OR smokers OR smoking OR nonsmoker OR "non-smoker" OR tobacco OR cigarette OR nicotine OR cotinine)'
-GSM_Q = {"GSM_smoking_brain": f'{SMOKE} AND (brain OR cortex OR prefrontal OR hippocampus OR accumbens OR striatum OR postmortem OR "post-mortem" OR cerebellum OR amygdala) AND {HS} AND gsm[ETYP]',
-         "GSM_smoking_blood": f"{SMOKE} AND (blood OR PBMC OR leukocyte OR leukocytes OR monocyte OR monocytes OR lymphocyte) AND {HS} AND gsm[ETYP]"}
-MIN_GSM = {"GSM_smoking_brain": 4, "GSM_smoking_blood": 10}  # matched samples a series needs to be taken from the sample-level search
+SMOKE = '(smoker OR smokers OR smoking OR nonsmoker OR "non-smoker" OR tobacco OR cigarette OR nicotine OR cotinine OR "pack years" OR "pack-years" OR packyears)'
+ADW = '(Alzheimer OR Alzheimers OR "Alzheimer\'s" OR "mild cognitive impairment")'
+BRAINW = '(brain OR cortex OR prefrontal OR hippocampus OR accumbens OR striatum OR postmortem OR "post-mortem" OR cerebellum OR amygdala OR entorhinal OR gyrus)'
+BLOODW = '(blood OR PBMC OR leukocyte OR leukocytes OR monocyte OR monocytes OR lymphocyte OR lymphocytes OR neutrophil OR plasma OR serum)'
+GSM_Q = {"GSM_smoking_brain": f"{SMOKE} AND {BRAINW} AND {HS} AND gsm[ETYP]",
+         "GSM_smoking_blood": f"{SMOKE} AND {BLOODW} AND {HS} AND gsm[ETYP]",
+         # added 2026-12-23: AD samples in series whose own text does not say Alzheimer (e.g. multi-disease brain banks)
+         "GSM_AD_brain": f"{ADW} AND {BRAINW} AND {HS} AND gsm[ETYP]",
+         "GSM_AD_blood": f"{ADW} AND {BLOODW} AND {HS} AND gsm[ETYP]"}
+MIN_GSM = {"GSM_smoking_brain": 4, "GSM_smoking_blood": 4, "GSM_AD_brain": 4, "GSM_AD_blood": 4}  # matched samples a series needs to be taken from the sample-level search (blood lowered from 10, 2026-12-23)
 KNOWN = ["GSE171936", "GSE20568", "GSE84422", "GSE30272", "GSE44456", "GSE181804"]  # protocol, Appendix B
 
 K_SMOKE = re.compile(r"smok|tobacco|nicotin|cotinin|cigar|pack.?year", re.I)
@@ -63,7 +69,7 @@ def search(term):
     we = re.search(r"<WebEnv>(\S+)</WebEnv>", x).group(1); qk = re.search(r"<QueryKey>(\d+)</QueryKey>", x).group(1)
     out = []
     for start in range(0, n, 500):
-        for t in range(5):
+        for t in range(10):  # 10 tries (was 5); a page still missing is reported in H0_streams.tsv (retrieved < count)
             try:
                 j = json.loads(get(E + "esummary.fcgi", {"db": "gds", "query_key": qk, "WebEnv": we, "retstart": start, "retmax": 500, "retmode": "json"}))
                 if "result" in j:
@@ -75,43 +81,13 @@ def search(term):
     return n, out
 
 
-def smoke_cat(key, val):
-    v = val.lower().strip()
-    if re.search(r"pack|cotinin|per day|years|amount|number", key.lower()) or re.fullmatch(r"[\d.]+", v):
-        return "numeric"
-    if re.search(r"smok|tobacco|nicotin", key.lower()) and re.fullmatch(r"cases?", v):  # e.g. GSE171936 "current smoking status: case" (fix of 2026-12-23)
-        return "current"
-    if re.search(r"smok|tobacco|nicotin", key.lower()) and re.fullmatch(r"controls?", v):
-        return "non"
-    if re.search(r"never", v):
-        return "never"
-    if re.search(r"former|ex[- ]?smok|past|quit|previous", v):
-        return "former"
-    if re.search(r"non[- ]?smok|^no\b|^n$|negative|^0$|false|^none", v):
-        return "non"
-    if re.search(r"current|smoker|^yes\b|^y$|positive|^1$|true|^smoking$|^smoke$", v):
-        return "current"
-    return "other"
-
-
-def diag_cat(text):
-    t = text.lower()
-    if re.search(r"mild cognitive|\bmci\b", t):
-        return "MCI"
-    if re.search(r"alzheimer|\bad\b|\bload\b|dementia", t) and not re.search(r"non[- ]?demented|no dementia|not ad|non[- ]?ad\b|without dementia", t):
-        return "AD"
-    if re.search(r"control|normal|healthy|non[- ]?demented|no dementia|\bctl\b|\bctrl\b|\bnd\b|unaffected|non[- ]?ad\b", t):
-        return "control"
-    return "other"
-
-
 def samples_of(gse):
     """Sample records of a series (GEO SOFT, brief view): list of dicts for the human samples."""
     txt = get("https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi", {"acc": gse, "targ": "gsm", "form": "text", "view": "brief"})
     out, cur = [], None
     for line in txt.split("\n"):
         if line.startswith("^SAMPLE"):
-            cur = {"gsm": line.split("=")[-1].strip(), "title": "", "source": "", "org": "", "platform": "", "strategy": "", "molecule": "", "char": []}
+            cur = {"gsm": line.split("=")[-1].strip(), "title": "", "source": "", "desc": "", "org": "", "platform": "", "strategy": "", "molecule": "", "char": []}
             out.append(cur)
         elif cur is not None and line.startswith("!Sample_"):
             k, _, v = line.partition(" = "); k = k[8:]; v = v.strip()
@@ -119,6 +95,7 @@ def samples_of(gse):
             elif k in ("source_name_ch1", "source_name_ch2"):  # two-colour arrays often describe the sample in channel 2 (fix of 2026-12-23)
                 cur["source"] = (cur["source"] + " / " + v) if cur["source"] else v
             elif k == "organism_ch1": cur["org"] = v
+            elif k == "description": cur["desc"] = (cur["desc"] + " " + v)[:400]
             elif k == "platform_id": cur["platform"] = v
             elif k == "library_strategy": cur["strategy"] = v
             elif k == "molecule_ch1": cur["molecule"] = v
@@ -129,30 +106,172 @@ def samples_of(gse):
     return [s for s in out if "Homo sapiens" in s["org"]]
 
 
-def describe(s):
-    """Tissue, smoking and diagnosis of one sample."""
-    ch = s["char"]
+# ---- classification rules, revised 2026-12-23 after the audit of every smoking key/value and every AD-stream series (see H0_REPORT.md) ----
+MISSING = re.compile(r"^(na|n/a|n\.a\.?|nan|unknown|unk|uk|u|--|-|\?|missing|missed|not available|not applicable|not stated|unknown \(not stated\)|null|"
+                     r"don't know|indeterminant|indeterminate|uncertain|random|)$")
+SMOKE_OTHER_EXPOSURE = re.compile(r"maternal|mother|paternal|parent|passive|second.?hand|sidestream|environmental|in utero|prenatal|pregnan|mjsmoke|"
+                                  r"marijuana|cannabis|e.?cig|vap|waterpipe|hookah|smokeany|household|exposure to", re.I)
+SMOKE_DOSE = re.compile(r"pack|year|per day|per week|/day|/week|amount|number|cotinin|dose|cigarettes? smoked|start|stop|\bage\b|duration|"
+                        r"time since|intensity|\bcpd\b|\bng\b|pkyr", re.I)
+SMOKE_HISTORY = re.compile(r"history|ever|lifetime", re.I)
+
+
+def smoke_word(v):
+    """Category of a smoking word: current / former / never / non (never or former, not told apart) / ever (smoker, current or
+    former not told apart, or a 'yes' whose meaning is not stated) / missing / other."""
+    v = v.lower().strip().replace("_", " ")
+    if MISSING.match(v):
+        return "missing"
+    if re.search(r"never|^nev$", v):
+        return "never"
+    if re.search(r"passive|second.?hand|waterpipe|hookah|e.?cig|vaper|common reference|pool", v):
+        return "exposure_other"
+    if re.search(r"former|ex[- ]?smok|^ex\b|past|quit|stop|previous|^fs$|^es$|^f$|^q$|cessation", v):
+        return "former"
+    if re.search(r"^ever\b|^e$|ever[- ]?smok|\d-ever", v):
+        return "ever"
+    if re.search(r"non[- ]?smok|^non\b|^no\b|^n$|^ns$|^nsnd$|negative|^false$|^none$|no nicotine|^ctrl?$|^controls?$", v):
+        return "non"
+    if re.search(r"current|^smokers?\b|^yes\b|^y$|positive|^true$|^smoking$|^smoke$|^s$|^sm$|^cs$|^c$|active|occasional|light|heavy|daily|^sd$|"
+                 r"^cases?$|^nicotine$|present|\bsmokers?\b", v):
+        return "current"
+    if re.fullmatch(r"\d+ ?(years?|yrs?)|a smoker.*", v):
+        return "ever"
+    return "other"
+
+
+def legend(key):
+    """Code legend written in a smoking key, e.g. 'smoking (0=no, 1=yes)' or 'smoking (0, 1 and 2, which represent never, former and current)'."""
+    k = key.lower()
+    if "represent" in k:
+        digits = re.findall(r"\d", k.split("represent")[0])
+        words = [w.strip() for w in re.split(r",|\band\b", k.split("represent")[1].split(")")[0]) if w.strip()]
+        return dict(zip(digits, words)) if len(digits) == len(words) else {}
+    return {d: w.strip() for d, w in re.findall(r"(\d)\s*=\s*([a-z][a-z ]*?)(?=[,;)]|\s+\d|$)", k)}
+
+
+def smoke_cat(key, val, values=()):
+    """Smoking category of one key/value; `values` are all values of this key in the series (to read 0/1 codes)."""
+    v, k = val.lower().strip(), key.lower()
+    if SMOKE_OTHER_EXPOSURE.search(k):
+        return "exposure_other"  # not the donor's own tobacco smoking: never counted
+    num = re.fullmatch(r"\d+(\.\d+)?", v)
+    if SMOKE_DOSE.search(k):
+        return "numeric"
+    if num:
+        lg = legend(k)
+        if v in lg:
+            return smoke_word(lg[v])
+        nums = {float(x) for x in values if re.fullmatch(r"\d+(\.\d+)?", str(x).strip())}
+        x = float(v)
+        if nums and nums <= {0.0, 1.0}:
+            if re.search(r"current|now|at death|present", k):
+                return "non" if x == 0 else "current"
+            if SMOKE_HISTORY.search(k):
+                return "never" if x == 0 else "ever"
+            return "non" if x == 0 else "ever"  # 1 = smoker, current or ever not stated
+        if nums and max(nums) > 3:
+            return "non" if x == 0 else "ever"  # a count (e.g. cigarettes per day) under a plain smoking key
+        return "coded_unclear"  # 0/1/2 or 1/2/3 codes with no legend
+    c = smoke_word(v)
+    if SMOKE_HISTORY.search(k) and not re.search(r"current|status", k):
+        c = {"current": "ever", "non": "never"}.get(c, c)  # 'smoking history: yes' means ever smoked
+    return c
+
+
+SMOKE_TEXT = [("never", r"never[- ]?smok"), ("former", r"\b(ex|former)[- ]?smok"), ("non", r"\bnon[- ]?smok"), ("current", r"\bcurrent[- ]?smok|\bsmokers?\b")]
+
+
+def smoke_sample(ch, kv, text):
+    """Smoking category of a sample and where it came from ('field', 'text' or ''). ch: characteristics; kv: key -> values in the series."""
     sm = [(k, v) for k, v in ch if K_SMOKE.search(k)]
-    cats = [smoke_cat(k, v) for k, v in sm]
-    cat = next((c for c in ("never", "former", "current", "non") if c in cats), ("numeric" if "numeric" in cats else "other") if sm else "none")
-    # tissue: "tissue" / "region" keys first; never a key about a brain bank, source institution or cell sorting (fix of 2026-12-23)
-    tk = [(k, v) for k, v in ch if K_TISSUE.search(k) and not K_SMOKE.search(k) and not re.search(r"bank|institut|site|center|centre|sort", k)
-          and not re.fullmatch(r"[-\d.,\s]*|na|n/a|", v.lower())]  # numeric values (e.g. a brain pH field) are not a tissue
-    tis = next((v for k, v in tk if re.search(r"tissue|region", k)), "") or next((v for k, v in tk), "") or s["source"]
+    if not sm:
+        for cat, rx in SMOKE_TEXT:  # no smoking field: the sample's own title, source or description (fix of 2026-12-23)
+            if re.search(rx, text, re.I):
+                return cat, "text"
+        return "none", ""
+    cats = [(smoke_cat(k, v, kv.get(k, ())), bool(SMOKE_HISTORY.search(k) and not re.search(r"current|status|at death", k))) for k, v in sm]
+    status = [c for c, hist in cats if not hist]; hist = [c for c, h in cats if h]
+    explicit = {c for c in status if c in ("current", "former", "never")}
+    if len(explicit) == 1:
+        return explicit.pop(), "field"
+    if len(explicit) > 1:
+        return "conflict", "field"
+    if "non" in status:
+        return ("former" if any(c in ("ever", "current", "former") for c in hist) else "never" if "never" in hist else "non"), "field"
+    if "ever" in status:
+        return ("never" if "never" in hist else "ever"), "field"
+    for c in ("former", "never", "ever"):
+        if c in hist:
+            return c, "field"
+    for c in ("coded_unclear", "numeric", "exposure_other", "missing"):
+        if c in [x for x, _ in cats]:
+            return c, "field"
+    return "other", "field"
+
+
+OTHER_DEMENTIA = re.compile(r"frontotemporal|\bftd|bvftd|\bftld|ppa\b|vascular dementia|\bvad\b|\bvcid\b|lewy|\bdlb\b|\blbd\b|\bpdd\b|parkinson|\bpd\b|"
+                            r"huntington|\bhd\b|\bals\b|\bmnd\b|creutzfeldt|prion|\bpsp\b|corticobasal|\bcbd\b|\bmsa|hiv|down syndrome|trisomy|\bds\b|"
+                            r"\bnph\b|hydrocephalus|\btbi\b|\bcte\b|schizo|bipolar|multiple sclerosis|\bms\b|caa\b|cerebral amyloid angiopathy|"
+                            r"depress|autism|epilep|stroke|glioma", re.I)
+CONTROL_PHRASES = re.compile(r"non[- ]?ad\b|not ad\b|non[- ]?alzheimer|non[- ]?demented|no dementia|without dementia|non[- ]?neurological|"
+                             r"cognitively (normal|unimpaired|intact|healthy)|neurologically normal|no cognitive impairment|no ci\b", re.I)
+AD_RX = re.compile(r"alzheimer|(^|[^a-z])(ad|sad|fad|eoad|load|lad|earlyad|latead|ad dementia|admci)([^a-z]|$)|early.?onset ad|late.?onset ad|dementia", re.I)
+CTRL_RX = re.compile(r"control|normal|healthy|unaffected|(^|[^a-z])(ctl|ctrl|ctr|nd|nc|hc|cn|nci|cu|nd|non)([^a-z+]|$)|CTRLWORD", re.I)
+
+
+def diag_cat(text):
+    """AD / MCI / control / other_disease / ambiguous / other, from the values of the diagnosis fields (or title and source)."""
+    t = CONTROL_PHRASES.sub(" CTRLWORD ", text.replace("_", " "))
+    if re.search(r"mild cognitive|\bmci\b|\bamci\b|prodromal", t, re.I) and not re.search(r"alzheimer|dementia|(^|[^a-z])ad([^a-z]|$)", t, re.I):
+        return "MCI"
+    ad, other, ctrl = bool(AD_RX.search(t)), bool(OTHER_DEMENTIA.search(t)), bool(CTRL_RX.search(t))
+    if ad and other:
+        return "other_disease" if not re.search(r"alzheimer|(^|[^a-z])ad([^a-z]|$)", t, re.I) else "AD_mixed"
+    if other:
+        return "other_disease"
+    if ad and ctrl:
+        return "ambiguous"
+    if ad:
+        return "AD"
+    if ctrl:
+        return "control"
+    return "other"
+
+
+def tissue_of(ch, source):
+    """Tissue as written: region keys first, then tissue keys, then other tissue-like keys; never a key about a brain bank, institution,
+    cell sorting or hemisphere, and never a numeric value (fix of 2026-12-23)."""
+    tk = [(k, v) for k, v in ch if K_TISSUE.search(k) and not K_SMOKE.search(k)
+          and not re.search(r"bank|institut|site|center|centre|sort|left|right|hemisphere|\bside\b|location|lef\b", k)
+          and not re.fullmatch(r"[-\d.,\s]*|na|n/a|", v.lower())]
+    return (next((v for k, v in tk if re.search(r"region|area", k)), "") or next((v for k, v in tk if "tissue" in k), "")
+            or next((v for k, v in tk), "") or source)
+
+
+def describe(s, kv=None):
+    """Tissue, smoking and diagnosis of one sample. kv: key -> all values of that key in the series."""
+    ch, kv = s["char"], kv or {}
+    cat, src = smoke_sample(ch, kv, f"{s['title']} | {s['source']} | {s.get('desc', '')}")
+    tis = tissue_of(ch, s["source"])
     text = f"{tis} {s['source']}"
     tclass = "other" if NOT_BRAIN.search(text) else "brain" if BRAIN.search(text) else "blood" if BLOOD.search(text) else "other"
     dg = [(k, v) for k, v in ch if K_DIAG.search(k) and not K_SMOKE.search(k) and not K_TISSUE.search(k)]
     dtext = " | ".join(f"{k}: {v}" for k, v in dg[:3])
-    cdr = [v for k, v in dg if re.search(r"\bcdr\b|clinical dementia rating", k)]
-    # diagnosis from the VALUES of the diagnosis fields: a key name such as "clinical dementia rating" is not a diagnosis (fix of 2026-12-23);
-    # a CDR value alone gives 0 = control, 0.5 = MCI, >= 1 = AD (dementia; pathology still to be checked by hand)
-    dcat = diag_cat(" | ".join(v for _, v in dg)) if dg else diag_cat(f"{s['title']} {s['source']}")
-    if cdr and dcat == "other":
+    # single-letter codes, only in a field named exactly disease / disease status / diagnosis (e.g. GSE44768 'disease: A' / 'N');
+    # in other fields (assessment group, blood group, amyloid stage, tumour/normal) a letter is not a diagnosis
+    vals = [("AD" if v.strip().upper() == "A" else "control" if v.strip().upper() == "N" else v)
+            if re.fullmatch(r"disease|disease status|disease state|diagnosis", k) else v for k, v in dg]
+    dcat = diag_cat(" | ".join(vals)) if dg else diag_cat(f"{s['title']} | {s['source']}")
+    if dcat == "other":  # CDR alone: 0 = control, 0.5 = MCI, >= 1 = dementia (AD to be checked by hand)
+        m = next((v for k, v in dg if re.search(r"\bcdr\b|clinical dementia rating", k)), None) or \
+            next((x.group(1) for x in [re.search(r"\bcdr:?\s*([\d.]+)", dtext)] if x), None)
         try:
-            x = float(cdr[0]); dcat = "control" if x == 0 else "MCI" if x == 0.5 else "AD"
-        except ValueError:
-            pass
-    return tis.lower()[:60], tclass, cat, dcat, dtext.lower()[:80]
+            x = float(m); dcat = "control" if x == 0 else "MCI" if x == 0.5 else "AD"
+        except (TypeError, ValueError):
+            if any(re.search(r"braak|cerad|\babc\b|neuritic|plaque|tangle|thal", k) for k, _ in dg):
+                dcat = "pathology_only"
+    return tis.lower()[:60], tclass, cat, dcat, dtext.lower()[:80], src
 
 
 def main():
@@ -165,7 +284,7 @@ def main():
             found[g].add(st[:2].rstrip("_"))
             info[g] = {"title": r.get("title", ""), "type": r.get("gdstype", ""), "n_geo": r.get("n_samples", ""), "pdat": r.get("pdat", ""),
                        "pubmed": ";".join(map(str, r.get("pubmedids", []))), "taxon": r.get("taxon", "")}
-        streams.append((st, n, len(recs), Q[st])); print(f"{st}: {n} series", flush=True)
+        streams.append((st, n, len(recs), len(recs), Q[st])); print(f"{st}: {n} series ({len(recs)} retrieved)", flush=True)
     for st, q in GSM_Q.items():
         n, recs = search(q)
         per = collections.Counter()
@@ -176,7 +295,7 @@ def main():
         keep = [g for g, c in per.items() if c >= MIN_GSM[st]]
         for g in keep:
             found[g].add(st)
-        streams.append((st, n, len(keep), q)); print(f"{st}: {n} samples in {len(per)} series; {len(keep)} series with >= {MIN_GSM[st]} matched samples", flush=True)
+        streams.append((st, n, len(recs), len(keep), q)); print(f"{st}: {n} samples ({len(recs)} retrieved) in {len(per)} series; {len(keep)} series with >= {MIN_GSM[st]} matched samples", flush=True)
     for g in KNOWN:
         found[g].add("known")
     todo = sorted(found)
@@ -188,17 +307,22 @@ def main():
         except Exception as e:  # noqa: BLE001
             return g, [], f"ERROR {str(e)[:80]}"
 
-    series, cells, fields = [], collections.Counter(), collections.Counter()
+    series, cells, fields, samples = [], collections.Counter(), collections.Counter(), []
     done = 0
     with ThreadPoolExecutor(3) as ex:
         for g, S, err in ex.map(one, todo):
             done += 1
             if done % 200 == 0:
                 print(f"  {done} / {len(todo)}", flush=True)
-            D = [describe(s) for s in S]
+            kv = collections.defaultdict(set)
+            for s in S:
+                for k, v in s["char"]:
+                    kv[k].add(v)
+            D = [describe(s, kv) for s in S]
             plat = collections.Counter(s["platform"] for s in S)
-            for s, (tis, tclass, cat, dcat, dtext) in zip(S, D):
-                cells[(g, s["platform"], tclass, tis, cat, dcat, dtext)] += 1
+            for s, (tis, tclass, cat, dcat, dtext, src) in zip(S, D):
+                cells[(g, s["platform"], tclass, tis, cat, dcat, dtext, src)] += 1
+                samples.append((g, s["gsm"], s["platform"], tclass, tis, cat, src, dcat))
                 for k, v in s["char"]:
                     if K_KEEP.search(k):
                         fields[(g, k[:50], v[:60])] += 1
@@ -211,8 +335,11 @@ def main():
                            "strategy": ";".join(sorted({s["strategy"] for s in S if s["strategy"]})), "molecule": ";".join(sorted({s["molecule"] for s in S if s["molecule"]}))[:60],
                            "brain": c_t["brain"], "blood": c_t["blood"], "other_tissue": c_t["other"], "top_tissues": "; ".join(f"{t} ({n})" for t, n in top_t),
                            "smoking_keys": "; ".join(sm_keys)[:120], "current": c_sm["current"], "never": c_sm["never"], "non": c_sm["non"], "former": c_sm["former"],
-                           "smoking_numeric": c_sm["numeric"], "smoking_other": c_sm["other"], "no_smoking_field": c_sm["none"],
-                           "AD": c_d["AD"], "MCI": c_d["MCI"], "control": c_d["control"], "diag_other": c_d["other"],
+                           "ever": c_sm["ever"], "smoking_coded_unclear": c_sm["coded_unclear"], "smoking_conflict": c_sm["conflict"],
+                           "smoking_numeric": c_sm["numeric"], "smoking_missing": c_sm["missing"], "smoking_exposure_other": c_sm["exposure_other"],
+                           "smoking_other": c_sm["other"], "no_smoking_field": c_sm["none"], "smoking_from_text": sum(1 for d in D if d[5] == "text"),
+                           "AD": c_d["AD"], "MCI": c_d["MCI"], "control": c_d["control"], "other_disease": c_d["other_disease"], "AD_mixed": c_d["AD_mixed"],
+                           "ambiguous": c_d["ambiguous"], "pathology_only": c_d["pathology_only"], "diag_other": c_d["other"],
                            "pubmed": i.get("pubmed", ""), "pdat": i.get("pdat", ""), "status": err or "ok"})
 
     def write(name, header, rows, gz=True):
@@ -220,19 +347,23 @@ def main():
         with op(HERE + name) as h:
             h.write(("\t".join(header) + "\n" + "".join("\t".join(str(x).replace("\t", " ").replace("\n", " ") for x in r) + "\n" for r in rows)).encode())
 
-    write("H0_streams.tsv", ["stream", "count", "taken", "date_run", "query"], [(s, n, k, now, q) for s, n, k, q in streams], gz=False)
+    write("H0_streams.tsv", ["stream", "count", "retrieved", "series_taken", "date_run", "query"], [(s, n, r, k, now, q) for s, n, r, k, q in streams], gz=False)
     cols = list(series[0])
     write("H0_series.tsv.gz", cols, [[r[c] for c in cols] for r in series])
-    write("H0_cells.tsv.gz", ["GSE", "platform", "tissue_class", "tissue", "smoking", "diagnosis", "diagnosis_text", "n"], [(*k, n) for k, n in sorted(cells.items())])
+    write("H0_cells.tsv.gz", ["GSE", "platform", "tissue_class", "tissue", "smoking", "diagnosis", "diagnosis_text", "smoking_source", "n"], [(*k, n) for k, n in sorted(cells.items())])
+    # one row per sample and series: a sample shared by two series (SuperSeries / SubSeries, reused samples) shows the overlap exactly
+    write("H0_samples.tsv.gz", ["GSE", "GSM", "platform", "tissue_class", "tissue", "smoking", "smoking_source", "diagnosis"], sorted(samples))
     nvals = collections.Counter((g, k) for g, k, _ in fields)
     write("H0_fields.tsv.gz", ["GSE", "key", "value", "n", "distinct_values_of_key"],
           [(g, k, v, n, nvals[(g, k)]) for (g, k, v), n in sorted(fields.items()) if nvals[(g, k)] <= 40])
 
     # gate tables: series x platform x tissue
     agg = collections.defaultdict(collections.Counter)
-    for (g, p, tclass, tis, cat, dcat, _), n in cells.items():
+    for (g, p, tclass, tis, cat, dcat, _, src), n in cells.items():
         a = agg[(g, p, tclass, tis)]
         a["sm_" + cat] += n; a["dx_" + dcat] += n; a["n"] += n
+        if src == "text":
+            a["sm_from_text"] += n
         if cat in ("current",):
             a["cur_" + dcat] += n
         if cat in ("never", "non"):
@@ -241,18 +372,20 @@ def main():
     sm_rows, ad_rows = [], []
     for (g, p, tclass, tis), a in agg.items():
         m = meta[g]; non = a["sm_never"] + a["sm_non"]
-        if a["sm_current"] >= 2 and non >= 2 and tclass in ("brain", "blood"):
+        if a["sm_current"] + a["sm_ever"] >= 2 and non >= 2 and tclass in ("brain", "blood"):  # strict smaller group: current v never/non; ever is shown apart
             sm_rows.append((tclass, g, p, tis, a["n"], a["sm_current"], a["sm_never"], a["sm_non"], a["sm_former"], min(a["sm_current"], non),
+                            a["sm_ever"], a["sm_coded_unclear"] + a["sm_conflict"], a["sm_from_text"],
                             a["cur_control"], a["nonsm_control"], a["cur_AD"], a["nonsm_AD"], a["cur_other"], a["nonsm_other"],
                             m["type"], m["strategy"], m["found_by"], m["smoking_keys"], m["title"][:110]))
         if a["dx_AD"] >= 2 and a["dx_control"] >= 2 and tclass in ("brain", "blood"):
             ad_rows.append((tclass, g, p, tis, a["n"], a["dx_AD"], a["dx_control"], a["dx_MCI"], min(a["dx_AD"], a["dx_control"]),
+                            a["dx_other_disease"] + a["dx_AD_mixed"], a["dx_ambiguous"],
                             a["sm_current"], non, m["type"], m["strategy"], m["found_by"], m["title"][:110]))
     sm_rows.sort(key=lambda r: (r[0], -r[9])); ad_rows.sort(key=lambda r: (r[0], -r[8]))
-    write("H0_gate_smoking.tsv", ["tissue_class", "GSE", "platform", "tissue", "n_samples", "current", "never", "non_smoker", "former", "smaller_group",
+    write("H0_gate_smoking.tsv", ["tissue_class", "GSE", "platform", "tissue", "n_samples", "current", "never", "non_smoker", "former", "smaller_group", "ever_smoker_unclear", "coded_unclear_or_conflict", "smoking_from_text",
                                   "current_in_controls", "nonsmokers_in_controls", "current_in_AD", "nonsmokers_in_AD", "current_other_dx", "nonsmokers_other_dx",
                                   "type", "strategy", "found_by", "smoking_keys", "title"], sm_rows, gz=False)
-    write("H0_gate_AD.tsv", ["tissue_class", "GSE", "platform", "tissue", "n_samples", "AD", "control", "MCI", "smaller_group", "current_smokers", "non_smokers",
+    write("H0_gate_AD.tsv", ["tissue_class", "GSE", "platform", "tissue", "n_samples", "AD", "control", "MCI", "smaller_group", "other_disease", "ambiguous", "current_smokers", "non_smokers",
                              "type", "strategy", "found_by", "title"], ad_rows, gz=False)
     ok = [r for r in series if r["status"] == "ok"]
     lines = [f"H0 feasibility, run {now}", f"series read: {len(ok)} of {len(series)} (errors: {len(series) - len(ok)}); human samples: {sum(r['n_human_read'] for r in ok)}",
@@ -262,10 +395,10 @@ def main():
              f"series x tissue with >= 2 AD and >= 2 controls: brain {sum(r[0] == 'brain' for r in ad_rows)}, blood {sum(r[0] == 'blood' for r in ad_rows)}",
              f"  of these with >= 20 per group: brain {sum(r[0] == 'brain' and r[8] >= 20 for r in ad_rows)}, blood {sum(r[0] == 'blood' and r[8] >= 20 for r in ad_rows)}", "",
              "brain, smoking (largest smaller group first):"]
-    lines += [f"  {r[1]} {r[2]} | {r[3][:38]} | current {r[5]}, never {r[6]}, non {r[7]}, former {r[8]} | {r[20][:60]}" for r in sm_rows if r[0] == "brain"][:40]
+    lines += [f"  {r[1]} {r[2]} | {r[3][:38]} | current {r[5]}, never {r[6]}, non {r[7]}, former {r[8]}, ever {r[10]} | {r[-1][:60]}" for r in sm_rows if r[0] == "brain"][:40]
     open(HERE + "H0_summary.txt", "w").write("\n".join(lines) + "\n")
     print("\n".join(lines[:8]), flush=True)
-    print(f"\nWritten: {HERE}H0_streams.tsv, H0_series.tsv.gz ({len(series)} series), H0_cells.tsv.gz, H0_fields.tsv.gz, H0_gate_smoking.tsv ({len(sm_rows)} rows), "
+    print(f"\nWritten: {HERE}H0_streams.tsv, H0_series.tsv.gz ({len(series)} series), H0_samples.tsv.gz ({len(samples)} rows), H0_cells.tsv.gz, H0_fields.tsv.gz, H0_gate_smoking.tsv ({len(sm_rows)} rows), "
           f"H0_gate_AD.tsv ({len(ad_rows)} rows), H0_summary.txt")
 
 
