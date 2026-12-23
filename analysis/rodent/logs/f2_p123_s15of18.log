@@ -1,0 +1,30 @@
+07:57:19 salmon 1.10.0
+07:57:19 369 samples still to quantify in 60 unfinished cells; this notebook (p123_s15of18): 16
+07:57:47 building salmon index mouse
+08:01:21 index ready mouse
+08:42:44 GSE271154::GSM8370881                    done mapped 41.21% 1466 s  [1/16 samples, 0.8 h]
+08:50:09 download retry SRR37885179_2.fastq.gz MD5 mismatch SRR37885179_2.fastq.gz
+08:50:34 download retry SRR37885179_2.fastq.gz MD5 mismatch SRR37885179_2.fastq.gz
+08:51:10 GSE276471::GSM8499103                    done mapped 86.47% 498 s  [2/16 samples, 0.9 h]
+08:51:17 download retry SRR37885179_2.fastq.gz MD5 mismatch SRR37885179_2.fastq.gz
+08:52:19 download retry SRR37885179_2.fastq.gz MD5 mismatch SRR37885179_2.fastq.gz
+08:53:47 download retry SRR25777567.fastq.gz Command '['/kaggle/temp/fenv/bin/aria2c', '-q', '-x', '8', '-s', '8', '-c', '--file-allocation=none', '--max-tries=10', '--retry-wait=10', '-d', '/kaggle/temp/fastq_work/dl', '-o', 'SRR25777567.fastq.gz', 'https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR257/067/SRR25777567/SRR25777567.fastq.gz']' returned non-zero exit status 22.
+09:18:10 GSE303458::GSM9127143                    done mapped 71.37% 1616 s  [3/16 samples, 1.3 h]
+09:18:14 GSE326626::GSM9635867                    ERROR download failed: https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR378/079/SRR37885179/SRR37885179_2.fastq.gz mapped %  s  [3/16 samples, 1.3 h]
+09:23:29 PRJNA1010141::A1038_TG_NoDrug_M          done mapped 88.14% 312 s  [4/16 samples, 1.4 h]
+09:50:40 PRJNA1012900::AD_1                       done mapped 76.3% 1369 s  [5/16 samples, 1.9 h]
+10:11:49 PRJNA1012900::AD_3                       done mapped 77.92% 1264 s  [6/16 samples, 2.2 h]
+10:32:11 PRJNA1036418::WT2                        done mapped 54.14% 1217 s  [7/16 samples, 2.6 h]
+10:39:50 PRJNA1173896::5f-veh-4                   done mapped 92.82% 453 s  [8/16 samples, 2.7 h]
+10:50:08 PRJNA1181514::WT_12M_B                   done mapped 81.83% 613 s  [9/16 samples, 2.9 h]
+11:05:13 PRJNA1293667::Tau399HIP3mWT              done mapped 85.39% 900 s  [10/16 samples, 3.1 h]
+11:15:38 PRJNA1417811::SRR37076866                done mapped 90.75% 621 s  [11/16 samples, 3.3 h]
+11:19:35 download retry SRR13071807.fastq.gz Command '['/kaggle/temp/fenv/bin/aria2c', '-q', '-x', '8', '-s', '8', '-c', '--file-allocation=none', '--max-tries=10', '--retry-wait=10', '-d', '/kaggle/temp/fastq_work/dl', '-o', 'SRR13071807.fastq.gz', 'https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR130/007/SRR13071807/SRR13071807.fastq.gz']' returned non-zero exit status 22.
+11:27:21 PRJNA1417811::SRR37076864                done mapped 91.1% 698 s  [12/16 samples, 3.5 h]
+To https://github.com/omidiz/AD-STZ-NC.git
+ ! [remote rejected] protocol-nd-ad-v1 -> protocol-nd-ad-v1 (cannot lock ref 'refs/heads/protocol-nd-ad-v1': is at f139d279ab0d6a025d5dc26c59313d23bf63f79a but expected aca916cdbfd1d3683563370b99cd8408fbbd43df)
+error: failed to push some refs to 'https://github.com/omidiz/AD-STZ-NC.git'
+12:13:22 PRJNA1482722::Cor-67                     done mapped 40.89% 2748 s  [13/16 samples, 4.3 h]
+12:29:55 PRJNA677972::SRR13071807                 done mapped 36.27% 987 s  [14/16 samples, 4.5 h]
+12:45:46 PRJNA929111::w12                         done mapped 80.79% 946 s  [15/16 samples, 4.8 h]
+12:45:50 finished: 15 of 16 samples of this notebook quantified

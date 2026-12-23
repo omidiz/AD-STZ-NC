@@ -1,0 +1,261 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<title>ND × AD — short presentation</title>
+<style>
+@font-face { font-family: "Vazirmatn"; src: url("Vazirmatn-Regular.ttf"); font-weight: 400; }
+@font-face { font-family: "Vazirmatn"; src: url("Vazirmatn-Medium.ttf"); font-weight: 500; }
+@font-face { font-family: "Vazirmatn"; src: url("Vazirmatn-Bold.ttf"); font-weight: 700; }
+:root{
+  --ink:#1c2731; --muted:#5d6b78; --brand:#1f4e6b; --brand2:#2b7a9e; --accent:#d9822b;
+  --soft:#eef4f8; --line:#d5dee5; --green:#2e7d4f; --greenbg:#e7f4ec; --red:#b33a3a; --redbg:#fbeaea;
+}
+@page { size: 1280px 720px; margin: 0; }
+*{ box-sizing:border-box; }
+html,body{ margin:0; padding:0; background:#fff; }
+body{ font-family:"Vazirmatn",sans-serif; color:var(--ink); direction:rtl; }
+.slide{ width:1280px; height:720px; position:relative; overflow:hidden; page-break-after:always; break-after:page;
+        padding:54px 70px 50px 70px; background:#fff; }
+.slide:last-child{ page-break-after:auto; }
+.bar{ position:absolute; top:0; right:0; left:0; height:10px; background:linear-gradient(90deg,var(--accent),var(--brand2) 40%,var(--brand)); }
+.num{ position:absolute; bottom:20px; left:70px; font-size:14px; color:var(--muted); direction:ltr; }
+.foot{ position:absolute; bottom:20px; right:70px; font-size:13px; color:var(--muted); }
+h1{ font-size:38px; color:var(--brand); margin:0 0 6px; font-weight:700; }
+.kicker{ font-size:17px; color:var(--brand2); font-weight:500; margin:0 0 22px; }
+p,li{ font-size:22px; line-height:1.75; }
+ul{ margin:0; padding-right:26px; }
+li{ margin:4px 0; }
+b{ color:var(--brand); }
+.ltr{ direction:ltr; unicode-bidi:embed; display:inline-block; }
+.row{ display:flex; gap:26px; }
+.col{ flex:1; }
+.card{ background:var(--soft); border-radius:14px; padding:20px 24px; border:1px solid var(--line); }
+.card h3{ margin:0 0 8px; font-size:24px; color:var(--brand); }
+.card p, .card li{ font-size:20px; }
+.big{ font-size:26px; line-height:1.8; }
+.center{ text-align:center; }
+.pill{ display:inline-block; padding:3px 14px; border-radius:20px; font-size:16px; font-weight:500; margin:0 4px; }
+.p-conf{ background:var(--greenbg); color:var(--green); }
+.p-sec{ background:#e8f0fb; color:#2f5d9a; }
+.p-cond{ background:#fdf1e4; color:#b4570b; }
+.p-exp{ background:#f3e8fb; color:#6a2c91; }
+table{ width:100%; border-collapse:collapse; font-size:19px; }
+th{ background:var(--brand); color:#fff; padding:10px 14px; text-align:right; font-weight:700; }
+td{ padding:9px 14px; border-bottom:1px solid var(--line); vertical-align:top; }
+tr:nth-child(even) td{ background:#f7fafc; }
+.callout{ background:#fff7ec; border-right:6px solid var(--accent); padding:14px 20px; border-radius:8px; font-size:21px; line-height:1.7; }
+.callout.blue{ background:var(--soft); border-right-color:var(--brand2); }
+
+/* title slide */
+.title-slide{ background:linear-gradient(135deg,#123a52 0%,#1f4e6b 55%,#2b7a9e 100%); color:#fff; padding:80px 90px; }
+.title-slide .eyebrow{ font-size:18px; letter-spacing:2px; color:#ffd9a8; direction:ltr; text-align:right; font-weight:500; }
+.title-slide h1{ color:#fff; font-size:40px; line-height:1.55; margin:18px 0 14px; }
+.title-slide .en{ direction:ltr; text-align:left; font-size:19px; color:#cfe3ef; line-height:1.5; margin:0 0 40px; }
+.title-slide .who{ font-size:22px; line-height:1.9; color:#fff; }
+.title-slide .who span{ color:#ffd9a8; }
+
+/* diagram */
+.arm{ border-radius:14px; padding:16px 20px; color:#fff; }
+.arm h3{ margin:0 0 8px; font-size:24px; }
+.arm ol{ margin:0; padding-right:28px; list-style-type:persian; }
+.arm li{ font-size:19px; line-height:1.6; }
+.a1{ background:var(--brand); } .a2{ background:#3d7d5a; } .a3{ background:#7a4f9a; }
+.arrow{ text-align:center; font-size:34px; color:var(--brand2); line-height:1; margin:8px 0; }
+.merge{ border:2px solid var(--brand2); background:var(--soft); border-radius:14px; padding:12px 20px; text-align:center; font-size:21px; }
+.merge.app{ border-color:var(--accent); background:#fff7ec; }
+
+/* pipeline */
+.pipe{ display:flex; gap:10px; align-items:stretch; margin-top:10px; }
+.step{ flex:1; background:var(--soft); border:1px solid var(--line); border-radius:12px; padding:14px 10px; text-align:center; position:relative; }
+.step .n{ display:inline-block; width:34px; height:34px; border-radius:50%; background:var(--brand); color:#fff; font-weight:700; line-height:34px; font-size:17px; margin-bottom:8px; }
+.step .t{ font-size:19px; font-weight:700; color:var(--brand); }
+.step .d{ font-size:15px; color:var(--muted); line-height:1.5; margin-top:6px; }
+
+.neq td{ font-size:20px; }
+.neq td:first-child{ font-weight:700; color:var(--brand); width:46%; }
+.done li::marker{ content:"✔  "; color:var(--green); }
+.timeline{ display:flex; gap:8px; margin-top:8px; }
+.ph{ flex:1; text-align:center; border-radius:10px; padding:12px 6px; background:var(--soft); border:1px solid var(--line); }
+.ph b{ display:block; font-size:20px; }
+.ph span{ font-size:15px; color:var(--muted); }
+.ph.now{ background:#fff7ec; border-color:var(--accent); }
+.end{ background:linear-gradient(135deg,#123a52 0%,#1f4e6b 60%,#2b7a9e 100%); color:#fff; display:flex; flex-direction:column; justify-content:center; align-items:center; text-align:center; }
+.end h1{ color:#fff; font-size:54px; }
+.end p{ color:#cfe3ef; font-size:24px; }
+
+.slide{ display:flex; flex-direction:column; justify-content:center; padding:60px 80px; }
+h1{ font-size:46px; } .kicker{ font-size:21px; }
+.card h3{ font-size:30px; } .card p, .card li, .big{ font-size:26px !important; line-height:1.8; }
+.arm h3{ font-size:30px; } .arm p{ font-size:25px !important; line-height:1.7; }
+.arm{ padding:22px 24px; }
+.merge, .merge.app{ font-size:26px !important; padding:18px 24px; }
+.callout{ font-size:27px !important; }
+.ph{ padding:20px 6px; } .ph b{ font-size:28px; } .ph span{ font-size:19px; }
+.arrow{ font-size:40px; margin:12px 0; }
+
+.grid6{ display:grid; grid-template-columns:repeat(3,1fr); gap:12px 18px; margin-top:6px; }
+.fig{ background:#fff; border:1px solid var(--line); border-radius:10px; padding:6px 8px 4px; text-align:center; }
+.fig img{ height:178px; max-width:100%; object-fit:contain; }
+.fig .cap{ font-size:17px !important; color:var(--brand); font-weight:700; line-height:1.4; }
+.fig .sub{ font-size:14px; color:var(--muted); }
+.schem{ position:absolute; top:58px; left:80px; background:#fff3e0; color:#b4570b; border:1px solid #efb27a;
+        border-radius:16px; padding:4px 16px; font-size:16px; font-weight:700; }
+
+.grid3{ display:grid; grid-template-columns:repeat(3,1fr); gap:18px; margin-top:16px; }
+.fig3{ background:#fff; border:1px solid var(--line); border-radius:12px; padding:10px; text-align:center; }
+.fig3 img{ width:100%; height:390px; object-fit:contain; }
+.fig3 .cap{ font-size:20px; color:var(--brand); font-weight:700; margin-top:6px; }
+.mir li{ font-size:22px !important; line-height:1.7 !important; margin-bottom:8px; }
+.fig3 .sub{ font-size:15px; color:var(--muted); }
+
+/* one-page overview */
+.ov{ justify-content:flex-start !important; padding:40px 56px 44px !important; }
+.ov h1{ font-size:32px; margin:0 0 14px; }
+.ov .grid{ display:grid; grid-template-columns:1fr 1fr; gap:14px 18px; flex:1; }
+.ov .box{ background:var(--soft); border:1px solid var(--line); border-radius:12px; padding:12px 16px; display:flex; flex-direction:column; }
+.ov .box h3{ font-size:19px; color:var(--brand); margin:0 0 8px; }
+.ov p, .ov li{ font-size:15.5px !important; line-height:1.65 !important; margin:0; }
+.ov .q{ background:#fff; border-right:4px solid var(--brand2); border-radius:6px; padding:8px 12px; margin-top:8px; }
+.ov .duo{ display:flex; gap:10px; }
+.ov .duo div{ flex:1; background:#fff; border-radius:8px; padding:6px 10px; font-size:15px; line-height:1.55; }
+.ov .arms{ display:flex; gap:8px; }
+.ov .arms div{ flex:1; color:#fff; border-radius:8px; padding:6px 10px; font-size:14.5px; line-height:1.5; }
+.ov .arms b{ color:#fff; display:block; font-size:15.5px; }
+.ov .ar{ text-align:center; color:var(--brand2); font-size:16px; line-height:1; margin:4px 0; }
+.ov .mg{ background:#fff; border:1.5px solid var(--brand2); border-radius:8px; padding:5px 10px; text-align:center; font-size:14.5px; line-height:1.55; }
+.ov .mg.app{ border-color:var(--accent); background:#fff7ec; }
+.ov .pr{ display:grid; grid-template-columns:repeat(3,1fr); gap:8px; }
+.ov .pr div{ background:#fff; border-radius:8px; padding:6px 10px; }
+.ov .pr b{ display:block; font-size:15.5px; }
+.ov .pr ul{ padding-right:16px; }
+.ov .pr li{ font-size:14.5px !important; line-height:1.6 !important; }
+.ov .tl{ display:flex; gap:6px; margin-top:8px; }
+.ov .tl div{ flex:1; text-align:center; background:#fff; border:1px solid var(--line); border-radius:8px; padding:6px 4px; font-size:13.5px; color:var(--muted); line-height:1.4; }
+.ov .tl b{ display:block; font-size:16px; }
+.ov .tl .now{ background:#fff7ec; border-color:var(--accent); }
+.ov .claim{ margin-top:8px; font-size:14.5px; color:#b4570b; }
+
+/* output slides: small text, large figures */
+.out{ justify-content:flex-start !important; padding:24px 30px 0 !important; }
+.out h1{ font-size:24px; margin:0 0 8px; }
+.out .schem{ top:24px; left:30px; font-size:12px; padding:2px 10px; border-radius:12px; }
+.lay{ display:grid; gap:10px; height:592px; }
+.lay.a{ grid-template-columns:430px 1fr; grid-template-rows:225px 1fr; }
+.lay.b{ grid-template-columns:520px 1fr; grid-template-rows:1.35fr 1fr; }
+.lay.c{ grid-template-columns:350px 1fr; }
+.hero{ grid-column:2; grid-row:1 / span 2; }
+.f{ background:#fff; border:1px solid var(--line); border-radius:8px; padding:4px 6px 3px; display:flex; flex-direction:column; min-height:0; }
+.f img{ flex:1; min-height:0; width:100%; object-fit:contain; }
+.f .c{ font-size:13px; color:var(--brand); font-weight:700; text-align:center; line-height:1.5; }
+.f .c span{ font-weight:400; color:var(--muted); font-size:12px; }
+.out .nt{ text-align:center; font-size:12px !important; color:var(--muted); margin:4px 0 0; line-height:1.5 !important; }
+.out .mc{ background:var(--soft); border:1px solid var(--line); border-radius:8px; padding:14px 16px; }
+.out .mc h3{ font-size:17px; color:var(--brand); margin:0 0 8px; }
+.out .mc li{ font-size:14.5px !important; line-height:1.75 !important; margin-bottom:6px; }
+.out .mc p{ font-size:13px !important; color:var(--muted); line-height:1.6 !important; margin:6px 0 0; }
+
+/* LTR overrides for English */
+body{ direction:ltr; }
+ul{ padding-right:0; padding-left:22px; }
+.ov .pr ul{ padding-right:0; padding-left:16px; }
+.callout{ border-right:none; border-left:6px solid var(--accent); }
+.ov .q{ border-right:none; border-left:4px solid var(--brand2); }
+.num{ left:auto; right:70px; } .foot{ right:auto; left:70px; }
+.out .schem{ left:auto; right:30px; }
+.out .num{ right:30px; } .out .foot{ left:30px; }
+.ov h1, .out h1{ letter-spacing:-0.2px; }
+</style>
+</head>
+<body>
+
+<section class="slide ov"><div class="bar"></div>
+  <h1>Project overview</h1>
+  <div class="grid">
+    <div class="box">
+      <h3>1. Problem and question</h3>
+      <div class="duo"><div><b>Smoking:</b> a modifiable risk factor for dementia</div><div><b>Nicotine:</b> acts on attention and memory through nicotinic receptors</div></div>
+      <p class="q"><b>Question:</b> which genes and pathways change jointly — in the same or opposite direction — in <b>Alzheimer's disease</b> and <b>nicotine dependence</b>, and which are hub genes, candidate biomarkers or therapeutic targets?</p>
+    </div>
+    <div class="box">
+      <h3>2. Study design</h3>
+      <div class="arms">
+        <div class="a1"><b>Human (primary)</b>Brain and blood; AD and smoking</div>
+        <div class="a2"><b>Rodent (supporting)</b>AD models and nicotine</div>
+        <div class="a3"><b>Genetics</b>GWAS of AD and dependence</div>
+      </div>
+      <div class="ar">⬇</div>
+      <div class="mg"><b>Integration:</b> shared genes and pathways → networks → hub genes → regulating miRNAs</div>
+      <div class="ar">⬇</div>
+      <div class="mg app"><b>Application (human only):</b> biomarkers · drug hypotheses · patient subgroups</div>
+    </div>
+    <div class="box">
+      <h3>3. Key principles</h3>
+      <div class="pr">
+        <div><b>Data</b><ul><li>Systematic selection (PRISMA)</li><li>Open data only</li><li>Each tissue separately</li></ul></div>
+        <div><b>Analysis</b><ul><li>Shared directional change</li><li>Gene and miRNA networks</li><li>Independent validation</li></ul></div>
+        <div><b>Transparency</b><ul><li>Pre-registration (OSF)</li><li>“Smoker ≠ dependent”</li><li>Negative results reported</li></ul></div>
+      </div>
+      <p class="claim">Biomarkers and drugs are “candidates”; no clinical utility is claimed.</p>
+    </div>
+    <div class="box">
+      <h3>4. Progress and plan</h3>
+      <p><b>Done:</b> final protocol · key human and rodent datasets identified · initial quality control · data-processing pipeline</p>
+      <div class="tl">
+        <div class="now"><b>1</b>Feasibility and registration</div>
+        <div><b>2</b>Systematic search</div>
+        <div><b>3</b>Data and QC</div>
+        <div><b>4</b>Analysis and hubs</div>
+        <div><b>5</b>Application</div>
+        <div><b>6</b>Paper</div>
+      </div>
+    </div>
+  </div>
+  <div class="foot">ND × AD</div><div class="num">1</div>
+</section>
+
+<section class="slide out"><div class="bar"></div>
+  <h1>Expected outputs (1): signatures and overlap</h1>
+  <div class="schem">Schematic example — not a real result</div>
+  <div class="lay a">
+    <div class="f "><img src="schematic_user/volcano.webp"><div class="c">Signature of each exposure <span>· Volcano · meta-analysis</span></div></div>
+    <div class="f "><img src="schematic_user/rrho.png"><div class="c">Global directional overlap <span>· RRHO2 · H1</span></div></div>
+    <div class="f hero"><img src="schematic_user/quadrant.png"><div class="c">Shared genes in four directions <span>· Quadrant scatter · F1</span></div></div>
+  </div>
+  <p class="nt">Example from the rodent arm (ICV-STZ vs nicotine); the same outputs are produced for the human arm (AD vs smoking).</p>
+  <div class="foot">ND × AD</div><div class="num">2</div>
+</section>
+
+<section class="slide out"><div class="bar"></div>
+  <h1>Expected outputs (2): pathways and hub genes</h1>
+  <div class="schem">Schematic example — not a real result</div>
+  <div class="lay b">
+    <div class="f "><img src="schematic_user/gsea.png"><div class="c">Biological axes <span>· GSEA · F2</span></div></div>
+    <div class="f "><img src="schematic_user/ora.webp"><div class="c">Enriched pathways <span>· ORA · exploratory</span></div></div>
+    <div class="f hero"><img src="schematic_user/ppi.png"><div class="c">Hub genes <span>· PPI network</span></div></div>
+  </div>
+  <p class="nt">Example from the rodent arm (ICV-STZ vs nicotine); the same outputs are produced for the human arm (AD vs smoking).</p>
+  <div class="foot">ND × AD</div><div class="num">3</div>
+</section>
+
+<section class="slide out"><div class="bar"></div>
+  <h1>Expected outputs (3): miRNA regulation</h1>
+  <div class="schem">Schematic example — not a real result</div>
+  <div class="lay c">
+    <div class="mc">
+      <h3>Two layers</h3>
+      <ul>
+        <li><b>miRNA–target network:</b> for all shared and hub genes; miRNAs that target them more than expected</li>
+        <li><b>miRNA expression</b> (if open data exist): miRNA change in brain and blood, opposite in direction to its targets</li>
+        <li><b>Blood miRNAs:</b> candidate peripheral markers</li>
+      </ul>
+      <p>Without expression data, this is a “regulatory hypothesis” only.</p>
+    </div>
+    <div class="f "><img src="schematic_user/mirna.png"><div class="c">miRNA–target network of shared genes <span>· multiMiR · miRTarBase/TarBase</span></div></div>
+  </div>
+  <p class="nt">Example from the rodent arm (mmu); built separately for humans (hsa).</p>
+  <div class="foot">ND × AD</div><div class="num">4</div>
+</section>
+
+</body>
+</html>

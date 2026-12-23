@@ -1,0 +1,6 @@
+Sample	Group	GSM	GEO_char	Runs	Percent_mapped
+GSM6729413	case	GSM6729413	tissue: Hippocampus || genotype: 5xFAD || treatment: N/A	SRR22270416	41.69
+GSM6729414	case	GSM6729414	tissue: Hippocampus || genotype: 5xFAD || treatment: N/A	SRR22270419	41.86
+GSM6729415	case	GSM6729415	tissue: Hippocampus || genotype: 5xFAD || treatment: N/A	SRR22270415	41.36
+GSM6729417	control	GSM6729417	tissue: Hippocampus || genotype: WT || treatment: N/A	SRR22270413	41.79
+GSM6729418	control	GSM6729418	tissue: Hippocampus || genotype: WT || treatment: N/A	SRR22270412	41.0

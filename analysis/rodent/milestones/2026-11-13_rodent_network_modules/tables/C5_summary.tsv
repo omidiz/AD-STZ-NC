@@ -1,0 +1,275 @@
+Cell_id	Method	n_control	n_case	N_eff	Genes_tested	Covariates	Dropped	FDR05	pi0	Sex_source	Flag	Sets	Status
+GSE218728__c1	voom	11	10	20.95	15399			8	0.89			411	done
+GSE255975__c1	voom	5	5	10	24747	sex		953	0.71	data		415	done
+GSE184855__c1	voom	3	3	6	16008			1931	0.581			413	done
+GSE184855__c2	voom	3	2	4.8	16270			711	0.655			412	done
+GSE217430__c1	voom	4	4	8	18170			0	0.851			411	done
+GSE278571__c1	voom	3	3	6	17415			12	0.775			411	done
+GSE149243__c2	voom	8	9	16.94	36			0	0.929			ERROR index is empty	done
+GSE107183__c1	voom	6	5	10.91	15721			136	0.756			413	done
+GSE63943__c1	voom	11	9	19.8	16069	sex		6597	0.448	data		413	done
+GSE306976__c1	voom	3	6	8	17457	sex;batch	age:not in GEO	0	0.973	data		411	done
+GSE169478__c1	voom	6	5	10.91	17211			318	0.705			411	done
+GSE329819__c1	voom	3	3	6	19329			14	0.85			413	done
+GSE197591__c1	voom	33	32	64.98	15878	sex;age		1158	0.847	GEO		411	done
+GSE197591__c2	voom	33	32	64.98	15209	sex		212	0.999	GEO		412	done
+GSE131659__c1	voom	47	46	92.99	20656	sex		123	0.999	GEO		413	done
+GSE216081__c1	voom	3	3	6	16001	sex		1064	0.678	data		413	done
+GSE142633__c1	voom	7	6	12.92	16754	sex		652	0.83	data		411	done
+GSE185407__c1	voom	11	6	15.53	17091			865	0.743	GEO		411	done
+GSE136861__c1	voom	34	26	58.93	19303			135	0.834	GEO		413	done
+GSE248245__c1	voom	5	5	10	17544			4	1			413	done
+GSE271286__c1	voom	4	6	9.6	18209	sex		747	0.776	GEO		414	done
+GSE231604__c1	voom	6	8	13.71	15209	sex		5332	0.487	data		414	done
+GSE231604__c2	voom	6	8	13.71	12443	sex		5820	0.381	data		412	done
+GSE266470__c1	voom	8	8	16	16029	sex		651	0.881	data		411	done
+GSE104424__c1	voom	5	5	10	16971	sex		9	0.885	data		413	done
+GSE261698__c1	voom	23	24	46.98	17286	sex;age		9001	0.357	GEO		413	done
+GSE261698__c2	voom	24	24	48	17527	sex;age		9216	0.355	GEO		413	done
+GSE261698__c3	voom	22	24	45.91	19636	sex;age		8726	0.412	GEO		413	done
+GSE75357__c1	voom	11	13	23.83	17207	age		811	0.81			414	done
+GSE168137__c1	voom	50	46	95.83	16462	sex		1463	0.772	GEO		412	done
+GSE168137__c2	voom	50	46	95.83	16268	sex		3919	0.593	GEO		411	done
+GSE286035__c1	voom	3	3	6	12952			78	0.92			411	done
+GSE198013__c1	voom	4	4	8	15579			5	0.868	GEO		411	done
+GSE246671__c1	voom	6	3	8	21857		sex(data):unclear in 1 samples	2602	0.694			412	done
+GSE304521__c1	voom	16	16	32	20916	sex;batch		257	0.851	data		414	done
+GSE281343__c1	voom	3	3	6	13937			102	0.633			411	done
+GSE198226__c1	voom	9	7	15.75	17206	age		1	0.871			411	done
+GSE198226__c2	voom	9	9	18	16954			2	1			411	done
+GSE160151__c1	voom	7	7	14	18173	sex	batch:not in GEO	4	0.997	data		411	done
+GSE348644__c1	voom	6	5	10.91	16748			891	0.718	GEO		413	done
+GSE298505__c1	voom	4	7	10.18	17149	sex		8	0.855	GEO		413	done
+GSE347042__c1	voom	12	10	21.82	20485	sex;batch		171	0.763	data		411	done
+GSE153109__c1	voom	6	6	12	17433			374	0.896			411	done
+GSE246670__c1	voom	3	3	6	22303			437	0.86			413	done
+GSE149248__c1	voom	4	5	8.89	22179			941	0.789			413	done
+GSE80465__c1	voom	12	12	24	14614			12	0.949			411	done
+GSE119215__c1	voom	71	88	157.18	12775	sex		6878	0.345	GEO		409	done
+GSE290949__c1	voom	3	3	6	16371			1237	0.651			412	done
+GSE223376__c1	voom	17	17	34	16821	sex;batch		962	0.766	GEO		413	done
+GSE145907__c1	voom	3	3	6	14783			74	0.733			412	done
+GSE125957__c1	voom	32	30	61.94	14316	age		275	0.827			413	done
+GSE125957__c2	voom	30	29	58.98	14343	age		5169	0.482			413	done
+GSE164798__c1	voom	4	4	8	14706			46	0.969			411	done
+GSE251888__c1	voom	4	4	8	15114	sex		232	0.727	data		412	done
+GSE103359__c1	voom	3	2	4.8	16324			4	0.965			412	done
+GSE115188__c1	voom	4	4	8	15343			0	0.894	GEO		411	done
+GSE87550__c1	voom	2	2	4	33289			358	0.903			412	done
+GSE304212__c1	voom	5	5	10	17865			3500	0.571	GEO		411	done
+GSE226053__c1	voom	4	2	5.33	16621			12	0.867	GEO		413	done
+GSE301092__c1	voom	8	10	17.78	18933	sex		11515	0.291	data		413	done
+GSE249924__c1	voom	2	2	4	16325		sex:not estimable;strain:not in GEO	0	1	data		411	done
+GSE290305__c1	voom	30	30	60	16750	sex	age:not in GEO	1499	0.661	data		411	done
+GSE300348__c1	voom	6	5	10.91	18595	sex		64	0.844	data		414	done
+GSE167739__c1	voom	12	12	24	18672	age		265	0.805			412	done
+GSE167739__c2	voom	12	12	24	18585	age		136	0.898			412	done
+GSE167739__c3	voom	12	12	24	18804	age		43	0.864			412	done
+GSE167739__c4	voom	12	11	22.96	18941	age		1893	0.664			412	done
+GSE324992__c1	voom	3	3	6	17093			714	0.748			411	done
+GSE137782__c1	voom	2	3	4.8	21025			126	0.997			414	done
+GSE137782_MAVSKO__c1	voom	4	3	6.86	22699			46	0.849			411	done
+GSE250277__c1	voom	4	4	8	17764			3728	0.554	GEO		413	done
+GSE167601__c1	voom	8	8	16	15424			860	0.764			411	done
+GSE114910__c1	voom	5	5	10	16269			1540	0.679			413	done
+GSE254970__c1	voom	35	42	76.36	14439	sex		6094	0.426	GEO		407	done
+GSE189693__c1	voom	4	4	8	15911			275	0.829			411	done
+GSE277245__c1	voom	6	6	12	19635		batch:not in GEO	1685	0.752			411	done
+GSE243110__c1	voom	4	4	8	17430	batch		18	1			411	done
+GSE157726__c1	voom	16	16	32	15272	sex;batch	strain:not in GEO	0	1	GEO		411	done
+GSE157726__c2	voom	16	16	32	15058	sex	batch:not estimable;strain:not in GEO	1	0.823	GEO		411	done
+GSE157726__c3	voom	16	16	32	15189	sex;batch	strain:not in GEO	0	0.832	GEO		410	done
+GSE93678__c1	voom	4	3	6.86	14921			507	0.775			411	done
+GSE226380__c1	voom	7	6	12.92	16453	sex		11	0.804	data		411	done
+GSE272693__c1	voom	5	4	8.89	15602	sex		1340	0.642	GEO		411	done
+GSE272694__c1	voom	5	4	8.89	15599	sex		3	0.844	GEO		411	done
+GSE174314__c1	voom	6	6	12	16722	sex		93	0.816	GEO		413	done
+GSE274459__c1	voom	5	6	10.91	21762	sex		3583	0.597	data		413	done
+GSE161904__c1	voom	15	15	30	21998	age		2173	0.777			413	done
+GSE292277__c1	voom	12	11	22.96	14522	sex	age:not in GEO	2	1	GEO		413	done
+GSE283790__c1	voom	9	9	18	18153	sex		1595	0.699	data		411	done
+GSE270100__c1	voom	5	5	10	15861		strain:same as group	482	0.669	GEO		414	done
+GSE283678__c1	voom	4	4	8	18722	sex		2	0.946	data		411	done
+GSE279334__c1	voom	4	4	8	16375	sex		1	0.987	data		411	done
+GSE272662__c1	voom	4	4	8	15914	sex		6	0.856	GEO		411	done
+GSE272663__c1	voom	4	4	8	16020	sex		63	0.96	GEO		411	done
+GSE272690__c1	voom	4	4	8	16473	sex		124	0.999	GEO		413	done
+GSE317499__c1	voom	8	8	16	24966		age:not in GEO	10	0.87			414	done
+GSE272691__c1	voom	4	4	8	16373	sex		481	0.69	GEO		413	done
+GSE158995__c1	voom	3	3	6	461			0	0.933			ERROR Two few genes in dataset: need at least 3	done
+GSE246244__c1	voom	5	6	10.91	9940		sex(data):unclear in 1 samples	3	0.902			403	done
+GSE246244__c2	voom	3	6	8	10195			1	0.926			405	done
+GSE246244__c3	voom	4	6	9.6	10542		sex(data):unclear in 1 samples	22	0.946			406	done
+GSE246244__c4	voom	5	5	10	10293			13	0.9			406	done
+GSE305471__c1	voom	10	8	17.78	16352	sex		21	0.717	GEO		413	done
+GSE203554__c1	voom	5	5	10	17341			2	1			413	done
+GSE231332__c1	voom	4	8	10.67	16011			1112	0.601	GEO		413	done
+GSE314950__c1	voom	3	4	6.86	19197	sex		0	1	GEO		413	done
+GSE314950__c2	voom	3	4	6.86	19472	sex		0	0.809	GEO		413	done
+GSE235489__c1	voom	5	5	10	15661			886	0.743			411	done
+GSE254650__c1	voom	8	8	16	12059	sex;batch		96	0.874	GEO		410	done
+GSE309404__c1	voom	6	6	12	15343	sex		5	0.866	GEO		413	done
+GSE140286__c1	voom	7	8	14.93	19970	sex;age		1367	0.669	data		414	done
+GSE242751__c1	voom	6	3	8	19327		batch:not in GEO	1	0.858	GEO		411	done
+GSE290076__c1	voom	9	8	16.94	12689			551	0.831			406	done
+GSE290076__c2	voom	8	8	16	12371			698	0.803			406	done
+GSE294816__c1	voom	4	4	8	15876			23	0.908	GEO		411	done
+GSE90693__c1	voom	36	35	70.99	15629	age;strain		6222	0.435			411	done
+GSE90693__c2	voom	35	35	70	15652	age;strain		6446	0.423			411	done
+GSE90693__c3	voom	35	34	68.99	15486	age;strain		1852	0.739			411	done
+GSE90693__c4	voom	34	33	66.99	15684	age;strain		4334	0.533			411	done
+GSE245979__c1	voom	5	5	10	11394			2	0.995			408	done
+GSE149661__c1	voom	5	5	10	18371	sex		203	0.836	data		413	done
+GSE186710__c1	voom	4	8	10.67	18680	sex		110	0.938	GEO		413	done
+GSE342347__c1	voom	4	4	8	16499			618	0.775			413	done
+GSE294261__c1	voom	3	3	6	14698			0	0.869	GEO		411	done
+GSE318217__c1	voom	4	4	8	21588			3	0.955			413	done
+GSE206562__c1	voom	3	3	6	21610			0	0.939			395	done
+GSE206562__c2	voom	3	3	6	21514			4	0.875			395	done
+GSE109226__c1	voom	3	3	6	14581			0	0.782			411	done
+GSE275435__c1	voom	3	3	6	15296			382	0.624			411	done
+GSE263411__c1	voom	3	3	6	16484			3	0.813			413	done
+GSE227292__c1	voom	3	3	6	17034			1	0.831			411	done
+GSE281218__c1	voom	3	3	6	15381			0	1			411	done
+GSE166393__c1	voom	3	3	6	18060			1	0.93			414	done
+GSE166393__c2	voom	3	3	6	703			0	0.974			1	done
+GSE294331__c1	voom	3	3	6	14301			2	0.918	GEO		411	done
+GSE316829__c1	voom	3	3	6	17074	sex		81	0.804	data		411	done
+GSE281803__c1	voom	3	3	6	14020			0	0.917			411	done
+GSE296390__c1	voom	3	3	6	12633		sex:same as group	17	0.785	data	SEXCONF	408	done
+GSE327618__c1	voom	3	3	6	14258		sex:same as group	9223	0.263	data	SEXCONF	411	done
+PMID_39289039__c1	voom	6	6	12	15049	sex		0	1	GEO		411	done
+PMID_39289039__c2	voom	6	6	12	14950	sex		0	1	GEO		411	done
+SUPP_eLife24771-HIP__c1	limma-trend (quantile)	8	7	14.93	16284			15	1	GEO		414	done
+PMID_39545064__c1	voom	4	4	8	14089			0	0.918			410	done
+GSE293440__c1	limma-trend (quantile)	28	30	57.93	26361	sex;age;strain		479	0.813	GEO		414	done
+PMID_39574597__c1	voom	11	12	22.96	16852	pregnancy		0	0.774	GEO		413	done
+PMID_39574597__c2	voom	12	12	24	16785	pregnancy		0	1	GEO		413	done
+GSE59927__c1	limma-trend	6	5	10.91	4438	age	batch:not in GEO	1205	0.471	GEO		390	done
+GSE181547__c1	limma-trend	12	11	22.96	29280	strain		0	1	GEO		413	done
+GSE181547__c2	limma-trend	12	11	22.96	29281			0	1	GEO		413	done
+GSE104249__c1	limma-trend	3	3	6	16369		sex:same as group	9	0.885	data	SEXCONF	413	done
+GSE104514__c1	limma-trend	6	6	12	18131			0	0.977	GEO		412	done
+GSE104514__c2	limma-trend	6	6	12	18103			0	1	GEO		413	done
+GSE104514__c3	limma-trend	6	6	12	1080			0	0.594	GEO		2	done
+GSE104514__c4	limma-trend	6	6	12	1080			0	0.614	GEO		2	done
+GSE10908__c1	limma-trend	3	3	6	16351			7571	0.376	GEO		414	done
+GSE109479__c1	limma-trend	3	3	6	617			282	0.376	GEO		ERROR index is empty	done
+GSE129015__c1	limma-trend	3	3	6	18613			325	0.716	GEO		231	done
+GSE129051__c1	limma-trend	3	3	6	14501			2910	0.532	GEO		410	done
+GSE165111__c1	limma-trend	3	2	4.8	16773			497	0.72	GEO		414	done
+GSE165111__c2	limma-trend	3	2	4.8	16725			384	0.917	GEO		414	done
+GSE36237__c1	limma-trend	8	8	16	16184			4	0.979			414	done
+GSE36237__c2	limma-trend	8	8	16	16224			0	0.797			414	done
+GSE60911__c1	limma-trend	5	6	10.91	12911			2	0.917	GEO		412	done
+GSE74437__c1	limma-trend	11	8	18.53	9994			592	0.793	GEO		410	done
+GSE74437__c2	limma-trend	11	8	18.53	9981			167	0.89	GEO		410	done
+GSE74438__c1	limma-trend	12	9	20.57	9488			2251	0.581			409	done
+GSE74438__c2	limma-trend	12	9	20.57	9503			371	0.759			408	done
+GSE77574__c1	limma-trend	4	4	8	29273			2904	0.692	GEO		414	done
+GSE85162__c1	limma-trend	14	14	28	13305	sex		5688	0.43	GEO		411	done
+GSE85162__c2	limma-trend	15	15	30	13320	sex		1269	0.69	GEO		411	done
+GSE103835__c1	limma-trend	3	3	6	16749			0	0.903	GEO		412	done
+GSE106643__c1	limma-trend	6	6	12	16718	age		0	0.867	GEO		411	done
+GSE111737__c1	limma-trend	6	7	12.92	20171			256	0.711			414	done
+GSE113141__c1	limma-trend	6	6	12	21275	sex		316	0.998	data		415	done
+GSE113141__c2	limma-trend	6	6	12	20359			81	0.996			415	done
+GSE119756__c1	limma-trend	6	5	10.91	24042			1580	0.746			414	done
+GSE152539__c1	limma-trend	3	3	6	18679			1	0.963	GEO		413	done
+GSE1556__c1	limma-trend	2	2	4	7021			0	0.874			403	done
+GSE157161__c1	limma-trend	3	3	6	18684			28	0.957	GEO		412	done
+GSE242902__c1	limma-trend	9	9	18	21886	age		4423	0.564			412	done
+GSE242902__c2	limma-trend	9	9	18	21860			2443	0.634			412	done
+GSE31624__c1	limma-trend	11	11	22	16114			79	0.873			414	done
+GSE50521__c1	limma-trend	3	3	6	79			4	0.88			6	done
+GSE52022__c1	limma-trend	4	4	8	16247	age		32	0.915	GEO		413	done
+GSE64398__c1	limma-trend	25	16	39.02	9549	age		699	0.726			405	done
+GSE64398__c2	limma-trend	13	15	27.86	9454			1	0.832			405	done
+GSE64398__c3	limma-trend	25	16	39.02	9529	age		65	0.832			407	done
+GSE64398__c4	limma-trend	13	15	27.86	9465			3	0.995			405	done
+GSE64398__c5	limma-trend	25	15	37.5	9567	age		153	0.822			405	done
+GSE64398__c6	limma-trend	13	15	27.86	9458			1	0.987			405	done
+GSE67306__c1	limma-trend	4	5	8.89	16307			5	0.805			412	done
+GSE74995__c1	limma-trend	15	15	30	18563	age		49	1			411	done
+GSE135999__c1	limma-trend	6	7	12.92	20648			1219	0.724			414	done
+GSE135999__c2	limma-trend	6	7	12.92	20636			103	0.905			414	done
+GSE14499__c1	limma-trend	5	4	8.89	16301	sex		2	0.927	data		414	done
+GSE14499__c2	limma-trend	5	4	8.89	16255	sex		1	1	data		414	done
+GSE31372__c1	limma-trend	12	12	24	16125	sex;age		0	1	data		415	done
+GSE77373__c1	limma-trend	3	3	6	16385			2740	0.617			412	done
+GSE53480__c1	limma-trend	4	4	8	16186	sex		1845	0.667	data		414	done
+GSE56772__c1	limma-trend	50	26	68.42	9547	age		3631	0.458	GEO		409	done
+GSE89979__c1	limma-trend	20	18	37.89	16149	age		3521	0.586			413	done
+GSE121264__c1	limma-trend	3	4	6.86	29091	sex		0	0.861	GEO		414	done
+GSE109055__c1	limma-trend	4	4	8	16566		sex:same as group	631	0.599	GEO	SEXCONF	413	done
+GSE109055__c2	limma-trend	4	4	8	16629	sex		27	0.899	GEO		413	done
+GSE144459__c1	limma-trend	16	16	32	27441	sex		10221	0.47	data		415	done
+GSE36981__c1	limma-trend	3	3	6	16387			15	0.883	GEO		411	done
+GSE60460__c1	limma-trend	4	4	8	17834			70	0.987	GEO		413	done
+GSE83996__c1	limma-trend	3	3	6	16317			111	0.632	GEO		411	done
+GSE92926__c1	limma-trend	3	3	6	18678			209	0.901	GEO		414	done
+GSE92926__c2	limma-trend	3	3	6	18692			308	0.863	GEO		413	done
+GSE146400__c1	limma-trend	4	5	8.89	16805			21	0.882			413	done
+GSE212972__c1	limma-trend	9	6	14.4	20545	age	batch:not in GEO	859	0.629	GEO		415	done
+GSE234109__c1	limma-trend	8	8	16	16699			1	0.983	GEO		413	done
+GSE234109__c2	limma-trend	8	8	16	16700			7	0.894	GEO		413	done
+GSE104775__c1	voom	18	18	36	16858	sex;age		934	0.758	GEO		413	done
+GSE110741__c1	voom	24	24	48	16350			1106	0.778			411	done
+GSE110741__c2	voom	24	24	48	16337			410	0.834			411	done
+GSE115437__c1	voom	4	6	9.6	14853			49	0.892			409	done
+GSE117069__c1	voom	4	4	8	18242			0	0.778			412	done
+GSE117069__c2	voom	5	5	10	17835			672	0.657			412	done
+GSE117069__c3	voom	5	5	10	17578			3677	0.53			411	done
+GSE117069__c4	voom	4	4	8	18262			226	0.829			412	done
+GSE117069__c5	voom	5	5	10	17837			2150	0.629			413	done
+GSE117069__c6	voom	5	4	8.89	17399			956	0.64			411	done
+GSE117069__c7	voom	5	5	10	18479			0	0.961			414	done
+GSE117069__c8	voom	3	2	4.8	15973	sex		8	0.881	data		411	done
+GSE117069__c9	voom	5	5	10	18635			1319	0.628			411	done
+GSE118523__c1	voom	6	6	12	17559	age		2	1			411	done
+GSE118628__c1	voom	4	4	8	14585	sex		0	0.89	GEO		410	done
+GSE129586__c1	voom	4	4	8	19108		sex(data):unclear in 1 samples	0	0.86			412	done
+GSE132177__c1	voom	6	6	12	17961	age		15	0.925			413	done
+GSE144746__c1	voom	6	5	10.91	16322	batch		48	0.865	GEO		411	done
+GSE144746__c2	voom	6	6	12	16011			0	1	GEO		411	done
+GSE144746__c3	voom	6	4	9.6	16347			75	0.813	GEO		413	done
+GSE149243__c1	voom	8	9	16.94	15550	sex		1	0.962	data		411	done
+GSE169686__c1	voom	33	33	66	18236	age	sex(data):unclear in 1 samples	0	0.814			413	done
+GSE186414__c1	voom	5	4	8.89	19349			7753	0.416			414	done
+GSE198667__c1	voom	9	11	19.8	20673	age	sex(data):unclear in 1 samples	1	0.902			414	done
+GSE211162__c1	voom	3	3	6	20233		sex:same as group;age:not in GEO	435	0.745	data	SEXCONF	413	done
+GSE211983__c1	voom	4	4	8	16358		sex:same as group	14	0.927	data	SEXCONF	413	done
+GSE217885__c1	voom	2	3	4.8	17523	sex		17	0.936	data		411	done
+GSE217885__c2	voom	2	3	4.8	17401	sex		0	0.883	data		412	done
+GSE223417__c1	voom	5	7	11.67	16618	sex		1	1	data		413	done
+GSE223840__c1	voom	32	32	64	18057	sex;strain	age:not in GEO	14644	0.146	GEO		413	done
+GSE236683__c1	voom	6	6	12	17867	sex		3651	0.541	data		412	done
+GSE237258__c1	voom	6	8	13.71	17054	sex		0	1	data		413	done
+GSE245658__c1	voom	4	4	8	17445			547	0.776			413	done
+GSE272744__c1	voom	3	3	6	17737	sex		1	0.996	data		412	done
+GSE280272__c1	voom	4	4	8	17006			0	0.825			411	done
+GSE286571__c1	voom	4	3	6.86	16568			1	0.851	GEO		411	done
+GSE314708__c1	voom	3	3	6	15824	sex		161	0.791	data		412	done
+GSE314708__c2	voom	3	3	6	16083	sex		370	0.768	data		411	done
+GSE327752__c1	voom	3	3	6	16519			583	0.758	GEO		413	done
+GSE327752__c2	voom	3	3	6	16179			170	0.946	GEO		413	done
+GSE333191__c1	voom	8	8	16	17251	sex		5	0.973	data		413	done
+GSE47474_HIV1Tg__c1	voom	12	12	24	16446			0	0.818			410	done
+GSE47474__c1	voom	12	12	24	16380			3	0.754			410	done
+GSE47474__c2	voom	12	12	24	16865			1	0.968			410	done
+GSE47474__c3	voom	12	12	24	16703			0	0.902			410	done
+PRJCA074229__c1	voom	12	12	24	15445	sex		0	0.925	data		409	done
+PRJNA1036358__c1	voom	5	5	10	16707		sex(data):unclear in 10 samples	4401	0.522			411	done
+PRJNA1521358__c1	voom	5	5	10	17154			0	0.913			411	done
+PRJNA1521358__c2	voom	5	5	10	16743			0	0.999			410	done
+PRJNA1533848__c1	voom	5	5	10	16562			0	1			411	done
+PRJNA1533848__c10	voom	6	5	10.91	17184			0	0.792			411	done
+PRJNA1533848__c2	voom	5	5	10	16546			0	0.918			411	done
+PRJNA1533848__c3	voom	5	5	10	16991			20	0.906			410	done
+PRJNA1533848__c4	voom	5	5	10	16593			0	1			410	done
+PRJNA1533848__c5	voom	6	5	10.91	16751			0	0.987			411	done
+PRJNA1533848__c6	voom	6	5	10.91	16671			0	0.941			411	done
+PRJNA1533848__c7	voom	6	5	10.91	17012			0	0.885			410	done
+PRJNA1533848__c8	voom	6	5	10.91	16706			0	0.996			410	done
+PRJNA1533848__c9	voom	6	5	10.91	16922			0	0.845			411	done
+PRJNA910147__c1	voom	3	3	6	19230			0	1			413	done

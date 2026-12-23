@@ -1,0 +1,312 @@
+<!doctype html>
+<html lang="fa" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ND × AD — گزارش نهایی بازوی جونده — 2026-11-15</title><style>
+@font-face{font-family:Vazirmatn;src:url('../protocol_ND-AD/Vazirmatn-Regular.ttf');font-weight:400}
+@font-face{font-family:Vazirmatn;src:url('../protocol_ND-AD/Vazirmatn-Medium.ttf');font-weight:500}
+@font-face{font-family:Vazirmatn;src:url('../protocol_ND-AD/Vazirmatn-Bold.ttf');font-weight:700}
+*{box-sizing:border-box}
+body{font-family:Vazirmatn,'DejaVu Sans',sans-serif;font-size:10.5pt;line-height:1.85;color:#1d2731;margin:0 auto;max-width:185mm;padding:0 2mm}
+h1{font-size:25pt;margin:6mm 0 2mm;color:#0f3554}
+h2{font-size:14.5pt;color:#0f3554;border-bottom:2px solid #c9d6e2;padding-bottom:1.5mm;margin:9mm 0 3mm;break-after:avoid}
+h3{font-size:11.5pt;color:#1a4f7a;margin:6mm 0 2mm;break-after:avoid}
+p{margin:2mm 0}
+ul{margin:2mm 0;padding-right:6mm}
+li{margin:1mm 0}
+.cover{padding:16mm 0 6mm;border-bottom:3px solid #0f3554;margin-bottom:6mm}
+.eyebrow{direction:ltr;text-align:right;font-size:8.5pt;letter-spacing:.14em;color:#5f6b76}
+.sub{font-size:12.5pt;color:#33485c}
+.meta{font-size:9pt;color:#5f6b76}
+.en{direction:ltr;unicode-bidi:isolate;font-family:'DejaVu Sans Mono','DejaVu Sans',monospace;font-size:.88em}
+.num{direction:ltr;unicode-bidi:isolate;white-space:nowrap}
+table{border-collapse:collapse;width:100%;margin:3mm 0;font-size:9.2pt;break-inside:auto}
+th{background:#e9eff5;color:#0f3554;font-weight:700;text-align:right;padding:1.6mm 2mm;border:1px solid #c9d6e2}
+td{padding:1.4mm 2mm;border:1px solid #d7e0e8;vertical-align:top}
+tr{break-inside:avoid}
+tbody tr:nth-child(even){background:#f7f9fb}
+.steps td:nth-child(1){text-align:center;width:7mm}
+.ok{color:#1b6b3a;font-weight:500;white-space:nowrap}.run{color:#a05a00;font-weight:700;white-space:nowrap}.todo{color:#5f6b76;white-space:nowrap}
+.box{background:#f1f5f9;border-right:4px solid #6b8fb0;padding:3mm 4mm;margin:4mm 0;border-radius:2px;break-inside:avoid}
+.box.key{background:#eaf3ea;border-right-color:#2f7d4a}
+.box.warn{background:#fbf3e4;border-right-color:#c98a1b}
+.note{font-size:9.3pt;color:#3b4a58;background:#fafbfc;border-right:3px solid #d0d9e2;padding:1.5mm 3mm}
+figure{margin:5mm 0;text-align:center;break-inside:avoid}
+figure img{max-width:100%;max-height:205mm;object-fit:contain;border:1px solid #e1e7ed}
+figcaption{font-size:9pt;color:#3b4a58;margin-top:1.5mm;text-align:right}
+</style></head><body>
+<section class="cover">
+<div class="eyebrow">NICOTINE DEPENDENCE × ALZHEIMER'S DISEASE</div>
+<h1>گزارش نهایی بازوی جونده</h1>
+<p class="sub">بازوی جونده (موش و موش صحرایی): همهٔ مراحل و نتایج</p>
+<p class="meta">تاریخ گزارش: ۱۵ نوامبر ۲۰۲۶ (۲۴ آبان ۱۴۰۵) · نتایج از اجرای کامل ۱۴ نوامبر ۲۰۲۶ · مخزن <span class="en">omidiz/AD-STZ-NC</span>، شاخهٔ <span class="en">protocol-nd-ad-v1</span></p>
+<div class="box"><b>این گزارش چه چیزی را نشان می‌دهد:</b> همهٔ عددها مستقیم از جدول‌های نتیجهٔ همان اجرا خوانده شده‌اند.
+این نسخه همهٔ مراحل بازوی جونده را دارد، از جمله لایهٔ miRNA (بخش ۱۴)، تحلیل‌های حساسیت (بخش ۱۵) و دو رکورد نیکوتینِ تازه از پایگاه GSA.</div>
+</section>
+
+<h2>۱. خلاصه در یک صفحه</h2>
+<div class="box key">
+<p><b>پرسش:</b> آیا نیکوتین و مدل‌های آلزایمر در مغز جوندگان، ژن‌ها یا مسیرهای زیستی مشترکی را تغییر می‌دهند؟</p>
+<p><b>جواب تا این‌جا:</b> در داده‌های عمومی جونده، اشتراک تأییدشده‌ای پیدا نشد. تنها سرنخی که داشتیم (موش صحرایی) در آزمون با دادهٔ مستقل تکرار نشد.</p>
+</div>
+<ul>
+<li><b>داده:</b> ۵۷۰ رکورد واجد شرایط پیدا شد (۵۳۷ آلزایمر و فقط ۳۳ نیکوتین). ۳۰۶ مقایسهٔ «تیمار در برابر کنترل» با حدود ۵٬۴۳۲ نمونه تحلیل شد.</li>
+<li><b>آلزایمر:</b> الگوی روشن و تکرارشونده دارد: التهاب بالا، شکل‌پذیری سیناپسی (LTP) و مسیر کولینرژیک پایین.</li>
+<li><b>نیکوتین:</b> امضای پایداری ندارد. از ۳۰ امضای نیکوتین، ۲۶ تا فقط یک مطالعه دارند و ۲۰ تا حتی یک ژن معنی‌دار ندارند. با ۹ مطالعهٔ موش روی هم نیز ۰ ژن معنی‌دار به دست آمد.</li>
+<li><b>ژن مشترک (F1):</b> هیچ جفتی به ۱۰ ژن مشترک نرسید.</li>
+<li><b>محور و مسیر مشترک (F2):</b> هیچ‌کدام تأیید نشد.</li>
+<li><b>شباهت کلی (H1):</b> فقط «نیکوتین مزمن × ICV-STZ در موش صحرایی» از آزمون جایگشت رد شد (همبستگی <span class="num">+۰٫۳۵</span>، p = ۰٫۰۰۵)، آن هم فقط در سطح ثانویه.</li>
+<li><b>شبکه و هاب:</b> در داده‌های بزرگ آلزایمر ۳۷ ماژول ساخته شد؛ ۱۳ تا با آلزایمر مرتبط‌اند و ۹ تا از آن‌ها در مطالعه‌های دیگر هم پایدارند. هیچ ماژولی با نیکوتین مشترک نشد.</li>
+<li><b>لایهٔ miRNA:</b> در مدل‌های آلزایمر ۷۱ miRNA در هیپوکامپ و ۲۷ miRNA در قشر تغییر کرده‌اند (به‌ویژه miRNAهای التهابی). بین نیکوتین و آلزایمر ۰ miRNA مشترک پیدا شد.</li>
+<li><b>تحلیل‌های حساسیت:</b> تحلیل با ۸ تغییر و با حذف تک‌تک مطالعه‌ها تکرار شد؛ در هیچ حالتی جفتی به ۱۰ ژن مشترک نرسید (بیشترین: ۵).</li>
+<li><b>آزمون تکرار:</b> همان یافته در دو دادهٔ مستقل سنجیده شد و تکرار نشد (همبستگی ترکیبی <span class="num">−۰٫۰۸</span>، p = ۰٫۷۶).</li>
+</ul>
+
+<h2>۲. پروژه و پرسش اصلی</h2>
+<p>عنوان پروژه: <span class="en">Transcriptomic Signatures of Hub Genes and Molecular Pathways in Nicotine Dependence and Alzheimer's Disease</span>.
+ایده این است که داده‌های بیان ژن موجود در پایگاه‌های عمومی را دوباره و با یک روش یکسان تحلیل کنیم و ببینیم نیکوتین و آلزایمر کجا به هم می‌رسند.</p>
+<p>پروتکل دو بازو دارد: انسان (بازوی اصلی) و جونده (پشتیبان). طبق تصمیم شما، اول بازوی جونده تا آخر انجام می‌شود و این گزارش فقط همان را پوشش می‌دهد.</p>
+<div class="box"><b>چند اصطلاح که در گزارش تکرار می‌شود</b>
+<ul>
+<li><b>سلول تحلیل:</b> یک مقایسهٔ «تیمار در برابر کنترل» در یک مطالعه، یک بافت و یک مدل.</li>
+<li><b>امضا:</b> ترکیب همهٔ مطالعه‌های هم‌نوع (همان گونه، بافت و مدل). برای هر ژن یک عدد Z می‌دهد: مثبت یعنی بالا رفته، منفی یعنی پایین آمده، و هرچه بزرگ‌تر، شاهد قوی‌تر.</li>
+<li><b>جفت:</b> یک امضای نیکوتین در برابر یک امضای آلزایمر، در همان گونه و همان بافت.</li>
+<li><b>FDR:</b> سهم مورد انتظار نتیجه‌های اشتباه بین نتیجه‌های «معنی‌دار». در همهٔ تحلیل‌ها آستانه ۰٫۰۵ است.</li>
+<li><b>تصحیح چندگانه:</b> وقتی تعداد زیادی آزمون انجام می‌دهیم، چند تا به‌تصادف معنی‌دار می‌شوند. تصحیح (Holm یا BH) جلوی این را می‌گیرد.</li>
+</ul></div>
+
+<h2>۳. نقشهٔ مراحل</h2>
+<table class="steps"><thead><tr><th>#</th><th>مرحله</th><th>هدف</th><th>نتیجه</th><th>وضعیت</th></tr></thead><tbody>
+<tr><td>۱</td><td>طراحی پروتکل</td><td>تعریف پرسش، روش و معیارها پیش از تحلیل</td><td>پروتکل نسخهٔ ۱٫۶</td><td class="ok">انجام شد</td></tr>
+<tr><td>۲</td><td>جستجو و غربال</td><td>پیدا کردن همهٔ داده‌های عمومی جونده</td><td>۵۷۰ رکورد واجد شرایط</td><td class="ok">انجام شد</td></tr>
+<tr><td>۳</td><td>دانلود و برگهٔ نمونه‌ها</td><td>تعیین نمونه‌های کنترل و تیمار هر مطالعه</td><td>۳۰۶ سلول تحلیل</td><td class="ok">انجام شد</td></tr>
+<tr><td>۴</td><td>پردازش دادهٔ خام (FASTQ)</td><td>ساخت جدول شمارش برای مطالعه‌های بدون جدول آماده</td><td>۸۷۰ نمونه در ۶۳ سلول</td><td class="ok">انجام شد</td></tr>
+<tr><td>۵</td><td>تفاوت بیان در هر مطالعه</td><td>ژن‌های تغییرکرده در هر سلول</td><td>۳۰۶ تحلیل؛ دو روش آماری هم‌خوان</td><td class="ok">انجام شد</td></tr>
+<tr><td>۶</td><td>بازبینی کامل و کنترل خودکار</td><td>پیدا کردن خطا پیش از تصمیم‌های بعدی</td><td>۵ ایراد اصلاح شد</td><td class="ok">انجام شد</td></tr>
+<tr><td>۷</td><td>امضاهای چندمطالعه‌ای</td><td>ترکیب مطالعه‌های هم‌نوع</td><td>۷۱ امضا</td><td class="ok">انجام شد</td></tr>
+<tr><td>۸</td><td>F1: ژن مشترک</td><td>ژن‌هایی که در هر دو تغییر می‌کنند</td><td>اشتراکی تأیید نشد</td><td class="ok">انجام شد</td></tr>
+<tr><td>۹</td><td>F2: محورها و مسیرها</td><td>مسیرهای زیستی مشترک</td><td>اشتراکی تأیید نشد</td><td class="ok">انجام شد</td></tr>
+<tr><td>۱۰</td><td>سطح ۲ و ۳ (ادغام)</td><td>بالا بردن توان طرف نیکوتین</td><td>باز هم اشتراکی تأیید نشد</td><td class="ok">انجام شد</td></tr>
+<tr><td>۱۱</td><td>H1: شباهت کلی</td><td>آیا دو امضا در کل بیشتر از تصادف شبیه‌اند؟</td><td>یک مورد در موش صحرایی</td><td class="ok">انجام شد</td></tr>
+<tr><td>۱۲</td><td>آزمون تکرار</td><td>سنجش همان یک یافته در دادهٔ مستقل</td><td>تکرار نشد</td><td class="ok">انجام شد</td></tr>
+<tr><td>۱۳</td><td>شبکه و ژن‌های هاب</td><td>ماژول‌ها و ژن‌های مرکزی آلزایمر؛ جای نیکوتین در آن‌ها</td><td>۳۷ ماژول؛ ماژول مشترک: ۰</td><td class="ok">انجام شد</td></tr>
+<tr><td>۱۴</td><td>لایهٔ miRNA</td><td>تنظیم‌کننده‌های ژن‌های مهم؛ بیان خودِ miRNAها</td><td>۳۴ سلول miRNA؛ miRNA مشترک: ۰</td><td class="ok">انجام شد</td></tr>
+<tr><td>۱۵</td><td>تحلیل‌های حساسیت</td><td>آیا نتیجه به انتخاب‌های ما وابسته است؟</td><td>نتیجهٔ منفی در همهٔ حالت‌ها پابرجا ماند</td><td class="ok">انجام شد</td></tr>
+<tr><td>۱۶</td><td>تکمیل دادهٔ نیکوتین</td><td>دو رکورد نیکوتین موش صحرایی در پایگاه GSA</td><td>۲۶ نمونه در ۲ سلول اضافه شد</td><td class="ok">انجام شد</td></tr>
+<tr><td>۱۷</td><td>سلول‌های آلزایمرِ باقی‌مانده</td><td>کامل‌شدن پوشش داده‌های آلزایمر</td><td>۸۸ سلول؛ طبق تصمیم شما به پایان کار موکول شد</td><td class="todo">در صورت وقت</td></tr>
+</tbody></table>
+
+<h2>۴. داده‌ها: جستجو و غربال</h2>
+<p>جستجو در GEO و هفت پایگاه دیگر انجام شد و رکوردها در سه مرحله غربال شدند.</p>
+<table><thead><tr><th>مرحله</th><th>تعداد</th></tr></thead><tbody>
+<tr><td>سری‌های جونده در GEO</td><td>۳٬۲۲۶</td></tr>
+<tr><td>رکوردهای جونده در پایگاه‌های دیگر</td><td>۵۰۰</td></tr>
+<tr><td>غربال ۱ (عنوان و خلاصه): بررسی‌شده / کنارگذاشته</td><td>۳٬۴۷۹ / ۲٬۵۸۹</td></tr>
+<tr><td>غربال ۲ (اطلاعات نمونه‌ها): بررسی‌شده / کنارگذاشته</td><td>۹۴۵ / ۳۲۹</td></tr>
+<tr><td>غربال ۳ (مقاله و فایل‌ها): رکوردهای نهایی</td><td>۵۷۰</td></tr>
+</tbody></table>
+<table><thead><tr><th>بازو</th><th>واردشده</th><th>کنارگذاشته</th><th>منتظر</th><th>جمع</th><th>موش</th><th>موش صحرایی</th></tr></thead><tbody>
+<tr><td>مدل آلزایمر</td><td>۵۰۳</td><td>۳۱</td><td>۱</td><td>۵۳۷</td><td>۵۲۵</td><td>۱۲</td></tr>
+<tr><td>نیکوتین</td><td>۲۷</td><td>۴</td><td>۲</td><td>۳۳</td><td>۲۴</td><td>۹</td></tr>
+</tbody></table>
+<p class="note">نکتهٔ کلیدی کل پروژه همین جدول است: دادهٔ نیکوتین در دنیا حدود یک‌شانزدهم دادهٔ آلزایمر است. تنها ۴ رکورد نیکوتین (مواجههٔ حاد) کنار گذاشته شده‌اند، پس با آسان‌تر کردن معیارها دادهٔ زیادی اضافه نمی‌شود.</p>
+<p>مطالعه‌هایی که در امضاها استفاده شدند:</p>
+<table><thead><tr><th>بازو</th><th>گونه</th><th>سلول تحلیل</th><th>مطالعهٔ مستقل</th></tr></thead><tbody>
+<tr><td>آلزایمر</td><td>موش</td><td>۲۰۹</td><td>۱۶۸</td></tr><tr><td>آلزایمر</td><td>موش صحرایی</td><td>۵</td><td>۵</td></tr><tr><td>نیکوتین</td><td>موش</td><td>۲۷</td><td>۱۰</td></tr><tr><td>نیکوتین</td><td>موش صحرایی</td><td>۹</td><td>۵</td></tr>
+</tbody></table>
+
+<h2>۵. پردازش داده و تحلیل هر مطالعه</h2>
+<ul>
+<li><b>منبع داده:</b> هر جا جدول شمارش خام در GEO بود از همان استفاده شد. برای بقیه، دادهٔ خام (FASTQ) دانلود و با <span class="en">salmon</span> و مرجع <span class="en">Ensembl 112</span> پردازش شد (۸۷۰ نمونه). آرایه‌ها با روش RMA یا جدول خود نویسندگان خوانده شدند.</li>
+<li><b>روش آماری:</b> <span class="en">limma-voom</span> برای داده‌های شمارشی (۲۱۰ سلول) و <span class="en">limma-trend</span> برای آرایه‌ها و جدول‌های پردازش‌شده (۹۶ سلول).</li>
+<li><b>کنترل با روش دوم:</b> همهٔ ۲۱۰ سلول شمارشی با <span class="en">DESeq2</span> هم تحلیل شدند. همبستگی میانهٔ دو روش ۰٫۹۹ است.</li>
+<li><b>متغیرهای مزاحم:</b> جنسیت، سن، سویه و دسته (batch) هر جا قابل برآورد بود در مدل آمد. جنسیت در ۱۰۰ سلول از GEO و در ۴۸ سلول از روی خودِ داده (ژن‌های Xist و کروموزوم Y) خوانده شد.</li>
+</ul>
+<figure><img src="figures_2026-11-15/05_voom_v_DESeq2.png" style="width:100%"><figcaption>مقایسهٔ روش اصلی (limma-voom) با روش دوم (DESeq2) در همهٔ سلول‌های شمارشی. هر نقطه یک سلول است؛ همبستگی نزدیک ۱ یعنی نتیجه به انتخاب روش وابسته نیست.</figcaption></figure>
+
+<h2>۶. بازبینی کامل و کنترل خودکار</h2>
+<p>پیش از ادامهٔ کار، همهٔ مراحل از اول بازبینی شد (کد، برگهٔ نمونه‌ها و کنترل با خودِ داده). پنج ایراد پیدا و اصلاح شد:</p>
+<table><thead><tr><th>#</th><th>ایراد</th><th>اصلاح</th></tr></thead><tbody>
+<tr><td>۱</td><td>شناسهٔ ژن بعضی مطالعه‌ها به نام ژن تبدیل نمی‌شد و مطالعه بی‌صدا از امضا می‌افتاد</td><td>تبدیل شناسه ترمیم شد؛ هر سلول باید دست‌کم ۲۰۰۰ ژن شناخته‌شده داشته باشد؛ جدولی برای هر سلول ثبت می‌شود</td></tr>
+<tr><td>۲</td><td>جنسیت فقط وقتی تعدیل می‌شد که GEO آن را نوشته بود</td><td>جنسیت از روی داده خوانده و تعدیل می‌شود</td></tr>
+<tr><td>۳</td><td>در چند مطالعه جنسیت کاملاً با گروه یکی بود (مثلاً همهٔ نیکوتین‌ها ماده، همهٔ کنترل‌ها نر)</td><td>برچسب SEXCONF می‌گیرند. طبق تصمیم شما در تحلیل می‌مانند</td></tr>
+<tr><td>۴</td><td>یک خطای محاسبه در ترکیب مطالعه‌ها (ژن‌های خیلی کاهش‌یافته کم‌وزن می‌شدند)</td><td>اصلاح شد</td></tr>
+<tr><td>۵</td><td>وابستگی اجرا به دانلود از سرورهای ناپایدار</td><td>فایل‌های کوچک در مخزن ذخیره شدند؛ همهٔ دانلودها سقف زمانی گرفتند</td></tr>
+</tbody></table>
+<p>مرحلهٔ کنترل خودکار (C6) در هر اجرا برای هر سلول سه چیز را می‌سنجد و فقط برچسب می‌زند (چیزی را حذف نمی‌کند). در آخرین اجرا از ۲۶۳ سلول اصلی:</p>
+<table><thead><tr><th>برچسب</th><th>معنی</th><th>تعداد سلول</th></tr></thead><tbody>
+<tr><td><span class="en">SEXCONF</span></td><td>جنسیت کاملاً هم‌راستا با گروه</td><td>۶</td></tr>
+<tr><td><span class="en">MARKERS_DOWN</span></td><td>ژن‌های شناخته‌شدهٔ آلزایمر در جهت برعکس</td><td>۱</td></tr>
+<tr><td><span class="en">MANY_DE</span></td><td>بیش از نیمی از ژن‌ها معنی‌دار</td><td>۵</td></tr>
+<tr><td><span class="en">OPPOSITE</span></td><td>ناهم‌جهت با بقیهٔ مطالعه‌های همان امضا</td><td>۱۵</td></tr>
+</tbody></table>
+
+<h2>۷. امضاها: هر طرف جداگانه چه نشان می‌دهد</h2>
+<p>در سطح اصلی ۷۱ امضا ساخته شد: ۴۱ آلزایمر و ۳۰ نیکوتین.</p>
+<figure><img src="figures_2026-11-15/01a_signatures.png" style="width:62%"><figcaption>تعداد ژن‌های معنی‌دار در هر امضا (مقیاس لگاریتمی). نارنجی = نیکوتین، خاکستری = مدل آلزایمر؛ k تعداد مطالعه‌های هر امضاست. بیشتر میله‌های نارنجی تقریباً صفرند.</figcaption></figure>
+<h3>آلزایمر: قوی و تکرارشونده</h3>
+<p>امضاهایی که دست‌کم ۵ مطالعه دارند:</p>
+<table class=""><thead><tr><th>گونه</th><th>بافت</th><th>مدل آلزایمر</th><th>تعداد مطالعه</th><th>ژن معنی‌دار</th><th>پایدار با حذف هر مطالعه</th></tr></thead><tbody><tr><td>موش</td><td>هیپوکامپ</td><td>آمیلوئید</td><td>۶۵</td><td>۹٬۶۲۷</td><td>۸٬۳۴۹</td></tr><tr><td>موش</td><td>قشر</td><td>آمیلوئید</td><td>۳۱</td><td>۵٬۴۴۰</td><td>۴٬۴۴۲</td></tr><tr><td>موش</td><td>هیپوکامپ</td><td>تاو</td><td>۲۳</td><td>۹٬۷۵۳</td><td>۸٬۰۳۳</td></tr><tr><td>موش</td><td>هیپوکامپ</td><td>ترکیبی</td><td>۱۱</td><td>۴٬۹۷۲</td><td>۲٬۷۷۲</td></tr><tr><td>موش</td><td>کل مغز</td><td>آمیلوئید</td><td>۱۱</td><td>۱٬۲۵۳</td><td>۱٬۱۲۴</td></tr><tr><td>موش</td><td>قشر</td><td>تاو</td><td>۹</td><td>۱۰٬۱۵۳</td><td>۳٬۴۱۰</td></tr><tr><td>موش</td><td>قشر پیشانی</td><td>آمیلوئید</td><td>۶</td><td>۵٬۳۰۶</td><td>۲٬۹۳۹</td></tr><tr><td>موش</td><td>مغز پیشین</td><td>آمیلوئید</td><td>۵</td><td>۲۸۲</td><td>۲۷۲</td></tr></tbody></table>
+<p class="note">ستون آخر سخت‌گیرانه‌تر است: ژن‌هایی که حتی با کنار گذاشتن هر یک از مطالعه‌ها معنی‌دار می‌مانند. در «قشر، تاو» این عدد خیلی کمتر است، چون یک مطالعهٔ بزرگ بخش زیادی از امضا را می‌سازد.</p>
+<h3>نیکوتین: ضعیف و پراکنده</h3>
+<table class=""><thead><tr><th>گونه</th><th>بافت</th><th>الگوی مواجهه</th><th>تعداد مطالعه</th><th>اندازهٔ مؤثر نمونه</th><th>ژن معنی‌دار</th></tr></thead><tbody><tr><td>موش</td><td>قشر پیشانی</td><td>نیکوتین مکرر</td><td>۱</td><td>۲۳</td><td>۰</td></tr><tr><td>موش</td><td>هیپوکامپ</td><td>نیکوتین (CPP)</td><td>۱</td><td>۱۰</td><td>۰</td></tr><tr><td>موش</td><td>هیپوکامپ</td><td>ترک نیکوتین</td><td>۲</td><td>۲۶</td><td>۱۴</td></tr><tr><td>موش</td><td>هستهٔ بین‌پایکی</td><td>نیکوتین مکرر</td><td>۱</td><td>۱۰</td><td>۶۶۳</td></tr><tr><td>موش</td><td>هستهٔ بین‌پایکی</td><td>ترک نیکوتین</td><td>۱</td><td>۱۰</td><td>۲٬۱۴۴</td></tr><tr><td>موش</td><td>هابنولای میانی</td><td>نیکوتین مکرر</td><td>۱</td><td>۸</td><td>۰</td></tr><tr><td>موش</td><td>هابنولای میانی</td><td>ترک نیکوتین</td><td>۱</td><td>۱۰</td><td>۰</td></tr><tr><td>موش</td><td>هستهٔ اکومبنس</td><td>نیکوتین (CPP)</td><td>۱</td><td>۱۰</td><td>۰</td></tr><tr><td>موش</td><td>هستهٔ اکومبنس</td><td>نیکوتین مکرر</td><td>۳</td><td>۴۱</td><td>۰</td></tr><tr><td>موش</td><td>هستهٔ اکومبنس</td><td>ترک نیکوتین</td><td>۳</td><td>۴۴</td><td>۰</td></tr><tr><td>موش</td><td>قشر پیش‌پیشانی</td><td>نیکوتین (CPP)</td><td>۱</td><td>۱۰</td><td>۰</td></tr><tr><td>موش</td><td>قشر پیش‌پیشانی</td><td>نیکوتین مکرر</td><td>۱</td><td>۸</td><td>۱۴</td></tr><tr><td>موش</td><td>قشر پیش‌پیشانی</td><td>ترک نیکوتین</td><td>۱</td><td>۱۱</td><td>۰</td></tr><tr><td>موش</td><td>جسم سیاه</td><td>نیکوتین (CPP)</td><td>۱</td><td>۱۰</td><td>۲۰</td></tr><tr><td>موش</td><td>جسم سیاه</td><td>ترک نیکوتین</td><td>۱</td><td>۱۱</td><td>۰</td></tr><tr><td>موش</td><td>استریاتوم</td><td>نیکوتین (CPP)</td><td>۱</td><td>۱۰</td><td>۰</td></tr><tr><td>موش</td><td>استریاتوم</td><td>ترک نیکوتین</td><td>۱</td><td>۱۱</td><td>۰</td></tr><tr><td>موش</td><td>VTA</td><td>نیکوتین (CPP)</td><td>۱</td><td>۱۰</td><td>۰</td></tr><tr><td>موش</td><td>VTA</td><td>ترک نیکوتین</td><td>۱</td><td>۱۱</td><td>۰</td></tr><tr><td>موش</td><td>کل مغز</td><td>نیکوتین مکرر</td><td>۲</td><td>۱۴</td><td>۰</td></tr><tr><td>موش</td><td>قشر پیش‌پیشانی میانی</td><td>نیکوتین مکرر</td><td>۱</td><td>۱۲</td><td>۰</td></tr><tr><td>موش صحرایی</td><td>هیپوکامپ</td><td>نیکوتین مکرر</td><td>۱</td><td>۲۴</td><td>۴</td></tr><tr><td>موش صحرایی</td><td>هستهٔ اکومبنس</td><td>خودتجویزی</td><td>۱</td><td>۱۴</td><td>۰</td></tr><tr><td>موش صحرایی</td><td>اکومبنس (هسته)</td><td>نیکوتین مکرر</td><td>۱</td><td>۳۲</td><td>۱</td></tr><tr><td>موش صحرایی</td><td>اکومبنس (پوسته)</td><td>نیکوتین مکرر</td><td>۱</td><td>۳۲</td><td>۰</td></tr><tr><td>موش صحرایی</td><td>قشر پیش‌پیشانی</td><td>نیکوتین مکرر</td><td>۱</td><td>۲۴</td><td>۱</td></tr><tr><td>موش صحرایی</td><td>PVN</td><td>نیکوتین مکرر</td><td>۱</td><td>۱۲</td><td>۶٬۸۷۲</td></tr><tr><td>موش صحرایی</td><td>استریاتوم</td><td>نیکوتین مکرر</td><td>۱</td><td>۲۴</td><td>۰</td></tr><tr><td>موش صحرایی</td><td>VTA</td><td>نیکوتین مکرر</td><td>۱</td><td>۳۲</td><td>۰</td></tr><tr><td>موش صحرایی</td><td>کل مغز</td><td>نیکوتین مکرر</td><td>۱</td><td>۱۱</td><td>۱٬۱۹۶</td></tr></tbody></table>
+<p class="note">«اندازهٔ مؤثر نمونه» تقریباً برابر مجموع حیوان‌های دو گروه است. بیشتر امضاها یک مطالعه با حدود ۵ حیوان در هر گروه دارند.</p>
+
+<h2>۸. F1: ژن مشترک</h2>
+<p><b>روش:</b> برای هر جفت، یک ژن فقط وقتی «مشترک» است که هم در امضای نیکوتین و هم در امضای آلزایمر شاهد داشته باشد (آزمون اشتراک، با کنترل FDR). پروتکل می‌گوید اگر یک جفت کمتر از حدود ۱۰ ژن مشترک بدهد، نتیجهٔ ژن‌به‌ژن برای آن جفت کافی نیست.</p>
+<p><b>نتیجه:</b> از ۳۳ جفت، هیچ‌کدام به ۱۰ ژن نرسید. بیشترین تعداد ۳ ژن است و همهٔ ژن‌های مشترک در «هیپوکامپ موش، ترک نیکوتین» هستند:</p>
+<table class=""><thead><tr><th>ژن</th><th>در برابر مدل</th><th>Z در ترک نیکوتین</th><th>Z در آلزایمر</th><th>جهت</th></tr></thead><tbody><tr><td><span class="en">Atxn7l1</span></td><td>آمیلوئید</td><td><span class="num">+۴٫۵</span></td><td><span class="num">−۴٫۶</span></td><td>خلاف‌جهت</td></tr><tr><td><span class="en">Rnaset2b</span></td><td>آمیلوئید</td><td><span class="num">−۶٫۱</span></td><td><span class="num">+۹٫۰</span></td><td>خلاف‌جهت</td></tr><tr><td><span class="en">Syne1</span></td><td>آمیلوئید</td><td><span class="num">+۵٫۶</span></td><td><span class="num">−۴٫۹</span></td><td>خلاف‌جهت</td></tr><tr><td><span class="en">4933409K07Rik</span></td><td>ترکیبی</td><td><span class="num">+۹٫۶</span></td><td><span class="num">−۱۲٫۰</span></td><td>خلاف‌جهت</td></tr><tr><td><span class="en">Atxn7l1</span></td><td>تاو</td><td><span class="num">+۴٫۵</span></td><td><span class="num">−۶٫۷</span></td><td>خلاف‌جهت</td></tr><tr><td><span class="en">Rnaset2b</span></td><td>تاو</td><td><span class="num">−۶٫۱</span></td><td><span class="num">+۷٫۸</span></td><td>خلاف‌جهت</td></tr><tr><td><span class="en">Syne1</span></td><td>تاو</td><td><span class="num">+۵٫۶</span></td><td><span class="num">−۸٫۰</span></td><td>خلاف‌جهت</td></tr></tbody></table>
+<p class="note">این ژن‌ها به‌احتمال زیاد اثر واقعی مشترک نیستند: بین سویه‌های موش آزمایشگاهی تفاوت بیان دارند و در هر دو طرف، گروه‌ها از نظر زمینهٔ ژنتیکی کاملاً یکسان نبوده‌اند. همه هم خلاف‌جهت‌اند.</p>
+<figure><img src="figures_2026-11-15/01b_F1_pairs.png" style="width:92%"><figcaption>چپ: تعداد ژن‌های مشترک هر جفت با روش اصلی و روش دوم. راست: همبستگی کلی دو امضا (توصیفی). هیچ جفتی به آستانهٔ ۱۰ ژن نمی‌رسد.</figcaption></figure>
+<figure><img src="figures_2026-11-15/02_F1_mouse__HIP__NIC__Nic-withdrawal__x__Tau.png" style="width:55%"><figcaption>نمونهٔ یک جفت: هیپوکامپ موش، ترک نیکوتین (افقی) در برابر مدل تاو (عمودی). هر نقطه یک ژن است. ابر نقطه‌ها گرد است، یعنی دو امضا رابطهٔ روشنی ندارند؛ نقطه‌های رنگی همان چند ژن مشترک‌اند.</figcaption></figure>
+
+<h2>۹. F2: پنج محور زیستی و مسیرها</h2>
+<p><b>روش:</b> به‌جای تک‌ژن‌ها، مجموعه‌ژن‌ها سنجیده می‌شوند: آیا ژن‌های یک مسیر، در مقایسه با بقیهٔ ژن‌ها، با هم بالا یا پایین رفته‌اند؟ پنج محور از پیش در پروتکل انتخاب شده بودند (کولینرژیک، انسولین، التهاب، میتوکندری، LTP). جدا از آن، ۳۶۱ مسیر KEGG و ۵۰ مجموعهٔ Hallmark هم به‌صورت اکتشافی بررسی شدند.</p>
+<p><b>نتیجهٔ پنج محور:</b> از ۱۶۵ آزمون (۵ محور × ۳۳ جفت)، ۰ مورد پس از تصحیح معنی‌دار شد. حتی بدون تصحیح، کوچک‌ترین p برابر ۰٫۰۵۳ بود (بالاتر از ۰٫۰۵).</p>
+<p><b>نتیجهٔ بقیهٔ مسیرها:</b> هیچ مسیر مشترکی در هیچ جفتی پیدا نشد.</p>
+<p>اما هر طرف جداگانه تصویر متفاوتی دارد. جدول زیر Z پنج محور را در امضاهای بزرگ آلزایمر نشان می‌دهد (مثبت = بالا، منفی = پایین):</p>
+<table class=""><thead><tr><th>امضا</th><th>کولینرژیک</th><th>انسولین</th><th>LTP</th><th>میتوکندری</th><th>التهاب (TNF)</th></tr></thead><tbody><tr><td>موش، قشر، آمیلوئید</td><td><span class="num">−۳٫۰</span></td><td><span class="num">−۱٫۱</span></td><td><span class="num">−۲٫۸</span></td><td><span class="num">−۱٫۹</span></td><td><span class="num">+۳٫۸</span></td></tr><tr><td>موش، قشر، تاو</td><td><span class="num">−۱٫۵</span></td><td><span class="num">−۱٫۷</span></td><td><span class="num">−۱٫۸</span></td><td><span class="num">−۱٫۴</span></td><td><span class="num">+۱٫۵</span></td></tr><tr><td>موش، مغز پیشین، آمیلوئید</td><td><span class="num">−۰٫۹</span></td><td><span class="num">−۱٫۲</span></td><td><span class="num">+۰٫۰</span></td><td><span class="num">−۱٫۴</span></td><td><span class="num">−۰٫۹</span></td></tr><tr><td>موش، قشر پیشانی، آمیلوئید</td><td><span class="num">−۱٫۶</span></td><td><span class="num">+۱٫۰</span></td><td><span class="num">−۱٫۳</span></td><td><span class="num">−۰٫۲</span></td><td><span class="num">+۳٫۱</span></td></tr><tr><td>موش، هیپوکامپ، آمیلوئید</td><td><span class="num">−۲٫۶</span></td><td><span class="num">−۱٫۵</span></td><td><span class="num">−۴٫۴</span></td><td><span class="num">−۱٫۴</span></td><td><span class="num">+۷٫۱</span></td></tr><tr><td>موش، هیپوکامپ، ترکیبی</td><td><span class="num">−۳٫۵</span></td><td><span class="num">−۱٫۵</span></td><td><span class="num">−۲٫۳</span></td><td><span class="num">+۰٫۱</span></td><td><span class="num">+۱٫۵</span></td></tr><tr><td>موش، هیپوکامپ، تاو</td><td><span class="num">−۲٫۱</span></td><td><span class="num">−۰٫۵</span></td><td><span class="num">−۴٫۱</span></td><td><span class="num">−۲٫۳</span></td><td><span class="num">+۵٫۷</span></td></tr><tr><td>موش، کل مغز، آمیلوئید</td><td><span class="num">+۰٫۰</span></td><td><span class="num">−۰٫۹</span></td><td><span class="num">−۰٫۳</span></td><td><span class="num">−۰٫۴</span></td><td><span class="num">+۱٫۵</span></td></tr></tbody></table>
+<p class="note">الگو در مدل‌ها و بافت‌های مختلف تکرار می‌شود: التهاب بالا، LTP و کولینرژیک پایین. این همان چیزی است که از زیست‌شناسی آلزایمر انتظار می‌رود و نشان می‌دهد روش درست کار می‌کند. در امضاهای نیکوتین چنین الگویی دیده نمی‌شود.</p>
+<figure><img src="figures_2026-11-15/07_F2_axes.png" style="width:100%"><figcaption>چپ: Z پنج محور در هر امضایی که در یک جفت شرکت دارد (قرمز = بالا، آبی = پایین، ستاره = p کمتر از ۰٫۰۵ بدون تصحیح). ردیف‌های آلزایمر پررنگ‌اند و ردیف‌های نیکوتین کم‌رنگ. راست: نتیجهٔ اشتراک برای هر جفت؛ هیچ خانه‌ای ستاره ندارد.</figcaption></figure>
+<figure><img src="figures_2026-11-15/09_hallmark_mouse__HIP.png" style="width:58%"><figcaption>مجموعه‌های Hallmark در هیپوکامپ موش. دو ستون چپ نیکوتین و بقیه مدل‌های آلزایمر هستند. در آمیلوئید و تاو مسیرهای التهابی و اینترفرون به‌شدت بالا رفته‌اند (ستاره = معنی‌دار)؛ ستون‌های نیکوتین تقریباً بی‌رنگ‌اند.</figcaption></figure>
+
+<h2>۱۰. سطح ۲ و ۳: ادغام برای بالا بردن توان</h2>
+<p>چون بیشتر امضاهای نیکوتین فقط یک مطالعه داشتند، دو سطح «ادغام» تعریف شد. قاعدهٔ ادغام پس از دیدن نتایج سطح ۱ و پیش از دیدن نتیجهٔ سطح‌های جدید نوشته و ثابت شد، و این دو سطح «ثانویه» گزارش می‌شوند.</p>
+<ul>
+<li><b>سطح ۲:</b> خانواده‌های بافتی (قشر، هیپوکامپ، استریاتوم، کل مغز) و دو گروه مواجهه: «مزمن» (نیکوتین مکرر و CPP) و «ترک».</li>
+<li><b>سطح ۳:</b> همهٔ ناحیه‌های مغز هر گونه با هم.</li>
+<li>در هر دو سطح، کنار مدل‌های جدا، یک کلاس «همهٔ مدل‌های آلزایمر» هم ساخته شد.</li>
+</ul>
+<table class=""><thead><tr><th>سطح</th><th>امضای نیکوتین</th><th>تک‌مطالعه‌ای</th><th>جفت</th><th>بیشترین ژن مشترک</th><th>محور مشترک</th><th>مسیر مشترک</th><th>H1 معنی‌دار</th><th>H1 پس از تصحیح</th></tr></thead><tbody><tr><td>۱ (اصلی)</td><td>۳۰</td><td>۲۶</td><td>۳۳</td><td>۳</td><td>۰ از ۱۶۵</td><td>۰</td><td>۱</td><td>۰</td></tr><tr><td>۲ (خانواده‌ها)</td><td>۱۴</td><td>۸</td><td>۴۲</td><td>۵</td><td>۰ از ۲۱۰</td><td>۰</td><td>۳</td><td>۰</td></tr><tr><td>۳ (کل مغز)</td><td>۳</td><td>۰</td><td>۱۸</td><td>۳</td><td>۰ از ۹۰</td><td>۰</td><td>۲</td><td>۲</td></tr></tbody></table>
+<p class="note">راهنمای ستون‌ها: «تک‌مطالعه‌ای» = امضاهایی که فقط یک مطالعه دارند. «بیشترین ژن مشترک» = بیشترین تعداد در یک جفت (آستانهٔ پروتکل ۱۰ است). «محور مشترک» = پس از تصحیح Holm. «H1 معنی‌دار» = تعداد جفت‌ها با p جایگشت کمتر از ۰٫۰۵، پیش و پس از تصحیح چندگانه.</p>
+<p class="note">ادغام از نظر توان همان کاری را کرد که می‌خواستیم: امضاهای تک‌مطالعه‌ای از ۲۶ به صفر رسید. ولی «نیکوتین مزمن موش» با ۹ مطالعه روی هم باز هم ۰ ژن معنی‌دار داد. یعنی ضعف نیکوتین فقط از کمبود نمونه نیست: مطالعه‌های نیکوتین با هم هم‌جهت نیستند.</p>
+<figure><img src="figures_2026-11-15/10_level3.png" style="width:100%"><figcaption>سطح ۳ (کل مغز). چپ: ژن‌های معنی‌دار هر امضا. وسط: همبستگی کلی هر جفت و تعداد ژن مشترک (E1). راست: نتیجهٔ پنج محور برای هر جفت.</figcaption></figure>
+
+<h2>۱۱. H1: شباهت کلی دو امضا (RRHO2 با آزمون جایگشت)</h2>
+<p><b>پرسش:</b> حتی اگر هیچ ژن تکی مشترک نباشد، آیا دو امضا «در کل» هم‌جهت‌اند؟</p>
+<p><b>روش:</b> همبستگی Z همهٔ ژن‌ها بین دو امضا حساب می‌شود. برای این‌که بدانیم چه اندازه همبستگی می‌تواند تصادفی باشد، برچسب «نیکوتین/کنترل» نمونه‌ها ۲۰۰ بار به‌صورت تصادفی جابه‌جا شد و هر بار کل تحلیل از نو انجام گرفت (۳۸ سلول نیکوتین).</p>
+<p><b>دامنهٔ تصادف بزرگ است:</b> نیم‌پهنای میانهٔ بازهٔ ۹۵٪ در سطح ۱ حدود ±۰٫۱۹ است. پس همبستگی‌های کوچک‌تر از این به‌تنهایی معنایی ندارند.</p>
+<figure><img src="figures_2026-11-15/11_H1_level1.png" style="width:88%"><figcaption>سطح ۱: نقطه = همبستگی واقعی هر جفت؛ نوار خاکستری = دامنه‌ای که با جابه‌جایی تصادفی برچسب‌ها به دست می‌آید. تقریباً همهٔ نقطه‌ها داخل نوارند.</figcaption></figure>
+<h3>تنها یافتهٔ مثبت: موش صحرایی، نیکوتین مزمن × ICV-STZ</h3>
+<table class=""><thead><tr><th>مقایسه (موش صحرایی)</th><th>تعداد مطالعه (نیکوتین/آلزایمر)</th><th>همبستگی واقعی</th><th>دامنهٔ تصادف (۹۵٪)</th><th>p جایگشت</th><th>پس از تصحیح (BH)</th></tr></thead><tbody><tr><td>سطح ۱: هیپوکامپ، نیکوتین مکرر × ICV-STZ</td><td>۱ / ۲</td><td><span class="num">+۰٫۲۳</span></td><td><span class="num">−۰٫۱۷</span> تا <span class="num">+۰٫۱۸</span></td><td>۰٫۰۱۰</td><td>۰٫۳۲۸</td></tr><tr><td>سطح ۳: کل مغز، نیکوتین مزمن × ICV-STZ</td><td>۵ / ۲</td><td><span class="num">+۰٫۳۵</span></td><td><span class="num">−۰٫۲۴</span> تا <span class="num">+۰٫۲۲</span></td><td>۰٫۰۰۵</td><td>۰٫۰۴۵</td></tr><tr><td>سطح ۳: کل مغز، نیکوتین مزمن × همهٔ مدل‌ها</td><td>۵ / ۵</td><td><span class="num">+۰٫۳۲</span></td><td><span class="num">−۰٫۲۰</span> تا <span class="num">+۰٫۲۲</span></td><td>۰٫۰۰۵</td><td>۰٫۰۴۵</td></tr></tbody></table>
+<figure><img src="figures_2026-11-15/11_H1_level3.png" style="width:88%"><figcaption>سطح ۳: دو ردیف موش صحرایی (پایین) بیرون از نوار خاکستری‌اند و ستاره دارند.</figcaption></figure>
+<figure><img src="figures_2026-11-15/12_rrho_L3_rat__BRAIN__NIC__chronic__x__ICV-STZ.png" style="width:55%"><figcaption>نقشهٔ RRHO2 برای موش صحرایی، نیکوتین مزمن × ICV-STZ. دو خانهٔ «هم‌جهت» (بالا-بالا و پایین-پایین) روشن و دو خانهٔ «خلاف‌جهت» تاریک‌اند. روشنی در کل خانه پخش است، یعنی هم‌جهتی از کل فهرست ژن‌ها می‌آید، نه از چند ژن خاص. این نقشه فقط نمایش است؛ آزمون همان p جایگشت است.</figcaption></figure>
+<div class="box warn"><b>چرا این یافته هنوز قطعی نیست</b>
+<ul>
+<li>در تحلیل اصلی (سطح ۱) پس از تصحیح معنی‌دار نیست (۰٫۳۳). فقط در سطح ۳ رد شد که پس از نتایج اول تعریف شده است.</li>
+<li>اگر همهٔ آزمون‌های سه سطح با هم تصحیح شوند، رد نمی‌شود.</li>
+<li>طرف ICV-STZ فقط دو مطالعهٔ کوچک دارد (۴ در برابر ۴ و ۳ در برابر ۳).</li>
+<li>در موش تکرار نشد.</li>
+<li>هیچ ژن تکی مشترک نیست؛ هم‌جهتی کلی می‌تواند از یک محور عمومی بیاید.</li>
+</ul>
+<p>به همین دلیل‌ها این یافته با دادهٔ مستقل آزموده شد (بخش ۱۲) و در تحلیل‌های حساسیت هم محک خورد (بخش ۱۵).</p></div>
+<p class="note">در این اجرا دو رکورد نیکوتین موش صحرایی از پایگاه GSA اضافه شد (هستهٔ اکومبنس و هستهٔ PVN). امضای «نیکوتین مزمن، کل مغز موش صحرایی» حالا ۵ مطالعه دارد.</p>
+<h3>جدول مرجع: همبستگی‌ها در مقایسه با هم (سطح ۱)</h3>
+<table class=""><thead><tr><th>نوع جفت</th><th>تعداد جفت</th><th>میانهٔ |همبستگی|</th><th>صدک ۹۰</th><th>بیشینه</th></tr></thead><tbody><tr><td>آلزایمر × آلزایمر، بافت دیگر</td><td>۶۷۰</td><td>۰٫۱۰</td><td>۰٫۳۴</td><td>۰٫۸۲</td></tr><tr><td>آلزایمر × آلزایمر، همان بافت</td><td>۳۶</td><td>۰٫۱۱</td><td>۰٫۴۷</td><td>۰٫۷۴</td></tr><tr><td>نیکوتین × آلزایمر، بافت دیگر</td><td>۷۹۲</td><td>۰٫۰۷</td><td>۰٫۲۰</td><td>۰٫۴۰</td></tr><tr><td>نیکوتین × آلزایمر، همان بافت</td><td>۳۳</td><td>۰٫۰۷</td><td>۰٫۲۰</td><td>۰٫۲۹</td></tr><tr><td>نیکوتین × نیکوتین، بافت دیگر</td><td>۲۳۴</td><td>۰٫۱۰</td><td>۰٫۲۶</td><td>۰٫۴۷</td></tr><tr><td>نیکوتین × نیکوتین، همان بافت</td><td>۱۲</td><td>۰٫۰۷</td><td>۰٫۲۲</td><td>۰٫۳۹</td></tr></tbody></table>
+<p class="note">مدل‌های آلزایمر با هم همبستگی‌های بزرگی دارند (کنترل مثبت). نیکوتین × آلزایمر در «همان بافت» بیشتر از «بافت دیگر» نیست، یعنی در کل نشانه‌ای از اشتراک ویژهٔ بافت دیده نمی‌شود.</p>
+
+<h2>۱۲. آزمون تکرار</h2>
+<p>برای سنجش همان یک یافته، دو داده که در هیچ تحلیل قبلی نبودند انتخاب شدند: هر دو هیپوکامپ موش صحرایی، نیکوتین در برابر کنترل خودش، ۱۲ در برابر ۱۲ حیوان. قاعدهٔ آزمون پیش از پردازش این داده‌ها نوشته و در مخزن ثبت شد:</p>
+<ul>
+<li><b>مرجع:</b> همان امضای ICV-STZ هیپوکامپ موش صحرایی، بدون تغییر.</li>
+<li><b>آزمون:</b> همبستگی دادهٔ جدید با مرجع، با ۱۰۰۰ جایگشت برچسب‌ها، فقط در جهت مثبت (جهت یافتهٔ اولیه).</li>
+<li><b>معیار:</b> همبستگی مثبت با p کمتر از ۰٫۰۵ در امضای ترکیبی دو داده = «تکرار شد». هر نتیجهٔ دیگری = «تکرار نشد».</li>
+</ul>
+<table class=""><thead><tr><th>داده</th><th>نمونه</th><th>همبستگی با ICV-STZ</th><th>دامنهٔ تصادف (۹۵٪)</th><th>p یک‌طرفه</th><th>نتیجه</th></tr></thead><tbody><tr><td><span class="en">GSE47474</span> (بخش HIV-1Tg): نیکوتین در برابر سالین در موش‌های صحرایی HIV-1Tg؛ همان آزمایشگاهِ دادهٔ کشف</td><td>۱۲ در برابر ۱۲</td><td><span class="num">−۰٫۱۶</span></td><td><span class="num">−۰٫۲۱</span> تا <span class="num">+۰٫۲۲</span></td><td>۰٫۸۸</td><td>—</td></tr><tr><td><span class="en">PRJCA074229</span> (پایگاه GSA): D-galactose + نیکوتین در برابر D-galactose؛ آزمایشگاه مستقل</td><td>۱۲ در برابر ۱۲</td><td><span class="num">+۰٫۰۴</span></td><td><span class="num">−۰٫۱۷</span> تا <span class="num">+۰٫۱۷</span></td><td>۰٫۳۶</td><td>—</td></tr><tr><td><b>امضای ترکیبی هر دو داده (تعیین‌کنندهٔ نتیجه)</b></td><td>۱۲ در برابر ۱۲ و ۱۲ در برابر ۱۲</td><td><span class="num">−۰٫۰۸</span></td><td><span class="num">−۰٫۲۰</span> تا <span class="num">+۰٫۲۰</span></td><td>۰٫۷۶</td><td><b>تکرار نشد</b></td></tr></tbody></table>
+<figure><img src="figures_2026-11-15/13_replication.png" style="width:92%"><figcaption>آزمون تکرار. نقطهٔ نارنجی = آزمون از پیش تعیین‌شده (در برابر ICV-STZ)؛ نقطهٔ خاکستری = مقایسهٔ توصیفی با مدل‌های دیگر آلزایمر در هیپوکامپ موش صحرایی؛ نوار = دامنهٔ تصادف. همهٔ نقطه‌ها داخل نوارند و بیشترشان در سمت منفی.</figcaption></figure>
+<div class="box warn"><b>نتیجه: تکرار نشد</b>
+<ul>
+<li>امضای ترکیبی دو دادهٔ تکرار با ICV-STZ همبستگی <span class="num">−۰٫۰۸</span> دارد (p یک‌طرفه = ۰٫۷۶)، یعنی درون دامنهٔ تصادف.</li>
+<li>دادهٔ HIV-1Tg، که از همان آزمایشگاه و همان آزمایشِ دادهٔ کشف است، حتی جهت مخالف دارد (<span class="num">−۰٫۱۶</span>). دادهٔ مستقل GSA نزدیک صفر است (<span class="num">+۰٫۰۴</span>).</li>
+<li>پس یافتهٔ بخش ۱۱ را باید «یافتهٔ اولیهٔ تکرارنشده» گزارش کرد، نه یک نتیجه.</li>
+</ul>
+<p>دو احتیاط: حیوان‌های دادهٔ تکرار زمینهٔ متفاوتی دارند (HIV-1Tg و D-galactose)، و طرف ICV-STZ همچنان فقط دو مطالعهٔ کوچک دارد. این‌ها توضیح‌های ممکن‌اند، ولی نتیجهٔ آزمون را عوض نمی‌کنند.</p></div>
+
+<h2>۱۳. شبکه و ژن‌های هاب</h2>
+<p><b>چرا این مرحله:</b> پروتکل می‌گوید اگر ژن مشترک کم بود (که بود)، کار در سطح «ماژول» ادامه پیدا کند. ماژول دسته‌ای از ژن‌هاست که در حیوان‌های مختلف با هم بالا و پایین می‌روند. داده‌های نیکوتین برای ساختن شبکه خیلی کوچک‌اند، پس شبکه روی داده‌های بزرگ آلزایمر ساخته شد و بعد امضاهای نیکوتین در ماژول‌های آن سنجیده شدند.</p>
+<p><b>روش:</b> برای هر خانوادهٔ بافتی موش، بزرگ‌ترین مطالعهٔ آلزایمر «مرجع» شد (روش <span class="en">WGCNA</span>) و سه مطالعهٔ بزرگ بعدی برای سنجش پایداری ماژول‌ها به کار رفتند:</p>
+<table class=""><thead><tr><th>خانواده</th><th>مطالعه</th><th>نقش</th><th>تعداد حیوان</th><th>مدل</th></tr></thead><tbody><tr><td>هیپوکامپ</td><td><span class="en">GSE119215</span></td><td>مرجع</td><td>۱۵۹</td><td>آمیلوئید</td></tr><tr><td>هیپوکامپ</td><td><span class="en">GSE168137</span></td><td>آزمون پایداری</td><td>۹۶</td><td>آمیلوئید</td></tr><tr><td>هیپوکامپ</td><td><span class="en">GSE56772</span></td><td>آزمون پایداری</td><td>۷۶</td><td>تاو</td></tr><tr><td>هیپوکامپ</td><td><span class="en">GSE90693</span></td><td>آزمون پایداری</td><td>۷۱</td><td>تاو</td></tr><tr><td>قشر</td><td><span class="en">GSE168137</span></td><td>مرجع</td><td>۹۶</td><td>آمیلوئید</td></tr><tr><td>قشر</td><td><span class="en">GSE90693</span></td><td>آزمون پایداری</td><td>۷۰</td><td>تاو</td></tr><tr><td>قشر</td><td><span class="en">GSE197591</span></td><td>آزمون پایداری</td><td>۶۵</td><td>آمیلوئید</td></tr><tr><td>قشر</td><td><span class="en">GSE223840</span></td><td>آزمون پایداری</td><td>۶۴</td><td>تاو</td></tr></tbody></table>
+<p><b>نتیجهٔ طرف آلزایمر:</b> ۳۷ ماژول ساخته شد (۱۵ در هیپوکامپ و ۲۲ در قشر). ۱۳ ماژول بین حیوان‌های مدل و کنترل تفاوت دارند و ۹ تا از آن‌ها در مطالعه‌های آزمون هم پایدارند:</p>
+<table class=""><thead><tr><th>ماژول</th><th>ژن</th><th>جهت در آلزایمر (t)</th><th>پایدار</th><th>مسیرهای پرتعداد</th><th>هاب‌های پایدار (نمونه)</th></tr></thead><tbody><tr><td><span class="en">CTX_M9</span></td><td>۶۹۱</td><td><span class="num">+۱۲٫۷</span></td><td>بله</td><td><span class="en">Interferon gamma response; Interferon alpha response</span></td><td><span class="en">Gfap</span>، <span class="en">Ctss</span>، <span class="en">Hexb</span>، <span class="en">Ly86</span>، <span class="en">Fcgr2b</span>، <span class="en">C1qc</span></td></tr><tr><td><span class="en">CTX_M19</span></td><td>۱۲۷</td><td><span class="num">+۷٫۵</span></td><td>بله</td><td><span class="en">JAK-STAT signaling pathway; Chemokine signaling pathway</span></td><td><span class="en">Csf1r</span>، <span class="en">Itgam</span>، <span class="en">Slco2b1</span>، <span class="en">Man2b2</span>، <span class="en">Msn</span>، <span class="en">Axl</span></td></tr><tr><td><span class="en">CTX_M13</span></td><td>۱۹۹</td><td><span class="num">+۵٫۴</span></td><td>بله</td><td><span class="en">Adipogenesis; P53 pathway</span></td><td><span class="en">Fuca1</span>، <span class="en">Necap2</span>، <span class="en">Edem2</span>، <span class="en">Gm2a</span>، <span class="en">Hsd3b7</span>، <span class="en">Sat1</span></td></tr><tr><td><span class="en">CTX_M12</span></td><td>۲۴۶</td><td><span class="num">+۲٫۹</span></td><td>خیر</td><td><span class="en">Adipogenesis; Xenobiotic metabolism</span></td><td><span class="en">Tmbim6</span>، <span class="en">Wscd1</span>، <span class="en">Mlc1</span>، <span class="en">Rpn2</span>، <span class="en">Fads2</span>، <span class="en">Clu</span></td></tr><tr><td><span class="en">HIP_M1</span></td><td>۲٬۲۴۶</td><td><span class="num">+۱۹٫۷</span></td><td>بله</td><td><span class="en">Interferon gamma response; Interferon alpha response</span></td><td><span class="en">Npc2</span>، <span class="en">Ctsh</span>، <span class="en">Ctsb</span>، <span class="en">Clu</span>، <span class="en">Lgmn</span>، <span class="en">Itgb5</span></td></tr><tr><td><span class="en">HIP_M4</span></td><td>۱٬۰۷۰</td><td><span class="num">+۳٫۵</span></td><td>بله</td><td><span class="en">Epithelial mesenchymal transition; Integrin signaling</span></td><td><span class="en">Mdfic</span>، <span class="en">Cgnl1</span>، <span class="en">Sulf1</span>، <span class="en">Elovl7</span>، <span class="en">Enpp2</span>، <span class="en">Nid2</span></td></tr><tr><td><span class="en">HIP_M14</span></td><td>۱۸۳</td><td><span class="num">+۳٫۴</span></td><td>بله</td><td><span class="en">Epithelial mesenchymal transition; Cytoskeleton in muscle cells</span></td><td><span class="en">Fmod</span>، <span class="en">Slc6a20a</span>، <span class="en">Itih2</span>، <span class="en">Colec12</span>، <span class="en">Slc6a13</span>، <span class="en">Islr</span></td></tr><tr><td><span class="en">HIP_M5</span></td><td>۸۶۶</td><td><span class="num">−۲٫۲</span></td><td>بله</td><td><span class="en">Polycomb repressive complex; Uv response dn</span></td><td><span class="en">Aff4</span>، <span class="en">Usp9x</span>، <span class="en">Ash1l</span>، <span class="en">Stxbp5l</span>، <span class="en">Tnks</span>، <span class="en">Arfgef3</span></td></tr><tr><td><span class="en">HIP_M12</span></td><td>۳۱۴</td><td><span class="num">−۴٫۳</span></td><td>بله</td><td><span class="en">Neuroactive ligand-receptor interaction; Adrenergic signaling in cardiomyocytes</span></td><td><span class="en">Chrna4</span>، <span class="en">Sowahb</span>، <span class="en">Fhod3</span>، <span class="en">Osbpl1a</span>، <span class="en">Adcy8</span>، <span class="en">Lgi2</span></td></tr><tr><td><span class="en">HIP_M2</span></td><td>۱٬۴۱۶</td><td><span class="num">−۴٫۶</span></td><td>بله</td><td><span class="en">Neuroactive ligand signaling; Nicotine addiction</span></td><td><span class="en">Reps2</span>، <span class="en">Pja2</span>، <span class="en">Psd3</span>، <span class="en">Tmx4</span>، <span class="en">Cyria</span>، <span class="en">Prepl</span></td></tr><tr><td><span class="en">HIP_M15</span></td><td>۱۴۶</td><td><span class="num">−۵٫۱</span></td><td>خیر</td><td><span class="en">(no set at BH < 0.05)</span></td><td><span class="en">Zfhx2</span>، <span class="en">Unc13a</span>، <span class="en">Tub</span>، <span class="en">Bicral</span>، <span class="en">Cacna1b</span>، <span class="en">Shisa7</span></td></tr><tr><td><span class="en">HIP_M13</span></td><td>۱۹۶</td><td><span class="num">−۷٫۳</span></td><td>خیر</td><td><span class="en">Citrate cycle (TCA cycle); Oxidative phosphorylation</span></td><td><span class="en">Atp6v1c1</span>، <span class="en">Sucla2</span>، <span class="en">Actr3b</span>، <span class="en">Chn1</span>، <span class="en">Bag5</span>، <span class="en">Necap1</span></td></tr><tr><td><span class="en">HIP_M7</span></td><td>۶۵۲</td><td><span class="num">−۷٫۸</span></td><td>خیر</td><td><span class="en">GABAergic synapse; Neuroactive ligand signaling</span></td><td><span class="en">Slc12a5</span>، <span class="en">Brsk2</span>، <span class="en">Fbxo41</span>، <span class="en">Rab11fip3</span>، <span class="en">Smpd3</span>، <span class="en">Pacsin1</span></td></tr></tbody></table>
+<p class="note">این الگو با نتایج قبلی می‌خواند: ماژول‌های التهابی و لیزوزومی (با ژن‌های شناخته‌شده‌ای مثل <span class="en">Gfap</span>، <span class="en">Ctsb</span> و <span class="en">C1qc</span>) در آلزایمر بالا می‌روند و ماژول‌های سیناپسی پایین می‌آیند. در هیپوکامپ، یکی از ماژول‌های پایین‌رونده گیرندهٔ نیکوتینی <span class="en">Chrna4</span> را در میان هاب‌هایش دارد و ماژول دیگری با مسیر «<span class="en">Nicotine addiction</span>» نام‌گذاری شده است. این فقط می‌گوید هدف‌های نیکوتین در مدل‌های آلزایمر کاهش می‌یابند؛ دربارهٔ اثر خودِ نیکوتین چیزی نمی‌گوید.</p>
+<p><b>نیکوتین در ماژول‌ها:</b> برای هر ماژول سنجیده شد که ژن‌هایش در امضاهای نیکوتین (هر سه سطح) بالاتر یا پایین‌تر از بقیهٔ ژن‌ها هستند یا نه، با همان آزمون جایگشت.</p>
+<table class=""><thead><tr><th>خانواده</th><th>سطح</th><th>امضای نیکوتین</th><th>آزمون (ماژول × امضا)</th><th>p جایگشت < ۰٫۰۵</th><th>پس از تصحیح</th></tr></thead><tbody><tr><td>قشر</td><td>۱</td><td>۵</td><td>۱۰۹</td><td>۱۳</td><td>۰</td></tr><tr><td>قشر</td><td>۲</td><td>۲</td><td>۴۴</td><td>۳</td><td>۰</td></tr><tr><td>قشر</td><td>۳</td><td>۲</td><td>۴۴</td><td>۴</td><td>۰</td></tr><tr><td>هیپوکامپ</td><td>۱</td><td>۲</td><td>۳۰</td><td>۰</td><td>۰</td></tr><tr><td>هیپوکامپ</td><td>۲</td><td>۲</td><td>۳۰</td><td>۰</td><td>۰</td></tr><tr><td>هیپوکامپ</td><td>۳</td><td>۲</td><td>۳۰</td><td>۲</td><td>۰</td></tr></tbody></table>
+<p><b>ماژول مشترک</b> (مرتبط با آلزایمر، پایدار، و معنی‌دار در نیکوتین): ۰. از ۲۸۷ آزمون، ۲۲ مورد پیش از تصحیح p کمتر از ۰٫۰۵ داشتند (به‌تصادف حدود ۱۴ مورد انتظار می‌رود) و هیچ‌کدام پس از تصحیح باقی نماند.</p>
+<figure><img src="figures_2026-11-15/14_modules_HIPPOCAMPUS.png" style="width:100%"><figcaption>خانوادهٔ هیپوکامپ. چپ: ماژول‌های مطالعهٔ مرجع و تفاوتشان بین مدل آلزایمر و کنترل (قرمز تیره = مرتبط با آلزایمر و پایدار؛ قرمز روشن = فقط مرتبط؛ خاکستری = بی‌ارتباط)، با نام اولین مسیر پرتعداد. راست: همان ماژول‌ها در امضاهای نیکوتین سه سطح؛ هیچ خانه‌ای ستاره ندارد.</figcaption></figure>
+<figure><img src="figures_2026-11-15/14_modules_CORTEX.png" style="width:100%"><figcaption>خانوادهٔ قشر، با همان چیدمان.</figcaption></figure>
+<p class="note">موش صحرایی شبکه ندارد، چون هیچ مطالعهٔ آلزایمر موش صحرایی به ۲۰ حیوان (حداقلِ پروتکل) نمی‌رسد. شبکهٔ پروتئینی (STRING) هم ساخته نشد، چون پروتکل آن را روی ژن‌ها یا ماژول‌های مشترک می‌خواهد و چنین چیزی پیدا نشد. به‌جای آزمون پایداری کامل WGCNA (Zsummary)، دو جزء اصلی آن مستقیم حساب شده است.</p>
+
+<h2>۱۴. لایهٔ miRNA</h2>
+<p><b>چرا این مرحله:</b> miRNAها مولکول‌های کوچکی‌اند که بیان ژن‌ها را پایین می‌آورند. پروتکل دو کار خواسته بود: (الف) پیدا کردن miRNAهایی که ژن‌های ماژول‌های مهم را هدف می‌گیرند، و (ب) تحلیل داده‌های بیان خودِ miRNAها.</p>
+<h3>الف) هدف‌های miRNA در ماژول‌های آلزایمر</h3>
+<p><b>روش:</b> از پایگاه <span class="en">DIANA-TarBase v9</span> فقط جفت‌های miRNA–ژن با شاهد آزمایشگاهی برداشته شد. برای هر ماژول شبکهٔ آلزایمر (بخش ۱۳) سنجیده شد که هدف‌های یک miRNA بیش از حد انتظار در آن ماژول هستند یا نه. چون ژن یا ماژول مشترکی با نیکوتین پیدا نشده بود، این بخش فقط روی ماژول‌های طرف آلزایمر اجرا شد.</p>
+<div class="box warn"><b>اصلاح روش پس از دیدن نتیجهٔ اول:</b> در اجرای اول همهٔ آزمایش‌های پایگاه روی هم ریخته شده بودند و miRNAهای «معنی‌دار» برای ماژول‌های التهابی تقریباً همه هدف‌هایشان را از آزمایش روی ماکروفاژ داشتند. یعنی نتیجه فقط می‌گفت «ژن‌های ماکروفاژی در ماژول میکروگلیا هستند». آزمون عوض شد: هر miRNA فقط با miRNAهای دیگرِ همان آزمایش مقایسه می‌شود (۱۲ آزمایش بزرگ). پروتکل پایگاه <span class="en">miRTarBase</span> را هم نام برده بود که حالا ورود با حساب می‌خواهد و استفاده نشد.</div>
+<p><b>نتیجه:</b> از ۳۲٬۴۲۰ آزمون، ۵۴ جفت miRNA × ماژول معنی‌دار شد؛ فقط ۱ مورد در دو آزمایش مستقل تکرار شد و ۱ مورد در آزمایش روی مغز یا نورون بود. پس شواهد این بخش ضعیف است و فقط فرضیه می‌سازد.</p>
+<figure><img src="figures_2026-11-15/15_mirna_targets_HIPPOCAMPUS.png" style="width:92%"><figcaption>miRNAهایی که هدف‌هایشان در ماژول‌های مرتبط با آلزایمر (هیپوکامپ) بیش از انتظار است. میله = نسبت مشاهده‌شده به مورد انتظار؛ قرمز = ماژول در آلزایمر بالا، آبی = پایین. این‌ها فرضیه‌اند، نه اثبات تنظیم.</figcaption></figure>
+<h3>ب) بیان miRNA</h3>
+<p><b>داده:</b> ۳۴ سلول miRNA تحلیل شد (۱۱ نیکوتین و ۲۳ آلزایمر)، بیشتر از جدول‌های آمادهٔ <span class="en">GEO</span>. نام miRNAها که بین نسخه‌های پایگاه <span class="en">miRBase</span> عوض شده، با شناسهٔ ثابت یکی شد. ۸ سلول دیگرِ فهرست جدول آماده ندارند و تحلیل نشدند.</p>
+<table class=""><thead><tr><th>امضای miRNA (موش)</th><th>تعداد مطالعه</th><th>miRNA سنجیده‌شده</th><th>معنی‌دار</th><th>بالا / پایین</th><th>قوی‌ترین‌ها (Z)</th></tr></thead><tbody><tr><td>آلزایمر، خانوادهٔ هیپوکامپ (همهٔ مدل‌ها)</td><td>۱۰</td><td>۵۲۳</td><td>۷۱</td><td>۳۵ / ۳۶</td><td><span class="en">miR-155-5p (+8.3); miR-146a-5p (+7.8); miR-142a-5p (+6.9); miR-203-3p (+5.8)</span></td></tr><tr><td>آلزایمر، خانوادهٔ قشر (همهٔ مدل‌ها)</td><td>۷</td><td>۵۱۳</td><td>۲۷</td><td>۱۶ / ۱۱</td><td><span class="en">miR-146a-5p (+7.3); miR-155-5p (+5.9); miR-142a-5p (+5.5); miR-203-3p (+5.3)</span></td></tr><tr><td>آلزایمر، کل مغز (همهٔ مدل‌ها)</td><td>۱۶</td><td>۵۱۶</td><td>۱۷</td><td>۷ / ۱۰</td><td><span class="en">miR-146a-5p (+6.7); miR-142a-5p (+5.3); miR-155-5p (+5.0); miR-375-3p (+5.0)</span></td></tr><tr><td>آلزایمر، کل مغز، آمیلوئید</td><td>۱۰</td><td>۴۹۷</td><td>۳۰</td><td>۱۱ / ۱۹</td><td><span class="en">miR-128-3p (-7.9); miR-146a-5p (+7.3); miR-211-5p (+6.4); miR-155-5p (+5.6)</span></td></tr><tr><td>آلزایمر، کل مغز، تاو</td><td>۷</td><td>۵۱۰</td><td>۲۰</td><td>۹ / ۱۱</td><td><span class="en">miR-142a-5p (+6.1); miR-146a-5p (+6.1); miR-375-3p (+5.1); miR-409-5p (-4.8)</span></td></tr><tr><td>نیکوتین مزمن، کل مغز</td><td>۱</td><td>۹۵۲</td><td>۰</td><td>۰ / ۰</td><td>—</td></tr><tr><td>ترک نیکوتین، کل مغز</td><td>۲</td><td>۹۲۸</td><td>۱۱</td><td>۳ / ۸</td><td><span class="en">miR-5121 (-4.2); miR-598-3p (+4.1); miR-125b-1-3p (-3.9); miR-411-5p (-3.9)</span></td></tr></tbody></table>
+<p class="note">طرف آلزایمر روشن و تکرارشونده است: miR-146a، miR-155 و miR-142a (miRNAهای شناخته‌شدهٔ التهاب عصبی) بالا رفته‌اند و miR-128 در مدل‌های آمیلوئید پایین آمده است. طرف نیکوتین مثل لایهٔ ژن‌ها ضعیف است و نیکوتین مزمن فقط یک مطالعه دارد.</p>
+<p><b>نیکوتین × آلزایمر:</b> داده‌های miRNA دو بازو تقریباً بافت مشترک ندارند (نیکوتین: هابنولا، هستهٔ بین‌پایه‌ای و استریاتوم؛ آلزایمر: هیپوکامپ و قشر)، پس مقایسه عمدتاً در سطح «کل مغز» ممکن بود و اکتشافی است. در ۷ جفت، همبستگی بین <span class="num">−۰٫۰۲</span> و <span class="num">+۰٫۰۷</span> بود و ۰ miRNA مشترک پیدا شد.</p>
+<figure><img src="figures_2026-11-15/16_mirna_expression.png" style="width:100%"><figcaption>چپ: miRNAهایی که در مدل‌های آلزایمر بیشترین تغییر را دارند و Z آن‌ها در امضاهای آلزایمر و نیکوتین (قرمز = بالا، آبی = پایین، ستاره = معنی‌دار، خاکستری = سنجیده‌نشده). راست: همهٔ miRNAهای مشترک دو بازو در سطح کل مغز؛ ابر نقطه‌ها گرد است، یعنی رابطه‌ای دیده نمی‌شود.</figcaption></figure>
+<h3>اتصال دو بخش</h3>
+<p>بخش «الف» فقط می‌گوید یک miRNA <i>می‌تواند</i> تنظیم‌کنندهٔ یک ماژول باشد. بخش «ب» نشان می‌دهد آن miRNA واقعاً تغییر کرده یا نه. اگر miRNA تنظیم‌کننده باشد، باید در جهت مخالف ماژول تغییر کند. از ۱۸ miRNA پیشنهادی برای ماژول‌های آلزایمر، ۵ تا در مدل‌های آلزایمر در جهت مخالف ماژولشان تغییر کرده‌اند، ۱ مورد هم‌جهت بود و ۱۲ مورد تغییری نداشت:</p>
+<table class=""><thead><tr><th>miRNA</th><th>ماژول هدف</th><th>جهت ماژول در آلزایمر (t)</th><th>Z خودِ miRNA در آلزایمر</th><th>تعداد مطالعه</th><th>Z در نیکوتین مزمن</th><th>Z در ترک نیکوتین</th></tr></thead><tbody><tr><td><span class="en">miR-23a-3p</span></td><td><span class="en">HIP_M13</span></td><td><span class="num">−۷٫۳</span></td><td><span class="num">+۴٫۲</span></td><td>۸</td><td><span class="num">+۲٫۴</span></td><td><span class="num">+۱٫۶</span></td></tr><tr><td><span class="en">miR-19b-3p</span></td><td><span class="en">HIP_M2</span></td><td><span class="num">−۴٫۶</span></td><td><span class="num">+۴٫۱</span></td><td>۸</td><td><span class="num">+۲٫۶</span></td><td><span class="num">+۲٫۴</span></td></tr><tr><td><span class="en">miR-26b-5p</span></td><td><span class="en">HIP_M2</span></td><td><span class="num">−۴٫۶</span></td><td><span class="num">+۴٫۲</span></td><td>۹</td><td><span class="num">+۱٫۸</span></td><td><span class="num">−۰٫۲</span></td></tr><tr><td><span class="en">miR-151-3p</span></td><td><span class="en">HIP_M5</span></td><td><span class="num">−۲٫۲</span></td><td><span class="num">+۳٫۱</span></td><td>۸</td><td><span class="num">−۱٫۷</span></td><td><span class="num">−۰٫۸</span></td></tr><tr><td><span class="en">miR-142a-5p</span></td><td><span class="en">HIP_M5</span></td><td><span class="num">−۲٫۲</span></td><td><span class="num">+۶٫۹</span></td><td>۹</td><td><span class="num">+۰٫۱</span></td><td><span class="num">−۱٫۰</span></td></tr></tbody></table>
+<p class="note">هیچ‌کدام از این miRNAها در امضاهای نیکوتین معنی‌دار نیستند. این جدول فرضیه‌هایی برای طرف آلزایمر می‌دهد، نه شاهدی برای اشتراک با نیکوتین.</p>
+
+<h2>۱۵. تحلیل‌های حساسیت</h2>
+<p><b>چرا این مرحله:</b> نتیجهٔ اصلی ما منفی است. باید نشان داد که این نتیجه به انتخاب‌های ما (کدام مطالعه‌ها، کدام فناوری، کدام معیار آماری) وابسته نیست. پس تحلیل اصلی چند بار، هر بار با یک تغییر، در هر سه سطح تکرار شد (بند ۹٫۱۴ پروتکل).</p>
+<table class=""><thead><tr><th>تغییر</th><th>سلول حذف‌شده (نیکوتین / آلزایمر)</th><th>جفت (سه سطح)</th><th>جفت با ۱۰ ژن مشترک یا بیشتر</th><th>بیشترین ژن مشترک</th><th>با اصلاح BY</th><th>بیشترین تغییر همبستگی</th><th>جفت با تغییر علامت</th></tr></thead><tbody><tr><td>تحلیل اصلی (بدون تغییر)</td><td>—</td><td>۹۳</td><td>۰</td><td>۵</td><td>۳</td><td>—</td><td>—</td></tr><tr><td>فقط داده‌های توالی‌یابی (RNA-seq)</td><td>۳ / ۶۳</td><td>۷۹</td><td>۰</td><td>۵</td><td>۳</td><td>۰٫۰۸</td><td>۲</td></tr><tr><td>فقط آرایه‌ها</td><td>۳۶ / ۱۶۱</td><td>۱۲</td><td>۰</td><td>۰</td><td>۰</td><td>۰٫۲۳</td><td>۳</td></tr><tr><td>فقط مواجههٔ نیکوتین ۷ روز به بالا</td><td>۸ / ۰</td><td>۸۹</td><td>۰</td><td>۰</td><td>۰</td><td>۰٫۲۹</td><td>۵</td></tr><tr><td>فقط ردهٔ شواهد R-1 و R-2</td><td>۱۳ / ۰</td><td>۶۱</td><td>۰</td><td>۵</td><td>۵</td><td>۰٫۱۹</td><td>۴</td></tr><tr><td>بدون سلول‌های دارای برچسب BATCH</td><td>۱ / ۳</td><td>۹۳</td><td>۰</td><td>۵</td><td>۳</td><td>۰٫۰۳</td><td>۰</td></tr><tr><td>فقط حیوان بالغ</td><td>۱ / ۰</td><td>۹۳</td><td>۰</td><td>۵</td><td>۳</td><td>۰٫۱۶</td><td>۳</td></tr><tr><td>بدون سلول‌های با جنسیتِ هم‌راستا با گروه</td><td>۱ / ۵</td><td>۹۰</td><td>۰</td><td>۵</td><td>۳</td><td>۰٫۱۲</td><td>۱</td></tr><tr><td>بدون ژن‌های وابسته به سویه</td><td>—</td><td>۹۳</td><td>۰</td><td>۱</td><td>۱</td><td>۰٫۰۰</td><td>۰</td></tr><tr><td>حذف تک‌تک مطالعه‌ها</td><td>—</td><td>۷۹</td><td>۰</td><td>۵</td><td>۵</td><td>۰٫۲۳</td><td>۳۳</td></tr></tbody></table>
+<p class="note">راهنما: «جفت با تغییر علامت» = جفت‌هایی که همبستگی‌شان از مثبت به منفی یا برعکس رفت. «فقط آرایه‌ها» فقط در سطح ۳ جفت می‌سازد. «فقط بالغ» تنها یک سلول (موش نوجوان) را حذف می‌کند. فهرست «ژن‌های وابسته به سویه» همان ژن‌های مشترکِ تحلیل اصلی است و پس از دیدن آن نتیجه تعریف شد. آزمون جایگشت فقط برای تحلیل اصلی انجام شده و این‌جا مقدار همبستگی‌ها مقایسه می‌شود.</p>
+<ul>
+<li><b>نتیجهٔ منفی پابرجاست:</b> در هیچ حالت و هیچ سطحی، جفتی به آستانهٔ ۱۰ ژن مشترک نرسید (بیشترین: ۵).</li>
+<li><b>ژن‌های مشترکِ اندک، اثر سویه بودند:</b> با کنار گذاشتن ژن‌های وابسته به سویه، بیشترین تعداد ژن مشترک به ۱ می‌رسد.</li>
+<li><b>همبستگی‌ها ناپایدارند:</b> با حذف تک‌تک مطالعه‌ها، علامت همبستگی در ۳۳ جفت از ۷۹ عوض می‌شود. این با «نبودِ رابطهٔ واقعی» سازگار است.</li>
+</ul>
+<figure><img src="figures_2026-11-15/17_sensitivity.png" style="width:92%"><figcaption>همبستگی هر جفت سطح ۲ و ۳ در هر حالت. هر ردیف یک جفت و هر ستون یک تغییر است؛ دو ستون آخر کمترین و بیشترین مقدار هنگام حذف تک‌تک مطالعه‌هاست. رنگ‌ها کم‌رنگ و بدون الگوی ثابت‌اند.</figcaption></figure>
+<h3>تنها یافتهٔ مثبت در تحلیل حساسیت</h3>
+<p>جفت «موش صحرایی، کل مغز، نیکوتین مزمن × ICV-STZ» در همهٔ حالت‌ها:</p>
+<table class=""><thead><tr><th>حالت</th><th>تعداد مطالعه (نیکوتین / ICV-STZ)</th><th>ژن مشترک</th><th>همبستگی</th></tr></thead><tbody><tr><td>تحلیل اصلی (بدون تغییر)</td><td>۵ / ۲</td><td>۰</td><td><span class="num">+۰٫۳۵</span></td></tr><tr><td>فقط داده‌های توالی‌یابی (RNA-seq)</td><td>۴ / ۲</td><td>۰</td><td><span class="num">+۰٫۳۶</span></td></tr><tr><td>فقط مواجههٔ نیکوتین ۷ روز به بالا</td><td>۳ / ۲</td><td>۰</td><td><span class="num">+۰٫۳۱</span></td></tr><tr><td>فقط ردهٔ شواهد R-1 و R-2</td><td>۴ / ۲</td><td>۰</td><td><span class="num">+۰٫۳۴</span></td></tr><tr><td>بدون سلول‌های دارای برچسب BATCH</td><td>۴ / ۲</td><td>۰</td><td><span class="num">+۰٫۳۶</span></td></tr><tr><td>فقط حیوان بالغ</td><td>۵ / ۲</td><td>۰</td><td><span class="num">+۰٫۳۵</span></td></tr><tr><td>بدون سلول‌های با جنسیتِ هم‌راستا با گروه</td><td>۵ / ۲</td><td>۰</td><td><span class="num">+۰٫۳۵</span></td></tr><tr><td>بدون ژن‌های وابسته به سویه</td><td>۵ / ۲</td><td>۰</td><td><span class="num">+۰٫۳۵</span></td></tr><tr><td>بدون مطالعهٔ <span class="en">GSE157726</span> (نیکوتین)</td><td>—</td><td>۰</td><td><span class="num">+۰٫۳۱</span></td></tr><tr><td>بدون مطالعهٔ <span class="en">GSE47474</span> (نیکوتین)</td><td>—</td><td>۰</td><td><span class="num">+۰٫۳۴</span></td></tr><tr><td>بدون مطالعهٔ <span class="en">CRA007157</span> (نیکوتین)</td><td>—</td><td>۰</td><td><span class="num">+۰٫۳۲</span></td></tr><tr><td>بدون مطالعهٔ <span class="en">PRJCA024389</span> (نیکوتین)</td><td>—</td><td>۰</td><td><span class="num">+۰٫۳۴</span></td></tr><tr><td>بدون مطالعهٔ <span class="en">GSE59927</span> (نیکوتین)</td><td>—</td><td>۰</td><td><span class="num">+۰٫۳۶</span></td></tr><tr><td>بدون مطالعهٔ <span class="en">PMID:39545064</span> (ICV-STZ)</td><td>—</td><td>۰</td><td><span class="num">+۰٫۴۷</span></td></tr><tr><td>بدون مطالعهٔ <span class="en">GSE281803</span> (ICV-STZ)</td><td>—</td><td>۰</td><td><span class="num">+۰٫۱۲</span></td></tr></tbody></table>
+<div class="box warn"><b>برداشت:</b>
+<ul>
+<li>این همبستگی به مطالعه‌های نیکوتین حساس نیست: با حذف هر یک از آن‌ها بین <span class="num">+۰٫۳۱</span> و <span class="num">+۰٫۳۶</span> می‌ماند.</li>
+<li>اما به طرف آلزایمر وابسته است: با حذف یکی از دو مطالعهٔ ICV-STZ به <span class="num">+۰٫۱۲</span> می‌افتد و با حذف دیگری به <span class="num">+۰٫۴۷</span> می‌رسد. یعنی عمدتاً روی یک مطالعهٔ کوچک ICV-STZ سوار است.</li>
+<li>هیچ ژن مشترکی در این جفت نیست و آزمون تکرار (بخش ۱۲) آن را تأیید نکرد.</li>
+</ul>
+<p>پس این یافته همچنان «یافتهٔ اولیهٔ تکرارنشده» است.</p></div>
+
+<h2>۱۶. محدودیت‌ها و نکته‌های شفافیت</h2>
+<ul>
+<li><b>تصمیم‌های پس از دیدن نتایج:</b> سطح ۲ و ۳، خواندن جنسیت از روی داده، آستانهٔ حداقل ژن و اضافه شدن ۸ سلول آلزایمر در بافت‌های مشترک، همه پس از نتایج اول تصمیم‌گیری شدند. تاریخ و دلیل هر کدام در کد و تاریخچهٔ مخزن ثبت است و باید در مقاله گفته شود.</li>
+<li><b>سلول‌های برچسب‌خورده در تحلیل مانده‌اند:</b> طبق تصمیم شما، سلول‌های با جنسیت هم‌راستا با گروه و مطالعهٔ <span class="en">GSE217885</span> (برچسب ژنوتیپ ناسازگار با داده) حذف نشده‌اند.</li>
+<li><b>همهٔ دادهٔ آلزایمر تحلیل نشده است:</b> ۸۸ سلول اصلی آلزایمر هنوز تحلیل نشده‌اند. تقریباً همه فقط دادهٔ خام (FASTQ) دارند و بیشترشان هیپوکامپ و آمیلوئید موش‌اند که همین حالا ده‌ها مطالعه دارد. طبق تصمیم شما به پایان کار موکول شدند. بعید است نتیجه را عوض کنند، ولی برای ادعای «بازتحلیل نظام‌مندِ کامل» لازم‌اند.</li>
+<li><b>یک سلول نیکوتینِ مشکوک:</b> در رکورد تازهٔ <span class="en">PRJCA024389</span> (هستهٔ PVN موش صحرایی، ۶ در برابر ۶) ۴۶٪ ژن‌ها معنی‌دار شده‌اند، که برای اثر نیکوتین بعید است و می‌تواند اثر دسته یا تفاوت نمونه‌برداری باشد. دوز و مدت مواجهه هم در این رکورد گزارش نشده است. طبق روال، حذف نشد؛ با حذف آن، همبستگی جفت اصلی موش صحرایی تقریباً همان می‌ماند (بخش ۱۵).</li>
+<li><b>لایهٔ miRNA:</b> داده‌های miRNA دو بازو بافت مشترک ندارند؛ نیکوتین مزمن فقط یک مطالعه دارد؛ روش آزمون هدف‌ها پس از دیدن نتیجهٔ اول عوض شد؛ یک سلول موش صحرایی (<span class="en">GSE129053</span>) با ۳ در برابر ۳ نمونه بیش از نیمی از miRNAها را معنی‌دار نشان می‌دهد و برچسب خورده است.</li>
+<li><b>تحلیل‌های حساسیت:</b> فهرست «ژن‌های وابسته به سویه» پس از دیدن نتایج تعریف شد. برای محورهای مسیر (F2) تکرار جداگانه انجام نشد؛ حساسیت آن همان «اعضای اختصاصی محورها» است.</li>
+<li><b>ثبت تغییرها:</b> تغییرهای روش با تاریخ و دلیل در تاریخچهٔ مخزن ثبت شده‌اند، ولی هنوز به برگهٔ <span class="en">Decision_Log</span> فهرست منتقل نشده‌اند.</li>
+<li><b>ثبت پیشین:</b> پروتکل در OSF ثبت نشده و تحلیل‌ها پیش از قفل شدن برنامهٔ آماری انجام شده‌اند.</li>
+<li><b>داور دوم:</b> غربال را یک نفر انجام داده است.</li>
+<li><b>بازوی انسان:</b> بازوی اصلی پروتکل است و شروع نشده.</li>
+</ul>
+
+<h2>۱۷. جمع‌بندی و مسیر پیش رو</h2>
+<div class="box key">
+<p>در جونده، با چهار روش (ژن، محور و مسیر، شباهت کلی، ماژول) و در لایهٔ miRNA، در سه سطح و در همهٔ تحلیل‌های حساسیت، اشتراک تأییدشده‌ای بین نیکوتین و آلزایمر نداریم. تنها یافتهٔ مثبت (نیکوتین مزمن × ICV-STZ در موش صحرایی) در آزمون با دادهٔ مستقل تکرار نشد. دلیل اصلی نتیجهٔ منفی این است که داده‌های نیکوتین کم و ناهمگون‌اند.</p>
+</div>
+<p><b>مسیر مقاله با این نتایج:</b> بازتحلیل نظام‌مند با نتیجهٔ عمدتاً منفی، به‌همراه اطلس امضاها، ماژول‌ها، هاب‌ها و miRNAهای مدل‌های آلزایمر که خودش ارزش مستقل دارد.</p>
+<table><thead><tr><th>آنچه باقی مانده</th><th>هدف</th></tr></thead><tbody>
+<tr><td>۸۸ سلول آلزایمرِ تحلیل‌نشده (در صورت وقت)</td><td>کامل‌شدن پوشش داده‌ها؛ حدود ۲ تا ۳ روز اجرای نوت‌بوک‌های FASTQ</td></tr>
+<tr><td>ثبت تغییرهای روش در <span class="en">Decision_Log</span></td><td>شفافیت: تاریخ، دلیل و برچسب «پس از دیدن نتیجه» برای هر تغییر</td></tr>
+<tr><td>پروتکل نسخهٔ ۱٫۷، ثبت در OSF، برنامهٔ تحلیل آماری و نمودار PRISMA</td><td>مستندسازی برای مقاله</td></tr>
+<tr><td>بازوی انسان</td><td>بازوی اصلی پروتکل؛ هنوز شروع نشده</td></tr>
+<tr><td>نوشتن مقاله</td><td>—</td></tr>
+</tbody></table>
+<p>عنوان فعلی («ژن‌های هاب و نشانگرهای زیستی مشترک») با نتایج جونده پشتیبانی نمی‌شود و باید یا عوض شود یا با بازوی انسان تکمیل گردد.</p>
+
+<h2>۱۸. نتایج کجا ذخیره شده‌اند</h2>
+<table><thead><tr><th>چه چیزی</th><th>کجا</th></tr></thead><tbody>
+<tr><td>نسخهٔ ثابت نمودارها و جدول‌های این گزارش</td><td><span class="en">analysis/rodent/milestones/2026-11-15_rodent_sensitivity_complete/</span></td></tr>
+<tr><td>نمودارها و جدول‌های آخرین اجرا</td><td><span class="en">analysis/rodent/report/</span> و <span class="en">analysis/rodent/*.tsv</span></td></tr>
+<tr><td>کد همهٔ مراحل</td><td><span class="en">analysis/rodent/</span> (فایل‌های C1 تا C13 و F1 تا F3)</td></tr>
+<tr><td>فهرست داده‌ها و تصمیم‌ها</td><td><span class="en">inventory/ND-AD_Inventory_v1.xlsx</span></td></tr>
+<tr><td>جدول‌های کامل ژن‌به‌ژن</td><td>تب Output نسخه‌های نوت‌بوک <span class="en">AD-NC-pipeline</span> در Kaggle (در GitHub نیستند)</td></tr>
+</tbody></table>
+</body></html>

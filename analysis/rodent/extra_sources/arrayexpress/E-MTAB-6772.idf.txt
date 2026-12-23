@@ -1,0 +1,67 @@
+MAGE-TAB Version	1.1
+Investigation Title	Transcriptomic effects of long-term pantethine treatment in the mouse Alzheimer's disease 5XFAD model
+
+Experimental Design	compound treatment design
+Experimental Design Term Source REF	EFO
+Experimental Design Term Accession Number	EFO:0001755
+
+Experimental Factor Name	dose	disease	genotype	compound
+Experimental Factor Type	dose	disease	genotype	compound
+Experimental Factor Term Source REF	EFO
+Experimental Factor Term Accession Number	EFO_0000428
+
+Person Last Name	Benech
+Person First Name	Philippe
+Person Mid Initials
+Person Email	philippe.benech@univ-amu.fr
+Person Phone
+Person Fax
+Person Affiliation	7150 CNRS INP Institut de Neuropathologie
+Person Address	Faculté de Médecine Nord 51 bd Pierre Dramard 13344  Marseille France
+Person Roles	submitter
+Person Roles Term Source REF
+Person Roles Term Accession Number
+
+Quality Control Type
+Quality Control Term Source REF
+Quality Control Term Accession Number
+
+Replicate Type
+Replicate Term Source REF
+Replicate Term Accession Number
+
+Normalization Type
+Normalization Term Source REF
+Normalization Term Accession Number
+
+Date of Experiment	2015-05-06
+Public Release Date	2018-07-15
+
+PubMed ID
+Publication DOI
+Publication Author List
+Publication Title
+Publication Status
+Publication Status Term Source REF
+Publication Status Term Accession Number
+
+Experiment Description	Pantethine, an anti-cholesterol drug, was shown to inhibit the Ab (amyloid beta) peptide-induced expression of IL-1b in primary culture astrocytes derived from either untreated Ab-treated and untreated 5XFAD or Ab-treated WT. These observations prompted us to investigate the effects of pantethine at the transcriptomic level in the mouse AD model.
+
+Protocol Name	P-MTAB-73930	P-MTAB-73929	P-MTAB-73932	P-MTAB-73931	P-MTAB-73934	P-MTAB-73933	P-MTAB-73936	P-MTAB-73935
+Protocol Type	nucleic acid extraction protocol	sample collection protocol	nucleic acid hybridization to array protocol	nucleic acid labeling protocol	treatment protocol	array scanning and feature extraction protocol	dissection protocol	normalization data transformation protocol
+Protocol Term Source REF	EFO	EFO	EFO	EFO	EFO	EFO	EFO	EFO
+Protocol Term Accession Number	EFO_0002944	EFO_0005518	EFO_0003815	EFO_0003813	EFO_0003969	EFO_0003814	EFO_0005519	EFO_0003816
+Protocol Description	3 hippocampi from each experimental group (n=3 per group) were pooled and quickly snap-frozen in liquid nitrogen and stored at -80°C until use. Total RNA was extracted using the RNeasy Mini kit (Qiagen, Courtaboeuf, France) according to the manufacturer’s instruction. RNA concentration was determined using nanodrop 2000 spectrophotometer (Thermo Fisher Scientific, Villebon sur Yvette, France) and RNA integrity assessed on an Agilent 2100 Bioanalyzer (Agilent Technologies, Les Ulis, France).	We used 5XFAD transgenic mice, which overexpress two human transgenes bearing five mutations linked to familial AD: APP (Swedish mutation K670N, M671L; Florida mutation I716V; London mutation V717I) and presenilin 1 (PSEN1; M146L, L286V), under transcriptional control of the mouse Thy1 promoter. These mice exhibit AD-related symptoms earlier than other animal models and amyloid deposition start in the cortex and subiculum at two months of age.Heterozygous male 5XFAD transgenic animals (Tg) and WT controls were obtained after breeding in our animal house facility. Animals were housed in cages in a controlled environment (22-25°C, 50% humidity and a 12-hour light/dark cycle) with free access to standard laboratory diet and water. At 1.5 month, Tg and WT mice were each separated into treated and vehicle groups (n=10 per group).At the age of 7 months, the animals were submitted to the intrudal aggressivity test and then sacrificed. A pool of 3 hippocampi for each condition (n=3) : Tg (vehicule treated), Tg+P (pantethine treated), WT (vehicule treated) and WT +P (pantethine treated) were used for RNA extraction. A total of 12 biological samples were therefore processed for the microarray experiment.	Labelled probe hybridization to the Beadchips was carried out using Illumina’s protocol.	The mouse WG-6 expression BeadChip (Illumina Inc., Cambridge, UK), comprising 47,232 transcripts was used to generate gene expression profiles and hybridized to cRNAs, which were synthesized, amplified and purified using the Illumina TotalPrep RNA Amplification Kit (Ambion, Foster City, CA, USA) following manufacturer recommendations. Briefly, 200 ng of RNA were reverse transcribed. After second strand synthesis, the cDNA was transcribed in vitro and cRNA labelled with biotin-16-UTP.	Based on a previous study, Tg and WT treated mice were given each an intraperitoneal injection of 15 mg of pantethine diluted in saline, two times a week for 5.5 months; vehicle animals received saline injections as control. Pantethine was purchased from Sigma-Aldrich (Saint Quentin-Fallavier, France). Purity of the preparation was ascertained using high performance liquid chromatography-coupled mass spectrometry (HPLC-LC-UV-MSD) and the purity of the compound reached 99%.	The Beadchips were scanned on the Illumina IScan using Illumina IScan image data acquisition software.	Mice were anesthetized with pentobarbital (0.36 g per kg) and transcardially perfused with 50 ml of NaCl 0.9%. Brains were microdissected and hippocampi collected for the assays. All experimental procedures were approved by the Ethics Committee of the Medical Faculty of Marseille and were carried out in accordance with the guidelines published in the European Communities Council Directive of November 24, 1986 (86/609/EEC). All efforts were made to reduce animal suffering and the number of mice.	The Beadchips were scanned on the Illumina IScan using Illumina IScan image data acquisition software. Illumina GenomeStudio software and LumiR (www.bioconductor.org) were used for preliminary data analysis, data normalization and quality controls.
+Protocol Parameters
+Protocol Hardware
+Protocol Software
+Protocol Contact
+
+Term Source Name	EFO	ArrayExpress
+Term Source File	http://www.ebi.ac.uk/efo/	http://www.ebi.ac.uk/arrayexpress/
+Term Source Version	2.81
+
+SDRF File	E-MTAB-6772.sdrf.txt
+Comment [Submitted Name]	Transcriptomic effects of long-term pantethine treatment in the mouse Alzheimer's disease 5XFAD model
+Comment [AEExperimentType]	transcription profiling by array
+Comment[ArrayExpressAccession]	E-MTAB-6772

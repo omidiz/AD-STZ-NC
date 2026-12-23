@@ -1,0 +1,21 @@
+# Screen 1 — CNGBdb native projects (CNSA/CNGBdb; NCBI BioProject mirrors removed)
+D = {
+"CNP0004099": ("UNC", "", "AD model? (CD2AP; verify species/model)", "Verify tissue", "", "Transcriptome; verify rodent AD model vs WT."),
+"CNP0002405": ("EXCL", "X12", "", "", "", "Variation data (risk genes)."),
+"CNP0000509": ("EXCL", "X12", "AD model (mice)", "Gut microbiome", "", "Microbiome."),
+"CNP0004994": ("UNC", "", "AD model? (LPS-stimulated microglia; verify)", "Microglia", "", "Verify in-vivo AD model vs WT (culture = X3)."),
+"CNP0001317": ("UNC", "", "AD model? (USP25 in Down syndrome–AD; verify)", "Verify tissue", "", "Verify AD-model (e.g. 5xFAD) vs WT arm; DS background = D-22."),
+"CNP0008321": ("EXCL", "X1", "", "", "", "Human whole-genome variants."),
+"CNP0003942": ("LINK", "X10", "", "", "", "Same study as PRJNA972124 / PRJCA016961."),
+"CNP0008067": ("EXCL", "X12", "", "Hippocampus (epigenomics)", "", "Epigenomics; check species (human → human stream)."),
+"CNP0005077": ("EXCL", "X1", "", "Human brain (sc/spatial)", "", "Human AD → human stream."),
+"CNP0006908": ("EXCL", "X1", "", "Human blood", "", "Human → human stream (C1)."),
+"CNP0006850": ("UNC", "", "AD model (verify line) x uric acid", "Microglia/brain (verify)", "", "Verify WT arm."),
+"CNP0006051": ("EXCL", "X2", "", "", "", "Sequencer demo data."),
+"CNP0006258": ("UNC", "", "AD model: tau (verify line) (+ TMEM59 deficiency)", "Brain (verify)", "", "Verify transcriptome data and WT arm."),
+"CNP0001572": ("EXCL", "X1", "", "Human oral microbiome", "", "Human smokers (microbiome)."),
+"CNP0003993": ("EXCL", "X2", "", "Plant genomes", "", "Off-topic (matched 'E').") ,
+"CNP0006364": ("EXCL", "X2", "", "Bacteriophage genome", "", "Off-topic."),
+"CNP0009334": ("EXCL", "X2", "", "Mouse brain (spatial, H&E)", "", "Algorithm development data; no exposure or AD model."),
+"CNPhis0000340": ("EXCL", "X2", "", "Sorghum genome", "", "Off-topic."),
+}

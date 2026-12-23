@@ -1,0 +1,7 @@
+Sample	Group	GSM	GEO_char	Runs	Percent_mapped
+N1	case			SRR22576530	85.69
+N2	case			SRR22576529	86.29
+N3	case			SRR22576528	86.25
+C1	control			SRR22576533	86.81
+C2	control			SRR22576532	85.6
+C3	control			SRR22576531	84.7

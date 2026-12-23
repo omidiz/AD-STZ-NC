@@ -1,0 +1,10 @@
+18:41:38 salmon 1.10.0
+18:41:38 12 samples still to quantify in 60 unfinished cells; this notebook (p123_s4of6): 1
+18:42:01 building salmon index mouse
+18:44:45 download retry SRR35341086_2.fastq.gz MD5 mismatch SRR35341086_2.fastq.gz
+18:45:14 download retry SRR35341086_2.fastq.gz MD5 mismatch SRR35341086_2.fastq.gz
+18:45:47 index ready mouse
+18:46:06 download retry SRR35341086_2.fastq.gz MD5 mismatch SRR35341086_2.fastq.gz
+18:47:12 download retry SRR35341086_2.fastq.gz MD5 mismatch SRR35341086_2.fastq.gz
+18:48:32 PRJNA1327335::W4 (Mus musculus)          ERROR download failed: https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR353/086/SRR35341086/SRR35341086_2.fastq.gz mapped %  s  [0/1 samples, 0.1 h]
+18:48:35 finished: 0 of 1 samples of this notebook quantified

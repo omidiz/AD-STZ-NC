@@ -1,0 +1,13 @@
+Sample	Group	GSM	GEO_char	Runs	Percent_mapped
+GSM6948118	case	GSM6948118	tissue: a mixture of hipocampus and cortex || cell type: brain || genotype: Tg2576 || treatment: 11-month old	SRR23176612	58.32
+GSM6948120	case	GSM6948120	tissue: a mixture of hipocampus and cortex || cell type: brain || genotype: Tg2576 || treatment: 11-month old	SRR23176610	58.88
+GSM6948121	case	GSM6948121	tissue: a mixture of hipocampus and cortex || cell type: brain || genotype: Tg2576 || treatment: 11-month old	SRR23176609	62.26
+GSM6948122	case	GSM6948122	tissue: a mixture of hipocampus and cortex || cell type: brain || genotype: Tg2576 || treatment: 11-month old	SRR23176608	63.77
+GSM6948125	case	GSM6948125	tissue: a mixture of hipocampus and cortex || cell type: brain || genotype: Tg2576 || treatment: 11-month old	SRR23176605	62.59
+GSM6948126	case	GSM6948126	tissue: a mixture of hipocampus and cortex || cell type: brain || genotype: Tg2576 || treatment: 11-month old	SRR23176604	62.61
+GSM6948127	case	GSM6948127	tissue: a mixture of hipocampus and cortex || cell type: brain || genotype: Tg2576 || treatment: 11-month old	SRR23176603	64.0
+GSM6948117	control	GSM6948117	tissue: a mixture of hipocampus and cortex || cell type: brain || genotype: wild type || treatment: 11-month old	SRR23176613	64.07
+GSM6948119	control	GSM6948119	tissue: a mixture of hipocampus and cortex || cell type: brain || genotype: wild type || treatment: 11-month old	SRR23176611	53.96
+GSM6948123	control	GSM6948123	tissue: a mixture of hipocampus and cortex || cell type: brain || genotype: wild type || treatment: 11-month old	SRR23176607	64.99
+GSM6948124	control	GSM6948124	tissue: a mixture of hipocampus and cortex || cell type: brain || genotype: wild type || treatment: 11-month old	SRR23176606	61.92
+GSM6948128	control	GSM6948128	tissue: a mixture of hipocampus and cortex || cell type: brain || genotype: wild type || treatment: 11-month old	SRR23176602	62.11

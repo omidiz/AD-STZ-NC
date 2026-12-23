@@ -1,0 +1,86 @@
+12:17:07 salmon 1.10.0
+12:17:07 990 samples still to quantify in 63 unfinished cells; this notebook (p123_s2of9): 107
+12:17:17 building salmon index mouse
+12:20:55 index ready mouse
+12:22:30 GSE101144::GSM2699825                    done mapped 89.21% 94 s  [1/107 samples, 0.1 h]
+12:28:12 GSE101144::GSM2699799                    done mapped 87.97% 204 s  [2/107 samples, 0.2 h]
+12:31:37 GSE101144::GSM2699858                    done mapped 91.18% 202 s  [3/107 samples, 0.2 h]
+12:35:09 GSE101144::GSM2699841                    done mapped 89.57% 209 s  [4/107 samples, 0.3 h]
+12:40:50 GSE101144::GSM2699881                    done mapped 89.89% 223 s  [5/107 samples, 0.4 h]
+12:44:36 GSE101144::GSM2699790                    done mapped 90.48% 223 s  [6/107 samples, 0.5 h]
+12:45:50 download retry SRR5817150_1.fastq.gz Command '['/kaggle/temp/fenv/bin/aria2c', '-q', '-x', '8', '-s', '8', '-c', '--file-allocation=none', '--max-tries=10', '--retry-wait=10', '-d', '/kaggle/temp/fastq_work/dl', '-o', 'SRR5817150_1.fastq.gz', 'https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR581/000/SRR5817150/SRR5817150_1.fastq.gz']' returned non-zero exit status 22.
+12:46:15 download retry SRR5817150_1.fastq.gz Command '['/kaggle/temp/fenv/bin/aria2c', '-q', '-x', '8', '-s', '8', '-c', '--file-allocation=none', '--max-tries=10', '--retry-wait=10', '-d', '/kaggle/temp/fastq_work/dl', '-o', 'SRR5817150_1.fastq.gz', 'https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR581/000/SRR5817150/SRR5817150_1.fastq.gz']' returned non-zero exit status 22.
+12:46:58 download retry SRR5817150_1.fastq.gz Command '['/kaggle/temp/fenv/bin/aria2c', '-q', '-x', '8', '-s', '8', '-c', '--file-allocation=none', '--max-tries=10', '--retry-wait=10', '-d', '/kaggle/temp/fastq_work/dl', '-o', 'SRR5817150_1.fastq.gz', 'https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR581/000/SRR5817150/SRR5817150_1.fastq.gz']' returned non-zero exit status 22.
+12:48:01 download retry SRR5817150_1.fastq.gz Command '['/kaggle/temp/fenv/bin/aria2c', '-q', '-x', '8', '-s', '8', '-c', '--file-allocation=none', '--max-tries=10', '--retry-wait=10', '-d', '/kaggle/temp/fastq_work/dl', '-o', 'SRR5817150_1.fastq.gz', 'https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR581/000/SRR5817150/SRR5817150_1.fastq.gz']' returned non-zero exit status 22.
+12:49:25 GSE101144::GSM2699813                    done mapped 88.69% 215 s  [7/107 samples, 0.5 h]
+12:49:27 GSE101144::GSM2699884                    ERROR download failed: https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR581/000/SRR5817150/SRR5817150_1.fastq.gz mapped %  s  [7/107 samples, 0.5 h]
+12:52:37 download retry SRR5817139_1.fastq.gz Command '['/kaggle/temp/fenv/bin/aria2c', '-q', '-x', '8', '-s', '8', '-c', '--file-allocation=none', '--max-tries=10', '--retry-wait=10', '-d', '/kaggle/temp/fastq_work/dl', '-o', 'SRR5817139_1.fastq.gz', 'https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR581/009/SRR5817139/SRR5817139_1.fastq.gz']' returned non-zero exit status 22.
+12:56:29 GSE101144::GSM2699801                    done mapped 89.84% 232 s  [8/107 samples, 0.7 h]
+13:02:30 GSE101144::GSM2699873                    done mapped 91.44% 254 s  [9/107 samples, 0.8 h]
+13:03:51 download retry SRR5817084_2.fastq.gz MD5 mismatch SRR5817084_2.fastq.gz
+13:04:15 download retry SRR5817084_2.fastq.gz MD5 mismatch SRR5817084_2.fastq.gz
+13:13:11 GSE101144::GSM2699818                    done mapped 87.59% 305 s  [10/107 samples, 0.9 h]
+To https://github.com/omidiz/AD-STZ-NC.git
+ ! [rejected]        protocol-nd-ad-v1 -> protocol-nd-ad-v1 (fetch first)
+error: failed to push some refs to 'https://github.com/omidiz/AD-STZ-NC.git'
+hint: Updates were rejected because the remote contains work that you do not
+hint: have locally. This is usually caused by another repository pushing to
+hint: the same ref. If you want to integrate the remote changes, use
+hint: 'git pull' before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.
+13:20:01 GSE101144::GSM2699877                    done mapped 90.92% 328 s  [11/107 samples, 1.0 h]
+13:23:02 download retry SRR5817103_2.fastq.gz Command '['/kaggle/temp/fenv/bin/aria2c', '-q', '-x', '8', '-s', '8', '-c', '--file-allocation=none', '--max-tries=10', '--retry-wait=10', '-d', '/kaggle/temp/fastq_work/dl', '-o', 'SRR5817103_2.fastq.gz', 'https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR581/003/SRR5817103/SRR5817103_2.fastq.gz']' returned non-zero exit status 22.
+13:25:18 GSE101144::GSM2699805                    done mapped 89.97% 309 s  [12/107 samples, 1.1 h]
+13:31:10 GSE101144::GSM2699837                    done mapped 91.29% 326 s  [13/107 samples, 1.2 h]
+13:41:06 download retry SRR7419479_1.fastq.gz Command '['/kaggle/temp/fenv/bin/aria2c', '-q', '-x', '8', '-s', '8', '-c', '--file-allocation=none', '--max-tries=10', '--retry-wait=10', '-d', '/kaggle/temp/fastq_work/dl', '-o', 'SRR7419479_1.fastq.gz', 'https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR741/009/SRR7419479/SRR7419479_1.fastq.gz']' returned non-zero exit status 22.
+13:41:09 GSE101144::GSM2699794                    done mapped 87.12% 453 s  [14/107 samples, 1.4 h]
+13:47:36 GSE101144::GSM2699871                    done mapped 89.45% 384 s  [15/107 samples, 1.5 h]
+13:50:30 GSE116199::GSM3213863                    done mapped 92.78% 171 s  [16/107 samples, 1.6 h]
+13:53:34 GSE116199::GSM3213853                    done mapped 92.26% 181 s  [17/107 samples, 1.6 h]
+13:56:52 GSE116199::GSM3213858                    done mapped 92.44% 195 s  [18/107 samples, 1.7 h]
+14:08:46 GSE134151::GSM3938009                    done mapped 44.37% 711 s  [19/107 samples, 1.9 h]
+14:20:29 GSE134151::GSM3938031                    done mapped 45.74% 700 s  [20/107 samples, 2.1 h]
+14:32:57 GSE134151::GSM3938032                    done mapped 45.73% 745 s  [21/107 samples, 2.3 h]
+14:38:04 GSE137313::GSM4075162                    done mapped 84.56% 303 s  [22/107 samples, 2.3 h]
+14:43:44 GSE137313::GSM4075191                    done mapped 82.7% 338 s  [23/107 samples, 2.4 h]
+14:49:27 GSE137313::GSM4075156                    done mapped 84.69% 340 s  [24/107 samples, 2.5 h]
+14:56:20 GSE137313::GSM4075249                    done mapped 84.32% 410 s  [25/107 samples, 2.7 h]
+15:03:45 GSE137313::GSM4075165                    done mapped 81.77% 442 s  [26/107 samples, 2.8 h]
+15:10:33 GSE137313::GSM4075238                    done mapped 83.34% 405 s  [27/107 samples, 2.9 h]
+15:23:27 download retry SRR13388089.fastq.gz Command '['/kaggle/temp/fenv/bin/aria2c', '-q', '-x', '8', '-s', '8', '-c', '--file-allocation=none', '--max-tries=10', '--retry-wait=10', '-d', '/kaggle/temp/fastq_work/dl', '-o', 'SRR13388089.fastq.gz', 'https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR133/089/SRR13388089/SRR13388089.fastq.gz']' returned non-zero exit status 22.
+15:41:50 GSE164461::GSM5011299                    done mapped 85.93% 1874 s  [28/107 samples, 3.4 h]
+15:51:16 download retry SRR13387992.fastq.gz MD5 mismatch SRR13387992.fastq.gz
+15:51:59 download retry SRR13387992.fastq.gz MD5 mismatch SRR13387992.fastq.gz
+16:11:24 GSE164461::GSM5011285                    done mapped 86.07% 1770 s  [29/107 samples, 3.9 h]
+16:38:00 GSE164461::GSM5011319                    done mapped 86.95% 1592 s  [30/107 samples, 4.3 h]
+17:08:19 GSE164461::GSM5011270                    done mapped 84.96% 1816 s  [31/107 samples, 4.9 h]
+17:44:47 GSE164618::GSM5014910                    done mapped 83.44% 2185 s  [32/107 samples, 5.5 h]
+18:06:32 download retry SRR13405513.fastq.gz MD5 mismatch SRR13405513.fastq.gz
+18:07:08 download retry SRR13405513.fastq.gz MD5 mismatch SRR13405513.fastq.gz
+18:19:04 GSE164618::GSM5014903                    done mapped 85.28% 2054 s  [33/107 samples, 6.0 h]
+18:38:14 download retry SRR13405586.fastq.gz MD5 mismatch SRR13405586.fastq.gz
+18:38:52 download retry SRR13405586.fastq.gz MD5 mismatch SRR13405586.fastq.gz
+18:46:55 GSE164618::GSM5014905                    done mapped 87.47% 1667 s  [34/107 samples, 6.5 h]
+19:17:50 GSE164618::GSM5014911                    done mapped 85.82% 1852 s  [35/107 samples, 7.0 h]
+19:55:37 GSE164618::GSM5014948                    done mapped 84.99% 2263 s  [36/107 samples, 7.6 h]
+To https://github.com/omidiz/AD-STZ-NC.git
+ ! [remote rejected] protocol-nd-ad-v1 -> protocol-nd-ad-v1 (cannot lock ref 'refs/heads/protocol-nd-ad-v1': is at 95254251ca344d0662c6f066fb316e0da7167a8a but expected 4ac99086575bba5fd462337f103041781d99a758)
+error: failed to push some refs to 'https://github.com/omidiz/AD-STZ-NC.git'
+20:14:17 GSE168428::GSM5139733                    done mapped 84.6% 1106 s  [37/107 samples, 8.0 h]
+20:32:34 GSE168428::GSM5139740                    done mapped 86.59% 1093 s  [38/107 samples, 8.3 h]
+20:55:23 GSE168428::GSM5139744                    done mapped 87.39% 1366 s  [39/107 samples, 8.6 h]
+21:19:10 GSE168429::GSM5139776                    done mapped 90.41% 1423 s  [40/107 samples, 9.0 h]
+21:33:43 download retry SRR13883926_2.fastq.gz MD5 mismatch SRR13883926_2.fastq.gz
+21:35:46 download retry SRR13883926_2.fastq.gz MD5 mismatch SRR13883926_2.fastq.gz
+21:41:13 GSE168429::GSM5139754                    done mapped 88.54% 1320 s  [41/107 samples, 9.4 h]
+22:02:57 GSE168429::GSM5139770                    done mapped 90.13% 1300 s  [42/107 samples, 9.8 h]
+22:25:35 GSE168429::GSM5139765                    done mapped 89.61% 1354 s  [43/107 samples, 10.1 h]
+To https://github.com/omidiz/AD-STZ-NC.git
+ ! [remote rejected] protocol-nd-ad-v1 -> protocol-nd-ad-v1 (cannot lock ref 'refs/heads/protocol-nd-ad-v1': is at ee950ca37b0a6d3f6d33073aa9cfb5a217f42c91 but expected 8d55cdff968eb21d9a37b788f5afde0a412bd0a8)
+error: failed to push some refs to 'https://github.com/omidiz/AD-STZ-NC.git'
+22:38:02 GSE168430::GSM5139782                    done mapped 89.23% 735 s  [44/107 samples, 10.3 h]
+22:59:07 GSE168430::GSM5139811                    done mapped 87.8% 1261 s  [45/107 samples, 10.7 h]
+22:59:10 time budget reached: no new downloads
+23:06:45 GSE176504::GSM5366705                    done mapped 80.14% 454 s  [46/107 samples, 10.8 h]
+23:13:53 GSE176505::GSM5366772                    done mapped 54.04% 426 s  [47/107 samples, 10.9 h]
+23:13:55 finished: 47 of 107 samples of this notebook quantified

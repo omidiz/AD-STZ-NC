@@ -1,0 +1,21 @@
+Sample	Group	GSM	GEO_char	Runs	Percent_mapped
+GSM5954656	case	GSM5954656	tissue: Brain cortex || genotype: By line of tau SPAM transgenic mice || age: 2 month	SRR18331469	83.09
+GSM5954657	case	GSM5954657	tissue: Brain cortex || genotype: By line of tau SPAM transgenic mice || age: 2 month	SRR18331468	83.15
+GSM5954658	case	GSM5954658	tissue: Brain cortex || genotype: By line of tau SPAM transgenic mice || age: 2 month	SRR18331467	84.56
+GSM5954659	case	GSM5954659	tissue: Brain cortex || genotype: By line of tau SPAM transgenic mice || age: 4 month	SRR18331466	84.87
+GSM5954660	case	GSM5954660	tissue: Brain cortex || genotype: By line of tau SPAM transgenic mice || age: 4 month	SRR18331465	83.59
+GSM5954661	case	GSM5954661	tissue: Brain cortex || genotype: By line of tau SPAM transgenic mice || age: 4 month	SRR18331464	84.75
+GSM5954662	case	GSM5954662	tissue: Brain cortex || genotype: By line of tau SPAM transgenic mice || age: 6 month	SRR18331463	84.54
+GSM5954663	case	GSM5954663	tissue: Brain cortex || genotype: By line of tau SPAM transgenic mice || age: 6 month	SRR18331462	82.42
+GSM5954664	case	GSM5954664	tissue: Brain cortex || genotype: By line of tau SPAM transgenic mice || age: 6 month	SRR18331461	84.05
+GSM5954665	case	GSM5954665	tissue: Brain cortex || genotype: By line of tau SPAM transgenic mice || age: 6 month	SRR18331460	82.97
+GSM5954666	case	GSM5954666	tissue: Brain cortex || genotype: By line of tau SPAM transgenic mice || age: 6 month	SRR18331459	82.82
+GSM5954667	control	GSM5954667	tissue: Brain cortex || genotype: nontransgenic mice || age: 2 month	SRR18331458	84.49
+GSM5954668	control	GSM5954668	tissue: Brain cortex || genotype: nontransgenic mice || age: 2 month	SRR18331457	84.3
+GSM5954669	control	GSM5954669	tissue: Brain cortex || genotype: nontransgenic mice || age: 2 month	SRR18331456	84.58
+GSM5954670	control	GSM5954670	tissue: Brain cortex || genotype: nontransgenic mice || age: 4 month	SRR18331455	84.95
+GSM5954671	control	GSM5954671	tissue: Brain cortex || genotype: nontransgenic mice || age: 4 month	SRR18331454	84.8
+GSM5954672	control	GSM5954672	tissue: Brain cortex || genotype: nontransgenic mice || age: 4 month	SRR18331453	85.67
+GSM5954673	control	GSM5954673	tissue: Brain cortex || genotype: nontransgenic mice || age: 6 month	SRR18331452	85.68
+GSM5954674	control	GSM5954674	tissue: Brain cortex || genotype: nontransgenic mice || age: 6 month	SRR18331451	85.51
+GSM5954675	control	GSM5954675	tissue: Brain cortex || genotype: nontransgenic mice || age: 6 month	SRR18331450	86.24

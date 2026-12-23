@@ -1,0 +1,9 @@
+Sample	Group	GSM	GEO_char	Runs	Percent_mapped
+GSM3716722	case	GSM3716722	tissue: Pineal gland || genotype: 5xFAD || biological replicate: Replicate 1	SRR8875009	62.36
+GSM3716723	case	GSM3716723	tissue: Pineal gland || genotype: 5xFAD || biological replicate: Replicate 2	SRR8875010	67.01
+GSM3716724	case	GSM3716724	tissue: Pineal gland || genotype: 5xFAD || biological replicate: Replicate 3	SRR8875011	54.13
+GSM3716725	case	GSM3716725	tissue: Pineal gland || genotype: 5xFAD || biological replicate: Replicate 4	SRR8875012	54.32
+GSM3716718	control	GSM3716718	tissue: Pineal gland || genotype: wild type || biological replicate: Replicate 1	SRR8875005	44.19
+GSM3716719	control	GSM3716719	tissue: Pineal gland || genotype: wild type || biological replicate: Replicate 2	SRR8875006	50.5
+GSM3716720	control	GSM3716720	tissue: Pineal gland || genotype: wild type || biological replicate: Replicate 3	SRR8875007	50.95
+GSM3716721	control	GSM3716721	tissue: Pineal gland || genotype: wild type || biological replicate: Replicate 4	SRR8875008	55.69

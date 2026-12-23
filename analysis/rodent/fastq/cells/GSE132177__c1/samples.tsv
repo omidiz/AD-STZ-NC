@@ -1,0 +1,13 @@
+Sample	Group	GSM	GEO_char	Runs	Percent_mapped
+GSM3852173	case	GSM3852173	strain: C57BL/6 || tissue: brain || age: 6-month-old || genotype: APP/PS1	SRR9201183	67.62
+GSM3852176	case	GSM3852176	strain: C57BL/6 || tissue: brain || age: 6-month-old || genotype: APP/PS1	SRR9201186	67.31
+GSM3852179	case	GSM3852179	strain: C57BL/6 || tissue: brain || age: 6-month-old || genotype: APP/PS1	SRR9201189	61.13
+GSM3852191	case	GSM3852191	strain: C57BL/6 || tissue: brain || age: 9-month-old || genotype: APP/PS1	SRR9201201	68.52
+GSM3852194	case	GSM3852194	strain: C57BL/6 || tissue: brain || age: 9-month-old || genotype: APP/PS1	SRR9201204	67.63
+GSM3852197	case	GSM3852197	strain: C57BL/6 || tissue: brain || age: 9-month-old || genotype: APP/PS1	SRR9201207	65.39
+GSM3852164	control	GSM3852164	strain: C57BL/6 || tissue: brain || age: 6-month-old || genotype: wild type	SRR9201174	65.43
+GSM3852167	control	GSM3852167	strain: C57BL/6 || tissue: brain || age: 6-month-old || genotype: wild type	SRR9201177	61.95
+GSM3852170	control	GSM3852170	strain: C57BL/6 || tissue: brain || age: 6-month-old || genotype: wild type	SRR9201180	65.55
+GSM3852182	control	GSM3852182	strain: C57BL/6 || tissue: brain || age: 9-month-old || genotype: wild type	SRR9201192	67.81
+GSM3852185	control	GSM3852185	strain: C57BL/6 || tissue: brain || age: 9-month-old || genotype: wild type	SRR9201195	67.39
+GSM3852188	control	GSM3852188	strain: C57BL/6 || tissue: brain || age: 9-month-old || genotype: wild type	SRR9201198	64.9

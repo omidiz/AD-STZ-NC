@@ -1,0 +1,11 @@
+Sample	Group	GSM	GEO_char	Runs	Percent_mapped
+GSM3270042	case	GSM3270042	strain: C57BL/6J || tissue: Nucleus accumbens tissue punch || condition: Long nicotine withdrawal	SRR7518565	93.85
+GSM3270043	case	GSM3270043	strain: C57BL/6J || tissue: Nucleus accumbens tissue punch || condition: Long nicotine withdrawal	SRR7518566	92.32
+GSM3270044	case	GSM3270044	strain: C57BL/6J || tissue: Nucleus accumbens tissue punch || condition: Long nicotine withdrawal	SRR7518567	94.04
+GSM3270045	case	GSM3270045	strain: C57BL/6J || tissue: Nucleus accumbens tissue punch || condition: Long nicotine withdrawal	SRR7518568	94.32
+GSM3270046	case	GSM3270046	strain: C57BL/6J || tissue: Nucleus accumbens tissue punch || condition: Long nicotine withdrawal	SRR7518569	93.18
+GSM3270047	control	GSM3270047	strain: C57BL/6J || tissue: Nucleus accumbens tissue punch || condition: Long tartaric acid control	SRR7518570	93.09
+GSM3270048	control	GSM3270048	strain: C57BL/6J || tissue: Nucleus accumbens tissue punch || condition: Long tartaric acid control	SRR7518571	91.93
+GSM3270049	control	GSM3270049	strain: C57BL/6J || tissue: Nucleus accumbens tissue punch || condition: Long tartaric acid control	SRR7518572	93.28
+GSM3270050	control	GSM3270050	strain: C57BL/6J || tissue: Nucleus accumbens tissue punch || condition: Long tartaric acid control	SRR7518573	93.63
+GSM3270051	control	GSM3270051	strain: C57BL/6J || tissue: Nucleus accumbens tissue punch || condition: Long tartaric acid control	SRR7518574	91.54

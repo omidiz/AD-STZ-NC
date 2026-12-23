@@ -1,0 +1,17 @@
+Sample	Group	GSM	GEO_char	Runs	Percent_mapped
+GSM9758693	case	GSM9758693	tissue: brain || genotype: PS19+/-	SRR38831304	90.5
+GSM9758694	case	GSM9758694	tissue: brain || genotype: PS19+/-	SRR38831303	91.05
+GSM9758695	case	GSM9758695	tissue: brain || genotype: PS19+/-	SRR38831302	91.92
+GSM9758696	case	GSM9758696	tissue: brain || genotype: PS19+/-	SRR38831301	92.97
+GSM9758697	case	GSM9758697	tissue: brain || genotype: PS19+/-	SRR38831299	91.2
+GSM9758698	case	GSM9758698	tissue: brain || genotype: PS19+/-	SRR38831298	92.92
+GSM9758699	case	GSM9758699	tissue: brain || genotype: PS19+/-	SRR38831297	92.42
+GSM9758700	case	GSM9758700	tissue: brain || genotype: PS19+/-	SRR38831300	92.25
+GSM9758701	control	GSM9758701	tissue: brain || genotype: WT	SRR38831296	92.37
+GSM9758702	control	GSM9758702	tissue: brain || genotype: WT	SRR38831295	88.99
+GSM9758703	control	GSM9758703	tissue: brain || genotype: WT	SRR38831294	88.72
+GSM9758704	control	GSM9758704	tissue: brain || genotype: WT	SRR38831293	92.34
+GSM9758705	control	GSM9758705	tissue: brain || genotype: WT	SRR38831291	93.78
+GSM9758706	control	GSM9758706	tissue: brain || genotype: WT	SRR38831290	92.72
+GSM9758707	control	GSM9758707	tissue: brain || genotype: WT	SRR38831289	91.46
+GSM9758708	control	GSM9758708	tissue: brain || genotype: WT	SRR38831292	91.89

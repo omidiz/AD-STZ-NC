@@ -1,0 +1,11 @@
+Sample	Group	GSM	GEO_char	Runs	Percent_mapped
+N1_NAc	case			SRR40426970	87.72
+N2_NAc	case			SRR40426958	87.15
+N3_NAc	case			SRR40426956	89.68
+N4_NAc	case			SRR40426954	88.14
+N5_NAc	case			SRR40426952	88.21
+S1_NAc	control			SRR40426968	88.18
+S2_NAc	control			SRR40426966	87.14
+S3_NAc	control			SRR40426964	89.13
+S4_NAc	control			SRR40426962	88.58
+S5_NAc	control			SRR40426960	88.2

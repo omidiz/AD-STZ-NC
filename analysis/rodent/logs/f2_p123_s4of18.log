@@ -1,0 +1,33 @@
+07:52:52 salmon 1.10.0
+07:52:52 369 samples still to quantify in 60 unfinished cells; this notebook (p123_s4of18): 18
+07:53:09 building salmon index mouse
+07:56:54 index ready mouse
+08:28:08 GSE118473::GSM3330643                    done mapped 81.01% 1356 s  [1/18 samples, 0.6 h]
+To https://github.com/omidiz/AD-STZ-NC.git
+ ! [rejected]        protocol-nd-ad-v1 -> protocol-nd-ad-v1 (fetch first)
+error: failed to push some refs to 'https://github.com/omidiz/AD-STZ-NC.git'
+hint: Updates were rejected because the remote contains work that you do not
+hint: have locally. This is usually caused by another repository pushing to
+hint: the same ref. If you want to integrate the remote changes, use
+hint: 'git pull' before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.
+08:36:25 GSE176505::GSM5366765                    done mapped 55.29% 484 s  [2/18 samples, 0.7 h]
+08:42:02 GSE186140::GSM5639257                    done mapped 86.36% 334 s  [3/18 samples, 0.8 h]
+08:51:37 GSE186140::GSM5639276                    done mapped 87.87% 572 s  [4/18 samples, 1.0 h]
+08:53:44 GSE223593::GSM6965132                    done mapped 57.37% 123 s  [5/18 samples, 1.0 h]
+08:59:32 GSE227193::GSM7093000                    done mapped 93.09% 345 s  [6/18 samples, 1.1 h]
+09:07:22 GSE227193::GSM7092987                    done mapped 92.9% 456 s  [7/18 samples, 1.2 h]
+09:20:27 GSE236731::GSM7574682                    done mapped 75.52% 782 s  [8/18 samples, 1.5 h]
+09:34:10 GSE236731::GSM7574638                    done mapped 77.15% 820 s  [9/18 samples, 1.7 h]
+09:46:14 GSE253510::GSM8022410                    done mapped 86.98% 720 s  [10/18 samples, 1.9 h]
+10:15:24 GSE271154::GSM8370861                    done mapped 40.52% 1746 s  [11/18 samples, 2.4 h]
+10:43:44 GSE303458::GSM9127140                    done mapped 68.53% 1695 s  [12/18 samples, 2.8 h]
+11:13:33 GSE303458::GSM9127171                    done mapped 65.53% 1785 s  [13/18 samples, 3.3 h]
+11:13:46 download retry SRR35173870_1.fastq.gz Command '['/kaggle/temp/fenv/bin/aria2c', '-q', '-x', '8', '-s', '8', '-c', '--file-allocation=none', '--max-tries=10', '--retry-wait=10', '-d', '/kaggle/temp/fastq_work/dl', '-o', 'SRR35173870_1.fastq.gz', 'https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR351/070/SRR35173870/SRR35173870_1.fastq.gz']' returned non-zero exit status 22.
+11:14:07 download retry SRR35173870_1.fastq.gz Command '['/kaggle/temp/fenv/bin/aria2c', '-q', '-x', '8', '-s', '8', '-c', '--file-allocation=none', '--max-tries=10', '--retry-wait=10', '-d', '/kaggle/temp/fastq_work/dl', '-o', 'SRR35173870_1.fastq.gz', 'https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR351/070/SRR35173870/SRR35173870_1.fastq.gz']' returned non-zero exit status 22.
+11:50:01 GSE306753::GSM9207249                    done mapped 47.61% 2183 s  [14/18 samples, 4.0 h]
+12:06:55 GSE306761::GSM9207329                    done mapped 84.96% 1009 s  [15/18 samples, 4.2 h]
+12:23:52 GSE306761::GSM9207330                    done mapped 84.3% 1014 s  [16/18 samples, 4.5 h]
+13:18:35 GSE326626::GSM9635870                    done mapped 52.27% 3279 s  [17/18 samples, 5.4 h]
+13:26:54 PRJDB40931::SAMD01872403                 done mapped 86.21% 493 s  [18/18 samples, 5.6 h]
+13:26:56 finished: 18 of 18 samples of this notebook quantified

@@ -1,0 +1,7 @@
+Sample	Group	GSM	GEO_char	Runs	Percent_mapped
+GSM9664530	case	GSM9664530	tissue: Prefrontal cortex || Sex: male || strain: C57BL/6J || genotype: 5xFAD || treatment: PBS, Intravenously/3 days for 10 times from 5-month-age	SRR38067504	93.98
+GSM9664531	case	GSM9664531	tissue: Prefrontal cortex || Sex: male || strain: C57BL/6J || genotype: 5xFAD || treatment: PBS, Intravenously/3 days for 10 times from 5-month-age	SRR38067503	94.24
+GSM9664532	case	GSM9664532	tissue: Prefrontal cortex || Sex: male || strain: C57BL/6J || genotype: 5xFAD || treatment: PBS, Intravenously/3 days for 10 times from 5-month-age	SRR38067502	93.61
+GSM9664527	control	GSM9664527	tissue: Prefrontal cortex || Sex: male || strain: C57BL/6J || genotype: wildtype || treatment: PBS, Intravenously/3 days for 10 times from 5-month-age	SRR38067507	94.59
+GSM9664528	control	GSM9664528	tissue: Prefrontal cortex || Sex: male || strain: C57BL/6J || genotype: wildtype || treatment: PBS, Intravenously/3 days for 10 times from 5-month-age	SRR38067506	94.44
+GSM9664529	control	GSM9664529	tissue: Prefrontal cortex || Sex: male || strain: C57BL/6J || genotype: wildtype || treatment: PBS, Intravenously/3 days for 10 times from 5-month-age	SRR38067505	94.31

@@ -1,0 +1,13 @@
+stream,database,date_run,filters,count,query,sources
+CNGB_E_AD_models:Alzheimer,CNGBdb project search,2026-10-28 19:43 UTC,native (non-NCBI) projects kept,556,Alzheimer,"{""NCBI BioProject"": 545, ""CNGBdb Project"": 11}"
+CNGB_E_AD_models:APP/PS1,CNGBdb project search,2026-10-28 19:43 UTC,native (non-NCBI) projects kept,100,APP/PS1,"{""NCBI BioProject"": 99, ""CNGBdb Project"": 1}"
+CNGB_E_AD_models:5xFAD,CNGBdb project search,2026-10-28 19:43 UTC,native (non-NCBI) projects kept,0,5xFAD,{}
+CNGB_E_AD_models:3xTg,CNGBdb project search,2026-10-28 19:43 UTC,native (non-NCBI) projects kept,107,3xTg,"{""NCBI BioProject"": 107}"
+CNGB_E_AD_models:tauopathy,CNGBdb project search,2026-10-28 19:43 UTC,native (non-NCBI) projects kept,29,tauopathy,"{""NCBI BioProject"": 28, ""CNGBdb Project"": 1}"
+CNGB_E_AD_models:P301S,CNGBdb project search,2026-10-28 19:43 UTC,native (non-NCBI) projects kept,12,P301S,"{""NCBI BioProject"": 12}"
+CNGB_E_AD_models:amyloid,CNGBdb project search,2026-10-28 19:43 UTC,native (non-NCBI) projects kept,146,amyloid,"{""NCBI BioProject"": 146}"
+CNGB_E2_STZ:streptozotocin,CNGBdb project search,2026-10-28 19:43 UTC,native (non-NCBI) projects kept,1,streptozotocin,"{""NCBI BioProject"": 1}"
+CNGB_F_nicotine_smoke:nicotine,CNGBdb project search,2026-10-28 19:43 UTC,native (non-NCBI) projects kept,101,nicotine,"{""NCBI BioProject"": 101}"
+CNGB_F_nicotine_smoke:cigarette,CNGBdb project search,2026-10-28 19:43 UTC,native (non-NCBI) projects kept,202,cigarette,"{""NCBI BioProject"": 201, ""CNGBdb Project"": 1}"
+CNGB_F_nicotine_smoke:e-cigarette,CNGBdb project search,2026-10-28 19:43 UTC,native (non-NCBI) projects kept,206,e-cigarette,"{""NCBI BioProject"": 201, ""CNGBdb Project"": 5}"
+CNGB_F_nicotine_smoke:smoking,CNGBdb project search,2026-10-28 19:43 UTC,native (non-NCBI) projects kept,345,smoking,"{""NCBI BioProject"": 344, ""CNGBdb Project"": 1}"

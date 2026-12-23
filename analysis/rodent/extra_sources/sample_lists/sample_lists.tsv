@@ -1,0 +1,79 @@
+Record	Cell	Group	Sample	Source
+PRJEB47890	1	control	WT_CO_S31	E-MTAB-10985 sample sheet (SDRF): cohort, organism part and genotype
+PRJEB47890	1	control	WT_CO_S32	E-MTAB-10985 sample sheet (SDRF): cohort, organism part and genotype
+PRJEB47890	1	control	WT_CO_S35	E-MTAB-10985 sample sheet (SDRF): cohort, organism part and genotype
+PRJEB47890	1	case	APP_CO_S11	E-MTAB-10985 sample sheet (SDRF): cohort, organism part and genotype
+PRJEB47890	1	case	APP_CO_S14	E-MTAB-10985 sample sheet (SDRF): cohort, organism part and genotype
+PRJEB47890	1	case	APP_CO_S15	E-MTAB-10985 sample sheet (SDRF): cohort, organism part and genotype
+PRJEB47890	2	control	WT_HP_S36	E-MTAB-10985 sample sheet (SDRF): cohort, organism part and genotype
+PRJEB47890	2	control	WT_HP_S39	E-MTAB-10985 sample sheet (SDRF): cohort, organism part and genotype
+PRJEB47890	2	control	WT_HP_S40	E-MTAB-10985 sample sheet (SDRF): cohort, organism part and genotype
+PRJEB47890	2	case	APP_HP_S16	E-MTAB-10985 sample sheet (SDRF): cohort, organism part and genotype
+PRJEB47890	2	case	APP_HP_S19	E-MTAB-10985 sample sheet (SDRF): cohort, organism part and genotype
+PRJEB47890	2	case	APP_HP_S20	E-MTAB-10985 sample sheet (SDRF): cohort, organism part and genotype
+PRJEB47890	3	control	Con-1	E-MTAB-10985 sample sheet (SDRF): cohort, organism part and genotype
+PRJEB47890	3	control	Con-2	E-MTAB-10985 sample sheet (SDRF): cohort, organism part and genotype
+PRJEB47890	3	control	Con-3	E-MTAB-10985 sample sheet (SDRF): cohort, organism part and genotype
+PRJEB47890	3	control	Con-4	E-MTAB-10985 sample sheet (SDRF): cohort, organism part and genotype
+PRJEB47890	3	control	Con-5	E-MTAB-10985 sample sheet (SDRF): cohort, organism part and genotype
+PRJEB47890	3	control	Con-6	E-MTAB-10985 sample sheet (SDRF): cohort, organism part and genotype
+PRJEB47890	3	case	P3-1	E-MTAB-10985 sample sheet (SDRF): cohort, organism part and genotype
+PRJEB47890	3	case	P3-3	E-MTAB-10985 sample sheet (SDRF): cohort, organism part and genotype
+PRJEB47890	3	case	P3-4	E-MTAB-10985 sample sheet (SDRF): cohort, organism part and genotype
+PRJEB77867	1	control	387c	E-MTAB-14231 sample sheet (SDRF): genotype (FIRE wild type only)
+PRJEB77867	1	control	456c	E-MTAB-14231 sample sheet (SDRF): genotype (FIRE wild type only)
+PRJEB77867	1	control	459c	E-MTAB-14231 sample sheet (SDRF): genotype (FIRE wild type only)
+PRJEB77867	1	control	509c	E-MTAB-14231 sample sheet (SDRF): genotype (FIRE wild type only)
+PRJEB77867	1	control	576c	E-MTAB-14231 sample sheet (SDRF): genotype (FIRE wild type only)
+PRJEB77867	1	case	521c	E-MTAB-14231 sample sheet (SDRF): genotype (FIRE wild type only)
+PRJEB77867	1	case	526c	E-MTAB-14231 sample sheet (SDRF): genotype (FIRE wild type only)
+PRJEB77867	1	case	534c	E-MTAB-14231 sample sheet (SDRF): genotype (FIRE wild type only)
+PRJEB77867	1	case	543c	E-MTAB-14231 sample sheet (SDRF): genotype (FIRE wild type only)
+PRJEB77867	1	case	554c	E-MTAB-14231 sample sheet (SDRF): genotype (FIRE wild type only)
+PRJEB77867	1	case	588c	E-MTAB-14231 sample sheet (SDRF): genotype (FIRE wild type only)
+PRJNA1482722	1	control	WT-107	ENA run table of PRJNA1482722: strain and sex of each sample
+PRJNA1482722	1	control	WT-114	ENA run table of PRJNA1482722: strain and sex of each sample
+PRJNA1482722	1	control	WT-143	ENA run table of PRJNA1482722: strain and sex of each sample
+PRJNA1482722	1	control	WT-44	ENA run table of PRJNA1482722: strain and sex of each sample
+PRJNA1482722	1	control	WT-45	ENA run table of PRJNA1482722: strain and sex of each sample
+PRJNA1482722	1	control	WT-46	ENA run table of PRJNA1482722: strain and sex of each sample
+PRJNA1482722	1	control	WT-5	ENA run table of PRJNA1482722: strain and sex of each sample
+PRJNA1482722	1	control	WT-6	ENA run table of PRJNA1482722: strain and sex of each sample
+PRJNA1482722	1	control	WT-7	ENA run table of PRJNA1482722: strain and sex of each sample
+PRJNA1482722	1	control	WT-72	ENA run table of PRJNA1482722: strain and sex of each sample
+PRJNA1482722	1	case	Cor-1	ENA run table of PRJNA1482722: strain and sex of each sample
+PRJNA1482722	1	case	Cor-114	ENA run table of PRJNA1482722: strain and sex of each sample
+PRJNA1482722	1	case	Cor-124	ENA run table of PRJNA1482722: strain and sex of each sample
+PRJNA1482722	1	case	Cor-131	ENA run table of PRJNA1482722: strain and sex of each sample
+PRJNA1482722	1	case	Cor-161	ENA run table of PRJNA1482722: strain and sex of each sample
+PRJNA1482722	1	case	Cor-162	ENA run table of PRJNA1482722: strain and sex of each sample
+PRJNA1482722	1	case	Cor-2	ENA run table of PRJNA1482722: strain and sex of each sample
+PRJNA1482722	1	case	Cor-229	ENA run table of PRJNA1482722: strain and sex of each sample
+PRJNA1482722	1	case	Cor-3	ENA run table of PRJNA1482722: strain and sex of each sample
+PRJNA1482722	1	case	Cor-50	ENA run table of PRJNA1482722: strain and sex of each sample
+PRJNA1482722	1	case	Cor-55	ENA run table of PRJNA1482722: strain and sex of each sample
+PRJNA1482722	1	case	Cor-62	ENA run table of PRJNA1482722: strain and sex of each sample
+PRJNA1482722	2	control	WT-14	ENA run table of PRJNA1482722: strain and sex of each sample
+PRJNA1482722	2	control	WT-15	ENA run table of PRJNA1482722: strain and sex of each sample
+PRJNA1482722	2	control	WT-16	ENA run table of PRJNA1482722: strain and sex of each sample
+PRJNA1482722	2	control	WT-36	ENA run table of PRJNA1482722: strain and sex of each sample
+PRJNA1482722	2	control	WT-37	ENA run table of PRJNA1482722: strain and sex of each sample
+PRJNA1482722	2	control	WT-38	ENA run table of PRJNA1482722: strain and sex of each sample
+PRJNA1482722	2	control	WT-4	ENA run table of PRJNA1482722: strain and sex of each sample
+PRJNA1482722	2	control	WT-8	ENA run table of PRJNA1482722: strain and sex of each sample
+PRJNA1482722	2	control	WT-9	ENA run table of PRJNA1482722: strain and sex of each sample
+PRJNA1482722	2	control	WTAP-5	ENA run table of PRJNA1482722: strain and sex of each sample
+PRJNA1482722	2	control	WTAP-6	ENA run table of PRJNA1482722: strain and sex of each sample
+PRJNA1482722	2	control	WTAP-7	ENA run table of PRJNA1482722: strain and sex of each sample
+PRJNA1482722	2	case	Cor-120	ENA run table of PRJNA1482722: strain and sex of each sample
+PRJNA1482722	2	case	Cor-121	ENA run table of PRJNA1482722: strain and sex of each sample
+PRJNA1482722	2	case	Cor-144	ENA run table of PRJNA1482722: strain and sex of each sample
+PRJNA1482722	2	case	Cor-155	ENA run table of PRJNA1482722: strain and sex of each sample
+PRJNA1482722	2	case	Cor-239	ENA run table of PRJNA1482722: strain and sex of each sample
+PRJNA1482722	2	case	Cor-43	ENA run table of PRJNA1482722: strain and sex of each sample
+PRJNA1482722	2	case	Cor-47	ENA run table of PRJNA1482722: strain and sex of each sample
+PRJNA1482722	2	case	Cor-54	ENA run table of PRJNA1482722: strain and sex of each sample
+PRJNA1482722	2	case	Cor-67	ENA run table of PRJNA1482722: strain and sex of each sample
+PRJNA1482722	2	case	Cor-68	ENA run table of PRJNA1482722: strain and sex of each sample
+PRJNA1482722	2	case	Cor-74	ENA run table of PRJNA1482722: strain and sex of each sample
+PRJNA1482722	2	case	Cor-84	ENA run table of PRJNA1482722: strain and sex of each sample

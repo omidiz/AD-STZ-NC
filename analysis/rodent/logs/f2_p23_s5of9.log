@@ -1,0 +1,59 @@
+18:18:22 salmon 1.10.0
+18:18:22 shard 5/9: GSE117069:NAc, GSE129586:PIN, GSE217885:CTX, PRJNA1533848:NAc (234 GB)
+18:18:22 6 cells selected, 0 already done, 6 to quantify
+18:18:40 building salmon index mouse
+18:21:55 index ready mouse
+18:39:57 GSE117069::GSM3270030                    done mapped 92.59% 848 s  [1/48 samples, 0.4 h]
+18:54:14 GSE117069::GSM3270031                    done mapped 92.62% 857 s  [2/48 samples, 0.6 h]
+19:10:30 GSE117069::GSM3270038                    done mapped 92.52% 975 s  [3/48 samples, 0.9 h]
+19:20:07 GSE117069::GSM3270037                    done mapped 92.46% 577 s  [4/48 samples, 1.0 h]
+19:35:04 GSE117069::GSM3270028                    done mapped 92.58% 896 s  [5/48 samples, 1.3 h]
+19:47:25 GSE117069::GSM3270029                    done mapped 90.42% 741 s  [6/48 samples, 1.5 h]
+20:00:39 GSE117069::GSM3270040                    done mapped 92.83% 793 s  [7/48 samples, 1.7 h]
+20:14:48 GSE117069::GSM3270039                    done mapped 92.87% 849 s  [8/48 samples, 1.9 h]
+20:28:28 GSE117069::GSM3270041                    done mapped 92.91% 819 s  [9/48 samples, 2.2 h]
+20:28:33 cell ready: GSE117069__c6 9 samples x 29108 genes
+20:28:37 pushed: FASTQ cell GSE117069__c6 (salmon gene counts, Kaggle)
+20:45:17 GSE117069::GSM3270036                    done mapped 92.69% 1000 s  [10/48 samples, 2.4 h]
+21:06:28 GSE117069::GSM3270035                    done mapped 91.68% 1271 s  [11/48 samples, 2.8 h]
+21:22:21 GSE117069::GSM3270032                    done mapped 92.09% 952 s  [12/48 samples, 3.1 h]
+21:39:07 GSE117069::GSM3270033                    done mapped 91.03% 1005 s  [13/48 samples, 3.3 h]
+21:56:39 GSE117069::GSM3270034                    done mapped 91.88% 1052 s  [14/48 samples, 3.6 h]
+21:56:45 cell ready: GSE117069__c3 10 samples x 29730 genes
+21:56:48 pushed: FASTQ cell GSE117069__c3 (salmon gene counts, Kaggle)
+22:25:40 GSE117069::GSM3270042                    done mapped 93.85% 1732 s  [15/48 samples, 4.1 h]
+22:53:56 GSE117069::GSM3270043                    done mapped 92.32% 1695 s  [16/48 samples, 4.6 h]
+23:14:37 GSE117069::GSM3270044                    done mapped 94.04% 1240 s  [17/48 samples, 4.9 h]
+23:21:00 download retry SRR7518570_1.fastq.gz MD5 mismatch SRR7518570_1.fastq.gz
+23:21:34 download retry SRR7518570_1.fastq.gz MD5 mismatch SRR7518570_1.fastq.gz
+23:40:11 GSE117069::GSM3270045                    done mapped 94.32% 1533 s  [18/48 samples, 5.4 h]
+23:46:41 download retry SRR7518571_1.fastq.gz MD5 mismatch SRR7518571_1.fastq.gz
+23:47:12 download retry SRR7518571_1.fastq.gz MD5 mismatch SRR7518571_1.fastq.gz
+00:07:12 GSE117069::GSM3270046                    done mapped 93.18% 1621 s  [19/48 samples, 5.8 h]
+00:33:43 GSE117069::GSM3270047                    done mapped 93.09% 1590 s  [20/48 samples, 6.3 h]
+00:59:45 GSE117069::GSM3270048                    done mapped 91.93% 1561 s  [21/48 samples, 6.7 h]
+01:26:13 GSE117069::GSM3270049                    done mapped 93.28% 1588 s  [22/48 samples, 7.1 h]
+01:49:41 GSE117069::GSM3270050                    done mapped 93.63% 1408 s  [23/48 samples, 7.5 h]
+02:31:22 GSE117069::GSM3270051                    done mapped 91.54% 2500 s  [24/48 samples, 8.2 h]
+02:31:29 cell ready: GSE117069__c9 10 samples x 30236 genes
+02:31:32 pushed: FASTQ cell GSE117069__c9 (salmon gene counts, Kaggle)
+02:43:01 PRJNA1533848::SRR40811349                done mapped 87.46% 688 s  [25/48 samples, 8.4 h]
+02:57:18 PRJNA1533848::SRR40811355                done mapped 87.67% 856 s  [26/48 samples, 8.6 h]
+03:10:18 PRJNA1533848::SRR40811362                done mapped 89.27% 780 s  [27/48 samples, 8.9 h]
+03:23:50 PRJNA1533848::SRR40811369                done mapped 88.97% 811 s  [28/48 samples, 9.1 h]
+03:37:46 PRJNA1533848::SRR40811375                done mapped 89.79% 836 s  [29/48 samples, 9.3 h]
+03:50:02 PRJNA1533848::SRR40811294                done mapped 86.54% 735 s  [30/48 samples, 9.5 h]
+04:02:18 PRJNA1533848::SRR40811300                done mapped 86.86% 736 s  [31/48 samples, 9.7 h]
+04:14:15 PRJNA1533848::SRR40811307                done mapped 86.85% 717 s  [32/48 samples, 9.9 h]
+04:27:23 PRJNA1533848::SRR40811314                done mapped 88.06% 788 s  [33/48 samples, 10.2 h]
+04:27:23 time budget reached: no new downloads
+04:39:59 PRJNA1533848::SRR40811320                done mapped 89.78% 755 s  [34/48 samples, 10.4 h]
+04:51:06 PRJNA1533848::SRR40811391                done mapped 88.38% 666 s  [35/48 samples, 10.5 h]
+04:51:23 cell ready: PRJNA1533848__c9 11 samples x 30812 genes
+04:51:27 pushed: FASTQ cell PRJNA1533848__c9 (salmon gene counts, Kaggle)
+04:51:27 finished: 4 of 6 cells done; still pending: GSE217885__c1, GSE129586__c1
+On branch protocol-nd-ad-v1
+Your branch is up to date with 'origin/protocol-nd-ad-v1'.
+
+nothing to commit, working tree clean
+04:51:27 pushed: FASTQ stage QC (Kaggle)

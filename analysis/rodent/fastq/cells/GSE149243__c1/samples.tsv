@@ -1,0 +1,18 @@
+Sample	Group	GSM	GEO_char	Runs	Percent_mapped
+GSM4494809	case	GSM4494809	tissue: Hippocampus || passages: N/A || strain: APP NL-G-F	SRR11600932	50.35
+GSM4494810	case	GSM4494810	tissue: Hippocampus || passages: N/A || strain: APP NL-G-F	SRR11600933	40.78
+GSM4494811	case	GSM4494811	tissue: Hippocampus || passages: N/A || strain: APP NL-G-F	SRR11600934	48.86
+GSM4494812	case	GSM4494812	tissue: Hippocampus || passages: N/A || strain: APP NL-G-F	SRR11600935	46.04
+GSM4494813	case	GSM4494813	tissue: Hippocampus || passages: N/A || strain: APP NL-G-F	SRR11600936	40.15
+GSM4494814	case	GSM4494814	tissue: Hippocampus || passages: N/A || strain: APP NL-G-F	SRR11600937	48.42
+GSM4494815	case	GSM4494815	tissue: Hippocampus || passages: N/A || strain: APP NL-G-F	SRR11600938	41.27
+GSM4494816	case	GSM4494816	tissue: Hippocampus || passages: N/A || strain: APP NL-G-F	SRR11600939	41.52
+GSM4494817	case	GSM4494817	tissue: Hippocampus || passages: N/A || strain: APP NL-G-F	SRR11600940	43.49
+GSM4494818	control	GSM4494818	tissue: Hippocampus || passages: N/A || strain: C57BL/6J	SRR11600941	41.83
+GSM4494819	control	GSM4494819	tissue: Hippocampus || passages: N/A || strain: C57BL/6J	SRR11600942	46.4
+GSM4494820	control	GSM4494820	tissue: Hippocampus || passages: N/A || strain: C57BL/6J	SRR11600943	46.65
+GSM4494821	control	GSM4494821	tissue: Hippocampus || passages: N/A || strain: C57BL/6J	SRR11600944	42.45
+GSM4494822	control	GSM4494822	tissue: Hippocampus || passages: N/A || strain: C57BL/6J	SRR11600945	40.9
+GSM4494823	control	GSM4494823	tissue: Hippocampus || passages: N/A || strain: C57BL/6J	SRR11600946	41.07
+GSM4494824	control	GSM4494824	tissue: Hippocampus || passages: N/A || strain: C57BL/6J	SRR11600947	40.54
+GSM4494825	control	GSM4494825	tissue: Hippocampus || passages: N/A || strain: C57BL/6J	SRR11600948	37.32

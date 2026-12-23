@@ -1,0 +1,7 @@
+Pair	symbol	human	Z_nic	Z_ad	FDR_conj	FDR_conj_BY	pattern
+mouse__HIP__NIC__Nic-withdrawal__x__Amyloid	Rnaset2b	RNASET2	-6.078	9.41	1.8421589829729968e-05	0.0001879968580380913	down/up
+mouse__HIP__NIC__Nic-withdrawal__x__Amyloid	Syne1	SYNE1	5.559	-4.969	0.005116884019748373	0.05221906076236383	up/down
+mouse__HIP__NIC__Nic-withdrawal__x__Combined	4933409K07Rik		9.616	-12.023	1.03666706519419e-17	1.0577597570835361e-16	up/down
+mouse__HIP__NIC__Nic-withdrawal__x__Tau	Atxn7l1	ATXN7L1	4.453	-6.845	0.04351993658339828	0.4448226062869702	up/down
+mouse__HIP__NIC__Nic-withdrawal__x__Tau	Rnaset2b	RNASET2	-6.078	7.476	1.871640320753716e-05	0.000191302651352448	down/up
+mouse__HIP__NIC__Nic-withdrawal__x__Tau	Syne1	SYNE1	5.559	-8.034	0.0002093192049240349	0.0021394772508870016	up/down

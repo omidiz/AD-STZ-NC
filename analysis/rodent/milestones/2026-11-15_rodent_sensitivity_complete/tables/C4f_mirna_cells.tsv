@@ -1,0 +1,31 @@
+Cell_id	Genes	Example_IDs	N_data	Kind	Lib_median	Note	Status
+GSE117069__c10	1156	mmu-let-7a-1-3p;mmu-let-7a-2-3p;mmu-let-7a-5p	5v5	values	999994		ready-values
+GSE117069__c11	1297	mmu-let-7a-1-3p;mmu-let-7a-2-3p;mmu-let-7a-5p	5v5	values	999998		ready-values
+GSE117069__c12	1283	mmu-let-7a-1-3p;mmu-let-7a-2-3p;mmu-let-7a-5p	5v5	values	999998		ready-values
+GSE117069__c13	1222	mmu-let-7a-1-3p;mmu-let-7a-2-3p;mmu-let-7a-5p	5v5	values	999997		ready-values
+GSE117069__c14	1362	mmu-let-7a-1-3p;mmu-let-7a-2-3p;mmu-let-7a-5p	5v5	values	999998		ready-values
+GSE117069__c15	1283	mmu-let-7a-1-3p;mmu-let-7a-2-3p;mmu-let-7a-5p	5v5	values	999998		ready-values
+GSE117069__c16	1387	mmu-let-7a-1-3p;mmu-let-7a-2-3p;mmu-let-7a-5p	5v5	values	999999		ready-values
+GSE117069__c17	1373	mmu-let-7a-1-3p;mmu-let-7a-2-3p;mmu-let-7a-5p	5v5	values	999998		ready-values
+GSE117069__c18	1396	mmu-let-7a-1-3p;mmu-let-7a-2-3p;mmu-let-7a-5p	5v5	values	999999		ready-values
+GSE280738__c1	755	mmu-miR-7116-3p;mmu-miR-497a-5p;mmu-miR-339-5p	3v3	values	44654162		ready-values
+GSE107962__c1	1125	mmu-let-7a-1-3p;mmu-let-7a-2-3p;mmu-let-7a-5p	2v2	values	12377736		ready-values
+GSE132177__c2	1236	mmu-let-7a-1-3p;mmu-let-7a-2-3p;mmu-let-7a-5p	6v6	counts	5887187	age covariate	ready
+GSE194137__c1	966	mmu-let-7a-5p;mmu-let-7a-1-3p;mmu-let-7c-2-3p	12v12	counts	4266287	age covariate	ready
+GSE110743__c1	643	mmu-miR-133b-3p;mmu-miR-30a-5p;mmu-miR-30a-3p	24v22	values	3562	age covariate	ready-values
+GSE110743__c2	643	mmu-miR-133b-3p;mmu-miR-30a-5p;mmu-miR-30a-3p	24v24	values	3559	age covariate	ready-values
+GSE52023__c1	467	mmu-miR-195b;mmu-miR-592-5p;mmu-miR-204-5p	4v4	values	447464	age covariate	ready-values
+GSE55589__c1	865	mmu-let-7a-1-3p;mmu-let-7a-2-3p;mmu-let-7a-5p	2v2	counts	21672797		ready
+GSE333358__c1	1693	mmu-miR-6236;mmu-miR-6538;mmu-mir-5126	8v8	values	4518182		ready-values
+GSE89983__c1	996	mmu-let-7a-1-3p;mmu-let-7a-2-3p;mmu-let-7a-5p	32v35	values	3225	age covariate; strain covariate (F1 backgrounds)	ready-values
+GSE89983__c2	993	mmu-let-7a-1-3p;mmu-let-7a-2-3p;mmu-let-7a-5p	33v34	values	3236	age covariate; strain covariate (F1 backgrounds)	ready-values
+GSE89983__c3	964	mmu-let-7a-1-3p;mmu-let-7a-2-3p;mmu-let-7a-5p	36v36	values	3200	age covariate; strain covariate (F1 backgrounds)	ready-values
+GSE89983__c4	958	mmu-let-7a-1-3p;mmu-let-7a-2-3p;mmu-let-7a-5p	35v35	values	3234	age covariate; strain covariate (F1 backgrounds)	ready-values
+GSE122663__c1	787	mmu-let-7a-1-3p;mmu-let-7a-2-3p;mmu-let-7a-5p	8v10	counts	2460375		ready
+GSE213122__c1	669	mmu-let-7a-1-3p|mmu-let-7c-2-3p;mmu-let-7a-2-3p;mmu-let-7a-5p	3v3	values	840173		ready-values
+GSE106945__c1	664	mmu-let-7a-1-3p;mmu-let-7a-2-3p;mmu-let-7a-5p	3v3	values	5195351		ready-values
+GSE106946__c1	686	mmu-let-7a-1-3p;mmu-let-7a-2-3p;mmu-let-7a-5p	2v4	values	5726275		ready-values
+GSE271276__c1	566	mmu-miR-18a-5p;mmu-miR-880-3p;mmu-miR-686	3v3	values	361995		ready-values
+GSE271276__c2	566	mmu-miR-18a-5p;mmu-miR-880-3p;mmu-miR-686	3v3	values	266644		ready-values
+GSE138382__c1	1120	mmu-let-7a-1-3p/mmu-let-7c-2-3p;mmu-let-7a-2-3p;mmu-let-7a-5p	3v3	values	674543		ready-values
+GSE129053__c1	696	rno-let-7a-1-3p/rno-let-7c-2-3p;rno-let-7a-2-3p;rno-let-7a-5p	3v3	values	295212		ready-values

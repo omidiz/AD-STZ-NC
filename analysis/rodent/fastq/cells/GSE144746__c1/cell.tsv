@@ -1,0 +1,2 @@
+Cell_id	Record	Species	Tissue	Class	n_control	n_case	Genes	Mapped_median	Mapped_min	Source	Status	Date
+GSE144746__c1	GSE144746	Mus musculus	HIP	Amyloid	6	5	30593	92.2	91.3	FASTQ (ENA), salmon 1.10 + Ensembl 112, lengthScaledTPM	ready	2026-11-08

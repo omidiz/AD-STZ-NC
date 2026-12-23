@@ -1,0 +1,13 @@
+exp	article_pubmed_id	experimental_method	tissue	cell_line	cell_type	miRNAs	Genes	brain
+E01	23142080	HITS-CLIP	Bone marrow		CD4+ T cells	84	9704	0
+E02	23597149	HITS-CLIP	Liver			157	8518	0
+E03	25083871	HITS-CLIP	Muscle	C2C12	Myoblasts	69	8238	0
+E04	25753418	HITS-CLIP	Heart		Cardiomyocytes	157	7951	0
+E05	29167373	HITS-CLIP	Bone marrow	BMDM	Macrophages	204	6680	0
+E06	19536157	HITS-CLIP	Brain			49	4553	1
+E07	31393953	qCLASH	Bone marrow	HE2.1	B cells	193	3891	0
+E08	31433990	HITS-CLIP			CD4+ T cells	1354	2957	0
+E09	33184237	sRNA-Seq		MEFs	Embryonic fibroblasts	25	2625	0
+E10	33184237	sRNA-Seq			Induced neurons	25	2197	1
+E11	26203562	HITS-CLIP	Skin		Primary keratinocytes	987	1603	0
+E12	31393953	qCLASH		3T12	Fibroblasts	142	539	0

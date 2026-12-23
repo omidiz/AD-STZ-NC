@@ -1,0 +1,49 @@
+07:57:14 salmon 1.10.0
+07:57:14 369 samples still to quantify in 60 unfinished cells; this notebook (p123_s16of18): 18
+07:57:23 building salmon index mouse
+08:01:05 index ready mouse
+08:40:33 GSE243650::GSM7792327                    done mapped 62.9% 2337 s  [1/18 samples, 0.7 h]
+08:48:17 GSE246774::GSM7876607                    done mapped 93.91% 458 s  [2/18 samples, 0.9 h]
+To https://github.com/omidiz/AD-STZ-NC.git
+ ! [rejected]        protocol-nd-ad-v1 -> protocol-nd-ad-v1 (fetch first)
+error: failed to push some refs to 'https://github.com/omidiz/AD-STZ-NC.git'
+hint: Updates were rejected because the remote contains work that you do not
+hint: have locally. This is usually caused by another repository pushing to
+hint: the same ref. If you want to integrate the remote changes, use
+hint: 'git pull' before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.
+09:11:08 GSE271154::GSM8370857                    done mapped 45.99% 1358 s  [3/18 samples, 1.2 h]
+09:12:41 download retry SRR30560903_1.fastq.gz Command '['/kaggle/temp/fenv/bin/aria2c', '-q', '-x', '8', '-s', '8', '-c', '--file-allocation=none', '--max-tries=10', '--retry-wait=10', '-d', '/kaggle/temp/fastq_work/dl', '-o', 'SRR30560903_1.fastq.gz', 'https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR305/003/SRR30560903/SRR30560903_1.fastq.gz']' returned non-zero exit status 1.
+09:36:34 GSE271154::GSM8370884                    done mapped 41.71% 1521 s  [4/18 samples, 1.7 h]
+09:36:39 download retry SRR30560904_1.fastq.gz Command '['/kaggle/temp/fenv/bin/aria2c', '-q', '-x', '8', '-s', '8', '-c', '--file-allocation=none', '--max-tries=10', '--retry-wait=10', '-d', '/kaggle/temp/fastq_work/dl', '-o', 'SRR30560904_1.fastq.gz', 'https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR305/004/SRR30560904/SRR30560904_1.fastq.gz']' returned non-zero exit status 22.
+09:42:47 GSE276471::GSM8499102                    done mapped 89.68% 369 s  [5/18 samples, 1.8 h]
+09:50:43 GSE276471::GSM8499110                    done mapped 82.52% 472 s  [6/18 samples, 1.9 h]
+To https://github.com/omidiz/AD-STZ-NC.git
+ ! [rejected]        protocol-nd-ad-v1 -> protocol-nd-ad-v1 (fetch first)
+error: failed to push some refs to 'https://github.com/omidiz/AD-STZ-NC.git'
+hint: Updates were rejected because the remote contains work that you do not
+hint: have locally. This is usually caused by another repository pushing to
+hint: the same ref. If you want to integrate the remote changes, use
+hint: 'git pull' before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.
+09:58:53 GSE276471::GSM8499098                    done mapped 90.47% 469 s  [7/18 samples, 2.0 h]
+10:02:40 download retry APP_CO_S14_1.fastq.gz MD5 mismatch APP_CO_S14_1.fastq.gz
+10:03:13 download retry APP_CO_S14_1.fastq.gz MD5 mismatch APP_CO_S14_1.fastq.gz
+10:05:49 download retry APP_CO_S14_2.fastq.gz Command '['/kaggle/temp/fenv/bin/aria2c', '-q', '-x', '8', '-s', '8', '-c', '--file-allocation=none', '--max-tries=10', '--retry-wait=10', '-d', '/kaggle/temp/fastq_work/dl', '-o', 'APP_CO_S14_2.fastq.gz', 'https://ftp.sra.ebi.ac.uk/vol1/run/ERR689/ERR6897059/APP_CO_S14_2.fastq.gz']' returned non-zero exit status 22.
+10:15:13 GSE306761::GSM9207327                    done mapped 83.96% 977 s  [8/18 samples, 2.3 h]
+10:29:45 PRJEB106899::E-MTAB-16551:S1_WT_2M_352   done mapped 92.31% 867 s  [9/18 samples, 2.5 h]
+10:49:28 PRJEB47890::E-MTAB-10985:APP_CO_S14      done mapped 70.06% 1179 s  [10/18 samples, 2.9 h]
+11:09:40 PRJEB77867::E-MTAB-14231_2:554c          done mapped 91.33% 1207 s  [11/18 samples, 3.2 h]
+11:17:15 PRJNA1010141::A1021_WT_NoDrug_M          done mapped 84.02% 450 s  [12/18 samples, 3.3 h]
+11:17:28 download retry SRR34587816_1.fastq.gz Command '['/kaggle/temp/fenv/bin/aria2c', '-q', '-x', '8', '-s', '8', '-c', '--file-allocation=none', '--max-tries=10', '--retry-wait=10', '-d', '/kaggle/temp/fastq_work/dl', '-o', 'SRR34587816_1.fastq.gz', 'https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR345/016/SRR34587816/SRR34587816_1.fastq.gz']' returned non-zero exit status 22.
+11:27:13 PRJNA1181514::WT_3M_C                    done mapped 81.58% 594 s  [13/18 samples, 3.5 h]
+11:38:46 PRJNA1293667::Tau433OB6mWT               done mapped 82.21% 689 s  [14/18 samples, 3.7 h]
+11:40:13 download retry SRR35341086_2.fastq.gz MD5 mismatch SRR35341086_2.fastq.gz
+11:40:50 download retry SRR35341086_2.fastq.gz MD5 mismatch SRR35341086_2.fastq.gz
+11:41:52 download retry SRR35341086_2.fastq.gz MD5 mismatch SRR35341086_2.fastq.gz
+11:43:05 download retry SRR35341086_2.fastq.gz MD5 mismatch SRR35341086_2.fastq.gz
+11:51:37 PRJNA1293667::Tau434OB6mPS19             done mapped 81.04% 767 s  [15/18 samples, 3.9 h]
+12:05:46 PRJNA1293667::Tau391OB3mWT               done mapped 81.37% 845 s  [16/18 samples, 4.1 h]
+12:05:49 PRJNA1327335::W4 (Mus musculus)          ERROR download failed: https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR353/086/SRR35341086/SRR35341086_2.fastq.gz mapped %  s  [16/18 samples, 4.1 h]
+12:31:43 PRJNA1482722::WT-8                       done mapped 52.95% 1550 s  [17/18 samples, 4.6 h]
+12:31:47 finished: 17 of 18 samples of this notebook quantified

@@ -1,0 +1,7 @@
+Sample	Group	GSM	GEO_char	Runs	Percent_mapped
+GSM9664539	case	GSM9664539	tissue: Hippocampus || Sex: male || strain: C57BL/6J || genotype: 5xFAD || treatment: PBS, Intravenously/3 days for 10 times from 5-month-age	SRR38067495	93.63
+GSM9664540	case	GSM9664540	tissue: Hippocampus || Sex: male || strain: C57BL/6J || genotype: 5xFAD || treatment: PBS, Intravenously/3 days for 10 times from 5-month-age	SRR38067494	94.51
+GSM9664541	case	GSM9664541	tissue: Hippocampus || Sex: male || strain: C57BL/6J || genotype: 5xFAD || treatment: PBS, Intravenously/3 days for 10 times from 5-month-age	SRR38067493	94.3
+GSM9664536	control	GSM9664536	tissue: Hippocampus || Sex: male || strain: C57BL/6J || genotype: wildtype || treatment: PBS, Intravenously/3 days for 10 times from 5-month-age	SRR38067498	94.18
+GSM9664537	control	GSM9664537	tissue: Hippocampus || Sex: male || strain: C57BL/6J || genotype: wildtype || treatment: PBS, Intravenously/3 days for 10 times from 5-month-age	SRR38067497	94.57
+GSM9664538	control	GSM9664538	tissue: Hippocampus || Sex: male || strain: C57BL/6J || genotype: wildtype || treatment: PBS, Intravenously/3 days for 10 times from 5-month-age	SRR38067496	95.06

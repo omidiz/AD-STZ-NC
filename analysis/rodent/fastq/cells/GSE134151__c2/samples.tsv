@@ -1,0 +1,9 @@
+Sample	Group	GSM	GEO_char	Runs	Percent_mapped
+GSM3938007	case	GSM3938007	strain: C57BL/6 || treatment: Vehicle || genotype: 5xFAD || tissue: Brain || tissue region: Hippocampus	SRR9671080	47.39
+GSM3938008	case	GSM3938008	strain: C57BL/6 || treatment: Vehicle || genotype: 5xFAD || tissue: Brain || tissue region: Hippocampus	SRR9671081	46.99
+GSM3938009	case	GSM3938009	strain: C57BL/6 || treatment: Vehicle || genotype: 5xFAD || tissue: Brain || tissue region: Hippocampus	SRR9671082	44.37
+GSM3938010	case	GSM3938010	strain: C57BL/6 || treatment: Vehicle || genotype: 5xFAD || tissue: Brain || tissue region: Hippocampus	SRR9671083	51.75
+GSM3938031	control	GSM3938031	strain: C57BL/6 || treatment: Vehicle || genotype: Wild-Type || tissue: Brain || tissue region: Hippocampus	SRR9671104	45.74
+GSM3938032	control	GSM3938032	strain: C57BL/6 || treatment: Vehicle || genotype: Wild-Type || tissue: Brain || tissue region: Hippocampus	SRR9671105	45.73
+GSM3938033	control	GSM3938033	strain: C57BL/6 || treatment: Vehicle || genotype: Wild-Type || tissue: Brain || tissue region: Hippocampus	SRR9671106	48.27
+GSM3938034	control	GSM3938034	strain: C57BL/6 || treatment: Vehicle || genotype: Wild-Type || tissue: Brain || tissue region: Hippocampus	SRR9671107	44.91

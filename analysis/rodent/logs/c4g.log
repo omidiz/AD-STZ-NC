@@ -1,0 +1,48 @@
+        Cell_id Genes N_data Expected       Status
+E-MTAB-5078__c1 30854    3v3      3v3 ready-values
+E-MTAB-2067__c1  3974    4v4      4v4 ready-values
+Array 1 corrected
+Array 2 corrected
+Array 3 corrected
+Array 4 corrected
+Array 5 corrected
+Array 6 corrected
+Array 7 corrected
+Array 8 corrected
+Array 9 corrected
+Array 10 corrected
+Array 11 corrected
+Array 12 corrected
+Array 13 corrected
+Array 14 corrected
+Array 15 corrected
+Array 16 corrected
+E-MTAB-1937__c1  ready-values  Agilent FE, normexp + quantile
+E-MTAB-1937__c2  ready-values  Agilent FE, normexp + quantile
+curl: (22) The requested URL returned error: 403
+curl: (52) Empty reply from server
+curl: (52) Empty reply from server
+curl: (22) The requested URL returned error: 403
+
+ *** caught segfault ***
+address (nil), cause 'unknown'
+
+Traceback:
+ 1: read.celfile.header(x)
+ 2: ifelse(useAffyio, read.celfile.header(x)[["cdfName"]], readCelHeader(x)[["chiptype"]])
+ 3: FUN(X[[i]], ...)
+ 4: lapply(X = X, FUN = FUN, ...)
+ 5: sapply(filenames, getCelChipType, useAffyio)
+ 6: checkChipTypes(filenames, verbose, "affymetrix", TRUE)
+ 7: stopifnot(checkChipTypes(filenames, verbose, "affymetrix", TRUE))
+ 8: read.celfiles(files, pkgname = pd, verbose = FALSE)
+ 9: affy(dest)
+10: doTryCatch(return(expr), name, parentenv, handler)
+11: tryCatchOne(expr, names, parentenv, handlers[[1L]])
+12: tryCatchList(expr, classes, parentenv, handlers)
+13: tryCatch({    d <- file.path(raw, rec)    dir.create(d, showWarnings = FALSE, recursive = TRUE)    fs <- unique(s_all$File)    dest <- file.path(d, fs)    got_f <- mapply(function(f, p) fetch(ae_url(rec, f), p),         fs, dest)    if (!all(got_f))         stop(sum(!got_f), " of ", length(fs), " files could not be downloaded, e.g. ",             fs[!got_f][1])    got <- switch(kind, agilent = agilent(dest), affy = affy(dest),         illumina = illumina(dest))    cn <- if (is.null(colnames(got$E)))         rep(NA_character_, ncol(got$E))    else basename(colnames(got$E))    smp <- s_all$Sample[match(cn, s_all$File)]    if (anyNA(smp))         smp <- s_all$Sample[match(basename(dest), s_all$File)]    colnames(got$E) <- smp    E_all <- collapse(got$E, got$map)    lapply(cells, function(cid) {        s <- s_all[Cell_id == cid]        E <- E_all[, s$Sample, drop = FALSE]        dc <- file.path(out, cid)        dir.create(dc, showWarnings = FALSE, recursive = TRUE)        fwrite(data.table(gene = rownames(E), E), file.path(dc,             "values.tsv.gz"), sep = "\t")        fwrite(data.table(Sample = s$Sample, Group = s$Group,             GSM = "", GEO_char = s$Char), file.path(dc, "samples.tsv"),             sep = "\t")        n <- paste0(sum(s$Group == "control"), "v", sum(s$Group ==             "case"))        row <- data.frame(Cell_id = cid, Genes = nrow(E), Example_IDs = paste(head(rownames(E),             3), collapse = ";"), N_data = n, Expected = s$Expected[1],             Source = got$source, Platform = PLATFORM[[kind]],             Range = paste(round(range(E, na.rm = TRUE), 1), collapse = "-"),             Status = if (n == s$Expected[1])                 "ready-values"            else paste0("n differs (", n, ")"), Note = s$Note[1])        saveRDS(row, file.path(dc, "report.rds"))        row    })}, error = function(e) lapply(cells, function(cid) data.frame(Cell_id = cid,     Genes = NA, Example_IDs = "", N_data = "", Expected = s_all[Cell_id ==         cid]$Expected[1], Source = "", Platform = PLATFORM[[kind]],     Range = "", Status = paste("ERROR", conditionMessage(e)),     Note = s_all[Cell_id == cid]$Note[1])))
+14: do_record(r)
+15: FUN(X[[i]], ...)
+16: lapply(unique(A$Record), function(r) {    x <- do_record(r)    for (y in x) message(y$Cell_id, "  ", y$Status, "  ", y$Source)    x})
+An irrecoverable exception occurred. R is aborting now ...
+GSE35210__c1  ERROR duplicate 'row.names' are not allowed  NA genes

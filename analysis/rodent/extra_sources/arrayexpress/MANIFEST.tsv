@@ -1,0 +1,14 @@
+File	Source	Downloaded	MD5_of_source	Note
+E-MTAB-1937.sdrf.txt	https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/937/E-MTAB-1937/Files/E-MTAB-1937.sdrf.txt	2026-11-15	fedf5acc76d929a5c980c8394b87fa50	copied unchanged
+E-MTAB-1937.idf.txt	https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/937/E-MTAB-1937/Files/E-MTAB-1937.idf.txt	2026-11-15	d2b69097cac4cff30f53a5cb3153fcf8	copied unchanged
+E-MTAB-2121.sdrf.txt	https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/121/E-MTAB-2121/Files/E-MTAB-2121.sdrf.txt	2026-11-15	6f873f04ebdc62bf8a199f68c932a6c9	copied unchanged
+E-MTAB-2121.idf.txt	https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/121/E-MTAB-2121/Files/E-MTAB-2121.idf.txt	2026-11-15	2d4f31caec7e4506a266ba200696b25f	copied unchanged
+E-MTAB-6772.sdrf.txt	https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/772/E-MTAB-6772/Files/E-MTAB-6772.sdrf.txt	2026-11-15	1d66ef820586611e66bb2d5034ae1ede	copied unchanged
+E-MTAB-6772.idf.txt	https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/772/E-MTAB-6772/Files/E-MTAB-6772.idf.txt	2026-11-15	31a78fe34be106bc759056a2536ad3fe	copied unchanged
+E-MTAB-5078.sdrf.txt	https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/078/E-MTAB-5078/Files/E-MTAB-5078.sdrf.txt	2026-11-15	53bfcd42b36ce4f3d9fec1e4229cf07b	copied unchanged
+E-MTAB-5078.idf.txt	https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/078/E-MTAB-5078/Files/E-MTAB-5078.idf.txt	2026-11-15	a5ceff539ac47fe7eaf9e22c70359b8d	copied unchanged
+E-MTAB-2067.sdrf.txt	https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/067/E-MTAB-2067/Files/E-MTAB-2067.sdrf.txt	2026-11-15	b66b57a664b50bd85dd4aba1b2867c98	copied unchanged
+E-MTAB-2067.idf.txt	https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/067/E-MTAB-2067/Files/E-MTAB-2067.idf.txt	2026-11-15	33188b04fd3d61dc10ab4a7020dee03d	copied unchanged
+E-MTAB-5078_Processed.txt.gz	https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/078/E-MTAB-5078/Files/Processed.txt	2026-11-15	9121bf4640ee190a574e700f1a0881fc	gzip of the file, content unchanged
+E-MTAB-2067_naive_MA.tsv.gz	https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/067/E-MTAB-2067/Files/naive_Data_MAGE-TAB_APPSw_Ind_learning_2013-11-06T18_30_27Z.xls	2026-11-15	c5c23b11b3958bd77238648ac94e9bd3	columns ids, M_N1-4, A_N1-4, gene_symbol, Name, oligo_type of the .xls, values unchanged ('NA' -> empty)
+AE_samples.tsv	built from the SDRFs by analysis/rodent/C4g_arrayexpress.py --sheet	2026-11-15		samples, groups and files of the 6 cells

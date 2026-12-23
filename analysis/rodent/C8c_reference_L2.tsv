@@ -1,0 +1,7 @@
+Kind	Pairs	Median_rho	Median_abs	Q90_abs	Max_abs
+AD x AD, other tissue	95	0.119	0.124	0.411	0.808
+AD x AD, same tissue	28	0.118	0.133	0.474	0.75
+nicotine x AD, other tissue	167	-0.025	0.091	0.22	0.32
+nicotine x AD, same tissue	42	-0.002	0.068	0.181	0.227
+nicotine x nicotine, other tissue	42	0.042	0.071	0.232	0.294
+nicotine x nicotine, same tissue	4	0.134	0.197	0.229	0.24

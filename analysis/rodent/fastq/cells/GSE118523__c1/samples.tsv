@@ -1,0 +1,13 @@
+Sample	Group	GSM	GEO_char	Runs	Percent_mapped
+GSM3331569	case	GSM3331569	strain: C57Bl/6 || genotype: transgenic (TAU58/2) || age: 10 months || tissue: cortex	SRR7691990;SRR7691991	90.77
+GSM3331573	case	GSM3331573	strain: C57Bl/6 || genotype: transgenic (TAU58/2) || age: 10 months || tissue: cortex	SRR7691998;SRR7691999	89.11
+GSM3331574	case	GSM3331574	strain: C57Bl/6 || genotype: transgenic (TAU58/2) || age: 10 months || tissue: cortex	SRR7692001;SRR7692000	92.7
+GSM3331575	case	GSM3331575	strain: C57Bl/6 || genotype: transgenic (TAU58/2) || age: 3 months || tissue: cortex	SRR7692002;SRR7692003	88.81
+GSM3331576	case	GSM3331576	strain: C57Bl/6 || genotype: transgenic (TAU58/2) || age: 3 months || tissue: cortex	SRR7692004;SRR7692005	89.12
+GSM3331578	case	GSM3331578	strain: C57Bl/6 || genotype: transgenic (TAU58/2) || age: 3 months || tissue: cortex	SRR7692008;SRR7692009	89.27
+GSM3331570	control	GSM3331570	strain: C57Bl/6 || genotype: non-transgenic || age: 10 months || tissue: cortex	SRR7691993;SRR7691992	92.06
+GSM3331571	control	GSM3331571	strain: C57Bl/6 || genotype: non-transgenic || age: 10 months || tissue: cortex	SRR7691994;SRR7691995	89.75
+GSM3331572	control	GSM3331572	strain: C57Bl/6 || genotype: non-transgenic || age: 10 months || tissue: cortex	SRR7691996;SRR7691997	89.75
+GSM3331577	control	GSM3331577	strain: C57Bl/6 || genotype: non-transgenic || age: 3 months || tissue: cortex	SRR7692007;SRR7692006	88.19
+GSM3331579	control	GSM3331579	strain: C57Bl/6 || genotype: non-transgenic || age: 3 months || tissue: cortex	SRR7692010;SRR7692011	89.94
+GSM3331580	control	GSM3331580	strain: C57Bl/6 || genotype: non-transgenic || age: 3 months || tissue: cortex	SRR7692013;SRR7692012	90.44

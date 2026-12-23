@@ -1,0 +1,32 @@
+07:54:27 salmon 1.10.0
+07:54:27 369 samples still to quantify in 60 unfinished cells; this notebook (p123_s5of18): 19
+07:54:43 building salmon index mouse
+07:57:57 index ready mouse
+08:29:26 GSE314159::GSM9382970                    done mapped 85.71% 1096 s  [1/19 samples, 0.6 h]
+08:39:41 GSE346759::GSM10040112                   done mapped 80.35% 609 s  [2/19 samples, 0.8 h]
+To https://github.com/omidiz/AD-STZ-NC.git
+ ! [rejected]        protocol-nd-ad-v1 -> protocol-nd-ad-v1 (fetch first)
+error: failed to push some refs to 'https://github.com/omidiz/AD-STZ-NC.git'
+hint: Updates were rejected because the remote contains work that you do not
+hint: have locally. This is usually caused by another repository pushing to
+hint: the same ref. If you want to integrate the remote changes, use
+hint: 'git pull' before pushing again.
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.
+08:48:56 PRJDB40931::SAMD01872404                 done mapped 85.78% 544 s  [3/19 samples, 0.9 h]
+08:58:40 PRJDB40931::SAMD01872401                 done mapped 85.69% 579 s  [4/19 samples, 1.1 h]
+09:11:44 PRJEB106899::E-MTAB-16551:S7_rTg4510_2M_405 done mapped 89.59% 780 s  [5/19 samples, 1.3 h]
+09:26:01 PRJEB106899::E-MTAB-16551:S5_WT_4M_288   done mapped 92.25% 852 s  [6/19 samples, 1.5 h]
+09:40:26 PRJEB106899::E-MTAB-16551:S3_WT_2M_365   done mapped 88.69% 860 s  [7/19 samples, 1.8 h]
+10:05:34 PRJEB47890::E-MTAB-10985:APP_HP_S19      done mapped 49.43% 1503 s  [8/19 samples, 2.2 h]
+10:38:12 PRJEB47890::E-MTAB-10985:WT_HP_S39       done mapped 45.41% 1953 s  [9/19 samples, 2.7 h]
+11:00:19 PRJEB47890::E-MTAB-10985:P3-3            done mapped 86.23% 1321 s  [10/19 samples, 3.1 h]
+11:25:27 PRJNA1012900::WT_1                       done mapped 77.63% 1501 s  [11/19 samples, 3.5 h]
+11:50:17 PRJNA1012900::WT_3                       done mapped 78.85% 1485 s  [12/19 samples, 3.9 h]
+12:06:59 PRJNA1018595::WG3WT_2                    done mapped 89.48% 997 s  [13/19 samples, 4.2 h]
+12:25:33 PRJNA1036418::5xFAD4                     done mapped 54.86% 1107 s  [14/19 samples, 4.5 h]
+12:33:12 PRJNA1173896::5f-veh-1                   done mapped 93.55% 452 s  [15/19 samples, 4.6 h]
+12:45:12 PRJNA1181514::FAD_12M_B                  done mapped 78.87% 716 s  [16/19 samples, 4.8 h]
+12:58:35 PRJNA1293667::Tau434HIP6mPS19            done mapped 85.96% 798 s  [17/19 samples, 5.1 h]
+13:13:13 PRJNA1293667::Tau448OB3mPS19             done mapped 82.72% 870 s  [18/19 samples, 5.3 h]
+13:29:53 PRJNA1293667::Tau488HIP3mWT              done mapped 84.46% 995 s  [19/19 samples, 5.6 h]
+13:29:57 finished: 19 of 19 samples of this notebook quantified

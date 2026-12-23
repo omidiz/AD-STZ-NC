@@ -1,0 +1,11 @@
+Sample	Group	GSM	GEO_char	Runs	Percent_mapped
+GSM3270018	case	GSM3270018	strain: C57BL/6J || tissue: Medial habenula tissue punch || condition: Long nicotine withdrawal	SRR7518541	93.56
+GSM3270019	case	GSM3270019	strain: C57BL/6J || tissue: Medial habenula tissue punch || condition: Long nicotine withdrawal	SRR7518542	93.09
+GSM3270020	case	GSM3270020	strain: C57BL/6J || tissue: Medial habenula tissue punch || condition: Long nicotine withdrawal	SRR7518543	90.11
+GSM3270021	case	GSM3270021	strain: C57BL/6J || tissue: Medial habenula tissue punch || condition: Long nicotine withdrawal	SRR7518544	92.86
+GSM3270022	case	GSM3270022	strain: C57BL/6J || tissue: Medial habenula tissue punch || condition: Long nicotine withdrawal	SRR7518545	90.74
+GSM3270023	control	GSM3270023	strain: C57BL/6J || tissue: Medial habenula tissue punch || condition: Long tartaric acid control	SRR7518546	91.69
+GSM3270024	control	GSM3270024	strain: C57BL/6J || tissue: Medial habenula tissue punch || condition: Long tartaric acid control	SRR7518547	86.66
+GSM3270025	control	GSM3270025	strain: C57BL/6J || tissue: Medial habenula tissue punch || condition: Long tartaric acid control	SRR7518548	90.88
+GSM3270026	control	GSM3270026	strain: C57BL/6J || tissue: Medial habenula tissue punch || condition: Long tartaric acid control	SRR7518549	91.6
+GSM3270027	control	GSM3270027	strain: C57BL/6J || tissue: Medial habenula tissue punch || condition: Long tartaric acid control	SRR7518550	90.16

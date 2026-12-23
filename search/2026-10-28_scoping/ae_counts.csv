@@ -1,0 +1,4 @@
+stream,database,date_run,filters,count,query
+AE_E_AD_models,ArrayExpress (BioStudies API),2026-10-28 19:07 UTC,all hits; E-GEOD and non-rodent removed afterwards,331,"alzheimer OR alzheimers OR ""APP/PS1"" OR APPswe OR 5xFAD OR 3xTg OR Tg2576 OR ""NL-G-F"" OR P301S OR P301L OR PS19 OR rTg4510 OR tauopathy OR ""amyloid beta"" OR ""beta-amyloid"" OR abeta"
+AE_E2_STZ,ArrayExpress (BioStudies API),2026-10-28 19:07 UTC,all hits; E-GEOD and non-rodent removed afterwards,3,streptozotocin AND (intracerebroventricular OR icv OR alzheimer OR dementia OR hippocampus)
+AE_F_nicotine_smoke,ArrayExpress (BioStudies API),2026-10-28 19:07 UTC,all hits; E-GEOD and non-rodent removed afterwards,533,"nicotine OR tobacco OR ""cigarette smoke"" OR ""tobacco smoke"" OR ""e-cigarette"" OR ""electronic cigarette"" OR vaping"

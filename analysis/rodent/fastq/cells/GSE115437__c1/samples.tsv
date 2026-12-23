@@ -1,0 +1,11 @@
+Sample	Group	GSM	GEO_char	Runs	Percent_mapped
+GSM4430166	case	GSM4430166	tissue: hippocampus || genotype: Hdac1f/f, 5XFAD	SRR11393658	56.28
+GSM4430167	case	GSM4430167	tissue: hippocampus || genotype: Hdac1f/f, 5XFAD	SRR11393659	63.66
+GSM4430168	case	GSM4430168	tissue: hippocampus || genotype: Hdac1f/f, 5XFAD	SRR11393660	61.2
+GSM4430169	case	GSM4430169	tissue: hippocampus || genotype: Hdac1f/f, 5XFAD	SRR11393661	59.02
+GSM4430170	case	GSM4430170	tissue: hippocampus || genotype: Hdac1f/f, 5XFAD	SRR11393662	61.88
+GSM4430171	case	GSM4430171	tissue: hippocampus || genotype: Hdac1f/f, 5XFAD	SRR11393663	63.29
+GSM3178258	control	GSM3178258	tissue: hippocampus || genotype/variation: Hdac1f/f	SRR7275213	56.53
+GSM3178259	control	GSM3178259	tissue: hippocampus || genotype/variation: Hdac1f/f	SRR7275214	62.52
+GSM3178260	control	GSM3178260	tissue: hippocampus || genotype/variation: Hdac1f/f	SRR7275215	63.04
+GSM3178261	control	GSM3178261	tissue: hippocampus || genotype/variation: Hdac1f/f	SRR7275216	61.04

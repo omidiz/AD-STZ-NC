@@ -1,0 +1,58 @@
+18:17:28 salmon 1.10.0
+18:17:29 shard 4/9: GSE115437:HIP, GSE117069:MHb, GSE186414:HIP, PRJNA1521358:VTA, PRJNA1533848:VTA (236 GB)
+18:17:29 7 cells selected, 0 already done, 7 to quantify
+18:17:38 building salmon index mouse
+18:21:07 index ready mouse
+18:46:06 GSE117069::GSM3270017                    done mapped 91.21% 1077 s  [1/62 samples, 0.5 h]
+19:04:40 GSE117069::GSM3270016                    done mapped 91.49% 1113 s  [2/62 samples, 0.8 h]
+19:26:57 GSE117069::GSM3270015                    done mapped 90.18% 1337 s  [3/62 samples, 1.2 h]
+19:44:12 GSE117069::GSM3270014                    done mapped 89.27% 1034 s  [4/62 samples, 1.4 h]
+20:02:31 GSE117069::GSM3270009                    done mapped 90.95% 1099 s  [5/62 samples, 1.8 h]
+20:23:43 GSE117069::GSM3270008                    done mapped 92.25% 1271 s  [6/62 samples, 2.1 h]
+20:44:41 GSE117069::GSM3270007                    done mapped 90.1% 1258 s  [7/62 samples, 2.5 h]
+20:54:58 download retry SRR7518535_1.fastq.gz MD5 mismatch SRR7518535_1.fastq.gz
+20:55:30 download retry SRR7518535_1.fastq.gz MD5 mismatch SRR7518535_1.fastq.gz
+21:01:36 GSE117069::GSM3270006                    done mapped 92.81% 1014 s  [8/62 samples, 2.7 h]
+21:01:42 cell ready: GSE117069__c4 8 samples x 27831 genes
+21:01:46 pushed: FASTQ cell GSE117069__c4 (salmon gene counts, Kaggle)
+21:04:03 download retry SRR7518535_1.fastq.gz MD5 mismatch SRR7518535_1.fastq.gz
+21:12:54 download retry SRR7518535_1.fastq.gz MD5 mismatch SRR7518535_1.fastq.gz
+21:26:29 GSE117069::GSM3270013                    done mapped 92.44% 1483 s  [9/62 samples, 3.2 h]
+21:26:29 GSE117069::GSM3270012                    ERROR download failed: https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR751/005/SRR7518535/SRR7518535_1.fastq.gz mapped %  s  [9/62 samples, 3.2 h]
+21:29:23 download retry SRR7518534_2.fastq.gz MD5 mismatch SRR7518534_2.fastq.gz
+21:29:53 download retry SRR7518534_2.fastq.gz MD5 mismatch SRR7518534_2.fastq.gz
+21:47:54 download retry SRR7518533_1.fastq.gz MD5 mismatch SRR7518533_1.fastq.gz
+21:48:26 download retry SRR7518533_1.fastq.gz MD5 mismatch SRR7518533_1.fastq.gz
+21:53:38 GSE117069::GSM3270011                    done mapped 91.45% 1020 s  [10/62 samples, 3.6 h]
+22:23:36 GSE117069::GSM3270010                    done mapped 93.25% 1140 s  [11/62 samples, 4.1 h]
+22:29:53 download retry SRR40426953_1.fastq.gz MD5 mismatch SRR40426953_1.fastq.gz
+22:30:22 download retry SRR40426953_1.fastq.gz MD5 mismatch SRR40426953_1.fastq.gz
+22:36:58 PRJNA1521358::N3_VTA                     done mapped 90.4% 802 s  [12/62 samples, 4.3 h]
+22:59:48 PRJNA1521358::N4_VTA                     done mapped 91.29% 817 s  [13/62 samples, 4.7 h]
+23:12:28 PRJNA1521358::S1_VTA                     done mapped 89.3% 760 s  [14/62 samples, 4.9 h]
+23:26:54 PRJNA1521358::N5_VTA                     done mapped 89.15% 865 s  [15/62 samples, 5.2 h]
+23:40:43 PRJNA1521358::N1_VTA                     done mapped 89.4% 829 s  [16/62 samples, 5.4 h]
+spots read      : 22,012,360
+reads read      : 44,024,720
+reads written   : 44,024,720
+23:57:39 PRJNA1521358::N2_VTA                     done mapped 89.28% 1016 s  [17/62 samples, 5.7 h]
+00:11:17 PRJNA1521358::S3_VTA                     done mapped 89.64% 818 s  [18/62 samples, 5.9 h]
+00:26:54 PRJNA1521358::S2_VTA                     done mapped 88.17% 936 s  [19/62 samples, 6.2 h]
+00:39:59 PRJNA1521358::S5_VTA                     done mapped 88.75% 784 s  [20/62 samples, 6.4 h]
+00:54:11 PRJNA1521358::S4_VTA                     done mapped 89.46% 852 s  [21/62 samples, 6.6 h]
+00:54:18 cell ready: PRJNA1521358__c1 10 samples x 31265 genes
+00:54:22 pushed: FASTQ cell PRJNA1521358__c1 (salmon gene counts, Kaggle)
+01:22:13 GSE117069::GSM3270023                    done mapped 91.69% 1670 s  [22/62 samples, 7.1 h]
+01:48:51 GSE117069::GSM3270022                    done mapped 90.74% 1598 s  [23/62 samples, 7.5 h]
+02:21:22 GSE117069::GSM3270025                    done mapped 90.88% 1951 s  [24/62 samples, 8.1 h]
+02:33:26 download retry SRR7518542_2.fastq.gz MD5 mismatch SRR7518542_2.fastq.gz
+02:33:58 download retry SRR7518542_2.fastq.gz MD5 mismatch SRR7518542_2.fastq.gz
+02:44:52 GSE117069::GSM3270024                    done mapped 86.66% 1410 s  [25/62 samples, 8.5 h]
+03:27:30 GSE117069::GSM3270018                    done mapped 93.56% 2557 s  [26/62 samples, 9.2 h]
+03:57:24 GSE117069::GSM3270019                    done mapped 93.09% 1794 s  [27/62 samples, 9.7 h]
+04:27:30 GSE117069::GSM3270027                    done mapped 90.16% 1805 s  [28/62 samples, 10.2 h]
+04:27:30 time budget reached: no new downloads
+04:59:02 GSE117069::GSM3270026                    done mapped 91.6% 1891 s  [29/62 samples, 10.7 h]
+05:21:33 GSE117069::GSM3270020                    done mapped 90.11% 1350 s  [30/62 samples, 11.1 h]
+05:21:33 finished: 2 of 7 cells done; still pending: GSE117069__c1, GSE117069__c7, PRJNA1533848__c10, GSE115437__c1, GSE186414__c1
+05:21:36 pushed: FASTQ stage QC (Kaggle)

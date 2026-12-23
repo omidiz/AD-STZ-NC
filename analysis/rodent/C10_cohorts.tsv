@@ -1,0 +1,9 @@
+Family	Cell_id	Role	n	Signature	Genes
+HIPPOCAMPUS	GSE119215__c1	reference	159	mouse__HIP__AD__Amyloid	12749
+HIPPOCAMPUS	GSE168137__c2	test	96	mouse__HIP__AD__Amyloid	16099
+HIPPOCAMPUS	GSE56772__c1	test	76	mouse__HIP__AD__Tau	9517
+HIPPOCAMPUS	GSE90693__c1	test	71	mouse__HIP__AD__Tau	15036
+CORTEX	GSE168137__c1	reference	96	mouse__CTX__AD__Amyloid	16290
+CORTEX	GSE90693__c2	test	70	mouse__CTX__AD__Tau	15057
+CORTEX	GSE197591__c2	test	65	mouse__CTX__AD__Amyloid	15080
+CORTEX	GSE223840__c1	test	64	mouse__CTX__AD__Tau	17907
