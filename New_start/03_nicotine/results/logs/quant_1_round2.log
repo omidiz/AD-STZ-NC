@@ -1,0 +1,5 @@
+08:07:01 STAR index: /kaggle/input/notebooks/omidiz/nic-index-star/star_index/idx | salmon index: /kaggle/input/notebooks/omidiz/nic-index-salmon/salmon_index/idx | GTF: ['/kaggle/input/notebooks/omidiz/nic-index-star/star_index/genes.gtf'] | tx2gene: ['/kaggle/input/notebooks/omidiz/nic-index-salmon/salmon_index/tx2gene.tsv.gz']
+08:07:07 shard 1: 1 samples, 1 to do; budget 11.2 h; 4 CPUs
+08:07:07 SRR40811338 (S2_PFC, PRJNA1533848_PFC_CPP, 5.9 GB)
+09:55:40    SRR40811338 done in 108.4 min (salmon 86.89 %, STAR unique 92.71 %, assigned 78.22 %, IU); push exit 0
+09:55:40 finished: 1 of 1 samples of shard 1 done; left: []; failed in this run: []

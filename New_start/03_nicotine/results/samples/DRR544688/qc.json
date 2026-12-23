@@ -1,0 +1,29 @@
+{
+ "Run": "DRR544688",
+ "Sample": "C6_Male_18days_Saline",
+ "Comparison": "PRJDB17923_mPFC_18d",
+ "Layout": "SINGLE",
+ "Started": "2026-11-18 20:47",
+ "Download_min": 7.9,
+ "Reads_in": 22795909,
+ "Reads_after_fastp": 22769448,
+ "Q30_after": 0.955586,
+ "Duplication": 0.558655,
+ "Adapter_trimmed_reads": 525600,
+ "Fastp_min": 2.8,
+ "Salmon_mapping_rate": 93.6,
+ "Library_type": "SR",
+ "Salmon_min": 6.5,
+ "STAR_unique_pct": 91.0,
+ "STAR_multi_pct": 7.96,
+ "featureCounts_strand": 2,
+ "featureCounts_assigned_pct": 77.57,
+ "featureCounts_assigned": 19533772,
+ "STAR_featureCounts_min": 12.4,
+ "Total_min": 29.5,
+ "Finished": "2026-11-18 21:16",
+ "Versions": {
+  "STAR": "2.7.11b",
+  "salmon": "salmon 1.10.0"
+ }
+}

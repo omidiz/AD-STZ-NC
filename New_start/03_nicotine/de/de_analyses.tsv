@@ -1,0 +1,16 @@
+Analysis	Comparison	Set	Covariates	Leave_out	Note	Tissue
+HIP_CPP	PRJNA1533848_HIP_CPP	main			all male	HIP
+HIP_withdrawal	PRJNA1533848_HIP_withdrawal	main			all male (NW4 kept)	HIP
+PFC_CPP	PRJNA1533848_PFC_CPP	main			all male	PFC
+PFC_withdrawal	PRJNA1533848_PFC_withdrawal	main			all male (NW4 kept)	PFC
+mPFC_18d	PRJDB17923_mPFC_18d	main	sex		3 males + 3 females per group	PFC
+FCX_nicotine	PRJNA1175674_FCX_nicotine	main	pregnancy+flowcell	4053,4060,4063	QC decision a	PFC
+FCX_nicotine_all	PRJNA1175674_FCX_nicotine	sensitivity	pregnancy+flowcell		all samples	PFC
+FCX_smoking	PRJNA1175674_FCX_smoking	main	pregnancy+flowcell	FE1P3,FE3P2	QC decision a	PFC
+FCX_smoking_all	PRJNA1175674_FCX_smoking	sensitivity	pregnancy+flowcell		all samples	PFC
+PFC_WT	PRJNA873087_PFC_WT	main			sex equals group (4 F treated, 4 M control): no sex adjustment possible	PFC
+PFC_DKO	PRJNA873087_PFC_DKO	apart: nicotine within an AD model	sex		PS1/PS2 cDKO	PFC
+HIP_APPPS1	PRJNA342656_HIP_APPPS1	apart: nicotine within an AD model	age		QC decision b: nicotine within each age	HIP
+HIP_APPPS1_7mo	PRJNA342656_HIP_APPPS1	apart: per age		18M+Nic-1,18M+Nic-2,18M+Nic-3,18M-1,18M-2,18M-3	7 months only (3 v 3)	HIP
+HIP_APPPS1_18mo	PRJNA342656_HIP_APPPS1	apart: per age		7M+Nic-1,7M+Nic-2,7M+Nic-3,7M-1,7M-2,7M-3	18 months only (3 v 3)	HIP
+HIP_APPPS1_no7M2	PRJNA342656_HIP_APPPS1	apart: sensitivity	age	7M-2	without 7M-2	HIP

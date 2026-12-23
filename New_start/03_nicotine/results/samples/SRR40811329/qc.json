@@ -1,0 +1,29 @@
+{
+ "Run": "SRR40811329",
+ "Sample": "S4_PFC",
+ "Comparison": "PRJNA1533848_PFC_CPP",
+ "Layout": "PAIRED",
+ "Started": "2026-11-19 03:55",
+ "Download_min": 23.7,
+ "Reads_in": 43961372,
+ "Reads_after_fastp": 43961278,
+ "Q30_after": 0.895376,
+ "Duplication": 0.016317,
+ "Adapter_trimmed_reads": 2336774,
+ "Fastp_min": 5.1,
+ "Salmon_mapping_rate": 87.78,
+ "Library_type": "IU",
+ "Salmon_min": 12.8,
+ "STAR_unique_pct": 93.09,
+ "STAR_multi_pct": 4.9,
+ "featureCounts_strand": 0,
+ "featureCounts_assigned_pct": 79.17,
+ "featureCounts_assigned": 18090147,
+ "STAR_featureCounts_min": 41.5,
+ "Total_min": 83.1,
+ "Finished": "2026-11-19 05:18",
+ "Versions": {
+  "STAR": "2.7.11b",
+  "salmon": "salmon 1.10.0"
+ }
+}

@@ -1,0 +1,25 @@
+run_accession	sample_accession	experiment_accession	sample_alias	sample_title	experiment_title	instrument_model	library_strategy	library_source	library_layout	read_count
+ERR4330636	SAMEA7050406	ERX4277470	8m-WT-TBA42_241_S2	microRNA from hippocampi of mice	Ion Torrent PGM sequencing	Ion Torrent PGM	miRNA-Seq	OTHER	SINGLE	259673
+ERR4330645	SAMEA7050415	ERX4277479	8m-Tg4-42hom-582_S11	microRNA from hippocampi of mice	Ion Torrent PGM sequencing	Ion Torrent PGM	miRNA-Seq	OTHER	SINGLE	351651
+ERR4330648	SAMEA7050419	ERX4277482	3m-WT-650_S14	microRNA from hippocampi of mice	Ion Torrent PGM sequencing	Ion Torrent PGM	miRNA-Seq	OTHER	SINGLE	230795
+ERR4330635	SAMEA7050405	ERX4277469	8m-WT-TBA42_240_S1	microRNA from hippocampi of mice	Ion Torrent PGM sequencing	Ion Torrent PGM	miRNA-Seq	OTHER	SINGLE	327649
+ERR4330638	SAMEA7050408	ERX4277472	8m-WT-5XFAD_837_S4	microRNA from hippocampi of mice	Ion Torrent PGM sequencing	Ion Torrent PGM	miRNA-Seq	OTHER	SINGLE	174201
+ERR4330639	SAMEA7050409	ERX4277473	8m-OW23-55_S5	microRNA from hippocampi of mice	Ion Torrent PGM sequencing	Ion Torrent PGM	miRNA-Seq	OTHER	SINGLE	261091
+ERR4330640	SAMEA7050410	ERX4277474	8m-OW23-56_S6	microRNA from hippocampi of mice	Ion Torrent PGM sequencing	Ion Torrent PGM	miRNA-Seq	OTHER	SINGLE	310124
+ERR4330641	SAMEA7050411	ERX4277475	8m-OW23-57_S7	microRNA from hippocampi of mice	Ion Torrent PGM sequencing	Ion Torrent PGM	miRNA-Seq	OTHER	SINGLE	268366
+ERR4330642	SAMEA7050412	ERX4277476	8m-OW23-58_S8	microRNA from hippocampi of mice	Ion Torrent PGM sequencing	Ion Torrent PGM	miRNA-Seq	OTHER	SINGLE	189588
+ERR4330649	SAMEA7050420	ERX4277483	3m-WT-651_S15	microRNA from hippocampi of mice	Ion Torrent PGM sequencing	Ion Torrent PGM	miRNA-Seq	OTHER	SINGLE	225918
+ERR4330653	SAMEA7050424	ERX4277487	3m-Tg4-42hom-683_S19	microRNA from hippocampi of mice	Ion Torrent PGM sequencing	Ion Torrent PGM	miRNA-Seq	OTHER	SINGLE	137390
+ERR4330646	SAMEA7050416	ERX4277480	8m-Tg4-42hom-583_S12	microRNA from hippocampi of mice	Ion Torrent PGM sequencing	Ion Torrent PGM	miRNA-Seq	OTHER	SINGLE	326249
+ERR4330647	SAMEA7050417	ERX4277481	3m-WT-649_S13	microRNA from hippocampi of mice	Ion Torrent PGM sequencing	Ion Torrent PGM	miRNA-Seq	OTHER	SINGLE	165883
+ERR4330650	SAMEA7050421	ERX4277484	3m-WT-653_S16	microRNA from hippocampi of mice	Ion Torrent PGM sequencing	Ion Torrent PGM	miRNA-Seq	OTHER	SINGLE	138777
+ERR4330651	SAMEA7050422	ERX4277485	3m-Tg4-42hom-569_S17	microRNA from hippocampi of mice	Ion Torrent PGM sequencing	Ion Torrent PGM	miRNA-Seq	OTHER	SINGLE	180432
+ERR4330637	SAMEA7050407	ERX4277471	8m-WT-MAPT_36_S3	microRNA from hippocampi of mice	Ion Torrent PGM sequencing	Ion Torrent PGM	miRNA-Seq	OTHER	SINGLE	292586
+ERR4330644	SAMEA7050414	ERX4277478	8m-Tg4-42hom-579_S10	microRNA from hippocampi of mice	Ion Torrent PGM sequencing	Ion Torrent PGM	miRNA-Seq	OTHER	SINGLE	234879
+ERR4330654	SAMEA7050425	ERX4277488	3m-Tg4-42hom-684_S20	microRNA from hippocampi of mice	Ion Torrent PGM sequencing	Ion Torrent PGM	miRNA-Seq	OTHER	SINGLE	240685
+ERR4330655	SAMEA7050426	ERX4277489	8m-Tg4-42hom-578_S21	microRNA from hippocampi of mice	Ion Torrent PGM sequencing	Ion Torrent PGM	miRNA-Seq	OTHER	SINGLE	262074
+ERR4330658	SAMEA7050429	ERX4277492	8m-Tg4-42hom-583_S24	microRNA from hippocampi of mice	Ion Torrent PGM sequencing	Ion Torrent PGM	miRNA-Seq	OTHER	SINGLE	271473
+ERR4330643	SAMEA7050413	ERX4277477	8m-Tg4-42hom-578_S9	microRNA from hippocampi of mice	Ion Torrent PGM sequencing	Ion Torrent PGM	miRNA-Seq	OTHER	SINGLE	316232
+ERR4330652	SAMEA7050423	ERX4277486	3m-Tg4-42hom-570_S18	microRNA from hippocampi of mice	Ion Torrent PGM sequencing	Ion Torrent PGM	miRNA-Seq	OTHER	SINGLE	200461
+ERR4330656	SAMEA7050427	ERX4277490	8m-Tg4-42hom-579_S22	microRNA from hippocampi of mice	Ion Torrent PGM sequencing	Ion Torrent PGM	miRNA-Seq	OTHER	SINGLE	203377
+ERR4330657	SAMEA7050428	ERX4277491	8m-Tg4-42hom-582_S23	microRNA from hippocampi of mice	Ion Torrent PGM sequencing	Ion Torrent PGM	miRNA-Seq	OTHER	SINGLE	286864

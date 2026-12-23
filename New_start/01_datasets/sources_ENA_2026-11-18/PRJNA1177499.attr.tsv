@@ -1,0 +1,17 @@
+run	sample	name	title	attrs	instrument	strategy
+SRR31110152	SAMN44427283		C57BL/6, nicotine, rep 2	source_name=nucleus accumbens; tissue=nucleus accumbens; geo_loc_name=missing; collection_date=missing	Illumina NovaSeq 6000	RNA-Seq
+SRR31110156	SAMN44427287		C57BL/6, caffeine, rep 2	source_name=nucleus accumbens; tissue=nucleus accumbens; geo_loc_name=missing; collection_date=missing	Illumina NovaSeq 6000	RNA-Seq
+SRR31110153	SAMN44427284		C57BL/6, nicotine, rep 1	source_name=nucleus accumbens; tissue=nucleus accumbens; geo_loc_name=missing; collection_date=missing	Illumina NovaSeq 6000	RNA-Seq
+SRR31110158	SAMN44427289		C57BL/6, arecoline, rep 4	source_name=nucleus accumbens; tissue=nucleus accumbens; geo_loc_name=missing; collection_date=missing	Illumina NovaSeq 6000	RNA-Seq
+SRR31110162	SAMN44427293		C57BL/6, saline, rep 4	source_name=nucleus accumbens; tissue=nucleus accumbens; geo_loc_name=missing; collection_date=missing	Illumina NovaSeq 6000	RNA-Seq
+SRR31110165	SAMN44427296		C57BL/6, saline, rep 1	source_name=nucleus accumbens; tissue=nucleus accumbens; geo_loc_name=missing; collection_date=missing	Illumina NovaSeq 6000	RNA-Seq
+SRR31110157	SAMN44427288		C57BL/6, caffeine, rep 1	source_name=nucleus accumbens; tissue=nucleus accumbens; geo_loc_name=missing; collection_date=missing	Illumina NovaSeq 6000	RNA-Seq
+SRR31110164	SAMN44427295		C57BL/6, saline, rep 2	source_name=nucleus accumbens; tissue=nucleus accumbens; geo_loc_name=missing; collection_date=missing	Illumina NovaSeq 6000	RNA-Seq
+SRR31110151	SAMN44427282		C57BL/6, nicotine, rep 3	source_name=nucleus accumbens; tissue=nucleus accumbens; geo_loc_name=missing; collection_date=missing	Illumina NovaSeq 6000	RNA-Seq
+SRR31110159	SAMN44427290		C57BL/6, arecoline, rep 3	source_name=nucleus accumbens; tissue=nucleus accumbens; geo_loc_name=missing; collection_date=missing	Illumina NovaSeq 6000	RNA-Seq
+SRR31110160	SAMN44427291		C57BL/6, arecoline, rep 2	source_name=nucleus accumbens; tissue=nucleus accumbens; geo_loc_name=missing; collection_date=missing	Illumina NovaSeq 6000	RNA-Seq
+SRR31110150	SAMN44427281		C57BL/6, nicotine, rep 4	source_name=nucleus accumbens; tissue=nucleus accumbens; geo_loc_name=missing; collection_date=missing	Illumina NovaSeq 6000	RNA-Seq
+SRR31110154	SAMN44427285		C57BL/6, caffeine, rep 4	source_name=nucleus accumbens; tissue=nucleus accumbens; geo_loc_name=missing; collection_date=missing	Illumina NovaSeq 6000	RNA-Seq
+SRR31110155	SAMN44427286		C57BL/6, caffeine, rep 3	source_name=nucleus accumbens; tissue=nucleus accumbens; geo_loc_name=missing; collection_date=missing	Illumina NovaSeq 6000	RNA-Seq
+SRR31110161	SAMN44427292		C57BL/6, arecoline, rep 1	source_name=nucleus accumbens; tissue=nucleus accumbens; geo_loc_name=missing; collection_date=missing	Illumina NovaSeq 6000	RNA-Seq
+SRR31110163	SAMN44427294		C57BL/6, saline, rep 3	source_name=nucleus accumbens; tissue=nucleus accumbens; geo_loc_name=missing; collection_date=missing	Illumina NovaSeq 6000	RNA-Seq

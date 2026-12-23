@@ -1,0 +1,2 @@
+21:01:15 STAR index: /kaggle/input/datasets/omidiz/nic-index-star-d/star_index/idx | salmon index: None | GTF: ['/kaggle/input/datasets/omidiz/nic-index-star-d/star_index/genes.gtf'] | tx2gene: ['/kaggle/temp/AD-STZ-NC/New_start/03_nicotine/results/tx2gene.tsv.gz']
+21:01:15 an index is missing: add the two index outputs or datasets as Input (Add Input)

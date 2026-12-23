@@ -1,0 +1,152 @@
+PFC_CPP            featurecounts  DESeq2     2 DEG | limma-voom     0 DEG | ~ group
+PFC_withdrawal     featurecounts  DESeq2     0 DEG | limma-voom     0 DEG | ~ group
+HIP_withdrawal     featurecounts  DESeq2     0 DEG | limma-voom     0 DEG | ~ group
+HIP_CPP            featurecounts  DESeq2     0 DEG | limma-voom     0 DEG | ~ group
+mPFC_18d           featurecounts  DESeq2     3 DEG | limma-voom     0 DEG | ~ sex + group
+FCX_nicotine_all   featurecounts  DESeq2     0 DEG | limma-voom     0 DEG | ~ pregnancy + flowcell + group
+FCX_nicotine       featurecounts  DESeq2     0 DEG | limma-voom     0 DEG | ~ pregnancy + flowcell + group
+FCX_smoking        featurecounts  DESeq2     0 DEG | limma-voom     0 DEG | ~ pregnancy + flowcell + group
+PFC_DKO            featurecounts  DESeq2    58 DEG | limma-voom    12 DEG | ~ sex + group
+PFC_WT             featurecounts  DESeq2   132 DEG | limma-voom    66 DEG | ~ group
+FCX_smoking_all    featurecounts  DESeq2     0 DEG | limma-voom     0 DEG | ~ pregnancy + flowcell + group
+HIP_APPPS1         featurecounts  DESeq2    36 DEG | limma-voom     2 DEG | ~ age + group
+HIP_APPPS1_18mo    featurecounts  DESeq2    53 DEG | limma-voom     8 DEG | ~ group
+HIP_APPPS1_no7M2   featurecounts  DESeq2    56 DEG | limma-voom     0 DEG | ~ age + group
+HIP_APPPS1_7mo     featurecounts  DESeq2    87 DEG | limma-voom     1 DEG | ~ group
+HIP_CPP            salmon         DESeq2     0 DEG | limma-voom     0 DEG | ~ group
+PFC_CPP            salmon         DESeq2     1 DEG | limma-voom     0 DEG | ~ group
+PFC_withdrawal     salmon         DESeq2     5 DEG | limma-voom     0 DEG | ~ group
+HIP_withdrawal     salmon         DESeq2     2 DEG | limma-voom     2 DEG | ~ group
+mPFC_18d           salmon         DESeq2     3 DEG | limma-voom     0 DEG | ~ sex + group
+FCX_nicotine_all   salmon         DESeq2     0 DEG | limma-voom     0 DEG | ~ pregnancy + flowcell + group
+FCX_smoking        salmon         DESeq2     1 DEG | limma-voom     0 DEG | ~ pregnancy + flowcell + group
+FCX_nicotine       salmon         DESeq2     0 DEG | limma-voom     0 DEG | ~ pregnancy + flowcell + group
+PFC_DKO            salmon         DESeq2    54 DEG | limma-voom     4 DEG | ~ sex + group
+FCX_smoking_all    salmon         DESeq2     0 DEG | limma-voom     0 DEG | ~ pregnancy + flowcell + group
+PFC_WT             salmon         DESeq2   131 DEG | limma-voom    39 DEG | ~ group
+HIP_APPPS1         salmon         DESeq2    37 DEG | limma-voom     1 DEG | ~ age + group
+HIP_APPPS1_7mo     salmon         DESeq2    80 DEG | limma-voom     1 DEG | ~ group
+HIP_APPPS1_no7M2   salmon         DESeq2    54 DEG | limma-voom     0 DEG | ~ age + group
+HIP_APPPS1_18mo    salmon         DESeq2    62 DEG | limma-voom    11 DEG | ~ group
+         Analysis        Counts     Method n_treated n_control
+          HIP_CPP featurecounts     DESeq2         5         5
+          HIP_CPP featurecounts limma-voom         5         5
+          HIP_CPP        salmon     DESeq2         5         5
+          HIP_CPP        salmon limma-voom         5         5
+   HIP_withdrawal featurecounts     DESeq2         5         6
+   HIP_withdrawal featurecounts limma-voom         5         6
+   HIP_withdrawal        salmon     DESeq2         5         6
+   HIP_withdrawal        salmon limma-voom         5         6
+          PFC_CPP featurecounts     DESeq2         5         5
+          PFC_CPP featurecounts limma-voom         5         5
+          PFC_CPP        salmon     DESeq2         5         5
+          PFC_CPP        salmon limma-voom         5         5
+   PFC_withdrawal featurecounts     DESeq2         5         6
+   PFC_withdrawal featurecounts limma-voom         5         6
+   PFC_withdrawal        salmon     DESeq2         5         6
+   PFC_withdrawal        salmon limma-voom         5         6
+         mPFC_18d featurecounts     DESeq2         6         6
+         mPFC_18d featurecounts limma-voom         6         6
+         mPFC_18d        salmon     DESeq2         6         6
+         mPFC_18d        salmon limma-voom         6         6
+     FCX_nicotine featurecounts     DESeq2        12         8
+     FCX_nicotine featurecounts limma-voom        12         8
+     FCX_nicotine        salmon     DESeq2        12         8
+     FCX_nicotine        salmon limma-voom        12         8
+ FCX_nicotine_all featurecounts     DESeq2        12        11
+ FCX_nicotine_all featurecounts limma-voom        12        11
+ FCX_nicotine_all        salmon     DESeq2        12        11
+ FCX_nicotine_all        salmon limma-voom        12        11
+      FCX_smoking featurecounts     DESeq2        10        12
+      FCX_smoking featurecounts limma-voom        10        12
+      FCX_smoking        salmon     DESeq2        10        12
+      FCX_smoking        salmon limma-voom        10        12
+  FCX_smoking_all featurecounts     DESeq2        12        12
+  FCX_smoking_all featurecounts limma-voom        12        12
+  FCX_smoking_all        salmon     DESeq2        12        12
+  FCX_smoking_all        salmon limma-voom        12        12
+           PFC_WT featurecounts     DESeq2         4         4
+           PFC_WT featurecounts limma-voom         4         4
+           PFC_WT        salmon     DESeq2         4         4
+           PFC_WT        salmon limma-voom         4         4
+          PFC_DKO featurecounts     DESeq2         3         4
+          PFC_DKO featurecounts limma-voom         3         4
+          PFC_DKO        salmon     DESeq2         3         4
+          PFC_DKO        salmon limma-voom         3         4
+       HIP_APPPS1 featurecounts     DESeq2         6         6
+       HIP_APPPS1 featurecounts limma-voom         6         6
+       HIP_APPPS1        salmon     DESeq2         6         6
+       HIP_APPPS1        salmon limma-voom         6         6
+   HIP_APPPS1_7mo featurecounts     DESeq2         3         3
+   HIP_APPPS1_7mo featurecounts limma-voom         3         3
+   HIP_APPPS1_7mo        salmon     DESeq2         3         3
+   HIP_APPPS1_7mo        salmon limma-voom         3         3
+  HIP_APPPS1_18mo featurecounts     DESeq2         3         3
+  HIP_APPPS1_18mo featurecounts limma-voom         3         3
+  HIP_APPPS1_18mo        salmon     DESeq2         3         3
+  HIP_APPPS1_18mo        salmon limma-voom         3         3
+ HIP_APPPS1_no7M2 featurecounts     DESeq2         6         5
+ HIP_APPPS1_no7M2 featurecounts limma-voom         6         5
+ HIP_APPPS1_no7M2        salmon     DESeq2         6         5
+ HIP_APPPS1_no7M2        salmon limma-voom         6         5
+    Covariates_used Genes_tested DEG_FDR05 Up Down
+                           16670         0  0    0
+                           16670         0  0    0
+                           15918         0  0    0
+                           15918         0  0    0
+                           16861         0  0    0
+                           16861         0  0    0
+                           16072         2  2    0
+                           16072         2  2    0
+                           16714         2  0    2
+                           16714         0  0    0
+                           15899         1  0    1
+                           15899         0  0    0
+                           16820         0  0    0
+                           16820         0  0    0
+                           15957         5  1    4
+                           15957         0  0    0
+                sex        15120         3  3    0
+                sex        15120         0  0    0
+                sex        15378         3  3    0
+                sex        15378         0  0    0
+ pregnancy+flowcell        16920         0  0    0
+ pregnancy+flowcell        16920         0  0    0
+ pregnancy+flowcell        16621         0  0    0
+ pregnancy+flowcell        16621         0  0    0
+ pregnancy+flowcell        16682         0  0    0
+ pregnancy+flowcell        16682         0  0    0
+ pregnancy+flowcell        16415         0  0    0
+ pregnancy+flowcell        16415         0  0    0
+ pregnancy+flowcell        16454         0  0    0
+ pregnancy+flowcell        16454         0  0    0
+ pregnancy+flowcell        16221         1  1    0
+ pregnancy+flowcell        16221         0  0    0
+ pregnancy+flowcell        16397         0  0    0
+ pregnancy+flowcell        16397         0  0    0
+ pregnancy+flowcell        16144         0  0    0
+ pregnancy+flowcell        16144         0  0    0
+                           16174       132 76   56
+                           16174        66 32   34
+                           15900       131 77   54
+                           15900        39 19   20
+                sex        16766        58 36   22
+                sex        16766        12 10    2
+                sex        16454        54 34   20
+                sex        16454         4  1    3
+                age        17898        36 22   14
+                age        17898         2  2    0
+                age        17104        37 25   12
+                age        17104         1  1    0
+                           17435        87 41   46
+                           17435         1  1    0
+                           17074        80 41   39
+                           17074         1  1    0
+                           18154        53 31   22
+                           18154         8  5    3
+                           17126        62 40   22
+                           17126        11  7    4
+                age        18158        56 36   20
+                age        18158         0  0    0
+                age        17316        54 38   16
+                age        17316         0  0    0

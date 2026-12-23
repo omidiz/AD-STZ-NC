@@ -1,0 +1,29 @@
+{
+ "Run": "SRR31063084",
+ "Sample": "FE3P3",
+ "Comparison": "PRJNA1175674_FCX_smoking",
+ "Layout": "PAIRED",
+ "Started": "2026-11-18 22:02",
+ "Download_min": 27.2,
+ "Reads_in": 71585200,
+ "Reads_after_fastp": 69935760,
+ "Q30_after": 0.942128,
+ "Duplication": 0.1595,
+ "Adapter_trimmed_reads": 26972883,
+ "Fastp_min": 5.8,
+ "Salmon_mapping_rate": 91.29,
+ "Library_type": "ISR",
+ "Salmon_min": 12.8,
+ "STAR_unique_pct": 89.86,
+ "STAR_multi_pct": 7.16,
+ "featureCounts_strand": 2,
+ "featureCounts_assigned_pct": 79.08,
+ "featureCounts_assigned": 29232168,
+ "STAR_featureCounts_min": 44.0,
+ "Total_min": 89.9,
+ "Finished": "2026-11-18 23:32",
+ "Versions": {
+  "STAR": "2.7.11b",
+  "salmon": "salmon 1.10.0"
+ }
+}

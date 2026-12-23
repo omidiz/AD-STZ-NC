@@ -1,0 +1,20 @@
+run	sample	name	title	attrs	instrument	strategy
+SRR10744462	SAMN13642234		Nic-free_rep2	source_name=Cerebral Microvessel; strain=C57BL/6; treatment=Nicotine-free Electronic cigarette exposure; tissue=Cerebral Microvessel; replicate=2	Illumina HiSeq 2000	RNA-Seq
+SRR10744463	SAMN13642233		Nic-free_rep3	source_name=Cerebral Microvessel; strain=C57BL/6; treatment=Nicotine-free Electronic cigarette exposure; tissue=Cerebral Microvessel; replicate=3	Illumina HiSeq 2000	RNA-Seq
+SRR10744466	SAMN13642230		Nic_rep2	source_name=Cerebral Microvessel; strain=C57BL/6; treatment=Nicotine Electronic cigarette exposure; tissue=Cerebral Microvessel; replicate=2	Illumina HiSeq 2000	RNA-Seq
+SRR10744467	SAMN13642229		Nic_rep3	source_name=Cerebral Microvessel; strain=C57BL/6; treatment=Nicotine Electronic cigarette exposure; tissue=Cerebral Microvessel; replicate=3	Illumina HiSeq 2000	RNA-Seq
+SRR10744468	SAMN13642228		air_rep1	source_name=Cerebral Microvessel; strain=C57BL/6; treatment=room air exposure; tissue=Cerebral Microvessel; replicate=1	Illumina HiSeq 2000	RNA-Seq
+SRR10744457	SAMN13642239		Room-air_rep1	source_name=Cerebral Microvessel; strain=C57BL/6; treatment=room air exposure; tissue=Cerebral Microvessel; replicate=1	Illumina HiSeq 2000	RNA-Seq
+SRR10744459	SAMN13642237		Room-air_rep3	source_name=Cerebral Microvessel; strain=C57BL/6; treatment=room air exposure; tissue=Cerebral Microvessel; replicate=3	Illumina HiSeq 2000	RNA-Seq
+SRR10744461	SAMN13642235		Nic-free_rep1	source_name=Cerebral Microvessel; strain=C57BL/6; treatment=Nicotine-free Electronic cigarette exposure; tissue=Cerebral Microvessel; replicate=1	Illumina HiSeq 2000	RNA-Seq
+SRR10744472	SAMN13642224		smoke_rep1	source_name=Cerebral Microvessel; strain=C57BL/6; treatment=smoke exposure; tissue=Cerebral Microvessel; replicate=1	Illumina HiSeq 2000	RNA-Seq
+SRR10744458	SAMN13642238		Room-air_rep2	source_name=Cerebral Microvessel; strain=C57BL/6; treatment=room air exposure; tissue=Cerebral Microvessel; replicate=2	Illumina HiSeq 2000	RNA-Seq
+SRR10744465	SAMN13642231		Nic_rep1	source_name=Cerebral Microvessel; strain=C57BL/6; treatment=Nicotine Electronic cigarette exposure; tissue=Cerebral Microvessel; replicate=1	Illumina HiSeq 2000	RNA-Seq
+SRR10744471	SAMN13642225		air_rep4	source_name=Cerebral Microvessel; strain=C57BL/6; treatment=room air exposure; tissue=Cerebral Microvessel; replicate=4	Illumina HiSeq 2000	RNA-Seq
+SRR10744460	SAMN13642236		Room-air_rep4	source_name=Cerebral Microvessel; strain=C57BL/6; treatment=room air exposure; tissue=Cerebral Microvessel; replicate=4	Illumina HiSeq 2000	RNA-Seq
+SRR10744464	SAMN13642232		Nic-free_rep4	source_name=Cerebral Microvessel; strain=C57BL/6; treatment=Nicotine-free Electronic cigarette exposure; tissue=Cerebral Microvessel; replicate=4	Illumina HiSeq 2000	RNA-Seq
+SRR10744470	SAMN13642226		air_rep3	source_name=Cerebral Microvessel; strain=C57BL/6; treatment=room air exposure; tissue=Cerebral Microvessel; replicate=3	Illumina HiSeq 2000	RNA-Seq
+SRR10744474	SAMN13642222		smoke_rep3	source_name=Cerebral Microvessel; strain=C57BL/6; treatment=smoke exposure; tissue=Cerebral Microvessel; replicate=3	Illumina HiSeq 2000	RNA-Seq
+SRR10744469	SAMN13642227		air_rep2	source_name=Cerebral Microvessel; strain=C57BL/6; treatment=room air exposure; tissue=Cerebral Microvessel; replicate=2	Illumina HiSeq 2000	RNA-Seq
+SRR10744473	SAMN13642223		smoke_rep2	source_name=Cerebral Microvessel; strain=C57BL/6; treatment=smoke exposure; tissue=Cerebral Microvessel; replicate=2	Illumina HiSeq 2000	RNA-Seq
+SRR10744475	SAMN13642221		smoke_rep4	source_name=Cerebral Microvessel; strain=C57BL/6; treatment=smoke exposure; tissue=Cerebral Microvessel; replicate=4	Illumina HiSeq 2000	RNA-Seq

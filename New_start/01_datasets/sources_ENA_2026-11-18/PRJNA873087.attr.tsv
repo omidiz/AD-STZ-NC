@@ -1,0 +1,16 @@
+run	sample	name	title	attrs	instrument	strategy
+SRR21187841	SAMN30480400		DKO-B-4	source_name=brain; tissue=brain; genotype=PS1/PS2 DKO; treatment=water; geo_loc_name=missing; collection_date=missing	Illumina NovaSeq 6000	RNA-Seq
+SRR21187847	SAMN30480406		DKO-N-1	source_name=brain; tissue=brain; genotype=PS1/PS2 DKO; treatment=nicotine; geo_loc_name=missing; collection_date=missing	Illumina NovaSeq 6000	RNA-Seq
+SRR21187848	SAMN30480407		WT-B-4	source_name=brain; tissue=brain; genotype=wildtype C57BL6/J; treatment=water; geo_loc_name=missing; collection_date=missing	Illumina NovaSeq 6000	RNA-Seq
+SRR21187853	SAMN30480412		WT-N-3	source_name=brain; tissue=brain; genotype=wildtype C57BL6/J; treatment=nicotine; geo_loc_name=missing; collection_date=missing	Illumina NovaSeq 6000	RNA-Seq
+SRR21187842	SAMN30480401		DKO-B-3	source_name=brain; tissue=brain; genotype=PS1/PS2 DKO; treatment=water; geo_loc_name=missing; collection_date=missing	Illumina NovaSeq 6000	RNA-Seq
+SRR21187844	SAMN30480403		DKO-B-1	source_name=brain; tissue=brain; genotype=PS1/PS2 DKO; treatment=water; geo_loc_name=missing; collection_date=missing	Illumina NovaSeq 6000	RNA-Seq
+SRR21187851	SAMN30480410		WT-B-1	source_name=brain; tissue=brain; genotype=wildtype C57BL6/J; treatment=water; geo_loc_name=missing; collection_date=missing	Illumina NovaSeq 6000	RNA-Seq
+SRR21187852	SAMN30480411		WT-N-4	source_name=brain; tissue=brain; genotype=wildtype C57BL6/J; treatment=nicotine; geo_loc_name=missing; collection_date=missing	Illumina NovaSeq 6000	RNA-Seq
+SRR21187854	SAMN30480413		WT-N-2	source_name=brain; tissue=brain; genotype=wildtype C57BL6/J; treatment=nicotine; geo_loc_name=missing; collection_date=missing	Illumina NovaSeq 6000	RNA-Seq
+SRR21187843	SAMN30480402		DKO-B-2	source_name=brain; tissue=brain; genotype=PS1/PS2 DKO; treatment=water; geo_loc_name=missing; collection_date=missing	Illumina NovaSeq 6000	RNA-Seq
+SRR21187849	SAMN30480408		WT-B-3	source_name=brain; tissue=brain; genotype=wildtype C57BL6/J; treatment=water; geo_loc_name=missing; collection_date=missing	Illumina NovaSeq 6000	RNA-Seq
+SRR21187850	SAMN30480409		WT-B-2	source_name=brain; tissue=brain; genotype=wildtype C57BL6/J; treatment=water; geo_loc_name=missing; collection_date=missing	Illumina NovaSeq 6000	RNA-Seq
+SRR21187855	SAMN30480414		WT-N-1	source_name=brain; tissue=brain; genotype=wildtype C57BL6/J; treatment=nicotine; geo_loc_name=missing; collection_date=missing	Illumina NovaSeq 6000	RNA-Seq
+SRR21187845	SAMN30480404		DKO-N-3	source_name=brain; tissue=brain; genotype=PS1/PS2 DKO; treatment=nicotine; geo_loc_name=missing; collection_date=missing	Illumina NovaSeq 6000	RNA-Seq
+SRR21187846	SAMN30480405		DKO-N-2	source_name=brain; tissue=brain; genotype=PS1/PS2 DKO; treatment=nicotine; geo_loc_name=missing; collection_date=missing	Illumina NovaSeq 6000	RNA-Seq

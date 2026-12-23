@@ -1,0 +1,14 @@
+20:47:19 STAR index: /kaggle/input/notebooks/omidiz/nic-index-star/star_index/idx | salmon index: /kaggle/input/notebooks/omidiz/nic-index-salmon/salmon_index/idx | GTF: ['/kaggle/input/notebooks/omidiz/nic-index-star/star_index/genes.gtf'] | tx2gene: ['/kaggle/input/notebooks/omidiz/nic-index-salmon/salmon_index/tx2gene.tsv.gz']
+20:47:21 shard 2: 7 samples, 7 to do; budget 11.2 h; 4 CPUs
+20:47:21 DRR544688 (C6_Male_18days_Saline, PRJDB17923_mPFC_18d, 1.2 GB)
+21:16:55    DRR544688 done in 29.5 min (salmon 93.6 %, STAR unique 91.0 %, assigned 77.57 %, SR); push exit 0
+21:16:55 SRR21187853 (WT-N-3, PRJNA873087_PFC_WT, 2.6 GB)
+22:30:24    SRR21187853 done in 73.4 min (salmon 89.8 %, STAR unique 93.13 %, assigned 80.63 %, ISR); push exit 0
+22:30:24 SRR31063074 (FC41, PRJNA1175674_FCX_smoking, 4.5 GB)
+00:18:58    SRR31063074 done in 108.4 min (salmon 91.04 %, STAR unique 86.09 %, assigned 77.04 %, ISR); push exit 0
+00:18:58 SRR31063179 (FE1P3, PRJNA1175674_FCX_smoking, 5.1 GB)
+02:24:22    SRR31063179 done in 125.3 min (salmon 90.31 %, STAR unique 92.12 %, assigned 81.01 %, ISR); push exit 0
+02:24:22 SRR31063261 (4044, PRJNA1175674_FCX_nicotine, 8.0 GB)
+05:18:59    SRR31063261 done in 174.5 min (salmon 92.19 %, STAR unique 90.81 %, assigned 78.51 %, ISR); push exit 0
+05:18:59 time budget reached (8.5 h used): SRR40811302 and later samples left for the next run
+05:18:59 finished: 5 of 7 samples of shard 2 done; left: ['SRR40811302', 'SRR40811313']; failed in this run: []

@@ -1,0 +1,143 @@
+Species	Project	Section	Sample	Accession	Platform
+Mus musculus	PRJNA1533848	CPP – HIP	N1_HIP	SRR40811395	Illumina NovaSeq 6000
+Mus musculus	PRJNA1533848	CPP – PFC	N1_PFC	SRR40811378	Illumina NovaSeq 6000
+Mus musculus	PRJNA1533848	CPP – HIP	N2_HIP	SRR40811345	Illumina NovaSeq 6000
+Mus musculus	PRJNA1533848	CPP – PFC	N2_PFC	SRR40811334	Illumina NovaSeq 6000
+Mus musculus	PRJNA1533848	CPP – HIP	N3_HIP	SRR40811301	Illumina NovaSeq 6000
+Mus musculus	PRJNA1533848	CPP – PFC	N3_PFC	SRR40811394	Illumina NovaSeq 6000
+Mus musculus	PRJNA1533848	CPP – HIP	N4_HIP	SRR40811385	Illumina NovaSeq 6000
+Mus musculus	PRJNA1533848	CPP – PFC	N4_PFC	SRR40811384	Illumina NovaSeq 6000
+Mus musculus	PRJNA1533848	CPP – HIP	N5_HIP	SRR40811381	Illumina NovaSeq 6000
+Mus musculus	PRJNA1533848	CPP – PFC	N5_PFC	SRR40811380	Illumina NovaSeq 6000
+Mus musculus	PRJNA1533848	CPP – HIP	S1_HIP	SRR40811343	Illumina NovaSeq 6000
+Mus musculus	PRJNA1533848	CPP – PFC	S1_PFC	SRR40811342	Illumina NovaSeq 6000
+Mus musculus	PRJNA1533848	CPP – HIP	S2_HIP	SRR40811339	Illumina NovaSeq 6000
+Mus musculus	PRJNA1533848	CPP – PFC	S2_PFC	SRR40811338	Illumina NovaSeq 6000
+Mus musculus	PRJNA1533848	CPP – HIP	S3_HIP	SRR40811335	Illumina NovaSeq 6000
+Mus musculus	PRJNA1533848	CPP – PFC	S3_PFC	SRR40811333	Illumina NovaSeq 6000
+Mus musculus	PRJNA1533848	CPP – HIP	S4_HIP	SRR40811330	Illumina NovaSeq 6000
+Mus musculus	PRJNA1533848	CPP – PFC	S4_PFC	SRR40811329	Illumina NovaSeq 6000
+Mus musculus	PRJNA1533848	CPP – HIP	S5_HIP	SRR40811326	Illumina NovaSeq 6000
+Mus musculus	PRJNA1533848	CPP – PFC	S5_PFC	SRR40811325	Illumina NovaSeq 6000
+Mus musculus	PRJNA1533848	Withdrawal – HIP	NW1_HIP	SRR40811376	Illumina NovaSeq 6000
+Mus musculus	PRJNA1533848	Withdrawal – PFC	NW1_PFC	SRR40811374	Illumina NovaSeq 6000
+Mus musculus	PRJNA1533848	Withdrawal – HIP	NW2_HIP	SRR40811370	Illumina NovaSeq 6000
+Mus musculus	PRJNA1533848	Withdrawal – PFC	NW2_PFC	SRR40811368	Illumina NovaSeq 6000
+Mus musculus	PRJNA1533848	Withdrawal – HIP	NW3_HIP	SRR40811363	Illumina NovaSeq 6000
+Mus musculus	PRJNA1533848	Withdrawal – PFC	NW3_PFC	SRR40811361	Illumina NovaSeq 6000
+Mus musculus	PRJNA1533848	Withdrawal – HIP	NW4_HIP	SRR40811357	Illumina NovaSeq 6000
+Mus musculus	PRJNA1533848	Withdrawal – PFC	NW4_PFC	SRR40811354	Illumina NovaSeq 6000
+Mus musculus	PRJNA1533848	Withdrawal – HIP	NW5_HIP	SRR40811350	Illumina NovaSeq 6000
+Mus musculus	PRJNA1533848	Withdrawal – PFC	NW5_PFC	SRR40811348	Illumina NovaSeq 6000
+Mus musculus	PRJNA1533848	Withdrawal – HIP	SW1_HIP	SRR40811321	Illumina NovaSeq 6000
+Mus musculus	PRJNA1533848	Withdrawal – PFC	SW1_PFC	SRR40811319	Illumina NovaSeq 6000
+Mus musculus	PRJNA1533848	Withdrawal – HIP	SW2_HIP	SRR40811315	Illumina NovaSeq 6000
+Mus musculus	PRJNA1533848	Withdrawal – PFC	SW2_PFC	SRR40811313	Illumina NovaSeq 6000
+Mus musculus	PRJNA1533848	Withdrawal – HIP	SW3_HIP	SRR40811308	Illumina NovaSeq 6000
+Mus musculus	PRJNA1533848	Withdrawal – PFC	SW3_PFC	SRR40811306	Illumina NovaSeq 6000
+Mus musculus	PRJNA1533848	Withdrawal – HIP	SW4_HIP	SRR40811302	Illumina NovaSeq 6000
+Mus musculus	PRJNA1533848	Withdrawal – PFC	SW4_PFC	SRR40811299	Illumina NovaSeq 6000
+Mus musculus	PRJNA1533848	Withdrawal – HIP	SW5_HIP	SRR40811295	Illumina NovaSeq 6000
+Mus musculus	PRJNA1533848	Withdrawal – PFC	SW5_PFC	SRR40811293	Illumina NovaSeq 6000
+Mus musculus	PRJNA1533848	Withdrawal – HIP	SW6_HIP	SRR40811392	Illumina NovaSeq 6000
+Mus musculus	PRJNA1533848	Withdrawal – PFC	SW6_PFC	SRR40811390	Illumina NovaSeq 6000
+Mus musculus	PRJDB17923	3 days	A1_Male_3days_Nicotine	DRR544671	Illumina NovaSeq 6000
+Mus musculus	PRJDB17923	18 days	C1_Male_18days_Nicotine	DRR544683	Illumina NovaSeq 6000
+Mus musculus	PRJDB17923	3 days	A2_Male_3days_Nicotine	DRR544672	Illumina NovaSeq 6000
+Mus musculus	PRJDB17923	18 days	C2_Male_18days_Nicotine	DRR544684	Illumina NovaSeq 6000
+Mus musculus	PRJDB17923	3 days	A4_Male_3days_Nicotine	DRR544674	Illumina NovaSeq 6000
+Mus musculus	PRJDB17923	18 days	C5_Male_18days_Nicotine	DRR544687	Illumina NovaSeq 6000
+Mus musculus	PRJDB17923	3 days	B1_Female_3days_Nicotine	DRR544677	Illumina NovaSeq 6000
+Mus musculus	PRJDB17923	18 days	D1_Female_18days_Nicotine	DRR544689	Illumina NovaSeq 6000
+Mus musculus	PRJDB17923	3 days	B3_Female_3days_Nicotine	DRR544679	Illumina NovaSeq 6000
+Mus musculus	PRJDB17923	18 days	D2_Female_18days_Nicotine	DRR544690	Illumina NovaSeq 6000
+Mus musculus	PRJDB17923	3 days	B4_Female_3days_Nicotine	DRR544680	Illumina NovaSeq 6000
+Mus musculus	PRJDB17923	18 days	D5_Female_18days_Nicotine	DRR544693	Illumina NovaSeq 6000
+Mus musculus	PRJDB17923	3 days	A3_Male_3days_Saline	DRR544673	Illumina NovaSeq 6000
+Mus musculus	PRJDB17923	18 days	C3_Male_18days_Saline	DRR544685	Illumina NovaSeq 6000
+Mus musculus	PRJDB17923	3 days	A5_Male_3days_Saline	DRR544675	Illumina NovaSeq 6000
+Mus musculus	PRJDB17923	18 days	C4_Male_18days_Saline	DRR544686	Illumina NovaSeq 6000
+Mus musculus	PRJDB17923	3 days	A6_Male_3days_Saline	DRR544676	Illumina NovaSeq 6000
+Mus musculus	PRJDB17923	18 days	C6_Male_18days_Saline	DRR544688	Illumina NovaSeq 6000
+Mus musculus	PRJDB17923	3 days	B2_Female_3days_Saline	DRR544678	Illumina NovaSeq 6000
+Mus musculus	PRJDB17923	18 days	D3_Female_18days_Saline	DRR544691	Illumina NovaSeq 6000
+Mus musculus	PRJDB17923	3 days	B5_Female_3days_Saline	DRR544681	Illumina NovaSeq 6000
+Mus musculus	PRJDB17923	18 days	D4_Female_18days_Saline	DRR544692	Illumina NovaSeq 6000
+Mus musculus	PRJDB17923	3 days	B6_Female_3days_Saline	DRR544682	Illumina NovaSeq 6000
+Mus musculus	PRJDB17923	18 days	D6_Female_18days_Saline	DRR544694	Illumina NovaSeq 6000
+Mus musculus	PRJNA1175674	Nicotine-exposure	2914	SRR31063231	Illumina NovaSeq 6000
+Mus musculus	PRJNA1175674	Smoking-exposure	FE1P1	SRR31063180	Illumina NovaSeq 6000
+Mus musculus	PRJNA1175674	Nicotine-exposure	4045	SRR31063260	Illumina NovaSeq 6000
+Mus musculus	PRJNA1175674	Smoking-exposure	FE1P2	SRR31063206	Illumina NovaSeq 6000
+Mus musculus	PRJNA1175674	Nicotine-exposure	4047	SRR31063160	Illumina NovaSeq 6000
+Mus musculus	PRJNA1175674	Smoking-exposure	FE1P3	SRR31063179	Illumina NovaSeq 6000
+Mus musculus	PRJNA1175674	Nicotine-exposure	4048	SRR31063258	Illumina NovaSeq 6000
+Mus musculus	PRJNA1175674	Smoking-exposure	FE2P1	SRR31063223	Illumina NovaSeq 6000
+Mus musculus	PRJNA1175674	Nicotine-exposure	4049	SRR31063111	Illumina NovaSeq 6000
+Mus musculus	PRJNA1175674	Smoking-exposure	FE2P2	SRR31063086	Illumina NovaSeq 6000
+Mus musculus	PRJNA1175674	Nicotine-exposure	4054	SRR31063178	Illumina NovaSeq 6000
+Mus musculus	PRJNA1175674	Smoking-exposure	FE3P1	SRR31063174	Illumina NovaSeq 6000
+Mus musculus	PRJNA1175674	Nicotine-exposure	4055	SRR31063177	Illumina NovaSeq 6000
+Mus musculus	PRJNA1175674	Smoking-exposure	FE3P2	SRR31063173	Illumina NovaSeq 6000
+Mus musculus	PRJNA1175674	Nicotine-exposure	4056	SRR31063110	Illumina NovaSeq 6000
+Mus musculus	PRJNA1175674	Smoking-exposure	FE3P3	SRR31063084	Illumina NovaSeq 6000
+Mus musculus	PRJNA1175674	Nicotine-exposure	4057	SRR31063109	Illumina NovaSeq 6000
+Mus musculus	PRJNA1175674	Smoking-exposure	FE41	SRR31063083	Illumina NovaSeq 6000
+Mus musculus	PRJNA1175674	Nicotine-exposure	4065	SRR31063106	Illumina NovaSeq 6000
+Mus musculus	PRJNA1175674	Smoking-exposure	FE42	SRR31063171	Illumina NovaSeq 6000
+Mus musculus	PRJNA1175674	Nicotine-exposure	4066	SRR31063105	Illumina NovaSeq 6000
+Mus musculus	PRJNA1175674	Smoking-exposure	FE43	SRR31063082	Illumina NovaSeq 6000
+Mus musculus	PRJNA1175674	Nicotine-exposure	4067	SRR31063131	Illumina NovaSeq 6000
+Mus musculus	PRJNA1175674	Smoking-exposure	FE44	SRR31063081	Illumina NovaSeq 6000
+Mus musculus	PRJNA1175674	Nicotine-exposure	4042	SRR31063161	Illumina NovaSeq 6000
+Mus musculus	PRJNA1175674	Smoking-exposure	FC1P1	SRR31063064	Illumina NovaSeq 6000
+Mus musculus	PRJNA1175674	Nicotine-exposure	4043	SRR31063262	Illumina NovaSeq 6000
+Mus musculus	PRJNA1175674	Smoking-exposure	FC1P2	SRR31063130	Illumina NovaSeq 6000
+Mus musculus	PRJNA1175674	Nicotine-exposure	4044	SRR31063261	Illumina NovaSeq 6000
+Mus musculus	PRJNA1175674	Smoking-exposure	FC1P3	SRR31063062	Illumina NovaSeq 6000
+Mus musculus	PRJNA1175674	Nicotine-exposure	4046	SRR31063259	Illumina NovaSeq 6000
+Mus musculus	PRJNA1175674	Smoking-exposure	FC2P1	SRR31063061	Illumina NovaSeq 6000
+Mus musculus	PRJNA1175674	Nicotine-exposure	4050	SRR31063159	Illumina NovaSeq 6000
+Mus musculus	PRJNA1175674	Smoking-exposure	FC2P2	SRR31063129	Illumina NovaSeq 6000
+Mus musculus	PRJNA1175674	Nicotine-exposure	4052	SRR31063136	Illumina NovaSeq 6000
+Mus musculus	PRJNA1175674	Smoking-exposure	FC2P3	SRR31063060	Illumina NovaSeq 6000
+Mus musculus	PRJNA1175674	Nicotine-exposure	4053	SRR31063135	Illumina NovaSeq 6000
+Mus musculus	PRJNA1175674	Smoking-exposure	FC2P4	SRR31063182	Illumina NovaSeq 6000
+Mus musculus	PRJNA1175674	Nicotine-exposure	4058	SRR31063134	Illumina NovaSeq 6000
+Mus musculus	PRJNA1175674	Smoking-exposure	FC31	SRR31063088	Illumina NovaSeq 6000
+Mus musculus	PRJNA1175674	Nicotine-exposure	4059	SRR31063108	Illumina NovaSeq 6000
+Mus musculus	PRJNA1175674	Smoking-exposure	FC32	SRR31063087	Illumina NovaSeq 6000
+Mus musculus	PRJNA1175674	Nicotine-exposure	4060	SRR31063107	Illumina NovaSeq 6000
+Mus musculus	PRJNA1175674	Smoking-exposure	FC41	SRR31063074	Illumina NovaSeq 6000
+Mus musculus	PRJNA1175674	Nicotine-exposure	4063	SRR31063132	Illumina NovaSeq 6000
+Mus musculus	PRJNA1175674	Smoking-exposure	FC42	SRR31063181	Illumina NovaSeq 6000
+Mus musculus	PRJNA1175674	Smoking-exposure	FC43	SRR31063073	Illumina NovaSeq 6000
+Mus musculus	PRJNA342656	Early-stage AD (7 mo)	7M+Nic-1	SRR4238598	Illumina HiSeq 2000
+Mus musculus	PRJNA342656	Late-stage AD (18 mo)	18M+Nic-1	SRR4238607	Illumina HiSeq 2000
+Mus musculus	PRJNA342656	Early-stage AD (7 mo)	7M+Nic-2	SRR4238602	Illumina HiSeq 2000
+Mus musculus	PRJNA342656	Late-stage AD (18 mo)	18M+Nic-2	SRR4238603	Illumina HiSeq 2000
+Mus musculus	PRJNA342656	Early-stage AD (7 mo)	7M+Nic-3	SRR4238601	Illumina HiSeq 2000
+Mus musculus	PRJNA342656	Late-stage AD (18 mo)	18M+Nic-3	SRR4238608	Illumina HiSeq 2000
+Mus musculus	PRJNA342656	Early-stage AD (7 mo)	7M-1	SRR4238596	Illumina HiSeq 2000
+Mus musculus	PRJNA342656	Late-stage AD (18 mo)	18M-1	SRR4238604	Illumina HiSeq 2000
+Mus musculus	PRJNA342656	Early-stage AD (7 mo)	7M-2	SRR4238599	Illumina HiSeq 2000
+Mus musculus	PRJNA342656	Late-stage AD (18 mo)	18M-2	SRR4238605	Illumina HiSeq 2000
+Mus musculus	PRJNA342656	Early-stage AD (7 mo)	7M-3	SRR4238600	Illumina HiSeq 2000
+Mus musculus	PRJNA342656	Late-stage AD (18 mo)	18M-3	SRR4238606	Illumina HiSeq 2000
+Mus musculus	PRJNA873087	Wild type (N = nicotine, B = water)	WT-N-1	SRR21187855	Illumina NovaSeq 6000
+Mus musculus	PRJNA873087	PS1/PS2 DKO (N = nicotine, B = water)	DKO-N-1	SRR21187847	Illumina NovaSeq 6000
+Mus musculus	PRJNA873087	Wild type (N = nicotine, B = water)	WT-N-2	SRR21187854	Illumina NovaSeq 6000
+Mus musculus	PRJNA873087	PS1/PS2 DKO (N = nicotine, B = water)	DKO-N-2	SRR21187846	Illumina NovaSeq 6000
+Mus musculus	PRJNA873087	Wild type (N = nicotine, B = water)	WT-N-3	SRR21187853	Illumina NovaSeq 6000
+Mus musculus	PRJNA873087	PS1/PS2 DKO (N = nicotine, B = water)	DKO-N-3	SRR21187845	Illumina NovaSeq 6000
+Mus musculus	PRJNA873087	Wild type (N = nicotine, B = water)	WT-N-4	SRR21187852	Illumina NovaSeq 6000
+Mus musculus	PRJNA873087	Wild type (N = nicotine, B = water)	WT-B-1	SRR21187851	Illumina NovaSeq 6000
+Mus musculus	PRJNA873087	PS1/PS2 DKO (N = nicotine, B = water)	DKO-B-1	SRR21187844	Illumina NovaSeq 6000
+Mus musculus	PRJNA873087	Wild type (N = nicotine, B = water)	WT-B-2	SRR21187850	Illumina NovaSeq 6000
+Mus musculus	PRJNA873087	PS1/PS2 DKO (N = nicotine, B = water)	DKO-B-2	SRR21187843	Illumina NovaSeq 6000
+Mus musculus	PRJNA873087	Wild type (N = nicotine, B = water)	WT-B-3	SRR21187849	Illumina NovaSeq 6000
+Mus musculus	PRJNA873087	PS1/PS2 DKO (N = nicotine, B = water)	DKO-B-3	SRR21187842	Illumina NovaSeq 6000
+Mus musculus	PRJNA873087	Wild type (N = nicotine, B = water)	WT-B-4	SRR21187848	Illumina NovaSeq 6000
+Mus musculus	PRJNA873087	PS1/PS2 DKO (N = nicotine, B = water)	DKO-B-4	SRR21187841	Illumina NovaSeq 6000
+Mus musculus	eLife 24771		8 nicotine animals	Supplementary file 1	جدول ppm ضمیمهٔ مقاله
+Mus musculus	eLife 24771		7 control animals	Supplementary file 1	جدول ppm ضمیمهٔ مقاله
