@@ -151,7 +151,7 @@ def geo_rows(samples, cur, ser):
                 "gsms": {x["GSM"] for x in L}, "smoking_keys": ser.get(g, {}).get("smoking_keys", "")}
         if S["current"] + S["ever"] >= 2 and S["never"] + S["non"] >= 2:
             sm.append(dict(base, current=S["current"], never=S["never"], non_smoker=S["non"], former=S["former"], ever_smoker_unclear=S["ever"],
-                           smoking_from_text=sum(x["smoking_source"] == "text" for x in L), coded_unclear_or_conflict=S["coded_unclear"] + S["conflict"],
+                           smoking_from_text=sum(x["smoking_source"] in ("text", "value") for x in L), coded_unclear_or_conflict=S["coded_unclear"] + S["conflict"],
                            current_in_controls=pair[("current", "control")], nonsmokers_in_controls=nonsm("control"),
                            current_in_AD=pair[("current", "AD")], nonsmokers_in_AD=nonsm("AD")))
         if D["AD"] >= 2 and D["control"] >= 2:

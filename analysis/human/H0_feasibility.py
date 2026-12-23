@@ -17,7 +17,7 @@ before any cohort is used.
 Run (Kaggle or any machine with internet), from the repository root:   python analysis/human/H0_feasibility.py
 Outputs (commit): analysis/human/H0_streams.tsv, H0_series.tsv.gz, H0_samples.tsv.gz, H0_cells.tsv.gz, H0_fields.tsv.gz, H0_gate_smoking.tsv,
                   H0_gate_AD.tsv and H0_summary.txt."""
-import collections, datetime, gzip, json, os, re, sys, time, urllib.parse, urllib.request
+import csv, collections, datetime, gzip, json, os, re, sys, time, urllib.parse, urllib.request
 from concurrent.futures import ThreadPoolExecutor
 
 HERE = os.path.dirname(os.path.abspath(__file__)) + "/"
@@ -180,13 +180,23 @@ def smoke_cat(key, val, values=()):
 
 
 SMOKE_TEXT = [("never", r"never[- ]?smok"), ("former", r"\b(ex|former)[- ]?smok"), ("non", r"\bnon[- ]?smok"), ("current", r"\bcurrent[- ]?smok|\bsmokers?\b")]
+SMOKE_TEXT_VALUE = SMOKE_TEXT[:3] + [("non", r"\bno[- ]smok|not smok"), ("current", r"\bcurrent[- ]?smok|\bsmokers?\b|\bsmoking\b|^cigarettes?$")]
 
 
 def smoke_sample(ch, kv, text):
     """Smoking category of a sample and where it came from ('field', 'text' or ''). ch: characteristics; kv: key -> values in the series."""
     sm = [(k, v) for k, v in ch if K_SMOKE.search(k)]
     if not sm:
-        for cat, rx in SMOKE_TEXT:  # no smoking field: the sample's own title, source or description (fix of 2026-12-23)
+        # no smoking key: first the VALUES of the other characteristics, e.g. 'cohort: Severe asthma, smoking' (GSE69683), 'diagnosis: Never
+        # Smoker' (GSE56768), 'subject type: Smoker Controls' (GSE54837), 'variable-condition: nonsmoking' (GSE220113) (fix of 2026-12-23, stage 2)
+        for k, v in ch:
+            if re.search(r"smok|cigarette", v, re.I):
+                if SMOKE_OTHER_EXPOSURE.search(v) or re.search(r"e-?cig|vap|heated tobacco", v, re.I):
+                    return "exposure_other", "value"
+                for cat, rx in SMOKE_TEXT_VALUE:
+                    if re.search(rx, v, re.I):
+                        return cat, "value"
+        for cat, rx in SMOKE_TEXT:  # then the sample's own title, source or description (fix of 2026-12-23)
             if re.search(rx, text, re.I):
                 return cat, "text"
         return "none", ""
@@ -245,8 +255,12 @@ def tissue_of(ch, source):
     tk = [(k, v) for k, v in ch if K_TISSUE.search(k) and not K_SMOKE.search(k)
           and not re.search(r"bank|institut|site|center|centre|sort|left|right|hemisphere|\bside\b|location|lef\b", k)
           and not re.fullmatch(r"[-\d.,\s]*|na|n/a|", v.lower())]
-    return (next((v for k, v in tk if re.search(r"region|area", k)), "") or next((v for k, v in tk if "tissue" in k), "")
-            or next((v for k, v in tk), "") or source)
+    tis = (next((v for k, v in tk if re.search(r"region|area", k)), "") or next((v for k, v in tk if "tissue" in k), "")
+           or next((v for k, v in tk), "") or source)
+    # blood with a separate cell-type field (e.g. GSE220113 tissue 'peripheral blood', cell type 'B cells'): keep the cell type (stage 2 fix)
+    cell = next((v for k, v in ch if re.search(r"cell.?type|cell", k) and re.search(r"pbmc|mononuclear|monocyte|lymphocyte|\b[tb].?cells?\b|"
+                 r"\bcd\d|neutrophil|\bnk\b|leu[ck]ocyte|granulocyte|macrophage", v, re.I)), "")
+    return f"{tis} / {cell}" if cell and cell.lower() not in tis.lower() and re.search(r"blood", tis, re.I) else tis
 
 
 def describe(s, kv=None):
@@ -263,6 +277,10 @@ def describe(s, kv=None):
     vals = [("AD" if v.strip().upper() == "A" else "control" if v.strip().upper() == "N" else v)
             if re.fullmatch(r"disease|disease status|disease state|diagnosis", k) else v for k, v in dg]
     dcat = diag_cat(" | ".join(vals)) if dg else diag_cat(f"{s['title']} | {s['source']}")
+    if dcat == "other" and dg:  # the diagnosis fields say nothing usable: the title and source (e.g. GSE243292 'Brain, Alzheimer's Disease, sample 8')
+        t = diag_cat(f"{s['title']} | {s['source']}")
+        if t != "other":
+            dcat = t
     if dcat == "other":  # CDR alone: 0 = control, 0.5 = MCI, >= 1 = dementia (AD to be checked by hand)
         m = next((v for k, v in dg if re.search(r"\bcdr\b|clinical dementia rating", k)), None) or \
             next((x.group(1) for x in [re.search(r"\bcdr:?\s*([\d.]+)", dtext)] if x), None)
@@ -298,6 +316,15 @@ def main():
         streams.append((st, n, len(recs), len(keep), q)); print(f"{st}: {n} samples ({len(recs)} retrieved) in {len(per)} series; {len(keep)} series with >= {MIN_GSM[st]} matched samples", flush=True)
     for g in KNOWN:
         found[g].add("known")
+    # stage 2 (S2a search completion): new GEO accessions from Europe PMC, Expression Atlas, OmicsDI, SuperSeries links and the rodent hand-over
+    xf = HERE + "stage2/S2_extra_accessions.tsv"
+    if os.path.exists(xf):
+        with open(xf) as h:
+            xs = [r["accession"] for r in csv.DictReader(h, delimiter="\t") if r["feed"] == "H0" and re.fullmatch(r"GSE\d+", r["accession"])]
+        for g in xs:
+            found[g].add("S2a")
+        streams.append(("S2a_extra_accessions", len(xs), len(xs), len(xs), "stage2/S2_extra_accessions.tsv (feed = H0)"))
+        print(f"S2a extra accessions: {len(xs)}", flush=True)
     todo = sorted(found)
     print(f"series to read: {len(todo)}", flush=True)
 
@@ -337,7 +364,7 @@ def main():
                            "smoking_keys": "; ".join(sm_keys)[:120], "current": c_sm["current"], "never": c_sm["never"], "non": c_sm["non"], "former": c_sm["former"],
                            "ever": c_sm["ever"], "smoking_coded_unclear": c_sm["coded_unclear"], "smoking_conflict": c_sm["conflict"],
                            "smoking_numeric": c_sm["numeric"], "smoking_missing": c_sm["missing"], "smoking_exposure_other": c_sm["exposure_other"],
-                           "smoking_other": c_sm["other"], "no_smoking_field": c_sm["none"], "smoking_from_text": sum(1 for d in D if d[5] == "text"),
+                           "smoking_other": c_sm["other"], "no_smoking_field": c_sm["none"], "smoking_from_text": sum(1 for d in D if d[5] in ("text", "value")),
                            "AD": c_d["AD"], "MCI": c_d["MCI"], "control": c_d["control"], "other_disease": c_d["other_disease"], "AD_mixed": c_d["AD_mixed"],
                            "ambiguous": c_d["ambiguous"], "pathology_only": c_d["pathology_only"], "diag_other": c_d["other"],
                            "pubmed": i.get("pubmed", ""), "pdat": i.get("pdat", ""), "status": err or "ok"})

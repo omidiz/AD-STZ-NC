@@ -1,0 +1,251 @@
+id	decision	code	reason
+GSE69683	UNC		U-BIOPRED blood: smoking in the 'cohort' value (severe asthma smoking v non-smoking; healthy non-smoking); asthma study (STUDYFOCUS); read again by H0 after the value-text fix
+GSE56768	UNC		COPD study (whole blood / isolated cells / stimulated blood): 'diagnosis: Smoker' v 'Never Smoker' (only 5-12 never smokers); read again by H0 after the value-text fix
+GSE56767	UNC		COPD study (whole blood / isolated cells / stimulated blood): 'diagnosis: Smoker' v 'Never Smoker' (only 5-12 never smokers); read again by H0 after the value-text fix
+GSE56766	UNC		COPD study (whole blood / isolated cells / stimulated blood): 'diagnosis: Smoker' v 'Never Smoker' (only 5-12 never smokers); read again by H0 after the value-text fix
+GSE54837	UNC		COPD exacerbation study: 'Smoker Controls' (84) v 'Non-smoker Controls' (6) in blood and sputum; read again by H0
+GSE220113	UNC		B cells: 'variable-condition: smoking' (18) v 'nonsmoking' (17); smoking study; read again by H0
+GSE13850	UNC		B lymphocytes of postmenopausal smokers and non-smokers (osteoporosis); 20 v 20; read again by H0
+GSE223736	UNC		blood and sputum of cigarette smokers v e-cigarette users v non-users (46); read again by H0
+GSE12585	UNC		light v heavy smokers only (no non-smokers): SMK-INT stratum at most; HX06 for current v never
+GSE12587	UNC		light v heavy smokers only (no non-smokers): SMK-INT stratum at most; HX06 for current v never
+GSE328687	UNC		switch from cigarettes to heated tobacco products (Japan Tobacco Inc.: TOBACCO flag); continuing smokers v switchers; check for a never-smoker arm
+GSE329249	UNC		switch from cigarettes to heated tobacco products (Japan Tobacco Inc.: TOBACCO flag); continuing smokers v switchers; check for a never-smoker arm
+GSE240656	UNC		COPD or air-pollution cohort; smoking status may be in the paper only
+GSE76705	UNC		COPD or air-pollution cohort; smoking status may be in the paper only
+GSE83864	UNC		COPD or air-pollution cohort; smoking status may be in the paper only
+GSE133513	UNC		COPD or air-pollution cohort; smoking status may be in the paper only
+GSE23919	EXCL	HX06	all participants are non-smokers (sample description)
+GSE53232	EXCL	HX11	smoking named only as an inclusion criterion or covariate in the protocol text; no sample-level label
+GSE124534	EXCL	HX11	smoking named only as an inclusion criterion or covariate in the protocol text; no sample-level label
+GSE6751	EXCL	HX11	smoking named only as an inclusion criterion or covariate in the protocol text; no sample-level label
+GSE207901	EXCL	HX11	smoking named only as an inclusion criterion or covariate in the protocol text; no sample-level label
+GSE311255	EXCL	HX11	smoking named only as an inclusion criterion or covariate in the protocol text; no sample-level label
+GSE75670	EXCL	HX11	smoking named only as an inclusion criterion or covariate in the protocol text; no sample-level label
+GSE201543	EXCL	HX11	smoking named only as an inclusion criterion or covariate in the protocol text; no sample-level label
+GSE208194	EXCL	HX11	smoking named only as an inclusion criterion or covariate in the protocol text; no sample-level label
+GSE10590	EXCL	HX07	olive-oil nutrigenomics: one value '3 smokers + 3 non-smokers' for all samples; no sample-level label; 9 samples
+GSE74548	EXCL	HX09	DNA methylation
+GSE318669	EXCL	HX09	DNA methylation
+GSE110027	EXCL	HX03	cigarette-smoke, e-cigarette vapour or nicotine exposure in vitro
+GSE263814	EXCL	HX03	cigarette-smoke, e-cigarette vapour or nicotine exposure in vitro
+GSE12586	EXCL	HX03	cigarette-smoke, e-cigarette vapour or nicotine exposure in vitro
+GSE56398	EXCL	HX03	cigarette-smoke, e-cigarette vapour or nicotine exposure in vitro
+GSE114837	EXCL	HX07	2 samples
+GSE127711	UNC		Niculescu memory biomarker blood cohort (734): psychiatric patients with memory scores; check for AD / MCI labels or diagnosis groups
+GSE150693	UNC		blood AD / MCI / dementia series without a parsed label; read the sample fields and paper
+GSE167559	UNC		blood AD / MCI / dementia series without a parsed label; read the sample fields and paper
+GSE87005	UNC		blood AD / MCI / dementia series without a parsed label; read the sample fields and paper
+GSE155700	UNC		blood AD / MCI / dementia series without a parsed label; read the sample fields and paper
+GSE291605	UNC		AD labels in the 'pre-manifest Alzheimer's disease' field or in the sample title; read again by H0 after the title fix
+GSE243292	UNC		AD labels in the 'pre-manifest Alzheimer's disease' field or in the sample title; read again by H0 after the title fix
+GSE249315	UNC		human brain (or CSF/blood) series on AD without a parsed AD/control label; labels may be in titles, other fields or the paper
+GSE104705	UNC		human brain (or CSF/blood) series on AD without a parsed AD/control label; labels may be in titles, other fields or the paper
+GSE104704	UNC		human brain (or CSF/blood) series on AD without a parsed AD/control label; labels may be in titles, other fields or the paper
+GSE268599	UNC		human brain (or CSF/blood) series on AD without a parsed AD/control label; labels may be in titles, other fields or the paper
+GSE288856	UNC		human brain (or CSF/blood) series on AD without a parsed AD/control label; labels may be in titles, other fields or the paper
+GSE144254	UNC		human brain (or CSF/blood) series on AD without a parsed AD/control label; labels may be in titles, other fields or the paper
+GSE110298	UNC		human brain (or CSF/blood) series on AD without a parsed AD/control label; labels may be in titles, other fields or the paper
+GSE263079	UNC		human brain (or CSF/blood) series on AD without a parsed AD/control label; labels may be in titles, other fields or the paper
+GSE263038	UNC		human brain (or CSF/blood) series on AD without a parsed AD/control label; labels may be in titles, other fields or the paper
+GSE308007	UNC		human brain (or CSF/blood) series on AD without a parsed AD/control label; labels may be in titles, other fields or the paper
+GSE327021	UNC		human brain (or CSF/blood) series on AD without a parsed AD/control label; labels may be in titles, other fields or the paper
+GSE287651	UNC		human brain (or CSF/blood) series on AD without a parsed AD/control label; labels may be in titles, other fields or the paper
+GSE287652	UNC		human brain (or CSF/blood) series on AD without a parsed AD/control label; labels may be in titles, other fields or the paper
+GSE184942	UNC		human brain (or CSF/blood) series on AD without a parsed AD/control label; labels may be in titles, other fields or the paper
+GSE318818	UNC		human brain (or CSF/blood) series on AD without a parsed AD/control label; labels may be in titles, other fields or the paper
+GSE233387	UNC		human brain (or CSF/blood) series on AD without a parsed AD/control label; labels may be in titles, other fields or the paper
+GSE293791	UNC		human brain (or CSF/blood) series on AD without a parsed AD/control label; labels may be in titles, other fields or the paper
+GSE226624	UNC		human brain (or CSF/blood) series on AD without a parsed AD/control label; labels may be in titles, other fields or the paper
+GSE153807	UNC		human brain (or CSF/blood) series on AD without a parsed AD/control label; labels may be in titles, other fields or the paper
+GSE66333	UNC		human brain (or CSF/blood) series on AD without a parsed AD/control label; labels may be in titles, other fields or the paper
+GSE214417	UNC		human brain (or CSF/blood) series on AD without a parsed AD/control label; labels may be in titles, other fields or the paper
+GSE63501	UNC		human brain (or CSF/blood) series on AD without a parsed AD/control label; labels may be in titles, other fields or the paper
+GSE292141	UNC		human brain (or CSF/blood) series on AD without a parsed AD/control label; labels may be in titles, other fields or the paper
+GSE189139	UNC		other substance use (alcohol, opioids, methamphetamine) without a parsed label: possible S1 records
+GSE182321	UNC		other substance use (alcohol, opioids, methamphetamine) without a parsed label: possible S1 records
+GSE336954	UNC		other substance use (alcohol, opioids, methamphetamine) without a parsed label: possible S1 records
+GSE277313	UNC		other substance use (alcohol, opioids, methamphetamine) without a parsed label: possible S1 records
+GSE240457	UNC		other substance use (alcohol, opioids, methamphetamine) without a parsed label: possible S1 records
+GSE127871	UNC		other substance use (alcohol, opioids, methamphetamine) without a parsed label: possible S1 records
+GSE273630	UNC		other substance use (alcohol, opioids, methamphetamine) without a parsed label: possible S1 records
+GSE59206	UNC		other substance use (alcohol, opioids, methamphetamine) without a parsed label: possible S1 records
+GSE269335	UNC		blood series found by the smoking stream (smoking named in the series text); check sample fields and paper
+GSE269478	UNC		blood series found by the smoking stream (smoking named in the series text); check sample fields and paper
+GSE180082	UNC		blood series found by the smoking stream (smoking named in the series text); check sample fields and paper
+GSE350329	UNC		blood series found by the smoking stream (smoking named in the series text); check sample fields and paper
+GSE350676	UNC		blood series found by the smoking stream (smoking named in the series text); check sample fields and paper
+GSE114620	UNC		blood series found by the smoking stream (smoking named in the series text); check sample fields and paper
+GSE309247	UNC		blood series found by the smoking stream (smoking named in the series text); check sample fields and paper
+GSE250254	UNC		blood series found by the smoking stream (smoking named in the series text); check sample fields and paper
+GSE13985	UNC		blood series found by the smoking stream (smoking named in the series text); check sample fields and paper
+GSE268499	UNC		blood series found by the smoking stream (smoking named in the series text); check sample fields and paper
+GSE60491	EXCL	HX02	off topic: no AD and no smoking contrast in the study design (personality, love, rest, swimming, diet, mindfulness, HIV/HCV, asthma in children, lung-cancer miRNA, vasospasm)
+GSE102689	EXCL	HX02	off topic: no AD and no smoking contrast in the study design (personality, love, rest, swimming, diet, mindfulness, HIV/HCV, asthma in children, lung-cancer miRNA, vasospasm)
+GSE7883	EXCL	HX02	off topic: no AD and no smoking contrast in the study design (personality, love, rest, swimming, diet, mindfulness, HIV/HCV, asthma in children, lung-cancer miRNA, vasospasm)
+GSE5237	EXCL	HX02	off topic: no AD and no smoking contrast in the study design (personality, love, rest, swimming, diet, mindfulness, HIV/HCV, asthma in children, lung-cancer miRNA, vasospasm)
+GSE61225	EXCL	HX02	off topic: no AD and no smoking contrast in the study design (personality, love, rest, swimming, diet, mindfulness, HIV/HCV, asthma in children, lung-cancer miRNA, vasospasm)
+GSE141674	EXCL	HX02	off topic: no AD and no smoking contrast in the study design (personality, love, rest, swimming, diet, mindfulness, HIV/HCV, asthma in children, lung-cancer miRNA, vasospasm)
+GSE108215	EXCL	HX02	off topic: no AD and no smoking contrast in the study design (personality, love, rest, swimming, diet, mindfulness, HIV/HCV, asthma in children, lung-cancer miRNA, vasospasm)
+GSE351605	EXCL	HX02	off topic: no AD and no smoking contrast in the study design (personality, love, rest, swimming, diet, mindfulness, HIV/HCV, asthma in children, lung-cancer miRNA, vasospasm)
+GSE58348	EXCL	HX02	off topic: no AD and no smoking contrast in the study design (personality, love, rest, swimming, diet, mindfulness, HIV/HCV, asthma in children, lung-cancer miRNA, vasospasm)
+GSE58349	EXCL	HX02	off topic: no AD and no smoking contrast in the study design (personality, love, rest, swimming, diet, mindfulness, HIV/HCV, asthma in children, lung-cancer miRNA, vasospasm)
+GSE58364	EXCL	HX02	off topic: no AD and no smoking contrast in the study design (personality, love, rest, swimming, diet, mindfulness, HIV/HCV, asthma in children, lung-cancer miRNA, vasospasm)
+GSE38542	EXCL	HX02	off topic: no AD and no smoking contrast in the study design (personality, love, rest, swimming, diet, mindfulness, HIV/HCV, asthma in children, lung-cancer miRNA, vasospasm)
+GSE244036	EXCL	HX02	off topic: no AD and no smoking contrast in the study design (personality, love, rest, swimming, diet, mindfulness, HIV/HCV, asthma in children, lung-cancer miRNA, vasospasm)
+GSE240757	EXCL	HX02	off topic: no AD and no smoking contrast in the study design (personality, love, rest, swimming, diet, mindfulness, HIV/HCV, asthma in children, lung-cancer miRNA, vasospasm)
+GSE240758	EXCL	HX02	off topic: no AD and no smoking contrast in the study design (personality, love, rest, swimming, diet, mindfulness, HIV/HCV, asthma in children, lung-cancer miRNA, vasospasm)
+GSE203510	EXCL	HX02	off topic: no AD and no smoking contrast in the study design (personality, love, rest, swimming, diet, mindfulness, HIV/HCV, asthma in children, lung-cancer miRNA, vasospasm)
+GSE203514	EXCL	HX02	off topic: no AD and no smoking contrast in the study design (personality, love, rest, swimming, diet, mindfulness, HIV/HCV, asthma in children, lung-cancer miRNA, vasospasm)
+GSE204942	EXCL	HX02	off topic: no AD and no smoking contrast in the study design (personality, love, rest, swimming, diet, mindfulness, HIV/HCV, asthma in children, lung-cancer miRNA, vasospasm)
+GSE204950	EXCL	HX02	off topic: no AD and no smoking contrast in the study design (personality, love, rest, swimming, diet, mindfulness, HIV/HCV, asthma in children, lung-cancer miRNA, vasospasm)
+GSE37924	EXCL	HX02	off topic: no AD and no smoking contrast in the study design (personality, love, rest, swimming, diet, mindfulness, HIV/HCV, asthma in children, lung-cancer miRNA, vasospasm)
+GSE242198	EXCL	HX02	other disease only (Huntington, FTD, ALS, MS, epilepsy, Nasu-Hakola, ME/CFS, ADCA-DN, CJD, Lewy body dementia, vascular dementia)
+GSE242195	EXCL	HX02	other disease only (Huntington, FTD, ALS, MS, epilepsy, Nasu-Hakola, ME/CFS, ADCA-DN, CJD, Lewy body dementia, vascular dementia)
+GSE242197	EXCL	HX02	other disease only (Huntington, FTD, ALS, MS, epilepsy, Nasu-Hakola, ME/CFS, ADCA-DN, CJD, Lewy body dementia, vascular dementia)
+GSE159940	EXCL	HX02	other disease only (Huntington, FTD, ALS, MS, epilepsy, Nasu-Hakola, ME/CFS, ADCA-DN, CJD, Lewy body dementia, vascular dementia)
+GSE152058	EXCL	HX02	other disease only (Huntington, FTD, ALS, MS, epilepsy, Nasu-Hakola, ME/CFS, ADCA-DN, CJD, Lewy body dementia, vascular dementia)
+GSE180928	EXCL	HX02	other disease only (Huntington, FTD, ALS, MS, epilepsy, Nasu-Hakola, ME/CFS, ADCA-DN, CJD, Lewy body dementia, vascular dementia)
+GSE294343	EXCL	HX02	other disease only (Huntington, FTD, ALS, MS, epilepsy, Nasu-Hakola, ME/CFS, ADCA-DN, CJD, Lewy body dementia, vascular dementia)
+GSE327450	EXCL	HX02	other disease only (Huntington, FTD, ALS, MS, epilepsy, Nasu-Hakola, ME/CFS, ADCA-DN, CJD, Lewy body dementia, vascular dementia)
+GSE79666	EXCL	HX02	other disease only (Huntington, FTD, ALS, MS, epilepsy, Nasu-Hakola, ME/CFS, ADCA-DN, CJD, Lewy body dementia, vascular dementia)
+GSE77558	EXCL	HX02	other disease only (Huntington, FTD, ALS, MS, epilepsy, Nasu-Hakola, ME/CFS, ADCA-DN, CJD, Lewy body dementia, vascular dementia)
+GSE278354	EXCL	HX02	other disease only (Huntington, FTD, ALS, MS, epilepsy, Nasu-Hakola, ME/CFS, ADCA-DN, CJD, Lewy body dementia, vascular dementia)
+GSE104091	EXCL	HX02	other disease only (Huntington, FTD, ALS, MS, epilepsy, Nasu-Hakola, ME/CFS, ADCA-DN, CJD, Lewy body dementia, vascular dementia)
+GSE162812	EXCL	HX02	other disease only (Huntington, FTD, ALS, MS, epilepsy, Nasu-Hakola, ME/CFS, ADCA-DN, CJD, Lewy body dementia, vascular dementia)
+GSE78928	EXCL	HX02	other disease only (Huntington, FTD, ALS, MS, epilepsy, Nasu-Hakola, ME/CFS, ADCA-DN, CJD, Lewy body dementia, vascular dementia)
+GSE163122	EXCL	HX02	other disease only (Huntington, FTD, ALS, MS, epilepsy, Nasu-Hakola, ME/CFS, ADCA-DN, CJD, Lewy body dementia, vascular dementia)
+GSE174332	EXCL	HX02	other disease only (Huntington, FTD, ALS, MS, epilepsy, Nasu-Hakola, ME/CFS, ADCA-DN, CJD, Lewy body dementia, vascular dementia)
+GSE248404	EXCL	HX02	other disease only (Huntington, FTD, ALS, MS, epilepsy, Nasu-Hakola, ME/CFS, ADCA-DN, CJD, Lewy body dementia, vascular dementia)
+GSE315777	EXCL	HX02	other disease only (Huntington, FTD, ALS, MS, epilepsy, Nasu-Hakola, ME/CFS, ADCA-DN, CJD, Lewy body dementia, vascular dementia)
+GSE290552	EXCL	HX02	other disease only (Huntington, FTD, ALS, MS, epilepsy, Nasu-Hakola, ME/CFS, ADCA-DN, CJD, Lewy body dementia, vascular dementia)
+GSE302285	EXCL	HX02	other disease only (Huntington, FTD, ALS, MS, epilepsy, Nasu-Hakola, ME/CFS, ADCA-DN, CJD, Lewy body dementia, vascular dementia)
+GSE25496	EXCL	HX02	other disease only (Huntington, FTD, ALS, MS, epilepsy, Nasu-Hakola, ME/CFS, ADCA-DN, CJD, Lewy body dementia, vascular dementia)
+GSE251872	EXCL	HX02	other disease only (Huntington, FTD, ALS, MS, epilepsy, Nasu-Hakola, ME/CFS, ADCA-DN, CJD, Lewy body dementia, vascular dementia)
+GSE126890	EXCL	HX02	other disease only (Huntington, FTD, ALS, MS, epilepsy, Nasu-Hakola, ME/CFS, ADCA-DN, CJD, Lewy body dementia, vascular dementia)
+GSE160208	EXCL	HX02	other disease only (Huntington, FTD, ALS, MS, epilepsy, Nasu-Hakola, ME/CFS, ADCA-DN, CJD, Lewy body dementia, vascular dementia)
+GSE161192	EXCL	HX02	other disease only (Huntington, FTD, ALS, MS, epilepsy, Nasu-Hakola, ME/CFS, ADCA-DN, CJD, Lewy body dementia, vascular dementia)
+GSE213897	EXCL	HX02	other disease only (Huntington, FTD, ALS, MS, epilepsy, Nasu-Hakola, ME/CFS, ADCA-DN, CJD, Lewy body dementia, vascular dementia)
+GSE186538	EXCL	HX02	normal development, cell atlas, method or tumour series without an AD or smoking contrast
+GSE199243	EXCL	HX02	normal development, cell atlas, method or tumour series without an AD or smoking contrast
+GSE199762	EXCL	HX02	normal development, cell atlas, method or tumour series without an AD or smoking contrast
+GSE301953	EXCL	HX02	normal development, cell atlas, method or tumour series without an AD or smoking contrast
+GSE314790	EXCL	HX02	normal development, cell atlas, method or tumour series without an AD or smoking contrast
+GSE134705	EXCL	HX02	normal development, cell atlas, method or tumour series without an AD or smoking contrast
+GSE134706	EXCL	HX02	normal development, cell atlas, method or tumour series without an AD or smoking contrast
+GSE324361	EXCL	HX02	normal development, cell atlas, method or tumour series without an AD or smoking contrast
+GSE118158	EXCL	HX02	normal development, cell atlas, method or tumour series without an AD or smoking contrast
+GSE4755	EXCL	HX02	normal development, cell atlas, method or tumour series without an AD or smoking contrast
+GSE24565	EXCL	HX02	normal development, cell atlas, method or tumour series without an AD or smoking contrast
+GSE223247	EXCL	HX02	normal development, cell atlas, method or tumour series without an AD or smoking contrast
+GSE223309	EXCL	HX02	normal development, cell atlas, method or tumour series without an AD or smoking contrast
+GSE2109	EXCL	HX02	normal development, cell atlas, method or tumour series without an AD or smoking contrast
+GSE312139	EXCL	HX03	in vitro only: iPSC-derived cells, organoids, cell lines, primary cultures or cells stimulated in vitro
+GSE222331	EXCL	HX03	in vitro only: iPSC-derived cells, organoids, cell lines, primary cultures or cells stimulated in vitro
+GSE222332	EXCL	HX03	in vitro only: iPSC-derived cells, organoids, cell lines, primary cultures or cells stimulated in vitro
+GSE190185	EXCL	HX03	in vitro only: iPSC-derived cells, organoids, cell lines, primary cultures or cells stimulated in vitro
+GSE190187	EXCL	HX03	in vitro only: iPSC-derived cells, organoids, cell lines, primary cultures or cells stimulated in vitro
+GSE324430	EXCL	HX03	in vitro only: iPSC-derived cells, organoids, cell lines, primary cultures or cells stimulated in vitro
+GSE299341	EXCL	HX03	in vitro only: iPSC-derived cells, organoids, cell lines, primary cultures or cells stimulated in vitro
+GSE311009	EXCL	HX03	in vitro only: iPSC-derived cells, organoids, cell lines, primary cultures or cells stimulated in vitro
+GSE308670	EXCL	HX03	in vitro only: iPSC-derived cells, organoids, cell lines, primary cultures or cells stimulated in vitro
+GSE301119	EXCL	HX03	in vitro only: iPSC-derived cells, organoids, cell lines, primary cultures or cells stimulated in vitro
+GSE187452	EXCL	HX03	in vitro only: iPSC-derived cells, organoids, cell lines, primary cultures or cells stimulated in vitro
+GSE46903	EXCL	HX03	in vitro only: iPSC-derived cells, organoids, cell lines, primary cultures or cells stimulated in vitro
+GSE51307	EXCL	HX03	in vitro only: iPSC-derived cells, organoids, cell lines, primary cultures or cells stimulated in vitro
+GSE90882	EXCL	HX03	in vitro only: iPSC-derived cells, organoids, cell lines, primary cultures or cells stimulated in vitro
+GSE255538	EXCL	HX03	in vitro only: iPSC-derived cells, organoids, cell lines, primary cultures or cells stimulated in vitro
+GSE240609	EXCL	HX03	in vitro only: iPSC-derived cells, organoids, cell lines, primary cultures or cells stimulated in vitro
+GSE195638	EXCL	HX03	in vitro only: iPSC-derived cells, organoids, cell lines, primary cultures or cells stimulated in vitro
+GSE139549	EXCL	HX03	in vitro only: iPSC-derived cells, organoids, cell lines, primary cultures or cells stimulated in vitro
+GSE139552	EXCL	HX03	in vitro only: iPSC-derived cells, organoids, cell lines, primary cultures or cells stimulated in vitro
+GSE299831	EXCL	HX03	in vitro only: iPSC-derived cells, organoids, cell lines, primary cultures or cells stimulated in vitro
+GSE295204	EXCL	HX03	in vitro only: iPSC-derived cells, organoids, cell lines, primary cultures or cells stimulated in vitro
+GSE295280	EXCL	HX03	in vitro only: iPSC-derived cells, organoids, cell lines, primary cultures or cells stimulated in vitro
+GSE351597	EXCL	HX03	in vitro only: iPSC-derived cells, organoids, cell lines, primary cultures or cells stimulated in vitro
+GSE303551	EXCL	HX03	in vitro only: iPSC-derived cells, organoids, cell lines, primary cultures or cells stimulated in vitro
+GSE325931	EXCL	HX03	in vitro only: iPSC-derived cells, organoids, cell lines, primary cultures or cells stimulated in vitro
+GSE283775	EXCL	HX03	in vitro only: iPSC-derived cells, organoids, cell lines, primary cultures or cells stimulated in vitro
+GSE283776	EXCL	HX03	in vitro only: iPSC-derived cells, organoids, cell lines, primary cultures or cells stimulated in vitro
+GSE307094	EXCL	HX03	in vitro only: iPSC-derived cells, organoids, cell lines, primary cultures or cells stimulated in vitro
+GSE127821	EXCL	HX03	in vitro only: iPSC-derived cells, organoids, cell lines, primary cultures or cells stimulated in vitro
+GSE85839	EXCL	HX03	in vitro only: iPSC-derived cells, organoids, cell lines, primary cultures or cells stimulated in vitro
+GSE173316	EXCL	HX03	in vitro only: iPSC-derived cells, organoids, cell lines, primary cultures or cells stimulated in vitro
+GSE255718	EXCL	HX03	in vitro only: iPSC-derived cells, organoids, cell lines, primary cultures or cells stimulated in vitro
+GSE282917	EXCL	HX03	in vitro only: iPSC-derived cells, organoids, cell lines, primary cultures or cells stimulated in vitro
+GSE205496	EXCL	HX03	in vitro only: iPSC-derived cells, organoids, cell lines, primary cultures or cells stimulated in vitro
+GSE252046	EXCL	HX03	in vitro only: iPSC-derived cells, organoids, cell lines, primary cultures or cells stimulated in vitro
+GSE55173	EXCL	HX03	in vitro only: iPSC-derived cells, organoids, cell lines, primary cultures or cells stimulated in vitro
+GSE34879	EXCL	HX03	in vitro only: iPSC-derived cells, organoids, cell lines, primary cultures or cells stimulated in vitro
+GSE255981	EXCL	HX03	in vitro only: iPSC-derived cells, organoids, cell lines, primary cultures or cells stimulated in vitro
+GSE69480	EXCL	HX03	in vitro only: iPSC-derived cells, organoids, cell lines, primary cultures or cells stimulated in vitro
+GSE40651	EXCL	HX03	in vitro only: iPSC-derived cells, organoids, cell lines, primary cultures or cells stimulated in vitro
+GSE293118	EXCL	HX03	in vitro only: iPSC-derived cells, organoids, cell lines, primary cultures or cells stimulated in vitro
+GSE252237	EXCL	HX03	in vitro only: iPSC-derived cells, organoids, cell lines, primary cultures or cells stimulated in vitro
+GSE1910	EXCL	HX03	in vitro only: iPSC-derived cells, organoids, cell lines, primary cultures or cells stimulated in vitro
+GSE323383	EXCL	HX03	in vitro only: iPSC-derived cells, organoids, cell lines, primary cultures or cells stimulated in vitro
+GSE224096	EXCL	HX03	in vitro only: iPSC-derived cells, organoids, cell lines, primary cultures or cells stimulated in vitro
+GSE223292	EXCL	HX03	in vitro only: iPSC-derived cells, organoids, cell lines, primary cultures or cells stimulated in vitro
+GSE271385	EXCL	HX03	in vitro only: iPSC-derived cells, organoids, cell lines, primary cultures or cells stimulated in vitro
+GSE290343	EXCL	HX03	in vitro only: iPSC-derived cells, organoids, cell lines, primary cultures or cells stimulated in vitro
+GSE181153	EXCL	HX03	in vitro only: iPSC-derived cells, organoids, cell lines, primary cultures or cells stimulated in vitro
+GSE5949	EXCL	HX03	in vitro only: iPSC-derived cells, organoids, cell lines, primary cultures or cells stimulated in vitro
+GSE216999	EXCL	HX01	human cells xenografted into mouse brain
+GSE289715	EXCL	HX01	human cells xenografted into mouse brain
+GSE137444	EXCL	HX01	human cells xenografted into mouse brain
+GSE294775	EXCL	HX01	human cells xenografted into mouse brain
+GSE302876	EXCL	HX01	human cells xenografted into mouse brain
+GSE144032	EXCL	HX09	m6A profiling
+GSE206744	EXCL	HX07	1-3 samples
+GSE297123	EXCL	HX07	1-3 samples
+GSE30027	EXCL	HX05	lung CD8 T cells (blood cells only as paired reference; 5 samples)
+GSE106241	INCL		Braak-staged cohort without clinical diagnosis: AD-PATH cell (secondary)
+GSE131617	INCL		Braak-staged cohort without clinical diagnosis: AD-PATH cell (secondary)
+GSE263468	INCL		Braak-staged cohort without clinical diagnosis: AD-PATH cell (secondary)
+GSE29378	INCL		Braak-staged cohort without clinical diagnosis: AD-PATH cell (secondary)
+GSE264648	INCL		Braak-staged cohort without clinical diagnosis: AD-PATH cell (secondary)
+GSE273787	EXCL	HX06	Braak 0-3 only: no late-stage AD arm
+GSE136243	UNC		plasma ex-RNA: donor groups AD, C and N; meaning of C and N to read from the paper
+GSE114043	UNC		smoking codes without a legend (CODES): read the paper
+GSE253782	UNC		smoking codes without a legend (CODES): read the paper
+GSE50011	UNC		smoking codes without a legend (CODES): read the paper
+GSE63087	UNC		smoking codes without a legend (CODES): read the paper
+GSE165604	UNC		lymphocytes, schizophrenia study: smoking only as cigarettes per week (SMK-INT, or 0 v >0 as SMK-EN)
+GSE54643	EXCL	HX06	smokers only (pack-years > 0 for every sample)
+GSE54690	EXCL	HX06	smokers only (pack-years > 0 for every sample)
+GSE110731	UNC		pathology fields only; check whether expression data exist (series title: epigenetic dysregulation of enhancers)
+GSE110732	UNC		pathology fields only; check whether expression data exist (series title: epigenetic dysregulation of enhancers)
+GSE1297	UNC		pathology-only or ambiguous diagnosis values: map by hand at Screen 2
+GSE147528	UNC		pathology-only or ambiguous diagnosis values: map by hand at Screen 2
+GSE222007	UNC		pathology-only or ambiguous diagnosis values: map by hand at Screen 2
+GSE29652	UNC		pathology-only or ambiguous diagnosis values: map by hand at Screen 2
+GSE45596	UNC		pathology-only or ambiguous diagnosis values: map by hand at Screen 2
+GSE6774	UNC		pathology-only or ambiguous diagnosis values: map by hand at Screen 2
+GSE6778	UNC		pathology-only or ambiguous diagnosis values: map by hand at Screen 2
+GSE9770	UNC		pathology-only or ambiguous diagnosis values: map by hand at Screen 2
+GSE128401	EXCL	HX09	DNA methylation (alcohol use disorder)
+GSE97475	LINK	HX10	RA-MAP SuperSeries; the cohorts are read through GSE97476 / GSE97810 / GSE97948
+GSE25528	EXCL	HX09	copy-number variation (DNA)
+GSE138214	EXCL	HX07	pooled brain RNA, one pool per platform
+GSE175814	UNC		small or mixed series with AD and control arms; check at Screen 2
+GSE221365	UNC		small or mixed series with AD and control arms; check at Screen 2
+GSE26972	UNC		small or mixed series with AD and control arms; check at Screen 2
+GSE30945	UNC		small or mixed series with AD and control arms; check at Screen 2
+GSE317746	UNC		small or mixed series with AD and control arms; check at Screen 2
+GSE300844	EXCL	HX03	iPSC-derived cells and plasmids; monocytes without an AD contrast
+GSE331288	UNC		Purkinje-cell study with AD, ambiguous and mixed diagnoses; map by hand at Screen 2
+GSE17312	EXCL	HX09	reference epigenome (ChIP / methylation)
+GSE122514	EXCL	HX07	smoking arms reach 2 v 2 only when non-brain, non-blood samples are counted; fewer than 2 per arm in brain or blood
+GSE149281	EXCL	HX07	smoking arms reach 2 v 2 only when non-brain, non-blood samples are counted; fewer than 2 per arm in brain or blood
+GSE152702	EXCL	HX07	smoking arms reach 2 v 2 only when non-brain, non-blood samples are counted; fewer than 2 per arm in brain or blood
+GSE162498	EXCL	HX07	smoking arms reach 2 v 2 only when non-brain, non-blood samples are counted; fewer than 2 per arm in brain or blood
+GSE162500	EXCL	HX07	smoking arms reach 2 v 2 only when non-brain, non-blood samples are counted; fewer than 2 per arm in brain or blood
+GSE343022	EXCL	HX07	smoking arms reach 2 v 2 only when non-brain, non-blood samples are counted; fewer than 2 per arm in brain or blood
+GSE245823	EXCL	HX03	iPSC-derived astrocytes and neurons in culture
+GSE61242	EXCL	HX05	buccal cells on a CpG island array
+GSE49160	EXCL	HX09	MitoChip resequencing array
+GSE213478	EXCL	HX05	kidney cortex
+GSE314342	EXCL	HX03	perturb-seq of CD4 T cells
+E-MTAB-11106	EXCL	HX01	mouse N2A cell-line exosomes
+GSE90871	EXCL	HX04	fetal brain; maternal smoking exposure in utero
+GSE253603	UNC		plasma exosomal miRNA of exclusive e-cigarette users v non-users (vaping = exposure_other); check for a cigarette-smoker arm

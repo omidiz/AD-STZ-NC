@@ -91,3 +91,4 @@ GSE165604	.	note	lymphocytes, schizophrenia study (19) and controls (18); smokin
 GSE54643	.	note	smokers only (pack-years > 0 for every sample): no non-smoker arm	hand review 2026-12-23
 GSE54690	.	note	smokers only (pack-years > 0 for every sample): no non-smoker arm	hand review 2026-12-23
 GSE181982	.	counts_smoking	15;5	the SuperSeries holds the mRNA and the small-RNA libraries of the same donors, so its 30 v 10 samples are 15 v 5 donors (the mRNA SubSeries per region have 15 v 5)
+GSE30272	.	min_age	18	adults only (protocol Appendix B); applied to the Screen 2 sample audit

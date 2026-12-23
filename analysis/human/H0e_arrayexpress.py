@@ -96,6 +96,13 @@ def main():
     expr = {a: h for a, h in H_.items() if not a.startswith("E-GEOD") and EXPR.search(h.get("content", "") or "")}
     # the sample tables are read for every study whose text names smoking, AD, or a brain or blood tissue
     keep = {a: h for a, h in expr.items() if TOPIC.search(h.get("content", "") or "") or TISSUE.search(h.get("content", "") or "")}
+    xf = HERE + "stage2/S2_extra_accessions.tsv"  # stage 2: ArrayExpress accessions found by S2a (Europe PMC, Expression Atlas, OmicsDI)
+    if os.path.exists(xf):
+        with open(xf) as h:
+            xs = [r["accession"] for r in csv.DictReader(h, delimiter="\t") if r["feed"] == "H0e"]
+        for a in xs:
+            keep.setdefault(a, {"title": "", "content": "added by stage-2 search (S2a)", "release_date": ""})
+        print(f"S2a extra accessions: {len(xs)}", flush=True)
     print(f"non-GEO expression studies: {len(expr)} of {len(H_)} hits; sample tables to read: {len(keep)}", flush=True)
     studies, cells = [], collections.Counter()
 
@@ -122,7 +129,7 @@ def main():
         for s, (tis, tclass, cat, dcat, dtext, src) in zip(S, D):
             cells[(acc, s["platform"], tclass, tis, cat, dcat, src)] += 1
         c_sm, c_t, c_d = (collections.Counter(d[j] for d in D) for j in (2, 1, 3))
-        etype = re.search(EXPR, h.get("content", "")).group(0)
+        m = re.search(EXPR, h.get("content", "") or ""); etype = m.group(0) if m else "added by stage-2 search (type not checked)"
         studies.append({"accession": acc, "title": h.get("title", ""), "type": etype, "release": h.get("release_date", ""), "n_samples": len(S),
                         "geo_link": geo, "brain": c_t["brain"], "blood": c_t["blood"], "other_tissue": c_t["other"],
                         "smoking_keys": "; ".join(sorted({k for s in S for k, _ in s["char"] if H.K_SMOKE.search(k)}))[:100],
