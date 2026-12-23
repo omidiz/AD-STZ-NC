@@ -1,0 +1,831 @@
+Species	Project	Section	Sample	Accession	Platform
+Mus musculus	PRJNA1533848	CPP – HIP	N1_HIP	SRR40811395	Illumina NovaSeq 6000
+Mus musculus	PRJNA1533848	CPP – PFC	N1_PFC	SRR40811378	Illumina NovaSeq 6000
+Mus musculus	PRJNA1533848	CPP – HIP	N2_HIP	SRR40811345	Illumina NovaSeq 6000
+Mus musculus	PRJNA1533848	CPP – PFC	N2_PFC	SRR40811334	Illumina NovaSeq 6000
+Mus musculus	PRJNA1533848	CPP – HIP	N3_HIP	SRR40811301	Illumina NovaSeq 6000
+Mus musculus	PRJNA1533848	CPP – PFC	N3_PFC	SRR40811394	Illumina NovaSeq 6000
+Mus musculus	PRJNA1533848	CPP – HIP	N4_HIP	SRR40811385	Illumina NovaSeq 6000
+Mus musculus	PRJNA1533848	CPP – PFC	N4_PFC	SRR40811384	Illumina NovaSeq 6000
+Mus musculus	PRJNA1533848	CPP – HIP	N5_HIP	SRR40811381	Illumina NovaSeq 6000
+Mus musculus	PRJNA1533848	CPP – PFC	N5_PFC	SRR40811380	Illumina NovaSeq 6000
+Mus musculus	PRJNA1533848	CPP – HIP	S1_HIP	SRR40811343	Illumina NovaSeq 6000
+Mus musculus	PRJNA1533848	CPP – PFC	S1_PFC	SRR40811342	Illumina NovaSeq 6000
+Mus musculus	PRJNA1533848	CPP – HIP	S2_HIP	SRR40811339	Illumina NovaSeq 6000
+Mus musculus	PRJNA1533848	CPP – PFC	S2_PFC	SRR40811338	Illumina NovaSeq 6000
+Mus musculus	PRJNA1533848	CPP – HIP	S3_HIP	SRR40811335	Illumina NovaSeq 6000
+Mus musculus	PRJNA1533848	CPP – PFC	S3_PFC	SRR40811333	Illumina NovaSeq 6000
+Mus musculus	PRJNA1533848	CPP – HIP	S4_HIP	SRR40811330	Illumina NovaSeq 6000
+Mus musculus	PRJNA1533848	CPP – PFC	S4_PFC	SRR40811329	Illumina NovaSeq 6000
+Mus musculus	PRJNA1533848	CPP – HIP	S5_HIP	SRR40811326	Illumina NovaSeq 6000
+Mus musculus	PRJNA1533848	CPP – PFC	S5_PFC	SRR40811325	Illumina NovaSeq 6000
+Mus musculus	PRJNA1533848	CPP – SN	N1_SN	SRR40811367	Illumina NovaSeq 6000
+Mus musculus	PRJNA1533848	CPP – CPU	N1_CPU	SRR40811396	Illumina NovaSeq 6000
+Mus musculus	PRJNA1533848	CPP – SN	N2_SN	SRR40811323	Illumina NovaSeq 6000
+Mus musculus	PRJNA1533848	CPP – CPU	N2_CPU	SRR40811356	Illumina NovaSeq 6000
+Mus musculus	PRJNA1533848	CPP – SN	N3_SN	SRR40811387	Illumina NovaSeq 6000
+Mus musculus	PRJNA1533848	CPP – CPU	N3_CPU	SRR40811312	Illumina NovaSeq 6000
+Mus musculus	PRJNA1533848	CPP – SN	N4_SN	SRR40811383	Illumina NovaSeq 6000
+Mus musculus	PRJNA1533848	CPP – CPU	N4_CPU	SRR40811386	Illumina NovaSeq 6000
+Mus musculus	PRJNA1533848	CPP – SN	N5_SN	SRR40811379	Illumina NovaSeq 6000
+Mus musculus	PRJNA1533848	CPP – CPU	N5_CPU	SRR40811382	Illumina NovaSeq 6000
+Mus musculus	PRJNA1533848	CPP – SN	S1_SN	SRR40811341	Illumina NovaSeq 6000
+Mus musculus	PRJNA1533848	CPP – CPU	S1_CPU	SRR40811344	Illumina NovaSeq 6000
+Mus musculus	PRJNA1533848	CPP – SN	S2_SN	SRR40811337	Illumina NovaSeq 6000
+Mus musculus	PRJNA1533848	CPP – CPU	S2_CPU	SRR40811340	Illumina NovaSeq 6000
+Mus musculus	PRJNA1533848	CPP – SN	S3_SN	SRR40811332	Illumina NovaSeq 6000
+Mus musculus	PRJNA1533848	CPP – CPU	S3_CPU	SRR40811336	Illumina NovaSeq 6000
+Mus musculus	PRJNA1533848	CPP – SN	S4_SN	SRR40811328	Illumina NovaSeq 6000
+Mus musculus	PRJNA1533848	CPP – CPU	S4_CPU	SRR40811331	Illumina NovaSeq 6000
+Mus musculus	PRJNA1533848	CPP – SN	S5_SN	SRR40811324	Illumina NovaSeq 6000
+Mus musculus	PRJNA1533848	CPP – CPU	S5_CPU	SRR40811327	Illumina NovaSeq 6000
+Mus musculus	PRJNA1533848	Withdrawal – HIP	NW1_HIP	SRR40811376	Illumina NovaSeq 6000
+Mus musculus	PRJNA1533848	Withdrawal – PFC	NW1_PFC	SRR40811374	Illumina NovaSeq 6000
+Mus musculus	PRJNA1533848	Withdrawal – HIP	NW2_HIP	SRR40811370	Illumina NovaSeq 6000
+Mus musculus	PRJNA1533848	Withdrawal – PFC	NW2_PFC	SRR40811368	Illumina NovaSeq 6000
+Mus musculus	PRJNA1533848	Withdrawal – HIP	NW3_HIP	SRR40811363	Illumina NovaSeq 6000
+Mus musculus	PRJNA1533848	Withdrawal – PFC	NW3_PFC	SRR40811361	Illumina NovaSeq 6000
+Mus musculus	PRJNA1533848	Withdrawal – HIP	NW4_HIP	SRR40811357	Illumina NovaSeq 6000
+Mus musculus	PRJNA1533848	Withdrawal – PFC	NW4_PFC	SRR40811354	Illumina NovaSeq 6000
+Mus musculus	PRJNA1533848	Withdrawal – HIP	NW5_HIP	SRR40811350	Illumina NovaSeq 6000
+Mus musculus	PRJNA1533848	Withdrawal – PFC	NW5_PFC	SRR40811348	Illumina NovaSeq 6000
+Mus musculus	PRJNA1533848	Withdrawal – HIP	SW1_HIP	SRR40811321	Illumina NovaSeq 6000
+Mus musculus	PRJNA1533848	Withdrawal – PFC	SW1_PFC	SRR40811319	Illumina NovaSeq 6000
+Mus musculus	PRJNA1533848	Withdrawal – HIP	SW2_HIP	SRR40811315	Illumina NovaSeq 6000
+Mus musculus	PRJNA1533848	Withdrawal – PFC	SW2_PFC	SRR40811313	Illumina NovaSeq 6000
+Mus musculus	PRJNA1533848	Withdrawal – HIP	SW3_HIP	SRR40811308	Illumina NovaSeq 6000
+Mus musculus	PRJNA1533848	Withdrawal – PFC	SW3_PFC	SRR40811306	Illumina NovaSeq 6000
+Mus musculus	PRJNA1533848	Withdrawal – HIP	SW4_HIP	SRR40811302	Illumina NovaSeq 6000
+Mus musculus	PRJNA1533848	Withdrawal – PFC	SW4_PFC	SRR40811299	Illumina NovaSeq 6000
+Mus musculus	PRJNA1533848	Withdrawal – HIP	SW5_HIP	SRR40811295	Illumina NovaSeq 6000
+Mus musculus	PRJNA1533848	Withdrawal – PFC	SW5_PFC	SRR40811293	Illumina NovaSeq 6000
+Mus musculus	PRJNA1533848	Withdrawal – HIP	SW6_HIP	SRR40811392	Illumina NovaSeq 6000
+Mus musculus	PRJNA1533848	Withdrawal – PFC	SW6_PFC	SRR40811390	Illumina NovaSeq 6000
+Mus musculus	PRJNA1533848	Withdrawal – SN	NW1_SN	SRR40811373	Illumina NovaSeq 6000
+Mus musculus	PRJNA1533848	Withdrawal – CPU	NW1_CPU	SRR40811377	Illumina NovaSeq 6000
+Mus musculus	PRJNA1533848	Withdrawal – SN	NW2_SN	SRR40811366	Illumina NovaSeq 6000
+Mus musculus	PRJNA1533848	Withdrawal – CPU	NW2_CPU	SRR40811371	Illumina NovaSeq 6000
+Mus musculus	PRJNA1533848	Withdrawal – SN	NW3_SN	SRR40811360	Illumina NovaSeq 6000
+Mus musculus	PRJNA1533848	Withdrawal – CPU	NW3_CPU	SRR40811364	Illumina NovaSeq 6000
+Mus musculus	PRJNA1533848	Withdrawal – SN	NW4_SN	SRR40811353	Illumina NovaSeq 6000
+Mus musculus	PRJNA1533848	Withdrawal – CPU	NW4_CPU	SRR40811358	Illumina NovaSeq 6000
+Mus musculus	PRJNA1533848	Withdrawal – SN	NW5_SN	SRR40811347	Illumina NovaSeq 6000
+Mus musculus	PRJNA1533848	Withdrawal – CPU	NW5_CPU	SRR40811351	Illumina NovaSeq 6000
+Mus musculus	PRJNA1533848	Withdrawal – SN	SW1_SN	SRR40811318	Illumina NovaSeq 6000
+Mus musculus	PRJNA1533848	Withdrawal – CPU	SW1_CPU	SRR40811322	Illumina NovaSeq 6000
+Mus musculus	PRJNA1533848	Withdrawal – SN	SW2_SN	SRR40811311	Illumina NovaSeq 6000
+Mus musculus	PRJNA1533848	Withdrawal – CPU	SW2_CPU	SRR40811316	Illumina NovaSeq 6000
+Mus musculus	PRJNA1533848	Withdrawal – SN	SW3_SN	SRR40811305	Illumina NovaSeq 6000
+Mus musculus	PRJNA1533848	Withdrawal – CPU	SW3_CPU	SRR40811309	Illumina NovaSeq 6000
+Mus musculus	PRJNA1533848	Withdrawal – SN	SW4_SN	SRR40811298	Illumina NovaSeq 6000
+Mus musculus	PRJNA1533848	Withdrawal – CPU	SW4_CPU	SRR40811303	Illumina NovaSeq 6000
+Mus musculus	PRJNA1533848	Withdrawal – SN	SW5_SN	SRR40811292	Illumina NovaSeq 6000
+Mus musculus	PRJNA1533848	Withdrawal – CPU	SW5_CPU	SRR40811296	Illumina NovaSeq 6000
+Mus musculus	PRJNA1533848	Withdrawal – SN	SW6_SN	SRR40811389	Illumina NovaSeq 6000
+Mus musculus	PRJNA1533848	Withdrawal – CPU	SW6_CPU	SRR40811393	Illumina NovaSeq 6000
+Mus musculus	PRJNA1533848	Withdrawal – NAc	NW1_NAc	SRR40811375	Illumina NovaSeq 6000
+Mus musculus	PRJNA1533848	Withdrawal – VTA	NW1_VTA	SRR40811372	Illumina NovaSeq 6000
+Mus musculus	PRJNA1533848	Withdrawal – NAc	NW2_NAc	SRR40811369	Illumina NovaSeq 6000
+Mus musculus	PRJNA1533848	Withdrawal – VTA	NW2_VTA	SRR40811365	Illumina NovaSeq 6000
+Mus musculus	PRJNA1533848	Withdrawal – NAc	NW3_NAc	SRR40811362	Illumina NovaSeq 6000
+Mus musculus	PRJNA1533848	Withdrawal – VTA	NW3_VTA	SRR40811359	Illumina NovaSeq 6000
+Mus musculus	PRJNA1533848	Withdrawal – NAc	NW4_NAc	SRR40811355	Illumina NovaSeq 6000
+Mus musculus	PRJNA1533848	Withdrawal – VTA	NW4_VTA	SRR40811352	Illumina NovaSeq 6000
+Mus musculus	PRJNA1533848	Withdrawal – NAc	NW5_NAc	SRR40811349	Illumina NovaSeq 6000
+Mus musculus	PRJNA1533848	Withdrawal – VTA	NW5_VTA	SRR40811346	Illumina NovaSeq 6000
+Mus musculus	PRJNA1533848	Withdrawal – NAc	SW1_NAc	SRR40811320	Illumina NovaSeq 6000
+Mus musculus	PRJNA1533848	Withdrawal – VTA	SW1_VTA	SRR40811317	Illumina NovaSeq 6000
+Mus musculus	PRJNA1533848	Withdrawal – NAc	SW2_NAc	SRR40811314	Illumina NovaSeq 6000
+Mus musculus	PRJNA1533848	Withdrawal – VTA	SW2_VTA	SRR40811310	Illumina NovaSeq 6000
+Mus musculus	PRJNA1533848	Withdrawal – NAc	SW3_NAc	SRR40811307	Illumina NovaSeq 6000
+Mus musculus	PRJNA1533848	Withdrawal – VTA	SW3_VTA	SRR40811304	Illumina NovaSeq 6000
+Mus musculus	PRJNA1533848	Withdrawal – NAc	SW4_NAc	SRR40811300	Illumina NovaSeq 6000
+Mus musculus	PRJNA1533848	Withdrawal – VTA	SW4_VTA	SRR40811297	Illumina NovaSeq 6000
+Mus musculus	PRJNA1533848	Withdrawal – NAc	SW5_NAc	SRR40811294	Illumina NovaSeq 6000
+Mus musculus	PRJNA1533848	Withdrawal – VTA	SW5_VTA	SRR40811291	Illumina NovaSeq 6000
+Mus musculus	PRJNA1533848	Withdrawal – NAc	SW6_NAc	SRR40811391	Illumina NovaSeq 6000
+Mus musculus	PRJNA1533848	Withdrawal – VTA	SW6_VTA	SRR40811388	Illumina NovaSeq 6000
+Mus musculus	PRJNA1521358	NAc	N1_NAc	SRR40426970	Illumina NovaSeq 6000
+Mus musculus	PRJNA1521358	VTA	N1_VTA	SRR40426969	Illumina NovaSeq 6000
+Mus musculus	PRJNA1521358	NAc	N2_NAc	SRR40426958	Illumina NovaSeq 6000
+Mus musculus	PRJNA1521358	VTA	N2_VTA	SRR40426957	Illumina NovaSeq 6000
+Mus musculus	PRJNA1521358	NAc	N3_NAc	SRR40426956	Illumina NovaSeq 6000
+Mus musculus	PRJNA1521358	VTA	N3_VTA	SRR40426955	Illumina NovaSeq 6000
+Mus musculus	PRJNA1521358	NAc	N4_NAc	SRR40426954	Illumina NovaSeq 6000
+Mus musculus	PRJNA1521358	VTA	N4_VTA	SRR40426953	Illumina NovaSeq 6000
+Mus musculus	PRJNA1521358	NAc	N5_NAc	SRR40426952	Illumina NovaSeq 6000
+Mus musculus	PRJNA1521358	VTA	N5_VTA	SRR40426951	Illumina NovaSeq 6000
+Mus musculus	PRJNA1521358	NAc	S1_NAc	SRR40426968	Illumina NovaSeq 6000
+Mus musculus	PRJNA1521358	VTA	S1_VTA	SRR40426967	Illumina NovaSeq 6000
+Mus musculus	PRJNA1521358	NAc	S2_NAc	SRR40426966	Illumina NovaSeq 6000
+Mus musculus	PRJNA1521358	VTA	S2_VTA	SRR40426965	Illumina NovaSeq 6000
+Mus musculus	PRJNA1521358	NAc	S3_NAc	SRR40426964	Illumina NovaSeq 6000
+Mus musculus	PRJNA1521358	VTA	S3_VTA	SRR40426963	Illumina NovaSeq 6000
+Mus musculus	PRJNA1521358	NAc	S4_NAc	SRR40426962	Illumina NovaSeq 6000
+Mus musculus	PRJNA1521358	VTA	S4_VTA	SRR40426961	Illumina NovaSeq 6000
+Mus musculus	PRJNA1521358	NAc	S5_NAc	SRR40426960	Illumina NovaSeq 6000
+Mus musculus	PRJNA1521358	VTA	S5_VTA	SRR40426959	Illumina NovaSeq 6000
+Mus musculus	PRJDB17923	3 days	A1_Male_3days_Nicotine	DRR544671	Illumina NovaSeq 6000
+Mus musculus	PRJDB17923	18 days	C1_Male_18days_Nicotine	DRR544683	Illumina NovaSeq 6000
+Mus musculus	PRJDB17923	3 days	A2_Male_3days_Nicotine	DRR544672	Illumina NovaSeq 6000
+Mus musculus	PRJDB17923	18 days	C2_Male_18days_Nicotine	DRR544684	Illumina NovaSeq 6000
+Mus musculus	PRJDB17923	3 days	A4_Male_3days_Nicotine	DRR544674	Illumina NovaSeq 6000
+Mus musculus	PRJDB17923	18 days	C5_Male_18days_Nicotine	DRR544687	Illumina NovaSeq 6000
+Mus musculus	PRJDB17923	3 days	B1_Female_3days_Nicotine	DRR544677	Illumina NovaSeq 6000
+Mus musculus	PRJDB17923	18 days	D1_Female_18days_Nicotine	DRR544689	Illumina NovaSeq 6000
+Mus musculus	PRJDB17923	3 days	B3_Female_3days_Nicotine	DRR544679	Illumina NovaSeq 6000
+Mus musculus	PRJDB17923	18 days	D2_Female_18days_Nicotine	DRR544690	Illumina NovaSeq 6000
+Mus musculus	PRJDB17923	3 days	B4_Female_3days_Nicotine	DRR544680	Illumina NovaSeq 6000
+Mus musculus	PRJDB17923	18 days	D5_Female_18days_Nicotine	DRR544693	Illumina NovaSeq 6000
+Mus musculus	PRJDB17923	3 days	A3_Male_3days_Saline	DRR544673	Illumina NovaSeq 6000
+Mus musculus	PRJDB17923	18 days	C3_Male_18days_Saline	DRR544685	Illumina NovaSeq 6000
+Mus musculus	PRJDB17923	3 days	A5_Male_3days_Saline	DRR544675	Illumina NovaSeq 6000
+Mus musculus	PRJDB17923	18 days	C4_Male_18days_Saline	DRR544686	Illumina NovaSeq 6000
+Mus musculus	PRJDB17923	3 days	A6_Male_3days_Saline	DRR544676	Illumina NovaSeq 6000
+Mus musculus	PRJDB17923	18 days	C6_Male_18days_Saline	DRR544688	Illumina NovaSeq 6000
+Mus musculus	PRJDB17923	3 days	B2_Female_3days_Saline	DRR544678	Illumina NovaSeq 6000
+Mus musculus	PRJDB17923	18 days	D3_Female_18days_Saline	DRR544691	Illumina NovaSeq 6000
+Mus musculus	PRJDB17923	3 days	B5_Female_3days_Saline	DRR544681	Illumina NovaSeq 6000
+Mus musculus	PRJDB17923	18 days	D4_Female_18days_Saline	DRR544692	Illumina NovaSeq 6000
+Mus musculus	PRJDB17923	3 days	B6_Female_3days_Saline	DRR544682	Illumina NovaSeq 6000
+Mus musculus	PRJDB17923	18 days	D6_Female_18days_Saline	DRR544694	Illumina NovaSeq 6000
+Mus musculus	PRJNA1175674	Nicotine-exposure	2914	SRR31063231	Illumina NovaSeq 6000
+Mus musculus	PRJNA1175674	Smoking-exposure	FE1P1	SRR31063180	Illumina NovaSeq 6000
+Mus musculus	PRJNA1175674	Nicotine-exposure	4045	SRR31063260	Illumina NovaSeq 6000
+Mus musculus	PRJNA1175674	Smoking-exposure	FE1P2	SRR31063206	Illumina NovaSeq 6000
+Mus musculus	PRJNA1175674	Nicotine-exposure	4047	SRR31063160	Illumina NovaSeq 6000
+Mus musculus	PRJNA1175674	Smoking-exposure	FE1P3	SRR31063179	Illumina NovaSeq 6000
+Mus musculus	PRJNA1175674	Nicotine-exposure	4048	SRR31063258	Illumina NovaSeq 6000
+Mus musculus	PRJNA1175674	Smoking-exposure	FE2P1	SRR31063223	Illumina NovaSeq 6000
+Mus musculus	PRJNA1175674	Nicotine-exposure	4049	SRR31063111	Illumina NovaSeq 6000
+Mus musculus	PRJNA1175674	Smoking-exposure	FE2P2	SRR31063086	Illumina NovaSeq 6000
+Mus musculus	PRJNA1175674	Nicotine-exposure	4054	SRR31063178	Illumina NovaSeq 6000
+Mus musculus	PRJNA1175674	Smoking-exposure	FE3P1	SRR31063174	Illumina NovaSeq 6000
+Mus musculus	PRJNA1175674	Nicotine-exposure	4055	SRR31063177	Illumina NovaSeq 6000
+Mus musculus	PRJNA1175674	Smoking-exposure	FE3P2	SRR31063173	Illumina NovaSeq 6000
+Mus musculus	PRJNA1175674	Nicotine-exposure	4056	SRR31063110	Illumina NovaSeq 6000
+Mus musculus	PRJNA1175674	Smoking-exposure	FE3P3	SRR31063084	Illumina NovaSeq 6000
+Mus musculus	PRJNA1175674	Nicotine-exposure	4057	SRR31063109	Illumina NovaSeq 6000
+Mus musculus	PRJNA1175674	Smoking-exposure	FE41	SRR31063083	Illumina NovaSeq 6000
+Mus musculus	PRJNA1175674	Nicotine-exposure	4065	SRR31063106	Illumina NovaSeq 6000
+Mus musculus	PRJNA1175674	Smoking-exposure	FE42	SRR31063171	Illumina NovaSeq 6000
+Mus musculus	PRJNA1175674	Nicotine-exposure	4066	SRR31063105	Illumina NovaSeq 6000
+Mus musculus	PRJNA1175674	Smoking-exposure	FE43	SRR31063082	Illumina NovaSeq 6000
+Mus musculus	PRJNA1175674	Nicotine-exposure	4067	SRR31063131	Illumina NovaSeq 6000
+Mus musculus	PRJNA1175674	Smoking-exposure	FE44	SRR31063081	Illumina NovaSeq 6000
+Mus musculus	PRJNA1175674	Nicotine-exposure	4042	SRR31063161	Illumina NovaSeq 6000
+Mus musculus	PRJNA1175674	Smoking-exposure	FC1P1	SRR31063064	Illumina NovaSeq 6000
+Mus musculus	PRJNA1175674	Nicotine-exposure	4043	SRR31063262	Illumina NovaSeq 6000
+Mus musculus	PRJNA1175674	Smoking-exposure	FC1P2	SRR31063130	Illumina NovaSeq 6000
+Mus musculus	PRJNA1175674	Nicotine-exposure	4044	SRR31063261	Illumina NovaSeq 6000
+Mus musculus	PRJNA1175674	Smoking-exposure	FC1P3	SRR31063062	Illumina NovaSeq 6000
+Mus musculus	PRJNA1175674	Nicotine-exposure	4046	SRR31063259	Illumina NovaSeq 6000
+Mus musculus	PRJNA1175674	Smoking-exposure	FC2P1	SRR31063061	Illumina NovaSeq 6000
+Mus musculus	PRJNA1175674	Nicotine-exposure	4050	SRR31063159	Illumina NovaSeq 6000
+Mus musculus	PRJNA1175674	Smoking-exposure	FC2P2	SRR31063129	Illumina NovaSeq 6000
+Mus musculus	PRJNA1175674	Nicotine-exposure	4052	SRR31063136	Illumina NovaSeq 6000
+Mus musculus	PRJNA1175674	Smoking-exposure	FC2P3	SRR31063060	Illumina NovaSeq 6000
+Mus musculus	PRJNA1175674	Nicotine-exposure	4053	SRR31063135	Illumina NovaSeq 6000
+Mus musculus	PRJNA1175674	Smoking-exposure	FC2P4	SRR31063182	Illumina NovaSeq 6000
+Mus musculus	PRJNA1175674	Nicotine-exposure	4058	SRR31063134	Illumina NovaSeq 6000
+Mus musculus	PRJNA1175674	Smoking-exposure	FC31	SRR31063088	Illumina NovaSeq 6000
+Mus musculus	PRJNA1175674	Nicotine-exposure	4059	SRR31063108	Illumina NovaSeq 6000
+Mus musculus	PRJNA1175674	Smoking-exposure	FC32	SRR31063087	Illumina NovaSeq 6000
+Mus musculus	PRJNA1175674	Nicotine-exposure	4060	SRR31063107	Illumina NovaSeq 6000
+Mus musculus	PRJNA1175674	Smoking-exposure	FC41	SRR31063074	Illumina NovaSeq 6000
+Mus musculus	PRJNA1175674	Nicotine-exposure	4063	SRR31063132	Illumina NovaSeq 6000
+Mus musculus	PRJNA1175674	Smoking-exposure	FC42	SRR31063181	Illumina NovaSeq 6000
+Mus musculus	PRJNA1175674	Smoking-exposure	FC43	SRR31063073	Illumina NovaSeq 6000
+Mus musculus	PRJNA1177499		nicotine, rep 1	SRR31110153	Illumina NovaSeq 6000
+Mus musculus	PRJNA1177499		nicotine, rep 2	SRR31110152	Illumina NovaSeq 6000
+Mus musculus	PRJNA1177499		nicotine, rep 3	SRR31110151	Illumina NovaSeq 6000
+Mus musculus	PRJNA1177499		nicotine, rep 4	SRR31110150	Illumina NovaSeq 6000
+Mus musculus	PRJNA1177499		saline, rep 1	SRR31110165	Illumina NovaSeq 6000
+Mus musculus	PRJNA1177499		saline, rep 2	SRR31110164	Illumina NovaSeq 6000
+Mus musculus	PRJNA1177499		saline, rep 3	SRR31110163	Illumina NovaSeq 6000
+Mus musculus	PRJNA1177499		saline, rep 4	SRR31110162	Illumina NovaSeq 6000
+Mus musculus	PRJNA910147		N1	SRR22576530	MGISEQ-2000RS
+Mus musculus	PRJNA910147		N2	SRR22576529	MGISEQ-2000RS
+Mus musculus	PRJNA910147		N3	SRR22576528	MGISEQ-2000RS
+Mus musculus	PRJNA910147		C1	SRR22576533	MGISEQ-2000RS
+Mus musculus	PRJNA910147		C2	SRR22576532	MGISEQ-2000RS
+Mus musculus	PRJNA910147		C3	SRR22576531	MGISEQ-2000RS
+Mus musculus	PRJNA474041		NW – NICDID7	SRR7244516	Illumina HiSeq 2500
+Mus musculus	PRJNA474041		NW – NICDID8	SRR7244517	Illumina HiSeq 2500
+Mus musculus	PRJNA474041		NW – NICDID10	SRR7244518	Illumina HiSeq 2500
+Mus musculus	PRJNA474041		NW – NICDID11	SRR7244519	Illumina HiSeq 2500
+Mus musculus	PRJNA474041		WW – NICDID18	SRR7244508	Illumina HiSeq 2500
+Mus musculus	PRJNA474041		WW – NICDID19	SRR7244509	Illumina HiSeq 2500
+Mus musculus	PRJNA474041		WW – NICDID20	SRR7244510	Illumina HiSeq 2500
+Mus musculus	PRJNA474041		WW – NICDID21	SRR7244511	Illumina HiSeq 2500
+Mus musculus	PRJNA480998	IPN	Chronic nicotine 1 (mRNA)	SRR7518521	ILLUMINA
+Mus musculus	PRJNA480998	IPN	Chronic nicotine 1 (miRNA)	SRR7518442	ILLUMINA
+Mus musculus	PRJNA480998	IPN	Chronic nicotine 2 (mRNA)	SRR7518522	ILLUMINA
+Mus musculus	PRJNA480998	IPN	Chronic nicotine 2 (miRNA)	SRR7518443	ILLUMINA
+Mus musculus	PRJNA480998	IPN	Chronic nicotine 3 (mRNA)	SRR7518523	ILLUMINA
+Mus musculus	PRJNA480998	IPN	Chronic nicotine 3 (miRNA)	SRR7518444	ILLUMINA
+Mus musculus	PRJNA480998	IPN	Chronic nicotine 4 (mRNA)	SRR7518524	ILLUMINA
+Mus musculus	PRJNA480998	IPN	Chronic nicotine 4 (miRNA)	SRR7518445	ILLUMINA
+Mus musculus	PRJNA480998	IPN	Chronic nicotine 5 (mRNA)	SRR7518576	ILLUMINA
+Mus musculus	PRJNA480998	IPN	Chronic nicotine 5 (miRNA)	SRR7518446	ILLUMINA
+Mus musculus	PRJNA480998	IPN	Withdrawal 48 h 1 (mRNA)	SRR7518517	ILLUMINA
+Mus musculus	PRJNA480998	IPN	Withdrawal 48 h 1 (miRNA)	SRR7518437	ILLUMINA
+Mus musculus	PRJNA480998	IPN	Withdrawal 48 h 2 (mRNA)	SRR7518518	ILLUMINA
+Mus musculus	PRJNA480998	IPN	Withdrawal 48 h 2 (miRNA)	SRR7518438	ILLUMINA
+Mus musculus	PRJNA480998	IPN	Withdrawal 48 h 3 (mRNA)	SRR7518519	ILLUMINA
+Mus musculus	PRJNA480998	IPN	Withdrawal 48 h 3 (miRNA)	SRR7518439	ILLUMINA
+Mus musculus	PRJNA480998	IPN	Withdrawal 48 h 4 (mRNA)	SRR7518520	ILLUMINA
+Mus musculus	PRJNA480998	IPN	Withdrawal 48 h 4 (miRNA)	SRR7518440	ILLUMINA
+Mus musculus	PRJNA480998	IPN	Withdrawal 48 h 5 (mRNA)	SRR7518575	ILLUMINA
+Mus musculus	PRJNA480998	IPN	Withdrawal 48 h 5 (miRNA)	SRR7518441	ILLUMINA
+Mus musculus	PRJNA480998	IPN	Chronic tartaric acid control 1 (mRNA)	SRR7518525	ILLUMINA
+Mus musculus	PRJNA480998	IPN	Chronic tartaric acid control 1 (miRNA)	SRR7518447	ILLUMINA
+Mus musculus	PRJNA480998	IPN	Chronic tartaric acid control 2 (mRNA)	SRR7518526	ILLUMINA
+Mus musculus	PRJNA480998	IPN	Chronic tartaric acid control 2 (miRNA)	SRR7518448	ILLUMINA
+Mus musculus	PRJNA480998	IPN	Chronic tartaric acid control 3 (mRNA)	SRR7518527	ILLUMINA
+Mus musculus	PRJNA480998	IPN	Chronic tartaric acid control 3 (miRNA)	SRR7518449	ILLUMINA
+Mus musculus	PRJNA480998	IPN	Chronic tartaric acid control 4 (mRNA)	SRR7518528	ILLUMINA
+Mus musculus	PRJNA480998	IPN	Chronic tartaric acid control 4 (miRNA)	SRR7518450	ILLUMINA
+Mus musculus	PRJNA480998	IPN	Chronic tartaric acid control 5 (mRNA)	SRR7518577	ILLUMINA
+Mus musculus	PRJNA480998	IPN	Chronic tartaric acid control 5 (miRNA)	SRR7518451	ILLUMINA
+Mus musculus	PRJNA480998	IPN	Withdrawal 4 wk 1 (miRNA)	SRR7518452	ILLUMINA
+Mus musculus	PRJNA480998	IPN	Withdrawal 4 wk 2 (mRNA)	SRR7518512	ILLUMINA
+Mus musculus	PRJNA480998	IPN	Withdrawal 4 wk 2 (miRNA)	SRR7518453	ILLUMINA
+Mus musculus	PRJNA480998	IPN	Withdrawal 4 wk 3 (miRNA)	SRR7518454	ILLUMINA
+Mus musculus	PRJNA480998	IPN	Withdrawal 4 wk 4 (miRNA)	SRR7518455	ILLUMINA
+Mus musculus	PRJNA480998	IPN	Withdrawal 4 wk 5 (mRNA)	SRR7518513	ILLUMINA
+Mus musculus	PRJNA480998	IPN	Withdrawal 4 wk 5 (miRNA)	SRR7518456	ILLUMINA
+Mus musculus	PRJNA480998	IPN	Long tartaric acid control 1 (mRNA)	SRR7518514	ILLUMINA
+Mus musculus	PRJNA480998	IPN	Long tartaric acid control 1 (miRNA)	SRR7518457	ILLUMINA
+Mus musculus	PRJNA480998	IPN	Long tartaric acid control 2 (miRNA)	SRR7518458	ILLUMINA
+Mus musculus	PRJNA480998	IPN	Long tartaric acid control 3 (mRNA)	SRR7518515	ILLUMINA
+Mus musculus	PRJNA480998	IPN	Long tartaric acid control 3 (miRNA)	SRR7518459	ILLUMINA
+Mus musculus	PRJNA480998	IPN	Long tartaric acid control 4 (mRNA)	SRR7518516	ILLUMINA
+Mus musculus	PRJNA480998	IPN	Long tartaric acid control 4 (miRNA)	SRR7518460	ILLUMINA
+Mus musculus	PRJNA480998	IPN	Long tartaric acid control 5 (miRNA)	SRR7518461	ILLUMINA
+Mus musculus	PRJNA480998	MHb	Chronic nicotine 1 (mRNA)	SRR7518533	ILLUMINA
+Mus musculus	PRJNA480998	MHb	Chronic nicotine 1 (miRNA)	SRR7518467	ILLUMINA
+Mus musculus	PRJNA480998	MHb	Chronic nicotine 2 (mRNA)	SRR7518534	ILLUMINA
+Mus musculus	PRJNA480998	MHb	Chronic nicotine 2 (miRNA)	SRR7518468	ILLUMINA
+Mus musculus	PRJNA480998	MHb	Chronic nicotine 3 (mRNA)	SRR7518535	ILLUMINA
+Mus musculus	PRJNA480998	MHb	Chronic nicotine 3 (miRNA)	SRR7518469	ILLUMINA
+Mus musculus	PRJNA480998	MHb	Chronic nicotine 4 (mRNA)	SRR7518536	ILLUMINA
+Mus musculus	PRJNA480998	MHb	Chronic nicotine 4 (miRNA)	SRR7518470	ILLUMINA
+Mus musculus	PRJNA480998	MHb	Chronic nicotine 5 (miRNA)	SRR7518471	ILLUMINA
+Mus musculus	PRJNA480998	MHb	Withdrawal 48 h 1 (mRNA)	SRR7518529	ILLUMINA
+Mus musculus	PRJNA480998	MHb	Withdrawal 48 h 1 (miRNA)	SRR7518462	ILLUMINA
+Mus musculus	PRJNA480998	MHb	Withdrawal 48 h 2 (mRNA)	SRR7518530	ILLUMINA
+Mus musculus	PRJNA480998	MHb	Withdrawal 48 h 2 (miRNA)	SRR7518463	ILLUMINA
+Mus musculus	PRJNA480998	MHb	Withdrawal 48 h 3 (mRNA)	SRR7518531	ILLUMINA
+Mus musculus	PRJNA480998	MHb	Withdrawal 48 h 3 (miRNA)	SRR7518464	ILLUMINA
+Mus musculus	PRJNA480998	MHb	Withdrawal 48 h 4 (mRNA)	SRR7518532	ILLUMINA
+Mus musculus	PRJNA480998	MHb	Withdrawal 48 h 4 (miRNA)	SRR7518465	ILLUMINA
+Mus musculus	PRJNA480998	MHb	Withdrawal 48 h 5 (miRNA)	SRR7518466	ILLUMINA
+Mus musculus	PRJNA480998	MHb	Chronic tartaric acid control 1 (mRNA)	SRR7518537	ILLUMINA
+Mus musculus	PRJNA480998	MHb	Chronic tartaric acid control 1 (miRNA)	SRR7518472	ILLUMINA
+Mus musculus	PRJNA480998	MHb	Chronic tartaric acid control 2 (mRNA)	SRR7518538	ILLUMINA
+Mus musculus	PRJNA480998	MHb	Chronic tartaric acid control 2 (miRNA)	SRR7518473	ILLUMINA
+Mus musculus	PRJNA480998	MHb	Chronic tartaric acid control 3 (mRNA)	SRR7518539	ILLUMINA
+Mus musculus	PRJNA480998	MHb	Chronic tartaric acid control 3 (miRNA)	SRR7518474	ILLUMINA
+Mus musculus	PRJNA480998	MHb	Chronic tartaric acid control 4 (mRNA)	SRR7518540	ILLUMINA
+Mus musculus	PRJNA480998	MHb	Chronic tartaric acid control 4 (miRNA)	SRR7518475	ILLUMINA
+Mus musculus	PRJNA480998	MHb	Chronic tartaric acid control 5 (miRNA)	SRR7518476	ILLUMINA
+Mus musculus	PRJNA480998	MHb	Withdrawal 4 wk 1 (mRNA)	SRR7518541	ILLUMINA
+Mus musculus	PRJNA480998	MHb	Withdrawal 4 wk 1 (miRNA)	SRR7518477	ILLUMINA
+Mus musculus	PRJNA480998	MHb	Withdrawal 4 wk 2 (mRNA)	SRR7518542	ILLUMINA
+Mus musculus	PRJNA480998	MHb	Withdrawal 4 wk 2 (miRNA)	SRR7518478	ILLUMINA
+Mus musculus	PRJNA480998	MHb	Withdrawal 4 wk 3 (mRNA)	SRR7518543	ILLUMINA
+Mus musculus	PRJNA480998	MHb	Withdrawal 4 wk 3 (miRNA)	SRR7518479	ILLUMINA
+Mus musculus	PRJNA480998	MHb	Withdrawal 4 wk 4 (mRNA)	SRR7518544	ILLUMINA
+Mus musculus	PRJNA480998	MHb	Withdrawal 4 wk 4 (miRNA)	SRR7518480	ILLUMINA
+Mus musculus	PRJNA480998	MHb	Withdrawal 4 wk 5 (mRNA)	SRR7518545	ILLUMINA
+Mus musculus	PRJNA480998	MHb	Withdrawal 4 wk 5 (miRNA)	SRR7518481	ILLUMINA
+Mus musculus	PRJNA480998	MHb	Long tartaric acid control 1 (mRNA)	SRR7518546	ILLUMINA
+Mus musculus	PRJNA480998	MHb	Long tartaric acid control 1 (miRNA)	SRR7518482	ILLUMINA
+Mus musculus	PRJNA480998	MHb	Long tartaric acid control 2 (mRNA)	SRR7518547	ILLUMINA
+Mus musculus	PRJNA480998	MHb	Long tartaric acid control 2 (miRNA)	SRR7518483	ILLUMINA
+Mus musculus	PRJNA480998	MHb	Long tartaric acid control 3 (mRNA)	SRR7518548	ILLUMINA
+Mus musculus	PRJNA480998	MHb	Long tartaric acid control 3 (miRNA)	SRR7518484	ILLUMINA
+Mus musculus	PRJNA480998	MHb	Long tartaric acid control 4 (mRNA)	SRR7518549	ILLUMINA
+Mus musculus	PRJNA480998	MHb	Long tartaric acid control 4 (miRNA)	SRR7518485	ILLUMINA
+Mus musculus	PRJNA480998	MHb	Long tartaric acid control 5 (mRNA)	SRR7518550	ILLUMINA
+Mus musculus	PRJNA480998	MHb	Long tartaric acid control 5 (miRNA)	SRR7518486	ILLUMINA
+Mus musculus	PRJNA480998	NAc	Chronic nicotine 1 (mRNA)	SRR7518555	ILLUMINA
+Mus musculus	PRJNA480998	NAc	Chronic nicotine 1 (miRNA)	SRR7518492	ILLUMINA
+Mus musculus	PRJNA480998	NAc	Chronic nicotine 2 (mRNA)	SRR7518556	ILLUMINA
+Mus musculus	PRJNA480998	NAc	Chronic nicotine 2 (miRNA)	SRR7518493	ILLUMINA
+Mus musculus	PRJNA480998	NAc	Chronic nicotine 3 (mRNA)	SRR7518557	ILLUMINA
+Mus musculus	PRJNA480998	NAc	Chronic nicotine 3 (miRNA)	SRR7518494	ILLUMINA
+Mus musculus	PRJNA480998	NAc	Chronic nicotine 4 (mRNA)	SRR7518558	ILLUMINA
+Mus musculus	PRJNA480998	NAc	Chronic nicotine 4 (miRNA)	SRR7518495	ILLUMINA
+Mus musculus	PRJNA480998	NAc	Chronic nicotine 5 (mRNA)	SRR7518559	ILLUMINA
+Mus musculus	PRJNA480998	NAc	Chronic nicotine 5 (miRNA)	SRR7518496	ILLUMINA
+Mus musculus	PRJNA480998	NAc	Withdrawal 48 h 1 (mRNA)	SRR7518551	ILLUMINA
+Mus musculus	PRJNA480998	NAc	Withdrawal 48 h 1 (miRNA)	SRR7518487	ILLUMINA
+Mus musculus	PRJNA480998	NAc	Withdrawal 48 h 2 (mRNA)	SRR7518552	ILLUMINA
+Mus musculus	PRJNA480998	NAc	Withdrawal 48 h 3 (mRNA)	SRR7518553	ILLUMINA
+Mus musculus	PRJNA480998	NAc	Withdrawal 48 h 3 (miRNA)	SRR7518488	ILLUMINA
+Mus musculus	PRJNA480998	NAc	Withdrawal 48 h 4 (mRNA)	SRR7518554	ILLUMINA
+Mus musculus	PRJNA480998	NAc	Withdrawal 48 h 4 (miRNA)	SRR7518489	ILLUMINA
+Mus musculus	PRJNA480998	NAc	Withdrawal 48 h 5 (miRNA)	SRR7518490	ILLUMINA
+Mus musculus	PRJNA480998	NAc	Withdrawal 48 h 6 (miRNA)	SRR7518491	ILLUMINA
+Mus musculus	PRJNA480998	NAc	Chronic tartaric acid control 1 (mRNA)	SRR7518560	ILLUMINA
+Mus musculus	PRJNA480998	NAc	Chronic tartaric acid control 1 (miRNA)	SRR7518497	ILLUMINA
+Mus musculus	PRJNA480998	NAc	Chronic tartaric acid control 2 (mRNA)	SRR7518561	ILLUMINA
+Mus musculus	PRJNA480998	NAc	Chronic tartaric acid control 2 (miRNA)	SRR7518498	ILLUMINA
+Mus musculus	PRJNA480998	NAc	Chronic tartaric acid control 3 (mRNA)	SRR7518562	ILLUMINA
+Mus musculus	PRJNA480998	NAc	Chronic tartaric acid control 3 (miRNA)	SRR7518499	ILLUMINA
+Mus musculus	PRJNA480998	NAc	Chronic tartaric acid control 4 (mRNA)	SRR7518563	ILLUMINA
+Mus musculus	PRJNA480998	NAc	Chronic tartaric acid control 4 (miRNA)	SRR7518500	ILLUMINA
+Mus musculus	PRJNA480998	NAc	Chronic tartaric acid control 5 (mRNA)	SRR7518564	ILLUMINA
+Mus musculus	PRJNA480998	NAc	Chronic tartaric acid control 5 (miRNA)	SRR7518501	ILLUMINA
+Mus musculus	PRJNA480998	NAc	Withdrawal 4 wk 1 (mRNA)	SRR7518565	ILLUMINA
+Mus musculus	PRJNA480998	NAc	Withdrawal 4 wk 1 (miRNA)	SRR7518502	ILLUMINA
+Mus musculus	PRJNA480998	NAc	Withdrawal 4 wk 2 (mRNA)	SRR7518566	ILLUMINA
+Mus musculus	PRJNA480998	NAc	Withdrawal 4 wk 2 (miRNA)	SRR7518503	ILLUMINA
+Mus musculus	PRJNA480998	NAc	Withdrawal 4 wk 3 (mRNA)	SRR7518567	ILLUMINA
+Mus musculus	PRJNA480998	NAc	Withdrawal 4 wk 3 (miRNA)	SRR7518504	ILLUMINA
+Mus musculus	PRJNA480998	NAc	Withdrawal 4 wk 4 (mRNA)	SRR7518568	ILLUMINA
+Mus musculus	PRJNA480998	NAc	Withdrawal 4 wk 4 (miRNA)	SRR7518505	ILLUMINA
+Mus musculus	PRJNA480998	NAc	Withdrawal 4 wk 5 (mRNA)	SRR7518569	ILLUMINA
+Mus musculus	PRJNA480998	NAc	Withdrawal 4 wk 5 (miRNA)	SRR7518506	ILLUMINA
+Mus musculus	PRJNA480998	NAc	Long tartaric acid control 1 (mRNA)	SRR7518570	ILLUMINA
+Mus musculus	PRJNA480998	NAc	Long tartaric acid control 1 (miRNA)	SRR7518507	ILLUMINA
+Mus musculus	PRJNA480998	NAc	Long tartaric acid control 2 (mRNA)	SRR7518571	ILLUMINA
+Mus musculus	PRJNA480998	NAc	Long tartaric acid control 2 (miRNA)	SRR7518508	ILLUMINA
+Mus musculus	PRJNA480998	NAc	Long tartaric acid control 3 (mRNA)	SRR7518572	ILLUMINA
+Mus musculus	PRJNA480998	NAc	Long tartaric acid control 3 (miRNA)	SRR7518509	ILLUMINA
+Mus musculus	PRJNA480998	NAc	Long tartaric acid control 4 (mRNA)	SRR7518573	ILLUMINA
+Mus musculus	PRJNA480998	NAc	Long tartaric acid control 4 (miRNA)	SRR7518510	ILLUMINA
+Mus musculus	PRJNA480998	NAc	Long tartaric acid control 5 (mRNA)	SRR7518574	ILLUMINA
+Mus musculus	PRJNA480998	NAc	Long tartaric acid control 5 (miRNA)	SRR7518511	ILLUMINA
+Mus musculus	PRJNA342656	Early-stage AD (7 mo)	7M+Nic-1	SRR4238598	Illumina HiSeq 2000
+Mus musculus	PRJNA342656	Late-stage AD (18 mo)	18M+Nic-1	SRR4238607	Illumina HiSeq 2000
+Mus musculus	PRJNA342656	Early-stage AD (7 mo)	7M+Nic-2	SRR4238602	Illumina HiSeq 2000
+Mus musculus	PRJNA342656	Late-stage AD (18 mo)	18M+Nic-2	SRR4238603	Illumina HiSeq 2000
+Mus musculus	PRJNA342656	Early-stage AD (7 mo)	7M+Nic-3	SRR4238601	Illumina HiSeq 2000
+Mus musculus	PRJNA342656	Late-stage AD (18 mo)	18M+Nic-3	SRR4238608	Illumina HiSeq 2000
+Mus musculus	PRJNA342656	Early-stage AD (7 mo)	7M-1	SRR4238596	Illumina HiSeq 2000
+Mus musculus	PRJNA342656	Late-stage AD (18 mo)	18M-1	SRR4238604	Illumina HiSeq 2000
+Mus musculus	PRJNA342656	Early-stage AD (7 mo)	7M-2	SRR4238599	Illumina HiSeq 2000
+Mus musculus	PRJNA342656	Late-stage AD (18 mo)	18M-2	SRR4238605	Illumina HiSeq 2000
+Mus musculus	PRJNA342656	Early-stage AD (7 mo)	7M-3	SRR4238600	Illumina HiSeq 2000
+Mus musculus	PRJNA342656	Late-stage AD (18 mo)	18M-3	SRR4238606	Illumina HiSeq 2000
+Mus musculus	PRJNA873087	Wild type (N = nicotine, B = water)	WT-N-1	SRR21187855	Illumina NovaSeq 6000
+Mus musculus	PRJNA873087	PS1/PS2 DKO (N = nicotine, B = water)	DKO-N-1	SRR21187847	Illumina NovaSeq 6000
+Mus musculus	PRJNA873087	Wild type (N = nicotine, B = water)	WT-N-2	SRR21187854	Illumina NovaSeq 6000
+Mus musculus	PRJNA873087	PS1/PS2 DKO (N = nicotine, B = water)	DKO-N-2	SRR21187846	Illumina NovaSeq 6000
+Mus musculus	PRJNA873087	Wild type (N = nicotine, B = water)	WT-N-3	SRR21187853	Illumina NovaSeq 6000
+Mus musculus	PRJNA873087	PS1/PS2 DKO (N = nicotine, B = water)	DKO-N-3	SRR21187845	Illumina NovaSeq 6000
+Mus musculus	PRJNA873087	Wild type (N = nicotine, B = water)	WT-N-4	SRR21187852	Illumina NovaSeq 6000
+Mus musculus	PRJNA873087	Wild type (N = nicotine, B = water)	WT-B-1	SRR21187851	Illumina NovaSeq 6000
+Mus musculus	PRJNA873087	PS1/PS2 DKO (N = nicotine, B = water)	DKO-B-1	SRR21187844	Illumina NovaSeq 6000
+Mus musculus	PRJNA873087	Wild type (N = nicotine, B = water)	WT-B-2	SRR21187850	Illumina NovaSeq 6000
+Mus musculus	PRJNA873087	PS1/PS2 DKO (N = nicotine, B = water)	DKO-B-2	SRR21187843	Illumina NovaSeq 6000
+Mus musculus	PRJNA873087	Wild type (N = nicotine, B = water)	WT-B-3	SRR21187849	Illumina NovaSeq 6000
+Mus musculus	PRJNA873087	PS1/PS2 DKO (N = nicotine, B = water)	DKO-B-3	SRR21187842	Illumina NovaSeq 6000
+Mus musculus	PRJNA873087	Wild type (N = nicotine, B = water)	WT-B-4	SRR21187848	Illumina NovaSeq 6000
+Mus musculus	PRJNA873087	PS1/PS2 DKO (N = nicotine, B = water)	DKO-B-4	SRR21187841	Illumina NovaSeq 6000
+Mus musculus	GSE181547	C57BL/6J – chronic	C57BL/6J chronic nicotine 1	GSM5505451	Affymetrix MTA 1.0 (array)
+Mus musculus	GSE181547	DBA/2J – chronic	DBA/2J chronic nicotine 1	GSM5505474	Affymetrix MTA 1.0 (array)
+Mus musculus	GSE181547	C57BL/6J – chronic	C57BL/6J chronic nicotine 2	GSM5505452	Affymetrix MTA 1.0 (array)
+Mus musculus	GSE181547	DBA/2J – chronic	DBA/2J chronic nicotine 2	GSM5505475	Affymetrix MTA 1.0 (array)
+Mus musculus	GSE181547	C57BL/6J – chronic	C57BL/6J chronic nicotine 3	GSM5505453	Affymetrix MTA 1.0 (array)
+Mus musculus	GSE181547	DBA/2J – chronic	DBA/2J chronic nicotine 3	GSM5505476	Affymetrix MTA 1.0 (array)
+Mus musculus	GSE181547	C57BL/6J – chronic	C57BL/6J chronic nicotine 4	GSM5505454	Affymetrix MTA 1.0 (array)
+Mus musculus	GSE181547	DBA/2J – chronic	DBA/2J chronic nicotine 4	GSM5505477	Affymetrix MTA 1.0 (array)
+Mus musculus	GSE181547	C57BL/6J – chronic	C57BL/6J chronic nicotine 5	GSM5505455	Affymetrix MTA 1.0 (array)
+Mus musculus	GSE181547	DBA/2J – chronic	DBA/2J chronic nicotine 5	GSM5505478	Affymetrix MTA 1.0 (array)
+Mus musculus	GSE181547	DBA/2J – chronic	DBA/2J chronic nicotine 6	GSM5505479	Affymetrix MTA 1.0 (array)
+Mus musculus	GSE181547	C57BL/6J – chronic	C57BL/6J chronic saline 1	GSM5505456	Affymetrix MTA 1.0 (array)
+Mus musculus	GSE181547	DBA/2J – chronic	DBA/2J chronic saline 1	GSM5505480	Affymetrix MTA 1.0 (array)
+Mus musculus	GSE181547	C57BL/6J – chronic	C57BL/6J chronic saline 2	GSM5505457	Affymetrix MTA 1.0 (array)
+Mus musculus	GSE181547	DBA/2J – chronic	DBA/2J chronic saline 2	GSM5505481	Affymetrix MTA 1.0 (array)
+Mus musculus	GSE181547	C57BL/6J – chronic	C57BL/6J chronic saline 3	GSM5505458	Affymetrix MTA 1.0 (array)
+Mus musculus	GSE181547	DBA/2J – chronic	DBA/2J chronic saline 3	GSM5505482	Affymetrix MTA 1.0 (array)
+Mus musculus	GSE181547	C57BL/6J – chronic	C57BL/6J chronic saline 4	GSM5505459	Affymetrix MTA 1.0 (array)
+Mus musculus	GSE181547	DBA/2J – chronic	DBA/2J chronic saline 4	GSM5505483	Affymetrix MTA 1.0 (array)
+Mus musculus	GSE181547	C57BL/6J – chronic	C57BL/6J chronic saline 5	GSM5505460	Affymetrix MTA 1.0 (array)
+Mus musculus	GSE181547	DBA/2J – chronic	DBA/2J chronic saline 5	GSM5505484	Affymetrix MTA 1.0 (array)
+Mus musculus	GSE181547	C57BL/6J – chronic	C57BL/6J chronic saline 6	GSM5505461	Affymetrix MTA 1.0 (array)
+Mus musculus	GSE181547	DBA/2J – chronic	DBA/2J chronic saline 6	GSM5505485	Affymetrix MTA 1.0 (array)
+Mus musculus	GSE181547	C57BL/6J – withdrawal	C57BL/6J withdrawal nicotine 1	GSM5505462	Affymetrix MTA 1.0 (array)
+Mus musculus	GSE181547	DBA/2J – withdrawal	DBA/2J withdrawal nicotine 1	GSM5505486	Affymetrix MTA 1.0 (array)
+Mus musculus	GSE181547	C57BL/6J – withdrawal	C57BL/6J withdrawal nicotine 2	GSM5505463	Affymetrix MTA 1.0 (array)
+Mus musculus	GSE181547	DBA/2J – withdrawal	DBA/2J withdrawal nicotine 2	GSM5505487	Affymetrix MTA 1.0 (array)
+Mus musculus	GSE181547	C57BL/6J – withdrawal	C57BL/6J withdrawal nicotine 3	GSM5505464	Affymetrix MTA 1.0 (array)
+Mus musculus	GSE181547	DBA/2J – withdrawal	DBA/2J withdrawal nicotine 3	GSM5505488	Affymetrix MTA 1.0 (array)
+Mus musculus	GSE181547	C57BL/6J – withdrawal	C57BL/6J withdrawal nicotine 4	GSM5505465	Affymetrix MTA 1.0 (array)
+Mus musculus	GSE181547	DBA/2J – withdrawal	DBA/2J withdrawal nicotine 4	GSM5505489	Affymetrix MTA 1.0 (array)
+Mus musculus	GSE181547	C57BL/6J – withdrawal	C57BL/6J withdrawal nicotine 5	GSM5505466	Affymetrix MTA 1.0 (array)
+Mus musculus	GSE181547	DBA/2J – withdrawal	DBA/2J withdrawal nicotine 5	GSM5505490	Affymetrix MTA 1.0 (array)
+Mus musculus	GSE181547	C57BL/6J – withdrawal	C57BL/6J withdrawal nicotine 6	GSM5505467	Affymetrix MTA 1.0 (array)
+Mus musculus	GSE181547	C57BL/6J – withdrawal	C57BL/6J withdrawal slaine 1	GSM5505468	Affymetrix MTA 1.0 (array)
+Mus musculus	GSE181547	DBA/2J – withdrawal	DBA/2J withdrawal saline 1	GSM5505491	Affymetrix MTA 1.0 (array)
+Mus musculus	GSE181547	C57BL/6J – withdrawal	C57BL/6J withdrawal slaine 2	GSM5505469	Affymetrix MTA 1.0 (array)
+Mus musculus	GSE181547	DBA/2J – withdrawal	DBA/2J withdrawal saline 2	GSM5505492	Affymetrix MTA 1.0 (array)
+Mus musculus	GSE181547	C57BL/6J – withdrawal	C57BL/6J withdrawal slaine 3	GSM5505470	Affymetrix MTA 1.0 (array)
+Mus musculus	GSE181547	DBA/2J – withdrawal	DBA/2J withdrawal saline 3	GSM5505493	Affymetrix MTA 1.0 (array)
+Mus musculus	GSE181547	C57BL/6J – withdrawal	C57BL/6J withdrawal slaine 4	GSM5505471	Affymetrix MTA 1.0 (array)
+Mus musculus	GSE181547	DBA/2J – withdrawal	DBA/2J withdrawal saline 4	GSM5505494	Affymetrix MTA 1.0 (array)
+Mus musculus	GSE181547	C57BL/6J – withdrawal	C57BL/6J withdrawal slaine 5	GSM5505472	Affymetrix MTA 1.0 (array)
+Mus musculus	GSE181547	DBA/2J – withdrawal	DBA/2J withdrawal saline 6	GSM5505496	Affymetrix MTA 1.0 (array)
+Mus musculus	GSE181547	C57BL/6J – withdrawal	C57BL/6J withdrawal slaine 6	GSM5505473	Affymetrix MTA 1.0 (array)
+Mus musculus	GSE181547	DBA/2J – withdrawal	DBA/2J withdrawal slaine 5	GSM5505495	Affymetrix MTA 1.0 (array)
+Mus musculus	eLife 24771		8 nicotine animals	Supplementary file 1	جدول ppm ضمیمهٔ مقاله
+Mus musculus	eLife 24771		7 control animals	Supplementary file 1	جدول ppm ضمیمهٔ مقاله
+Mus musculus	PRJNA354278	Sst interneurons	SST-Nic-1	SRR5026256	Illumina HiSeq 2000
+Mus musculus	PRJNA354278	Thy1 pyramidal neurons	Thy1-Nic-1	SRR5026264	Illumina HiSeq 2000
+Mus musculus	PRJNA354278	Sst interneurons	SST-Nic-2	SRR5026257	Illumina HiSeq 2000
+Mus musculus	PRJNA354278	Thy1 pyramidal neurons	Thy1-Nic-2	SRR5026263	Illumina HiSeq 2000
+Mus musculus	PRJNA354278	Sst interneurons	SST-Nic-3	SRR5026258	Illumina HiSeq 2000
+Mus musculus	PRJNA354278	Thy1 pyramidal neurons	Thy1-Nic-3	SRR5026262	Illumina HiSeq 2000
+Mus musculus	PRJNA354278	Sst interneurons	SST-1	SRR5026253	Illumina HiSeq 2000
+Mus musculus	PRJNA354278	Thy1 pyramidal neurons	Thy1-1	SRR5026259	Illumina HiSeq 2000
+Mus musculus	PRJNA354278	Sst interneurons	SST-2	SRR5026254	Illumina HiSeq 2000
+Mus musculus	PRJNA354278	Thy1 pyramidal neurons	Thy1-2	SRR5026260	Illumina HiSeq 2000
+Mus musculus	PRJNA354278	Sst interneurons	SST-3	SRR5026255	Illumina HiSeq 2000
+Mus musculus	PRJNA354278	Thy1 pyramidal neurons	Thy1-3	SRR5026261	Illumina HiSeq 2000
+Mus musculus	PRJNA564744		Chat-TRAP-MHb-Nicotine	SRR10092184	Illumina HiSeq 2500
+Mus musculus	PRJNA564744		Chat-TRAP-MHb-Nicotine_2	SRR10092186	Illumina HiSeq 2500
+Mus musculus	PRJNA564744		Chat-TRAP-MHb-Sacchain	SRR10092183	Illumina HiSeq 2500
+Mus musculus	PRJNA564744		Chat-TRAP-MHb-Sacchain_2	SRR10092185	Illumina HiSeq 2500
+Mus musculus	PRJNA596914	E-cigarette (nicotine v nicotine-free vapour; room air)	Nic_rep1	SRR10744465	Illumina HiSeq 2000
+Mus musculus	PRJNA596914	Smoke (smoke v air)	smoke_rep1	SRR10744472	Illumina HiSeq 2000
+Mus musculus	PRJNA596914	E-cigarette (nicotine v nicotine-free vapour; room air)	Nic_rep2	SRR10744466	Illumina HiSeq 2000
+Mus musculus	PRJNA596914	Smoke (smoke v air)	smoke_rep2	SRR10744473	Illumina HiSeq 2000
+Mus musculus	PRJNA596914	E-cigarette (nicotine v nicotine-free vapour; room air)	Nic_rep3	SRR10744467	Illumina HiSeq 2000
+Mus musculus	PRJNA596914	Smoke (smoke v air)	smoke_rep3	SRR10744474	Illumina HiSeq 2000
+Mus musculus	PRJNA596914	Smoke (smoke v air)	smoke_rep4	SRR10744475	Illumina HiSeq 2000
+Mus musculus	PRJNA596914	E-cigarette (nicotine v nicotine-free vapour; room air)	Nic-free_rep1	SRR10744461	Illumina HiSeq 2000
+Mus musculus	PRJNA596914	Smoke (smoke v air)	air_rep1	SRR10744468	Illumina HiSeq 2000
+Mus musculus	PRJNA596914	E-cigarette (nicotine v nicotine-free vapour; room air)	Nic-free_rep2	SRR10744462	Illumina HiSeq 2000
+Mus musculus	PRJNA596914	Smoke (smoke v air)	air_rep2	SRR10744469	Illumina HiSeq 2000
+Mus musculus	PRJNA596914	E-cigarette (nicotine v nicotine-free vapour; room air)	Nic-free_rep3	SRR10744463	Illumina HiSeq 2000
+Mus musculus	PRJNA596914	Smoke (smoke v air)	air_rep3	SRR10744470	Illumina HiSeq 2000
+Mus musculus	PRJNA596914	E-cigarette (nicotine v nicotine-free vapour; room air)	Nic-free_rep4	SRR10744464	Illumina HiSeq 2000
+Mus musculus	PRJNA596914	Smoke (smoke v air)	air_rep4	SRR10744471	Illumina HiSeq 2000
+Mus musculus	PRJNA596914	E-cigarette (nicotine v nicotine-free vapour; room air)	Room-air_rep1	SRR10744457	Illumina HiSeq 2000
+Mus musculus	PRJNA596914	E-cigarette (nicotine v nicotine-free vapour; room air)	Room-air_rep2	SRR10744458	Illumina HiSeq 2000
+Mus musculus	PRJNA596914	E-cigarette (nicotine v nicotine-free vapour; room air)	Room-air_rep3	SRR10744459	Illumina HiSeq 2000
+Mus musculus	PRJNA596914	E-cigarette (nicotine v nicotine-free vapour; room air)	Room-air_rep4	SRR10744460	Illumina HiSeq 2000
+Mus musculus	PRJNA1423509		nicotine_withdrawal1	SRR37230619	Illumina NovaSeq 6000
+Mus musculus	PRJNA1423509		nicotine_withdrawal2	SRR37230618	Illumina NovaSeq 6000
+Mus musculus	PRJNA1423509		nicotine_withdrawal3	SRR37230617	Illumina NovaSeq 6000
+Mus musculus	PRJNA1423509		nicotine_withdrawal4	SRR37230616	Illumina NovaSeq 6000
+Mus musculus	PRJNA1423509		nicotine_withdrawal5	SRR37230615	Illumina NovaSeq 6000
+Mus musculus	PRJNA1423509		nicotine_withdrawal6	SRR37230614	Illumina NovaSeq 6000
+Mus musculus	PRJNA1423509		control1	SRR37230623	Illumina NovaSeq 6000
+Mus musculus	PRJNA1423509		control2	SRR37230622	Illumina NovaSeq 6000
+Mus musculus	PRJNA1423509		control3	SRR37230621	Illumina NovaSeq 6000
+Mus musculus	PRJNA1423509		control4	SRR37230620	Illumina NovaSeq 6000
+Mus musculus	CRA016632		3 nicotine v 3 saline	فهرست نمونه‌ها: دانلود از GSA	GSA (CNCB)
+Mus musculus	PRJCA018156		منتظر پاسخ نویسنده (گروه بدون نیکوتین؟)	CRA012216	GSA (CNCB)
+Mus musculus	PRJNA1180203		Dorsal striatum, Nicotine withdrawal 1	SRR31177228	Illumina HiSeq 4000 (miRNA-Seq)
+Mus musculus	PRJNA1180203		Dorsal striatum, Nicotine withdrawal 2	SRR31177227	Illumina HiSeq 4000 (miRNA-Seq)
+Mus musculus	PRJNA1180203		Dorsal striatum, Nicotine withdrawal 3	SRR31177226	Illumina HiSeq 4000 (miRNA-Seq)
+Mus musculus	PRJNA1180203		Dorsal striatum, Control 1	SRR31177231	Illumina HiSeq 4000 (miRNA-Seq)
+Mus musculus	PRJNA1180203		Dorsal striatum, Control 2	SRR31177230	Illumina HiSeq 4000 (miRNA-Seq)
+Mus musculus	PRJNA1180203		Dorsal striatum, Control 3	SRR31177229	Illumina HiSeq 4000 (miRNA-Seq)
+Mus musculus	GSE107962		Brain_MCS_rep1	GSM2884310	miRCURY LNA (array)
+Mus musculus	GSE107962		Brain_MCS_rep2	GSM2884311	miRCURY LNA (array)
+Mus musculus	GSE107962		Brain_Sham_rep1	GSM2884308	miRCURY LNA (array)
+Mus musculus	GSE107962		Brain_Sham_rep2	GSM2884309	miRCURY LNA (array)
+Rattus norvegicus	PRJNA205832	F344 – HIP	Nicotine rep1	SRR869008	Illumina HiSeq 2000
+Rattus norvegicus	PRJNA205832	F344 – PFC	Nicotine rep1	SRR868960	Illumina HiSeq 2000
+Rattus norvegicus	PRJNA205832	F344 – HIP	Nicotine rep2	SRR869009	Illumina HiSeq 2000
+Rattus norvegicus	PRJNA205832	F344 – PFC	Nicotine rep2	SRR868961	Illumina HiSeq 2000
+Rattus norvegicus	PRJNA205832	F344 – HIP	Nicotine rep3	SRR869010	Illumina HiSeq 2000
+Rattus norvegicus	PRJNA205832	F344 – PFC	Nicotine rep3	SRR868962	Illumina HiSeq 2000
+Rattus norvegicus	PRJNA205832	F344 – HIP	Nicotine rep4	SRR869011	Illumina HiSeq 2000
+Rattus norvegicus	PRJNA205832	F344 – PFC	Nicotine rep4	SRR868963	Illumina HiSeq 2000
+Rattus norvegicus	PRJNA205832	F344 – HIP	Nicotine rep5	SRR869012	Illumina HiSeq 2000
+Rattus norvegicus	PRJNA205832	F344 – PFC	Nicotine rep5	SRR868964	Illumina HiSeq 2000
+Rattus norvegicus	PRJNA205832	F344 – HIP	Nicotine rep6	SRR869013	Illumina HiSeq 2000
+Rattus norvegicus	PRJNA205832	F344 – PFC	Nicotine rep6	SRR868965	Illumina HiSeq 2000
+Rattus norvegicus	PRJNA205832	F344 – HIP	Nicotine rep7	SRR869014	Illumina HiSeq 2000
+Rattus norvegicus	PRJNA205832	F344 – PFC	Nicotine rep7	SRR868966	Illumina HiSeq 2000
+Rattus norvegicus	PRJNA205832	F344 – HIP	Nicotine rep8	SRR869015	Illumina HiSeq 2000
+Rattus norvegicus	PRJNA205832	F344 – PFC	Nicotine rep8	SRR868967	Illumina HiSeq 2000
+Rattus norvegicus	PRJNA205832	F344 – HIP	Nicotine rep9	SRR869016	Illumina HiSeq 2000
+Rattus norvegicus	PRJNA205832	F344 – PFC	Nicotine rep9	SRR868968	Illumina HiSeq 2000
+Rattus norvegicus	PRJNA205832	F344 – HIP	Nicotine rep10	SRR869017	Illumina HiSeq 2000
+Rattus norvegicus	PRJNA205832	F344 – PFC	Nicotine rep10	SRR868969	Illumina HiSeq 2000
+Rattus norvegicus	PRJNA205832	F344 – HIP	Nicotine rep11	SRR869018	Illumina HiSeq 2000
+Rattus norvegicus	PRJNA205832	F344 – PFC	Nicotine rep11	SRR868970	Illumina HiSeq 2000
+Rattus norvegicus	PRJNA205832	F344 – HIP	Nicotine rep12	SRR869019	Illumina HiSeq 2000
+Rattus norvegicus	PRJNA205832	F344 – PFC	Nicotine rep12	SRR868971	Illumina HiSeq 2000
+Rattus norvegicus	PRJNA205832	F344 – HIP	Saline rep1	SRR869020	Illumina HiSeq 2000
+Rattus norvegicus	PRJNA205832	F344 – PFC	Saline rep1	SRR868972	Illumina HiSeq 2000
+Rattus norvegicus	PRJNA205832	F344 – HIP	Saline rep2	SRR869021	Illumina HiSeq 2000
+Rattus norvegicus	PRJNA205832	F344 – PFC	Saline rep2	SRR868973	Illumina HiSeq 2000
+Rattus norvegicus	PRJNA205832	F344 – HIP	Saline rep3	SRR869022	Illumina HiSeq 2000
+Rattus norvegicus	PRJNA205832	F344 – PFC	Saline rep3	SRR868974	Illumina HiSeq 2000
+Rattus norvegicus	PRJNA205832	F344 – HIP	Saline rep4	SRR869023	Illumina HiSeq 2000
+Rattus norvegicus	PRJNA205832	F344 – PFC	Saline rep4	SRR868975	Illumina HiSeq 2000
+Rattus norvegicus	PRJNA205832	F344 – HIP	Saline rep5	SRR869024	Illumina HiSeq 2000
+Rattus norvegicus	PRJNA205832	F344 – PFC	Saline rep5	SRR868976	Illumina HiSeq 2000
+Rattus norvegicus	PRJNA205832	F344 – HIP	Saline rep6	SRR869025	Illumina HiSeq 2000
+Rattus norvegicus	PRJNA205832	F344 – PFC	Saline rep6	SRR868977	Illumina HiSeq 2000
+Rattus norvegicus	PRJNA205832	F344 – HIP	Saline rep7	SRR869026	Illumina HiSeq 2000
+Rattus norvegicus	PRJNA205832	F344 – PFC	Saline rep7	SRR868978	Illumina HiSeq 2000
+Rattus norvegicus	PRJNA205832	F344 – HIP	Saline rep8	SRR869027	Illumina HiSeq 2000
+Rattus norvegicus	PRJNA205832	F344 – PFC	Saline rep8	SRR868979	Illumina HiSeq 2000
+Rattus norvegicus	PRJNA205832	F344 – HIP	Saline rep9	SRR869028	Illumina HiSeq 2000
+Rattus norvegicus	PRJNA205832	F344 – PFC	Saline rep9	SRR868980	Illumina HiSeq 2000
+Rattus norvegicus	PRJNA205832	F344 – HIP	Saline rep10	SRR869029	Illumina HiSeq 2000
+Rattus norvegicus	PRJNA205832	F344 – PFC	Saline rep10	SRR868981	Illumina HiSeq 2000
+Rattus norvegicus	PRJNA205832	F344 – HIP	Saline rep11	SRR869030	Illumina HiSeq 2000
+Rattus norvegicus	PRJNA205832	F344 – PFC	Saline rep11	SRR868982	Illumina HiSeq 2000
+Rattus norvegicus	PRJNA205832	F344 – HIP	Saline rep12	SRR869031	Illumina HiSeq 2000
+Rattus norvegicus	PRJNA205832	F344 – PFC	Saline rep12	SRR868983	Illumina HiSeq 2000
+Rattus norvegicus	PRJNA205832	F344 – STR	Nicotine rep1	SRR868984	Illumina HiSeq 2000
+Rattus norvegicus	PRJNA205832	F344 – STR	Nicotine rep2	SRR868985	Illumina HiSeq 2000
+Rattus norvegicus	PRJNA205832	F344 – STR	Nicotine rep3	SRR868986	Illumina HiSeq 2000
+Rattus norvegicus	PRJNA205832	F344 – STR	Nicotine rep4	SRR868987	Illumina HiSeq 2000
+Rattus norvegicus	PRJNA205832	F344 – STR	Nicotine rep5	SRR868988	Illumina HiSeq 2000
+Rattus norvegicus	PRJNA205832	F344 – STR	Nicotine rep6	SRR868989	Illumina HiSeq 2000
+Rattus norvegicus	PRJNA205832	F344 – STR	Nicotine rep7	SRR868990	Illumina HiSeq 2000
+Rattus norvegicus	PRJNA205832	F344 – STR	Nicotine rep8	SRR868991	Illumina HiSeq 2000
+Rattus norvegicus	PRJNA205832	F344 – STR	Nicotine rep9	SRR868992	Illumina HiSeq 2000
+Rattus norvegicus	PRJNA205832	F344 – STR	Nicotine rep10	SRR868993	Illumina HiSeq 2000
+Rattus norvegicus	PRJNA205832	F344 – STR	Nicotine rep11	SRR868994	Illumina HiSeq 2000
+Rattus norvegicus	PRJNA205832	F344 – STR	Nicotine rep12	SRR868995	Illumina HiSeq 2000
+Rattus norvegicus	PRJNA205832	F344 – STR	Saline rep1	SRR868996	Illumina HiSeq 2000
+Rattus norvegicus	PRJNA205832	F344 – STR	Saline rep2	SRR868997	Illumina HiSeq 2000
+Rattus norvegicus	PRJNA205832	F344 – STR	Saline rep3	SRR868998	Illumina HiSeq 2000
+Rattus norvegicus	PRJNA205832	F344 – STR	Saline rep4	SRR868999	Illumina HiSeq 2000
+Rattus norvegicus	PRJNA205832	F344 – STR	Saline rep5	SRR869000	Illumina HiSeq 2000
+Rattus norvegicus	PRJNA205832	F344 – STR	Saline rep6	SRR869001	Illumina HiSeq 2000
+Rattus norvegicus	PRJNA205832	F344 – STR	Saline rep7	SRR869002	Illumina HiSeq 2000
+Rattus norvegicus	PRJNA205832	F344 – STR	Saline rep8	SRR869003	Illumina HiSeq 2000
+Rattus norvegicus	PRJNA205832	F344 – STR	Saline rep9	SRR869004	Illumina HiSeq 2000
+Rattus norvegicus	PRJNA205832	F344 – STR	Saline rep10	SRR869005	Illumina HiSeq 2000
+Rattus norvegicus	PRJNA205832	F344 – STR	Saline rep11	SRR869006	Illumina HiSeq 2000
+Rattus norvegicus	PRJNA205832	F344 – STR	Saline rep12	SRR869007	Illumina HiSeq 2000
+Rattus norvegicus	PRJNA205832	HIV-1Tg – HIP	Nicotine rep1	SRR869080	Illumina HiSeq 2000
+Rattus norvegicus	PRJNA205832	HIV-1Tg – PFC	Nicotine rep1	SRR869032	Illumina HiSeq 2000
+Rattus norvegicus	PRJNA205832	HIV-1Tg – HIP	Nicotine rep2	SRR869081	Illumina HiSeq 2000
+Rattus norvegicus	PRJNA205832	HIV-1Tg – PFC	Nicotine rep2	SRR869033	Illumina HiSeq 2000
+Rattus norvegicus	PRJNA205832	HIV-1Tg – HIP	Nicotine rep3	SRR869082	Illumina HiSeq 2000
+Rattus norvegicus	PRJNA205832	HIV-1Tg – PFC	Nicotine rep3	SRR869034	Illumina HiSeq 2000
+Rattus norvegicus	PRJNA205832	HIV-1Tg – HIP	Nicotine rep4	SRR869083	Illumina HiSeq 2000
+Rattus norvegicus	PRJNA205832	HIV-1Tg – PFC	Nicotine rep4	SRR869035	Illumina HiSeq 2000
+Rattus norvegicus	PRJNA205832	HIV-1Tg – HIP	Nicotine rep5	SRR869084	Illumina HiSeq 2000
+Rattus norvegicus	PRJNA205832	HIV-1Tg – PFC	Nicotine rep5	SRR869036	Illumina HiSeq 2000
+Rattus norvegicus	PRJNA205832	HIV-1Tg – HIP	Nicotine rep6	SRR869085	Illumina HiSeq 2000
+Rattus norvegicus	PRJNA205832	HIV-1Tg – PFC	Nicotine rep6	SRR869037	Illumina HiSeq 2000
+Rattus norvegicus	PRJNA205832	HIV-1Tg – HIP	Nicotine rep7	SRR869086	Illumina HiSeq 2000
+Rattus norvegicus	PRJNA205832	HIV-1Tg – PFC	Nicotine rep7	SRR869038	Illumina HiSeq 2000
+Rattus norvegicus	PRJNA205832	HIV-1Tg – HIP	Nicotine rep8	SRR869087	Illumina HiSeq 2000
+Rattus norvegicus	PRJNA205832	HIV-1Tg – PFC	Nicotine rep8	SRR869039	Illumina HiSeq 2000
+Rattus norvegicus	PRJNA205832	HIV-1Tg – HIP	Nicotine rep9	SRR869088	Illumina HiSeq 2000
+Rattus norvegicus	PRJNA205832	HIV-1Tg – PFC	Nicotine rep9	SRR869040	Illumina HiSeq 2000
+Rattus norvegicus	PRJNA205832	HIV-1Tg – HIP	Nicotine rep10	SRR869089	Illumina HiSeq 2000
+Rattus norvegicus	PRJNA205832	HIV-1Tg – PFC	Nicotine rep10	SRR869041	Illumina HiSeq 2000
+Rattus norvegicus	PRJNA205832	HIV-1Tg – HIP	Nicotine rep11	SRR869090	Illumina HiSeq 2000
+Rattus norvegicus	PRJNA205832	HIV-1Tg – PFC	Nicotine rep11	SRR869042	Illumina HiSeq 2000
+Rattus norvegicus	PRJNA205832	HIV-1Tg – HIP	Nicotine rep12	SRR869091	Illumina HiSeq 2000
+Rattus norvegicus	PRJNA205832	HIV-1Tg – PFC	Nicotine rep12	SRR869043	Illumina HiSeq 2000
+Rattus norvegicus	PRJNA205832	HIV-1Tg – HIP	Saline rep1	SRR869092	Illumina HiSeq 2000
+Rattus norvegicus	PRJNA205832	HIV-1Tg – PFC	Saline rep1	SRR869044	Illumina HiSeq 2000
+Rattus norvegicus	PRJNA205832	HIV-1Tg – HIP	Saline rep2	SRR869093	Illumina HiSeq 2000
+Rattus norvegicus	PRJNA205832	HIV-1Tg – PFC	Saline rep2	SRR869045	Illumina HiSeq 2000
+Rattus norvegicus	PRJNA205832	HIV-1Tg – HIP	Saline rep3	SRR869094	Illumina HiSeq 2000
+Rattus norvegicus	PRJNA205832	HIV-1Tg – PFC	Saline rep3	SRR869046	Illumina HiSeq 2000
+Rattus norvegicus	PRJNA205832	HIV-1Tg – HIP	Saline rep4	SRR869095	Illumina HiSeq 2000
+Rattus norvegicus	PRJNA205832	HIV-1Tg – PFC	Saline rep4	SRR869047	Illumina HiSeq 2000
+Rattus norvegicus	PRJNA205832	HIV-1Tg – HIP	Saline rep5	SRR869096	Illumina HiSeq 2000
+Rattus norvegicus	PRJNA205832	HIV-1Tg – PFC	Saline rep5	SRR869048	Illumina HiSeq 2000
+Rattus norvegicus	PRJNA205832	HIV-1Tg – HIP	Saline rep6	SRR869097	Illumina HiSeq 2000
+Rattus norvegicus	PRJNA205832	HIV-1Tg – PFC	Saline rep6	SRR869049	Illumina HiSeq 2000
+Rattus norvegicus	PRJNA205832	HIV-1Tg – HIP	Saline rep7	SRR869098	Illumina HiSeq 2000
+Rattus norvegicus	PRJNA205832	HIV-1Tg – PFC	Saline rep7	SRR869050	Illumina HiSeq 2000
+Rattus norvegicus	PRJNA205832	HIV-1Tg – HIP	Saline rep8	SRR869099	Illumina HiSeq 2000
+Rattus norvegicus	PRJNA205832	HIV-1Tg – PFC	Saline rep8	SRR869051	Illumina HiSeq 2000
+Rattus norvegicus	PRJNA205832	HIV-1Tg – HIP	Saline rep9	SRR869100	Illumina HiSeq 2000
+Rattus norvegicus	PRJNA205832	HIV-1Tg – PFC	Saline rep9	SRR869052	Illumina HiSeq 2000
+Rattus norvegicus	PRJNA205832	HIV-1Tg – HIP	Saline rep10	SRR869101	Illumina HiSeq 2000
+Rattus norvegicus	PRJNA205832	HIV-1Tg – PFC	Saline rep10	SRR869053	Illumina HiSeq 2000
+Rattus norvegicus	PRJNA205832	HIV-1Tg – HIP	Saline rep11	SRR869102	Illumina HiSeq 2000
+Rattus norvegicus	PRJNA205832	HIV-1Tg – PFC	Saline rep11	SRR869054	Illumina HiSeq 2000
+Rattus norvegicus	PRJNA205832	HIV-1Tg – HIP	Saline rep12	SRR869103	Illumina HiSeq 2000
+Rattus norvegicus	PRJNA205832	HIV-1Tg – PFC	Saline rep12	SRR869055	Illumina HiSeq 2000
+Rattus norvegicus	PRJNA205832	HIV-1Tg – STR	Nicotine rep1	SRR869056	Illumina HiSeq 2000
+Rattus norvegicus	PRJNA205832	HIV-1Tg – STR	Nicotine rep2	SRR869057	Illumina HiSeq 2000
+Rattus norvegicus	PRJNA205832	HIV-1Tg – STR	Nicotine rep3	SRR869058	Illumina HiSeq 2000
+Rattus norvegicus	PRJNA205832	HIV-1Tg – STR	Nicotine rep4	SRR869059	Illumina HiSeq 2000
+Rattus norvegicus	PRJNA205832	HIV-1Tg – STR	Nicotine rep5	SRR869060	Illumina HiSeq 2000
+Rattus norvegicus	PRJNA205832	HIV-1Tg – STR	Nicotine rep6	SRR869061	Illumina HiSeq 2000
+Rattus norvegicus	PRJNA205832	HIV-1Tg – STR	Nicotine rep7	SRR869062	Illumina HiSeq 2000
+Rattus norvegicus	PRJNA205832	HIV-1Tg – STR	Nicotine rep8	SRR869063	Illumina HiSeq 2000
+Rattus norvegicus	PRJNA205832	HIV-1Tg – STR	Nicotine rep9	SRR869064	Illumina HiSeq 2000
+Rattus norvegicus	PRJNA205832	HIV-1Tg – STR	Nicotine rep10	SRR869065	Illumina HiSeq 2000
+Rattus norvegicus	PRJNA205832	HIV-1Tg – STR	Nicotine rep11	SRR869066	Illumina HiSeq 2000
+Rattus norvegicus	PRJNA205832	HIV-1Tg – STR	Nicotine rep12	SRR869067	Illumina HiSeq 2000
+Rattus norvegicus	PRJNA205832	HIV-1Tg – STR	Saline rep1	SRR869068	Illumina HiSeq 2000
+Rattus norvegicus	PRJNA205832	HIV-1Tg – STR	Saline rep2	SRR869069	Illumina HiSeq 2000
+Rattus norvegicus	PRJNA205832	HIV-1Tg – STR	Saline rep3	SRR869070	Illumina HiSeq 2000
+Rattus norvegicus	PRJNA205832	HIV-1Tg – STR	Saline rep4	SRR869071	Illumina HiSeq 2000
+Rattus norvegicus	PRJNA205832	HIV-1Tg – STR	Saline rep5	SRR869072	Illumina HiSeq 2000
+Rattus norvegicus	PRJNA205832	HIV-1Tg – STR	Saline rep6	SRR869073	Illumina HiSeq 2000
+Rattus norvegicus	PRJNA205832	HIV-1Tg – STR	Saline rep7	SRR869074	Illumina HiSeq 2000
+Rattus norvegicus	PRJNA205832	HIV-1Tg – STR	Saline rep8	SRR869075	Illumina HiSeq 2000
+Rattus norvegicus	PRJNA205832	HIV-1Tg – STR	Saline rep9	SRR869076	Illumina HiSeq 2000
+Rattus norvegicus	PRJNA205832	HIV-1Tg – STR	Saline rep10	SRR869077	Illumina HiSeq 2000
+Rattus norvegicus	PRJNA205832	HIV-1Tg – STR	Saline rep11	SRR869078	Illumina HiSeq 2000
+Rattus norvegicus	PRJNA205832	HIV-1Tg – STR	Saline rep12	SRR869079	Illumina HiSeq 2000
+Rattus norvegicus	PRJNA662573	VTA	1_1_box3	SRR12617259	Illumina NovaSeq 6000
+Rattus norvegicus	PRJNA662573	NAc core	1_2_box3	SRR12617260	Illumina NovaSeq 6000
+Rattus norvegicus	PRJNA662573	VTA	2_1_box3	SRR12617283	Illumina NovaSeq 6000
+Rattus norvegicus	PRJNA662573	NAc core	2_2_box3	SRR12617284	Illumina NovaSeq 6000
+Rattus norvegicus	PRJNA662573	VTA	3_1_box3	SRR12617286	Illumina NovaSeq 6000
+Rattus norvegicus	PRJNA662573	NAc core	3_2_box3	SRR12617287	Illumina NovaSeq 6000
+Rattus norvegicus	PRJNA662573	VTA	4_1_box3	SRR12617289	Illumina NovaSeq 6000
+Rattus norvegicus	PRJNA662573	NAc core	4_2_box3	SRR12617290	Illumina NovaSeq 6000
+Rattus norvegicus	PRJNA662573	VTA	5_1_box3	SRR12617292	Illumina NovaSeq 6000
+Rattus norvegicus	PRJNA662573	NAc core	5_2_box3	SRR12617293	Illumina NovaSeq 6000
+Rattus norvegicus	PRJNA662573	VTA	6_1_box3	SRR12617295	Illumina NovaSeq 6000
+Rattus norvegicus	PRJNA662573	NAc core	6_2_box3	SRR12617296	Illumina NovaSeq 6000
+Rattus norvegicus	PRJNA662573	VTA	7_1_box3	SRR12617298	Illumina NovaSeq 6000
+Rattus norvegicus	PRJNA662573	NAc core	7_2_box3	SRR12617299	Illumina NovaSeq 6000
+Rattus norvegicus	PRJNA662573	VTA	8_1_box3	SRR12617301	Illumina NovaSeq 6000
+Rattus norvegicus	PRJNA662573	NAc core	8_2_box3	SRR12617302	Illumina NovaSeq 6000
+Rattus norvegicus	PRJNA662573	VTA	9_1_box1	SRR12617256	Illumina NovaSeq 6000
+Rattus norvegicus	PRJNA662573	NAc core	9_2_box1	SRR12617257	Illumina NovaSeq 6000
+Rattus norvegicus	PRJNA662573	VTA	10_1_box1	SRR12617214	Illumina NovaSeq 6000
+Rattus norvegicus	PRJNA662573	NAc core	10_2_box1	SRR12617215	Illumina NovaSeq 6000
+Rattus norvegicus	PRJNA662573	VTA	11_1_box1	SRR12617217	Illumina NovaSeq 6000
+Rattus norvegicus	PRJNA662573	NAc core	11_2_box1	SRR12617218	Illumina NovaSeq 6000
+Rattus norvegicus	PRJNA662573	VTA	12_1_box1	SRR12617220	Illumina NovaSeq 6000
+Rattus norvegicus	PRJNA662573	NAc core	12_2_box1	SRR12617221	Illumina NovaSeq 6000
+Rattus norvegicus	PRJNA662573	VTA	13_1_box1	SRR12617223	Illumina NovaSeq 6000
+Rattus norvegicus	PRJNA662573	NAc core	13_2_box1	SRR12617224	Illumina NovaSeq 6000
+Rattus norvegicus	PRJNA662573	VTA	14_1_box1	SRR12617226	Illumina NovaSeq 6000
+Rattus norvegicus	PRJNA662573	NAc core	14_2_box1	SRR12617227	Illumina NovaSeq 6000
+Rattus norvegicus	PRJNA662573	VTA	15_1_box1	SRR12617229	Illumina NovaSeq 6000
+Rattus norvegicus	PRJNA662573	NAc core	15_2_box1	SRR12617230	Illumina NovaSeq 6000
+Rattus norvegicus	PRJNA662573	VTA	16_1_box1	SRR12617232	Illumina NovaSeq 6000
+Rattus norvegicus	PRJNA662573	NAc core	16_2_box1	SRR12617233	Illumina NovaSeq 6000
+Rattus norvegicus	PRJNA662573	VTA	1_1_box1	SRR12617211	Illumina NovaSeq 6000
+Rattus norvegicus	PRJNA662573	NAc core	1_2_box1	SRR12617212	Illumina NovaSeq 6000
+Rattus norvegicus	PRJNA662573	VTA	2_1_box1	SRR12617235	Illumina NovaSeq 6000
+Rattus norvegicus	PRJNA662573	NAc core	2_2_box1	SRR12617236	Illumina NovaSeq 6000
+Rattus norvegicus	PRJNA662573	VTA	4_1_box1	SRR12617240	Illumina NovaSeq 6000
+Rattus norvegicus	PRJNA662573	NAc core	3_2_box1	SRR12617238	Illumina NovaSeq 6000
+Rattus norvegicus	PRJNA662573	VTA	5_1_R1_box1	SRR12617243	Illumina NovaSeq 6000
+Rattus norvegicus	PRJNA662573	NAc core	4_2_box1	SRR12617241	Illumina NovaSeq 6000
+Rattus norvegicus	PRJNA662573	VTA	5_1_R2_box1	SRR12617244	Illumina NovaSeq 6000
+Rattus norvegicus	PRJNA662573	NAc core	5_2_box1	SRR12617245	Illumina NovaSeq 6000
+Rattus norvegicus	PRJNA662573	VTA	6_1_box1	SRR12617247	Illumina NovaSeq 6000
+Rattus norvegicus	PRJNA662573	NAc core	6_2_box1	SRR12617248	Illumina NovaSeq 6000
+Rattus norvegicus	PRJNA662573	VTA	7_1_box1	SRR12617250	Illumina NovaSeq 6000
+Rattus norvegicus	PRJNA662573	NAc core	7_2_box1	SRR12617251	Illumina NovaSeq 6000
+Rattus norvegicus	PRJNA662573	VTA	8_1_box1	SRR12617253	Illumina NovaSeq 6000
+Rattus norvegicus	PRJNA662573	NAc core	8_2_box1	SRR12617254	Illumina NovaSeq 6000
+Rattus norvegicus	PRJNA662573	VTA	9_1_box3	SRR12617304	Illumina NovaSeq 6000
+Rattus norvegicus	PRJNA662573	NAc core	9_2_box3	SRR12617305	Illumina NovaSeq 6000
+Rattus norvegicus	PRJNA662573	VTA	10_1_box3	SRR12617262	Illumina NovaSeq 6000
+Rattus norvegicus	PRJNA662573	NAc core	10_2_box3	SRR12617263	Illumina NovaSeq 6000
+Rattus norvegicus	PRJNA662573	VTA	11_1_box3	SRR12617265	Illumina NovaSeq 6000
+Rattus norvegicus	PRJNA662573	NAc core	11_2_box3	SRR12617266	Illumina NovaSeq 6000
+Rattus norvegicus	PRJNA662573	VTA	12_1_box3	SRR12617268	Illumina NovaSeq 6000
+Rattus norvegicus	PRJNA662573	NAc core	12_2_box3	SRR12617269	Illumina NovaSeq 6000
+Rattus norvegicus	PRJNA662573	VTA	13_1_box3	SRR12617271	Illumina NovaSeq 6000
+Rattus norvegicus	PRJNA662573	NAc core	13_2_box3	SRR12617272	Illumina NovaSeq 6000
+Rattus norvegicus	PRJNA662573	VTA	14_1_box3	SRR12617274	Illumina NovaSeq 6000
+Rattus norvegicus	PRJNA662573	NAc core	14_2_box3	SRR12617275	Illumina NovaSeq 6000
+Rattus norvegicus	PRJNA662573	VTA	15_1_box3	SRR12617277	Illumina NovaSeq 6000
+Rattus norvegicus	PRJNA662573	NAc core	15_2_box3	SRR12617278	Illumina NovaSeq 6000
+Rattus norvegicus	PRJNA662573	VTA	16_1_box3	SRR12617280	Illumina NovaSeq 6000
+Rattus norvegicus	PRJNA662573	NAc core	16_2_box3	SRR12617281	Illumina NovaSeq 6000
+Rattus norvegicus	PRJNA662573	NAc shell	1_3_box3	SRR12617261	Illumina NovaSeq 6000
+Rattus norvegicus	PRJNA662573	NAc shell	2_3_box3	SRR12617285	Illumina NovaSeq 6000
+Rattus norvegicus	PRJNA662573	NAc shell	3_3_box3	SRR12617288	Illumina NovaSeq 6000
+Rattus norvegicus	PRJNA662573	NAc shell	4_3_box3	SRR12617291	Illumina NovaSeq 6000
+Rattus norvegicus	PRJNA662573	NAc shell	5_3_box3	SRR12617294	Illumina NovaSeq 6000
+Rattus norvegicus	PRJNA662573	NAc shell	6_3_box3	SRR12617297	Illumina NovaSeq 6000
+Rattus norvegicus	PRJNA662573	NAc shell	7_3_box3	SRR12617300	Illumina NovaSeq 6000
+Rattus norvegicus	PRJNA662573	NAc shell	8_3_box3	SRR12617303	Illumina NovaSeq 6000
+Rattus norvegicus	PRJNA662573	NAc shell	9_3_box1	SRR12617258	Illumina NovaSeq 6000
+Rattus norvegicus	PRJNA662573	NAc shell	10_3_box1	SRR12617216	Illumina NovaSeq 6000
+Rattus norvegicus	PRJNA662573	NAc shell	11_3_box1	SRR12617219	Illumina NovaSeq 6000
+Rattus norvegicus	PRJNA662573	NAc shell	12_3_box1	SRR12617222	Illumina NovaSeq 6000
+Rattus norvegicus	PRJNA662573	NAc shell	13_3_box1	SRR12617225	Illumina NovaSeq 6000
+Rattus norvegicus	PRJNA662573	NAc shell	14_3_box1	SRR12617228	Illumina NovaSeq 6000
+Rattus norvegicus	PRJNA662573	NAc shell	15_3_box1	SRR12617231	Illumina NovaSeq 6000
+Rattus norvegicus	PRJNA662573	NAc shell	16_3_box1	SRR12617234	Illumina NovaSeq 6000
+Rattus norvegicus	PRJNA662573	NAc shell	1_3_box1	SRR12617213	Illumina NovaSeq 6000
+Rattus norvegicus	PRJNA662573	NAc shell	2_3_box1	SRR12617237	Illumina NovaSeq 6000
+Rattus norvegicus	PRJNA662573	NAc shell	3_3_box1	SRR12617239	Illumina NovaSeq 6000
+Rattus norvegicus	PRJNA662573	NAc shell	4_3_box1	SRR12617242	Illumina NovaSeq 6000
+Rattus norvegicus	PRJNA662573	NAc shell	5_3_box1	SRR12617246	Illumina NovaSeq 6000
+Rattus norvegicus	PRJNA662573	NAc shell	6_3_box1	SRR12617249	Illumina NovaSeq 6000
+Rattus norvegicus	PRJNA662573	NAc shell	7_3_box1	SRR12617252	Illumina NovaSeq 6000
+Rattus norvegicus	PRJNA662573	NAc shell	8_3_box1	SRR12617255	Illumina NovaSeq 6000
+Rattus norvegicus	PRJNA662573	NAc shell	9_3_box3	SRR12617306	Illumina NovaSeq 6000
+Rattus norvegicus	PRJNA662573	NAc shell	10_3_box3	SRR12617264	Illumina NovaSeq 6000
+Rattus norvegicus	PRJNA662573	NAc shell	11_3_box3	SRR12617267	Illumina NovaSeq 6000
+Rattus norvegicus	PRJNA662573	NAc shell	12_3_box3	SRR12617270	Illumina NovaSeq 6000
+Rattus norvegicus	PRJNA662573	NAc shell	13_3_box3	SRR12617273	Illumina NovaSeq 6000
+Rattus norvegicus	PRJNA662573	NAc shell	14_3_box3	SRR12617276	Illumina NovaSeq 6000
+Rattus norvegicus	PRJNA662573	NAc shell	15_3_box3	SRR12617279	Illumina NovaSeq 6000
+Rattus norvegicus	PRJNA662573	NAc shell	16_3_box3	SRR12617282	Illumina NovaSeq 6000
+Rattus norvegicus	GSE59927		S020325-379_NICOTINE_75_WATER_3 d	GSM1450283	CodeLink (array)
+Rattus norvegicus	GSE59927		S020325-381_NICOTINE_75_WATER_3 d	GSM1450284	CodeLink (array)
+Rattus norvegicus	GSE59927		S020325-382_NICOTINE_75_WATER_5 d	GSM1450285	CodeLink (array)
+Rattus norvegicus	GSE59927		S020325-383_NICOTINE_75_WATER_5 d	GSM1450286	CodeLink (array)
+Rattus norvegicus	GSE59927		S020325-384_NICOTINE_75_WATER_5 d	GSM1450287	CodeLink (array)
+Rattus norvegicus	GSE59927		S020115-109_WATER_3 d	GSM1450190	CodeLink (array)
+Rattus norvegicus	GSE59927		S020115-110_WATER_3 d	GSM1450191	CodeLink (array)
+Rattus norvegicus	GSE59927		S020115-111_WATER_3 d	GSM1450192	CodeLink (array)
+Rattus norvegicus	GSE59927		S020115-115_WATER_5 d	GSM1450193	CodeLink (array)
+Rattus norvegicus	GSE59927		S020115-116_WATER_5 d	GSM1450194	CodeLink (array)
+Rattus norvegicus	GSE59927		S020115-117_WATER_5 d	GSM1450195	CodeLink (array)
+Rattus norvegicus	CRA007157		NIC1-NAC	CRR514894	BGISEQ-500
+Rattus norvegicus	CRA007157		NIC2-NAC	CRR514895	BGISEQ-500
+Rattus norvegicus	CRA007157		NIC3-NAC	CRR514896	BGISEQ-500
+Rattus norvegicus	CRA007157		NIC4-NAC	CRR514897	BGISEQ-500
+Rattus norvegicus	CRA007157		NIC5-NAC	CRR514898	BGISEQ-500
+Rattus norvegicus	CRA007157		NIC6-NAC	CRR514899	BGISEQ-500
+Rattus norvegicus	CRA007157		NIC7-NAC	CRR514900	BGISEQ-500
+Rattus norvegicus	CRA007157		SAL1-NAC	CRR514887	BGISEQ-500
+Rattus norvegicus	CRA007157		SAL2-NAC	CRR514888	BGISEQ-500
+Rattus norvegicus	CRA007157		SAL3-NAC	CRR514889	BGISEQ-500
+Rattus norvegicus	CRA007157		SAL4-NAC	CRR514890	BGISEQ-500
+Rattus norvegicus	CRA007157		SAL5-NAC	CRR514891	BGISEQ-500
+Rattus norvegicus	CRA007157		SAL6-NAC	CRR514892	BGISEQ-500
+Rattus norvegicus	CRA007157		SAL7-NAC	CRR514893	BGISEQ-500
+Rattus norvegicus	PRJCA024389		N1_PVN	CRR1084371	Illumina NovaSeq 6000
+Rattus norvegicus	PRJCA024389		N2_PVN	CRR1084372	Illumina NovaSeq 6000
+Rattus norvegicus	PRJCA024389		N3_PVN	CRR1084373	Illumina NovaSeq 6000
+Rattus norvegicus	PRJCA024389		N4_PVN	CRR1084374	Illumina NovaSeq 6000
+Rattus norvegicus	PRJCA024389		N5_PVN	CRR1084375	Illumina NovaSeq 6000
+Rattus norvegicus	PRJCA024389		N6_PVN	CRR1084376	Illumina NovaSeq 6000
+Rattus norvegicus	PRJCA024389		S1_PVN	CRR1084365	Illumina NovaSeq 6000
+Rattus norvegicus	PRJCA024389		S2_PVN	CRR1084366	Illumina NovaSeq 6000
+Rattus norvegicus	PRJCA024389		S3_PVN	CRR1084367	Illumina NovaSeq 6000
+Rattus norvegicus	PRJCA024389		S4_PVN	CRR1084368	Illumina NovaSeq 6000
+Rattus norvegicus	PRJCA024389		S5_PVN	CRR1084369	Illumina NovaSeq 6000
+Rattus norvegicus	PRJCA024389		S6_PVN	CRR1084370	Illumina NovaSeq 6000
+Rattus norvegicus	PRJCA074229		Nicotine1F	CRR3582967	DNBSEQ-T7
+Rattus norvegicus	PRJCA074229		Nicotine1M	CRR3582968	DNBSEQ-T7
+Rattus norvegicus	PRJCA074229		Nicotine2F	CRR3582969	DNBSEQ-T7
+Rattus norvegicus	PRJCA074229		Nicotine2M	CRR3582970	DNBSEQ-T7
+Rattus norvegicus	PRJCA074229		Nicotine3F	CRR3582971	DNBSEQ-T7
+Rattus norvegicus	PRJCA074229		Nicotine3M	CRR3582972	DNBSEQ-T7
+Rattus norvegicus	PRJCA074229		Nicotine4F	CRR3582973	DNBSEQ-T7
+Rattus norvegicus	PRJCA074229		Nicotine4M	CRR3582974	DNBSEQ-T7
+Rattus norvegicus	PRJCA074229		Nicotine5F	CRR3582975	DNBSEQ-T7
+Rattus norvegicus	PRJCA074229		Nicotine5M	CRR3582976	DNBSEQ-T7
+Rattus norvegicus	PRJCA074229		Nicotine6F	CRR3582977	DNBSEQ-T7
+Rattus norvegicus	PRJCA074229		Nicotine6M	CRR3582978	DNBSEQ-T7
+Rattus norvegicus	PRJCA074229		Model1F	CRR3582955	DNBSEQ-T7
+Rattus norvegicus	PRJCA074229		Model1M	CRR3582956	DNBSEQ-T7
+Rattus norvegicus	PRJCA074229		Model2F	CRR3582957	DNBSEQ-T7
+Rattus norvegicus	PRJCA074229		Model2M	CRR3582958	DNBSEQ-T7
+Rattus norvegicus	PRJCA074229		Model3F	CRR3582959	DNBSEQ-T7
+Rattus norvegicus	PRJCA074229		Model3M	CRR3582960	DNBSEQ-T7
+Rattus norvegicus	PRJCA074229		Model4F	CRR3582961	DNBSEQ-T7
+Rattus norvegicus	PRJCA074229		Model4M	CRR3582962	DNBSEQ-T7
+Rattus norvegicus	PRJCA074229		Model5F	CRR3582963	DNBSEQ-T7
+Rattus norvegicus	PRJCA074229		Model5M	CRR3582964	DNBSEQ-T7
+Rattus norvegicus	PRJCA074229		Model6F	CRR3582965	DNBSEQ-T7
+Rattus norvegicus	PRJCA074229		Model6M	CRR3582966	DNBSEQ-T7
+Rattus norvegicus	PRJNA1294624	CPU (caudate-putamen)	6-OHDA + NIC 1	SRR34655219	Illumina NovaSeq 6000
+Rattus norvegicus	PRJNA1294624	SN (substantia nigra)	6-OHDA + NIC 1	SRR34655202	Illumina NovaSeq 6000
+Rattus norvegicus	PRJNA1294624	CPU (caudate-putamen)	6-OHDA + NIC 2	SRR34655218	Illumina NovaSeq 6000
+Rattus norvegicus	PRJNA1294624	SN (substantia nigra)	6-OHDA + NIC 2	SRR34655201	Illumina NovaSeq 6000
+Rattus norvegicus	PRJNA1294624	CPU (caudate-putamen)	6-OHDA + NIC 3	SRR34655217	Illumina NovaSeq 6000
+Rattus norvegicus	PRJNA1294624	SN (substantia nigra)	6-OHDA + NIC 3	SRR34655200	Illumina NovaSeq 6000
+Rattus norvegicus	PRJNA1294624	CPU (caudate-putamen)	6-OHDA + NIC 4	SRR34655220	Illumina NovaSeq 6000
+Rattus norvegicus	PRJNA1294624	SN (substantia nigra)	6-OHDA + NIC 4	SRR34655199	Illumina NovaSeq 6000
+Rattus norvegicus	PRJNA1294624	CPU (caudate-putamen)	6-OHDA + NIC 5	SRR34655216	Illumina NovaSeq 6000
+Rattus norvegicus	PRJNA1294624	SN (substantia nigra)	6-OHDA + NIC 5	SRR34655198	Illumina NovaSeq 6000
+Rattus norvegicus	PRJNA1294624	CPU (caudate-putamen)	6-OHDA + NIC 6	SRR34655215	Illumina NovaSeq 6000
+Rattus norvegicus	PRJNA1294624	SN (substantia nigra)	6-OHDA + NIC 6	SRR34655197	Illumina NovaSeq 6000
+Rattus norvegicus	PRJNA1294624	CPU (caudate-putamen)	6-OHDA 1	SRR34655225	Illumina NovaSeq 6000
+Rattus norvegicus	PRJNA1294624	SN (substantia nigra)	6-OHDA 1	SRR34655208	Illumina NovaSeq 6000
+Rattus norvegicus	PRJNA1294624	CPU (caudate-putamen)	6-OHDA 2	SRR34655228	Illumina NovaSeq 6000
+Rattus norvegicus	PRJNA1294624	SN (substantia nigra)	6-OHDA 2	SRR34655207	Illumina NovaSeq 6000
+Rattus norvegicus	PRJNA1294624	CPU (caudate-putamen)	6-OHDA 3	SRR34655224	Illumina NovaSeq 6000
+Rattus norvegicus	PRJNA1294624	SN (substantia nigra)	6-OHDA 3	SRR34655206	Illumina NovaSeq 6000
+Rattus norvegicus	PRJNA1294624	CPU (caudate-putamen)	6-OHDA 4	SRR34655223	Illumina NovaSeq 6000
+Rattus norvegicus	PRJNA1294624	SN (substantia nigra)	6-OHDA 4	SRR34655205	Illumina NovaSeq 6000
+Rattus norvegicus	PRJNA1294624	CPU (caudate-putamen)	6-OHDA 5	SRR34655222	Illumina NovaSeq 6000
+Rattus norvegicus	PRJNA1294624	SN (substantia nigra)	6-OHDA 5	SRR34655204	Illumina NovaSeq 6000
+Rattus norvegicus	PRJNA1294624	CPU (caudate-putamen)	6-OHDA 6	SRR34655221	Illumina NovaSeq 6000
+Rattus norvegicus	PRJNA1294624	SN (substantia nigra)	6-OHDA 6	SRR34655203	Illumina NovaSeq 6000
+Rattus norvegicus	PRJNA1294624	CPU (caudate-putamen)	Blank control 1	SRR34655232	Illumina NovaSeq 6000
+Rattus norvegicus	PRJNA1294624	SN (substantia nigra)	Blank control 1	SRR34655214	Illumina NovaSeq 6000
+Rattus norvegicus	PRJNA1294624	CPU (caudate-putamen)	Blank control 2	SRR34655231	Illumina NovaSeq 6000
+Rattus norvegicus	PRJNA1294624	SN (substantia nigra)	Blank control 2	SRR34655213	Illumina NovaSeq 6000
+Rattus norvegicus	PRJNA1294624	CPU (caudate-putamen)	Blank control 3	SRR34655230	Illumina NovaSeq 6000
+Rattus norvegicus	PRJNA1294624	SN (substantia nigra)	Blank control 3	SRR34655211	Illumina NovaSeq 6000
+Rattus norvegicus	PRJNA1294624	CPU (caudate-putamen)	Blank control 4	SRR34655229	Illumina NovaSeq 6000
+Rattus norvegicus	PRJNA1294624	SN (substantia nigra)	Blank control 4	SRR34655210	Illumina NovaSeq 6000
+Rattus norvegicus	PRJNA1294624	CPU (caudate-putamen)	Blank control 5	SRR34655227	Illumina NovaSeq 6000
+Rattus norvegicus	PRJNA1294624	SN (substantia nigra)	Blank control 5	SRR34655209	Illumina NovaSeq 6000
+Rattus norvegicus	PRJNA1294624	CPU (caudate-putamen)	Blank control 6	SRR34655226	Illumina NovaSeq 6000
+Rattus norvegicus	PRJNA1294624	SN (substantia nigra)	Blank control 6	SRR34655212	Illumina NovaSeq 6000
+Rattus norvegicus	PMID 30504847		12 nicotine v 12 yoked saline	داده خام منتشر نشده	جدول PDF ضمیمهٔ مقاله

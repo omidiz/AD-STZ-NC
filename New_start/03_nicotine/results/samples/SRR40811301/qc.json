@@ -1,0 +1,29 @@
+{
+ "Run": "SRR40811301",
+ "Sample": "N3_HIP",
+ "Comparison": "PRJNA1533848_HIP_CPP",
+ "Layout": "PAIRED",
+ "Started": "2026-11-19 04:04",
+ "Download_min": 19.5,
+ "Reads_in": 42719756,
+ "Reads_after_fastp": 42719694,
+ "Q30_after": 0.900587,
+ "Duplication": 0.0233923,
+ "Adapter_trimmed_reads": 1902976,
+ "Fastp_min": 7.6,
+ "Salmon_mapping_rate": 87.55,
+ "Library_type": "IU",
+ "Salmon_min": 15.9,
+ "STAR_unique_pct": 92.48,
+ "STAR_multi_pct": 5.4,
+ "featureCounts_strand": 0,
+ "featureCounts_assigned_pct": 78.48,
+ "featureCounts_assigned": 17485716,
+ "STAR_featureCounts_min": 49.7,
+ "Total_min": 92.7,
+ "Finished": "2026-11-19 05:37",
+ "Versions": {
+  "STAR": "2.7.11b",
+  "salmon": "salmon 1.10.0"
+ }
+}

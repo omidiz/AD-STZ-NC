@@ -1,0 +1,3 @@
+Set	n	opposite	same	share_opposite	fisher_p	odds_ratio
+Disease genes (List A), B p < 0.05	177	130	47	0.734	0.0033	1.68
+All other genes, B p < 0.05	1959	1219	740	0.622	NA	NA

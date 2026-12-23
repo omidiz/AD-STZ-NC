@@ -1,0 +1,142 @@
+run	sample	name	title	attrs	instrument	strategy
+SRR7518439	SAMN09654288		IPN_miRNA_NAWD3	source_name=Interpeduncular nucleus tissue punch; strain=C57BL/6J; tissue=Interpeduncular nucleus tissue punch; condition=Acute nicotine withdrawal	NextSeq 500	miRNA-Seq
+SRR7518448	SAMN09654332		IPN_miRNA_TA2	source_name=Interpeduncular nucleus tissue punch; strain=C57BL/6J; tissue=Interpeduncular nucleus tissue punch; condition=Chronic tartaric acid control	NextSeq 500	miRNA-Seq
+SRR7518455	SAMN09654325		IPN_miRNA_NLWD4	source_name=Interpeduncular nucleus tissue punch; strain=C57BL/6J; tissue=Interpeduncular nucleus tissue punch; condition=Long nicotine withdrawal	NextSeq 500	miRNA-Seq
+SRR7518463	SAMN09654317		MHb_miRNA_NAWD2	source_name=Medial habenula tissue punch; strain=C57BL/6J; tissue=Medial habenula tissue punch; condition=Acute nicotine withdrawal	NextSeq 500	miRNA-Seq
+SRR7518464	SAMN09654316		MHb_miRNA_NAWD3	source_name=Medial habenula tissue punch; strain=C57BL/6J; tissue=Medial habenula tissue punch; condition=Acute nicotine withdrawal	NextSeq 500	miRNA-Seq
+SRR7518469	SAMN09654312		MHb_miRNA_Nic3	source_name=Medial habenula tissue punch; strain=C57BL/6J; tissue=Medial habenula tissue punch; condition=Chronic nicotine	NextSeq 500	miRNA-Seq
+SRR7518474	SAMN09654307		MHb_miRNA_TA3	source_name=Medial habenula tissue punch; strain=C57BL/6J; tissue=Medial habenula tissue punch; condition=Chronic tartaric acid control	NextSeq 500	miRNA-Seq
+SRR7518478	SAMN09654262		MHb_miRNA_NLWD2	source_name=Medial habenula tissue punch; strain=C57BL/6J; tissue=Medial habenula tissue punch; condition=Long nicotine withdrawal	NextSeq 500	miRNA-Seq
+SRR7518483	SAMN09654257		MHb_miRNA_TAL2	source_name=Medial habenula tissue punch; strain=C57BL/6J; tissue=Medial habenula tissue punch; condition=Long tartaric acid control	NextSeq 500	miRNA-Seq
+SRR7518485	SAMN09654255		MHb_miRNA_TAL4	source_name=Medial habenula tissue punch; strain=C57BL/6J; tissue=Medial habenula tissue punch; condition=Long tartaric acid control	NextSeq 500	miRNA-Seq
+SRR7518496	SAMN09654297		NAc_miRNA_Nic5	source_name=Nucleus accumbens tissue punch; strain=C57BL/6J; tissue=Nucleus accumbens tissue punch; condition=Chronic nicotine	NextSeq 500	miRNA-Seq
+SRR7518514	SAMN09654240		IPN_mRNA_TAL1	source_name=Interpeduncular nucleus tissue punch; strain=C57BL/6J; tissue=Interpeduncular nucleus tissue punch; condition=Long tartaric acid control	NextSeq 500	RNA-Seq
+SRR7518516	SAMN09654238		IPN_mRNA_TAL4	source_name=Interpeduncular nucleus tissue punch; strain=C57BL/6J; tissue=Interpeduncular nucleus tissue punch; condition=Long tartaric acid control	NextSeq 500	RNA-Seq
+SRR7518517	SAMN09654237		IPN_mRNA_NAWD1	source_name=Interpeduncular nucleus tissue punch; strain=C57BL/6J; tissue=Interpeduncular nucleus tissue punch; condition=Acute nicotine withdrawal	NextSeq 500	RNA-Seq
+SRR7518533	SAMN09654222		MHb_mRNA_Nic1	source_name=Medial habenula tissue punch; strain=C57BL/6J; tissue=Medial habenula tissue punch; condition=Chronic nicotine	NextSeq 500	RNA-Seq
+SRR7518536	SAMN09654220		MHb_mRNA_Nic4	source_name=Medial habenula tissue punch; strain=C57BL/6J; tissue=Medial habenula tissue punch; condition=Chronic nicotine	NextSeq 500	RNA-Seq
+SRR7518550	SAMN09654206		MHb_mRNA_TAL5	source_name=Medial habenula tissue punch; strain=C57BL/6J; tissue=Medial habenula tissue punch; condition=Long tartaric acid control	NextSeq 500	RNA-Seq
+SRR7518551	SAMN09654205		NAc_mRNA_NAWD1	source_name=Nucleus accumbens tissue punch; strain=C57BL/6J; tissue=Nucleus accumbens tissue punch; condition=Acute nicotine withdrawal	NextSeq 500	RNA-Seq
+SRR7518554	SAMN09654202		NAc_mRNA_NAWD4	source_name=Nucleus accumbens tissue punch; strain=C57BL/6J; tissue=Nucleus accumbens tissue punch; condition=Acute nicotine withdrawal	NextSeq 500	RNA-Seq
+SRR7518558	SAMN09654198		NAc_mRNA_Nic4	source_name=Nucleus accumbens tissue punch; strain=C57BL/6J; tissue=Nucleus accumbens tissue punch; condition=Chronic nicotine	NextSeq 500	RNA-Seq
+SRR7518562	SAMN09654194		NAc_mRNA_TA3	source_name=Nucleus accumbens tissue punch; strain=C57BL/6J; tissue=Nucleus accumbens tissue punch; condition=Chronic tartaric acid control	NextSeq 500	RNA-Seq
+SRR7518564	SAMN09654250		NAc_mRNA_TA5	source_name=Nucleus accumbens tissue punch; strain=C57BL/6J; tissue=Nucleus accumbens tissue punch; condition=Chronic tartaric acid control	NextSeq 500	RNA-Seq
+SRR7518568	SAMN09654275		NAc_mRNA_NLWD4	source_name=Nucleus accumbens tissue punch; strain=C57BL/6J; tissue=Nucleus accumbens tissue punch; condition=Long nicotine withdrawal	NextSeq 500	RNA-Seq
+SRR7518569	SAMN09654274		NAc_mRNA_NLWD5	source_name=Nucleus accumbens tissue punch; strain=C57BL/6J; tissue=Nucleus accumbens tissue punch; condition=Long nicotine withdrawal	NextSeq 500	RNA-Seq
+SRR7518576	SAMN09654267		IPN_mRNA_Nic5	source_name=Interpeduncular nucleus tissue punch; strain=C57BL/6J; tissue=Interpeduncular nucleus tissue punch; condition=Chronic nicotine	NextSeq 500	RNA-Seq
+SRR7518577	SAMN09654266		IPN_mRNA_TA5	source_name=Interpeduncular nucleus tissue punch; strain=C57BL/6J; tissue=Interpeduncular nucleus tissue punch; condition=Chronic tartaric acid control	NextSeq 500	RNA-Seq
+SRR7518437	SAMN09654290		IPN_miRNA_NAWD1	source_name=Interpeduncular nucleus tissue punch; strain=C57BL/6J; tissue=Interpeduncular nucleus tissue punch; condition=Acute nicotine withdrawal	NextSeq 500	miRNA-Seq
+SRR7518438	SAMN09654289		IPN_miRNA_NAWD2	source_name=Interpeduncular nucleus tissue punch; strain=C57BL/6J; tissue=Interpeduncular nucleus tissue punch; condition=Acute nicotine withdrawal	NextSeq 500	miRNA-Seq
+SRR7518444	SAMN09654283		IPN_miRNA_NIC3	source_name=Interpeduncular nucleus tissue punch; strain=C57BL/6J; tissue=Interpeduncular nucleus tissue punch; condition=Chronic nicotine	NextSeq 500	miRNA-Seq
+SRR7518449	SAMN09654331		IPN_miRNA_TA3	source_name=Interpeduncular nucleus tissue punch; strain=C57BL/6J; tissue=Interpeduncular nucleus tissue punch; condition=Chronic tartaric acid control	NextSeq 500	miRNA-Seq
+SRR7518450	SAMN09654330		IPN_miRNA_TA4	source_name=Interpeduncular nucleus tissue punch; strain=C57BL/6J; tissue=Interpeduncular nucleus tissue punch; condition=Chronic tartaric acid control	NextSeq 500	miRNA-Seq
+SRR7518458	SAMN09654322		IPN_miRNA_TAL2	source_name=Interpeduncular nucleus tissue punch; strain=C57BL/6J; tissue=Interpeduncular nucleus tissue punch; condition=Long tartaric acid control	NextSeq 500	miRNA-Seq
+SRR7518468	SAMN09654313		MHb_miRNA_Nic2	source_name=Medial habenula tissue punch; strain=C57BL/6J; tissue=Medial habenula tissue punch; condition=Chronic nicotine	NextSeq 500	miRNA-Seq
+SRR7518470	SAMN09654311		MHb_miRNA_Nic4	source_name=Medial habenula tissue punch; strain=C57BL/6J; tissue=Medial habenula tissue punch; condition=Chronic nicotine	NextSeq 500	miRNA-Seq
+SRR7518476	SAMN09654264		MHb_miRNA_TA5	source_name=Medial habenula tissue punch; strain=C57BL/6J; tissue=Medial habenula tissue punch; condition=Chronic tartaric acid control	NextSeq 500	miRNA-Seq
+SRR7518482	SAMN09654258		MHb_miRNA_TAL1	source_name=Medial habenula tissue punch; strain=C57BL/6J; tissue=Medial habenula tissue punch; condition=Long tartaric acid control	NextSeq 500	miRNA-Seq
+SRR7518484	SAMN09654256		MHb_miRNA_TAL3	source_name=Medial habenula tissue punch; strain=C57BL/6J; tissue=Medial habenula tissue punch; condition=Long tartaric acid control	NextSeq 500	miRNA-Seq
+SRR7518495	SAMN09654298		NAc_miRNA_Nic4	source_name=Nucleus accumbens tissue punch; strain=C57BL/6J; tissue=Nucleus accumbens tissue punch; condition=Chronic nicotine	NextSeq 500	miRNA-Seq
+SRR7518504	SAMN09654291		NAc_miRNA_NLWD3	source_name=Nucleus accumbens tissue punch; strain=C57BL/6J; tissue=Nucleus accumbens tissue punch; condition=Long nicotine withdrawal	NextSeq 500	miRNA-Seq
+SRR7518509	SAMN09654245		NAc_miRNA_TAL3	source_name=Nucleus accumbens tissue punch; strain=C57BL/6J; tissue=Nucleus accumbens tissue punch; condition=Long tartaric acid control	NextSeq 500	miRNA-Seq
+SRR7518530	SAMN09654225		MHb_mRNA_NAWD2	source_name=Medial habenula tissue punch; strain=C57BL/6J; tissue=Medial habenula tissue punch; condition=Acute nicotine withdrawal	NextSeq 500	RNA-Seq
+SRR7518532	SAMN09654223		MHb_mRNA_NAWD4	source_name=Medial habenula tissue punch; strain=C57BL/6J; tissue=Medial habenula tissue punch; condition=Acute nicotine withdrawal	NextSeq 500	RNA-Seq
+SRR7518535	SAMN09654279		MHb_mRNA_Nic3	source_name=Medial habenula tissue punch; strain=C57BL/6J; tissue=Medial habenula tissue punch; condition=Chronic nicotine	NextSeq 500	RNA-Seq
+SRR7518540	SAMN09654216		MHb_mRNA_TA4	source_name=Medial habenula tissue punch; strain=C57BL/6J; tissue=Medial habenula tissue punch; condition=Chronic tartaric acid control	NextSeq 500	RNA-Seq
+SRR7518541	SAMN09654215		MHb_mRNA_NLWD1	source_name=Medial habenula tissue punch; strain=C57BL/6J; tissue=Medial habenula tissue punch; condition=Long nicotine withdrawal	NextSeq 500	RNA-Seq
+SRR7518546	SAMN09654210		MHb_mRNA_TAL1	source_name=Medial habenula tissue punch; strain=C57BL/6J; tissue=Medial habenula tissue punch; condition=Long tartaric acid control	NextSeq 500	RNA-Seq
+SRR7518555	SAMN09654201		NAc_mRNA_Nic1	source_name=Nucleus accumbens tissue punch; strain=C57BL/6J; tissue=Nucleus accumbens tissue punch; condition=Chronic nicotine	NextSeq 500	RNA-Seq
+SRR7518559	SAMN09654197		NAc_mRNA_Nic5	source_name=Nucleus accumbens tissue punch; strain=C57BL/6J; tissue=Nucleus accumbens tissue punch; condition=Chronic nicotine	NextSeq 500	RNA-Seq
+SRR7518561	SAMN09654195		NAc_mRNA_TA2	source_name=Nucleus accumbens tissue punch; strain=C57BL/6J; tissue=Nucleus accumbens tissue punch; condition=Chronic tartaric acid control	NextSeq 500	RNA-Seq
+SRR7518572	SAMN09654271		NAc_mRNA_TAL3	source_name=Nucleus accumbens tissue punch; strain=C57BL/6J; tissue=Nucleus accumbens tissue punch; condition=Long tartaric acid control	NextSeq 500	RNA-Seq
+SRR7518441	SAMN09654286		IPN_miRNA_NAWD5	source_name=Interpeduncular nucleus tissue punch; strain=C57BL/6J; tissue=Interpeduncular nucleus tissue punch; condition=Acute nicotine withdrawal	NextSeq 500	miRNA-Seq
+SRR7518443	SAMN09654284		IPN_miRNA_NIC2	source_name=Interpeduncular nucleus tissue punch; strain=C57BL/6J; tissue=Interpeduncular nucleus tissue punch; condition=Chronic nicotine	NextSeq 500	miRNA-Seq
+SRR7518445	SAMN09654282		IPN_miRNA_NIC4	source_name=Interpeduncular nucleus tissue punch; strain=C57BL/6J; tissue=Interpeduncular nucleus tissue punch; condition=Chronic nicotine	NextSeq 500	miRNA-Seq
+SRR7518446	SAMN09654281		IPN_miRNA_NIC5	source_name=Interpeduncular nucleus tissue punch; strain=C57BL/6J; tissue=Interpeduncular nucleus tissue punch; condition=Chronic nicotine	NextSeq 500	miRNA-Seq
+SRR7518453	SAMN09654327		IPN_miRNA_NLWD2	source_name=Interpeduncular nucleus tissue punch; strain=C57BL/6J; tissue=Interpeduncular nucleus tissue punch; condition=Long nicotine withdrawal	NextSeq 500	miRNA-Seq
+SRR7518456	SAMN09654324		IPN_miRNA_NLWD5	source_name=Interpeduncular nucleus tissue punch; strain=C57BL/6J; tissue=Interpeduncular nucleus tissue punch; condition=Long nicotine withdrawal	NextSeq 500	miRNA-Seq
+SRR7518459	SAMN09654321		IPN_miRNA_TAL3	source_name=Interpeduncular nucleus tissue punch; strain=C57BL/6J; tissue=Interpeduncular nucleus tissue punch; condition=Long tartaric acid control	NextSeq 500	miRNA-Seq
+SRR7518467	SAMN09654314		MHb_miRNA_Nic1	source_name=Medial habenula tissue punch; strain=C57BL/6J; tissue=Medial habenula tissue punch; condition=Chronic nicotine	NextSeq 500	miRNA-Seq
+SRR7518475	SAMN09654265		MHb_miRNA_TA4	source_name=Medial habenula tissue punch; strain=C57BL/6J; tissue=Medial habenula tissue punch; condition=Chronic tartaric acid control	NextSeq 500	miRNA-Seq
+SRR7518488	SAMN09654252		NAc_miRNA_NAWD3	source_name=Nucleus accumbens tissue punch; strain=C57BL/6J; tissue=Nucleus accumbens tissue punch; condition=Acute nicotine withdrawal	NextSeq 500	miRNA-Seq
+SRR7518492	SAMN09654303		NAc_miRNA_Nic1	source_name=Nucleus accumbens tissue punch; strain=C57BL/6J; tissue=Nucleus accumbens tissue punch; condition=Chronic nicotine	NextSeq 500	miRNA-Seq
+SRR7518497	SAMN09654296		NAc_miRNA_TA1	source_name=Nucleus accumbens tissue punch; strain=C57BL/6J; tissue=Nucleus accumbens tissue punch; condition=Chronic tartaric acid control	NextSeq 500	miRNA-Seq
+SRR7518499	SAMN09654294		NAc_miRNA_TA3	source_name=Nucleus accumbens tissue punch; strain=C57BL/6J; tissue=Nucleus accumbens tissue punch; condition=Chronic tartaric acid control	NextSeq 500	miRNA-Seq
+SRR7518500	SAMN09654300		NAc_miRNA_TA4	source_name=Nucleus accumbens tissue punch; strain=C57BL/6J; tissue=Nucleus accumbens tissue punch; condition=Chronic tartaric acid control	NextSeq 500	miRNA-Seq
+SRR7518502	SAMN09654293		NAc_miRNA_NLWD1	source_name=Nucleus accumbens tissue punch; strain=C57BL/6J; tissue=Nucleus accumbens tissue punch; condition=Long nicotine withdrawal	NextSeq 500	miRNA-Seq
+SRR7518506	SAMN09654248		NAc_miRNA_NLWD5	source_name=Nucleus accumbens tissue punch; strain=C57BL/6J; tissue=Nucleus accumbens tissue punch; condition=Long nicotine withdrawal	NextSeq 500	miRNA-Seq
+SRR7518507	SAMN09654247		NAc_miRNA_TAL1	source_name=Nucleus accumbens tissue punch; strain=C57BL/6J; tissue=Nucleus accumbens tissue punch; condition=Long tartaric acid control	NextSeq 500	miRNA-Seq
+SRR7518511	SAMN09654243		NAc_miRNA_TAL5	source_name=Nucleus accumbens tissue punch; strain=C57BL/6J; tissue=Nucleus accumbens tissue punch; condition=Long tartaric acid control	NextSeq 500	miRNA-Seq
+SRR7518512	SAMN09654242		IPN_mRNA_NLWD2	source_name=Interpeduncular nucleus tissue punch; strain=C57BL/6J; tissue=Interpeduncular nucleus tissue punch; condition=Long nicotine withdrawal	NextSeq 500	RNA-Seq
+SRR7518518	SAMN09654236		IPN_mRNA_NAWD2	source_name=Interpeduncular nucleus tissue punch; strain=C57BL/6J; tissue=Interpeduncular nucleus tissue punch; condition=Acute nicotine withdrawal	NextSeq 500	RNA-Seq
+SRR7518520	SAMN09654234		IPN_mRNA_NAWD4	source_name=Interpeduncular nucleus tissue punch; strain=C57BL/6J; tissue=Interpeduncular nucleus tissue punch; condition=Acute nicotine withdrawal	NextSeq 500	RNA-Seq
+SRR7518522	SAMN09654232		IPN_mRNA_Nic2	source_name=Interpeduncular nucleus tissue punch; strain=C57BL/6J; tissue=Interpeduncular nucleus tissue punch; condition=Chronic nicotine	NextSeq 500	RNA-Seq
+SRR7518524	SAMN09654230		IPN_mRNA_Nic4	source_name=Interpeduncular nucleus tissue punch; strain=C57BL/6J; tissue=Interpeduncular nucleus tissue punch; condition=Chronic nicotine	NextSeq 500	RNA-Seq
+SRR7518537	SAMN09654219		MHb_mRNA_TA1	source_name=Medial habenula tissue punch; strain=C57BL/6J; tissue=Medial habenula tissue punch; condition=Chronic tartaric acid control	NextSeq 500	RNA-Seq
+SRR7518552	SAMN09654204		NAc_mRNA_NAWD2	source_name=Nucleus accumbens tissue punch; strain=C57BL/6J; tissue=Nucleus accumbens tissue punch; condition=Acute nicotine withdrawal	NextSeq 500	RNA-Seq
+SRR7518557	SAMN09654199		NAc_mRNA_Nic3	source_name=Nucleus accumbens tissue punch; strain=C57BL/6J; tissue=Nucleus accumbens tissue punch; condition=Chronic nicotine	NextSeq 500	RNA-Seq
+SRR7518560	SAMN09654196		NAc_mRNA_TA1	source_name=Nucleus accumbens tissue punch; strain=C57BL/6J; tissue=Nucleus accumbens tissue punch; condition=Chronic tartaric acid control	NextSeq 500	RNA-Seq
+SRR7518565	SAMN09654278		NAc_mRNA_NLWD1	source_name=Nucleus accumbens tissue punch; strain=C57BL/6J; tissue=Nucleus accumbens tissue punch; condition=Long nicotine withdrawal	NextSeq 500	RNA-Seq
+SRR7518571	SAMN09654272		NAc_mRNA_TAL2	source_name=Nucleus accumbens tissue punch; strain=C57BL/6J; tissue=Nucleus accumbens tissue punch; condition=Long tartaric acid control	NextSeq 500	RNA-Seq
+SRR7518573	SAMN09654270		NAc_mRNA_TAL4	source_name=Nucleus accumbens tissue punch; strain=C57BL/6J; tissue=Nucleus accumbens tissue punch; condition=Long tartaric acid control	NextSeq 500	RNA-Seq
+SRR7518574	SAMN09654269		NAc_mRNA_TAL5	source_name=Nucleus accumbens tissue punch; strain=C57BL/6J; tissue=Nucleus accumbens tissue punch; condition=Long tartaric acid control	NextSeq 500	RNA-Seq
+SRR7518451	SAMN09654329		IPN_miRNA_TA5	source_name=Interpeduncular nucleus tissue punch; strain=C57BL/6J; tissue=Interpeduncular nucleus tissue punch; condition=Chronic tartaric acid control	NextSeq 500	miRNA-Seq
+SRR7518454	SAMN09654326		IPN_miRNA_NLWD3	source_name=Interpeduncular nucleus tissue punch; strain=C57BL/6J; tissue=Interpeduncular nucleus tissue punch; condition=Long nicotine withdrawal	NextSeq 500	miRNA-Seq
+SRR7518460	SAMN09654320		IPN_miRNA_TAL4	source_name=Interpeduncular nucleus tissue punch; strain=C57BL/6J; tissue=Interpeduncular nucleus tissue punch; condition=Long tartaric acid control	NextSeq 500	miRNA-Seq
+SRR7518471	SAMN09654310		MHb_miRNA_Nic5	source_name=Medial habenula tissue punch; strain=C57BL/6J; tissue=Medial habenula tissue punch; condition=Chronic nicotine	NextSeq 500	miRNA-Seq
+SRR7518472	SAMN09654309		MHb_miRNA_TA1	source_name=Medial habenula tissue punch; strain=C57BL/6J; tissue=Medial habenula tissue punch; condition=Chronic tartaric acid control	NextSeq 500	miRNA-Seq
+SRR7518481	SAMN09654259		MHb_miRNA_NLWD5	source_name=Medial habenula tissue punch; strain=C57BL/6J; tissue=Medial habenula tissue punch; condition=Long nicotine withdrawal	NextSeq 500	miRNA-Seq
+SRR7518487	SAMN09654253		NAc_miRNA_NAWD1	source_name=Nucleus accumbens tissue punch; strain=C57BL/6J; tissue=Nucleus accumbens tissue punch; condition=Acute nicotine withdrawal	NextSeq 500	miRNA-Seq
+SRR7518489	SAMN09654251		NAc_miRNA_NAWD4	source_name=Nucleus accumbens tissue punch; strain=C57BL/6J; tissue=Nucleus accumbens tissue punch; condition=Acute nicotine withdrawal	NextSeq 500	miRNA-Seq
+SRR7518490	SAMN09654305		NAc_miRNA_NAWD5	source_name=Nucleus accumbens tissue punch; strain=C57BL/6J; tissue=Nucleus accumbens tissue punch; condition=Acute nicotine withdrawal	NextSeq 500	miRNA-Seq
+SRR7518491	SAMN09654304		NAc_miRNA_NAWD6	source_name=Nucleus accumbens tissue punch; strain=C57BL/6J; tissue=Nucleus accumbens tissue punch; condition=Acute nicotine withdrawal	NextSeq 500	miRNA-Seq
+SRR7518494	SAMN09654301		NAc_miRNA_Nic3	source_name=Nucleus accumbens tissue punch; strain=C57BL/6J; tissue=Nucleus accumbens tissue punch; condition=Chronic nicotine	NextSeq 500	miRNA-Seq
+SRR7518505	SAMN09654249		NAc_miRNA_NLWD4	source_name=Nucleus accumbens tissue punch; strain=C57BL/6J; tissue=Nucleus accumbens tissue punch; condition=Long nicotine withdrawal	NextSeq 500	miRNA-Seq
+SRR7518508	SAMN09654246		NAc_miRNA_TAL2	source_name=Nucleus accumbens tissue punch; strain=C57BL/6J; tissue=Nucleus accumbens tissue punch; condition=Long tartaric acid control	NextSeq 500	miRNA-Seq
+SRR7518513	SAMN09654241		IPN_mRNA_NLWD5	source_name=Interpeduncular nucleus tissue punch; strain=C57BL/6J; tissue=Interpeduncular nucleus tissue punch; condition=Long nicotine withdrawal	NextSeq 500	RNA-Seq
+SRR7518519	SAMN09654235		IPN_mRNA_NAWD3	source_name=Interpeduncular nucleus tissue punch; strain=C57BL/6J; tissue=Interpeduncular nucleus tissue punch; condition=Acute nicotine withdrawal	NextSeq 500	RNA-Seq
+SRR7518521	SAMN09654233		IPN_mRNA_Nic1	source_name=Interpeduncular nucleus tissue punch; strain=C57BL/6J; tissue=Interpeduncular nucleus tissue punch; condition=Chronic nicotine	NextSeq 500	RNA-Seq
+SRR7518523	SAMN09654231		IPN_mRNA_Nic3	source_name=Interpeduncular nucleus tissue punch; strain=C57BL/6J; tissue=Interpeduncular nucleus tissue punch; condition=Chronic nicotine	NextSeq 500	RNA-Seq
+SRR7518525	SAMN09654229		IPN_mRNA_TA1	source_name=Interpeduncular nucleus tissue punch; strain=C57BL/6J; tissue=Interpeduncular nucleus tissue punch; condition=Chronic tartaric acid control	NextSeq 500	RNA-Seq
+SRR7518529	SAMN09654221		MHb_mRNA_NAWD1	source_name=Medial habenula tissue punch; strain=C57BL/6J; tissue=Medial habenula tissue punch; condition=Acute nicotine withdrawal	NextSeq 500	RNA-Seq
+SRR7518538	SAMN09654218		MHb_mRNA_TA2	source_name=Medial habenula tissue punch; strain=C57BL/6J; tissue=Medial habenula tissue punch; condition=Chronic tartaric acid control	NextSeq 500	RNA-Seq
+SRR7518539	SAMN09654217		MHb_mRNA_TA3	source_name=Medial habenula tissue punch; strain=C57BL/6J; tissue=Medial habenula tissue punch; condition=Chronic tartaric acid control	NextSeq 500	RNA-Seq
+SRR7518542	SAMN09654214		MHb_mRNA_NLWD2	source_name=Medial habenula tissue punch; strain=C57BL/6J; tissue=Medial habenula tissue punch; condition=Long nicotine withdrawal	NextSeq 500	RNA-Seq
+SRR7518543	SAMN09654213		MHb_mRNA_NLWD3	source_name=Medial habenula tissue punch; strain=C57BL/6J; tissue=Medial habenula tissue punch; condition=Long nicotine withdrawal	NextSeq 500	RNA-Seq
+SRR7518544	SAMN09654212		MHb_mRNA_NLWD4	source_name=Medial habenula tissue punch; strain=C57BL/6J; tissue=Medial habenula tissue punch; condition=Long nicotine withdrawal	NextSeq 500	RNA-Seq
+SRR7518545	SAMN09654211		MHb_mRNA_NLWD5	source_name=Medial habenula tissue punch; strain=C57BL/6J; tissue=Medial habenula tissue punch; condition=Long nicotine withdrawal	NextSeq 500	RNA-Seq
+SRR7518547	SAMN09654209		MHb_mRNA_TAL2	source_name=Medial habenula tissue punch; strain=C57BL/6J; tissue=Medial habenula tissue punch; condition=Long tartaric acid control	NextSeq 500	RNA-Seq
+SRR7518548	SAMN09654208		MHb_mRNA_TAL3	source_name=Medial habenula tissue punch; strain=C57BL/6J; tissue=Medial habenula tissue punch; condition=Long tartaric acid control	NextSeq 500	RNA-Seq
+SRR7518549	SAMN09654207		MHb_mRNA_TAL4	source_name=Medial habenula tissue punch; strain=C57BL/6J; tissue=Medial habenula tissue punch; condition=Long tartaric acid control	NextSeq 500	RNA-Seq
+SRR7518553	SAMN09654203		NAc_mRNA_NAWD3	source_name=Nucleus accumbens tissue punch; strain=C57BL/6J; tissue=Nucleus accumbens tissue punch; condition=Acute nicotine withdrawal	NextSeq 500	RNA-Seq
+SRR7518575	SAMN09654268		IPN_mRNA_NAWD5	source_name=Interpeduncular nucleus tissue punch; strain=C57BL/6J; tissue=Interpeduncular nucleus tissue punch; condition=Acute nicotine withdrawal	NextSeq 500	RNA-Seq
+SRR7518440	SAMN09654287		IPN_miRNA_NAWD4	source_name=Interpeduncular nucleus tissue punch; strain=C57BL/6J; tissue=Interpeduncular nucleus tissue punch; condition=Acute nicotine withdrawal	NextSeq 500	miRNA-Seq
+SRR7518442	SAMN09654285		IPN_miRNA_NIC1	source_name=Interpeduncular nucleus tissue punch; strain=C57BL/6J; tissue=Interpeduncular nucleus tissue punch; condition=Chronic nicotine	NextSeq 500	miRNA-Seq
+SRR7518447	SAMN09654333		IPN_miRNA_TA1	source_name=Interpeduncular nucleus tissue punch; strain=C57BL/6J; tissue=Interpeduncular nucleus tissue punch; condition=Chronic tartaric acid control	NextSeq 500	miRNA-Seq
+SRR7518452	SAMN09654328		IPN_miRNA_NLWD1	source_name=Interpeduncular nucleus tissue punch; strain=C57BL/6J; tissue=Interpeduncular nucleus tissue punch; condition=Long nicotine withdrawal	NextSeq 500	miRNA-Seq
+SRR7518457	SAMN09654323		IPN_miRNA_TAL1	source_name=Interpeduncular nucleus tissue punch; strain=C57BL/6J; tissue=Interpeduncular nucleus tissue punch; condition=Long tartaric acid control	NextSeq 500	miRNA-Seq
+SRR7518461	SAMN09654319		IPN_miRNA_TAL5	source_name=Interpeduncular nucleus tissue punch; strain=C57BL/6J; tissue=Interpeduncular nucleus tissue punch; condition=Long tartaric acid control	NextSeq 500	miRNA-Seq
+SRR7518462	SAMN09654318		MHb_miRNA_NAWD1	source_name=Medial habenula tissue punch; strain=C57BL/6J; tissue=Medial habenula tissue punch; condition=Acute nicotine withdrawal	NextSeq 500	miRNA-Seq
+SRR7518465	SAMN09654306		MHb_miRNA_NAWD4	source_name=Medial habenula tissue punch; strain=C57BL/6J; tissue=Medial habenula tissue punch; condition=Acute nicotine withdrawal	NextSeq 500	miRNA-Seq
+SRR7518466	SAMN09654315		MHb_miRNA_NAWD5	source_name=Medial habenula tissue punch; strain=C57BL/6J; tissue=Medial habenula tissue punch; condition=Acute nicotine withdrawal	NextSeq 500	miRNA-Seq
+SRR7518473	SAMN09654308		MHb_miRNA_TA2	source_name=Medial habenula tissue punch; strain=C57BL/6J; tissue=Medial habenula tissue punch; condition=Chronic tartaric acid control	NextSeq 500	miRNA-Seq
+SRR7518477	SAMN09654263		MHb_miRNA_NLWD1	source_name=Medial habenula tissue punch; strain=C57BL/6J; tissue=Medial habenula tissue punch; condition=Long nicotine withdrawal	NextSeq 500	miRNA-Seq
+SRR7518479	SAMN09654261		MHb_miRNA_NLWD3	source_name=Medial habenula tissue punch; strain=C57BL/6J; tissue=Medial habenula tissue punch; condition=Long nicotine withdrawal	NextSeq 500	miRNA-Seq
+SRR7518480	SAMN09654260		MHb_miRNA_NLWD4	source_name=Medial habenula tissue punch; strain=C57BL/6J; tissue=Medial habenula tissue punch; condition=Long nicotine withdrawal	NextSeq 500	miRNA-Seq
+SRR7518486	SAMN09654254		MHb_miRNA_TAL5	source_name=Medial habenula tissue punch; strain=C57BL/6J; tissue=Medial habenula tissue punch; condition=Long tartaric acid control	NextSeq 500	miRNA-Seq
+SRR7518493	SAMN09654302		NAc_miRNA_Nic2	source_name=Nucleus accumbens tissue punch; strain=C57BL/6J; tissue=Nucleus accumbens tissue punch; condition=Chronic nicotine	NextSeq 500	miRNA-Seq
+SRR7518498	SAMN09654295		NAc_miRNA_TA2	source_name=Nucleus accumbens tissue punch; strain=C57BL/6J; tissue=Nucleus accumbens tissue punch; condition=Chronic tartaric acid control	NextSeq 500	miRNA-Seq
+SRR7518501	SAMN09654299		NAc_miRNA_TA5	source_name=Nucleus accumbens tissue punch; strain=C57BL/6J; tissue=Nucleus accumbens tissue punch; condition=Chronic tartaric acid control	NextSeq 500	miRNA-Seq
+SRR7518503	SAMN09654292		NAc_miRNA_NLWD2	source_name=Nucleus accumbens tissue punch; strain=C57BL/6J; tissue=Nucleus accumbens tissue punch; condition=Long nicotine withdrawal	NextSeq 500	miRNA-Seq
+SRR7518510	SAMN09654244		NAc_miRNA_TAL4	source_name=Nucleus accumbens tissue punch; strain=C57BL/6J; tissue=Nucleus accumbens tissue punch; condition=Long tartaric acid control	NextSeq 500	miRNA-Seq
+SRR7518515	SAMN09654239		IPN_mRNA_TAL3	source_name=Interpeduncular nucleus tissue punch; strain=C57BL/6J; tissue=Interpeduncular nucleus tissue punch; condition=Long tartaric acid control	NextSeq 500	RNA-Seq
+SRR7518526	SAMN09654228		IPN_mRNA_TA2	source_name=Interpeduncular nucleus tissue punch; strain=C57BL/6J; tissue=Interpeduncular nucleus tissue punch; condition=Chronic tartaric acid control	NextSeq 500	RNA-Seq
+SRR7518527	SAMN09654227		IPN_mRNA_TA3	source_name=Interpeduncular nucleus tissue punch; strain=C57BL/6J; tissue=Interpeduncular nucleus tissue punch; condition=Chronic tartaric acid control	NextSeq 500	RNA-Seq
+SRR7518528	SAMN09654226		IPN_mRNA_TA4	source_name=Interpeduncular nucleus tissue punch; strain=C57BL/6J; tissue=Interpeduncular nucleus tissue punch; condition=Chronic tartaric acid control	NextSeq 500	RNA-Seq
+SRR7518531	SAMN09654224		MHb_mRNA_NAWD3	source_name=Medial habenula tissue punch; strain=C57BL/6J; tissue=Medial habenula tissue punch; condition=Acute nicotine withdrawal	NextSeq 500	RNA-Seq
+SRR7518534	SAMN09654280		MHb_mRNA_Nic2	source_name=Medial habenula tissue punch; strain=C57BL/6J; tissue=Medial habenula tissue punch; condition=Chronic nicotine	NextSeq 500	RNA-Seq
+SRR7518556	SAMN09654200		NAc_mRNA_Nic2	source_name=Nucleus accumbens tissue punch; strain=C57BL/6J; tissue=Nucleus accumbens tissue punch; condition=Chronic nicotine	NextSeq 500	RNA-Seq
+SRR7518563	SAMN09654193		NAc_mRNA_TA4	source_name=Nucleus accumbens tissue punch; strain=C57BL/6J; tissue=Nucleus accumbens tissue punch; condition=Chronic tartaric acid control	NextSeq 500	RNA-Seq
+SRR7518566	SAMN09654277		NAc_mRNA_NLWD2	source_name=Nucleus accumbens tissue punch; strain=C57BL/6J; tissue=Nucleus accumbens tissue punch; condition=Long nicotine withdrawal	NextSeq 500	RNA-Seq
+SRR7518567	SAMN09654276		NAc_mRNA_NLWD3	source_name=Nucleus accumbens tissue punch; strain=C57BL/6J; tissue=Nucleus accumbens tissue punch; condition=Long nicotine withdrawal	NextSeq 500	RNA-Seq
+SRR7518570	SAMN09654273		NAc_mRNA_TAL1	source_name=Nucleus accumbens tissue punch; strain=C57BL/6J; tissue=Nucleus accumbens tissue punch; condition=Long tartaric acid control	NextSeq 500	RNA-Seq

@@ -1,0 +1,17 @@
+20:41:46 STAR index: /kaggle/input/notebooks/omidiz/nic-index-star/star_index/idx | salmon index: /kaggle/input/notebooks/omidiz/nic-index-salmon/salmon_index/idx | GTF: ['/kaggle/input/notebooks/omidiz/nic-index-star/star_index/genes.gtf'] | tx2gene: ['/kaggle/input/notebooks/omidiz/nic-index-salmon/salmon_index/tx2gene.tsv.gz']
+20:41:47 shard 1: 7 samples, 7 to do; budget 11.2 h; 4 CPUs
+20:41:47 DRR544684 (C2_Male_18days_Nicotine, PRJDB17923_mPFC_18d, 1.1 GB)
+21:05:58    DRR544684 done in 24.1 min (salmon 93.91 %, STAR unique 91.46 %, assigned 78.48 %, SR); push exit 0
+21:05:58 SRR21187850 (WT-B-2, PRJNA873087_PFC_WT, 2.6 GB)
+22:02:45    SRR21187850 done in 56.7 min (salmon 90.27 %, STAR unique 93.16 %, assigned 80.62 %, ISR); push exit 0
+22:02:45 SRR31063084 (FE3P3, PRJNA1175674_FCX_smoking, 5.1 GB)
+23:32:44    SRR31063084 done in 89.9 min (salmon 91.29 %, STAR unique 89.86 %, assigned 79.08 %, ISR); push exit 0
+23:32:44 SRR31063159 (4050, PRJNA1175674_FCX_nicotine, 8.0 GB)
+02:00:06    SRR31063159 done in 147.2 min (salmon 90.15 %, STAR unique 86.57 %, assigned 73.34 %, ISR); push exit 0
+02:00:06 SRR31063259 (4046, PRJNA1175674_FCX_nicotine, 5.4 GB)
+02:15:14    download attempt 1 failed or MD5 mismatch: https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR310/059/SRR31063259/SRR31063259_1.fastq.gz
+03:55:29    SRR31063259 done in 115.3 min (salmon 90.51 %, STAR unique 88.38 %, assigned 74.4 %, ISR); push exit 0
+03:55:29 SRR40811329 (S4_PFC, PRJNA1533848_PFC_CPP, 5.7 GB)
+05:18:43    SRR40811329 done in 83.1 min (salmon 87.78 %, STAR unique 93.09 %, assigned 79.17 %, IU); push exit 0
+05:18:43 time budget reached (8.6 h used): SRR4238606 and later samples left for the next run
+05:18:43 finished: 6 of 7 samples of shard 1 done; left: ['SRR4238606']; failed in this run: []

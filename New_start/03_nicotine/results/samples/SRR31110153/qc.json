@@ -1,0 +1,29 @@
+{
+ "Run": "SRR31110153",
+ "Sample": "Nicotine_1",
+ "Comparison": "PRJNA1177499_NAc",
+ "Layout": "PAIRED",
+ "Started": "2026-12-01 11:00",
+ "Download_min": 9.4,
+ "Reads_in": 41195202,
+ "Reads_after_fastp": 40545242,
+ "Q30_after": 0.952714,
+ "Duplication": 0.272398,
+ "Adapter_trimmed_reads": 6773085,
+ "Fastp_min": 6.0,
+ "Salmon_mapping_rate": 79.47,
+ "Library_type": "IU",
+ "Salmon_min": 13.9,
+ "STAR_unique_pct": 93.15,
+ "STAR_multi_pct": 5.07,
+ "featureCounts_strand": 0,
+ "featureCounts_assigned_pct": 70.67,
+ "featureCounts_assigned": 15051519,
+ "STAR_featureCounts_min": 37.5,
+ "Total_min": 66.9,
+ "Finished": "2026-12-01 12:07",
+ "Versions": {
+  "STAR": "2.7.11b",
+  "salmon": "salmon 1.10.0"
+ }
+}

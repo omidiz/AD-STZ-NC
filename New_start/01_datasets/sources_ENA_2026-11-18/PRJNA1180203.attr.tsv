@@ -1,0 +1,7 @@
+run	sample	name	title	attrs	instrument	strategy
+SRR31177229	SAMN44516469		Dorsal striatum, Control 3	source_name=control group; tissue=Dorsal striatum; treatment=Saline; geo_loc_name=missing; collection_date=missing	Illumina HiSeq 4000	miRNA-Seq
+SRR31177231	SAMN44516471		Dorsal striatum, Control 1	source_name=control group; tissue=Dorsal striatum; treatment=Saline; geo_loc_name=missing; collection_date=missing	Illumina HiSeq 4000	miRNA-Seq
+SRR31177226	SAMN44516466		Dorsal striatum, Nicotine withdrawal 3	source_name=nicotine withdrawal group; tissue=Dorsal striatum; treatment=Nicotine; geo_loc_name=missing; collection_date=missing	Illumina HiSeq 4000	miRNA-Seq
+SRR31177228	SAMN44516468		Dorsal striatum, Nicotine withdrawal 1	source_name=nicotine withdrawal group; tissue=Dorsal striatum; treatment=Nicotine; geo_loc_name=missing; collection_date=missing	Illumina HiSeq 4000	miRNA-Seq
+SRR31177227	SAMN44516467		Dorsal striatum, Nicotine withdrawal 2	source_name=nicotine withdrawal group; tissue=Dorsal striatum; treatment=Nicotine; geo_loc_name=missing; collection_date=missing	Illumina HiSeq 4000	miRNA-Seq
+SRR31177230	SAMN44516470		Dorsal striatum, Control 2	source_name=control group; tissue=Dorsal striatum; treatment=Saline; geo_loc_name=missing; collection_date=missing	Illumina HiSeq 4000	miRNA-Seq

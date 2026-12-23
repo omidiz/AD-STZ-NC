@@ -1,0 +1,7 @@
+run_accession	sample_alias	experiment_alias	instrument_model	library_strategy
+SRR36872227	GSM9460753	GSM9460753_r1	Illumina NovaSeq X Plus	RNA-Seq
+SRR36872230	GSM9460750	GSM9460750_r1	Illumina NovaSeq X Plus	RNA-Seq
+SRR36872228	GSM9460752	GSM9460752_r1	Illumina NovaSeq X Plus	RNA-Seq
+SRR36872229	GSM9460751	GSM9460751_r1	Illumina NovaSeq X Plus	RNA-Seq
+SRR36872232	GSM9460748	GSM9460748_r1	Illumina NovaSeq X Plus	RNA-Seq
+SRR36872231	GSM9460749	GSM9460749_r1	Illumina NovaSeq X Plus	RNA-Seq

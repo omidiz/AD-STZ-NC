@@ -1,0 +1,30 @@
+'select()' returned 1:many mapping between keys and columns
+'select()' returned 1:many mapping between keys and columns
+GSE181547  C57BL/6J chronic nicotine vs chronic saline (NAc)    5 v 6  probes 48088  significant 0
+'select()' returned 1:many mapping between keys and columns
+'select()' returned 1:many mapping between keys and columns
+GSE66451   Nicotine vs Control (LHb; 1 v 1, no test)            1 v 1  probes 41345  significant NA
+'select()' returned 1:many mapping between keys and columns
+'select()' returned 1:many mapping between keys and columns
+GSE66451   Nicotine vs Control (MHb; 1 v 1, no test)            1 v 1  probes 41345  significant NA
+GSE6388: log2 applied
+'select()' returned 1:many mapping between keys and columns
+'select()' returned 1:many mapping between keys and columns
+GSE6388    Nicotine vs Saline (neocortex)                       6 v 6  probes 12488  significant 0
+GSE6388: log2 applied
+'select()' returned 1:many mapping between keys and columns
+'select()' returned 1:many mapping between keys and columns
+GSE6388    Nicotine vs Saline (hippocampus)                     6 v 6  probes 12488  significant 1
+    Series                                        Comparison n_case n_control
+ GSE181547 C57BL/6J chronic nicotine vs chronic saline (NAc)      5         6
+  GSE66451         Nicotine vs Control (LHb; 1 v 1, no test)      1         1
+  GSE66451         Nicotine vs Control (MHb; 1 v 1, no test)      1         1
+   GSE6388                    Nicotine vs Saline (neocortex)      6         6
+   GSE6388                  Nicotine vs Saline (hippocampus)      6         6
+ Probes Significant Up Down Changed_2fold_no_test
+  48088           0  0    0                    NA
+  41345          NA NA   NA                  1424
+  41345          NA NA   NA                   857
+  12488           0  0    0                    NA
+  12488           1  1    0                    NA
+done

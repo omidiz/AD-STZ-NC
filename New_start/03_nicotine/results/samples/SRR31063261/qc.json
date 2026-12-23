@@ -1,0 +1,29 @@
+{
+ "Run": "SRR31063261",
+ "Sample": "4044",
+ "Comparison": "PRJNA1175674_FCX_nicotine",
+ "Layout": "PAIRED",
+ "Started": "2026-11-19 02:24",
+ "Download_min": 31.8,
+ "Reads_in": 118244898,
+ "Reads_after_fastp": 117553234,
+ "Q30_after": 0.962297,
+ "Duplication": 0.192545,
+ "Adapter_trimmed_reads": 52596712,
+ "Fastp_min": 17.0,
+ "Salmon_mapping_rate": 92.19,
+ "Library_type": "ISR",
+ "Salmon_min": 31.0,
+ "STAR_unique_pct": 90.81,
+ "STAR_multi_pct": 7.81,
+ "featureCounts_strand": 2,
+ "featureCounts_assigned_pct": 78.51,
+ "featureCounts_assigned": 49862706,
+ "STAR_featureCounts_min": 94.7,
+ "Total_min": 174.5,
+ "Finished": "2026-11-19 05:18",
+ "Versions": {
+  "STAR": "2.7.11b",
+  "salmon": "salmon 1.10.0"
+ }
+}
