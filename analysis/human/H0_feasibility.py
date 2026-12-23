@@ -40,6 +40,8 @@ K_KEEP = re.compile(r"smok|tobacco|nicotin|cotinin|cigar|pack|tissue|region|brai
                     r"dementia|alzheimer|cdr|cognit|alcohol|drug|substance|sex|gender|age|pmi|post.?mortem|rin\b|ph\b|cause|race|ethnic|batch|apoe", re.I)
 BRAIN = re.compile(r"brain|cortex|cortical|hippocamp|accumbens|striatum|caudate|putamen|amygdal|cerebell|frontal|temporal|parietal|occipital|cingulate|"
                    r"entorhinal|thalam|nigra|dlpfc|\bba ?\d+|gyrus|midbrain|neuron|astrocyte|microglia|white matter|grey matter|gray matter|pons|medulla", re.I)
+NOT_BRAIN = re.compile(r"kidney|renal|adrenal|liver|hepat|lung|bronch|airway|nasal|skin|muscle|heart|cardiac|adipose|colon|intestin|stomach|"
+                       r"pancrea|breast|prostate|placenta|cord blood|tumou?r|cancer|carcinoma|glioma|glioblastoma|cell line|ipsc|organoid", re.I)  # fix of 2026-12-23
 BLOOD = re.compile(r"blood|pbmc|leu[ck]ocyte|monocyte|lymphocyte|neutrophil|plasma|serum|t.?cell|cd4|cd8|cd14|buffy", re.I)
 
 
@@ -77,6 +79,10 @@ def smoke_cat(key, val):
     v = val.lower().strip()
     if re.search(r"pack|cotinin|per day|years|amount|number", key.lower()) or re.fullmatch(r"[\d.]+", v):
         return "numeric"
+    if re.search(r"smok|tobacco|nicotin", key.lower()) and re.fullmatch(r"cases?", v):  # e.g. GSE171936 "current smoking status: case" (fix of 2026-12-23)
+        return "current"
+    if re.search(r"smok|tobacco|nicotin", key.lower()) and re.fullmatch(r"controls?", v):
+        return "non"
     if re.search(r"never", v):
         return "never"
     if re.search(r"former|ex[- ]?smok|past|quit|previous", v):
@@ -110,12 +116,13 @@ def samples_of(gse):
         elif cur is not None and line.startswith("!Sample_"):
             k, _, v = line.partition(" = "); k = k[8:]; v = v.strip()
             if k == "title": cur["title"] = v
-            elif k == "source_name_ch1": cur["source"] = v
+            elif k in ("source_name_ch1", "source_name_ch2"):  # two-colour arrays often describe the sample in channel 2 (fix of 2026-12-23)
+                cur["source"] = (cur["source"] + " / " + v) if cur["source"] else v
             elif k == "organism_ch1": cur["org"] = v
             elif k == "platform_id": cur["platform"] = v
             elif k == "library_strategy": cur["strategy"] = v
             elif k == "molecule_ch1": cur["molecule"] = v
-            elif k == "characteristics_ch1":
+            elif k in ("characteristics_ch1", "characteristics_ch2"):
                 kk, sep, vv = v.partition(":")
                 cur["char"].append((kk.strip().lower(), vv.strip()) if sep else ("", v))
     time.sleep(0.34)
@@ -128,12 +135,23 @@ def describe(s):
     sm = [(k, v) for k, v in ch if K_SMOKE.search(k)]
     cats = [smoke_cat(k, v) for k, v in sm]
     cat = next((c for c in ("never", "former", "current", "non") if c in cats), ("numeric" if "numeric" in cats else "other") if sm else "none")
-    tis = next((v for k, v in ch if K_TISSUE.search(k) and not K_SMOKE.search(k)), "") or s["source"]
+    # tissue: "tissue" / "region" keys first; never a key about a brain bank, source institution or cell sorting (fix of 2026-12-23)
+    tk = [(k, v) for k, v in ch if K_TISSUE.search(k) and not K_SMOKE.search(k) and not re.search(r"bank|institut|site|center|centre|sort", k)
+          and not re.fullmatch(r"[-\d.,\s]*|na|n/a|", v.lower())]  # numeric values (e.g. a brain pH field) are not a tissue
+    tis = next((v for k, v in tk if re.search(r"tissue|region", k)), "") or next((v for k, v in tk), "") or s["source"]
     text = f"{tis} {s['source']}"
-    tclass = "brain" if BRAIN.search(text) else "blood" if BLOOD.search(text) else "other"
+    tclass = "other" if NOT_BRAIN.search(text) else "brain" if BRAIN.search(text) else "blood" if BLOOD.search(text) else "other"
     dg = [(k, v) for k, v in ch if K_DIAG.search(k) and not K_SMOKE.search(k) and not K_TISSUE.search(k)]
     dtext = " | ".join(f"{k}: {v}" for k, v in dg[:3])
-    dcat = diag_cat(dtext if dg else f"{s['title']} {s['source']}")
+    cdr = [v for k, v in dg if re.search(r"\bcdr\b|clinical dementia rating", k)]
+    # diagnosis from the VALUES of the diagnosis fields: a key name such as "clinical dementia rating" is not a diagnosis (fix of 2026-12-23);
+    # a CDR value alone gives 0 = control, 0.5 = MCI, >= 1 = AD (dementia; pathology still to be checked by hand)
+    dcat = diag_cat(" | ".join(v for _, v in dg)) if dg else diag_cat(f"{s['title']} {s['source']}")
+    if cdr and dcat == "other":
+        try:
+            x = float(cdr[0]); dcat = "control" if x == 0 else "MCI" if x == 0.5 else "AD"
+        except ValueError:
+            pass
     return tis.lower()[:60], tclass, cat, dcat, dtext.lower()[:80]
 
 

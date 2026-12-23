@@ -1,0 +1,55 @@
+H0b GWAS availability (GWAS Catalog API v2), run 2026-12-23 17:44 UTC
+studies found: 215; with open full summary statistics: 22
+
+AD: 87 studies, 14 with open full summary statistics (no GxE); largest 12:
+  GCST90444373 N~1,152,284 | Alzheimer's disease | PMID 39250132 | 1152284 European (Finland, U.S.)
+  GCST90444374 N~579,851 | Alzheimer's disease | PMID 39250132 | 579851 European (Finland, U.S.)
+  GCST90444375 N~574,088 | Alzheimer's disease | PMID 39250132 | 574088 European (Finland, U.S.)
+  GCST90027158 N~487,511 | Alzheimer's disease | PMID 35379992 | 487511 European (Belgium, Bulgaria, Czech Republic, Denmark,
+  GCST90012877 N~472,868 | Alzheimer's disease or family history of Alzheimer's di | PMID 33589840 | 472868 European (Canada, France, Germany, Greece, U.K., U.S.
+  GCST007320 N~455,258 | Alzheimer's disease or family history of Alzheimer's di | PMID 30617256 | 455258 European (NR, Norway, Sweden, U.K., U.S.)
+  GCST005922 N~388,324 | Alzheimer's disease or family history of Alzheimer's di | PMID 29777097 | 314278 European (U.K.); 74046 NR (NR)
+  GCST90444376 N~387,929 | Alzheimer's disease | PMID 39250132 | 387929 European (Finland, U.S.)
+  GCST90704648 N~147,103 | Alzheimer's disease | PMID 42237039 | 147103 European (Austria, Belgium, Bulgaria, Czech Republic,
+  GCST90565439 N~99,796 | Alzheimer's disease | PMID 40533518 | 99796 European (Austria, Belgium, Bulgaria, Czech Republic, 
+  GCST009019 N~28,644 | Alzheimer's disease | PMID 31473137 | 7409 European (Spain); 13826 NR (Canada, Spain, U.S.)
+  GCST009020 N~7,409 | Alzheimer's disease | PMID 31473137 | 7409 European (Spain)
+  largest WITHOUT open summary statistics in the Catalog (may be on a consortium site or on request):
+    GCST91007320 N~1,877,617 | Alzheimer's disease | PMID 42951976
+    GCST91007323 N~1,763,419 | Alzheimer's disease | PMID 42951976
+    GCST90301303 N~644,188 | Alzheimer's disease | PMID 37198259
+    GCST90399479 N~488,904 | Alzheimer's disease | PMID 37985413
+    GCST012182 N~451,469 | Alzheimer's disease | PMID 34099642
+
+ND_dependence: 18 studies, 0 with open full summary statistics (no GxE); largest 12:
+  largest WITHOUT open summary statistics in the Catalog (may be on a consortium site or on request):
+    GCST90708780 N~898,680 | Tobacco use disorder | PMID 38632388
+    GCST90308686 N~532,543 | Nicotine dependence | PMID 37308787
+    GCST90308692 N~494,714 | Nicotine dependence | PMID 37308787
+    GCST011754 N~58,000 | Nicotine dependence | PMID 33144568
+    GCST008496 N~38,602 | Nicotine dependence | PMID 28972577
+
+ND_smoking: 57 studies, 8 with open full summary statistics (no GxE); largest 12:
+  GCST007460 N~547,219 | Smoking cessation | PMID 30643251 | 547219 European (NR)
+  GCST90029014 N~468,170 | Smoking status | PMID 29892013 | 468170 European (U.K.)
+  GCST007603 N~346,813 | Smoking initiation | PMID 30617275 | 324851 European (Australia, Canada, Croatia, Denmark, Estoni
+  GCST007458 N~341,427 | Age of smoking initiation | PMID 30643251 | 341427 European (NR)
+  GCST007604 N~121,543 | Smoking cessation | PMID 30617275 | 121543 European,South Asian (Australia, Bangladesh, Canada, 
+  GCST009408 N~30,418 | Age of smoking initiation | PMID 31089300 | 30418 East Asian (Japan)
+  GCST009410 N~23,039 | Age of smoking initiation | PMID 31089300 | 23039 East Asian (Japan)
+  GCST009409 N~7,379 | Age of smoking initiation | PMID 31089300 | 7379 East Asian (Japan)
+  largest WITHOUT open summary statistics in the Catalog (may be on a consortium site or on request):
+    GCST90243985 N~3,382,012 | Smoking initiation | PMID 36477530
+    GCST90243968 N~2,669,029 | Smoking initiation | PMID 36477530
+    GCST90243988 N~1,400,535 | Smoking cessation | PMID 36477530
+    GCST90243980 N~1,147,272 | Smoking cessation | PMID 36477530
+    GCST011703 N~842,717 | Smoking initiation | PMID 33082346
+
+S1_other_SUD: 53 studies, 0 with open full summary statistics (no GxE); largest 12:
+  largest WITHOUT open summary statistics in the Catalog (may be on a consortium site or on request):
+    GCST90320049 N~886,025 | Cannabis use disorder | PMID 37985822
+    GCST90134624 N~639,063 | Opioid use disorder | PMID 35879402
+    GCST90134622 N~554,186 | Opioid use disorder | PMID 35879402
+    GCST90244132 N~447,521 | Opioid use disorder | PMID 36171425
+    GCST90301659 N~409,630 | Alcohol use disorder | PMID 37282553
+

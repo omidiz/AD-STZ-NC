@@ -1,0 +1,15 @@
+compartment	smoking_series	smoking_cohorts_20plus	smoking_largest	AD_series	AD_cohorts_20plus	AD_largest	gate_bulk	smoking_single_cell_series	AD_single_cell_series	smoking_miRNA_series	AD_miRNA_series	not_usable_series
+blood: PBMC / leukocyte subsets	15	19	GSE97476(63v82); GSE97810(63v82); GSE97476(57v80); GSE97476(57v83); GSE97948(57v83)	6	5	GSE226602(56v44); GSE122438(40v29); GSE153104(27v28); GSE153104(27v28); GSE153104(26v30)	Level 2 (to confirm)	1	0	2	0	13
+blood: plasma / serum (extracellular RNA)	2	0	GSE160769(12v6); GSE190251(2v6)	2	1	GSE350859(25v50); GSE153881(5v5)	below Level 1	0	0	4	5	5
+blood: whole blood	29	17	GSE324136(156v472); GSE120906(77v76); GSE120908(77v76); GSE15289(74v211); GSE177034(66v130)	17	9	GSE140829(204v249); GSE63061(140v134); GSE63063(140v134); GSE63060(145v104); GSE63063(145v104)	Level 2 (to confirm)	2	1	4	3	24
+brain: VTA / midbrain / substantia nigra	0	0		2	0	GSE114517(17v12); GSE193438(4v4)	below Level 1	0	1	0	0	0
+brain: amygdala	2	0	GSE181982(17v5); GSE68559(4v3)	2	0	GSE84422(36v15); GSE114517(15v8)	below Level 1	0	0	1	0	0
+brain: cerebellum	2	0	GSE181982(17v5); GSE68559(4v3)	1	1	GSE118553(38v22)	below Level 1	0	1	1	0	0
+brain: entorhinal cortex	0	0		2	2	GSE118553(37v24); GSE140841(38v24)	below Level 1	0	1	0	0	0
+brain: hippocampus	4	0	GSE102556(18v12); GSE44456(18v12); GSE181982(17v5); GSE68559(4v3)	6	0	GSE84422(45v15); GSE84422(45v15); GSE84422(44v11); GSE84422(44v11); GSE36980(8v10)	below Level 1	0	1	1	0	0
+brain: nucleus accumbens	4	2	GSE171936(50v171); GSE253155(54v44); GSE102556(19v14); GSE181982(17v5)	1	0	GSE84422(38v13)	below Level 1	0	0	1	0	3
+brain: other or unstated	9	1	GSE181982(63v28); GSE180722(24v18); GSE181982(56v7); GSE180722(24v6); GSE181741(9v4)	27	5	GSE5281(87v74); GSE122063(92v44); GSE280268(30v30); GSE350859(29v26); GSE261050(76v25)	Level 2 (to confirm)	0	2	1	2	3
+brain: parietal / occipital / cingulate / insula	2	0	GSE102556(19v14); GSE102556(13v11); GSE68559(4v3)	4	0	GSE84422(43v16); GSE84422(43v16); GSE84422(40v13); GSE84422(37v13); GSE84422(40v13)	below Level 1	0	0	0	1	1
+brain: prefrontal / frontal cortex	6	2	GSE30272(62v205); GSE253155(50v46); GSE174409(20v17); GSE102556(19v14); GSE102556(19v14)	12	5	GSE33000(310v157); GSE297551(30v30); GSE140841(37v27); GSE118553(40v23); GSE254205(54v23)	Level 2 (to confirm)	0	9	1	1	4
+brain: striatum (caudate, putamen)	3	0	GSE181982(17v5); GSE181982(17v5); GSE225158(7v3); GSE225158(7v3); GSE68559(4v3)	2	0	GSE84422(41v11); GSE84422(41v11); GSE84422(43v9); GSE84422(43v9); GSE161045(4v4)	below Level 1	1	0	1	3	1
+brain: temporal cortex	1	0	GSE68559(4v3)	12	6	GSE132903(97v98); GSE125583(219v70); GSE95587(84v33); GSE109887(46v32); GSE118553(52v31)	below Level 1	0	2	0	4	1
