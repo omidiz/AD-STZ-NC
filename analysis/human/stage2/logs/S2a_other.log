@@ -1,0 +1,40 @@
+EA_human_topic: 4562 hits, 42 retrieved
+OmicsDI failed smoking https://www.omicsdi.org/ws/dataset/search?query=smoking+AND+TAXONOMY%3A%229606%22+AND+omics_type%3A%22Transcriptomics%22&start=200&size=100: HTTP Error 404: 
+OmicsDI:smoking: 583 hits, 200 retrieved
+OmicsDI failed smokers https://www.omicsdi.org/ws/dataset/search?query=smokers+AND+TAXONOMY%3A%229606%22+AND+omics_type%3A%22Transcriptomics%22&start=200&size=100: HTTP Error 404: 
+OmicsDI:smokers: 409 hits, 180 retrieved
+OmicsDI:tobacco: 692 hits, 100 retrieved
+OmicsDI failed cigarette https://www.omicsdi.org/ws/dataset/search?query=cigarette+AND+TAXONOMY%3A%229606%22+AND+omics_type%3A%22Transcriptomics%22&start=200&size=100: HTTP Error 404: 
+OmicsDI:cigarette: 491 hits, 189 retrieved
+OmicsDI:nicotine: 378 hits, 100 retrieved
+OmicsDI:alzheimer: 532 hits, 100 retrieved
+OmicsDI:mild cognitive impairment: 44 hits, 44 retrieved
+OmicsDI failed dementia https://www.omicsdi.org/ws/dataset/search?query=dementia+AND+TAXONOMY%3A%229606%22+AND+omics_type%3A%22Transcriptomics%22&start=200&size=100: HTTP Error 404: 
+OmicsDI:dementia: 715 hits, 189 retrieved
+NGDC:smoking: 752 hits, 752 retrieved
+NGDC:smoker: 122 hits, 122 retrieved
+NGDC:tobacco: 1930 hits, 1930 retrieved
+NGDC:cigarette: 517 hits, 517 retrieved
+NGDC:nicotine: 269 hits, 269 retrieved
+NGDC:Alzheimer: 237 hits, 237 retrieved
+NGDC:Alzheimers: 70 hits, 70 retrieved
+NGDC:mild cognitive impairment: 97 hits, 97 retrieved
+NGDC:dementia: 601 hits, 601 retrieved
+CNGB:smoking: 345 hits, 345 retrieved
+CNGB:smoker: 135 hits, 135 retrieved
+CNGB failed tobacco https://db.cngb.org/search/ajax/project/?q=tobacco&start=380: HTTP Error 429: Too Many Requests
+CNGB:tobacco: 428 hits, 380 retrieved
+CNGB failed cigarette https://db.cngb.org/search/ajax/project/?q=cigarette&start=30: HTTP Error 429: Too Many Requests
+CNGB:cigarette: 202 hits, 30 retrieved
+CNGB failed nicotine https://db.cngb.org/search/ajax/project/?q=nicotine&start=20: HTTP Error 429: Too Many Requests
+CNGB:nicotine: 101 hits, 20 retrieved
+CNGB failed Alzheimer https://db.cngb.org/search/ajax/project/?q=Alzheimer&start=20: HTTP Error 429: Too Many Requests
+CNGB:Alzheimer: 557 hits, 20 retrieved
+CNGB failed Alzheimers https://db.cngb.org/search/ajax/project/?q=Alzheimers&start=20: HTTP Error 429: Too Many Requests
+CNGB:Alzheimers: 557 hits, 20 retrieved
+CNGB failed mild cognitive impairment https://db.cngb.org/search/ajax/project/?q=mild+cognitive+impairment&start=30: HTTP Error 429: Too Many Requests
+CNGB:mild cognitive impairment: 493 hits, 30 retrieved
+CNGB failed dementia https://db.cngb.org/search/ajax/project/?q=dementia&start=10: HTTP Error 429: Too Many Requests
+CNGB:dementia: 66 hits, 10 retrieved
+rodent_screen_handover: 14 hits, 14 retrieved
+part written: /kaggle/temp/AD-STZ-NC/analysis/human/stage2/parts/S2a/other.json (772 records)
