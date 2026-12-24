@@ -1,0 +1,11 @@
+EPMC_H_smoking: 32879 hits, 32880 retrieved
+  annotations 4000 / 32879
+  annotations 8000 / 32879
+  annotations 12000 / 32879
+  annotations 16000 / 32879
+  annotations 20000 / 32879
+  annotations 24000 / 32879
+  annotations 28000 / 32879
+  annotations 32000 / 32879
+EPMC_annotations:EPMC_H_smoking: 130647 hits, 130647 retrieved
+part written: /kaggle/temp/AD-STZ-NC/analysis/human/stage2/parts/S2a/epmc_smoking.json (20713 records)
