@@ -51,14 +51,44 @@ NOT_BRAIN = re.compile(r"kidney|renal|adrenal|liver|hepat|lung|bronch|airway|nas
 BLOOD = re.compile(r"blood|pbmc|leu[ck]ocyte|monocyte|lymphocyte|neutrophil|plasma|serum|t.?cell|cd4|cd8|cd14|buffy", re.I)
 
 
+WORKERS = int(os.environ.get("WORKERS", "8"))  # parallel network requests per notebook (the work is network-bound; the throttle keeps each host's limit)
+NCBI_KEY = os.environ.get("NCBI_API_KEY", "")
+
+
+class Throttle:
+    """Per-host request rate, shared by all threads of the process. NCBI allows 3 requests/s per IP without an API key and 10/s with one
+    (E-utilities); the GEO web pages are kept at the same rate; other hosts at 8/s."""
+    def __init__(self):
+        import threading
+        self.lock, self.next = threading.Lock(), {}
+
+    def rate(self, host):
+        if host.endswith("ncbi.nlm.nih.gov") and not host.startswith("ftp."):
+            return 9.0 if NCBI_KEY else 2.8
+        return 8.0
+
+    def wait(self, url):
+        host = urllib.parse.urlsplit(url).hostname or ""
+        with self.lock:
+            now = time.monotonic(); t = max(now, self.next.get(host, 0.0)); self.next[host] = t + 1.0 / self.rate(host)
+        if t > now:
+            time.sleep(t - now)
+
+
+THROTTLE = Throttle()
+
+
 def get(url, params=None, tries=5, timeout=300):
+    if NCBI_KEY and "eutils.ncbi.nlm.nih.gov" in url:
+        params = dict(params or {}, api_key=NCBI_KEY)
     u = url + ("?" + urllib.parse.urlencode(params) if params else "")
     err = None
     for i in range(tries):
+        THROTTLE.wait(u)
         try:
             return urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": "geo-metadata-screen"}), timeout=timeout).read().decode("utf-8", "replace")
         except Exception as e:  # noqa: BLE001
-            err = e; time.sleep(2 ** (i + 1))
+            err = e; time.sleep((20 if "429" in str(e) else 2) * (i + 1))
     raise RuntimeError(f"{err}: {u[:120]}")
 
 
@@ -77,7 +107,6 @@ def search(term):
             except Exception:  # noqa: BLE001
                 pass
             time.sleep(3 * (t + 1))
-        time.sleep(0.4)
     return n, out
 
 
@@ -102,7 +131,6 @@ def samples_of(gse):
             elif k in ("characteristics_ch1", "characteristics_ch2"):
                 kk, sep, vv = v.partition(":")
                 cur["char"].append((kk.strip().lower(), vv.strip()) if sep else ("", v))
-    time.sleep(0.34)
     return [s for s in out if "Homo sapiens" in s["org"]]
 
 
@@ -292,8 +320,8 @@ def describe(s, kv=None):
     return tis.lower()[:60], tclass, cat, dcat, dtext.lower()[:80], src
 
 
-def main():
-    now = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
+def collect():
+    """P0 searches (streams A-H1 and the sample-level streams), the protocol's known series and the S2a accessions."""
     found = collections.defaultdict(set); info = {}; streams = []
     for st in STREAMS:
         n, recs = search(Q[st])
@@ -325,49 +353,99 @@ def main():
             found[g].add("S2a")
         streams.append(("S2a_extra_accessions", len(xs), len(xs), len(xs), "stage2/S2_extra_accessions.tsv (feed = H0)"))
         print(f"S2a extra accessions: {len(xs)}", flush=True)
-    todo = sorted(found)
-    print(f"series to read: {len(todo)}", flush=True)
+    return found, info, streams
 
+
+def read_series(todo):
+    """Sample records of the series, WORKERS requests in parallel (rate-limited per host)."""
     def one(g):
         try:
             return g, samples_of(g), ""
         except Exception as e:  # noqa: BLE001
             return g, [], f"ERROR {str(e)[:80]}"
+    raw = {}
+    with ThreadPoolExecutor(WORKERS) as ex:
+        for n, (g, S, err) in enumerate(ex.map(one, todo), 1):
+            raw[g] = (S, err)
+            if n % 200 == 0:
+                print(f"  {n} / {len(todo)}", flush=True)
+    return raw
 
+
+def _classify(item):
+    g, S = item
+    kv = collections.defaultdict(set)
+    for s in S:
+        for k, v in s["char"]:
+            kv[k].add(v)
+    return g, [describe(s, kv) for s in S]
+
+
+def main():
+    """H0_MODE=all (default): search, read and build. H0_MODE=shard with SHARD / NSHARDS: search, read the series whose number modulo
+    NSHARDS is SHARD, save the part (stage2/parts/H0/). H0_MODE=merge with NSHARDS: build the outputs from all parts."""
+    now = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
+    mode, N, k = os.environ.get("H0_MODE", "all"), int(os.environ.get("NSHARDS", "1") or 1), int(os.environ.get("SHARD", "0") or 0)
+    pdir = HERE + "stage2/parts/H0/"
+    if mode == "merge":
+        found, info, streams, raw = collections.defaultdict(set), {}, [], {}
+        for i in range(N):
+            with gzip.open(pdir + f"part_{i}of{N}.json.gz", "rt") as h:
+                d = json.load(h)
+            for g, v in d["found"].items():
+                found[g] |= set(v)
+            info.update(d["info"]); raw.update({g: tuple(v) for g, v in d["raw"].items()})
+            if i == 0:
+                streams = [tuple(x) for x in d["streams"]]
+        print(f"merged {N} parts: {len(raw)} series", flush=True)
+    else:
+        found, info, streams = collect()
+        todo = sorted(found)
+        if N > 1:
+            todo = [g for g in todo if int(g[3:]) % N == k]
+        print(f"series to read: {len(todo)}" + (f" (shard {k} of {N})" if N > 1 else ""), flush=True)
+        raw = read_series(todo)
+        if mode == "shard":
+            os.makedirs(pdir, exist_ok=True)
+            with gzip.open(pdir + f"part_{k}of{N}.json.gz", "wt") as h:
+                json.dump({"shard": k, "nshards": N, "date_run": now, "streams": streams, "found": {g: sorted(found[g]) for g in todo},
+                           "info": {g: info[g] for g in todo if g in info}, "raw": {g: list(v) for g, v in raw.items()}}, h)
+            print(f"part written: {pdir}part_{k}of{N}.json.gz ({len(raw)} series)", flush=True)
+            return
+    build(found, info, streams, raw, now)
+
+
+def build(found, info, streams, raw, now):
+    """Classification of every sample (4 processes) and all H0 outputs."""
+    from concurrent.futures import ProcessPoolExecutor
+    with ProcessPoolExecutor(int(os.environ.get("CPUS", "4"))) as px:
+        D_by = dict(px.map(_classify, [(g, raw[g][0]) for g in sorted(raw)], chunksize=20))
     series, cells, fields, samples = [], collections.Counter(), collections.Counter(), []
-    done = 0
-    with ThreadPoolExecutor(3) as ex:
-        for g, S, err in ex.map(one, todo):
-            done += 1
-            if done % 200 == 0:
-                print(f"  {done} / {len(todo)}", flush=True)
-            kv = collections.defaultdict(set)
-            for s in S:
-                for k, v in s["char"]:
-                    kv[k].add(v)
-            D = [describe(s, kv) for s in S]
-            plat = collections.Counter(s["platform"] for s in S)
-            for s, (tis, tclass, cat, dcat, dtext, src) in zip(S, D):
-                cells[(g, s["platform"], tclass, tis, cat, dcat, dtext, src)] += 1
-                samples.append((g, s["gsm"], s["platform"], tclass, tis, cat, src, dcat))
-                for k, v in s["char"]:
-                    if K_KEEP.search(k):
-                        fields[(g, k[:50], v[:60])] += 1
-            sm_keys = sorted({k for s in S for k, _ in s["char"] if K_SMOKE.search(k)})
-            c_sm = collections.Counter(d[2] for d in D); c_t = collections.Counter(d[1] for d in D); c_d = collections.Counter(d[3] for d in D)
-            top_t = collections.Counter(d[0] for d in D).most_common(4)
-            i = info.get(g, {})
-            series.append({"GSE": g, "found_by": ";".join(sorted(found[g])), "title": i.get("title", ""), "type": i.get("type", ""), "n_geo": i.get("n_geo", ""),
-                           "n_human_read": len(S), "platforms": ";".join(f"{p}({n})" for p, n in plat.most_common(4)),
-                           "strategy": ";".join(sorted({s["strategy"] for s in S if s["strategy"]})), "molecule": ";".join(sorted({s["molecule"] for s in S if s["molecule"]}))[:60],
-                           "brain": c_t["brain"], "blood": c_t["blood"], "other_tissue": c_t["other"], "top_tissues": "; ".join(f"{t} ({n})" for t, n in top_t),
-                           "smoking_keys": "; ".join(sm_keys)[:120], "current": c_sm["current"], "never": c_sm["never"], "non": c_sm["non"], "former": c_sm["former"],
-                           "ever": c_sm["ever"], "smoking_coded_unclear": c_sm["coded_unclear"], "smoking_conflict": c_sm["conflict"],
-                           "smoking_numeric": c_sm["numeric"], "smoking_missing": c_sm["missing"], "smoking_exposure_other": c_sm["exposure_other"],
-                           "smoking_other": c_sm["other"], "no_smoking_field": c_sm["none"], "smoking_from_text": sum(1 for d in D if d[5] in ("text", "value")),
-                           "AD": c_d["AD"], "MCI": c_d["MCI"], "control": c_d["control"], "other_disease": c_d["other_disease"], "AD_mixed": c_d["AD_mixed"],
-                           "ambiguous": c_d["ambiguous"], "pathology_only": c_d["pathology_only"], "diag_other": c_d["other"],
-                           "pubmed": i.get("pubmed", ""), "pdat": i.get("pdat", ""), "status": err or "ok"})
+    for g in sorted(raw):
+        S, err = raw[g]
+        D = D_by[g]
+        plat = collections.Counter(s["platform"] for s in S)
+        for s, (tis, tclass, cat, dcat, dtext, src) in zip(S, D):
+            cells[(g, s["platform"], tclass, tis, cat, dcat, dtext, src)] += 1
+            samples.append((g, s["gsm"], s["platform"], tclass, tis, cat, src, dcat))
+            for k, v in s["char"]:
+                if K_KEEP.search(k):
+                    fields[(g, k[:50], v[:60])] += 1
+        sm_keys = sorted({k for s in S for k, _ in s["char"] if K_SMOKE.search(k)})
+        c_sm = collections.Counter(d[2] for d in D); c_t = collections.Counter(d[1] for d in D); c_d = collections.Counter(d[3] for d in D)
+        top_t = collections.Counter(d[0] for d in D).most_common(4)
+        i = info.get(g, {})
+        series.append({"GSE": g, "found_by": ";".join(sorted(found[g])), "title": i.get("title", ""), "type": i.get("type", ""), "n_geo": i.get("n_geo", ""),
+                       "n_human_read": len(S), "platforms": ";".join(f"{p}({n})" for p, n in plat.most_common(4)),
+                       "strategy": ";".join(sorted({s["strategy"] for s in S if s["strategy"]})), "molecule": ";".join(sorted({s["molecule"] for s in S if s["molecule"]}))[:60],
+                       "brain": c_t["brain"], "blood": c_t["blood"], "other_tissue": c_t["other"], "top_tissues": "; ".join(f"{t} ({n})" for t, n in top_t),
+                       "smoking_keys": "; ".join(sm_keys)[:120], "current": c_sm["current"], "never": c_sm["never"], "non": c_sm["non"], "former": c_sm["former"],
+                       "ever": c_sm["ever"], "smoking_coded_unclear": c_sm["coded_unclear"], "smoking_conflict": c_sm["conflict"],
+                       "smoking_numeric": c_sm["numeric"], "smoking_missing": c_sm["missing"], "smoking_exposure_other": c_sm["exposure_other"],
+                       "smoking_other": c_sm["other"], "no_smoking_field": c_sm["none"], "smoking_from_text": sum(1 for d in D if d[5] in ("text", "value")),
+                       "AD": c_d["AD"], "MCI": c_d["MCI"], "control": c_d["control"], "other_disease": c_d["other_disease"], "AD_mixed": c_d["AD_mixed"],
+                       "ambiguous": c_d["ambiguous"], "pathology_only": c_d["pathology_only"], "diag_other": c_d["other"],
+                       "pubmed": i.get("pubmed", ""), "pdat": i.get("pdat", ""), "status": err or "ok"})
 
     def write(name, header, rows, gz=True):
         op = (lambda f: gzip.GzipFile(f, "wb", mtime=0)) if gz else (lambda f: open(f, "wb"))
@@ -389,7 +467,7 @@ def main():
     for (g, p, tclass, tis, cat, dcat, _, src), n in cells.items():
         a = agg[(g, p, tclass, tis)]
         a["sm_" + cat] += n; a["dx_" + dcat] += n; a["n"] += n
-        if src == "text":
+        if src in ("text", "value"):
             a["sm_from_text"] += n
         if cat in ("current",):
             a["cur_" + dcat] += n

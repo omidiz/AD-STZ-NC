@@ -23,6 +23,19 @@
   3. **Blood cell type in a separate field.** Example: GSE220113, tissue "peripheral blood", cell type "B cells". The cell type now sets the compartment (PBMC / leukocyte subsets), not whole blood.
 - **Rodent hand-over:** the rodent screens had passed some human records to the human streams (e.g. CNP0005077, CNP0006908, GSE288162). These are now collected by S2a.
 
+## 2026-12-24: parallel runs on Kaggle
+
+- **Parts and shards.** The work is split so that several notebooks run at the same time (14 in all; `KAGGLE_STEPS.md`):
+  - S2a in 5 parts;
+  - H0 in 4 shards of the GEO series, plus H0e in its own notebook;
+  - S2b in 4 shards.
+- **Merging.** The last notebook of a group merges the parts. It pushes a CLAIM file first, so only one notebook merges. This was tested with three clones pushing at the same time: all parts landed and exactly one notebook merged.
+- **Waiting.** Later groups wait by themselves for the DONE file of the group before.
+- **Inside a notebook:**
+  - 8 network requests run in parallel, under a per-host rate limit (NCBI 3/s, or 10/s with the `NCBI_API_KEY` secret);
+  - the classification runs on 4 processes.
+- **GitHub token secret:** `GITHUB_AD`.
+
 ## Next
 
 1. The user runs the three Kaggle notebooks (`search`, `reclassify`, `audit`).

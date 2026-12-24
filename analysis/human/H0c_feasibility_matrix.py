@@ -22,6 +22,10 @@ Run from the repository root after H0 (and H0e, H0f):   python analysis/human/H0
 Outputs: analysis/human/H0c_cohorts.tsv (every cohort), H0c_matrix.tsv (the gate), H0c_disposition.tsv (every series),
 H0c_platforms.tsv and H0c_series_info.tsv (caches of GEO platform and series records)."""
 import collections, csv, gzip, os, re, sys, time, urllib.request
+from concurrent.futures import ThreadPoolExecutor
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import H0_feasibility as H  # noqa: E402  throttled network access and WORKERS
 
 HERE = os.path.dirname(os.path.abspath(__file__)) + "/"
 RULES = [
@@ -59,17 +63,16 @@ def platforms(needed):
     if os.path.exists(HERE + "H0c_platforms.tsv"):
         with open(HERE + "H0c_platforms.tsv") as h:
             cache = {r["platform"]: r for r in csv.DictReader(h, delimiter="\t")}
-    for p in sorted(x for x in set(needed) - set(cache) if re.fullmatch(r"GPL\d+", x)):
-        title = tech = ""
-        for i in range(4):
-            try:
-                x = urllib.request.urlopen(urllib.request.Request(f"https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc={p}&targ=self&form=text&view=brief",
-                                                                  headers={"User-Agent": "geo-metadata-screen"}), timeout=60).read().decode("utf-8", "replace")
-                m1, m2 = re.search(r"!Platform_title = (.*)", x), re.search(r"!Platform_technology = (.*)", x)
-                title, tech = (m1.group(1).strip() if m1 else ""), (m2.group(1).strip() if m2 else ""); break
-            except Exception:  # noqa: BLE001
-                time.sleep(3 * (i + 1))
-        cache[p] = {"platform": p, "title": title, "technology": tech}; time.sleep(0.4)
+    def one(p):
+        try:
+            x = H.get("https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi", {"acc": p, "targ": "self", "form": "text", "view": "brief"}, tries=4, timeout=60)
+        except Exception:  # noqa: BLE001
+            return p, "", ""
+        m1, m2 = re.search(r"!Platform_title = (.*)", x), re.search(r"!Platform_technology = (.*)", x)
+        return p, (m1.group(1).strip() if m1 else ""), (m2.group(1).strip() if m2 else "")
+    with ThreadPoolExecutor(H.WORKERS) as ex:
+        for p, title, tech in ex.map(one, sorted(x for x in set(needed) - set(cache) if re.fullmatch(r"GPL\d+", x))):
+            cache[p] = {"platform": p, "title": title, "technology": tech}
     with open(HERE + "H0c_platforms.tsv", "w") as h:
         h.write("platform\ttitle\ttechnology\n" + "".join(f"{p}\t{r['title']}\t{r['technology']}\n" for p, r in sorted(cache.items())))
     return cache
@@ -169,22 +172,22 @@ def series_info(ids):
         with open(f) as h:
             cache = {r["GSE"]: r for r in csv.DictReader(h, delimiter="\t")}
     todo = sorted(set(ids) - set(cache))
-    for n, g in enumerate(todo):
+    def one(g):
         rec = {"GSE": g, "title": "", "type": "", "relation": "", "design": ""}
-        for i in range(4):
-            try:
-                x = urllib.request.urlopen(urllib.request.Request(f"https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc={g}&targ=self&form=text&view=brief",
-                                                                  headers={"User-Agent": "geo-metadata-screen"}), timeout=60).read().decode("utf-8", "replace")
-                grab = lambda k: [m.strip() for m in re.findall(rf"^!Series_{k} = (.*)$", x, re.M)]
-                rec.update(title=" ".join(grab("title"))[:200], type="; ".join(grab("type"))[:120],
-                           relation="; ".join(r for r in grab("relation") if re.match(r"(SuperSeries|SubSeries|Alternative|Reanalys)", r))[:300],
-                           design=" ".join(grab("overall_design"))[:300].replace("\t", " "))
-                break
-            except Exception:  # noqa: BLE001
-                time.sleep(3 * (i + 1))
-        cache[g] = rec; time.sleep(0.35)
-        if n % 100 == 0:
-            print(f"  series info {n} / {len(todo)}", flush=True)
+        try:
+            x = H.get("https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi", {"acc": g, "targ": "self", "form": "text", "view": "brief"}, tries=4, timeout=60)
+        except Exception:  # noqa: BLE001
+            return g, rec
+        grab = lambda k: [m.strip() for m in re.findall(rf"^!Series_{k} = (.*)$", x, re.M)]
+        rec.update(title=" ".join(grab("title"))[:200], type="; ".join(grab("type"))[:120],
+                   relation="; ".join(r for r in grab("relation") if re.match(r"(SuperSeries|SubSeries|Alternative|Reanalys)", r))[:300],
+                   design=" ".join(grab("overall_design"))[:300].replace("\t", " "))
+        return g, rec
+    with ThreadPoolExecutor(H.WORKERS) as ex:  # parallel, rate-limited per host by H0's throttle
+        for n, (g, rec) in enumerate(ex.map(one, todo), 1):
+            cache[g] = rec
+            if n % 200 == 0:
+                print(f"  series info {n} / {len(todo)}", flush=True)
     with open(f, "w") as h:
         h.write("GSE\ttitle\ttype\trelation\tdesign\n" + "".join("\t".join(r[k].replace("\t", " ").replace("\n", " ") for k in ("GSE", "title", "type", "relation", "design")) + "\n"
                                                          for _, r in sorted(cache.items())))

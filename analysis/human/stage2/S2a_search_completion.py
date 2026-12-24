@@ -12,12 +12,15 @@ Outputs (analysis/human/stage2/):
   S2a_records.tsv          every accession found, with routes, title, species and whether H0 / H0e / H0f already had it
   S2_extra_accessions.tsv  new GEO and ArrayExpress accessions, read by H0_feasibility.py and H0e_arrayexpress.py on their next run
                            (GEO only after a prefilter on species, data type and topic words; the reason is kept for every series)
-Run from the repository root:  python3 -I analysis/human/stage2/S2a_search_completion.py   (S2A_TEST=1 for a short test run)"""
+Run from the repository root:  python3 -I analysis/human/stage2/S2a_search_completion.py   (S2A_TEST=1 for a short test run).
+S2A_PART=epmc_smoking | epmc_ad | epmc_sud | other | georel runs one part (one Kaggle notebook each); S2A_PART=merge joins them."""
 import csv, datetime, glob, gzip, json, os, re, sys, time, urllib.parse, urllib.request
 from concurrent.futures import ThreadPoolExecutor
 
 HERE = os.path.dirname(os.path.abspath(__file__)) + "/"
 HUM = os.path.dirname(HERE.rstrip("/")) + "/"
+sys.path.insert(0, HUM)
+import H0_feasibility as H  # noqa: E402  throttle, WORKERS and NCBI API key
 ROOT = os.path.dirname(os.path.dirname(HUM.rstrip("/"))) + "/"
 CACHE = os.environ.get("S2_CACHE", "/kaggle/temp/s2_cache" if os.path.isdir("/kaggle") else "/tmp/s2_cache")
 TEST = bool(os.environ.get("S2A_TEST"))
@@ -32,8 +35,11 @@ ACC_RX = re.compile(r"\b(GSE\d{3,7}|E-[A-Z]{4}-\d+|PRJ(?:NA|EB|DB|CA)\d+|CNP\d{7
 
 
 def get(url, tries=6, timeout=90, as_json=True):
+    if H.NCBI_KEY and "eutils.ncbi.nlm.nih.gov" in url:
+        url += "&api_key=" + H.NCBI_KEY
     err = None
     for i in range(tries):
+        H.THROTTLE.wait(url)  # per-host rate limit shared by all threads (H0_feasibility.Throttle)
         try:
             x = urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=timeout).read().decode("utf-8", "replace")
             return json.loads(x) if as_json else x
@@ -57,7 +63,7 @@ def add(acc, db, route, title="", species="", note=""):
         r["title"] = title
     if species and not r["species"]:
         r["species"] = species
-    if note:
+    if note and len(r["notes"]) < 20:  # at most 20 notes per record (a GEO series can be cited by hundreds of articles)
         r["notes"].add(note)
 
 
@@ -78,9 +84,11 @@ EQ = {
 }
 
 
-def europe_pmc():
+def europe_pmc(names=None):
     arts = {}
     for name, q in EQ.items():
+        if names and name not in names:
+            continue
         cur, n, hit = "*", 0, None
         while True:
             j = get(EPMC + urllib.parse.urlencode({"query": q, "format": "json", "pageSize": 1000, "resultType": "lite", "cursorMark": cur}))
@@ -94,25 +102,27 @@ def europe_pmc():
             cur = nxt; time.sleep(0.3)
         log(name, "Europe PMC (search API)", q, hit, n, "articles; accessions from the annotations API")
     keys = sorted(arts); found = 0
-    for i in range(0, len(keys), 8):
-        chunk = keys[i:i + 8]
+    chunks = [keys[i:i + 8] for i in range(0, len(keys), 8)]
+
+    def ann(chunk):
         try:
-            j = get(ANN + urllib.parse.urlencode({"articleIds": ",".join(chunk), "type": "Accession Numbers", "format": "JSON"}))
+            return chunk, get(ANN + urllib.parse.urlencode({"articleIds": ",".join(chunk), "type": "Accession Numbers", "format": "JSON"}))
         except Exception as e:  # noqa: BLE001
-            print("annotations failed", chunk, e, flush=True); continue
-        for art in j:
-            k = f'{art.get("source")}:{art.get("extId")}'
-            a = arts.get(k, {"title": "", "routes": set()})
-            for an in art.get("annotations", []):
-                text = an.get("exact", "") + " " + " ".join(t.get("uri", "") for t in an.get("tags", []))
-                for acc in set(ACC_RX.findall(text)):
-                    found += 1
-                    for rt in a["routes"]:
-                        add(acc, db_of(acc), rt, note=f"cited by {k}")
-        if (i // 8) % 100 == 0:
-            print(f"  annotations {i} / {len(keys)}", flush=True)
-        time.sleep(0.15)
-    log("EPMC_annotations", "Europe PMC (annotations API)", f"{len(keys)} articles", found, found, "Accession Numbers")
+            print("annotations failed", chunk, e, flush=True); return chunk, []
+    with ThreadPoolExecutor(H.WORKERS) as ex:  # requests in parallel; results are added in this thread only
+        for n, (chunk, j) in enumerate(ex.map(ann, chunks), 1):
+            for art in j:
+                k = f'{art.get("source")}:{art.get("extId")}'
+                a = arts.get(k, {"title": "", "routes": set()})
+                for an in art.get("annotations", []):
+                    text = an.get("exact", "") + " " + " ".join(t.get("uri", "") for t in an.get("tags", []))
+                    for acc in set(ACC_RX.findall(text)):
+                        found += 1
+                        for rt in a["routes"]:
+                            add(acc, db_of(acc), rt, note=f"cited by {k}")
+            if n % 500 == 0:
+                print(f"  annotations {n * 8} / {len(keys)}", flush=True)
+    log("EPMC_annotations:" + ",".join(names or EQ), "Europe PMC (annotations API)", f"{len(keys)} articles", found, found, "Accession Numbers")
 
 
 def db_of(acc):
@@ -222,10 +232,10 @@ def geo_relations(series):
         except Exception as e:  # noqa: BLE001
             return g, f"ERROR {e}"
         keep = "\n".join(l for l in t.split("\n") if l.startswith(("!Series_relation", "!Series_title")))
-        open(f, "w").write(keep or "none"); time.sleep(0.34)
+        open(f, "w").write(keep or "none")
         return g, keep
     n, errs = 0, 0
-    with ThreadPoolExecutor(3) as ex:
+    with ThreadPoolExecutor(H.WORKERS) as ex:
         for g, t in ex.map(one, series[:30] if TEST else series):
             errs += t.startswith("ERROR")
             for kind, acc in re.findall(r"!Series_relation = (SuperSeries of|SubSeries of): (GSE\d+)", t):
@@ -323,16 +333,43 @@ def bioproject_prefilter(accs):
     return out
 
 
+PARTS = {  # S2A_PART -> sources; each part can run in its own Kaggle notebook at the same time; S2A_PART=merge joins them
+    "epmc_smoking": [("Europe PMC smoking", lambda h0: europe_pmc(["EPMC_H_smoking"]))],
+    "epmc_ad": [("Europe PMC AD", lambda h0: europe_pmc(["EPMC_H_AD"]))],
+    "epmc_sud": [("Europe PMC SUD", lambda h0: europe_pmc(["EPMC_H_SUD"]))],
+    "other": [("Expression Atlas", lambda h0: expression_atlas()), ("OmicsDI", lambda h0: omicsdi()), ("NGDC", lambda h0: ngdc()),
+              ("CNGBdb", lambda h0: cngb()), ("hand-over", lambda h0: handover())],
+    "georel": [("GEO relations", lambda h0: geo_relations(sorted(h0)))],
+}
+
+
 def main():
     h0 = {r["GSE"] for r in csv.DictReader(gzip.open(HUM + "H0_series.tsv.gz", "rt"), delimiter="\t")}
     h0e = {r["accession"] for r in csv.DictReader(open(HUM + "H0e_studies.tsv"), delimiter="\t")} if os.path.exists(HUM + "H0e_studies.tsv") else set()
     h0f = {r["bioproject"] for r in csv.DictReader(open(HUM + "H0f_projects.tsv"), delimiter="\t")} if os.path.exists(HUM + "H0f_projects.tsv") else set()
-    for name, fn in (("Europe PMC", europe_pmc), ("Expression Atlas", expression_atlas), ("OmicsDI", omicsdi), ("NGDC", ngdc), ("CNGBdb", cngb),
-                     ("GEO relations", lambda: geo_relations(sorted(h0))), ("hand-over", handover)):
-        try:
-            fn()
-        except Exception as e:  # noqa: BLE001  one failed source must not stop the others; the failure is logged
-            log(f"FAILED:{name}", name, str(e)[:200], "", 0)
+    part, pdir = os.environ.get("S2A_PART", ""), HERE + "parts/S2a/"
+    if part == "merge":
+        for name in PARTS:
+            with open(pdir + f"{name}.json") as h:
+                d = json.load(h)
+            LOG.extend(d["log"])
+            for acc, r in d["rec"].items():
+                x = REC.setdefault(acc, {"accession": acc, "database": r["database"], "routes": set(), "title": "", "species": "", "notes": set()})
+                x["routes"] |= set(r["routes"]); x["notes"] |= set(r["notes"])
+                x["title"] = x["title"] or r["title"]; x["species"] = x["species"] or r["species"]
+        print(f"merged {len(PARTS)} parts: {len(REC)} records", flush=True)
+    else:
+        for name, fn in (PARTS[part] if part else [x for v in PARTS.values() for x in v]):
+            try:
+                fn(h0)
+            except Exception as e:  # noqa: BLE001  one failed source must not stop the others; the failure is logged
+                log(f"FAILED:{name}", name, str(e)[:200], "", 0)
+        if part:
+            os.makedirs(pdir, exist_ok=True)
+            with open(pdir + f"{part}.json", "w") as h:
+                json.dump({"part": part, "date_run": NOW, "log": LOG, "rec": {a: dict(r, routes=sorted(r["routes"]), notes=sorted(r["notes"])) for a, r in REC.items()}}, h)
+            print(f"part written: {pdir}{part}.json ({len(REC)} records)", flush=True)
+            return
     rows, extra = [], []
     pre = geo_prefilter([a for a in REC if a.startswith("GSE") and a not in h0])
     pre.update(bioproject_prefilter([a for a in REC if re.match(r"PRJ(NA|EB|DB)", a) and a not in h0f]))

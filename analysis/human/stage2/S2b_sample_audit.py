@@ -50,6 +50,7 @@ NOT_DONOR = re.compile(r"has_value|indicator|flag|batch|plate|lane|chip|array|ru
 def get(url, tries=5, timeout=120, binary=False):
     err = None
     for i in range(tries):
+        H.THROTTLE.wait(url)  # per-host rate limit shared by all threads
         try:
             x = urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=timeout).read()
             return x if binary else x.decode("utf-8", "replace")
@@ -126,6 +127,7 @@ def matrix_info(gse):
             res.append(json.load(open(key))); continue
         info = {"file": nm, "samples": 0, "data_lines": 0}
         try:
+            H.THROTTLE.wait(url + nm)
             with urllib.request.urlopen(urllib.request.Request(url + nm, headers=UA), timeout=300) as r:
                 z = gzip.GzipFile(fileobj=r); inside = False
                 for raw in z:
@@ -194,15 +196,40 @@ def one(acc):
 
 
 def main():
-    ids = os.environ["S2B_IDS"].split(",") if os.environ.get("S2B_IDS") else scope()
-    if TEST:
-        ids = ids[:TEST]
+    """S2B_MODE=all (default); S2B_MODE=shard with SHARD / NSHARDS: audit the records whose position in the scope list modulo NSHARDS is
+    SHARD and save the part (parts/S2b/); S2B_MODE=merge with NSHARDS: join the parts and write the outputs."""
+    mode, N, k = os.environ.get("S2B_MODE", "all"), int(os.environ.get("NSHARDS", "1") or 1), int(os.environ.get("SHARD", "0") or 0)
     cur = collections.defaultdict(list)
     for r in C.read("H0c_curation.tsv"):
         cur[r["id"]].append(r)
-    print(f"records in scope: {len(ids)}", flush=True)
+    pdir = HERE + "parts/S2b/"
+    if mode == "merge":
+        samples, filerows, errors, nids = [], [], [], 0
+        for i in range(N):
+            with gzip.open(pdir + f"part_{i}of{N}.json.gz", "rt") as h:
+                d = json.load(h)
+            samples += d["samples"]; filerows += d["files"]; errors += [tuple(e) for e in d["errors"]]; nids += d["n_ids"]
+        print(f"merged {N} parts: {nids} records, {len(samples)} samples", flush=True)
+        return finish(samples, filerows, errors, nids, cur)
+    ids = os.environ["S2B_IDS"].split(",") if os.environ.get("S2B_IDS") else scope()
+    if TEST:
+        ids = ids[:TEST]
+    if N > 1:
+        ids = [x for j, x in enumerate(ids) if j % N == k]
+    print(f"records in scope: {len(ids)}" + (f" (shard {k} of {N})" if N > 1 else ""), flush=True)
+    samples, filerows, errors = gather(ids, cur)
+    if mode == "shard":
+        os.makedirs(pdir, exist_ok=True)
+        with gzip.open(pdir + f"part_{k}of{N}.json.gz", "wt") as h:
+            json.dump({"shard": k, "nshards": N, "n_ids": len(ids), "samples": samples, "files": filerows, "errors": errors}, h)
+        print(f"part written: {pdir}part_{k}of{N}.json.gz", flush=True)
+        return
+    finish(samples, filerows, errors, len(ids), cur)
+
+
+def gather(ids, cur):
     samples, filerows, errors = [], [], []
-    with ThreadPoolExecutor(3) as ex:
+    with ThreadPoolExecutor(H.WORKERS) as ex:  # parallel; GEO requests are rate-limited per host by H0's throttle
         for n, (acc, S, files, err) in enumerate(ex.map(one, ids), 1):
             if n % 50 == 0:
                 print(f"  {n} / {len(ids)}", flush=True)
@@ -245,6 +272,10 @@ def main():
                              "matrix": "; ".join(f"{m['file']}: {m['samples']} samples x {m['data_lines']} lines" + (f" (error {m['error']})" if m.get("error") else "")
                                                  for m in files["matrix"]),
                              "status": err or "ok"})
+    return samples, filerows, errors
+
+
+def finish(samples, filerows, errors, nids, cur):
     cols = list(samples[0]) if samples else ["id"]
     with gzip.open(HERE + "S2b_samples.tsv.gz", "wt", newline="") as h:
         w = csv.DictWriter(h, fieldnames=cols, delimiter="\t"); w.writeheader(); w.writerows(samples)
@@ -253,7 +284,7 @@ def main():
     cohorts = cohort_table(samples, cur)
     overlap = overlap_table(samples)
     with open(HERE + "S2b_summary.txt", "w") as h:
-        h.write(f"Screen 2 sample audit, {time.strftime('%Y-%m-%d %H:%M UTC', time.gmtime())}\nrecords {len(ids)}; read errors {len(errors)}; "
+        h.write(f"Screen 2 sample audit, {time.strftime('%Y-%m-%d %H:%M UTC', time.gmtime())}\nrecords {nids}; read errors {len(errors)}; "
                 f"samples {len(samples)}; cohort rows {len(cohorts)}; overlap pairs {len(overlap)}\n")
         for a, e in errors:
             h.write(f"  error {a}: {e}\n")

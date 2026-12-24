@@ -113,7 +113,7 @@ def main():
             return acc, None, f"ERROR {str(e)[:60]}"
 
     got = {}
-    with ThreadPoolExecutor(6) as ex:
+    with ThreadPoolExecutor(H.WORKERS) as ex:
         for i, (acc, S, geo) in enumerate(ex.map(one, sorted(keep))):
             got[acc] = (S, geo)
             if (i + 1) % 200 == 0:
