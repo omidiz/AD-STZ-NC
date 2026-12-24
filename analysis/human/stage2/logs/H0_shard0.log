@@ -1,0 +1,15 @@
+A_human_AD_brain: 669 series (669 retrieved)
+B_human_smoking_brain: 86 series (86 retrieved)
+C1_human_AD_blood: 201 series (201 retrieved)
+C2_human_smoking_blood: 406 series (406 retrieved)
+D_human_other_SUD_brain: 68 series (68 retrieved)
+H1_miRNA_human: 208 series (208 retrieved)
+GSM_smoking_brain: 4672 samples (4672 retrieved) in 91 series; 77 series with >= 4 matched samples
+GSM_smoking_blood: 43988 samples (43988 retrieved) in 370 series; 346 series with >= 4 matched samples
+GSM_AD_brain: 3861 samples (3861 retrieved) in 407 series; 109 series with >= 4 matched samples
+GSM_AD_blood: 2711 samples (2711 retrieved) in 60 series; 59 series with >= 4 matched samples
+S2a extra accessions: 448
+series to read: 508 (shard 0 of 4)
+  200 / 508
+  400 / 508
+part written: /kaggle/temp/AD-STZ-NC/analysis/human/stage2/parts/H0/part_0of4.json.gz (508 series)
