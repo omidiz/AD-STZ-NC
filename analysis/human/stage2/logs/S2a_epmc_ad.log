@@ -1,0 +1,9 @@
+EPMC_H_AD: 26951 hits, 26953 retrieved
+  annotations 4000 / 26951
+  annotations 8000 / 26951
+  annotations 12000 / 26951
+  annotations 16000 / 26951
+  annotations 20000 / 26951
+  annotations 24000 / 26951
+EPMC_annotations:EPMC_H_AD: 97139 hits, 97139 retrieved
+part written: /kaggle/temp/AD-STZ-NC/analysis/human/stage2/parts/S2a/epmc_ad.json (19615 records)
