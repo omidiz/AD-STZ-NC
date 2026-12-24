@@ -1,0 +1,45 @@
+smoking: 317 hits; distinct 317
+smoker: 164 hits; distinct 389
+smokers: 141 hits; distinct 415
+tobacco: 134 hits; distinct 481
+cigarette: 144 hits; distinct 497
+nicotine: 52 hits; distinct 514
+cotinine: 8 hits; distinct 514
+alzheimer: 124 hits; distinct 635
+alzheimers: 17 hits; distinct 636
+mild cognitive impairment: 394 hits; distinct 977
+dementia: 619 hits; distinct 1461
+brain: 1821 hits; distinct 3090
+postmortem: 157 hits; distinct 3112
+post-mortem: 1606 hits; distinct 4325
+cortex: 445 hits; distinct 4427
+hippocampus: 197 hits; distinct 4427
+nucleus accumbens: 309 hits; distinct 4649
+blood: 6540 hits; distinct 10225
+whole blood: 9490 hits; distinct 12673
+PBMC: 872 hits; distinct 12749
+leukocyte: 294 hits; distinct 12803
+monocyte: 641 hits; distinct 12911
+lymphocyte: 2713 hits; distinct 13885
+plasma: 764 hits; distinct 14056
+serum: 6914 hits; distinct 18199
+S2a extra accessions: 1010
+non-GEO expression studies: 3830 of 18199 hits; sample tables to read: 2076
+  200 / 2076
+  400 / 2076
+  600 / 2076
+  800 / 2076
+  1000 / 2076
+  1200 / 2076
+  1400 / 2076
+  1600 / 2076
+  1800 / 2076
+  2000 / 2076
+Traceback (most recent call last):
+  File "/kaggle/temp/AD-STZ-NC/analysis/human/H0e_arrayexpress.py", line 175, in <module>
+    sys.exit(main())
+             ~~~~^^
+  File "/kaggle/temp/AD-STZ-NC/analysis/human/H0e_arrayexpress.py", line 138, in main
+    "queries": ";".join(sorted(h["queries"])), "status": "ok" if S else (geo or "no SDRF or no human samples")})
+                               ~^^^^^^^^^^^
+KeyError: 'queries'
