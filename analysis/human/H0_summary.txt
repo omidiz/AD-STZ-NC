@@ -1,10 +1,10 @@
-H0 feasibility, run 2026-12-23 21:01 UTC
-series read: 1606 of 1606 (errors: 0); human samples: 149142
-series with a smoking field: 394
-series x tissue with >= 2 current and >= 2 non/never smokers: brain 75, blood 183
-  of these with >= 20 per group: brain 10, blood 59
-series x tissue with >= 2 AD and >= 2 controls: brain 188, blood 63
-  of these with >= 20 per group: brain 41, blood 35
+H0 feasibility, run 2026-12-24 13:33 UTC
+series read: 2054 of 2054 (errors: 0); human samples: 176618
+series with a smoking field: 501
+series x tissue with >= 2 current and >= 2 non/never smokers: brain 75, blood 197
+  of these with >= 20 per group: brain 10, blood 60
+series x tissue with >= 2 AD and >= 2 controls: brain 209, blood 68
+  of these with >= 20 per group: brain 42, blood 37
 
 brain, smoking (largest smaller group first):
   GSE30272 GPL4611 | postmortem dorsolateral prefrontal cor | current 60, never 171, non 34, former 2, ever 0 | Temporal Dynamics and Genetic Control of Transcription in th
