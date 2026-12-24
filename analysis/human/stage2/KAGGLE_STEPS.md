@@ -1,85 +1,71 @@
 # Human arm, stage 2: how to run it on Kaggle
 
-The work is split into **14 notebooks**. All of them can be started at the same time, as many at once as Kaggle allows. Each notebook
-waits by itself for the data it needs: it checks GitHub every 2 minutes. The last notebook of a group to finish merges the group's
-parts. Results are pushed to the branch `claude/optimistic-wright-0ydy29`, authored as Hossein Omidi.
+There are **5 notebooks** in `analysis/human/stage2/kaggle/`: `hs2_slot0.ipynb` … `hs2_slot4.ipynb`. Start all five at the same time.
+
+How it works:
+
+- Each notebook clones the branch `claude/optimistic-wright-0ydy29` with the token, runs the scripts and pushes every result as soon as it is ready.
+- Commits are authored as Hossein Omidi.
+- When all work is done, one of the notebook logs ends with `STAGE 2 KAGGLE WORK COMPLETE`.
 
 No expression values are opened in this stage. The scripts read only search hits, sample records, file lists and the header rows of
 matrix files.
 
-## Settings (every notebook)
+## Import and settings (each of the 5 notebooks)
 
-- **Accelerator:** None (CPU, 4 cores).
-- **Internet:** On.
-- **Secrets** (Add-ons → Secrets):
-  - `GITHUB_AD`, the GitHub token: required.
-  - `NCBI_API_KEY`: optional but recommended. A free key from an NCBI account (Account settings → API Key Management) raises the NCBI limit from 3 to 10 requests per second.
-- Run with **Save Version → Save & Run All (Commit)**.
+1. Kaggle → **Create → New Notebook → File → Import Notebook**. Upload the `.ipynb` file, or give its GitHub link.
+2. Settings:
+   - **Accelerator:** None (CPU, 4 cores).
+   - **Internet:** On.
+3. **Add-ons → Secrets.** Attach `GITHUB_AD`, the GitHub token with write access to the repository. `NCBI_API_KEY` is optional.
+4. **Save Version → Save & Run All (Commit)**. The run continues in the background; the browser can be closed.
 
-Speed. The work is network-bound: the limit is how many requests per second each server allows, not the CPU. Inside a notebook:
+## What each notebook does
 
-- 8 requests run at a time (`WORKERS=8`), each host at its own allowed rate;
-- the merged samples are classified on 4 processes (`CPUS=4`).
+| Notebook | Step 1: search (S2a) | Step 2: re-run | Step 3: Screen 2 audit (S2b) |
+|---|---|---|---|
+| `hs2_slot0` | Europe PMC, smoking | H0 shard 0 of 4 | shard 0 of 5 |
+| `hs2_slot1` | Europe PMC, AD | H0 shard 1 of 4 | shard 1 of 5 |
+| `hs2_slot2` | Europe PMC, other SUD | H0 shard 2 of 4 | shard 2 of 5 |
+| `hs2_slot3` | Expression Atlas, OmicsDI, NGDC, CNGBdb, rodent hand-over | H0 shard 3 of 4 | shard 3 of 5 |
+| `hs2_slot4` | GEO SuperSeries links | H0e (ArrayExpress) | shard 4 of 5 |
 
-Running several notebooks at the same time is what shortens the run.
+Order and merging:
 
-## Cell 1 (the same in all notebooks)
+- Step 2 waits until the step-1 results of all five notebooks are merged.
+- Step 3 waits until H0c and the Screen 1 rules have run.
+- Waiting notebooks check GitHub every 2 minutes.
+- The last notebook to finish a step merges that step's parts. A CLAIM file on GitHub makes sure only one notebook merges.
+- After step 2, H0c and Screen 1 are run by whichever finishes last: the H0 merge or H0e.
 
-```python
-import os, subprocess
-from kaggle_secrets import UserSecretsClient
-sec = UserSecretsClient()
-tok = sec.get_secret("GITHUB_AD")
-try:
-    os.environ["NCBI_API_KEY"] = sec.get_secret("NCBI_API_KEY")
-except Exception:
-    print("no NCBI_API_KEY secret: NCBI at 3 requests per second")
-os.makedirs("/kaggle/temp", exist_ok=True)
-subprocess.run(f"rm -rf /kaggle/temp/AD-STZ-NC && git clone -q --depth 50 -b claude/optimistic-wright-0ydy29 "
-               f"https://x-access-token:{tok}@github.com/omidiz/AD-STZ-NC.git /kaggle/temp/AD-STZ-NC", shell=True, check=True)
-print("repository ready")
-```
+Expected time: about 3–6 hours per notebook, including waiting. The Kaggle limit is 12 hours per run.
 
-## Cell 2 (one line per notebook)
+Speed. The work is network-bound: each server allows only a few requests per second, and NCBI allows about 3 per second per IP. The
+CPU is therefore not the limit. Inside a notebook:
 
-| Group | Notebook | Cell 2 | Waits for | Time (about) |
-|---|---|---|---|---|
-| 1 search | `hs2-s2a-smoking` | `!ROLE=s2a PART=epmc_smoking bash /kaggle/temp/AD-STZ-NC/analysis/human/stage2/run_stage2.sh` | nothing | 1–2 h |
-| 1 search | `hs2-s2a-ad` | `!ROLE=s2a PART=epmc_ad bash /kaggle/temp/AD-STZ-NC/analysis/human/stage2/run_stage2.sh` | nothing | 1–2 h |
-| 1 search | `hs2-s2a-sud` | `!ROLE=s2a PART=epmc_sud bash /kaggle/temp/AD-STZ-NC/analysis/human/stage2/run_stage2.sh` | nothing | < 1 h |
-| 1 search | `hs2-s2a-other` | `!ROLE=s2a PART=other bash /kaggle/temp/AD-STZ-NC/analysis/human/stage2/run_stage2.sh` | nothing | < 1 h |
-| 1 search | `hs2-s2a-georel` | `!ROLE=s2a PART=georel bash /kaggle/temp/AD-STZ-NC/analysis/human/stage2/run_stage2.sh` | nothing | < 1 h |
-| 2 re-run | `hs2-h0-0` | `!ROLE=h0 SHARD=0 bash /kaggle/temp/AD-STZ-NC/analysis/human/stage2/run_stage2.sh` | group 1 | 1–2 h |
-| 2 re-run | `hs2-h0-1` | `!ROLE=h0 SHARD=1 bash /kaggle/temp/AD-STZ-NC/analysis/human/stage2/run_stage2.sh` | group 1 | 1–2 h |
-| 2 re-run | `hs2-h0-2` | `!ROLE=h0 SHARD=2 bash /kaggle/temp/AD-STZ-NC/analysis/human/stage2/run_stage2.sh` | group 1 | 1–2 h |
-| 2 re-run | `hs2-h0-3` | `!ROLE=h0 SHARD=3 bash /kaggle/temp/AD-STZ-NC/analysis/human/stage2/run_stage2.sh` | group 1 | 1–2 h |
-| 2 re-run | `hs2-h0e` | `!ROLE=h0e bash /kaggle/temp/AD-STZ-NC/analysis/human/stage2/run_stage2.sh` | group 1 | about 1 h |
-| 3 audit | `hs2-s2b-0` | `!ROLE=s2b SHARD=0 bash /kaggle/temp/AD-STZ-NC/analysis/human/stage2/run_stage2.sh` | group 2 | < 1 h |
-| 3 audit | `hs2-s2b-1` | `!ROLE=s2b SHARD=1 bash /kaggle/temp/AD-STZ-NC/analysis/human/stage2/run_stage2.sh` | group 2 | < 1 h |
-| 3 audit | `hs2-s2b-2` | `!ROLE=s2b SHARD=2 bash /kaggle/temp/AD-STZ-NC/analysis/human/stage2/run_stage2.sh` | group 2 | < 1 h |
-| 3 audit | `hs2-s2b-3` | `!ROLE=s2b SHARD=3 bash /kaggle/temp/AD-STZ-NC/analysis/human/stage2/run_stage2.sh` | group 2 | < 1 h |
+- 8 requests run at a time, each host at its allowed rate;
+- the merged samples are classified on 4 processes.
 
-What happens on its own:
+Most of the gain comes from the 5 notebooks running at the same time.
 
-- The last group-1 notebook to finish merges the search parts.
-- The last `h0` shard merges H0.
-- Whichever finishes second, the H0 merge or `h0e`, runs H0c and the Screen 1 rules.
-- The last `s2b` shard merges Screen 2.
-
-The times include no waiting. A notebook that starts before its group's input is ready waits up to 11 hours; the Kaggle limit is
-12 hours per run. If Kaggle runs fewer notebooks at once than you start, start a group when the group before it is running or has
-finished.
-
-The number of shards is 4 for `h0` and `s2b`. For more shards, add `NSHARDS=6` (for example) to **every** notebook of that group and
-add notebooks with SHARD up to 5.
+`NCBI_API_KEY` (optional). The NCBI limit with a key is 10 per second for the key, shared by all five notebooks. So a key makes blocking
+less likely but does not make the run faster.
 
 ## If something stops
 
-- Run the same notebook again (same ROLE and PART / SHARD). Parts already pushed are kept.
-- The logs are in `analysis/human/stage2/logs/`. A failed step pushes its log with "failed" in the commit message.
-- The progress is visible on GitHub in `analysis/human/stage2/parts/`. A `DONE` file means the merge of that group is pushed.
+- Run the same notebook again. Steps already on GitHub are skipped.
+- A merge claimed by a notebook that stopped is taken over after 3 hours.
+- Logs are in `analysis/human/stage2/logs/`. A failed step pushes its log with "failed" in the commit message.
+- Progress is visible in `analysis/human/stage2/parts/`. A `DONE` file means that step is merged and pushed.
 
-## After the last group
+Single steps can still be run on their own:
+
+- `ROLE=s2a PART=...`
+- `ROLE=h0 SHARD=...`
+- `ROLE=h0e`
+- `ROLE=s2b SHARD=...`
+
+## After the run
 
 Tell Claude in the chat. Screen 2 is then reviewed by hand in the session (`S2b_cohorts.tsv`, `S2b_overlap.tsv`, `S2b_files.tsv`),
 followed by Screen 3 (papers) and the stage-2 report.

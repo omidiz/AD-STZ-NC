@@ -56,15 +56,18 @@ NCBI_KEY = os.environ.get("NCBI_API_KEY", "")
 
 
 class Throttle:
-    """Per-host request rate, shared by all threads of the process. NCBI allows 3 requests/s per IP without an API key and 10/s with one
-    (E-utilities); the GEO web pages are kept at the same rate; other hosts at 8/s."""
+    """Per-host request rate, shared by all threads of the process. NCBI allows 3 requests/s per IP without an API key; with a key,
+    10/s per key for E-utilities, shared by all notebooks that use the key (PARALLEL notebooks at once, default 5). The GEO web pages
+    and the other NCBI pages stay at 2.8/s per IP; other hosts at 8/s."""
     def __init__(self):
         import threading
         self.lock, self.next = threading.Lock(), {}
 
     def rate(self, host):
+        if host == "eutils.ncbi.nlm.nih.gov" and NCBI_KEY:
+            return max(1.0, 9.5 / int(os.environ.get("PARALLEL", "5") or 5))
         if host.endswith("ncbi.nlm.nih.gov") and not host.startswith("ftp."):
-            return 9.0 if NCBI_KEY else 2.8
+            return 2.8
         return 8.0
 
     def wait(self, url):

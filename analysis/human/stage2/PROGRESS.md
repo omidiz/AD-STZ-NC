@@ -23,16 +23,19 @@
   3. **Blood cell type in a separate field.** Example: GSE220113, tissue "peripheral blood", cell type "B cells". The cell type now sets the compartment (PBMC / leukocyte subsets), not whole blood.
 - **Rodent hand-over:** the rodent screens had passed some human records to the human streams (e.g. CNP0005077, CNP0006908, GSE288162). These are now collected by S2a.
 
-## 2026-12-24: parallel runs on Kaggle
+## 2026-12-24: parallel runs on Kaggle (5 notebooks)
 
-- **Parts and shards.** The work is split so that several notebooks run at the same time (14 in all; `KAGGLE_STEPS.md`):
-  - S2a in 5 parts;
-  - H0 in 4 shards of the GEO series, plus H0e in its own notebook;
-  - S2b in 4 shards.
-- **Merging.** The last notebook of a group merges the parts. It pushes a CLAIM file first, so only one notebook merges. This was tested with three clones pushing at the same time: all parts landed and exactly one notebook merged.
-- **Waiting.** Later groups wait by themselves for the DONE file of the group before.
+- **Five notebooks.** The owner can run 5 Kaggle notebooks at the same time. The work is laid out as 5 "slot" notebooks (`kaggle/hs2_slot0..4.ipynb`), each running three steps in order:
+  1. one S2a search part;
+  2. one H0 shard of 4 (slot 4 runs H0e instead);
+  3. one S2b shard of 5.
+- **Merging and waiting.** The last notebook of each step merges that step's parts. It pushes a CLAIM file first, so only one notebook merges; a stale claim is taken over after 3 hours. Later steps wait for the DONE file of the step before.
+- **Tested locally** with a test repository, 5 clones running at once and stub scripts:
+  - every merge ran exactly once and the parts were removed;
+  - a re-run skips finished steps.
+- **Real scripts tested locally:** an H0 shard and merge, the five S2a parts and merge, and an S2b shard and merge.
 - **Inside a notebook:**
-  - 8 network requests run in parallel, under a per-host rate limit (NCBI 3/s, or 10/s with the `NCBI_API_KEY` secret);
+  - 8 network requests run at a time, each host at its own rate. NCBI is kept at 2.8/s per IP; with `NCBI_API_KEY`, E-utilities run at 9.5/s divided by 5 notebooks, because the key's limit is shared;
   - the classification runs on 4 processes.
 - **GitHub token secret:** `GITHUB_AD`.
 
