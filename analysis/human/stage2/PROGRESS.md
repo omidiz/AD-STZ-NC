@@ -39,6 +39,17 @@
   - the classification runs on 4 processes.
 - **GitHub token secret:** `GITHUB_AD`.
 
+## 2026-12-24: first Kaggle run (5 slots)
+
+- **S2a merged.**
+  - 34791 records, 1272 of them already known.
+  - New: 448 GEO series for H0, 1010 ArrayExpress accessions for H0e, 397 records for hand screening.
+- **H0 merged.**
+  - 2054 series read, 0 errors, 176618 human samples.
+  - Gate rows: smoking 258 → 272, AD 251 → 277.
+- **H0e failed** at the last step, with a KeyError on 'queries' for the S2a accessions. Fixed and tested on 4 accessions.
+- H0c, Screen 1 and S2b did not run yet. A re-run of the five notebooks skips S2a and H0, runs H0e (slot 4), then H0c, Screen 1 and S2b.
+
 ## Next
 
 1. The user runs the three Kaggle notebooks (`search`, `reclassify`, `audit`).

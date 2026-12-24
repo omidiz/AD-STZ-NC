@@ -101,7 +101,7 @@ def main():
         with open(xf) as h:
             xs = [r["accession"] for r in csv.DictReader(h, delimiter="\t") if r["feed"] == "H0e"]
         for a in xs:
-            keep.setdefault(a, {"title": "", "content": "added by stage-2 search (S2a)", "release_date": ""})
+            keep.setdefault(a, {"title": "", "content": "added by stage-2 search (S2a)", "release_date": "", "queries": {"S2a"}})
         print(f"S2a extra accessions: {len(xs)}", flush=True)
     print(f"non-GEO expression studies: {len(expr)} of {len(H_)} hits; sample tables to read: {len(keep)}", flush=True)
     studies, cells = [], collections.Counter()
