@@ -1,0 +1,37 @@
+route	database	date_run	filters	count	retrieved	query
+EPMC_H_smoking	Europe PMC (search API)	2026-12-24 12:20 UTC	articles; accessions from the annotations API	32879	32880	"(smok* OR tobacco OR cigarette* OR nicotine OR ""nicotine dependence"" OR ""tobacco use disorder"") AND ((brain OR postmortem OR ""post-mortem"" OR cortex OR cortical OR prefrontal OR accumbens OR hippocamp* OR striatum OR amygdala OR cerebell* OR entorhinal OR temporal) OR (blood OR PBMC OR PBMCs OR leukocyte* OR leucocyte* OR monocyte* OR lymphocyte* OR neutrophil* OR plasma OR serum OR exosom*)) AND (transcriptom* OR ""RNA-seq"" OR ""RNA sequencing"" OR microarray OR ""gene expression"" OR ""expression profil*"" OR ""single-cell"" OR ""single-nucleus"" OR miRNA OR microRNA) AND (human OR humans OR patient* OR participant* OR subject* OR donor* OR postmortem OR ""post-mortem"" OR individuals OR cohort) AND (ACCESSION_TYPE:geo OR ACCESSION_TYPE:arrayexpress OR ACCESSION_TYPE:bioproject OR ACCESSION_TYPE:biosample OR ACCESSION_TYPE:gen)"
+EPMC_annotations:EPMC_H_smoking	Europe PMC (annotations API)	2026-12-24 12:20 UTC	Accession Numbers	130647	130647	32879 articles
+EPMC_H_AD	Europe PMC (search API)	2026-12-24 12:20 UTC	articles; accessions from the annotations API	26951	26953	"(Alzheimer* OR ""mild cognitive impairment"") AND ((brain OR postmortem OR ""post-mortem"" OR cortex OR cortical OR prefrontal OR accumbens OR hippocamp* OR striatum OR amygdala OR cerebell* OR entorhinal OR temporal) OR (blood OR PBMC OR PBMCs OR leukocyte* OR leucocyte* OR monocyte* OR lymphocyte* OR neutrophil* OR plasma OR serum OR exosom*)) AND (transcriptom* OR ""RNA-seq"" OR ""RNA sequencing"" OR microarray OR ""gene expression"" OR ""expression profil*"" OR ""single-cell"" OR ""single-nucleus"" OR miRNA OR microRNA) AND (human OR humans OR patient* OR participant* OR subject* OR donor* OR postmortem OR ""post-mortem"" OR individuals OR cohort) AND (ACCESSION_TYPE:geo OR ACCESSION_TYPE:arrayexpress OR ACCESSION_TYPE:bioproject OR ACCESSION_TYPE:biosample OR ACCESSION_TYPE:gen)"
+EPMC_annotations:EPMC_H_AD	Europe PMC (annotations API)	2026-12-24 12:20 UTC	Accession Numbers	97139	97139	26951 articles
+FAILED:Europe PMC SUD	Europe PMC SUD	2026-12-24 12:21 UTC			0	https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=%28%22alcohol+use+disorder%22+OR+alcoholi%2A+OR+%22opioid+use+disorder%22+OR+cocaine+OR+cannabis%2: <urlopen error [Errno 104] Connection 
+EA_human_topic	Expression Atlas (json/experiments)	2026-12-24 12:21 UTC	topic: smok|tobacco|cigarette|nicotin|cotinin|alzheimer|dementia|cognitive impairment|\	4562	42	all experiments; species Homo sapiens; description matches the topic words
+OmicsDI:smoking	OmicsDI (ws/dataset/search)	2026-12-24 12:21 UTC		583	200	"smoking AND TAXONOMY:""9606"" AND omics_type:""Transcriptomics"""
+OmicsDI:smokers	OmicsDI (ws/dataset/search)	2026-12-24 12:21 UTC		409	180	"smokers AND TAXONOMY:""9606"" AND omics_type:""Transcriptomics"""
+OmicsDI:tobacco	OmicsDI (ws/dataset/search)	2026-12-24 12:21 UTC		692	100	"tobacco AND TAXONOMY:""9606"" AND omics_type:""Transcriptomics"""
+OmicsDI:cigarette	OmicsDI (ws/dataset/search)	2026-12-24 12:21 UTC		491	189	"cigarette AND TAXONOMY:""9606"" AND omics_type:""Transcriptomics"""
+OmicsDI:nicotine	OmicsDI (ws/dataset/search)	2026-12-24 12:21 UTC		378	100	"nicotine AND TAXONOMY:""9606"" AND omics_type:""Transcriptomics"""
+OmicsDI:alzheimer	OmicsDI (ws/dataset/search)	2026-12-24 12:21 UTC		532	100	"alzheimer AND TAXONOMY:""9606"" AND omics_type:""Transcriptomics"""
+OmicsDI:mild cognitive impairment	OmicsDI (ws/dataset/search)	2026-12-24 12:21 UTC		44	44	"mild cognitive impairment AND TAXONOMY:""9606"" AND omics_type:""Transcriptomics"""
+OmicsDI:dementia	OmicsDI (ws/dataset/search)	2026-12-24 12:21 UTC		715	189	"dementia AND TAXONOMY:""9606"" AND omics_type:""Transcriptomics"""
+NGDC:smoking	CNCB-NGDC BioProject (search API)	2026-12-24 12:21 UTC	native PRJCA; Homo sapiens	752	752	smoking
+NGDC:smoker	CNCB-NGDC BioProject (search API)	2026-12-24 12:21 UTC	native PRJCA; Homo sapiens	122	122	smoker
+NGDC:tobacco	CNCB-NGDC BioProject (search API)	2026-12-24 12:21 UTC	native PRJCA; Homo sapiens	1930	1930	tobacco
+NGDC:cigarette	CNCB-NGDC BioProject (search API)	2026-12-24 12:21 UTC	native PRJCA; Homo sapiens	517	517	cigarette
+NGDC:nicotine	CNCB-NGDC BioProject (search API)	2026-12-24 12:21 UTC	native PRJCA; Homo sapiens	269	269	nicotine
+NGDC:Alzheimer	CNCB-NGDC BioProject (search API)	2026-12-24 12:21 UTC	native PRJCA; Homo sapiens	237	237	Alzheimer
+NGDC:Alzheimers	CNCB-NGDC BioProject (search API)	2026-12-24 12:21 UTC	native PRJCA; Homo sapiens	70	70	Alzheimers
+NGDC:mild cognitive impairment	CNCB-NGDC BioProject (search API)	2026-12-24 12:21 UTC	native PRJCA; Homo sapiens	97	97	mild cognitive impairment
+NGDC:dementia	CNCB-NGDC BioProject (search API)	2026-12-24 12:21 UTC	native PRJCA; Homo sapiens	601	601	dementia
+CNGB:smoking	CNGBdb project search	2026-12-24 12:21 UTC	native CNP records; species checked at Screen 1	345	345	smoking
+CNGB:smoker	CNGBdb project search	2026-12-24 12:21 UTC	native CNP records; species checked at Screen 1	135	135	smoker
+CNGB:tobacco	CNGBdb project search	2026-12-24 12:21 UTC	native CNP records; species checked at Screen 1	428	380	tobacco
+CNGB:cigarette	CNGBdb project search	2026-12-24 12:21 UTC	native CNP records; species checked at Screen 1	202	30	cigarette
+CNGB:nicotine	CNGBdb project search	2026-12-24 12:21 UTC	native CNP records; species checked at Screen 1	101	20	nicotine
+CNGB:Alzheimer	CNGBdb project search	2026-12-24 12:21 UTC	native CNP records; species checked at Screen 1	557	20	Alzheimer
+CNGB:Alzheimers	CNGBdb project search	2026-12-24 12:21 UTC	native CNP records; species checked at Screen 1	557	20	Alzheimers
+CNGB:mild cognitive impairment	CNGBdb project search	2026-12-24 12:21 UTC	native CNP records; species checked at Screen 1	493	30	mild cognitive impairment
+CNGB:dementia	CNGBdb project search	2026-12-24 12:21 UTC	native CNP records; species checked at Screen 1	66	10	dementia
+rodent_screen_handover	repository files search/screen1-3	2026-12-24 12:21 UTC		14	14	entries that name the human stream
+GEO_SuperSeries_links	GEO (acc.cgi brief text)	2026-12-24 12:22 UTC	read errors 0	587	587	1606 series read by H0
+GEO_prefilter	GEO (E-utilities esummary, db=gds)	2026-12-24 13:12 UTC	sent to H0: Homo sapiens + expression type + topic word in title or summary	26822	448	26822 new GEO accessions
+BioProject_prefilter	BioProject (E-utilities esearch + esummary)	2026-12-24 13:12 UTC	to hand screening: Homo sapiens + topic word	4887	73	4887 new INSDC BioProjects

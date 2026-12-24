@@ -1,0 +1,11 @@
+merged 5 parts: 34791 records
+  GEO prefilter 0 / 26822
+  GEO prefilter 4000 / 26822
+  GEO prefilter 8000 / 26822
+  GEO prefilter 12000 / 26822
+  GEO prefilter 16000 / 26822
+  GEO prefilter 20000 / 26822
+  GEO prefilter 24000 / 26822
+GEO_prefilter: 26822 hits, 448 retrieved
+BioProject_prefilter: 4887 hits, 73 retrieved
+records 34791; already known 1272; new for H0 448, for H0e 1010, for hand screening 397
