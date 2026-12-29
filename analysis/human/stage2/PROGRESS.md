@@ -101,6 +101,28 @@
   - GSE20568 NAc, 10 v 10.
 - AD-PATH rows have no arm B by design: they are Braak-staged series for analysis against pathology stage.
 
+## 2026-12-29: Screen 2 hand review, smoking brain records; fixes found; round 2 set up
+
+- **Hand decisions** for the 22 records with smoking cells in brain: `S2_screen2_hand.tsv`.
+
+  | Decision | Records |
+  |---|---|
+  | INCL | GSE30272 (SMK-CN), GSE171936 (SMK-CNC), GSE253155 (SMK-CNC, two regions) |
+  | LINK | GSE181982 SuperSeries, GSE233279 |
+  | UNC | all others; small, or STUDYFOCUS without a usable within-control contrast |
+
+- **Donor overlap found by hand**, matching age at death to 0.01 y and sex: GSE171936 and GSE253155 share about 14 to 16 donors.
+- **H0 tissue rules missed brain and blood samples.** Checked on the round-1 raw records of two H0 shards:
+  - VTA ('ventral tegmental area': GSE182649 and the VTA samples of GSE181982 / GSE181520), insula, 'hippo', olfactory bulb and 'cerebelum' were classed 'other'.
+  - Tempus tubes ('rna-tempus': GSE97476, GSE97474 and others, about 6300 samples), B cells, platelets, granulocytes, 'sera' and blood from cancer patients were classed 'other'. The old rule let NOT_BRAIN words such as 'cancer' or 'lung' in the source veto blood.
+  - Fixes:
+    - more brain terms;
+    - blood written in the tissue field is blood unless the sample is in vitro, cord blood or another body fluid;
+    - in vitro material (cultures, iPSC-derived cells) is 'other' even when it names a brain cell type.
+  - In the two shards checked: +930 blood and +117 brain samples. 388 cultured or iPSC brain-cell samples left 'brain', which is correct (HX03).
+- **Smoking rule fixed.** In a field that also lists former smokers ('Yes / Ex / No', e.g. GSE44456), 'No' is now never.
+- **Round 2** (`ROUND` = 2) re-classifies H0 from the round-1 raw records kept in git history (no new downloads) and re-runs H0e, H0c, Screen 1 and S2b. Tested with stub scripts and 5 clones at once.
+
 ## Next
 
 1. The user runs the three Kaggle notebooks (`search`, `reclassify`, `audit`).

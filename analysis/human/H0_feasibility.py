@@ -44,11 +44,18 @@ K_TISSUE = re.compile(r"tissue|region|brain|cell.?type|sample.?type|source|organ
 K_DIAG = re.compile(r"diagnos|disease|status|group|condition|phenotype|braak|cerad|dementia|alzheimer|case|control|cdr|cognit|patholog", re.I)
 K_KEEP = re.compile(r"smok|tobacco|nicotin|cotinin|cigar|pack|tissue|region|brain|cell.?type|diagnos|disease|status|group|condition|phenotype|braak|cerad|"
                     r"dementia|alzheimer|cdr|cognit|alcohol|drug|substance|sex|gender|age|pmi|post.?mortem|rin\b|ph\b|cause|race|ethnic|batch|apoe", re.I)
-BRAIN = re.compile(r"brain|cortex|cortical|hippocamp|accumbens|striatum|caudate|putamen|amygdal|cerebell|frontal|temporal|parietal|occipital|cingulate|"
-                   r"entorhinal|thalam|nigra|dlpfc|\bba ?\d+|gyrus|midbrain|neuron|astrocyte|microglia|white matter|grey matter|gray matter|pons|medulla", re.I)
+BRAIN = re.compile(r"brain|cortex|cortical|hippocamp|\bhippo\b|accumbens|striatum|striatal|caudate|putamen|amygdal|cerebel|frontal|temporal|parietal|"
+                   r"occipital|cingulate|insula|entorhinal|thalam|nigra|dlpfc|\bba ?\d+|gyrus|midbrain|tegment|\bvta\b|locus coeruleus|raphe|habenula|"
+                   r"olfactory bulb|claustrum|pallid|subiculum|dentate|precuneus|neuron|astrocyte|microglia|white matter|grey matter|gray matter|pons|medulla",
+                   re.I)  # stage-2 fix: VTA, insula, 'hippo', olfactory bulb, 'cerebelum' and other regions were classed 'other'
+INVITRO = re.compile(r"cell line|ipsc|organoid|cultur|immortali|lymphoblastoid|(?<!plasma)(?<!serum)(?<!blood)-derived|derived from ipsc|"
+                     r"\bin vitro\b", re.I)  # 'plasma-derived exosomes' are blood, 'iPSC-derived neurons' are not
 NOT_BRAIN = re.compile(r"kidney|renal|adrenal|liver|hepat|lung|bronch|airway|nasal|skin|muscle|heart|cardiac|adipose|colon|intestin|stomach|"
                        r"pancrea|breast|prostate|placenta|cord blood|tumou?r|cancer|carcinoma|glioma|glioblastoma|cell line|ipsc|organoid", re.I)  # fix of 2026-12-23
-BLOOD = re.compile(r"blood|pbmc|leu[ck]ocyte|monocyte|lymphocyte|neutrophil|plasma|serum|t.?cell|cd4|cd8|cd14|buffy", re.I)
+BLOOD = re.compile(r"blood|pbmc|mononuclear|leu[ck]ocyte|monocyte|lymphocyte|neutrophil|granulocyte|eosinophil|basophil|platelet|plasma|serum|\bsera\b|"
+                   r"t.?cell|\bb.?cells?\b|\bnk.?cells?\b|natural killer|cd4|cd8|cd14|cd19|buffy|tempus|paxgene", re.I)  # stage-2 fix: Tempus, B cells, platelets
+NOT_BLOOD = re.compile(r"cord blood|tumou?r|carcinoma|lymph node|bone marrow|tonsil|spleen|thymus|bronch|alveolar|lavage|sputum|synovi|ascites|"
+                       r"pleural|cerebrospinal|\bcsf\b|saliva|urine|milk|lymphoma|leuka?emia|myeloma", re.I)
 
 
 WORKERS = int(os.environ.get("WORKERS", "8"))  # parallel network requests per notebook (the work is network-bound; the throttle keeps each host's limit)
@@ -205,6 +212,8 @@ def smoke_cat(key, val, values=()):
             return "non" if x == 0 else "ever"  # a count (e.g. cigarettes per day) under a plain smoking key
         return "coded_unclear"  # 0/1/2 or 1/2/3 codes with no legend
     c = smoke_word(v)
+    if c == "non" and any(smoke_word(str(x).lower().strip()) == "former" for x in values):
+        c = "never"  # stage-2 fix: when the same field also lists former smokers (e.g. GSE44456 'smoker: Yes / Ex / No'), 'No' means never
     if SMOKE_HISTORY.search(k) and not re.search(r"current|status", k):
         c = {"current": "ever", "non": "never"}.get(c, c)  # 'smoking history: yes' means ever smoked
     return c
@@ -300,7 +309,14 @@ def describe(s, kv=None):
     cat, src = smoke_sample(ch, kv, f"{s['title']} | {s['source']} | {s.get('desc', '')}")
     tis = tissue_of(ch, s["source"])
     text = f"{tis} {s['source']}"
-    tclass = "other" if NOT_BRAIN.search(text) else "brain" if BRAIN.search(text) else "blood" if BLOOD.search(text) else "other"
+    # stage-2 fix: blood written in the tissue field is blood even when the study is about cancer or another organ (the study focus is a
+    # confounder, not a tissue); in vitro material, cord blood and other body fluids stay 'other'
+    if INVITRO.search(text) or re.search(r"cord blood", text, re.I):
+        tclass = "other"
+    elif BLOOD.search(tis) and not NOT_BLOOD.search(tis) and not BRAIN.search(tis):
+        tclass = "blood"
+    else:
+        tclass = "other" if NOT_BRAIN.search(text) else "brain" if BRAIN.search(text) else "blood" if BLOOD.search(text) and not NOT_BLOOD.search(text) else "other"
     dg = [(k, v) for k, v in ch if K_DIAG.search(k) and not K_SMOKE.search(k) and not K_TISSUE.search(k)]
     dtext = " | ".join(f"{k}: {v}" for k, v in dg[:3])
     # single-letter codes, only in a field named exactly disease / disease status / diagnosis (e.g. GSE44768 'disease: A' / 'N');
@@ -389,7 +405,7 @@ def main():
     NSHARDS is SHARD, save the part (stage2/parts/H0/). H0_MODE=merge with NSHARDS: build the outputs from all parts."""
     now = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
     mode, N, k = os.environ.get("H0_MODE", "all"), int(os.environ.get("NSHARDS", "1") or 1), int(os.environ.get("SHARD", "0") or 0)
-    pdir = HERE + "stage2/parts/H0/"
+    pdir = os.environ.get("H0_PARTS", HERE + "stage2/parts/H0/").rstrip("/") + "/"
     if mode == "merge":
         found, info, streams, raw = collections.defaultdict(set), {}, [], {}
         for i in range(N):

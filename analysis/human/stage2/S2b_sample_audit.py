@@ -202,7 +202,7 @@ def main():
     cur = collections.defaultdict(list)
     for r in C.read("H0c_curation.tsv"):
         cur[r["id"]].append(r)
-    pdir = HERE + "parts/S2b/"
+    pdir = os.environ.get("S2B_PARTS", HERE + "parts/S2b/").rstrip("/") + "/"  # round 2: parts/r2/S2b/
     if mode == "rebuild":  # no network: rebuild the cohort table and the overlap from S2b_samples.tsv.gz
         with gzip.open(HERE + "S2b_samples.tsv.gz", "rt") as h:
             samples = list(csv.DictReader(h, delimiter="\t"))
@@ -309,7 +309,7 @@ ARMS = {  # cell -> (column, arm A categories, arm B categories)
 
 CELLTYPE = [("CD4 T cells", r"\bcd4\b|cd4\+|helper t"), ("CD8 T cells", r"\bcd8\b|cd8\+|cytotoxic t"), ("T cells", r"\bt[- ]?cells?\b|\bcd3\b"),
             ("monocytes", r"monocyte|\bcd14\b|cd14\+"), ("B cells", r"\bb[- ]?cells?\b|\bcd19\b|cd19\+"), ("NK cells", r"\bnk\b|natural killer|\bcd56\b"),
-            ("neutrophils", r"neutrophil|granulocyte"), ("macrophages", r"macrophage"), ("dendritic cells", r"dendritic"),
+            ("neutrophils", r"neutrophil|granulocyte"), ("platelets", r"platelet"), ("macrophages", r"macrophage"), ("dendritic cells", r"dendritic"),
             ("PBMC", r"pbmc|peripheral blood mononuclear|mononuclear")]
 REGION = [("caudate", r"caudate"), ("putamen", r"putamen"), ("nucleus accumbens", r"accumbens|\bnac\b"), ("orbitofrontal", r"orbitofrontal|\bofc\b|\bba ?11\b"),
           ("dlpfc", r"dorsolateral|dlpfc|\bba ?(9|46)\b"), ("BA10", r"\bba ?10\b|frontal pole"), ("cingulate", r"cingulate|\bba ?(24|25|32)\b|\bcg25\b"),

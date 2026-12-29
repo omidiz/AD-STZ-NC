@@ -51,6 +51,20 @@ Most of the gain comes from the 5 notebooks running at the same time.
 `NCBI_API_KEY` (optional). The NCBI limit with a key is 10 per second for the key, shared by all five notebooks. So a key makes blocking
 less likely but does not make the run faster.
 
+## Rounds
+
+The file `analysis/human/stage2/ROUND` names the round to run. The same 5 notebooks are used for every round: Claude changes the
+round in the repository, and the notebooks are run again without changes.
+
+- **Round 1:** S2a search, H0 and H0e downloads, H0c, Screen 1 and the Screen 2 audit (S2b). Done on 2026-12-29.
+- **Round 2:** after the fixes of the tissue rules and of 'No' in Yes / Ex / No smoking fields. No new searches or downloads for H0.
+  - slot 0 re-classifies the H0 raw records of round 1 (taken from git history) on 4 processes;
+  - slot 1 re-runs H0e;
+  - the last of the two runs H0c and Screen 1;
+  - all five run the S2b audit again (5 shards).
+
+  Markers are in `parts/r2/`. Expected time: about 1 to 1.5 hours.
+
 ## If something stops
 
 - Run the same notebook again. Steps already on GitHub are skipped.

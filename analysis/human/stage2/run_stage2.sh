@@ -14,7 +14,9 @@
 # (default 4) for the classification of the merged samples. No expression values are opened.
 set -u
 REPO="$(cd "$(dirname "$0")/../../.." && pwd)"; cd "$REPO"
-S=analysis/human/stage2; H=analysis/human; P=$S/parts
+S=analysis/human/stage2; H=analysis/human
+ROUND=$(cat $S/ROUND 2>/dev/null | tr -dc '0-9'); ROUND=${ROUND:-1}  # the round to run is set in the repository (file stage2/ROUND)
+P=$S/parts; [ "$ROUND" -gt 1 ] && P=$S/parts/r$ROUND
 BRANCH=${BRANCH:-claude/optimistic-wright-0ydy29}
 H0_SHARDS=${H0_SHARDS:-4}; S2B_SHARDS=${S2B_SHARDS:-5}
 S2A_PARTS="epmc_smoking epmc_ad epmc_sud other georel"
@@ -145,20 +147,56 @@ do_s2b() {  # do_s2b <shard>
   if [ -e $P/S2b/DONE ] || [ -e $P/S2b/part_${k}of${N}.json.gz ]; then echo "S2b shard $k: already on GitHub"
   else
     step "S2b Screen 2 sample audit, shard $k of $N"
-    S2B_MODE=shard NSHARDS=$N SHARD=$k run "S2b_shard$k" python3 -I $S/S2b_sample_audit.py
+    S2B_PARTS=$P/S2b S2B_MODE=shard NSHARDS=$N SHARD=$k run "S2b_shard$k" python3 -I $S/S2b_sample_audit.py
     push "Human stage 2 (Kaggle): S2b shard $k of $N" $P/S2b/part_${k}of${N}.json.gz $S/logs/S2b_shard$k.log
   fi
   if [ ! -e $P/S2b/DONE ] && have_all $P/S2b $(shard_names $N) && claim $P/S2b; then
     step "S2b merge: cohort table and donor overlap"
-    S2B_MODE=merge NSHARDS=$N run S2b_merge python3 -I $S/S2b_sample_audit.py
+    S2B_PARTS=$P/S2b S2B_MODE=merge NSHARDS=$N run S2b_merge python3 -I $S/S2b_sample_audit.py
     date -u > $P/S2b/DONE; git rm -q $P/S2b/part_*.json.gz
     push "Human stage 2 (Kaggle): S2b Screen 2 sample audit merged (sample sheets, file lists, donor overlap)" \
       $S/S2b_samples.tsv.gz $S/S2b_cohorts.tsv $S/S2b_files.tsv $S/S2b_overlap.tsv $S/S2b_summary.txt $S/logs/S2b_merge.log $P/S2b
   fi
 }
 
+do_h0_rebuild() {  # round 2+: re-classify the H0 samples from the raw records of round 1 (kept in git history); no network
+  pull
+  if [ -e $P/H0/DONE ]; then echo "H0 rebuild: already on GitHub"; return 0; fi
+  claim $P/H0r || { echo "H0 rebuild is run by another notebook"; return 0; }
+  step "H0 rebuild: classification of the round-1 raw records with the current rules ($CPUS processes)"
+  git fetch -q --deepen=500 origin "$BRANCH" 2>/dev/null
+  local rev; rev=$(git log --format=%H -1 --diff-filter=D -- "$S/parts/H0/part_0of${H0_SHARDS}.json.gz")
+  [ -n "$rev" ] || { echo "H0 rebuild: round-1 parts not found in git history"; exit 1; }
+  local tmp=/kaggle/temp/h0parts; rm -rf $tmp; mkdir -p $tmp
+  for f in $(shard_names $H0_SHARDS); do git show "$rev^:$S/parts/H0/$f" > $tmp/$f || exit 1; done
+  H0_PARTS=$tmp H0_MODE=merge NSHARDS=$H0_SHARDS run H0_rebuild python3 -I $H/H0_feasibility.py
+  mkdir -p $P/H0; date -u > $P/H0/DONE
+  push "Human stage 2 (Kaggle, round $ROUND): H0 re-classified with the tissue fixes (VTA, insula, Tempus blood, B cells, platelets, blood of cancer patients)" \
+    $H/H0_streams.tsv $H/H0_series.tsv.gz $H/H0_samples.tsv.gz $H/H0_cells.tsv.gz $H/H0_fields.tsv.gz $H/H0_gate_smoking.tsv $H/H0_gate_AD.tsv \
+    $H/H0_summary.txt $S/logs/H0_rebuild.log $P/H0
+}
+
+do_h0e_round() {  # round 2+: H0e with the current rules
+  pull
+  if [ -e $P/H0e/DONE ]; then echo "H0e: already on GitHub"; return 0; fi
+  claim $P/H0er || { echo "H0e is run by another notebook"; return 0; }
+  step "H0e (ArrayExpress) with the current rules"
+  run H0e python3 -I $H/H0e_arrayexpress.py
+  mkdir -p $P/H0e; date -u > $P/H0e/DONE
+  push "Human stage 2 (Kaggle, round $ROUND): H0e re-run with the current rules" $H/H0e_studies.tsv $H/H0e_gate_smoking.tsv $H/H0e_gate_AD.tsv $S/logs/H0e.log $P/H0e
+}
+
+echo "round $ROUND (parts in $P)"
 case "${ROLE:-slot}" in
   slot)
+    if [ "$ROUND" -gt 1 ]; then  # round 2+: S2a and the H0 downloads are kept; re-classify, then H0c, Screen 1 and S2b again
+      : "${SLOT:?set SLOT=0..4}"
+      case "$SLOT" in 0) do_h0_rebuild ;; 1) do_h0e_round ;; esac
+      final
+      do_s2b "$SLOT"
+      pull; [ -e $P/S2b/DONE ] && echo "STAGE 2 KAGGLE WORK COMPLETE (round $ROUND)" || echo "slot $SLOT done; the other slots finish the rest"
+      rm -rf $H/__pycache__ $S/__pycache__; exit 0
+    fi
     : "${SLOT:?set SLOT=0..4}"
     parts=($S2A_PARTS)
     do_s2a "${parts[$SLOT]}"

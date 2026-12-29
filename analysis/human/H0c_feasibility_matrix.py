@@ -42,8 +42,8 @@ RULES = [
     ("brain: amygdala", r"amygdal"),
     ("brain: white matter", r"white matter|\bfwm\b"),
     ("brain: other or unstated", r"."),
-    ("blood: PBMC / leukocyte subsets", r"pbmc|mononuclear|monocyte|lymphocyte|t.?cell|cd4|cd8|cd14|neutrophil|b.?cell|leu[ck]ocyte|nk cell"),
-    ("blood: plasma / serum (extracellular RNA)", r"plasma|serum|exosom|vesicle"),
+    ("blood: PBMC / leukocyte subsets", r"pbmc|mononuclear|monocyte|lymphocyte|t.?cell|cd4|cd8|cd14|cd19|neutrophil|granulocyte|eosinophil|basophil|platelet|dendritic|b.?cell|leu[ck]ocyte|nk.?cell|natural killer"),
+    ("blood: plasma / serum (extracellular RNA)", r"plasma|serum|\bsera\b|exosom|vesicle"),
     ("blood: whole blood", r"."),
 ]
 PLAT_KIND = [  # first match on the platform title
