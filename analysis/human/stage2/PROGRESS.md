@@ -125,6 +125,40 @@
   - Up to 10 notebooks share a task queue. H0e is split into 8 shards (it took 45 minutes to 2.5 hours in one notebook) and its parts now keep the raw sample tables; S2b is split into 10 shards.
   - Tested with stub scripts, with 10 and with 3 clones at once: each step ran once and all results were merged.
 
+## 2026-12-29: round 2 done (10 notebooks, about 40 minutes)
+
+- **H0 re-classified:** 2054 series, 0 errors.
+
+  | Rows with ≥ 2 per arm | Round 1 | Round 2 |
+  |---|---|---|
+  | Smoking, brain | 75 | 79 |
+  | Smoking, blood | 197 | 206 |
+  | AD, brain | 209 | 211 |
+  | AD, blood | 68 | 69 |
+
+  The gate grew from 373 to 382 series.
+- **Screen 1:** INCL 303 → 311. Now INCL:
+  - GSE182649 (VTA, 15 v 5);
+  - GSE44456 (now SMK-CN, 18 v 12);
+  - GSE97476 (Tempus whole blood and PBMC subsets);
+  - GSE18723 (B cells, 39 v 40);
+  - GSE160769 (plasma exosomes);
+  - GSE93885 (AD olfactory bulb);
+  - GSE181279 (AD mononuclear cells, single-cell).
+- **S2b:** 690 records, 118501 samples, 688 cohort rows, 65 overlap pairs. Read errors 10 (EBI refused the connection for E-GEOD copies).
+- **Counts.** Records, with independent groups in brackets:
+
+  | Cell | ≥ 10 per arm | ≥ 20 per arm |
+  |---|---|---|
+  | Smoking, brain | 8 (8) | 3 (3) |
+  | Smoking, blood | 75 (68) | 50 (44) |
+  | AD, brain | 63 (48) | 31 (25) |
+  | AD, blood | 31 (25) | 23 (17) |
+
+- **Found after round 2.** LIBD-style region codes ('nac' in GSE174409, 'erc' and 'crb' in GSE125895, a methylation series) were still classed 'other'.
+  - The rule is fixed for the next round.
+  - GSE174409 NAc is already covered by the hand decision in `S2_screen2_hand.tsv`. No re-run is needed for it alone.
+
 ## Next
 
 1. The user runs the three Kaggle notebooks (`search`, `reclassify`, `audit`).

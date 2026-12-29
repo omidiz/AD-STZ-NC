@@ -46,7 +46,8 @@ K_KEEP = re.compile(r"smok|tobacco|nicotin|cotinin|cigar|pack|tissue|region|brai
                     r"dementia|alzheimer|cdr|cognit|alcohol|drug|substance|sex|gender|age|pmi|post.?mortem|rin\b|ph\b|cause|race|ethnic|batch|apoe", re.I)
 BRAIN = re.compile(r"brain|cortex|cortical|hippocamp|\bhippo\b|accumbens|striatum|striatal|caudate|putamen|amygdal|cerebel|frontal|temporal|parietal|"
                    r"occipital|cingulate|insula|entorhinal|thalam|nigra|dlpfc|\bba ?\d+|gyrus|midbrain|tegment|\bvta\b|locus coeruleus|raphe|habenula|"
-                   r"olfactory bulb|claustrum|pallid|subiculum|dentate|precuneus|neuron|astrocyte|microglia|white matter|grey matter|gray matter|pons|medulla",
+                   r"olfactory bulb|claustrum|pallid|subiculum|dentate|precuneus|neuron|astrocyte|microglia|white matter|grey matter|gray matter|pons|medulla|"
+                   r"\b(nac|erc|crb|hpc|sacc|dacc|mdd?t)\b",  # LIBD-style region codes (GSE174409 'nac', GSE125895 'erc', 'crb'): added after round 2
                    re.I)  # stage-2 fix: VTA, insula, 'hippo', olfactory bulb, 'cerebelum' and other regions were classed 'other'
 INVITRO = re.compile(r"cell line|ipsc|organoid|cultur|immortali|lymphoblastoid|(?<!plasma)(?<!serum)(?<!blood)-derived|derived from ipsc|"
                      r"\bin vitro\b", re.I)  # 'plasma-derived exosomes' are blood, 'iPSC-derived neurons' are not
