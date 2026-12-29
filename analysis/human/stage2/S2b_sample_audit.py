@@ -203,6 +203,15 @@ def main():
     for r in C.read("H0c_curation.tsv"):
         cur[r["id"]].append(r)
     pdir = HERE + "parts/S2b/"
+    if mode == "rebuild":  # no network: rebuild the cohort table and the overlap from S2b_samples.tsv.gz
+        with gzip.open(HERE + "S2b_samples.tsv.gz", "rt") as h:
+            samples = list(csv.DictReader(h, delimiter="\t"))
+        co = cohort_table(samples, cur); ov = overlap_table(samples)
+        with open(HERE + "S2b_summary.txt", "a") as h:
+            h.write(f"rebuilt {time.strftime('%Y-%m-%d %H:%M UTC', time.gmtime())} without network (S2B_MODE=rebuild; rows split by blood cell type and, "
+                    f"without donor IDs, by brain region; overlap by GSM, ArrayExpress copy, donor IDs, age-sex-PMI): cohort rows {len(co)}; overlap pairs {len(ov)}\n")
+        print(f"rebuilt from {len(samples)} samples: cohort rows {len(co)}; overlap pairs {len(ov)}", flush=True)
+        return
     if mode == "merge":
         samples, filerows, errors, nids = [], [], [], 0
         for i in range(N):
@@ -298,17 +307,44 @@ ARMS = {  # cell -> (column, arm A categories, arm B categories)
 }
 
 
+CELLTYPE = [("CD4 T cells", r"\bcd4\b|cd4\+|helper t"), ("CD8 T cells", r"\bcd8\b|cd8\+|cytotoxic t"), ("T cells", r"\bt[- ]?cells?\b|\bcd3\b"),
+            ("monocytes", r"monocyte|\bcd14\b|cd14\+"), ("B cells", r"\bb[- ]?cells?\b|\bcd19\b|cd19\+"), ("NK cells", r"\bnk\b|natural killer|\bcd56\b"),
+            ("neutrophils", r"neutrophil|granulocyte"), ("macrophages", r"macrophage"), ("dendritic cells", r"dendritic"),
+            ("PBMC", r"pbmc|peripheral blood mononuclear|mononuclear")]
+REGION = [("caudate", r"caudate"), ("putamen", r"putamen"), ("nucleus accumbens", r"accumbens|\bnac\b"), ("orbitofrontal", r"orbitofrontal|\bofc\b|\bba ?11\b"),
+          ("dlpfc", r"dorsolateral|dlpfc|\bba ?(9|46)\b"), ("BA10", r"\bba ?10\b|frontal pole"), ("cingulate", r"cingulate|\bba ?(24|25|32)\b|\bcg25\b"),
+          ("insula", r"insula"), ("subiculum", r"subiculum"), ("CA1", r"\bca1\b"), ("dentate gyrus", r"dentate"), ("hippocampus", r"hippocamp"),
+          ("entorhinal", r"entorhinal"), ("amygdala", r"amygdala"), ("cerebellum", r"cerebell"), ("superior temporal", r"superior temporal|\bba ?22\b"),
+          ("temporal", r"temporal"), ("parietal", r"parietal"), ("occipital", r"occipital|visual cortex|\bv1\b"), ("frontal", r"frontal|prefrontal")]
+
+
+def subtype(s, has_donor):
+    """Rows are split by blood cell type (always: different cell types are different assays) and, when the series has no donor ID,
+    by brain region, so that one row holds about one sample per donor."""
+    t = re.sub(r"[^a-z0-9+]+", " ", (s["tissue"] or "").lower())  # "pbmc_cd8" -> "pbmc cd8", so that word boundaries work
+    if s["tissue_class"] == "blood" and s["compartment"].startswith("blood: PBMC"):
+        return next((lab for lab, rx in CELLTYPE if re.search(rx, t)), "")
+    if s["tissue_class"] == "brain" and not has_donor:
+        return next((lab for lab, rx in REGION if re.search(rx, t)), "")
+    return ""
+
+
 def cohort_table(samples, cur):
-    by = collections.defaultdict(list)
+    by0 = collections.defaultdict(list)
     for s in samples:
         if s["tissue_class"] in ("brain", "blood"):
-            by[(s["id"], s["platform"], s["compartment"])].append(s)
+            by0[(s["id"], s["platform"], s["compartment"])].append(s)
+    by = collections.defaultdict(list)
+    for (acc, plat, comp), L in by0.items():
+        hd = any(s["donor_id"] for s in L)
+        for s in L:
+            by[(acc, plat, comp, subtype(s, hd))].append(s)
     rows = []
-    for (acc, plat, comp), L in sorted(by.items()):
+    for (acc, plat, comp, sub), L in sorted(by.items()):
         has_donor = any(s["donor_id"] for s in L)
         donor = lambda s: s["donor_id"] or s["gsm"]
         focus = "; ".join(c["value"] for c in cur.get(acc, []) if c["field"] == "study_focus")
-        base = {"id": acc, "platform": plat, "compartment": comp, "n_samples": len(L), "n_donors": len({donor(s) for s in L}),
+        base = {"id": acc, "platform": plat, "compartment": comp, "subtype": sub, "n_samples": len(L), "n_donors": len({donor(s) for s in L}),
                 "donor_field": collections.Counter(s["donor_key"] for s in L if s["donor_key"]).most_common(1)[0][0] if has_donor else "",
                 "tissues": "; ".join(f"{t}({n})" for t, n in collections.Counter(s["tissue"] for s in L).most_common(3))[:120],
                 **{f"has_{k}": sum(1 for s in L if s[k]) for k in ("age", "sex", "pmi", "rin", "ph", "cause_of_death", "alcohol", "psychiatric", "race", "time_point")},
@@ -345,31 +381,45 @@ def norm_id(v):
 
 
 def overlap_table(samples):
-    ids_by, tup_by = collections.defaultdict(set), collections.defaultdict(set)
+    """Pairs of records that hold the same donors or samples, by four signals:
+    - shared GSM IDs (a SuperSeries and its SubSeries, or one series re-deposited);
+    - an ArrayExpress copy of a GEO series (E-GEOD-n and GSEn);
+    - shared normalized donor IDs (>= 3);
+    - shared (age, sex, PMI, race) tuples (>= 3 and >= 20% of the smaller set).
+    Tuples are used only when PMI is recorded: age and sex (with or without race) recur by chance in cohorts of similar age
+    (first run: false pairs between unrelated blood cohorts)."""
+    ids_by, tup_by, gsm_by = collections.defaultdict(set), collections.defaultdict(set), collections.defaultdict(set)
     cls = {}
     for s in samples:
         if s["tissue_class"] not in ("brain", "blood"):
             continue
         cls[s["id"]] = s["tissue_class"]
+        if re.fullmatch(r"GSM\d+", s["gsm"] or ""):
+            gsm_by[s["id"]].add(s["gsm"])
         d = norm_id(s["donor_id"])
         if d:
             ids_by[s["id"]].add(d)
         a, p = first_num(s["age"]), first_num(s["pmi"])
-        if a is not None and s["sex"] and (p is not None or s["race"]):
-            tup_by[s["id"]].add((round(a), s["sex"][:1].lower(), round(p, 1) if p is not None else "", s["race"][:3].lower()))
+        if a is not None and s["sex"] and p is not None:
+            tup_by[s["id"]].add((round(a), s["sex"][:1].lower(), round(p, 1), s["race"][:3].lower()))
+    mirror = lambda x, y: re.fullmatch(r"E-GEOD-(\d+)", x) and y == "GSE" + x[7:] or re.fullmatch(r"E-GEOD-(\d+)", y) and x == "GSE" + y[7:]
     rows = []
-    keys = sorted(set(ids_by) | set(tup_by))
+    keys = sorted(set(ids_by) | set(tup_by) | set(gsm_by) | set(cls))
     for i, x in enumerate(keys):
         for y in keys[i + 1:]:
             if cls.get(x) != cls.get(y):
                 continue
-            sid = ids_by[x] & ids_by[y]; stp = tup_by[x] & tup_by[y]
+            sg = gsm_by[x] & gsm_by[y]; sid = ids_by[x] & ids_by[y]; stp = tup_by[x] & tup_by[y]
             small = min(len(tup_by[x]) or 1, len(tup_by[y]) or 1)
-            if len(sid) >= 3 or (len(stp) >= 3 and len(stp) >= 0.2 * small):
-                rows.append({"record_1": x, "record_2": y, "tissue_class": cls[x], "shared_donor_ids": len(sid),
+            basis = [b for b, ok in (("ArrayExpress copy", mirror(x, y)), ("shared GSM", len(sg) >= 1), ("donor IDs", len(sid) >= 3),
+                                      ("age-sex-PMI", len(stp) >= 3 and len(stp) >= 0.2 * small)) if ok]
+            if basis:
+                rows.append({"record_1": x, "record_2": y, "tissue_class": cls[x], "basis": "; ".join(basis), "shared_gsm": len(sg),
+                             "gsm_1": len(gsm_by[x]), "gsm_2": len(gsm_by[y]), "shared_donor_ids": len(sid),
                              "donor_ids_1": len(ids_by[x]), "donor_ids_2": len(ids_by[y]), "shared_age_sex_pmi_race": len(stp),
                              "tuples_1": len(tup_by[x]), "tuples_2": len(tup_by[y]), "examples": "; ".join(sorted(sid)[:5])})
-    cols = ["record_1", "record_2", "tissue_class", "shared_donor_ids", "donor_ids_1", "donor_ids_2", "shared_age_sex_pmi_race", "tuples_1", "tuples_2", "examples"]
+    cols = ["record_1", "record_2", "tissue_class", "basis", "shared_gsm", "gsm_1", "gsm_2", "shared_donor_ids", "donor_ids_1", "donor_ids_2",
+            "shared_age_sex_pmi_race", "tuples_1", "tuples_2", "examples"]
     with open(HERE + "S2b_overlap.tsv", "w", newline="") as h:
         w = csv.DictWriter(h, fieldnames=cols, delimiter="\t"); w.writeheader(); w.writerows(rows)
     return rows

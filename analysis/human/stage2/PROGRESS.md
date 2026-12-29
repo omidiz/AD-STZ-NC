@@ -50,6 +50,57 @@
 - **H0e failed** at the last step, with a KeyError on 'queries' for the S2a accessions. Fixed and tested on 4 accessions.
 - H0c, Screen 1 and S2b did not run yet. A re-run of the five notebooks skips S2a and H0, runs H0e (slot 4), then H0c, Screen 1 and S2b.
 
+## 2026-12-29: second Kaggle run, all steps done; first look at Screen 2
+
+**What ran**
+- H0e, H0c, Screen 1 and S2b all ran and were pushed: commits a4890c5 to 7ef47cd.
+- H0c: 2054 GEO series given a disposition; 373 in the gate tables; 36 flagged for hand review.
+- Screen 1: 36228 records.
+
+| Decision | Records |
+|---|---|
+| EXCL | 34949 |
+| UNC | 499 |
+| PEND (controlled access) | 476 |
+| INCL | 303 |
+| LINK | 1 |
+
+- Exclusion codes, largest first: HX01 15141, HX02 13841, HX05 2399, HX09 2372, HX07 463, HX11 340, HX06 335.
+- S2b: 681 records, 114875 samples.
+  - Read errors: 15. All are ArrayExpress copies of old GEO series (E-GEOD-...) where EBI refused the connection; to be retried.
+
+**Two counting errors in S2b, fixed in the session**
+- Rows mixed blood cell types. Example: GSE97476 had CD4, CD8, CD14 and PBMC samples in one row. Without donor IDs, every sample was counted as a donor.
+  - Rows are now split by blood cell type.
+  - Without donor IDs, rows are also split by brain region (for example caudate and putamen of the same donors).
+- The overlap check used age and sex (with race) without PMI. That pairs unrelated cohorts of similar age by chance, for example GSE104640 and GSE97476.
+  - Tuples now count only with PMI.
+  - Two new signals were added: shared GSM IDs (SuperSeries and SubSeries) and ArrayExpress copies (E-GEOD-n and GSEn).
+  - Overlap pairs went from 91 to 63; all 63 have a clear basis.
+- `S2B_MODE=rebuild` recomputes `S2b_cohorts.tsv` and `S2b_overlap.tsv` from `S2b_samples.tsv.gz` without network. It was run in the session (about 1 s).
+
+**Counts after the fix.** Records, then independent groups after the overlap; donors per arm from metadata, before the hand review.
+
+| Cell | ≥ 2 per arm | ≥ 10 per arm | ≥ 20 per arm |
+|---|---|---|---|
+| Smoking, brain | 22 (13) | 8 (8) | 3 (3) |
+| Smoking, blood | 92 (84) | 69 (63) | 47 (42) |
+| AD, brain | 133 (110) | 63 (48) | 31 (25) |
+| AD, blood | 51 (43) | 30 (24) | 22 (16) |
+
+**Smoking, brain**
+- ≥ 20 per arm:
+  - GSE30272 DLPFC (42 current v 116 never; adults);
+  - GSE171936 NAc (50 v 171 non-smokers);
+  - GSE253155 NAc and DLPFC (54 v 44, 50 v 46; an alcohol use disorder study, within controls 24 v 23).
+- 10 to 19 per arm:
+  - GSE181982 SuperSeries, 7 regions, 30 v 10;
+  - GSE102556 (major depressive disorder), 6 regions, about 19 v 14;
+  - GSE44456 hippocampus, 18 v 12 (may overlap GSE161986/7/9 by age, sex and PMI);
+  - GSE174409 DLPFC, 20 v 17, but only 1 v 0 within controls;
+  - GSE20568 NAc, 10 v 10.
+- AD-PATH rows have no arm B by design: they are Braak-staged series for analysis against pathology stage.
+
 ## Next
 
 1. The user runs the three Kaggle notebooks (`search`, `reclassify`, `audit`).

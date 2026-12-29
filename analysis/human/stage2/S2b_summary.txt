@@ -15,3 +15,4 @@ records 681; read errors 15; samples 114875; cohort rows 550; overlap pairs 91
   error E-GEOD-68820: ERROR <urlopen error [Errno 111] Connection refused>: https://www.ebi.ac.uk/biostudies/files/E-GEOD-68820/
   error E-GEOD-19188: ERROR <urlopen error [Errno 111] Connection refused>: https://www.ebi.ac.uk/biostudies/files/E-GEOD-19188/
   error E-GEOD-41368: ERROR <urlopen error [Errno 111] Connection refused>: https://www.ebi.ac.uk/biostudies/files/E-GEOD-41368/
+rebuilt 2026-12-29 11:46 UTC without network (S2B_MODE=rebuild; rows split by blood cell type and, without donor IDs, by brain region; overlap by GSM, ArrayExpress copy, donor IDs, age-sex-PMI): cohort rows 639; overlap pairs 63
