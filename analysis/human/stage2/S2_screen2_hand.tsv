@@ -17,3 +17,78 @@ GSE68559	SMK-CNC	about 10 regions	UNC		5	3		NO-DONOR-ID	8 individuals (MB codes)
 GSE225158	SMK-CNC	caudate and putamen (snRNA-seq)	UNC		7	3	2 v 2 (controls)	STUDYFOCUS SC	OUD single-nucleus RNA-seq, 12 subjects, 2 regions. Tiny; secondary (SC).
 GSE233279	SMK-CNC	caudate and putamen (snRNA-seq)	LINK	HX10					Holds the same 24 human GSMs as GSE225158 (plus monkey samples): kept through GSE225158.
 E-MTAB-2325	SMK-CNC	v4 cortex	UNC		8	10	no smoking data in controls	STUDYFOCUS	Sporadic ALS motor cortex. Smoking is recorded for ALS patients only (8 smokers v 10 non-smokers); no within-control contrast. Low priority; probably not usable.
+GSE158699	SMK-CF	whole blood	INCL		941	1702	COPD-free smokers: Screen 3	STUDYFOCUS CHECK-DEF	COPDGene whole-blood RNA-seq (counts in GEO). 'current smoker: 1 / 0'. COPDGene enrolled smokers with >= 10 pack-years, so 'current smoker = 0' are former smokers: read as SMK-CF (current v former), not SMK-CNC. COPD is a covariate (FEV1 % predicted per sample); the COPD-free stratum is the within-control contrast.
+GSE171730	SMK-CF	whole blood	LINK	HX10					1216 of its 1221 donors are in GSE158699 (age, sex, pack-years, FEV1 and smoking all match): kept through GSE158699.
+GSE97476	SMK-CN	whole blood and PBMC subsets	LINK	HX10					RA-MAP SuperSeries of GSE97474, GSE97475, GSE97810 and GSE97948: kept through the SubSeries.
+GSE97474	SMK-CN	whole blood	UNC		51	66		STUDYFOCUS REPEAT	RA-MAP whole-blood RNA-seq (Tempus): 2714 samples of 190 patients (patientid; donor count corrected in the S2b rebuild). Several time points per patient: baseline only. Early RA and healthy vaccine recipients: the within-control contrast needs the healthy subset (Screen 3). Former: 72.
+GSE97810	SMK-CN	PBMC and sorted subsets (CD4, CD8, CD14, CD19)	UNC		63	82		STUDYFOCUS	RA-MAP baseline arrays: 1068 samples of 254 donors, 4 to 5 cell types per donor (each cell type a separate cell). Healthy vaccine recipients to be split from early RA at Screen 3.
+GSE97948	SMK-CN	PBMC and sorted subsets	LINK	HX10					RA-MAP 6-month follow-up of the GSE97810 donors: repeated samples, baseline only (protocol 4.3).
+E-TABM-305	SMK-CNC	lymphocytes	UNC		297	922	all healthy (population sample)	RELATED TEXT	San Antonio Family Heart Study, 1240 Mexican Americans in large pedigrees: donors are related (kinship needed in any model). 'clinicalinformation: smoker / non-smoker'. Large and population-based; usable only with a kinship-aware model or one donor per family.
+GSE324136	SMK-CF	whole blood	INCL		156	472	27 v 30 (smoker controls)	STUDYFOCUS	COPD cohort with smoker controls (all ever smokers): 'current smoker: Yes / No' is current v former (SMK-CF). Pack-years per sample.
+GSE87650	SMK-CN	whole blood	INCL		99	168	16 v 36 (healthy)	STUDYFOCUS	IBD (Crohn's disease, ulcerative colitis) with healthy controls; 'smoking status: Current / Ex / Never'; patient_number as donor ID (440 donors). Within healthy controls 16 current v 36 never. Sorted CD4, CD8 and CD14 cells in the SubSeries GSE86434.
+GSE86434	SMK-CN	CD4, CD8, CD14	LINK	HX10					Its 176 samples are all in GSE87650.
+GSE69683	SMK-CNC	whole blood	UNC		88	246	none (all healthy donors are non-smokers)	STUDYFOCUS TEXT	U-BIOPRED: smokers only within severe asthma (88 v 246 non-smoking severe asthma); healthy and moderate-asthma cohorts are all non-smokers. Only a within-severe-asthma contrast.
+GSE120906	SMK-CNC	whole blood	UNC		20	20	healthy	STUDYFOCUS REPEAT	Altitude-hypoxia study: 4 time points per donor (ground and flight). Baseline (time point 1) only: about 20 smokers v 20 non-smokers. Donor IDs to be built from titles.
+GSE120908	SMK-CNC	whole blood	LINK	HX10					Same blood samples as GSE120906 (SuperSeries).
+GSE15289	SMK-CNC	whole blood	INCL		74	211	population sample	CHECK-DEF	Representative sample of postmenopausal women (Norwegian NOWAC). 'smoking status: Yes / No' (current status to confirm at Screen 3).
+E-MTAB-6667	SMK-CNC	sorted CD4, CD8, CD14, CD15, CD19 and platelets	INCL		73	257	healthy	BANK	CEDAR cohort of healthy donors (IPC IDs; 2967 samples of 361 donors, one cell type per sample). 'clinical history: smoker / non-smoker'. Same donors as E-MTAB-6666 (223 donor IDs shared): one independence group; cell types are separate cells.
+E-MTAB-6666	SMK-CNC	whole blood	INCL		72	270	healthy	BANK	CEDAR whole blood; same donors as E-MTAB-6667.
+GSE274848	SMK-CNC	monocytes	UNC		66	99		STUDYFOCUS TEXT REPEAT	People with HIV on ART in a galantamine v placebo trial; smoking only in the sample title. Samples are probably repeated per donor (treatment arms or visits): Screen 3.
+E-MTAB-5278	SMK-CN	whole blood	INCL		114	59	59 v 59 (no COPD)	TOBACCO	'Cigarette smoke exposure response from man to mouse': likely a tobacco-industry study (D-25 flag; authors to confirm at Screen 3). Smokers, former smokers, never smokers and COPD. Possible donor overlap with E-MTAB-5279 (39 matching age-sex-status tuples).
+E-MTAB-5279	SMK-CN	whole blood	INCL		30	29	healthy	TOBACCO BANK	Second cohort of the same project as E-MTAB-5278.
+E-MTAB-12751	SMK-CNC	whole blood, CD4, neutrophils, platelets	INCL		100	50	healthy	TOBACCO REPEAT	E-vaping, smoking and cessation study: 1393 samples of 186 donors (several cell types and visits). Cigarette smokers v non-smokers at baseline; e-vapor users and former smokers are other strata. Likely tobacco-industry study (D-25 flag).
+GSE318816	SMK-EN	whole blood	UNC		56	70	none (all patients)	STUDYFOCUS	All patients have fibrotic hypersensitivity pneumonitis; 'smoking history: Yes / No' (ever).
+GSE223043	SMK-CNC	whole blood (miRNA)	INCL		54	83	21 v 49 (controls)	STUDYFOCUS M1	Treatment-resistant schizophrenia; 'tobacco: yes / no'; small RNA-seq: cell M1. Within controls 21 v 49.
+GSE64591	SMK-EN	plasma (miRNA)	UNC		149	51	non-cancer stratum to split	STUDYFOCUS M1	Lung cancer screening: 100 NSCLC, 100 non-cancer; ever v never. M1.
+E-MTAB-13006	SMK-CN	whole blood	UNC		53	50	none (all patients)	STUDYFOCUS REPEAT	First-episode schizophrenia, baseline and follow-up (116 donors). Baseline only; within-disease contrast only.
+GSE20189	SMK-CN	whole blood	INCL		55	43	27 v 21 (controls)	STUDYFOCUS	Stage I lung adenocarcinoma case-control; 'smoking status: Current / Former / Never'. Within controls 27 current v 21 never.
+GSE307931	SMK-EN	whole blood	UNC		116	43	none (all patients)	STUDYFOCUS	Advanced lung cancer on immunotherapy: within-disease only.
+GSE55962	SMK-CNC	PBMC	INCL		42	40	42 v 40 (healthy)	STUDYFOCUS	'Systemic inflammatory response to smoking in COPD': healthy smokers v non-smokers plus COPD smokers. Designed smoking contrast in healthy donors.
+GSE18723	SMK-CNC	B cells	INCL		39	40	healthy		'Gene expression of circulating B lymphocytes for smoking females': designed smoking study.
+GSE19738	SMK-CN	whole blood	UNC		28	20	about 14 v 10 (healthy)	STUDYFOCUS REPEAT	MDD study: each donor has a basal and an ex vivo LPS-stimulated sample (132 samples, 66 donors). Basal samples only. Small within healthy controls.
+GSE20686	SMK-CN	whole blood	INCL		39	95	14 v 48 (controls)	STUDYFOCUS	PREDICT coronary artery disease study (case-control). Includes GSE20681. Within controls 14 current v 48 never. No age field: Screen 3.
+GSE20681	SMK-CN	whole blood	LINK	HX10					Its 198 samples are all in GSE20686 (matched case-control pairs; 'pair' is not a donor ID).
+GSE252168	SMK-EN	whole blood	INCL		264	39	145 v 35 (controls)	STUDYFOCUS	Lung cancer case-control (pre-diagnostic and diagnostic). 'smoking_status: smoker / never' - 'smoker' not split into current and former, so SMK-EN. Age is coded (age group), not years.
+GSE42057	SMK-CF	PBMC	INCL		35	100	13 v 28 (no COPD)	STUDYFOCUS	COPDGene PBMC: all ever smokers; 'smokcignow: 1 / 0' is current v former (SMK-CF).
+GSE103393	SMK-EN	plasma (small RNA)	UNC		34	72		M1 REPEAT	Exercise study, small RNA in plasma; possibly before and after exercise per donor.
+GSE73408	SMK-CNC	whole blood	UNC		34	75	none (all patients)	STUDYFOCUS	TB, pneumonia and latent TB: within-disease only.
+GSE177034	SMK-CNC	whole blood	UNC		33	65	none (all patients)	STUDYFOCUS REPEAT	Low back pain, t0 and t1 per donor (98 donors): baseline only; all patients.
+GSE71220	SMK-CF	whole blood	INCL		131	459	controls: 57 (split at Screen 3)	STUDYFOCUS	COPD statin study (ECLIPSE-like); current v former is the usable contrast (only 27 never smokers).
+GSE13255	SMK-CN	PBMC	UNC		35	26		STUDYFOCUS REPEAT	NSCLC v non-cancer PBMC with repeats; 'smoking: S / Q / N'; COPD recorded.
+GSE135304	SMK-CF	whole blood	UNC		188	392	benign nodules: Screen 3	STUDYFOCUS REPEAT	Lung nodules and NSCLC; post-treatment samples excluded (baseline only). Same group as GSE108375 (Wistar): overlap not excluded (no donor IDs).
+GSE108375	SMK-CF	whole blood	UNC		94	204		STUDYFOCUS BANK	Benign v malignant lung nodules; same group as GSE135304.
+GSE21862	SMK-CNC	PBMC	UNC		26	99	unexposed workers: Screen 3	STUDYFOCUS REPEAT	Benzene-exposed workers (125 donors, technical replicates). Occupational exposure is a confounder; unexposed stratum to be split.
+GSE47415	SMK-CNC	whole blood	INCL		24	24	healthy	TEXT	'Gene expression in male and female smokers': designed smoking study (12 men, 12 women per group).
+GSE23323	SMK-CNC	whole blood	INCL		22	22	healthy		'Transcriptomics in response to cigarette smoking in humans': designed study, two-colour arrays against a common reference.
+GSE241957	SMK-CN	whole blood	UNC		22	36	none (all patients)	STUDYFOCUS	Pancreatic cancer patients only.
+GSE34198	SMK-CNC	whole blood	UNC		22	75	10 v 35 (controls)	STUDYFOCUS	Acute myocardial infarction case-control ('pair' is the matched pair, not the donor).
+GSE27272	SMK-CNC	maternal peripheral blood	INCL		19	46	healthy pregnant women	PREGNANCY	Tobacco smoke in maternal and fetal cells: maternal blood of smoking v non-smoking pregnant women (cotinine measured). Cord blood and placenta are out of scope (HX04 / HX05).
+GSE107846	SMK-CNC	whole blood	EXCL	HX04					Secondhand smoke in infants and children with cystic fibrosis: passive exposure in children.
+GSE119533	SMK-CNC	PBMC	UNC		18	78		STUDYFOCUS PANEL	Benzene exposure, NanoString custom panel: supporting only.
+GSE29707	SMK-EN	whole blood (miRNA)	UNC		21	18		STUDYFOCUS M1	Malignant mesothelioma miRNA.
+GSE188232	SMK-CN	plasma (miRNA)	UNC		68	17		STUDYFOCUS M1	Lung cancer screening cohort, miRNA; age coded. Same design and sample count as GSE198048 (no shared tuples found).
+GSE198048	SMK-EN	whole blood	UNC		173	17		STUDYFOCUS	Lung cancer screening cohort (mRNA); few never smokers.
+GSE220113	SMK-CNC	B cells	INCL		18	17	healthy	TEXT	Designed study of cigarette smoking and peripheral B cells.
+GSE185101	SMK-EN	PBMC	UNC		16	30		STUDYFOCUS M1	Colonic epithelial miRNA study with blood samples; small.
+GSE39400	SMK-CNC	whole blood	UNC		22	16		STUDYFOCUS	Head and neck cancer.
+GSE68549	SMK-CN	whole blood	INCL		16	24	healthy		'Smoking induced expression of the GPR15 gene': designed study, RNA-seq counts.
+GSE18312	SMK-CNC	PBMC	UNC		15	15	controls 8 in all	STUDYFOCUS	Schizophrenia and bipolar disorder; tiny control group.
+GSE207715	SMK-CN	whole blood (EV miRNA)	UNC		84	15	none (all patients)	STUDYFOCUS M1	NSCLC on nivolumab.
+GSE271789	SMK-EN	PBMC (single cell)	UNC		22	15		STUDYFOCUS SC	Hypersensitivity pneumonitis and IPF, single-cell.
+E-MTAB-5621	SMK-EN	monocytes	UNC		14	20	healthy	REPEAT	Coronary atherothrombosis genes; healthy donors with 2 samples each.
+GSE105449	SMK-CN	monocytes (miRNA)	UNC		14	49	5 v 31 (controls)	STUDYFOCUS REPEAT M1	CAD monocyte miRNA; controls before and after medication.
+GSE133298	SMK-EN	PBMC	UNC		14	13	none (all patients)	STUDYFOCUS REPEAT	IPF longitudinal.
+GSE221911	SMK-CN	whole blood	UNC		13	102	none (all patients)	STUDYFOCUS	CAD patients only.
+GSE45847	SMK-EN	PBMC	UNC		13	29	none (all patients)	STUDYFOCUS	Aspirin-exacerbated respiratory disease v aspirin-tolerant asthma.
+GSE23515	SMK-CNC	whole blood	UNC		12	12	healthy	REPEAT	Ex vivo irradiation of blood (0, 0.1, 0.5 and 2 Gy) from 24 donors: only the 0 Gy samples are usable (12 smokers v 12 non-smokers); the irradiated samples are in vitro exposure (HX03).
+GSE273435	SMK-CNC	serum	UNC		12	83	9 v 41 (controls)	STUDYFOCUS	Wet AMD; 'smoking habit: active / random / no'.
+GSE352464	SMK-EN	plasma EV (miRNA)	UNC		22	12	none (all patients)	STUDYFOCUS M1	Advanced NSCLC.
+GSE69960	SMK-CN	plasma (miRNA)	INCL		28	12	healthy	M1	'Cigarette smoking alters plasma microRNA in healthy young male smokers': designed study.
+E-MTAB-11279	SMK-CNC	whole blood	UNC		19	11		STUDYFOCUS AGE-GAP TEXT	AMD; arms differ in age (68 v 88 median).
+GSE138974	SMK-CNC	whole blood and sorted B, CD4, CD8 cells	INCL		12	11	healthy		'Smoking induced gene expression changes in adult peripheral blood': designed study.
+GSE155644	SMK-EN	PBMC	UNC		17	11	9 v 5 (controls)	STUDYFOCUS	Sarcoidosis; age coded.
+GSE180083	SMK-CNC	whole blood	LINK	HX10					SuperSeries of GSE180081 and GSE180082.
+GSE180081	SMK-CNC	whole blood	UNC		11	85	none (all CAD-risk patients)	STUDYFOCUS	CAD discovery cohort.
+GSE233844	SMK-EN	PBMC (single cell)	UNC		27	11		STUDYFOCUS SC	IPF single-cell.
+GSE231922	SMK-CNC	plasma (miRNA)	UNC		10	10	none (all aneurysm patients)	STUDYFOCUS M1	Intracranial aneurysm patients only.
+GSE305086	SMK-CNC	whole blood	INCL		11	10	11 v 10 (control group)	TEXT	NSCLC immunotherapy study with a healthy control group of 11 smokers and 10 non-smokers; only the control group is used.

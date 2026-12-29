@@ -40,10 +40,22 @@ F = {  # covariate fields (key regexes); the first matching key of a sample is u
     "psychiatric": re.compile(r"psychiat|schizo|bipolar|depress|\bmdd\b|axis|suicid|ptsd", re.I),
     "race": re.compile(r"race|ethnic|ancestr", re.I),
     "donor_id": re.compile(r"donor|subject|individual|patient|participant|brain.?(number|num|id)|\bbr.?num|case.?id|\bid\b|identifier|"
-                           r"person|pair|family", re.I),
+                           r"person", re.I),  # not 'pair' or 'family': those group several donors (round-2 review)
     "time_point": re.compile(r"time.?point|visit|\bday\b|week|month|baseline|follow.?up|\btime\b|wave", re.I),
 }
 NOT_AGE = re.compile(r"stage|passage|onset|diagnos|smok|start|stop|quit|menarche|gestation", re.I)
+STRONG_DONOR = re.compile(r"donor|subject|individual|patient|participant|person|brain.?(number|num|id)|\bbr.?num|case.?id", re.I)
+
+
+def donor_key(kv, n):
+    """Donor-ID field of a series: the matching key with the most distinct values (not binary). A key named for the donor (patient,
+    subject, donor, individual ...) needs at least 3 values and 5% of the samples, so that repeated designs are found (GSE97474:
+    2714 samples of 190 patients); a generic key ('id', 'identifier') needs 30% of the samples."""
+    cand = [(len(v), k) for k, v in kv.items() if F["donor_id"].search(k) and not NOT_DONOR.search(k) and len(v) >= 3
+            and len(v) >= (0.05 if STRONG_DONOR.search(k) else 0.3) * n]
+    return max(cand)[1] if cand else ""
+
+
 NOT_DONOR = re.compile(r"has_value|indicator|flag|batch|plate|lane|chip|array|run|well|position|slide|sex|age|status|group", re.I)
 
 
@@ -206,6 +218,32 @@ def main():
     if mode == "rebuild":  # no network: rebuild the cohort table and the overlap from S2b_samples.tsv.gz
         with gzip.open(HERE + "S2b_samples.tsv.gz", "rt") as h:
             samples = list(csv.DictReader(h, delimiter="\t"))
+        # donor IDs again from the saved characteristics, with the current donor-key rule
+        bys = collections.defaultdict(list)
+        for x in samples:
+            try:
+                x["_ch"] = [tuple(p) for p in json.loads(x["characteristics"])]
+            except Exception:  # noqa: BLE001  JSON cut at 1500 characters: the key/value pairs that are complete
+                x["_ch"] = re.findall(r'\["((?:[^"\\]|\\.)*)", "((?:[^"\\]|\\.)*)"\]', x["characteristics"]) or None
+            bys[x["id"]].append(x)
+        for acc, L in bys.items():
+            if any(x["_ch"] is None for x in L):
+                continue
+            kv = collections.defaultdict(set)
+            for x in L:
+                for k, v in x["_ch"]:
+                    kv[k].add(v)
+            dk = donor_key(kv, len(L))
+            if dk and sum(1 for x in L if any(k == dk for k, _ in x["_ch"])) < 0.95 * len(L):
+                continue  # the key is missing in cut records: keep what was found at audit time
+            for x in L:
+                v = next((v for k, v in x["_ch"] if k == dk), "") if dk else ""
+                x["donor_id"], x["donor_key"] = (v[:60], dk[:40]) if v else ("", "")
+        for x in samples:
+            x.pop("_ch", None)
+        cols = list(samples[0]) if samples else ["id"]
+        with gzip.open(HERE + "S2b_samples.tsv.gz", "wt", newline="") as h:
+            w = csv.DictWriter(h, fieldnames=cols, delimiter="\t"); w.writeheader(); w.writerows(samples)
         co = cohort_table(samples, cur); ov = overlap_table(samples)
         with open(HERE + "S2b_summary.txt", "a") as h:
             h.write(f"rebuilt {time.strftime('%Y-%m-%d %H:%M UTC', time.gmtime())} without network (S2B_MODE=rebuild; rows split by blood cell type and, "
@@ -249,8 +287,7 @@ def gather(ids, cur):
                 for k, v in s["char"]:
                     kv[k].add(v)
             # donor-ID field of the series: the matching key with the most distinct values (at least 30% of the samples, not binary)
-            cand = [(len(v), k) for k, v in kv.items() if F["donor_id"].search(k) and not NOT_DONOR.search(k) and len(v) >= max(3, 0.3 * len(S))]
-            dkey = max(cand)[1] if cand else ""
+            dkey = donor_key(kv, len(S))
             minage = [float(c["value"]) for c in cur.get(acc, []) if c["field"] == "min_age"]
             for s in S:
                 tis, tclass, sm, dx, dtext, src = H.describe(s, kv)
