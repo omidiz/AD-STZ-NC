@@ -7,6 +7,7 @@ GPL10983	[Mitochip_2] Affymetrix Human Mitochondrial Resequencing Array 2.0	in s
 GPL10999	Illumina Genome Analyzer IIx (Homo sapiens)	high-throughput sequencing
 GPL11154	Illumina HiSeq 2000 (Homo sapiens)	high-throughput sequencing
 GPL11532	[HuGene-1_1-st] Affymetrix Human Gene 1.1 ST Array [transcript (gene) version]	in situ oligonucleotide
+GPL13158	[HT_HG-U133_Plus_PM] Affymetrix HT HG-U133+ PM Array Plate	in situ oligonucleotide
 GPL13369	Illumina Human Whole-Genome DASL HT	oligonucleotide beads
 GPL13534	Illumina HumanMethylation450 BeadChip (HumanMethylation450_15017482)	oligonucleotide beads
 GPL13618	IPA/Center of Molecular Medicine Human_Mouse_Rat Ambion mirVana miRNA v2.0 array	spotted oligonucleotide
@@ -85,6 +86,7 @@ GPL34284	Illumina NovaSeq X Plus (Homo sapiens)	high-throughput sequencing
 GPL34382	Revio (Homo sapiens)	high-throughput sequencing
 GPL34511	Illumina Custom Human Imprintome array	oligonucleotide beads
 GPL36133	TaqMan Array Human MicroRNA Custom Card #4449140 v.2	RT-PCR
+GPL37194	TaqMan Array Human MicroRNA Custom Card	RT-PCR
 GPL37309	NextSeq 500 (Homo sapiens)	high-throughput sequencing
 GPL4133	Agilent-014850 Whole Human Genome Microarray 4x44K G4112F (Feature Number version)	in situ oligonucleotide
 GPL4372	Rosetta/Merck Human 44k 1.1 microarray	in situ oligonucleotide
