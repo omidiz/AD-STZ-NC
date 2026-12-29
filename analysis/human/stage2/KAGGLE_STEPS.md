@@ -53,7 +53,7 @@ less likely but does not make the run faster.
 
 ## Rounds
 
-The file `analysis/human/stage2/ROUND` names the round to run. The same 5 notebooks are used for every round: Claude changes the
+The file `analysis/human/stage2/ROUND` names the round to run. The same notebooks are used for every round: Claude changes the
 round in the repository, and the notebooks are run again without changes.
 
 - **Round 1:** S2a search, H0 and H0e downloads, H0c, Screen 1 and the Screen 2 audit (S2b). Done on 2026-12-29.
@@ -70,7 +70,17 @@ round in the repository, and the notebooks are run again without changes.
     - the S2b merge.
   - Every notebook keeps working or waiting until the S2b merge is pushed; each log then ends with `STAGE 2 KAGGLE WORK COMPLETE (round 2)`.
   - Markers and task claims are in `parts/r2/`.
-  - Expected time with 10 notebooks: about 30 to 60 minutes. H0e depends on the speed of the EBI server.
+  - Expected time with 10 notebooks: about 30 to 60 minutes. H0e depends on the speed of the EBI server. Done on 2026-12-29 (about 40 minutes).
+- **Round 3: Screen 3 paper audit** (`S3_paper_audit.py`). No GEO sample downloads.
+  - It covers every record with a cohort row in `S2b_cohorts.tsv` and every INCL / UNC record of the Screen 2 hand review.
+  - Per record, the script:
+    - finds the linked papers (GEO or BioStudies; otherwise the earliest papers in Europe PMC that cite the accession);
+    - reads the open full text: sentences on smoking, diagnosis, exclusions, cohort overlap and substance use, plus the donor tables;
+    - checks for tobacco-industry links (D-25);
+    - searches the supplementary tables (of the paper, and phenotype-like files of the GEO series) for smoking columns.
+  - Notebooks and queue as in round 2: 10 S3 shards, then the S3 merge. Markers and claims are in `parts/r3/`.
+  - Each log ends with `STAGE 2 KAGGLE WORK COMPLETE (round 3)`.
+  - Expected time with 10 notebooks: about 20 to 60 minutes; the supplementary zips are the slow part.
 
 ## If something stops
 
@@ -86,7 +96,9 @@ Single steps can still be run on their own:
 - `ROLE=h0e`
 - `ROLE=s2b SHARD=...`
 
+The Screen 3 audit can also be run on chosen records: `S3_ONLY=GSE33000,GSE44770 python3 -I analysis/human/stage2/S3_paper_audit.py`.
+
 ## After the run
 
-Tell Claude in the chat. Screen 2 is then reviewed by hand in the session (`S2b_cohorts.tsv`, `S2b_overlap.tsv`, `S2b_files.tsv`),
-followed by Screen 3 (papers) and the stage-2 report.
+Tell Claude in the chat. After round 3, the Screen 3 decisions are made by hand in the session from `S3_papers.tsv`, `S3_snippets.tsv.gz`,
+`S3_tables.tsv.gz`, `S3_tobacco.tsv`, `S3_statements.tsv` and `S3_supp_tables.tsv` (into `S2_screen3_hand.tsv`); then the stage-2 report.

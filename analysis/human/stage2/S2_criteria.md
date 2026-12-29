@@ -1,6 +1,6 @@
 # Stage 2 (protocol phase P2): search completion and screening of the human arm
 
-Version 1, 2026-12-23. Protocol `protocol_ND-AD` v1.6, sections 4, 5, 6, 7 and 14. This file fixes the rules **before** the stage-2
+Version 1.1, 2026-12-29 (section 8 added before the Screen 3 harvest; version 1, 2026-12-23). Protocol `protocol_ND-AD` v1.6, sections 4, 5, 6, 7 and 14. This file fixes the rules **before** the stage-2
 screens are run. A later change is logged in the Decision_Log with its date and reason.
 
 **No expression values are opened in stage 2.** The screens read only:
@@ -167,3 +167,26 @@ Roles are assigned after Screen 3 and before any DE, per cell, by the default ru
 - 5 or more cohorts: one R where possible.
 
 Records with STUDYFOCUS enter D only through a within-control or adjusted contrast.
+
+## 8. Screen 3 checks (added 2026-12-29, before the Screen 3 harvest was run)
+
+The harvest is `S3_paper_audit.py` (Kaggle, round 3). The decisions are made by hand in the session, one row per record and cell, in
+`S2_screen3_hand.tsv`. The columns are those of `S2_screen2_hand.tsv`, plus `smoking_source`, `smoking_definition`, `diagnosis_criteria`
+and `tobacco`.
+
+**Checks per record**
+
+| Check | Source | Effect on the decision |
+|---|---|---|
+| The paper is the right one | link from GEO / BioStudies; otherwise accession mining (link 'mined') | a mined paper is accepted only if its methods describe the same samples |
+| Retraction | Europe PMC publication types | a retracted paper: the record is UNC (flag RETRACTED) and listed for a second reviewer; the data are not used as D |
+| Smoking definition and source | methods sentences, donor tables, supplementary tables | sets the cell (SMK-CN, SMK-CF, SMK-CNC, SMK-EN, SMK-INT); removes CHECK-DEF and CODES when the definition is found |
+| Smoking in AD cohorts | donor tables and supplementary tables with a smoking column by diagnosis | a record with per-donor smoking status in both AD and control donors is flagged SMK-IN-AD (joint analysis possible) |
+| Diagnosis criteria | methods sentences | AD-C needs clinical (NINCDS-ADRDA, NIA-AA, DSM) or neuropathological (CERAD, Braak, NIA-Reagan, ABC) criteria; none stated: flag CHECK-DEF, not an exclusion |
+| Exclusions made by the authors | methods sentences | recorded; an exclusion that removes one arm's confounder only (e.g. psychiatric disease in cases only) is a flag, not a reason to exclude |
+| Cohort and donor overlap | overlap sentences (cohort names, accessions, "previously described") | adds independence-group labels (section 5) |
+| Tobacco-industry link (D-25) | affiliations, grants, funding, conflict-of-interest and acknowledgement statements; record contact institutes | flag TOBACCO; the record stays in the analysis, with a sensitivity analysis without the TOBACCO records |
+| Labels not open | no sample-level labels and none in the paper or supplement | PEND (request to the authors); HX11 only after no reply |
+
+A paper that is not open access is read from its abstract and the record description only. Any check it leaves open is recorded as
+'not open', not as a negative finding.

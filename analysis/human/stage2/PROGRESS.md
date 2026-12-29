@@ -203,8 +203,30 @@ Decisions are in `S2_screen2_hand.tsv` (one row per record and cell; regions and
 
   In the parsed GEO and ArrayExpress sample fields, no AD cohort has smoking status for both AD and control donors. So the joint smoking and AD analysis will be cross-cohort, unless Screen 3 (papers and supplementary tables) or controlled-access cohorts (ROSMAP, Mayo, MSBB) give smoking per donor.
 
+## 2026-12-29: Screen 3 set up (round 3)
+
+- **Rules first.** `S2_criteria.md` is now version 1.1. Section 8 fixes the Screen 3 checks before the harvest is run.
+- **Harvest script.** `S3_paper_audit.py` covers 313 records: every record with a cohort row in S2b, and every INCL / UNC record of the hand review. Per record it collects:
+  - the linked papers (GEO, BioStudies). If there are none, the earliest Europe PMC papers that cite the accession, ranked first when they share an author with the GEO contributors, and checked for a data-deposit sentence;
+  - publication types and retractions;
+  - grants, affiliations, funding, conflict-of-interest and acknowledgement statements;
+  - sentences from the full text on smoking, diagnosis, exclusions, overlap and substance use;
+  - donor tables;
+  - a tobacco-industry check (D-25);
+  - smoking columns in the supplementary tables. A table counts only if it has donor-type columns (age, sex, diagnosis, ID), so results tables are skipped.
+- **Sources.**
+  - Full text and supplementary files: the PMC Open Access data on AWS (pmc-oa-opendata). One file at a time, with its size known in advance.
+  - Fallbacks: Europe PMC full text for author manuscripts and preprints.
+  - Europe PMC's supplementary zip service was too slow in the session test, so it is not used.
+- **Session test.**
+  - Tested on 10 records: GSE30272, GSE33000, GSE85426, GSE171936, GSE63061, GSE252168, GSE140829 and E-MTAB-5278, plus a 2-shard merge.
+  - E-MTAB-5278 is matched for Philip Morris in the affiliations, grant, acknowledgement and GEO contact ('PMI R&D Neuchatel').
+  - 'ClinicalTrials' was first matched as 'Altria'; fixed (word boundary).
+  - GSE85426 and GSE140829 have no linked paper; the mined papers are reuse papers, so these records need a hand check.
+- **Round 3.** `ROUND` is set to 3: the Kaggle notebooks run 10 S3 shards and the merge.
+
 ## Next
 
 1. Kaggle rounds 1 and 2 are done (`hs2_slot0..9.ipynb`).
 2. In the session: Screen 2 hand review done for smoking and AD (see above). Next: Screen 1 hand screening of the new S2a records (`S2_screen1.tsv`, decision UNC), then Screen 3 (papers: definitions, donor overlaps, smoking per donor in AD cohorts).
-3. Next Kaggle round: re-run H0 with the fixed region and AD rules, and retry the 10 E-GEOD read errors.
+3. Kaggle round 3: Screen 3 harvest (run the notebooks). A later round: re-run H0 with the fixed region and AD rules, and retry the 10 E-GEOD read errors.

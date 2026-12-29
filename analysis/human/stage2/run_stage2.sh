@@ -2,6 +2,7 @@
 # Stage 2 of the human arm (S2_criteria.md): driver for the Kaggle notebooks of this stage (KAGGLE_STEPS.md, notebooks in kaggle/).
 #
 # Round 2 and later (file stage2/ROUND): ROLE=slot SLOT=0..9, any number of notebooks; a shared task queue (see round_queue).
+# Round 2: H0 rebuild, H0e, H0c, Screen 1 and S2b. Round 3: the Screen 3 paper audit (S3_paper_audit.py).
 # Round 1: 5 notebooks at the same time, ROLE=slot SLOT=0..4. Each slot runs all its steps one after the other:
 #   1. S2a search completion, one part per slot (0 epmc_smoking, 1 epmc_ad, 2 epmc_sud, 3 other, 4 georel)
 #   2. waits for the S2a merge, then H0 re-run shard SLOT of 4 (slots 0-3) or H0e, the ArrayExpress re-run (slot 4)
@@ -198,10 +199,11 @@ task() {  # task <name>: run the task once across all notebooks (skipped if its 
     h0rebuild) out=$P/H0/DONE ;;
     h0e_*) out=$P/H0e/part_${name#h0e_}of${H0E_SHARDS}.json.gz; [ -e $P/H0e/DONE ] && return 0 ;;
     s2b_*) out=$P/S2b/part_${name#s2b_}of${Q_S2B}.json.gz; [ -e $P/S2b/DONE ] && return 0 ;;
+    s3_*) out=$P/S3/part_${name#s3_}of${Q_S3}.json.gz; [ -e $P/S3/DONE ] && return 0 ;;
   esac
   [ -e "$out" ] && return 0
   claim $TQ/$name || return 0
-  case $name in h0rebuild) t_h0rebuild ;; h0e_*) t_h0e "${name#h0e_}" ;; s2b_*) t_s2b "${name#s2b_}" ;; esac
+  case $name in h0rebuild) t_h0rebuild ;; h0e_*) t_h0e "${name#h0e_}" ;; s2b_*) t_s2b "${name#s2b_}" ;; s3_*) t_s3 "${name#s3_}" ;; esac
 }
 
 merge_h0e() {
@@ -249,12 +251,44 @@ round_queue() {
   echo "STAGE 2 KAGGLE WORK COMPLETE (round $ROUND)"
 }
 
+# ---- Round 3: Screen 3 paper audit (S3_paper_audit.py), in Q_S3 shards, then the merge
+Q_S3=${Q_S3_SHARDS:-10}
+
+t_s3() {  # t_s3 <shard>
+  local k=$1 N=$Q_S3
+  step "S3 Screen 3 paper audit, shard $k of $N (papers, full text, supplementary tables)"
+  S3_PARTS=$P/S3 S3_MODE=shard NSHARDS=$N SHARD=$k run "S3_shard$k" python3 -I $S/S3_paper_audit.py
+  push "Human stage 2 (Kaggle, round $ROUND): S3 shard $k of $N" $P/S3/part_${k}of${N}.json.gz $S/logs/S3_shard$k.log $TQ/s3_$k
+}
+
+merge_s3() {
+  [ -e $P/S3/DONE ] && return 0
+  have_all $P/S3 $(shard_names $Q_S3) && claim $P/S3 || return 0
+  step "S3 merge: papers, sentences, tables, tobacco-industry check, supplementary tables"
+  S3_PARTS=$P/S3 S3_MODE=merge NSHARDS=$Q_S3 run S3_merge python3 -I $S/S3_paper_audit.py
+  date -u > $P/S3/DONE; git rm -q $P/S3/part_*.json.gz  # the parts stay in git history
+  push "Human stage 2 (Kaggle, round $ROUND): S3 Screen 3 paper audit merged" $S/S3_papers.tsv $S/S3_snippets.tsv.gz $S/S3_tables.tsv.gz \
+    $S/S3_tobacco.tsv $S/S3_supp_tables.tsv $S/S3_statements.tsv $S/S3_mined_candidates.tsv $S/S3_summary.txt $S/logs/S3_merge.log $P/S3
+}
+
+round3_queue() {
+  local n=0 max=$(( ${WAIT_HOURS:-11} * 3600 / ${POLL:-120} ))
+  until pull && [ -e $P/S3/DONE ]; do
+    queue $(for k in $(seq 0 $((Q_S3 - 1))); do echo s3_$k; done)
+    merge_s3
+    pull; [ -e $P/S3/DONE ] && break
+    [ $n -eq 0 ] && echo "waiting for the other notebooks (checked every ${POLL:-120} s)"
+    n=$((n + 1)); [ $n -gt $max ] && { echo "gave up waiting"; exit 1; }; sleep "${POLL:-120}"
+  done
+  echo "STAGE 2 KAGGLE WORK COMPLETE (round $ROUND)"
+}
+
 echo "round $ROUND (parts in $P)"
 case "${ROLE:-slot}" in
   slot)
     if [ "$ROUND" -gt 1 ]; then  # round 2+: S2a and the H0 downloads are kept; a task queue for any number of notebooks
       : "${SLOT:?set SLOT=0..9}"
-      round_queue
+      if [ "$ROUND" -eq 2 ]; then round_queue; else round3_queue; fi
       rm -rf $H/__pycache__ $S/__pycache__; exit 0
     fi
     : "${SLOT:?set SLOT=0..4}"
