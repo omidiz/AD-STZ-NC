@@ -159,7 +159,52 @@
   - The rule is fixed for the next round.
   - GSE174409 NAc is already covered by the hand decision in `S2_screen2_hand.tsv`. No re-run is needed for it alone.
 
+## 2026-12-29: Screen 2 hand review, smoking blood and AD records
+
+Decisions are in `S2_screen2_hand.tsv` (one row per record and cell; regions and cell types of one donor set are separate cells).
+
+- **Totals:**
+
+  | Cell | INCL | UNC | LINK | EXCL |
+  |---|---|---|---|---|
+  | Smoking (brain and blood) | 29 | 55 | 9 | 1 |
+  | AD (AD-C, AD-MCI, AD-PATH) | 54 | 28 | 16 | 5 |
+
+- **Smoking blood (75 records).** The main INCL cohorts are:
+  - COPDGene (GSE158699, SMK-CF);
+  - CEDAR (E-MTAB-6666 and 6667, one donor set);
+  - the E-MTAB-5278 / 5279 pair (one donor set, flag TOBACCO);
+  - ever v never series (GSE20189, GSE55962, GSE18723, GSE20686, GSE252168).
+
+  GSE171730 is a subset of GSE158699 (1216 of 1221 samples): LINK. GSE107846 (maternal smoking in pregnancy) is HX04.
+- **S2b donor-key rule fixed.** 'pair' and 'family' were taken as donor IDs, and the 30% rule missed repeated designs.
+  - New rule: strong keys (donor, subject, individual, patient, case id, brain num) need 3 values and 5% of the samples; other keys need 30%.
+  - `S2B_MODE=rebuild` re-derives the donor IDs from the stored characteristics. It was run in the session, because it needs no downloads.
+  - Result: 29 records changed. Examples: GSE84422 2004 → 118 donors; E-MTAB-6667 2967 → 361; GSE131617 426 → 71.
+- **AD brain.**
+  - Main bulk INCL records:
+    - GSE33000 and the HBTRC series GSE44768 / 44770 / 44771 (same 230 donors in 3 regions; probable overlap with GSE33000);
+    - GSE132903, GSE313307, GSE5281, GSE125583 and GSE95587 (Banner; 3 shared donor IDs), GSE278723, GSE118553, GSE48350;
+    - GSE84422, GSE29378, GSE36980, GSE122063, GSE140841 and others.
+  - Single-cell, sorted-cell and repeated designs are UNC (flags SC, REPEAT).
+  - ArrayExpress copies and SuperSeries are LINK.
+- **AD blood.**
+  - INCL: AddNeuroMed (GSE63060 and GSE63061), GSE140829 (GSE140831 is a superset with other dementias: LINK), GSE85426, GSE226602, GSE153104, GSE249477 and E-MTAB-6094.
+  - miRNA INCL (M1): GSE120584 (1021 AD v 288 controls), GSE338073 and GSE305625.
+- **False AD calls found and fixed in H0** (they take effect in the next round):
+  - 'AD' meaning alcohol dependence (GSE62699; the GSE161986 family, 'diagnosis: alcohol' with 'AD' in the titles);
+  - atopic dermatitis ('Rural_AD', E-MTAB-16535);
+  - sample titles that are UUIDs containing '-ad8c-' (E-MTAB-5200 / 5423, a pan-cancer compendium).
+
+  E-MTAB-16535, E-MTAB-5200, E-MTAB-5423 and GSE268073 (a methylation array) were added to the `H0c_curation.tsv` exclusions.
+- **Smoking data inside AD cohorts.** The S2b samples have smoking values only in:
+  - E-MTAB-3732 (controls only);
+  - the GSE161986 family (alcohol, not AD).
+
+  In the parsed GEO and ArrayExpress sample fields, no AD cohort has smoking status for both AD and control donors. So the joint smoking and AD analysis will be cross-cohort, unless Screen 3 (papers and supplementary tables) or controlled-access cohorts (ROSMAP, Mayo, MSBB) give smoking per donor.
+
 ## Next
 
-1. The user runs the three Kaggle notebooks (`search`, `reclassify`, `audit`).
-2. In the session: hand review of Screen 2 (`S2b_cohorts.tsv`, `S2b_overlap.tsv`, `S2b_files.tsv`), Screen 1 hand screening of the new S2a records (`S2_screen1.tsv`, decision UNC), then Screen 3 (papers).
+1. Kaggle rounds 1 and 2 are done (`hs2_slot0..9.ipynb`).
+2. In the session: Screen 2 hand review done for smoking and AD (see above). Next: Screen 1 hand screening of the new S2a records (`S2_screen1.tsv`, decision UNC), then Screen 3 (papers: definitions, donor overlaps, smoking per donor in AD cohorts).
+3. Next Kaggle round: re-run H0 with the fixed region and AD rules, and retry the 10 E-GEOD read errors.

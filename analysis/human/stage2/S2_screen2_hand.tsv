@@ -92,3 +92,107 @@ GSE180081	SMK-CNC	whole blood	UNC		11	85	none (all CAD-risk patients)	STUDYFOCUS
 GSE233844	SMK-EN	PBMC (single cell)	UNC		27	11		STUDYFOCUS SC	IPF single-cell.
 GSE231922	SMK-CNC	plasma (miRNA)	UNC		10	10	none (all aneurysm patients)	STUDYFOCUS M1	Intracranial aneurysm patients only.
 GSE305086	SMK-CNC	whole blood	INCL		11	10	11 v 10 (control group)	TEXT	NSCLC immunotherapy study with a healthy control group of 11 smokers and 10 non-smokers; only the control group is used.
+GSE161986	SMK-CN	frontal cortex (mRNA)	UNC		20	6		STUDYFOCUS CODES	Alcohol study (NAc and PFC; same 35 donors as GSE161997 and GSE161999). 'smoking: 0 / 1 / 2 / 9' has no legend (CODES): likely never / current / former / unknown, to confirm at Screen 3. Not an AD record (see the AD-C row).
+GSE161986	AD-C	frontal cortex	EXCL	HX02					'AD' here is alcohol dependence ('diagnosis: alcohol', 'AD' in sample titles), not Alzheimer disease. Rule fixed in H0 for the next round. Kept for S1 (alcohol) and for smoking.
+GSE161997	AD-C	frontal cortex (miRNA)	EXCL	HX02					miRNA of the GSE161986 donors; alcohol dependence, not AD. M1 smoking row with GSE161986.
+GSE161999	AD-C	frontal cortex	LINK	HX10					SuperSeries of GSE161986 and GSE161997.
+GSE62699	AD-C	nucleus accumbens	EXCL	HX02					'alcohol dependence (AD)' was read as Alzheimer disease; rule fixed in H0. Kept for S1 (alcohol).
+E-MTAB-16535	AD-C	PBMC	EXCL	HX02					Atopic dermatitis ('Rural_AD', 'Urban_AD') in children, not Alzheimer disease; added to the H0c curation exclusions.
+GSE268073	AD-C	whole blood	EXCL	HX09					Infinium DNA methylation array (imprintome); added to the H0c curation exclusions.
+GSE33000	AD-C	prefrontal cortex	INCL		310	157		AGE-GAP BANK	HBTRC prefrontal cortex (Rosetta arrays). Huntington's disease samples are a separate stratum (not used). Probable donor overlap with GSE44770 (same bank and region): one independence group until Screen 3 shows otherwise.
+GSE44770	AD-C	prefrontal cortex	INCL		129	101		AGE-GAP BANK	HBTRC multi-region study (Zhang 2013): same 230 donors in GSE44768 (cerebellum), GSE44770 (PFC) and GSE44771 (visual cortex); regions are separate cells. Probable overlap with GSE33000.
+GSE44768	AD-C	cerebellum	INCL		129	101		AGE-GAP BANK	See GSE44770.
+GSE44771	AD-C	visual cortex	INCL		129	101		AGE-GAP BANK	See GSE44770.
+E-GEOD-44770	AD-C	3 regions	LINK	HX10					ArrayExpress copy of the GEO HBTRC series.
+GSE132903	AD-C	middle temporal gyrus	INCL		97	98			Bulk arrays.
+GSE313307	AD-C	cortex	INCL		113	89		STUDYFOCUS	AD and controls, each with and without systemic infection: infection is a covariate.
+GSE5281	AD-C	6 regions	INCL		about 10 to 23 per region	about 11 to 13 per region		NO-DONOR-ID	Liang 2008, laser-captured neurons in 6 regions; regions are separate cells.
+E-GEOD-5281	AD-C	6 regions	LINK	HX10					ArrayExpress copy of GSE5281.
+GSE125583	AD-C	fusiform gyrus	INCL		219	70		BANK	Banner Sun Health RNA-seq; 3 donor IDs shared with GSE95587 (same bank): drop the shared donors in P3.
+GSE95587	AD-C	fusiform gyrus	INCL		84	33		BANK	Banner Sun Health; see GSE125583. Other neurodegenerative diseases in the series are separate strata.
+GSE278723	AD-C	cortex	INCL		74	64		STUDYFOCUS	AD, AD+CAA, CAA and controls: AD v controls without CAA is the AD-C contrast.
+GSE261775	AD-C	temporal cortex	INCL		44	50		CHECK-DEF	Diagnosis fields not parsed in the dossier: confirm the labels at Screen 3.
+GSE109887	AD-C	temporal cortex	INCL		46	32			Expression arrays of a methylome study (the expression part is in scope).
+GSE140841	AD-C	dlpfc and entorhinal cortex	INCL		37	27			TREM2 carriers and non-carriers; mutation carriers (PS1) are a separate stratum.
+GSE118553	AD-C	4 regions	INCL		45	25			AD, asymptomatic AD and controls in 4 regions (98 donors); asymptomatic AD is a separate stratum.
+GSE48350	AD-C	4 regions	INCL		25	43		AGE-GAP	Berchtold aging and AD series: young controls must be age-matched out (AGE-GAP).
+E-GEOD-48350	AD-C	4 regions	LINK	HX10					ArrayExpress copy of GSE48350.
+GSE84422	AD-C	up to 19 regions	INCL		65	19			Mount Sinai brain bank arrays: 2004 samples of 118 donors (donor count corrected in the S2b rebuild); CDR and Braak per donor.
+E-MTAB-14167	AD-C	prefrontal cortex and cerebellum	INCL		20	21			Bulk RNA-seq.
+GSE148822	AD-C	occipital and temporal cortex	INCL		28	20		CHECK-ASSAY	Microglia profiles in AD: bulk tissue or sorted cells to confirm at Screen 3.
+GSE113524	AD-C	cortex	INCL		19	20		TPM-ONLY	Only TPM / FPKM in GEO; raw data in SRA.
+GSE354056	AD-C	temporal cortex and serum (small RNA)	INCL		54	36		M1	Small RNA-seq of temporal cortex and serum from the same donors: cell M1 for both compartments.
+GSE138261	AD-C	cortex	INCL		31	33			Contains the GSE138260 samples.
+GSE138260	AD-C	cortex	LINK	HX10					All its samples are in GSE138261.
+GSE29378	AD-C	hippocampus CA1 and CA3	INCL		17	16			Miller 2013, CA1 and CA3 of the same 33 donors (separate cells).
+E-GEOD-29378	AD-C	hippocampus	LINK	HX10					ArrayExpress copy of GSE29378.
+GSE36980	AD-C	frontal, temporal cortex and hippocampus	INCL		15	18			Hisayama study (Japan).
+E-GEOD-36980	AD-C	3 regions	LINK	HX10					ArrayExpress copy of GSE36980.
+GSE260461	AD-C	parietal cortex	INCL		14	14			Brain part of the APOE4 neutrophil-microglia study (GSE243750 SuperSeries).
+GSE243750	AD-C	brain and neutrophils	LINK	HX10					SuperSeries of GSE260461 (brain) and GSE243743 (neutrophils).
+GSE243743	AD-MCI	neutrophils	INCL		38	47			MCI v cognitively normal neutrophils; dementia (9) is a separate stratum.
+GSE276756	AD-C	cortex (synaptic)	INCL		27	14			mRNA of the synapse-centred study; miRNA in GSE276898 (same donors).
+GSE276898	AD-C	cortex (synaptic miRNA)	INCL		27	14		M1	miRNA of the GSE276756 donors.
+GSE261050	AD-C	insula and cingulate	INCL		42	14			Bulk RNA-seq.
+GSE261817	AD-C	cortex	INCL		12	12			AD, resilient and controls; resilient is a separate stratum.
+GSE122063	AD-C	frontal and temporal cortex	INCL		12	11		REPEAT	Vascular dementia, AD and controls; replicate arrays per donor (31 donors).
+GSE174367	AD-C	prefrontal cortex and cerebellum (single nucleus)	UNC		70	64		SC	snRNA-seq and snATAC: secondary (single-cell).
+GSE218203	AD-C	cortex	UNC		43	118		REPEAT CHECK-ASSAY	Circular RNA study across diseases (AD, PD, ILB, HC); total RNA-seq, sorted neurons in part.
+GSE297551	AD-C	dlpfc	UNC		30	30		REPEAT	m6A study: each donor has a DART wild-type and a mutant library; the wild-type libraries are the usable ones.
+GSE237718	AD-C	cortex	UNC		29	27		CHECK-ASSAY	APOE cell-type landscape: may be single-nucleus or spatial data.
+GSE254205	AD-C	microglia	UNC		54	23		SC	Sorted microglia and iPSC microglia (in vitro samples are HX03).
+GSE125050	AD-C	sorted cell types (SFG)	UNC		21	21		REPEAT BANK	Sorted astrocytes, neurons, myeloid and endothelial cells per donor (Banner); 8 age-sex-PMI tuples and 1 donor ID shared with GSE95587.
+GSE342635	AD-C	hypothalamus (single cell)	UNC		21	21		SC	Single-cell.
+GSE159541	AD-C	brain extracellular vesicles (small RNA)	UNC		69	21		REPEAT M1	Three fractions per donor (tissue, pellet, EV).
+GSE310554	AD-C	cortex and vessels (single nucleus)	UNC		19	20		SC	Single-nucleus.
+GSE214979	AD-C	dlpfc (single nucleus multiome)	UNC		18	19		SC	Single-nucleus multiome.
+GSE214637	AD-C	dlpfc	LINK	HX10					Shares its GSMs with GSE214979.
+GSE226901	AD-C	cortex	UNC		40	18		CHECK-ASSAY	Responses to plaques and tangles: possibly laser capture or spatial.
+GSE345053	AD-C	superior temporal gyrus	UNC		46	15		CHECK-ASSAY	Reelin and TDP-43 comorbidity: bulk or single-nucleus to confirm.
+GSE266459	AD-C	cortex	UNC		12	12		REPEAT	Includes ASO-treated samples (in vitro, HX03); only the untreated brain samples are usable.
+GSE233208	AD-C	cortex (single nucleus and Visium)	UNC		12	12		SC	AD, early AD and Down syndrome with AD.
+GSE160936	AD-C	sorted astrocytes and microglia	UNC		12	12		SC	Sorted glia.
+GSE327289	AD-C	cerebral vessels (single nucleus)	UNC		16	12		SC	Single-nucleus.
+GSE167494	AD-C	sorted astrocytes and oligodendrocytes (single nucleus)	UNC		13	11		SC	SuperSeries with GSE167490 and GSE167492.
+E-MTAB-11983	AD-C	synaptosomes (miRNA)	UNC		10	10		M1	Synaptosomal miRNA.
+GSE53699	AD-C	cortex	LINK	HX10					SuperSeries: AD brain RNA-seq (GSE53697) plus IMR-32 cell-line CLIP (in vitro).
+GSE6834	AD-C	temporal cortex	LINK	HX10					SuperSeries of GSE6774 and GSE6778 (epilepsy and AD).
+GSE120584	AD-C	serum (miRNA)	INCL		1021	288		M1	Japanese dementia cohort (NCGG): AD v normal cognition; DLB, VaD and MCI are separate strata.
+GSE140829	AD-C	whole blood	INCL		204	249			ANMerge / dementia blood arrays (AD, MCI, controls).
+GSE140831	AD-C	whole blood	LINK	HX10					Contains all GSE140829 samples plus other dementias (bvFTD, PSP, PPA): kept through GSE140829 for AD; the other dementias are not used.
+GSE63060	AD-C	whole blood	INCL		145	104			AddNeuroMed batch 1.
+GSE63061	AD-C	whole blood	INCL		139	134			AddNeuroMed batch 2.
+GSE63063	AD-C	whole blood	LINK	HX10					SuperSeries of GSE63060 and GSE63061.
+E-GEOD-63060	AD-C	whole blood	LINK	HX10					ArrayExpress copy of GSE63060.
+GSE248423	AD-C	whole blood	LINK	HX10					SuperSeries of GSE248417 and GSE248422.
+GSE248417	AD-C	whole blood	UNC		49	49		CHECK-ASSAY	'[lncRNA]': if the platform is lncRNA-only it is HX09; if it also measures mRNA it is usable.
+GSE248422	AD-C	whole blood (small RNA)	INCL		49	49		M1	Same donors as GSE248417.
+GSE85426	AD-C	whole blood	INCL		90	90			Probable AD v non-demented controls.
+GSE338073	AD-C	plasma (miRNA)	INCL		87	82		M1	PD and DLB are separate strata.
+GSE305625	AD-C	plasma (miRNA)	INCL		77	83		M1	Donor-matched CSF is out of scope.
+GSE226602	AD-C	PBMC	INCL		56	44			RNA with TCR and BCR.
+GSE153104	AD-C	PBMC, CD4 memory and CD8 memory T cells	INCL		27	28			Cell types are separate cells.
+GSE46579	AD-C	whole blood (miRNA)	INCL		48	22		M1	12-miRNA signature study.
+GSE249477	AD-C	whole blood	INCL		21	21			MCI (20) is the AD-MCI stratum.
+E-MTAB-11103	AD-C	plasma (miRNA)	INCL		28	20		M1	Preclinical AD and MCI are separate strata.
+GSE311885	AD-C	plasma (miRNA)	INCL		20	21		M1	FTD is a separate stratum.
+E-MTAB-6094	AD-C	PBMC	INCL		22	13			Bulk arrays.
+GSE352256	AD-C	whole blood	INCL		10	10			RNA-seq counts.
+GSE279624	AD-C	plasma (exRNA)	INCL		10	10		M1	Extracellular RNA.
+GSE122438	AD-C	PBMC	UNC		40	29		REPEAT	Curcumin study: PBMC treated in vitro (HX03); only untreated samples are usable.
+GSE350859	AD-C	plasma	UNC		29	26		CHECK-ASSAY	SECmeres v extracellular vesicles: a method study.
+GSE215789	AD-C	plasma and serum (miRNA)	UNC		28	21		REPEAT M1	Two biofluids per donor; MCI 63.
+E-MTAB-10600	AD-C	whole blood	UNC		17	17		REPEAT	Dementia and controls at two time points: baseline only.
+GSE242923	AD-C	serum EV (miRNA)	UNC		17	12		M1	Adipocyte-derived EVs from serum (CSF part out of scope).
+GSE239454	AD-C	blood cells	UNC		11	15		CHECK-DEF	AD and PD; labels to confirm.
+GSE106241	AD-PATH	inferior temporal cortex	INCL		60			BRAAK	Braak-staged cohort (secondary AD-PATH cell).
+GSE110732	AD-PATH	frontal cortex	INCL		129			BRAAK	Contains the GSE110731 samples.
+GSE110731	AD-PATH	frontal cortex	LINK	HX10					All its samples are in GSE110732.
+GSE1297	AD-PATH	hippocampus CA1	INCL		31			BRAAK	Blalock 2004: incipient to severe AD by MMSE and NFT.
+GSE131617	AD-PATH	entorhinal, temporal and frontal cortex	INCL		71			BRAAK	Braak-staged, 71 donors x 3 regions (426 samples; donor count corrected in the S2b rebuild).
+GSE264648	AD-PATH	cortex	INCL		49			BRAAK	Braak-staged.
+GSE29652	AD-PATH	temporal cortex	INCL		18			BRAAK	Small.
+GSE263468	AD-PATH	frontal and parietal cortex	INCL		46			BRAAK REPEAT	Braak-staged; 244 samples of 46 donors.
+GSE136243	AD-PATH	plasma	UNC		35			BRAAK REPEAT	Plasma with Braak stage (autopsy-confirmed donors); repeated samples.
+GSE222007	AD-PATH	prefrontal cortex	UNC		20			BRAAK REPEAT	Two samples per donor.
+GSE147528	AD-PATH	entorhinal and frontal (single nucleus)	UNC		10			BRAAK SC	Single-nucleus by Braak stage.

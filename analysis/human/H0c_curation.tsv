@@ -92,3 +92,7 @@ GSE54643	.	note	smokers only (pack-years > 0 for every sample): no non-smoker ar
 GSE54690	.	note	smokers only (pack-years > 0 for every sample): no non-smoker arm	hand review 2026-12-23
 GSE181982	.	counts_smoking	15;5	the SuperSeries holds the mRNA and the small-RNA libraries of the same donors, so its 30 v 10 samples are 15 v 5 donors (the mRNA SubSeries per region have 15 v 5)
 GSE30272	.	min_age	18	adults only (protocol Appendix B); applied to the Screen 2 sample audit
+E-MTAB-16535	.	exclude	atopic dermatitis (AD) in children, not Alzheimer disease	Screen 2 review 2026-12-29: the sample values say Rural_AD / Urban_AD; the study title says atopic dermatitis
+GSE268073	.	exclude	DNA methylation array (Infinium imprintome, genomic DNA)	Screen 2 review 2026-12-29: assay out of scope (HX09)
+E-MTAB-5200	.	exclude	pan-cancer compendium (PCAWG); AD calls came from UUID titles	Screen 2 review 2026-12-29: not an AD or smoking cohort
+E-MTAB-5423	.	exclude	pan-cancer compendium (PCAWG); AD calls came from UUID titles	Screen 2 review 2026-12-29: not an AD or smoking cohort

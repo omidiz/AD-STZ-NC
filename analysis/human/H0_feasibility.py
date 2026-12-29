@@ -324,11 +324,20 @@ def describe(s, kv=None):
     # in other fields (assessment group, blood group, amyloid stage, tumour/normal) a letter is not a diagnosis
     vals = [("AD" if v.strip().upper() == "A" else "control" if v.strip().upper() == "N" else v)
             if re.fullmatch(r"disease|disease status|disease state|diagnosis", k) else v for k, v in dg]
-    dcat = diag_cat(" | ".join(vals)) if dg else diag_cat(f"{s['title']} | {s['source']}")
+    # titles and sources without long IDs: a UUID such as 'bffe28e9-...-ad8c-...' must not read as 'AD' (E-MTAB-5200; Screen 2 review)
+    tsrc = re.sub(r"\b[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}\b|\b(?=[0-9a-z]*\d)[0-9a-z]{12,}\b", " ",
+                  f"{s['title']} | {s['source']}", flags=re.I)
+    dcat = diag_cat(" | ".join(vals)) if dg else diag_cat(tsrc)
     if dcat == "other" and dg:  # the diagnosis fields say nothing usable: the title and source (e.g. GSE243292 'Brain, Alzheimer's Disease, sample 8')
-        t = diag_cat(f"{s['title']} | {s['source']}")
+        t = diag_cat(tsrc)
         if t != "other":
             dcat = t
+    # 'AD' is alcohol dependence in alcohol studies or atopic dermatitis (E-MTAB-16535) (GSE62699 'alcohol dependence (AD)'; GSE161986 'diagnosis: alcohol' with 'AD' in the
+    # titles): no AD call when the series' diagnosis fields name alcohol and nothing names Alzheimer or dementia (Screen 2 review)
+    if dcat in ("AD", "AD_mixed"):
+        dvals = " ".join(v for k, vs in kv.items() if K_DIAG.search(k) and not K_SMOKE.search(k) for v in vs) + " " + dtext
+        if re.search(r"alcohol|ethanol|dermatitis|atopic|eczema", dvals, re.I) and not re.search(r"alzheimer|dementia|braak|cerad", dvals, re.I):
+            dcat = "other"
     if dcat == "other":  # CDR alone: 0 = control, 0.5 = MCI, >= 1 = dementia (AD to be checked by hand)
         m = next((v for k, v in dg if re.search(r"\bcdr\b|clinical dementia rating", k)), None) or \
             next((x.group(1) for x in [re.search(r"\bcdr:?\s*([\d.]+)", dtext)] if x), None)
