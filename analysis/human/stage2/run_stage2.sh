@@ -1,7 +1,8 @@
 #!/bin/bash
 # Stage 2 of the human arm (S2_criteria.md): driver for the Kaggle notebooks of this stage (KAGGLE_STEPS.md, notebooks in kaggle/).
 #
-# Normal use: 5 notebooks at the same time, ROLE=slot SLOT=0..4. Each slot runs all its steps one after the other:
+# Round 2 and later (file stage2/ROUND): ROLE=slot SLOT=0..9, any number of notebooks; a shared task queue (see round_queue).
+# Round 1: 5 notebooks at the same time, ROLE=slot SLOT=0..4. Each slot runs all its steps one after the other:
 #   1. S2a search completion, one part per slot (0 epmc_smoking, 1 epmc_ad, 2 epmc_sud, 3 other, 4 georel)
 #   2. waits for the S2a merge, then H0 re-run shard SLOT of 4 (slots 0-3) or H0e, the ArrayExpress re-run (slot 4)
 #   3. waits for H0c and Screen 1, then the Screen 2 sample audit (S2b) shard SLOT of 5
@@ -48,9 +49,9 @@ claim() {  # claim <dir>: 0 if this notebook wrote <dir>/CLAIM first (so it merg
       echo "stale claim in $d: taking it over"
     fi
     mkdir -p "$d"; echo "$(date +%s) slot=${SLOT:-} role=${ROLE:-} $(date -u)" > "$f"
-    git add "$f"; git commit -qm "Human stage 2 (Kaggle): claim $(basename "$d") merge"
+    git add "$f"; git commit -qm "Human stage 2 (Kaggle): claim $(basename "$d")"
     git push -q origin "HEAD:$BRANCH" && return 0
-    git reset -q --hard HEAD~1; sleep $((RANDOM % 10 + 3))
+    git reset -q --mixed HEAD~1; rm -f "$f"; sleep $((RANDOM % 10 + 3))  # undo only the claim commit; keep other files
   done
   return 1
 }
@@ -159,10 +160,11 @@ do_s2b() {  # do_s2b <shard>
   fi
 }
 
-do_h0_rebuild() {  # round 2+: re-classify the H0 samples from the raw records of round 1 (kept in git history); no network
-  pull
-  if [ -e $P/H0/DONE ]; then echo "H0 rebuild: already on GitHub"; return 0; fi
-  claim $P/H0r || { echo "H0 rebuild is run by another notebook"; return 0; }
+# ---- Round 2 and later: a shared task queue. Every notebook takes the next task that no other notebook has claimed, so the work
+# finishes with any number of notebooks (1 to 10); a task claimed by a notebook that stopped is taken over after 3 hours.
+H0E_SHARDS=${H0E_SHARDS:-8}; Q_S2B=${Q_S2B_SHARDS:-10}; TQ=$P/tasks
+
+t_h0rebuild() {  # re-classify the H0 samples from the raw records of round 1 (kept in git history); no network
   step "H0 rebuild: classification of the round-1 raw records with the current rules ($CPUS processes)"
   git fetch -q --deepen=500 origin "$BRANCH" 2>/dev/null
   local rev; rev=$(git log --format=%H -1 --diff-filter=D -- "$S/parts/H0/part_0of${H0_SHARDS}.json.gz")
@@ -171,30 +173,88 @@ do_h0_rebuild() {  # round 2+: re-classify the H0 samples from the raw records o
   for f in $(shard_names $H0_SHARDS); do git show "$rev^:$S/parts/H0/$f" > $tmp/$f || exit 1; done
   H0_PARTS=$tmp H0_MODE=merge NSHARDS=$H0_SHARDS run H0_rebuild python3 -I $H/H0_feasibility.py
   mkdir -p $P/H0; date -u > $P/H0/DONE
-  push "Human stage 2 (Kaggle, round $ROUND): H0 re-classified with the tissue fixes (VTA, insula, Tempus blood, B cells, platelets, blood of cancer patients)" \
+  push "Human stage 2 (Kaggle, round $ROUND): H0 re-classified with the current tissue and smoking rules" \
     $H/H0_streams.tsv $H/H0_series.tsv.gz $H/H0_samples.tsv.gz $H/H0_cells.tsv.gz $H/H0_fields.tsv.gz $H/H0_gate_smoking.tsv $H/H0_gate_AD.tsv \
-    $H/H0_summary.txt $S/logs/H0_rebuild.log $P/H0
+    $H/H0_summary.txt $S/logs/H0_rebuild.log $P/H0 $TQ/h0rebuild
 }
 
-do_h0e_round() {  # round 2+: H0e with the current rules
-  pull
-  if [ -e $P/H0e/DONE ]; then echo "H0e: already on GitHub"; return 0; fi
-  claim $P/H0er || { echo "H0e is run by another notebook"; return 0; }
-  step "H0e (ArrayExpress) with the current rules"
-  run H0e python3 -I $H/H0e_arrayexpress.py
-  mkdir -p $P/H0e; date -u > $P/H0e/DONE
-  push "Human stage 2 (Kaggle, round $ROUND): H0e re-run with the current rules" $H/H0e_studies.tsv $H/H0e_gate_smoking.tsv $H/H0e_gate_AD.tsv $S/logs/H0e.log $P/H0e
+t_h0e() {  # t_h0e <shard>: read the ArrayExpress sample tables of one shard (the part keeps them for later rounds)
+  local k=$1 N=$H0E_SHARDS
+  step "H0e shard $k of $N (ArrayExpress sample tables)"
+  H0E_PARTS=$P/H0e H0E_MODE=shard NSHARDS=$N SHARD=$k run "H0e_shard$k" python3 -I $H/H0e_arrayexpress.py
+  push "Human stage 2 (Kaggle, round $ROUND): H0e shard $k of $N" $P/H0e/part_${k}of${N}.json.gz $S/logs/H0e_shard$k.log $TQ/h0e_$k
+}
+
+t_s2b() {  # t_s2b <shard>
+  local k=$1 N=$Q_S2B
+  step "S2b Screen 2 sample audit, shard $k of $N"
+  S2B_PARTS=$P/S2b S2B_MODE=shard NSHARDS=$N SHARD=$k run "S2b_shard$k" python3 -I $S/S2b_sample_audit.py
+  push "Human stage 2 (Kaggle, round $ROUND): S2b shard $k of $N" $P/S2b/part_${k}of${N}.json.gz $S/logs/S2b_shard$k.log $TQ/s2b_$k
+}
+
+task() {  # task <name>: run the task once across all notebooks (skipped if its output is on GitHub or another notebook holds it)
+  local name=$1 out
+  case $name in
+    h0rebuild) out=$P/H0/DONE ;;
+    h0e_*) out=$P/H0e/part_${name#h0e_}of${H0E_SHARDS}.json.gz; [ -e $P/H0e/DONE ] && return 0 ;;
+    s2b_*) out=$P/S2b/part_${name#s2b_}of${Q_S2B}.json.gz; [ -e $P/S2b/DONE ] && return 0 ;;
+  esac
+  [ -e "$out" ] && return 0
+  claim $TQ/$name || return 0
+  case $name in h0rebuild) t_h0rebuild ;; h0e_*) t_h0e "${name#h0e_}" ;; s2b_*) t_s2b "${name#s2b_}" ;; esac
+}
+
+merge_h0e() {
+  [ -e $P/H0e/DONE ] && return 0
+  have_all $P/H0e $(shard_names $H0E_SHARDS) && claim $P/H0e || return 0
+  step "H0e merge: classification of all ArrayExpress sample tables"
+  H0E_PARTS=$P/H0e H0E_MODE=merge NSHARDS=$H0E_SHARDS run H0e_merge python3 -I $H/H0e_arrayexpress.py
+  date -u > $P/H0e/DONE; git rm -q $P/H0e/part_*.json.gz  # the parts stay in git history for later rounds
+  push "Human stage 2 (Kaggle, round $ROUND): H0e merged with the current rules" $H/H0e_studies.tsv $H/H0e_gate_smoking.tsv $H/H0e_gate_AD.tsv \
+    $S/logs/H0e_merge.log $P/H0e
+}
+
+merge_s2b() {
+  [ -e $P/S2b/DONE ] && return 0
+  have_all $P/S2b $(shard_names $Q_S2B) && claim $P/S2b || return 0
+  step "S2b merge: cohort table and donor overlap"
+  S2B_PARTS=$P/S2b S2B_MODE=merge NSHARDS=$Q_S2B run S2b_merge python3 -I $S/S2b_sample_audit.py
+  date -u > $P/S2b/DONE; git rm -q $P/S2b/part_*.json.gz
+  push "Human stage 2 (Kaggle, round $ROUND): S2b Screen 2 sample audit merged (sample sheets, file lists, donor overlap)" \
+    $S/S2b_samples.tsv.gz $S/S2b_cohorts.tsv $S/S2b_files.tsv $S/S2b_overlap.tsv $S/S2b_summary.txt $S/logs/S2b_merge.log $P/S2b
+}
+
+queue() {  # queue <tasks...>: go through the tasks, starting at this notebook's own place in the list
+  local L=("$@") n=$# i
+  for i in $(seq 0 $((n - 1))); do task "${L[$(( (i + SLOT) % n ))]}"; done
+}
+
+round_queue() {
+  local n=0 max=$(( ${WAIT_HOURS:-11} * 3600 / ${POLL:-120} ))
+  until pull && [ -e $P/final/DONE ]; do  # part A: H0 rebuild and the H0e shards, then the H0e merge, then H0c and Screen 1
+    queue h0rebuild $(for k in $(seq 0 $((H0E_SHARDS - 1))); do echo h0e_$k; done)
+    merge_h0e; final
+    pull; [ -e $P/final/DONE ] && break
+    [ $n -eq 0 ] && echo "waiting for the other notebooks (part A; checked every ${POLL:-120} s)"
+    n=$((n + 1)); [ $n -gt $max ] && { echo "gave up waiting"; exit 1; }; sleep "${POLL:-120}"
+  done
+  n=0
+  until pull && [ -e $P/S2b/DONE ]; do  # part B: the S2b shards, then the S2b merge
+    queue $(for k in $(seq 0 $((Q_S2B - 1))); do echo s2b_$k; done)
+    merge_s2b
+    pull; [ -e $P/S2b/DONE ] && break
+    [ $n -eq 0 ] && echo "waiting for the other notebooks (part B; checked every ${POLL:-120} s)"
+    n=$((n + 1)); [ $n -gt $max ] && { echo "gave up waiting"; exit 1; }; sleep "${POLL:-120}"
+  done
+  echo "STAGE 2 KAGGLE WORK COMPLETE (round $ROUND)"
 }
 
 echo "round $ROUND (parts in $P)"
 case "${ROLE:-slot}" in
   slot)
-    if [ "$ROUND" -gt 1 ]; then  # round 2+: S2a and the H0 downloads are kept; re-classify, then H0c, Screen 1 and S2b again
-      : "${SLOT:?set SLOT=0..4}"
-      case "$SLOT" in 0) do_h0_rebuild ;; 1) do_h0e_round ;; esac
-      final
-      do_s2b "$SLOT"
-      pull; [ -e $P/S2b/DONE ] && echo "STAGE 2 KAGGLE WORK COMPLETE (round $ROUND)" || echo "slot $SLOT done; the other slots finish the rest"
+    if [ "$ROUND" -gt 1 ]; then  # round 2+: S2a and the H0 downloads are kept; a task queue for any number of notebooks
+      : "${SLOT:?set SLOT=0..9}"
+      round_queue
       rm -rf $H/__pycache__ $S/__pycache__; exit 0
     fi
     : "${SLOT:?set SLOT=0..4}"

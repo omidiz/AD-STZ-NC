@@ -5,7 +5,7 @@ as H0 (tissue, smoking, diagnosis: H0_feasibility.describe). No expression data 
 Run from the repository root:   python analysis/human/H0e_arrayexpress.py
 Outputs (commit): analysis/human/H0e_studies.tsv (every non-GEO study found, with counts), H0e_gate_smoking.tsv and H0e_gate_AD.tsv
 (same columns as the H0 gate tables, so H0c can read them together)."""
-import collections, csv, io, json, os, re, sys, time, urllib.parse, urllib.request
+import collections, gzip, csv, io, json, os, re, sys, time, urllib.parse, urllib.request
 from concurrent.futures import ThreadPoolExecutor
 
 HERE = os.path.dirname(os.path.abspath(__file__)) + "/"
@@ -91,7 +91,8 @@ def samples(acc):
     return [s for s in by.values() if "homo sapiens" in s["org"].lower()], geo
 
 
-def main():
+def collect():
+    """The studies whose sample tables are read: search hits with an expression type and a topic or tissue word, plus the S2a accessions."""
     H_ = hits()
     expr = {a: h for a, h in H_.items() if not a.startswith("E-GEOD") and EXPR.search(h.get("content", "") or "")}
     # the sample tables are read for every study whose text names smoking, AD, or a brain or blood tissue
@@ -104,20 +105,56 @@ def main():
             keep.setdefault(a, {"title": "", "content": "added by stage-2 search (S2a)", "release_date": "", "queries": {"S2a"}})
         print(f"S2a extra accessions: {len(xs)}", flush=True)
     print(f"non-GEO expression studies: {len(expr)} of {len(H_)} hits; sample tables to read: {len(keep)}", flush=True)
-    studies, cells = [], collections.Counter()
+    return keep
 
+
+def read(keys):
     def one(acc):
         try:
             return acc, *samples(acc)
         except Exception as e:  # noqa: BLE001
             return acc, None, f"ERROR {str(e)[:60]}"
-
     got = {}
     with ThreadPoolExecutor(H.WORKERS) as ex:
-        for i, (acc, S, geo) in enumerate(ex.map(one, sorted(keep))):
+        for i, (acc, S, geo) in enumerate(ex.map(one, sorted(keys))):
             got[acc] = (S, geo)
             if (i + 1) % 200 == 0:
-                print(f"  {i + 1} / {len(keep)}", flush=True)
+                print(f"  {i + 1} / {len(keys)}", flush=True)
+    return got
+
+
+def main():
+    """H0E_MODE=all (default); shard with SHARD / NSHARDS: read the sample tables of every NSHARDS-th study and save them with the study
+    records (H0E_PARTS folder); merge with NSHARDS: classify the samples of all parts and write the outputs. The parts keep the raw
+    sample tables, so a later round can re-classify them without new downloads."""
+    mode, N, k = os.environ.get("H0E_MODE", "all"), int(os.environ.get("NSHARDS", "1") or 1), int(os.environ.get("SHARD", "0") or 0)
+    pdir = os.environ.get("H0E_PARTS", HERE + "stage2/parts/H0e/").rstrip("/") + "/"
+    if mode == "merge":
+        keep, got = {}, {}
+        for i in range(N):
+            with gzip.open(pdir + f"part_{i}of{N}.json.gz", "rt") as h:
+                d = json.load(h)
+            for a, x in d["keep"].items():
+                keep[a] = dict(x, queries=set(x["queries"]))
+            got.update({a: tuple(v) for a, v in d["got"].items()})
+        print(f"merged {N} parts: {len(keep)} studies", flush=True)
+    else:
+        keep = collect()
+        if mode == "shard":
+            keep = {a: h for j, (a, h) in enumerate(sorted(keep.items())) if j % N == k}
+        got = read(keep)
+        if mode == "shard":
+            os.makedirs(pdir, exist_ok=True)
+            with gzip.open(pdir + f"part_{k}of{N}.json.gz", "wt") as h:
+                json.dump({"shard": k, "nshards": N, "keep": {a: dict(x, queries=sorted(x["queries"])) for a, x in keep.items()},
+                           "got": got}, h)
+            print(f"part written: {pdir}part_{k}of{N}.json.gz ({len(keep)} studies)", flush=True)
+            return
+    build(keep, got)
+
+
+def build(keep, got):
+    studies, cells = [], collections.Counter()
     for i, (acc, h) in enumerate(sorted(keep.items())):
         S, geo = got[acc]
         S = S or []

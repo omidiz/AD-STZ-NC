@@ -121,7 +121,9 @@
     - in vitro material (cultures, iPSC-derived cells) is 'other' even when it names a brain cell type.
   - In the two shards checked: +930 blood and +117 brain samples. 388 cultured or iPSC brain-cell samples left 'brain', which is correct (HX03).
 - **Smoking rule fixed.** In a field that also lists former smokers ('Yes / Ex / No', e.g. GSE44456), 'No' is now never.
-- **Round 2** (`ROUND` = 2) re-classifies H0 from the round-1 raw records kept in git history (no new downloads) and re-runs H0e, H0c, Screen 1 and S2b. Tested with stub scripts and 5 clones at once.
+- **Round 2** (`ROUND` = 2) re-classifies H0 from the round-1 raw records kept in git history (no new downloads) and re-runs H0e, H0c, Screen 1 and S2b.
+  - Up to 10 notebooks share a task queue. H0e is split into 8 shards (it took 45 minutes to 2.5 hours in one notebook) and its parts now keep the raw sample tables; S2b is split into 10 shards.
+  - Tested with stub scripts, with 10 and with 3 clones at once: each step ran once and all results were merged.
 
 ## Next
 

@@ -1,6 +1,6 @@
 # Human arm, stage 2: how to run it on Kaggle
 
-There are **5 notebooks** in `analysis/human/stage2/kaggle/`: `hs2_slot0.ipynb` … `hs2_slot4.ipynb`. Start all five at the same time.
+There are **10 notebooks** in `analysis/human/stage2/kaggle/`: `hs2_slot0.ipynb` … `hs2_slot9.ipynb`. Round 1 used slots 0 to 4; from round 2 on, any number of them (1 to 10) can run at the same time (see Rounds).
 
 How it works:
 
@@ -57,13 +57,20 @@ The file `analysis/human/stage2/ROUND` names the round to run. The same 5 notebo
 round in the repository, and the notebooks are run again without changes.
 
 - **Round 1:** S2a search, H0 and H0e downloads, H0c, Screen 1 and the Screen 2 audit (S2b). Done on 2026-12-29.
-- **Round 2:** after the fixes of the tissue rules and of 'No' in Yes / Ex / No smoking fields. No new searches or downloads for H0.
-  - slot 0 re-classifies the H0 raw records of round 1 (taken from git history) on 4 processes;
-  - slot 1 re-runs H0e;
-  - the last of the two runs H0c and Screen 1;
-  - all five run the S2b audit again (5 shards).
-
-  Markers are in `parts/r2/`. Expected time: about 1 to 1.5 hours.
+- **Round 2:** after the fixes of the tissue rules and of 'No' in Yes / Ex / No smoking fields. No new searches; no new GEO downloads.
+  - Notebooks: `hs2_slot0` to `hs2_slot9`; any number from 1 to 10 can run at the same time.
+  - All notebooks share one task queue: each takes the next task no other notebook holds. A task held by a notebook that stopped is taken over after 3 hours.
+  - Tasks, part A:
+    - the H0 re-classification of the round-1 raw records (from git history, 4 processes);
+    - 8 H0e shards (the ArrayExpress sample tables, now saved for later rounds);
+    - the H0e merge;
+    - H0c and Screen 1.
+  - Tasks, part B:
+    - 10 S2b shards;
+    - the S2b merge.
+  - Every notebook keeps working or waiting until the S2b merge is pushed; each log then ends with `STAGE 2 KAGGLE WORK COMPLETE (round 2)`.
+  - Markers and task claims are in `parts/r2/`.
+  - Expected time with 10 notebooks: about 30 to 60 minutes. H0e depends on the speed of the EBI server.
 
 ## If something stops
 
