@@ -6,6 +6,7 @@ GPL10904	Illumina HumanHT-12 V4.0 expression beadchip (gene symbol)	oligonucleot
 GPL10983	[Mitochip_2] Affymetrix Human Mitochondrial Resequencing Array 2.0	in situ oligonucleotide
 GPL10999	Illumina Genome Analyzer IIx (Homo sapiens)	high-throughput sequencing
 GPL11154	Illumina HiSeq 2000 (Homo sapiens)	high-throughput sequencing
+GPL11237	Konyang-homo sapiens-Macarrray4.5k-v1.0	spotted DNA/cDNA
 GPL11532	[HuGene-1_1-st] Affymetrix Human Gene 1.1 ST Array [transcript (gene) version]	in situ oligonucleotide
 GPL13158	[HT_HG-U133_Plus_PM] Affymetrix HT HG-U133+ PM Array Plate	in situ oligonucleotide
 GPL13369	Illumina Human Whole-Genome DASL HT	oligonucleotide beads
@@ -24,6 +25,7 @@ GPL16025	NimbleGen Homo sapiens Expression Array [100718_HG18_opt_expr]	in situ 
 GPL16288	AB 5500xl Genetic Analyzer (Homo sapiens)	high-throughput sequencing
 GPL16304	Illumina HumanMethylation450 BeadChip [UBC enhanced annotation v1.0]	oligonucleotide beads
 GPL16384	[miRNA-3] Affymetrix Multispecies miRNA-3 Array	in situ oligonucleotide
+GPL16558	AB 5500 Genetic Analyzer (Homo sapiens)	high-throughput sequencing
 GPL16686	[HuGene-2_0-st] Affymetrix Human Gene 2.0 ST Array [transcript (gene) version]	in situ oligonucleotide
 GPL16699	Agilent-039494 SurePrint G3 Human GE v2 8x60K Microarray 039381 (Feature Number version)	in situ oligonucleotide
 GPL16791	Illumina HiSeq 2500 (Homo sapiens)	high-throughput sequencing
@@ -106,6 +108,7 @@ GPL6804	[GenomeWideSNP_5] Affymetrix Genome-Wide Human SNP 5.0 Array	in situ oli
 GPL6848	Agilent-012391 Whole Human Genome Oligo Microarray G4112A (Probe Name version)	in situ oligonucleotide
 GPL6883	Illumina HumanRef-8 v3.0 expression beadchip	oligonucleotide beads
 GPL6947	Illumina HumanHT-12 V3.0 expression beadchip	oligonucleotide beads
+GPL8179	Illumina Human v2 MicroRNA expression beadchip	oligonucleotide beads
 GPL8490	Illumina HumanMethylation27 BeadChip (HumanMethylation27_270596_v.1.2)	oligonucleotide beads
 GPL8757	USC/XJZ Human 0.9 K miRNA-940-v1.0	in situ oligonucleotide
 GPL9183	Illumina GoldenGate Methylation Cancer Panel I	oligonucleotide beads

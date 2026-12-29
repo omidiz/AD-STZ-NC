@@ -1,17 +1,15 @@
-  series info 200 / 461
-  series info 400 / 461
-Counter({'bulk expression': 375, 'not usable: DNA methylation': 77, 'small RNA (miRNA)': 58, 'single-cell / single-nucleus': 30, 'not usable: DNA (no RNA)': 20, 'not usable: added by stage-2 search (type ': 18, 'not usable: genotyping': 12, 'not usable: protein / peptide': 10, 'targeted panel': 5, 'not usable: circRNA / lncRNA array': 4, 'excluded: iPSC-derived (isogenic) astrocytes and neurons in culture': 2, 'not usable: OTHER': 1, 'excluded: perturb-seq of CD4 T cells': 1, 'not usable: WGS/GENOMIC(89); WXS/GENOMIC(6': 1, 'not usable: Targeted-Capture/GENOMIC(200)': 1, 'excluded: MitoChip resequencing array': 1, 'excluded: buccal cells on a CpG island array': 1, 'excluded: kidney cortex': 1, 'not usable: WGS/GENOMIC(12)': 1, 'excluded: mouse N2A / APP-N2A cell-line exosomes': 1})
-disposition: 2054 series; in gate 373; flagged for hand review 36
-blood: PBMC / leukocyte subsets                  smoking  22 groups (8 >=20; 4 >=20 within controls) | AD  13 groups (3 >=20) | Level 2 (to confirm) | broad Level 2 (to confirm)
-blood: plasma / serum (extracellular RNA)        smoking   2 groups (0 >=20; 0 >=20 within controls) | AD   2 groups (1 >=20) | below Level 1 | broad below Level 1
-blood: whole blood                               smoking  36 groups (20 >=20; 8 >=20 within controls) | AD  13 groups (6 >=20) | Level 2 (to confirm) | broad Level 2 (to confirm)
-brain: VTA / midbrain / substantia nigra         smoking   0 groups (0 >=20; 0 >=20 within controls) | AD   3 groups (0 >=20) | below Level 1 | broad below Level 1
+Counter({'bulk expression': 384, 'not usable: DNA methylation': 79, 'small RNA (miRNA)': 64, 'single-cell / single-nucleus': 31, 'not usable: DNA (no RNA)': 20, 'not usable: added by stage-2 search (type ': 17, 'not usable: genotyping': 12, 'not usable: protein / peptide': 10, 'targeted panel': 6, 'not usable: circRNA / lncRNA array': 4, 'excluded: iPSC-derived (isogenic) astrocytes and neurons in culture': 2, 'not usable: OTHER': 1, 'excluded: perturb-seq of CD4 T cells': 1, 'not usable: WGS/GENOMIC(89); WXS/GENOMIC(6': 1, 'not usable: Targeted-Capture/GENOMIC(200)': 1, 'excluded: MitoChip resequencing array': 1, 'excluded: buccal cells on a CpG island array': 1, 'excluded: kidney cortex': 1, 'not usable: WGS/GENOMIC(12)': 1, 'excluded: mouse N2A / APP-N2A cell-line exosomes': 1})
+disposition: 2054 series; in gate 382; flagged for hand review 36
+blood: PBMC / leukocyte subsets                  smoking  23 groups (9 >=20; 4 >=20 within controls) | AD  13 groups (3 >=20) | Level 2 (to confirm) | broad Level 2 (to confirm)
+blood: plasma / serum (extracellular RNA)        smoking   2 groups (0 >=20; 0 >=20 within controls) | AD   3 groups (2 >=20) | below Level 1 | broad below Level 1
+blood: whole blood                               smoking  37 groups (21 >=20; 8 >=20 within controls) | AD  13 groups (6 >=20) | Level 2 (to confirm) | broad Level 2 (to confirm)
+brain: VTA / midbrain / substantia nigra         smoking   1 groups (0 >=20; 0 >=20 within controls) | AD   3 groups (0 >=20) | below Level 1 | broad below Level 1
 brain: amygdala                                  smoking   2 groups (0 >=20; 0 >=20 within controls) | AD   1 groups (0 >=20) | below Level 1 | broad below Level 1
 brain: cerebellum                                smoking   2 groups (0 >=20; 0 >=20 within controls) | AD   4 groups (3 >=20) | below Level 1 | broad below Level 1
 brain: entorhinal cortex                         smoking   0 groups (0 >=20; 0 >=20 within controls) | AD   5 groups (2 >=20) | below Level 1 | broad below Level 1
 brain: hippocampus                               smoking   4 groups (0 >=20; 0 >=20 within controls) | AD  15 groups (1 >=20) | below Level 1 | broad below Level 1
 brain: nucleus accumbens                         smoking   5 groups (2 >=20; 1 >=20 within controls) | AD   1 groups (0 >=20) | below Level 1 | broad below Level 1
-brain: other or unstated                         smoking   1 groups (0 >=20; 0 >=20 within controls) | AD  28 groups (4 >=20) | below Level 1 | broad below Level 1
+brain: other or unstated                         smoking   1 groups (0 >=20; 0 >=20 within controls) | AD  29 groups (4 >=20) | below Level 1 | broad below Level 1
 brain: parietal / occipital / cingulate / insula smoking   2 groups (0 >=20; 0 >=20 within controls) | AD  13 groups (3 >=20) | below Level 1 | broad below Level 1
 brain: prefrontal / frontal cortex               smoking   6 groups (2 >=20; 1 >=20 within controls) | AD  26 groups (9 >=20) | Level 2 (to confirm) | broad Level 2 (to confirm)
 brain: striatum (caudate, putamen)               smoking   3 groups (0 >=20; 0 >=20 within controls) | AD   3 groups (0 >=20) | below Level 1 | broad below Level 1

@@ -87,7 +87,7 @@ GSE110828	GSM_smoking_blood	157	0	47	smoking field but too few in one arm (curre
 GSE110829	C2;GSM_smoking_blood	212	0	47	smoking field but too few in one arm (current+ever 0, never+non 0, former 0) | only other exposures (maternal, passive, e-cigarette, cannabis: 157)				Integrative analysis of DNA methylation and gene expression data among preterm and/or small for gestational age infants during perinatal period
 GSE110852	C2;GSM_smoking_blood	57	0	57	smoking field but too few in one arm (current+ever 0, never+non 57, former 0)				Gene expression profiles of subjects exposed to Arsenic through drinking water in Pakistan
 GSE110907	H1	96	0	0	no brain or blood samples (other tissue 96)				Identification of tumor suppressor microRNAs by integrative miRNA and mRNA sequencing of matched tumor normal pairs in lung adenocarcinoma
-GSE110952	S2a	11	6	0	AD 5 v control 0 (MCI 0, other disease 0)				Functional studies of missense TREM2 mutations in human stem cell-derived microglia
+GSE110952	S2a	11	0	0	no brain or blood samples (other tissue 11)				Functional studies of missense TREM2 mutations in human stem cell-derived microglia
 GSE111366	A;C1	12	0	0	no brain or blood samples (other tissue 12)				Apolipoprotein E4 Expression Causes Gain of Toxic Function in Isogenic Human Induced Pluripotent Stem Cell-Derived Endothelial Cells
 GSE111396	GSM_smoking_blood	61	0	0	no brain or blood samples (other tissue 61)				DNA methylation in airway and parenchymal fibroblasts from individuals with and wthout COPD
 GSE11142	C2;GSM_smoking_blood	18	0	18	AD 0 v control 6 (MCI 0, other disease 0)				Nicotine effect on CEM model T cell line (kuo-affy-human-232861)
@@ -174,7 +174,7 @@ GSE12585	C2;GSM_smoking_blood	23	0	23	no smoking field and no AD/control labels	
 GSE12586	C2;GSM_smoking_blood	16	0	16	no smoking field and no AD/control labels				Alterations of gene expression in human peripheral lymphocytes after exposure to cigarette smoke condensate in vitro
 GSE125869	A;C1	15	0	0	no brain or blood samples (other tissue 15)				Reconstruction of the Human Blood-Brain Barrier in vitro reveals a Pathogenic Mechanism of APOE4 in Pericytes
 GSE12587	C2;GSM_smoking_blood	39	0	39	no smoking field and no AD/control labels				Alterations of global gene expression by cigarette smoke
-GSE125895	GSM_AD_brain	269	68	0	in gate table: AD:not usable: DNA methylation				Integrated DNA methylation and gene expression profiling  across multiple brain regions implicate novel genes in Alzheimer’s  disease
+GSE125895	GSM_AD_brain	269	133	0	in gate table: AD:not usable: DNA methylation				Integrated DNA methylation and gene expression profiling  across multiple brain regions implicate novel genes in Alzheimer’s  disease
 GSE126329	D	80	0	0	no brain or blood samples (other tissue 80)				ETHANOL ACTIVATES IMMUNE RESPONSE IN LYMPHOBLASTOID CELLS
 GSE12651	H1	0	0	0	no brain or blood samples (other tissue 0)				The microRNAs hsa-miR-342 and -494 are upregulated in the brain of BSE-infected macaques
 GSE12667	S2a	75	0	0	no brain or blood samples (other tissue 75)				Discovery of somatic mutations in lung adenocarcinomas
@@ -193,7 +193,7 @@ GSE127977	C2;GSM_smoking_blood	19	0	19	AD 0 v control 4 (MCI 0, other disease 0)
 GSE12815	S2a	71	0	0	no brain or blood samples (other tissue 71)				PI3K pathway activity in the normal airway of smokers with lung cancer, and in smokers with airway dysplasia
 GSE128343	S2a	12	0	0	no brain or blood samples (other tissue 12)			SubSeries of: GSE128345	A large panel of isogenic APP and PSEN1 mutant human iPSC neurons reveals shared endosomal abnormalities mediated by APP b-CTFs, not Ab [RNA-seq]
 GSE128401	GSM_smoking_brain	46	46	0	smoking field but too few in one arm (current+ever 0, never+non 0, former 0) | AD 0 v control 23 (MCI 0, other disease 0)	smoking dose only (e.g. pack-years) without status (46)			Genome-wide methylation in alcohol use disorder subjects: implications for an epigenetic regulation of the cortico-limbic glucocorticoid receptors (NR3C1)
-GSE128647	S2a	15	0	0	no brain or blood samples (other tissue 15)				An intramolecular salt bridge linking TDP43’s RNA recognition motifs dictates RNA binding, protein stability and TDP43-dependent neurodegeneration
+GSE128647	S2a	15	0	15	no smoking field and no AD/control labels				An intramolecular salt bridge linking TDP43’s RNA recognition motifs dictates RNA binding, protein stability and TDP43-dependent neurodegeneration
 GSE128708	S2a	208	0	0	no brain or blood samples (other tissue 208)			SubSeries of: GSE128709	Exaggerated BMP4 signalling alters human airway basal progenitor cell differentiation to cigarette smoking-related phenotypes [array]
 GSE128709	S2a	279	0	0	no brain or blood samples (other tissue 279)			SuperSeries of: GSE101353; SuperSeries of: GSE128708	Exaggerated BMP4 signalling alters human airway basal progenitor cell differentiation to cigarette smoking-related phenotypes
 GSE128940	S2a	6	0	0	no brain or blood samples (other tissue 6)				IL-11 neutralising therapies for the treatment of nonalcoholic steatohepatitis
@@ -216,7 +216,7 @@ GSE131279	S2a	78	78	0	no smoking field and no AD/control labels			SubSeries of: 
 GSE131281	S2a	106	106	0	AD 0 v control 42 (MCI 0, other disease 64)			SubSeries of: GSE131282	Multiple sclerosis cortical normal-appearing grey matter and control grey matter
 GSE131391	S2a	12	0	0	no brain or blood samples (other tissue 12)				Characterizing smoking-induced transcriptional heterogeneity in the human bronchial epithelium at single-cell resolution
 GSE131617	A	426	426	0	AD 0 v control 0 (MCI 0, other disease 0)	pathology fields only, no diagnosis (426)	note: Braak NFT-staged (0, I-II, III-IV, V-VI; 426 samples, several regions); no clinical diagnosis; usable as a pathology contrast in stage 2		Genes associated with the progression of neurofibrillary tangles in Alzheimer's disease
-GSE13162	A	56	55	0	AD 0 v control 17 (MCI 0, other disease 0)				Expression data from postmortem human brain samples with and without FTLD-U
+GSE13162	A	56	56	0	AD 0 v control 17 (MCI 0, other disease 0)				Expression data from postmortem human brain samples with and without FTLD-U
 GSE13213	B;GSM_smoking_brain	117	0	0	no brain or blood samples (other tissue 117)				Relapse-related molecular signature in lung adenocarcinomas identifies patients with dismal prognosis
 GSE13214	A;C1;GSM_AD_blood;GSM_AD_brain	128	0	0	no brain or blood samples (other tissue 128)				Evaluation of gene expression profile in postmortem brain with Alzheimer´s disease-type neuropathological changes
 GSE132222	H1	100	0	0	no brain or blood samples (other tissue 100)				Small RNA sequencing of 50 laryngeal squamous cell carcinoma and paired adjacent normal tissues
@@ -272,7 +272,7 @@ GSE138382	H1	0	0	0	no brain or blood samples (other tissue 0)				miRNA profile i
 GSE138469	S2a	4	0	0	no brain or blood samples (other tissue 4)				Development of lncRNA expression of long-term cigarette smoking extract esophageal cell
 GSE13850	C2;GSM_smoking_blood	40	0	40	no smoking field and no AD/control labels				Gene Expression of Circulating B Lymphocytes for Smoking-related Osteoporosis in Postmenopausal Females
 GSE138695	A;GSM_AD_brain	12	0	0	no brain or blood samples (other tissue 12)				Gene expression analysis of astrocytes differentiated from iPS cells generated from the fibroblasts of PSEN1deltaE9 mutant AD and their isogenic control iPS lines
-GSE138747	C2	320	240	80	in gate table: smoking:not usable: DNA methylation			SuperSeries of: GSE138653; SuperSeries of: GSE138746	Multi-omics and Machine Learning Accurately Predicts Clinical Response to Adalimumab and Etanercept Therapy in Patients with Rheumatoid Arthritis
+GSE138747	C2	320	0	320	in gate table: smoking:not usable: DNA methylation			SuperSeries of: GSE138653; SuperSeries of: GSE138746	Multi-omics and Machine Learning Accurately Predicts Clinical Response to Adalimumab and Etanercept Therapy in Patients with Rheumatoid Arthritis
 GSE138851	C2;GSM_smoking_blood	15	0	15	in gate table: smoking:bulk expression				Bulk RNA sequencing of CD8 T cell from smokers and nonsmokers
 GSE138852	A	8	8	0	in gate table: AD:single-cell / single-nucleus				A single-cell atlas of the human cortex reveals drivers of transcriptional changes in  Alzheimer’s disease in specific cell subpopulations
 GSE138867	C2;GSM_smoking_blood	8	0	8	in gate table: smoking:single-cell / single-nucleus				Single-cell RNA sequencing of peripheral blood immune cells from smokers and nonsmokers
@@ -327,7 +327,7 @@ GSE147218	H1	14	0	14	AD 0 v control 7 (MCI 0, other disease 7)				Platelet miRNA
 GSE147232	GSM_AD_blood;H1	10	0	10	in gate table: AD:small RNA (miRNA)				microRNA microarray profile in the plasma of mild cognitive impairment due to Alzheimer's disease
 GSE147430	GSM_smoking_blood	132	0	132	in gate table: smoking:not usable: DNA methylation				Smoking effect on DNA methylation in human blood CD8T cells
 GSE147528	A	20	20	0	AD 0 v control 0 (MCI 0, other disease 0)	pathology fields only, no diagnosis (20)			Molecular characterization of selectively vulnerable neurons in Alzheimer’s Disease
-GSE147714	GSM_AD_blood;H1	12	0	0	no brain or blood samples (other tissue 12)				Next Generation Sequencing of 12 human platelet's miRNA for Alzheimer's disease study
+GSE147714	GSM_AD_blood;H1	12	0	12	AD 1 v control 8 (MCI 3, other disease 0)				Next Generation Sequencing of 12 human platelet's miRNA for Alzheimer's disease study
 GSE148000	GSM_smoking_blood	26	0	0	no brain or blood samples (other tissue 26)				Analysis of sputum methylation data in Asthma and COPD
 GSE148004	C2;GSM_smoking_blood	25	0	0	no brain or blood samples (other tissue 25)				Analysis of sputum gene expression data in Asthma and COPD
 GSE148021	GSM_smoking_brain	67	67	0	in gate table: smoking:not usable: DNA methylation				Brain areas involved with obsessive-compulsive disorder present different DNA methylation modulation
@@ -343,7 +343,7 @@ GSE14936	H1	56	0	0	no brain or blood samples (other tissue 56)				MiR-21 is an E
 GSE149383	B	33	0	0	no brain or blood samples (other tissue 33)				Drug resistant changes at the level of single cells
 GSE149599	A	12	0	0	no brain or blood samples (other tissue 12)				ND1 ex vivo gene therapy modulates the transcription of genes relevant to AD pathogenesis
 GSE149611	S2a	16	0	0	no brain or blood samples (other tissue 16)				Assess the effects of antipsychotic use on gene expression changes in dementia
-GSE149864	A	12	9	0	AD 0 v control 3 (MCI 0, other disease 0)				Rapid Generation of Regionally Specified CNS Neurons by Sequential Patterning and Conversion of Human Induced Pluripotent Stem Cells
+GSE149864	A	12	0	0	no brain or blood samples (other tissue 12)				Rapid Generation of Regionally Specified CNS Neurons by Sequential Patterning and Conversion of Human Induced Pluripotent Stem Cells
 GSE150693	H1	197	0	197	no smoking field and no AD/control labels				Prognosis prediction model for Alzheimer’s disease conversion from mild cognitive impairment by integrative analysis of multi-omics data
 GSE150696	A	42	42	0	in gate table: AD:bulk expression				Transcriptome profiling of prefrontal cortex (BA9) in neurodegenerative dementia using Affymetrix Human Transcriptome Array 2.0
 GSE151017	GSM_smoking_blood	78	0	0	no brain or blood samples (other tissue 78)				Methylome signature of bronchoalveolar cells from Multiple Sclerosis patients in relation to smoking
@@ -355,7 +355,7 @@ GSE152058	A	30	30	0	no smoking field and no AD/control labels				Cell Type-Speci
 GSE15222	A;GSM_AD_brain	363	363	0	in gate table: AD:bulk expression		compartment: brain: other or unstated		Genetic control of human brain transcript expression in Alzheimer’s disease.
 GSE152287	S2a	10	0	0	no brain or blood samples (other tissue 10)			SubSeries of: GSE152289	NAD+ supplementation counteracts senescence mediated by STING in Ataxia Telangiectasia models by improving mitophagy (Human)
 GSE152446	S2a	16	0	0	no brain or blood samples (other tissue 16)				Cigarette Smoke Activates NOTCH3 to Promote Goblet Cell Differentiation in Human Airway Epithelial Cells
-GSE152702	GSM_smoking_blood;H1	45	0	7	smoking groups present but not in the gate (check tissue class) | AD 0 v control 7 (MCI 0, other disease 0)	smoking			Circulating miR-16-5p, miR-92a-3p, and miR-451a in plasma from lung cancer patients: potential application in early detection and a regulatory role in tumorigenesis pathways.
+GSE152702	GSM_smoking_blood;H1	45	0	45	in gate table: smoking:small RNA (miRNA)				Circulating miR-16-5p, miR-92a-3p, and miR-451a in plasma from lung cancer patients: potential application in early detection and a regulatory role in tumorigenesis pathways.
 GSE152867	A	0	0	0	no brain or blood samples (other tissue 0)				In Vivo Chimeric Alzheimer’s Disease Modeling of Apolipoprotein E4 Toxicity in Human Neurons
 GSE15289	C2;GSM_smoking_blood	286	0	286	in gate table: smoking:bulk expression		study_focus: population sample		Systems epidemiology of blood transcriptome variability in a representative sample of postmenopausal women
 GSE153104	C1;GSM_AD_blood	166	0	166	in gate table: AD:bulk expression				Transcriptomic analysis of PBMC, CD4 memory and CD8 memory T cells in Alzheimer's disease patients and age-matched controls
@@ -436,7 +436,7 @@ GSE162498	C2;GSM_smoking_blood	17	0	4	smoking groups present but not in the gate
 GSE162499	C2;GSM_smoking_blood	12	0	4	smoking field but too few in one arm (current+ever 8, never+non 1, former 0)				Contribution of resident and circulating precursors to tumor-infiltrating CD8+ T cell populations in lung cancer [scTCR-seq]
 GSE162500	C2;GSM_smoking_blood	29	0	8	smoking groups present but not in the gate (check tissue class)	smoking			Contribution of resident and circulating precursors to tumor-infiltrating CD8+ T cell populations in lung cancer
 GSE162519	C2	40	0	0	no brain or blood samples (other tissue 40)				The immune microenvironment of HPV-negative oral squamous cell carcinoma from never-smokers and never-drinkers patients suggests higher clinical benefit of IDO1 and PD1/PD-L1 blockade
-GSE162812	A	6	0	6	no smoking field and no AD/control labels				Small molecule activation of a pseudoexon triggers huntingtin-lowering (AmpliSeq)
+GSE162812	A	6	0	0	no brain or blood samples (other tissue 6)				Small molecule activation of a pseudoexon triggers huntingtin-lowering (AmpliSeq)
 GSE162813	A	12	0	0	no brain or blood samples (other tissue 12)				Small molecule activation of a pseudoexon triggers huntingtin-lowering (RNA-Seq)
 GSE162873	S2a	8	0	0	no brain or blood samples (other tissue 8)				Alzheimer's disease
 GSE162902	C2	8	0	0	no brain or blood samples (other tissue 8)				Regulation of cigarette smoke-induced airway inflammation by JunD
@@ -495,8 +495,8 @@ GSE171835	GSM_smoking_blood	12	0	0	no brain or blood samples (other tissue 12)		
 GSE171936	B;GSM_smoking_brain;known	223	223	0	in gate table: smoking:bulk expression		note: same NAc donors as the methylation series GSE147040 (not an expression cohort); possible overlap with GSE253155		Genome-wide RNA-sequencing differences in nucleus accumbens of smokers vs. nonsmokers
 GSE172166	GSM_smoking_brain;H1	32	32	0	in gate table: smoking:not usable: circRNA / lncRNA array				Identifying a novel biological mechanism for alcohol addiction associated with circRNA networks acting as potential miRNA sponges.
 GSE172409	A	40	0	0	no brain or blood samples (other tissue 40)				Bioengineered models of Parkinson’s Disease using Patient-derived Dopaminergic Neurons exhibit distinct Biological Profiles in a 3D Microenvironment
-GSE17312	A;C1;GSM_AD_brain	633	108	150	in gate table: AD:bulk expression				BI Human Reference Epigenome Mapping Project
-GSE173316	C1	26	8	0	no smoking field and no AD/control labels				Functional characterization of Alzheimer´s disease genetic variants in microglia
+GSE17312	A;C1;GSM_AD_brain	633	108	152	in gate table: AD:bulk expression				BI Human Reference Epigenome Mapping Project
+GSE173316	C1	26	0	0	no brain or blood samples (other tissue 26)				Functional characterization of Alzheimer´s disease genetic variants in microglia
 GSE173731	A	43	43	0	AD 0 v control 8 (MCI 0, other disease 35)				Single-cell dissection of the human brain vasculature
 GSE173896	S2a	16	0	0	no brain or blood samples (other tissue 16)				Single-cell Transcriptome Analysis Reveals an Anomalous Epithelial Variation and Ectopic Inflammatory Response in Chronic Obstructive Pulmonary Disease
 GSE173954	A;GSM_AD_brain	18	18	0	in gate table: AD:bulk expression				Integrative analysis of altered genes expressed in human Alzheimer’s disease brain
@@ -545,18 +545,18 @@ GSE180722	B;D;GSM_smoking_brain	96	96	0	in gate table: smoking:bulk expression		
 GSE180793	A	14	0	0	no brain or blood samples (other tissue 14)				The Alzheimer’s gene SORL1 is a key regulator of endosomal recycling in human neurons
 GSE180882	S2a	45	0	0	no brain or blood samples (other tissue 45)				Transcriptome characterization of organoids derived from healthy and irreversibly damaged NASH patient liver
 GSE180928	A	32	32	0	no smoking field and no AD/control labels				Single nuclei RNAseq analysis of HD mouse model and human brain reveals impaired 1 oligodendrocyte maturation and potential causal regulators
-GSE181034	GSM_smoking_blood	168	0	68	in gate table: smoking:not usable: DNA methylation			SuperSeries of: GSE167998; SuperSeries of: GSE180683; SuperSeries of: GSE180970; SuperSeries of: GSE182379	An Enhanced DNA Methylation Library for Deconvoluting Peripheral Blood
+GSE181034	GSM_smoking_blood	168	0	144	in gate table: smoking:not usable: DNA methylation			SuperSeries of: GSE167998; SuperSeries of: GSE180683; SuperSeries of: GSE180970; SuperSeries of: GSE182379	An Enhanced DNA Methylation Library for Deconvoluting Peripheral Blood
 GSE181049	D	4	0	0	no brain or blood samples (other tissue 4)				Analysis of mRNA transcriptomic changes in ethanol-exposed human embryonic stem cell (hESC)-derived cortical interneurons using ribosome depletion RNA sequencing
 GSE181050	S2a	4	0	0	no brain or blood samples (other tissue 4)				Analysis of microRNA transcriptomic changes in ethanol-exposed human embryonic stem cell (hESC)-derived cortical interneurons using small RNA sequencing
 GSE181153	A;C1	66	0	4	no smoking field and no AD/control labels				Synthetic amyloid beta does not induce a robust transcriptional response in innate immune cell culture systems
 GSE181180	C1	46	0	0	no brain or blood samples (other tissue 46)				Detecting disease patterns using early-stage patient derived induced pluripotent stem cells
-GSE181279	C1	15	0	0	no brain or blood samples (other tissue 15)				Single-cell RNA sequencing of peripheral blood reveals immune cell signatures in Alzheimer's disease
-GSE181520	GSM_smoking_brain;H1	192	168	0	in gate table: smoking:small RNA (miRNA)			SubSeries of: GSE181982	Profiling of miRNA transcriptomic changes using small RNA-seq in 8 regions of postmortem brains of subjects with alcohol use disorder
+GSE181279	C1	15	0	15	in gate table: AD:single-cell / single-nucleus				Single-cell RNA sequencing of peripheral blood reveals immune cell signatures in Alzheimer's disease
+GSE181520	GSM_smoking_brain;H1	192	192	0	in gate table: smoking:small RNA (miRNA)			SubSeries of: GSE181982	Profiling of miRNA transcriptomic changes using small RNA-seq in 8 regions of postmortem brains of subjects with alcohol use disorder
 GSE181741	B;D;GSM_smoking_brain	24	24	0	in gate table: smoking:bulk expression			SubSeries of: GSE181982	Profiling of mRNA transcriptomic changes using RNA-seq in postmortem caudate nucleus of subjects with alcohol use disorder
 GSE181804	B;D;GSM_smoking_brain;known	24	24	0	in gate table: smoking:bulk expression			SubSeries of: GSE181982	Profiling of mRNA transcriptomic changes using RNA-seq in postmortem hippocampus of subjects with alcohol use disorder
 GSE181813	B;D;GSM_smoking_brain	24	24	0	in gate table: smoking:bulk expression			SubSeries of: GSE181982	Profiling of mRNA transcriptomic changes using RNA-seq in postmortem cerebellum of subjects with alcohol use disorder
 GSE181981	B;D;GSM_smoking_brain	24	24	0	in gate table: smoking:bulk expression			SubSeries of: GSE181982	Profiling of mRNA transcriptomic changes using RNA-seq in postmortem amygdala of subjects with alcohol use disorder
-GSE181982	B;D;GSM_smoking_brain;H1	384	336	0	in gate table: smoking:bulk expression		study_focus: alcohol use disorder | group: AUD-7-region | counts_smoking: 15;5	SuperSeries of: GSE181520; SuperSeries of: GSE181741; SuperSeries of: GSE181804; SuperSeries of: GSE181813; SuperSeries of: GSE181981; SuperSeries of: GSE182173; SuperSeries of: GSE182223; SuperSeries of: GSE182440; SuperSeries of: GSE182649	Profiling of transcriptomic changes using seq in postmortem brains of subjects with alcohol use disorder
+GSE181982	B;D;GSM_smoking_brain;H1	384	384	0	in gate table: smoking:bulk expression		study_focus: alcohol use disorder | group: AUD-7-region | counts_smoking: 15;5	SuperSeries of: GSE181520; SuperSeries of: GSE181741; SuperSeries of: GSE181804; SuperSeries of: GSE181813; SuperSeries of: GSE181981; SuperSeries of: GSE182173; SuperSeries of: GSE182223; SuperSeries of: GSE182440; SuperSeries of: GSE182649	Profiling of transcriptomic changes using seq in postmortem brains of subjects with alcohol use disorder
 GSE18212	B;D	2	2	0	AD 0 v control 2 (MCI 0, other disease 0)				THE EFFECTS OF ALCOHOLISM ON THE HUMAN BASOLATERAL AMYGDALA
 GSE182173	B;D;GSM_smoking_brain	24	24	0	in gate table: smoking:bulk expression			SubSeries of: GSE181982	Profiling of mRNA transcriptomic changes using RNA-seq in postmortem prefrontal cortex of subjects with alcohol use disorder
 GSE182183	GSM_smoking_blood;H1	28	0	28	in gate table: smoking:small RNA (miRNA)				Analysis of circulating miRNAs altered in the acute respiratory distress syndrome related to SARS-CoV-2 infection
@@ -568,7 +568,7 @@ GSE18235	S2a	22	0	0	no brain or blood samples (other tissue 22)				Effect of 10 
 GSE182440	B;D;GSM_smoking_brain	24	24	0	in gate table: smoking:bulk expression			SubSeries of: GSE181982	Profiling of mRNA transcriptomic changes using RNA-seq in postmortem putamen of subjects with alcohol use disorder
 GSE182541	B;C2	6	0	0	no brain or blood samples (other tissue 6)				Whole transcriptome analysis of human kidney cells after exposure to cigarette smoke extract.
 GSE182585	GSM_smoking_brain	58	58	0	in gate table: smoking:not usable: DNA (no RNA)				DNA methylation of a novel regulatory element within the tyrosine hydroxylase gene (TH) is dysregulated by chronic cocaine dependence in the human striatum
-GSE182649	B;D;GSM_smoking_brain	24	0	0	no brain or blood samples (other tissue 24)				Profiling of mRNA transcriptomic changes using RNA-seq in postmortem ventral tegmental area (VTA) of subjects with alcohol use disorder
+GSE182649	B;D;GSM_smoking_brain	24	24	0	in gate table: smoking:bulk expression			SubSeries of: GSE181982	Profiling of mRNA transcriptomic changes using RNA-seq in postmortem ventral tegmental area (VTA) of subjects with alcohol use disorder
 GSE182761	A	9	0	0	no brain or blood samples (other tissue 9)				Computational Repurposing of Bumetanide for Preventing or Treating Alzheimer’s Disease [AT2123B_iPS_Bumex_RNA-seq]
 GSE182765	A	9	0	0	no brain or blood samples (other tissue 9)				Computational Repurposing of Bumetanide for Preventing or Treating Alzheimer’s Disease
 GSE182910	C1;GSM_AD_blood	6	0	6	in gate table: AD:not usable: circRNA / lncRNA array				Identification of LncRNAs Differentially Expressed in the Serum of Alzheimer’s patients
@@ -590,18 +590,18 @@ GSE184942	A	10	10	0	no smoking field and no AD/control labels				Transcriptomic 
 GSE184944	C2	49	0	0	no brain or blood samples (other tissue 49)				Immune gene expression analysis for oral leukplakia samples
 GSE184950	A	34	34	0	AD 0 v control 10 (MCI 0, other disease 24)				Single-Cell Transcriptomics of Human Substantia Nigra in Parkinson's Disease
 GSE185051	S2a	57	0	0	no brain or blood samples (other tissue 57)				Hepatic Transcriptome Profiling of A Multiethnic Cohort of Pediatric Non-Alcoholic Fatty Liver Disease Patients Reveals Novel Genes and Pathways Associated With Disease Stages
-GSE185101	H1	94	0	0	no brain or blood samples (other tissue 94)				MiRNA Profiling of Colonic Epithelial Cell Populations by Next Generation Sequencing
+GSE185101	H1	94	0	46	in gate table: smoking:small RNA (miRNA)				MiRNA Profiling of Colonic Epithelial Cell Populations by Next Generation Sequencing
 GSE185909	A;GSM_AD_brain	35	35	0	in gate table: AD:bulk expression				Co-expression network analysis of frontal cortex during the progression of Alzheimer’s disease   
 GSE186227	S2a	8	0	0	no brain or blood samples (other tissue 8)				lncRNA Array of iPSC-ECs treated with and without e-cigarette extraction
 GSE186301	S2a	10	0	0	no brain or blood samples (other tissue 10)				LPS causes a transcriptional shift in iPSC-microglia similar to an activated state from genetic mouse models of AD
 GSE18632	S2a	8	0	0	no brain or blood samples (other tissue 8)				Knockdown of transactive response DNA-binding protein TDP-43 downregulates histone deacetylase 6
 GSE186359	S2a	4	0	0	no brain or blood samples (other tissue 4)				Human primary alveolar epithelial cells (hAEC) exposed to cigarette smoke extract
-GSE186538	A	37	28	0	no smoking field and no AD/control labels				Transcriptomic Taxonomy and Neurogenic Trajectories of Adult Human, Macaque and Pig Hippocampal and Entorhinal Cells
+GSE186538	A	37	31	0	no smoking field and no AD/control labels				Transcriptomic Taxonomy and Neurogenic Trajectories of Adult Human, Macaque and Pig Hippocampal and Entorhinal Cells
 GSE186798	A	90	90	0	AD 0 v control 30 (MCI 0, other disease 0)				Transcriptomic Profiling Reveals Discrete Poststroke Dementia Neuronal and Gliovascular Signatures
 GSE186844	C2	21	0	21	AD 0 v control 12 (MCI 0, other disease 9)				The Circulating Exosomal Long RNAs Expression Reveals T Cell Mediated Inflammatory Response and The Potential Clinical Value Analysis in Ischemic Stroke
 GSE186929	GSM_AD_blood;H1	7	0	7	in gate table: AD:not usable: circRNA / lncRNA array				Differential expression and functional analysis of circular RNA in Alzheimer’s disease
-GSE18723	C2;GSM_smoking_blood	79	0	0	no brain or blood samples (other tissue 79)				Gene Expression Circulating B Lymphocytes for Smoking Females
-GSE187452	C1	40	40	0	no smoking field and no AD/control labels				Transcriptomic and functional analysis of Ab1-42 oligomer-stimulated human monocyte-derived microglia-like cells
+GSE18723	C2;GSM_smoking_blood	79	0	79	in gate table: smoking:bulk expression				Gene Expression Circulating B Lymphocytes for Smoking Females
+GSE187452	C1	40	0	0	no brain or blood samples (other tissue 40)				Transcriptomic and functional analysis of Ab1-42 oligomer-stimulated human monocyte-derived microglia-like cells
 GSE187454	S2a	16	0	0	no brain or blood samples (other tissue 16)				EVI1 promotes proliferation and invasive properties of head and neck squamous cell carcinoma cells
 GSE188232	H1	190	0	190	in gate table: smoking:small RNA (miRNA)				Increased blood microRNA-320 expression associated with imminent and severe lung cancer
 GSE188464	C2;GSM_smoking_blood	48	0	0	no brain or blood samples (other tissue 48)				Disease-specific transcriptomic changes induced by NFκB inhibition in idiopathic pulmonary fibrosis
@@ -620,15 +620,15 @@ GSE189600	S2a	6	0	0	no brain or blood samples (other tissue 6)				Hepatocytes de
 GSE189712	A;C1	9	0	0	no brain or blood samples (other tissue 9)				Next Generation Sequencing Fascilitates Quantitative Analysis of Differential Gene Expression in Human Pericytes treated with PDGF-BB
 GSE190013	A	16	16	0	AD 0 v control 12 (MCI 0, other disease 0)				Single nucleus analysis of post-mortem brain tissues from Nasu-Hakola disease (NHD) patients
 GSE190015	A	16	16	0	AD 0 v control 12 (MCI 0, other disease 0)				Single nucleus analysis of early onset dementia caused by DAP12 deficiency reveals a unique DAP12-independent microglia response at late stage of disease
-GSE190185	A	94	94	0	no smoking field and no AD/control labels				Cholesterol and matrisome pathways dysregulated in APOE ε4 human microglia and astrocytes [isogenicAPOE]
-GSE190187	A	52	39	0	no smoking field and no AD/control labels				Cholesterol and matrisome pathways dysregulated in APOE ε4 human microglia and astrocytes [populationAPOE]
+GSE190185	A	94	63	0	no smoking field and no AD/control labels				Cholesterol and matrisome pathways dysregulated in APOE ε4 human microglia and astrocytes [isogenicAPOE]
+GSE190187	A	52	26	0	no smoking field and no AD/control labels				Cholesterol and matrisome pathways dysregulated in APOE ε4 human microglia and astrocytes [populationAPOE]
 GSE190251	GSM_smoking_blood;H1	8	0	8	in gate table: smoking:bulk expression				Circular RNA expression profile and its potential regulative role in Chronic total occlusion
 GSE19027	S2a	60	0	0	no brain or blood samples (other tissue 60)				Antioxidant response gene expression in the bronchial airway epithelial cells of smokers at risk for lung cancer
 GSE190518	C2;GSM_smoking_blood	8	0	8	AD 0 v control 4 (MCI 0, other disease 4)				Whole transcriptome sequencing of major depressive disorder (MDD) patients and healthy controls
 GSE190971	C2;GSM_smoking_blood	41	0	0	no brain or blood samples (other tissue 41)				Transcriptomic analysis of placenta and its released extracellular vesicles in normal and preeclampsia pregnancies: insigths into novel biomarkers and mechanisms of disease
 GSE190972	GSM_smoking_blood;H1	41	0	0	no brain or blood samples (other tissue 41)				SmallRNA analysis of placenta and its released extracellular vesicles in normal and preeclampsia pregnancies: insigths into novel biomarkers and mechanisms of disease
 GSE190973	C2;GSM_smoking_blood	82	0	0	no brain or blood samples (other tissue 82)				Whole Transcriptomic analysis of placenta and its released extracellular vesicles in normal and preeclampsia pregnancies: insigths into novel biomarkers and mechanisms of disease
-GSE1910	A	14	8	6	no smoking field and no AD/control labels				Microarray analysis of activated mixed glial (microglia) and monocyte-derived macrophage gene expression.
+GSE1910	A	14	8	4	no smoking field and no AD/control labels				Microarray analysis of activated mixed glial (microglia) and monocyte-derived macrophage gene expression.
 GSE191225	S2a	12	0	0	no brain or blood samples (other tissue 12)				Effect of benzo(a)pyrene on the replication of vesicular stomatitis virus and transcriptomic analysis.
 GSE192959	S2a	48	0	0	no brain or blood samples (other tissue 48)			SubSeries of: GSE193084	Transcriptome profile of liver biopsy tissues from patients with non-alcoholic fatty liver disease (derivation set).
 GSE193066	S2a	164	0	0	no brain or blood samples (other tissue 164)			SubSeries of: GSE193084	Transcriptome profile of liver biopsy tissues from patients with non-alcoholic fatty liver disease (tissue validation set 1).
@@ -651,7 +651,7 @@ GSE195455	A;C1	12	12	0	AD 0 v control 6 (MCI 0, other disease 0)				MEG3 activat
 GSE195457	A;C1	0	0	0	no brain or blood samples (other tissue 0)				MEG3 activates necroptosis in human neuron xenografts modeling Alzheimer’s disease II
 GSE195458	A	12	12	0	AD 0 v control 6 (MCI 0, other disease 0)				MEG3 activates necroptosis in human neuron xenografts modeling Alzheimer’s disease I
 GSE195638	C1	2	2	0	no smoking field and no AD/control labels				Microglial APOE3 Christchurch protects neurons from Tau pathology in a human iPSC-based model of Alzheimer's disease
-GSE195872	A;C1	58	36	22	in gate table: AD:bulk expression				Differential gene expression in sporadic and genetic forms of Alzheimer’s disease and frontotemporal dementia in brain tissue and lymphoblastoid cell lines. 
+GSE195872	A;C1	58	36	0	in gate table: AD:bulk expression				Differential gene expression in sporadic and genetic forms of Alzheimer’s disease and frontotemporal dementia in brain tissue and lymphoblastoid cell lines. 
 GSE196413	GSM_AD_brain	30	30	0	in gate table: AD:not usable: DNA (no RNA)				Histone H3 lysine 4 and 27 trimethylation signatures associated with human Alzheimer’s disease
 GSE19667	S2a	121	0	0	no brain or blood samples (other tissue 121)				Threshold of Biologic Response of the Small Airway Epithelium to Low Levels of Tobacco Smoke
 GSE196900	C2	8	0	0	no brain or blood samples (other tissue 8)				RNA-seq profiles between human parental and 5-FU drug resistant HCT116 and SW480 colorectal cancer cell lines
@@ -674,7 +674,7 @@ GSE199194	A	6	0	0	no brain or blood samples (other tissue 6)				Massive accumula
 GSE199241	A	12	0	0	no brain or blood samples (other tissue 12)				ZCCHC17 modulates neuronal RNA splicing and supports cognitive resilience in Alzheimer’s disease
 GSE199243	A	13	13	0	no smoking field and no AD/control labels				A Single-Cell Transcriptome Atlas of Glia Diversity in the Human Hippocampus across the Lifespan and in Alzheimer’s Disease
 GSE199258	A	38	38	0	AD 0 v control 19 (MCI 0, other disease 19)				Transcriptional profiling of multiple system atrophy cerebellar tissue highlights differences between the parkinsonian and cerebellar sub-types of the disease
-GSE199345	C2	24	0	0	no brain or blood samples (other tissue 24)				Siglec-1−/FSClow alveolar macrophages exhibit pro-inflammatory phenotypes in chronic obstructive pulmonary disease
+GSE199345	C2	24	0	9	no smoking field and no AD/control labels				Siglec-1−/FSClow alveolar macrophages exhibit pro-inflammatory phenotypes in chronic obstructive pulmonary disease
 GSE199715	A	94	94	0	AD 0 v control 47 (MCI 0, other disease 47)				Transcriptional profiling of multiple system atrophy cerebellar tissue highlights differences between the parkinsonian and cerebellar sub-types of the disease [cohort 2]
 GSE199724	A	12	12	0	AD 0 v control 6 (MCI 0, other disease 6)				Transcriptional profiling of multiple system atrophy cerebellar tissue highlights differences between the parkinsonian and cerebellar sub-types of the disease [Oligodendrocytes LCM data]
 GSE199762	A	18	14	0	no smoking field and no AD/control labels				Protracted neuronal recruitment in the temporal lobe of young children
@@ -718,7 +718,7 @@ GSE206102	S2a	0	0	0	no brain or blood samples (other tissue 0)				Neuronal γ-se
 GSE206314	C1	7	0	0	no brain or blood samples (other tissue 7)				APOE4-dependent transcriptome changes in human iPSC-derived astrocytes
 GSE206322	A	0	0	0	no brain or blood samples (other tissue 0)				Young human glial progenitor cells outcompete and replace older and diseased human cells when transplanted into adult human glial chimeric mice
 GSE206454	GSM_smoking_blood	519	0	519	in gate table: smoking:not usable: protein / peptide				Human Plasma Proteome During Normal Pregnancy
-GSE206478	S2a	8	4	0	no smoking field and no AD/control labels			SubSeries of: GSE173316	Functional characterization of Alzheimer´s disease genetic variants in microglia
+GSE206478	S2a	8	0	0	no brain or blood samples (other tissue 8)			SubSeries of: GSE173316	Functional characterization of Alzheimer´s disease genetic variants in microglia
 GSE206588	GSM_AD_blood	12	0	0	no brain or blood samples (other tissue 12)			SubSeries of: GSE206603	Transcriptomic and chromatin profiling of familial Alzheimer’s disease mutations in PSEN1, PSEN2, APP [ATAC-seq]
 GSE206602	C1;GSM_AD_blood	12	0	0	no brain or blood samples (other tissue 12)				Transcriptomic and chromatin profiling of familial Alzheimer’s disease mutations in PSEN1, PSEN2, APP [RNA-seq]
 GSE206603	C1;GSM_AD_blood	24	0	0	no brain or blood samples (other tissue 24)				Transcriptomic and chromatin profiling of familial Alzheimer’s disease mutations in PSEN1, PSEN2, APP
@@ -774,7 +774,7 @@ GSE213897	A	30	10	0	no smoking field and no AD/control labels				snRNAseq of hum
 GSE214108	A	48	48	0	AD 0 v control 24 (MCI 0, other disease 0)				RNA-Targeting CRISPR/Cas13d System Alleviates Disease-Related Phenotypes in Pre-clinical Models of Huntington’s Disease (Human).
 GSE214110	A	48	48	0	AD 0 v control 24 (MCI 0, other disease 0)				RNA-Targeting CRISPR/Cas13d System Alleviates Disease-Related Phenotypes in Pre-clinical Models of Huntington’s Disease
 GSE214267	D	89	89	0	AD 0 v control 39 (MCI 0, other disease 0)				Convergent abnormalities in striatal gene networks in human cocaine use disorder and mouse cocaine administration models 
-GSE214417	A	12	12	0	no smoking field and no AD/control labels				Long-term Urolithin A treatment ameliorates disease pathology in Alzheimer's Disease mouse models
+GSE214417	A	12	0	0	no brain or blood samples (other tissue 12)				Long-term Urolithin A treatment ameliorates disease pathology in Alzheimer's Disease mouse models
 GSE21450	S2a	20	0	0	no brain or blood samples (other tissue 20)			SuperSeries of: GSE21298; SuperSeries of: GSE21305	Dysregulated expression and alternative splicing of genes controlling neuritogenesis and axon guidance revealed by exon-sensitive microarrays in models of neurodegeneration
 GSE214637	A	48	48	0	in gate table: AD:single-cell / single-nucleus			SuperSeries of: GSE214911; SuperSeries of: GSE214979	Single nucleus multiomics identifies ZEB1 and MAFB as candidate regulators of Alzheimer′s disease-specific cis regulatory elements
 GSE214979	A	40	40	0	in gate table: AD:single-cell / single-nucleus			SubSeries of: GSE214637	Single nucleus multiomics identifies ZEB1 and MAFB as candidate regulators of Alzheimer’s disease-specific cis regulatory elements [Multi-omics]
@@ -878,9 +878,9 @@ GSE221911	C2;GSM_smoking_blood	177	0	177	in gate table: smoking:bulk expression	
 GSE222001	C2;GSM_smoking_blood	15	0	15	smoking field but too few in one arm (current+ever 0, never+non 12, former 3) | AD 0 v control 5 (MCI 0, other disease 0)				Transcriptional profiling of NK cells from tuberculosis patients
 GSE222007	A	40	40	0	AD 20 v control 0 (MCI 0, other disease 0)	pathology fields only, no diagnosis (20)			single-nucleus RNA-seq of microvessel-enriched vascular cells and corresponding parenchyma from frontal cortex samples
 GSE222136	A	9	9	0	AD 0 v control 3 (MCI 0, other disease 0)				Identification of genes associated with Periodontal pathogens induced endothelial dysfunction using RNA-seq data
-GSE222331	A	108	108	0	no smoking field and no AD/control labels				Alzheimer’s disease neuroinflammatory risk genes can be targeted with RNase-H active antisense oligonucleotides in human microglia (APOE subset_GEO)
-GSE222332	A	81	81	0	no smoking field and no AD/control labels				Alzheimer’s disease neuroinflammatory risk genes can be targeted with RNase-H active antisense oligonucleotides in human microglia (TREM2 subset_GEO)
-GSE222333	S2a	189	189	0	no smoking field and no AD/control labels			SuperSeries of: GSE222331; SuperSeries of: GSE222332	Alzheimer’s disease neuroinflammatory risk genes can be targeted with RNase-H active antisense oligonucleotides in human microglia
+GSE222331	A	108	0	0	no brain or blood samples (other tissue 108)				Alzheimer’s disease neuroinflammatory risk genes can be targeted with RNase-H active antisense oligonucleotides in human microglia (APOE subset_GEO)
+GSE222332	A	81	0	0	no brain or blood samples (other tissue 81)				Alzheimer’s disease neuroinflammatory risk genes can be targeted with RNase-H active antisense oligonucleotides in human microglia (TREM2 subset_GEO)
+GSE222333	S2a	189	0	0	no brain or blood samples (other tissue 189)			SuperSeries of: GSE222331; SuperSeries of: GSE222332	Alzheimer’s disease neuroinflammatory risk genes can be targeted with RNase-H active antisense oligonucleotides in human microglia
 GSE222365	A	58	0	0	no brain or blood samples (other tissue 58)				Large-scale study suggests effects of trisomy 21 on fetal neurodevelopment may be more subtle than variability between organoids and isogenic lines
 GSE222374	S2a	7	0	0	no brain or blood samples (other tissue 7)				High resolution analysis of heterogeneous alveolar type II cells in emphysema and health reveals an airway origin of impaired alveolar regeneration
 GSE222468	GSM_smoking_blood	420	0	420	in gate table: smoking:not usable: DNA methylation				Genome-wide DNA methylation analysis of peripheral blood samples of psychiatric patients and healthy controls
@@ -898,7 +898,7 @@ GSE223351	A	5	0	0	no brain or blood samples (other tissue 5)				Distinct tumor a
 GSE223736	C2;GSM_smoking_blood	46	0	23	no smoking field and no AD/control labels				Transcriptomic responses in the blood and sputum of cigarette smokers compared to e-cigarette vapers
 GSE223827	S2a	120	0	0	no brain or blood samples (other tissue 120)				Human fetal testis exposed to THC and/or CBD
 GSE224096	D	33	8	0	no smoking field and no AD/control labels				RNA sequencing of postmortem-fibroblast derived cell lines and postmortem human Brodmann Area 9 from Cocaine Use Disorder Subjects in the University of Texas Health Science Center at Houston Brain Collection
-GSE224330	C2;GSM_smoking_blood	31	0	31	AD 0 v control 10 (MCI 0, other disease 0)				Gene expression of monocytes from rheumatoid arthritis patients treated with bDMARDs and methotrexate.
+GSE224330	C2;GSM_smoking_blood	31	0	0	no brain or blood samples (other tissue 31)				Gene expression of monocytes from rheumatoid arthritis patients treated with bDMARDs and methotrexate.
 GSE224443	GSM_AD_blood;H1	11	0	11	in gate table: AD:small RNA (miRNA)				Plasma miRNA as potential biomarkers for Alzheimer's Disease
 GSE224450	C2	41	0	0	no brain or blood samples (other tissue 41)				Clinical efficacy and biomarker analysis of dual PD-1/CTLA-4 blockade in recurrent/metastatic EBV-associated nasopharyngeal carcinoma
 GSE224587	S2a	8	0	0	no brain or blood samples (other tissue 8)				Atherosclerotic process regulates arterial damage, abdominal aortic aneurysm (AAA) formation and rupture
@@ -908,7 +908,7 @@ GSE225256	S2a	6	0	0	no brain or blood samples (other tissue 6)				Identification
 GSE225304	H1	10	0	10	AD 0 v control 5 (MCI 5, other disease 0)				Long noncoding RNA microarray profile in the plasma of mild cognitive impairment due to Alzheimer's disease
 GSE226071	C2;GSM_smoking_blood	81	0	0	no brain or blood samples (other tissue 81)				Anionic pulmonary surfactant lipid treatment inhibits rhinovirus A infection of the human airway epithelium
 GSE226267	GSM_AD_blood	50	0	50	in gate table: AD:not usable: DNA (no RNA)				Epigenetic dysregulation in Alzheimer s disease peripheral immunity - ATAC
-GSE226298	GSM_AD_blood	106	0	41	in gate table: AD:not usable: DNA methylation				Epigenome analysis of samples from  Alzheimer's disease patients and healthy controls with and without LOY (loss of chromosome Y)
+GSE226298	GSM_AD_blood	106	0	106	in gate table: AD:not usable: DNA methylation				Epigenome analysis of samples from  Alzheimer's disease patients and healthy controls with and without LOY (loss of chromosome Y)
 GSE226507	A	12	0	0	no brain or blood samples (other tissue 12)				Systematic characterization of brain cellular crosstalk reveals a novel role for SEMA6D in TREM2-associated microglial function in Alzheimer’s disease
 GSE226602	C1;GSM_AD_blood	100	0	100	in gate table: AD:bulk expression				Epigenetic dysregulation in Alzheimer s disease peripheral immunity - RNA+TCR+BCR
 GSE226606	A;C1	2	2	0	AD 1 v control 1 (MCI 0, other disease 0)				snRNA-seq of nuclei isolated with microvessel-enrichment procedure applied to frozen post-mortem brain tissue
@@ -1015,7 +1015,7 @@ GSE241453	A	8	0	0	no brain or blood samples (other tissue 8)				APOE3Christchurc
 GSE241468	S2a	32	0	0	no brain or blood samples (other tissue 32)				Context-aware single-cell multiomics approach identifies cell-type specific lung cancer susceptibility genes
 GSE241686	H1	4	0	2	AD 0 v control 4 (MCI 0, other disease 0)				Diagnostic marker development of tRNA-derived fragments in cerebrospinal fluid and blood serum
 GSE241858	A	35	0	0	no brain or blood samples (other tissue 35)				iPSC-derived microglia carrying the TREM2 R47H/+ mutation are pro-inflammatory and promote synapse loss. 
-GSE241957	GSM_smoking_blood	88	0	0	no brain or blood samples (other tissue 88)				Analyzing Flow Cytometry or Targeted Gene Expression Data Influences Clinical Discoveries — Profiling Blood Samples of Pancreatic Ductal Adenocarcinoma Patients
+GSE241957	GSM_smoking_blood	88	0	88	in gate table: smoking:targeted panel				Analyzing Flow Cytometry or Targeted Gene Expression Data Influences Clinical Discoveries — Profiling Blood Samples of Pancreatic Ductal Adenocarcinoma Patients
 GSE242195	A	91	76	0	no smoking field and no AD/control labels				Multi-OMIC analysis of Huntington disease reveals a neuroprotective astrocyte state (bulk RNA-Seq)
 GSE242197	A	65	65	0	no smoking field and no AD/control labels				Multi-OMIC analysis of Huntington disease reveals a neuroprotective astrocyte state (snRNA-Seq)
 GSE242198	A	156	141	0	no smoking field and no AD/control labels				Multi-OMIC analysis of Huntington disease reveals a neuroprotective astrocyte state
@@ -1101,8 +1101,8 @@ GSE254293	GSM_smoking_brain	96	96	0	in gate table: smoking:not usable: DNA methy
 GSE254742	A;GSM_AD_brain	12	0	0	no brain or blood samples (other tissue 12)				Sildenafil as a candidate drug for Alzheimer’s disease: Real-world patient data observation and mechanistic observations from patient-induced pluripotent stem cell-derived neurons.
 GSE25496	A	2	2	0	AD 0 v control 1 (MCI 0, other disease 0)				Transcriptome analysis of the Nasu-Hakola disease brain
 GSE255022	S2a	14	14	0	no smoking field and no AD/control labels				Dual-targeting CRISPR-CasRx reduces C9orf72 ALS/FTD sense and antisense repeat RNAs in vitro and in vivo
-GSE25528	GSM_smoking_blood	20	0	10	smoking field but too few in one arm (current+ever 0, never+non 0, former 0) | AD and control groups present but not in the gate (check tissue class)	smoking dose only (e.g. pack-years) without status (20); AD			CNVs of chromosome 17p13.1 might be linked to high risk of lung cancer in heavy smokers
-GSE255319	C2	6	0	0	no brain or blood samples (other tissue 6)				The influence of CLEC5A on early macrophage-mediated inflammation in COPD progression.
+GSE25528	GSM_smoking_blood	20	0	20	in gate table: AD:bulk expression				CNVs of chromosome 17p13.1 might be linked to high risk of lung cancer in heavy smokers
+GSE255319	C2	6	0	6	AD 0 v control 3 (MCI 0, other disease 0)				The influence of CLEC5A on early macrophage-mediated inflammation in COPD progression.
 GSE255538	A	15	15	0	no smoking field and no AD/control labels				PILRA regulates microglial neuroinflammation and lipid metabolism as a candidate therapeutic target for Alzheimer’s disease
 GSE255718	A;C1	8	0	8	no smoking field and no AD/control labels				Advanced patient-specific microglia cell models for pre-clinical studies in Alzheimer’s disease
 GSE255902	A	19	0	0	no brain or blood samples (other tissue 19)				Human iPSC 4R tauopathy model uncovers modifiers of tau propagation [bulk RNA-seq]
@@ -1215,13 +1215,13 @@ GSE274506	C2	40	0	0	no brain or blood samples (other tissue 40)				Transcriptomi
 GSE274532	C1	16	0	0	no brain or blood samples (other tissue 16)				Porphyromonas gingivalis triggers microglia activation and neurodegenerative processes through NOX4
 GSE274848	C2;GSM_smoking_blood	165	0	165	in gate table: smoking:bulk expression		compartment: blood: PBMC / leukocyte subsets | study_focus: HIV		Association of smoking with neurocognition, inflammatory and myeloid cell activation profiles in people with HIV on ART
 GSE274868	A	36	0	0	no brain or blood samples (other tissue 36)				Astrocyte priming enhances microglial Aβ clearance and is compromised by APOE4
-GSE274869	A	12	12	0	AD 0 v control 6 (MCI 0, other disease 0)				Astrocyte priming enhances microglial Aβ clearance and is compromised by APOE4
+GSE274869	A	12	0	0	no brain or blood samples (other tissue 12)				Astrocyte priming enhances microglial Aβ clearance and is compromised by APOE4
 GSE274912	S2a	18	0	0	no brain or blood samples (other tissue 18)				Enhanced differentiation of Alzheimer's disease neural progenitor cells into vulnerable immature neurons
 GSE275503	S2a	36	0	0	no brain or blood samples (other tissue 36)				GETomics based bulk-RNA sequencing revealed HIF-3α prevents COPD by inhibiting alveolar epithelial cell ferroptosis via the HIF-3α-GPx4 axis.
 GSE275870	S2a	108	0	0	no brain or blood samples (other tissue 108)				Expression profiling of primary and metastatic oral squamous cell carcinoma identifies progression-associated transcriptome changes and therapeutic vulnerabilities
 GSE27588	A	0	0	0	no brain or blood samples (other tissue 0)				Elucidating mechanisms by which regulated expression of proteoglycans and glycosylation-related genes in the striatum contribute to Huntington disease
 GSE27597	C2	72	0	0	no brain or blood samples (other tissue 72)				A gene expression signature of emphysema-related lung destruction and its reversal by the tripeptide GHK.
-GSE27606	GSM_smoking_blood;H1	22	0	0	no brain or blood samples (other tissue 22)				Resection of Non-Small Cell Lung Cancers Reverses Tumor-Induced Gene Expression Changes in the Peripheral Immune System
+GSE27606	GSM_smoking_blood;H1	22	0	22	in gate table: smoking:small RNA (miRNA)				Resection of Non-Small Cell Lung Cancers Reverses Tumor-Induced Gene Expression Changes in the Peripheral Immune System
 GSE276150	C2	14	0	0	no brain or blood samples (other tissue 14)				Aryl-hydrocarbon receptor in smooth muscle cells protect against dioxin induced adverse remodeling of atherosclerosis [RNA-seq]
 GSE276483	A;D	34	28	0	AD 0 v control 3 (MCI 0, other disease 31)				Cognitive dysfunction following brain trauma results from sex-specific reactivation of the developmental pruning processes
 GSE276610	S2a	6	0	0	no brain or blood samples (other tissue 6)				Effect of cigarette smoking on human tracheal epithelium
@@ -1348,14 +1348,14 @@ GSE29680	C1;GSM_AD_blood	31	0	31	AD 31 v control 0 (MCI 0, other disease 0)				E
 GSE29682	B;C2	178	0	0	no brain or blood samples (other tissue 178)				Comparison between cell lines from 9 different cancer tissue (NCI-60) (Affymetrix HuEx 1.0)
 GSE297004	A	53	53	0	AD 37 v control 0 (MCI 0, other disease 0)				Intracellular accumulation of amyloid-ß is a marker of selective neuronal vulnerability in Alzheimer’s disease
 GSE29707	GSM_smoking_blood;H1	40	0	40	in gate table: smoking:small RNA (miRNA)				Analysis of deregulated microRNAs in malignant mesothelioma
-GSE297123	H1	1	1	0	no smoking field and no AD/control labels				Aging-Related Decline of Astrocytic APOE Expression via Extracellular Vesicle 
+GSE297123	H1	1	0	0	no brain or blood samples (other tissue 1)				Aging-Related Decline of Astrocytic APOE Expression via Extracellular Vesicle 
 GSE297158	A	6	6	0	AD 0 v control 3 (MCI 0, other disease 0)				RNA-seq of control and TIA1-knockdown HMC3 cells
 GSE297197	GSM_AD_blood;H1	14	0	0	no brain or blood samples (other tissue 14)				Profiling RNA Cargo in Extracellular Vesicles from hiPSC-Derived Neurons of Alzheimer’s Disease Patients
-GSE297212	A	24	12	0	AD 0 v control 12 (MCI 0, other disease 0)				Development of early-stage alpha-synucleinopathy is not governed by myelin status in mice of either sex
+GSE297212	A	24	24	0	AD 0 v control 12 (MCI 0, other disease 0)				Development of early-stage alpha-synucleinopathy is not governed by myelin status in mice of either sex
 GSE297551	A;GSM_AD_brain	60	60	0	in gate table: AD:bulk expression				Loss of age-associated increase in m6A-modified RNA contributes to GABAergic dysregulation in Alzheimer’s disease
 GSE29827	B;GSM_smoking_brain	24	0	0	no brain or blood samples (other tissue 24)				Human lung ADC and SCC comparsion study
 GSE298758	S2a	36	36	0	no smoking field and no AD/control labels				DCPS modulates TDP-43 mediated neurodegeneration through P-body regulation [RNA-seq]
-GSE299043	B;C2;GSM_smoking_blood;GSM_smoking_brain	654	0	56	in gate table: smoking:bulk expression				Multimodal profiling reveals tissue-directed signatures of human immune cells altered with age
+GSE299043	B;C2;GSM_smoking_blood;GSM_smoking_brain	654	0	12	smoking groups present but not in the gate (check tissue class)	smoking			Multimodal profiling reveals tissue-directed signatures of human immune cells altered with age
 GSE299277	A	17	0	0	no brain or blood samples (other tissue 17)				ABCA7 variants impact phosphatidylcholine and mitochondria in neurons
 GSE299341	A	52	52	0	no smoking field and no AD/control labels				Altered mRNA transport and local translation in i3Neurons with RNA binding protein knockdown
 GSE299420	B;GSM_smoking_brain	42	21	0	AD 0 v control 21 (MCI 0, other disease 0)				Comparative in vitro toxicity of nicotine enantiomers and corresponding representative nicotine salts in human lung and nerve cells
@@ -1384,7 +1384,7 @@ GSE30272	B;C2;GSM_smoking_blood;GSM_smoking_brain;known	269	269	0	in gate table:
 GSE302876	A	8	6	0	no smoking field and no AD/control labels				Transplanted human striatal progenitors exhibit functional integration and modulate host circuitry in a Huntington’s disease animal model
 GSE303404	A;C1;GSM_AD_blood	18	0	0	no brain or blood samples (other tissue 18)				Gene Expression Networks of Synchronized Cells Reveal Alzheimer's Disease in Autopsy-Validated Skin and Blood Samples
 GSE303449	A	40	40	0	AD 0 v control 21 (MCI 0, other disease 0)				Multi-Omics Integration Implicates Rac/Rho GTPase Cycling in Vascular Cognitive Impairment and Dementia Pathogenesis
-GSE303551	A	12	12	0	no smoking field and no AD/control labels				Ethanol induces neuroimmune dysregulation and soluble TREM2 generation in a human iPSC neuron, astrocyte, microglia triculture model
+GSE303551	A	12	0	0	no brain or blood samples (other tissue 12)				Ethanol induces neuroimmune dysregulation and soluble TREM2 generation in a human iPSC neuron, astrocyte, microglia triculture model
 GSE303823	A;GSM_AD_brain	20	20	0	in gate table: AD:single-cell / single-nucleus				Single-nucleus transcriptomics reveals distinct myelin-enriched microglia and increased MSR1-mediated phagocytosis as common features across dementia subtypes
 GSE303974	C1	6	0	6	in gate table: AD:bulk expression				Global Gene Expression  profiling of Whole Blood RNA of  Type 2 Diabetes (T2D) and Azlzheimr's Disease (AD) Patient
 GSE304028	S2a	11	0	0	no brain or blood samples (other tissue 11)				Maternal smoking in early pregnancy disrupts placental function through syncytiotrophoblast and macrophage dysregulation
@@ -1422,7 +1422,7 @@ GSE308425	A	29	0	0	no brain or blood samples (other tissue 29)				APOE4 Drives E
 GSE308426	A	1	0	0	no brain or blood samples (other tissue 1)				APOE4 Drives Endothelial Senescence, IFNγ–JAK/STAT Signaling, Metabolic and Barrier Impairment, Predisposing to Vascular Compromise in Alzheimer’s Disease [03-scrna-vamp]
 GSE308427	S2a	42	0	0	no brain or blood samples (other tissue 42)			SuperSeries of: GSE308424; SuperSeries of: GSE308425; SuperSeries of: GSE308426	APOE4 Drives Endothelial Senescence, IFNγ–JAK/STAT Signaling, Metabolic and Barrier Impairment, Predisposing to Vascular Compromise in Alzheimer’s Disease
 GSE308443	C2;GSM_smoking_blood	12	0	12	smoking field but too few in one arm (current+ever 0, never+non 12, former 0)				Alternative Splicing And Global Transcriptome Changes Associated with LPS Stimulation in Human Peripheral Blood Mononuclear Cells
-GSE308670	A;C1	27	21	0	no smoking field and no AD/control labels				Engineered 3D Immuno-Glial-Neurovascular Human miBrain Model
+GSE308670	A;C1	27	12	0	no smoking field and no AD/control labels				Engineered 3D Immuno-Glial-Neurovascular Human miBrain Model
 GSE308813	S2a	16	0	0	no brain or blood samples (other tissue 16)				Alzheimer's disease-associated PLCG2 variants alter microglial state and function in human iPSC-derived microglia-like cells
 GSE309036	GSM_AD_brain;H1	19	19	0	in gate table: AD:small RNA (miRNA)				Differentially expressed miRNAs in the temporal cortex of Alzheimer’s disease patients and their association to tau pathology.
 GSE309078	A;C1	10	0	0	no brain or blood samples (other tissue 10)				Ultrasound-Amplified Exosome Secretion and Antibody-Free SERS Profiling for APOE Genotype-Dependent Signatures
@@ -1433,7 +1433,7 @@ GSE309671	S2a	14	0	0	no brain or blood samples (other tissue 14)				Transcriptom
 GSE310124	A	24	0	0	no brain or blood samples (other tissue 24)				Senescence Markers and Associated Transcriptomic Changes Expressed at Early Stages of Alzheimer’s Disease Neuropathological Change but Are Not Independently Related to Dementia Status
 GSE310554	A;C1	39	39	0	in gate table: AD:single-cell / single-nucleus				Paired Vascular-Parenchymal Single Nuclei Sequencing Reveals Perturbed Endothelial-to-Mesenchymal Transition in Alzheimer’s Disease
 GSE310780	A;C1	16	16	0	AD 0 v control 4 (MCI 0, other disease 0)				Amyloid-beta aggregates induce vasculopathy via ferroptosis in brain endothelial cells
-GSE310931	S2a	8	4	4	AD 0 v control 2 (MCI 0, other disease 4)				C9orf72 Hexanucleotide Repeat RNA Drives Transcriptional Dysregulation Through Genome-wide Hybrid G-quadruplexes [RNA-Seq]
+GSE310931	S2a	8	4	0	AD 0 v control 2 (MCI 0, other disease 4)				C9orf72 Hexanucleotide Repeat RNA Drives Transcriptional Dysregulation Through Genome-wide Hybrid G-quadruplexes [RNA-Seq]
 GSE311009	A	36	36	0	no smoking field and no AD/control labels				A human iPSC model of Tauopathies engineered for 4R Tau isoform expression endogenously develops late-stage neuronal Tau pathology
 GSE311255	GSM_smoking_blood;H1	12	0	12	no smoking field and no AD/control labels				The complex transcriptomics of RNA classes for biomonitoring and mechanistic studies
 GSE311545	A;H1	17	0	0	no brain or blood samples (other tissue 17)				Alzheimer’s Disease-Associated circPDE4B Interacts with GEMIN5 to Regulate Translation
@@ -1490,7 +1490,7 @@ GSE324041	A	8	0	8	AD 0 v control 4 (MCI 0, other disease 0)				HTRA1 Mutation an
 GSE324136	C2;GSM_smoking_blood	628	0	628	in gate table: smoking:bulk expression				Integrative multi-omic analyses identify major axes of heterogeneity in chronic obstructive pulmonary disease and uncover their molecular contributors - ECLIPSE replication cohort
 GSE324335	C1	12	0	0	no brain or blood samples (other tissue 12)				Multi-omics characterization of SIRT3 metabolism and its adaptation to the presence of amyloid-beta oligomers in nasal epithelial cells
 GSE324361	A	10	10	0	no smoking field and no AD/control labels				Distribution of big tau isoforms in the human central and peripheral nervous system
-GSE324430	A	88	88	0	no smoking field and no AD/control labels				Promoter mutagenesis and a massively parallel reporter screen of the MAPT locus identifies cis-regulatory elements and genetic variation effects [RNA-seq]
+GSE324430	A	88	0	0	no brain or blood samples (other tissue 88)				Promoter mutagenesis and a massively parallel reporter screen of the MAPT locus identifies cis-regulatory elements and genetic variation effects [RNA-seq]
 GSE324494	A	8	0	0	no brain or blood samples (other tissue 8)				Reduced LACTB expression in myeloid cells is associated with elevated succinyl-carnitine levels and reduced Alzheimer’s disease risk
 GSE32474	B;C2	174	0	0	no brain or blood samples (other tissue 174)				Comparison between cell lines from 9 different cancer tissue (NCI-60) (Affymetrix U133 Plus 2.0)
 GSE324961	A	95	0	0	no brain or blood samples (other tissue 95)				microRNA-132 attenuates inflammation in induced pluripotent stem-cell derived microglia from Alzheimer’s disease patients
@@ -1511,7 +1511,7 @@ GSE327021	A	24	24	0	no smoking field and no AD/control labels				Ubiquitin-Prote
 GSE327243	C1	25	0	0	no brain or blood samples (other tissue 25)				A CSF Disease-Associated Macrophage Signature defines Progressive Multiple Sclerosis [Frozen]
 GSE32726	H1	4	0	0	no brain or blood samples (other tissue 4)				Identification of miR-4423 as a Primate-Specific microRNA Highly Expressed in Ciliated Airway Epithelium and Associated with Lung Cancer [high throughput sequencing]
 GSE327289	A;GSM_AD_brain	76	76	0	in gate table: AD:single-cell / single-nucleus				Cerebrovascular Single-Nucleus RNA-Seq Reveals Heat Shock Activation and Vascular Remodeling in Alzheimer’s Disease and Primary Tauopathies
-GSE327442	A	4	0	0	no brain or blood samples (other tissue 4)				Cellular Signatures of Melanocortin Pathway Genes Across the Locus Coeruleus [snRNA-seq]
+GSE327442	A	4	4	0	no smoking field and no AD/control labels				Cellular Signatures of Melanocortin Pathway Genes Across the Locus Coeruleus [snRNA-seq]
 GSE327450	A	36	23	0	no smoking field and no AD/control labels				Single cell RNA-sequencing across striatal subregions and cell types in early-grade Huntington’s disease and controls [snRNA-Seq]
 GSE327711	A	60	0	0	no brain or blood samples (other tissue 60)				GPR34 regulation of disease-associated microglial states in iMGL
 GSE327911	S2a	18	0	0	no brain or blood samples (other tissue 18)				Pilot NanoString targeted mRNA profiling of neonatal saliva following prenatal opioid exposure
@@ -1521,7 +1521,7 @@ GSE328648	A	7	7	0	in gate table: AD:bulk expression				Investigation of gene exp
 GSE328687	C2;GSM_smoking_blood	120	0	120	no smoking field and no AD/control labels				Short-term molecular assessment of peripheral blood transcriptomics and urinary metabolomics using machine learning and Bayesian network modeling in a randomized controlled study of smokers after switching to heated tobacco products
 GSE329249	H1	120	0	120	no smoking field and no AD/control labels				Short-term molecular assessment after switching to heated tobacco products using machine learning and Bayesian network modeling of peripheral blood transcriptomics and urinary metabolomics in a randomized controlled study
 GSE329625	A	20	20	0	AD 0 v control 7 (MCI 0, other disease 9)				A deep cellular atlas of the human ventral substantia nigra in Parkinson's identifies a genetic and molecular overlap with insulin resistance
-GSE329677	A	232	1	0	AD 0 v control 96 (MCI 0, other disease 0)				DNA damage drives a unique, Alzheimer’s disease-relevant senescent state in neurons
+GSE329677	A	232	0	0	no brain or blood samples (other tissue 232)				DNA damage drives a unique, Alzheimer’s disease-relevant senescent state in neurons
 GSE33000	A;GSM_AD_brain	624	624	0	in gate table: AD:bulk expression		note: shares 227 samples with GSE44770 (HBTRC) | group: HBTRC | note: the 157 'other disease' samples are Huntington's disease		Gene expression profiles of human prefrontal cortex brain tissues
 GSE330022	C2	83	0	0	no brain or blood samples (other tissue 83)				Multidimensional Exposure Architecture Shapes Vaping-Associated Transcriptomic Dysregulation in Oral Epithelium
 GSE331288	A	52	46	0	AD and control groups present but not in the gate (check tissue class)	AD; ambiguous diagnosis values (12); AD mixed with another disease (18)			Genomic and epigenomic insights into purkinje and granule neurons in Alzheimer’s disease and related dementia using single-nucleus multiome analysis
@@ -1548,7 +1548,7 @@ GSE338073	S2a	289	0	289	in gate table: AD:small RNA (miRNA)				Plasma multi-miRN
 GSE33814	S2a	44	0	0	no brain or blood samples (other tissue 44)				Gene expression profiling unravels cancer-related hepatic molecular signatures in steatohepatitis but not in steatosis
 GSE338167	GSM_AD_blood	621	0	621	in gate table: AD:not usable: DNA methylation				Methylation Clocks Do Not Predict Age or Alzheimer's Disease Risk Across Genetically Admixed Individuals
 GSE338530	C1	14	0	0	no brain or blood samples (other tissue 14)				APOE4 disrupts the central dogma by arresting neuronal proteome dynamics
-GSE33857	S2a	100	0	0	no brain or blood samples (other tissue 100)				miRNA analysis is useful to diagnosis of liver disease, and evaluation of the grade of liver disease.
+GSE33857	S2a	100	0	87	AD 0 v control 12 (MCI 0, other disease 0)				miRNA analysis is useful to diagnosis of liver disease, and evaluation of the grade of liver disease.
 GSE338719	GSM_smoking_blood	20	0	0	no brain or blood samples (other tissue 20)				Transcriptomic changes in human AC16 cardiomyocytes induced by electronic cigarette aerosol exposure
 GSE339404	A	6	0	0	no brain or blood samples (other tissue 6)				Bulk RNA sequencing of human forebrain organoids following Aβ42 treatment
 GSE339602	A	16	0	0	no brain or blood samples (other tissue 16)				Single-cell RNA sequencing of human iPSC-derived forebrain organoids following amyloid-β42 treatment, microglia co-culture, and maraviroc treatment
@@ -1617,7 +1617,7 @@ GSE38542	C1	53	0	53	no smoking field and no AD/control labels				HIV/HCV coinfec
 GSE38944	GSM_smoking_blood	10	0	0	no brain or blood samples (other tissue 10)				Downstream targets of ID1 transcription factor in Non-Small Cell Lung Carcinoma (NSCLC)
 GSE38974	H1	59	0	0	no brain or blood samples (other tissue 59)				Gene expression networks in COPD: microRNA and mRNA regulation
 GSE39087	GSM_AD_blood	166	0	166	in gate table: AD:not usable: protein / peptide				Autoantibodies are abundant in all human sera: a demographic characterization via protein microarrays
-GSE39376	C2	28	0	18	AD 0 v control 2 (MCI 0, other disease 0)				Serum-Mediated Responses in Normal and Transformed Oral Keratinocyte Lines
+GSE39376	C2	28	0	12	AD 0 v control 2 (MCI 0, other disease 0)				Serum-Mediated Responses in Normal and Transformed Oral Keratinocyte Lines
 GSE39400	C2;GSM_smoking_blood	39	0	39	in gate table: smoking:bulk expression				Expression signature in peripheral blood cells for molecular diagnosis of head and neck squamous cell carcinoma
 GSE39420	A;GSM_AD_brain	21	21	0	AD 1 v control 7 (MCI 0, other disease 13)				Gene expression profile of sporadic and PSEN1 early-onset Alzheimer’s Disease
 GSE40013	S2a	47	0	0	no brain or blood samples (other tissue 47)				Whole saliva expression data from human populations stratified by psychosocial stress exposure
@@ -1626,7 +1626,7 @@ GSE40378	S2a	32	0	0	no brain or blood samples (other tissue 32)				Induced pluri
 GSE40407	S2a	391	0	0	no brain or blood samples (other tissue 391)				Characterizing the molecular spatial and temporal field of injury in early stage smoker non-small cell lung cancer patients after definitive surgery by expression profiling
 GSE40419	S2a	164	0	0	no brain or blood samples (other tissue 164)				The transcriptional landscape and mutational profile of lung adenocarcinoma
 GSE40651	A	1	1	0	no smoking field and no AD/control labels				Divergent roles of ALS-linked proteins FUS/TLS and TDP-43 intersect in processing long pre-mRNAs (CLIP-Seq)
-GSE40738	H1	177	0	0	no brain or blood samples (other tissue 177)				Whole blood microRNA expression in human lung cancer
+GSE40738	H1	177	0	177	AD 0 v control 78 (MCI 0, other disease 0)				Whole blood microRNA expression in human lung cancer
 GSE40908	GSM_smoking_blood	19	0	0	no brain or blood samples (other tissue 19)				Genome and transcriptome sequencing of lung cancers reveal diverse mutational and splicing events [array component]
 GSE40928	C2	28	0	0	no brain or blood samples (other tissue 28)				The influence of folate supplementation on global gene expression in normal colonic mucosa of subjects with colorectal adenoma
 GSE4097	S2a	6	0	0	no brain or blood samples (other tissue 6)				Analysis of target genes induced by the Amyloid Precursor Protein Intracellular Domain
@@ -1649,7 +1649,7 @@ GSE42425	H1	136	0	0	no brain or blood samples (other tissue 136)				MicroRNA exp
 GSE42492	S2a	13	0	0	no brain or blood samples (other tissue 13)				Induced pluripotent stem cell-derived neurons from a sporadic Alzheimer disease donor as a model for investigating disease mechanisms
 GSE42667	S2a	2	0	0	no brain or blood samples (other tissue 2)			SubSeries of: GSE42668	Effect of cigarette smoke on gene expression in mammary epithelial cells [gene expression]
 GSE42668	S2a	4	0	0	no brain or blood samples (other tissue 4)			SuperSeries of: GSE42623; SuperSeries of: GSE42667	Effect of cigarette smoke on gene expression in mammary epithelial cells
-GSE42960	S2a	4	0	4	no smoking field and no AD/control labels				The effect of nicotinamide on dysregulated genes associated with frataxin deficiency in FRDA.
+GSE42960	S2a	4	0	0	no brain or blood samples (other tissue 4)				The effect of nicotinamide on dysregulated genes associated with frataxin deficiency in FRDA.
 GSE4302	S2a	118	0	0	no brain or blood samples (other tissue 118)				Genome-Wide Profiling of Airway Epithelial Cells in Asthmatics, Smokers and Healthy Controls
 GSE43079	S2a	75	0	0	no brain or blood samples (other tissue 75)				Cigarette Smoking Induces Small Airway Epithelial Epigenetic Changes with Corresponding Modulation of Gene Expression
 GSE43397	C2	50	0	0	no brain or blood samples (other tissue 50)				Systemic inflammation is associated with differential gene expression and airway neutrophilia in asthma
@@ -1684,7 +1684,7 @@ GSE46699	S2a	130	0	0	no brain or blood samples (other tissue 130)				Smoking and
 GSE46729	H1	96	0	96	AD 0 v control 24 (MCI 0, other disease 0)				Serum miRNA expression is associated with lung cancer in a case-control study and normalizes following surgical resection
 GSE46903	C2	384	0	384	no smoking field and no AD/control labels				Transcriptome-based network analysis reveals a spectrum model of human macrophage activation [Expression]
 GSE47415	C2;GSM_smoking_blood	48	0	48	in gate table: smoking:bulk expression				Gene expression in male and female smokers
-GSE47443	GSM_smoking_blood	225	0	0	no brain or blood samples (other tissue 225)				Somatic copy number alterations associating with alcohol drinking and smoking in head and neck squamous cell carcinoma
+GSE47443	GSM_smoking_blood	225	0	225	smoking field but too few in one arm (current+ever 0, never+non 2, former 0) | AD 0 v control 225 (MCI 0, other disease 0)	unclear smoking codes (223)			Somatic copy number alterations associating with alcohol drinking and smoking in head and neck squamous cell carcinoma
 GSE4755	A	4	4	0	no smoking field and no AD/control labels				torre-affy-human-217240
 GSE4757	A	20	20	0	AD 0 v control 10 (MCI 0, other disease 0)				Alzheimer’s disease: neurofibrillary tangles (Rogers-3U24NS043571-01S1)
 GSE47718	S2a	17	0	0	no brain or blood samples (other tissue 17)				Smoking Dysregulates the Human Airway Basal Cell Transcriptome at COPD-linked Risk Locus 19q13.2
@@ -1723,8 +1723,8 @@ GSE50737	C2	10	0	10	AD 0 v control 3 (MCI 0, other disease 0)				LncRNA and mRNA
 GSE51010	S2a	56	0	0	no brain or blood samples (other tissue 56)				Gene expression profiling reveals biological pathways responsible for phenotypic heterogeneity between UK and Sri Lankan OSCC
 GSE51284	S2a	24	0	0	no brain or blood samples (other tissue 24)				Expression data from monozygotic twins discordant for nicotine metabolism
 GSE51307	H1	20	0	20	no smoking field and no AD/control labels				Transcriptome-based network analysis reveals a spectrum model of human macrophage activation [miRNA-seq]
-GSE51684	S2a	24	0	24	AD 0 v control 8 (MCI 0, other disease 16)			SubSeries of: GSE51741	Targeted degradation of sense and antisense C9orf72 RNA foci as therapy for amyotrophic lateral sclerosis and frontotemporal dementia (Multiplex Analysis of PolyA-linked Sequences)
-GSE51741	A	24	0	24	AD 0 v control 8 (MCI 0, other disease 16)				Targeted degradation of sense and antisense C9orf72 RNA foci as therapy for amyotrophic lateral sclerosis and frontotemporal dementia
+GSE51684	S2a	24	0	0	no brain or blood samples (other tissue 24)			SubSeries of: GSE51741	Targeted degradation of sense and antisense C9orf72 RNA foci as therapy for amyotrophic lateral sclerosis and frontotemporal dementia (Multiplex Analysis of PolyA-linked Sequences)
+GSE51741	A	24	0	0	no brain or blood samples (other tissue 24)				Targeted degradation of sense and antisense C9orf72 RNA foci as therapy for amyotrophic lateral sclerosis and frontotemporal dementia
 GSE5207	C2;GSM_smoking_blood	96	0	0	no brain or blood samples (other tissue 96)				Washington Human Monocyte Macrophage Profiles
 GSE52202	A	8	0	0	no brain or blood samples (other tissue 8)				iPSC derived motor neuron cultures from C9ORF72 carriers
 GSE52237	S2a	58	0	0	no brain or blood samples (other tissue 58)				Smoking accelerated aging of the small airway epithelium
@@ -1785,7 +1785,7 @@ GSE57978	S2a	6	0	0	no brain or blood samples (other tissue 6)				Effects of CBD 
 GSE58348	A;C1	12	0	12	no smoking field and no AD/control labels				Human leukocytes from 6 volunteers before and 2h after pectin capsules consumption (I)
 GSE58349	A;C1	12	0	12	no smoking field and no AD/control labels				Human leukocytes from 6 volunteers before and 2h after pectin capsules consumption (II)
 GSE58364	A;C1	12	0	12	no smoking field and no AD/control labels				Human leukocytes from 6 volunteers before and 2h after pectin capsules consumption (IV)
-GSE58540	H1	3	0	2	AD 0 v control 1 (MCI 0, other disease 0)				Analysis of miRNA expression profiling in 3 samples(normal, cigarette smoking and lung cancer population's serum)
+GSE58540	H1	3	0	3	AD 0 v control 1 (MCI 0, other disease 0)				Analysis of miRNA expression profiling in 3 samples(normal, cigarette smoking and lung cancer population's serum)
 GSE58600	S2a	46	0	0	no brain or blood samples (other tissue 46)				Clinical biomarkers of pulmonary carcinoid tumors in never smokers via profiling miRNA and target mRNA
 GSE58959	C1	3	0	0	no brain or blood samples (other tissue 3)				NLRP3 inflammasome activation-responsive genes in a human monocyte cell line THP-1
 GSE58979	S2a	53	0	0	no brain or blood samples (other tissue 53)				Gene expression in subcutaneous and visceral fat predicts liver histology in morbidly obese patients
@@ -1794,7 +1794,7 @@ GSE5917	C2;GSM_smoking_blood	29	0	0	no brain or blood samples (other tissue 29)	
 GSE5918	C2;GSM_smoking_blood	34	0	0	no brain or blood samples (other tissue 34)				Temporal expression profile of granulocytic differentiation of primary CD34+ cells cultured under 5% O2 levels
 GSE59206	C2	198	0	198	no smoking field and no AD/control labels				Peripheral blood gene-expression in heavy vs. moderate drinkers exposed to three types of personalized imagery
 GSE5922	C2;GSM_smoking_blood	63	0	0	no brain or blood samples (other tissue 63)				Temporal expression profile of granulocytic differentiation of primary CD34+ cells cultured under 5% and 20% O2 levels
-GSE59421	H1	96	0	0	no brain or blood samples (other tissue 96)				Differences in platelet miRNA profiles between patients with coronary artery disease and healthy controls.
+GSE59421	H1	96	0	96	AD 0 v control 63 (MCI 0, other disease 0)				Differences in platelet miRNA profiles between patients with coronary artery disease and healthy controls.
 GSE5949	GSM_smoking_blood	300	0	15	AD 0 v control 30 (MCI 0, other disease 0)				Comparison between cell lines from 9 different cancer tissue (NCI-60) (U95 platform)
 GSE59550	GSM_smoking_blood	52	0	52	in gate table: smoking:not usable: DNA methylation				Ethnic specific genetic variation alters smoking associated DNA methylation at HIV co-receptor GPR15
 GSE60424	C2;GSM_smoking_blood	134	0	134	in gate table: smoking:bulk expression				Next generation sequencing of human immune cell subsets across diseases
@@ -1810,7 +1810,7 @@ GSE61490	C2	10	0	10	AD 0 v control 5 (MCI 0, other disease 0)				RNA-sequencing 
 GSE61822	S2a	28	0	0	no brain or blood samples (other tissue 28)				Neurocognitive impairment at 18-24 months in children born preterm may originate in utero: a microarray study
 GSE62182	H1	188	0	0	no brain or blood samples (other tissue 188)				Smoking Status Impacts microRNA Mediated Prognosis and Lung Adenocarcinoma Biology
 GSE62232	S2a	91	0	0	no brain or blood samples (other tissue 91)				Large-scale gene expression profiling  of 81 hepatocellular carcinomas
-GSE62283	GSM_AD_blood	398	0	368	in gate table: AD:not usable: protein / peptide				Diagnosis of Early-Stage Parkinson's Disease Using Autoantibodies as Blood-based Biomarkers
+GSE62283	GSM_AD_blood	398	0	398	in gate table: AD:not usable: protein / peptide				Diagnosis of Early-Stage Parkinson's Disease Using Autoantibodies as Blood-based Biomarkers
 GSE62311	C2	28	0	0	no brain or blood samples (other tissue 28)				Lactobacillus rhamnosus CNCMI-4317 modulates Fiaf/Angptl4 in intestinal epithelial cells and impacts host metabolism
 GSE6264	S2a	15	0	0	no brain or blood samples (other tissue 15)				Transcriptional Profiling of Subjects from the Iowa Adoption Studies
 GSE62699	A;B;C2;D;H1	72	72	0	in gate table: AD:bulk expression, AD:small RNA (miRNA)				Integrating mRNA and miRNA Co-Expression Networks with eQTLs in the Nucleus Accumbens of Human Chronic Alcoholics
@@ -1871,7 +1871,7 @@ GSE6834	A;GSM_AD_brain	60	60	0	in gate table: AD:targeted panel			SuperSeries of
 GSE68526	C2	121	0	121	in gate table: smoking:bulk expression				Peripheral blood transcriptome profiles from an RNA Pilot Study within the United States Health and Retirement Study (HRS)
 GSE6854	S2a	6	0	0	no brain or blood samples (other tissue 6)				Temporal transcriptional response of endothelial cells to aqueous cigarette smoke extract exposure
 GSE68549	C2;GSM_smoking_blood	48	0	48	in gate table: smoking:bulk expression				Smoking induced expression of the GPR15 gene indicates its potential role in chronic inflammatory pathologies
-GSE68559	B;GSM_smoking_brain	98	79	0	in gate table: smoking:bulk expression				RNA sequencing of transcriptomes in human brain regions: protein-coding and non-coding RNAs, isoforms and alleles
+GSE68559	B;GSM_smoking_brain	98	89	0	in gate table: smoking:bulk expression				RNA sequencing of transcriptomes in human brain regions: protein-coding and non-coding RNAs, isoforms and alleles
 GSE68605	S2a	11	11	0	AD 0 v control 3 (MCI 0, other disease 8)			SubSeries of: GSE68608	C9ORF72 GGGGCC expanded repeats produce splicing dysregulation which correlates with disease severity in amyotrophic lateral sclerosis [HG-U133_Plus_2]
 GSE68607	S2a	69	0	0	no brain or blood samples (other tissue 69)			SubSeries of: GSE68608	C9ORF72 GGGGCC expanded repeats produce splicing dysregulation which correlates with disease severity in amyotrophic lateral sclerosis [HuEx-1_0-st]
 GSE68717	GSM_smoking_blood	150	0	75	in gate table: smoking:not usable: genotyping				Genome-wide LOH and DNA copy number alteration in HPV-neg OSCC and their associations with disease-specific survival
@@ -1902,7 +1902,7 @@ GSE73408	C2;GSM_smoking_blood	109	0	109	in gate table: smoking:bulk expression		
 GSE74201	A	32	0	0	no brain or blood samples (other tissue 32)				Genomic Analysis Reveals Disruption of Striatal Neuronal Development and Therapeutic Targets in a Human Neural Stem Cell Model of Huntington’s Disease
 GSE7434	C2;GSM_smoking_blood	10	0	0	no brain or blood samples (other tissue 10)				Full-term placenta, smokers and non-smokers
 GSE74548	GSM_smoking_blood	174	0	174	no smoking field and no AD/control labels				The effects of long-term daily folic acid and vitamin B12 supplementation on genome-wide DNA methylation in elderly subjects
-GSE74763	GSM_AD_blood	236	0	175	in gate table: AD:not usable: protein / peptide				Detection of Alzheimer’s Disease at Mild Cognitive Impairment and Disease Progression Using Autoantibodies as Blood-based Biomarkers
+GSE74763	GSM_AD_blood	236	0	186	in gate table: AD:not usable: protein / peptide				Detection of Alzheimer’s Disease at Mild Cognitive Impairment and Disease Progression Using Autoantibodies as Blood-based Biomarkers
 GSE74988	C2;GSM_smoking_blood	38	0	0	no brain or blood samples (other tissue 38)				The effects of Lactobacillus plantarum on small intestinal barrier function and mucosal gene transcription; a randomized double-blind placebo controlled trial
 GSE75023	C2	27	0	0	no brain or blood samples (other tissue 27)				Transcriptional profle of bronchoalveolar cells in sarcoidosis
 GSE75324	S2a	132	0	0	no brain or blood samples (other tissue 132)				caArray_landi-00077: EAGLE Project
@@ -1935,7 +1935,7 @@ GSE77962	C2;GSM_smoking_blood	152	0	0	no brain or blood samples (other tissue 15
 GSE78074	GSM_smoking_blood	6	0	0	no brain or blood samples (other tissue 6)				Differentially expressed long noncoding RNA expression between periodontal ligament stem cells from healthy periodontal tissue and periodontal ligament stem cells from inflammatory periodontal tissue.
 GSE78117	A;C1	15	0	0	no brain or blood samples (other tissue 15)				A novel hydrogel-based instructive biohybrid 3D culture system for modeling human neural stem cell plasticity, neurogenesis, neurodevelopment, and neurodegeneration
 GSE7832	S2a	20	0	0	no brain or blood samples (other tissue 20)				Down-regulation of the Notch Differentiation Pathway in the Airway Epithelium of Normal Smokers and Smokers with COPD
-GSE7862	C2	6	0	2	AD 0 v control 2 (MCI 0, other disease 0)				Transcript profiling of normal and transformed buccal keratinocytes
+GSE7862	C2	6	0	0	no brain or blood samples (other tissue 6)				Transcript profiling of normal and transformed buccal keratinocytes
 GSE7883	C2	108	0	108	no smoking field and no AD/control labels				Expression profile of peripheral blood of healthy individuals phenotyped  based on “Prakriti” concept of Ayurveda
 GSE78928	A	6	0	6	no smoking field and no AD/control labels				Huntingtin aggregation impairs autophagy leading to Argonaute-2 accumulation and global microRNA dysregulation
 GSE7895	S2a	104	0	0	no brain or blood samples (other tissue 104)				Reversible and Permanent effects of Tobacco Smoke Exposure on Airway Epithelial Gene Expression
@@ -1971,7 +1971,7 @@ GSE83864	C2	165	0	165	no smoking field and no AD/control labels				Gene Expressi
 GSE84013	A	32	0	0	no brain or blood samples (other tissue 32)				Reprogrammed neurons from adult dermal fibroblasts of patients with Huntington's disease
 GSE84101	S2a	28	0	0	no brain or blood samples (other tissue 28)			SubSeries of: GSE92662	Waterpipe Smoking Induces Epigenetic Changes in the Small Airway Epithelium [array]
 GSE84422	A;known	2004	2004	0	in gate table: AD:bulk expression		note: MSBB: one donor set across 19 regions; U133A and U133B are the same samples		Molecular Signatures Underlying Selective Regional Vulnerability to Alzheimer's Disease
-GSE84789	C2	192	0	0	no brain or blood samples (other tissue 192)				Single-cell profiling of non small cell lung cancer associated B-cells.
+GSE84789	C2	192	0	192	AD 0 v control 96 (MCI 0, other disease 0)				Single-cell profiling of non small cell lung cancer associated B-cells.
 GSE84797	C2	29	0	0	no brain or blood samples (other tissue 29)				Multi-parametric profiling of non-small cell lung cancers reveals distinct immunophenotypes [Nanostring]
 GSE8500	C2	48	0	0	no brain or blood samples (other tissue 48)				Gene Expression Profiling in the Lungs of Patients with Chronic Obstructive Pulmonary Disease (COPD) and Lung Cancer
 GSE85042	GSM_smoking_blood	71	0	0	no brain or blood samples (other tissue 71)				Sex differences in DNA methylation of the cord blood are related to sex-bias psychiatric diseases
@@ -1983,7 +1983,7 @@ GSE85301	S2a	11	0	0	no brain or blood samples (other tissue 11)				Frequent sile
 GSE85426	C1;GSM_AD_blood	180	0	180	in gate table: AD:bulk expression				Peripheral blood gene expression as a biomarker for early detection of Alzheimer’s disease
 GSE8545	S2a	54	0	0	no brain or blood samples (other tissue 54)				Variability in Small Airway Epithelial Gene Expression Among Normal Smokers
 GSE8569	B;C2;GSM_smoking_blood;GSM_smoking_brain	75	0	0	no brain or blood samples (other tissue 75)				Gene expression and lung tumors: screening for markers that discriminate tumor histology and genetic background.
-GSE85839	C1	16	12	0	no smoking field and no AD/control labels				Efficient derivation of microglia-like cells from human pluripotent stem cells
+GSE85839	C1	16	3	0	no smoking field and no AD/control labels				Efficient derivation of microglia-like cells from human pluripotent stem cells
 GSE86064	S2a	77	0	0	no brain or blood samples (other tissue 77)				Mandatory Role of HMGA1 in Human Airway Epithelial Normal Differentiation and Post-injury Regeneration
 GSE86185	GSM_smoking_blood;H1	18	0	0	no brain or blood samples (other tissue 18)				miRNA expression data in unstimulated and TGF-β1-stimulated lung fibroblasts
 GSE86186	GSM_smoking_blood;H1	34	0	0	no brain or blood samples (other tissue 34)				miRNA expression data before and after TGF-β treatment and Ago2-associated transcripts in lung fibroblasts
@@ -2010,7 +2010,7 @@ GSE89809	C2	145	0	0	no brain or blood samples (other tissue 145)				Multi-tissue
 GSE8987	S2a	25	0	0	no brain or blood samples (other tissue 25)				Expression data from buccal and nasal epithelium of current and never smokers
 GSE89923	B;C2;GSM_smoking_blood;GSM_smoking_brain	90	0	0	no brain or blood samples (other tissue 90)				Effects of smoke and smokeless tobacco products on gene expression and cellular pathways in oral cavity cells
 GSE90068	A	24	18	0	AD 0 v control 9 (MCI 0, other disease 0)				REST suppression mediates neural conversion of adult human fibroblasts via microRNA dependent  and independent pathways
-GSE9058	B;D	12	11	0	AD 0 v control 6 (MCI 0, other disease 0)				Gene expression in the human VTA of cases with alcohol abuse
+GSE9058	B;D	12	12	0	AD 0 v control 6 (MCI 0, other disease 0)				Gene expression in the human VTA of cases with alcohol abuse
 GSE90696	A	36	0	0	no brain or blood samples (other tissue 36)				Identification of evolutionary conserved gene networks that mediate neurodegenerative dementia
 GSE90828	S2a	53	0	53	no smoking field and no AD/control labels				Plasma microRNA biomarker detection for mild cognitive impairment using differential correlation analysis
 GSE90871	GSM_smoking_brain	24	24	0	excluded by hand: fetal brain, maternal smoking exposure in utero		exclude: fetal brain, maternal smoking exposure in utero		In utero exposure to maternal smoking is associated with DNA methylation alterations and reduced neuronal content in the developing fetal brain
@@ -2023,7 +2023,7 @@ GSE92661	S2a	6	0	0	no brain or blood samples (other tissue 6)			SubSeries of: GS
 GSE92662	S2a	34	0	0	no brain or blood samples (other tissue 34)			SuperSeries of: GSE84101; SuperSeries of: GSE92661	Waterpipe Smoking Induces Epigenetic Changes in the Small Airway Epithelium
 GSE93284	H1	347	0	0	no brain or blood samples (other tissue 347)				Alterations in bronchial airway microRNA expression for lung cancer detection
 GSE93300	GSM_smoking_blood;H1	13	0	0	no brain or blood samples (other tissue 13)				Gene expression-signatures for non-small cell lung cancer patients with different EGFR muational status.
-GSE93885	A	18	0	0	no brain or blood samples (other tissue 18)				Progressive modulation of the human olfactory bulb transcriptome during Alzheimer's disease evolution: novel insights into the olfactory signaling across proteinopathies
+GSE93885	A	18	18	0	in gate table: AD:bulk expression				Progressive modulation of the human olfactory bulb transcriptome during Alzheimer's disease evolution: novel insights into the olfactory signaling across proteinopathies
 GSE94138	C2	94	0	94	in gate table: smoking:bulk expression				CHANGES IN THE HUMAN TRANSCRIPTOME UPON VITAMIN D SUPPLEMENTATION
 GSE94397	S2a	71	0	0	no brain or blood samples (other tissue 71)			SubSeries of: GSE94417	Transcriptome profiles of liver biopsy tissues from sever alcoholic hepatitis patients (derivation cohort)
 GSE94399	S2a	38	0	0	no brain or blood samples (other tissue 38)			SubSeries of: GSE94417	Transcriptome profiles of liver biopsy tissues from sever alcoholic hepatitis patients (validation cohort, Brussels)
@@ -2038,16 +2038,16 @@ GSE97010	S2a	126	0	0	no brain or blood samples (other tissue 126)				The Impact 
 GSE97084	C2	103	0	0	no brain or blood samples (other tissue 103)				Enhanced Protein Translation Underlies Improved Metabolic and Physical Adaptations to Different Exercise Training Modes in Young and Old Humans
 GSE97100	A	12	0	0	no brain or blood samples (other tissue 12)				mRNAseq of Huntington's disease and control patient iPSC-derived brain microvascular endothelial cells
 GSE97311	C1;GSM_AD_blood	18	0	0	no brain or blood samples (other tissue 18)				Induced Mesenchymal stromal cells derived from iPS cells from aged individuals acquire a rejuvenation signature and a MSC-specific secretome
-GSE97474	GSM_smoking_blood;H1	2714	0	0	no brain or blood samples (other tissue 2714)				RA-MAP: mapping molecular immunological landscapes in early rheumatoid arthritis and healthy vaccine recipients [small RNA SEQUENCING]
-GSE97475	C2;GSM_smoking_blood	158	0	127	smoking field but too few in one arm (current+ever 0, never+non 0, former 0) | AD 0 v control 158 (MCI 0, other disease 0)	smoking dose only (e.g. pack-years) without status (158)			RA-MAP: mapping molecular immunological landscapes in early rheumatoid arthritis and healthy vaccine recipients [Healthy Hepatitis B Vaccine Recipients]
-GSE97476	C2;GSM_smoking_blood	5066	0	1905	in gate table: smoking:bulk expression		study_focus: rheumatoid arthritis (RA-MAP) | group: RA-MAP	SuperSeries of: GSE97474; SuperSeries of: GSE97475; SuperSeries of: GSE97810; SuperSeries of: GSE97948	RA-MAP: mapping molecular immunological landscapes in early rheumatoid arthritis and healthy vaccine recipients
+GSE97474	GSM_smoking_blood;H1	2714	0	2714	in gate table: smoking:small RNA (miRNA)			SubSeries of: GSE97476	RA-MAP: mapping molecular immunological landscapes in early rheumatoid arthritis and healthy vaccine recipients [small RNA SEQUENCING]
+GSE97475	C2;GSM_smoking_blood	158	0	158	smoking field but too few in one arm (current+ever 0, never+non 0, former 0) | AD 0 v control 158 (MCI 0, other disease 0)	smoking dose only (e.g. pack-years) without status (158)			RA-MAP: mapping molecular immunological landscapes in early rheumatoid arthritis and healthy vaccine recipients [Healthy Hepatitis B Vaccine Recipients]
+GSE97476	C2;GSM_smoking_blood	5066	0	5066	in gate table: smoking:bulk expression, smoking:small RNA (miRNA)		study_focus: rheumatoid arthritis (RA-MAP) | group: RA-MAP	SuperSeries of: GSE97474; SuperSeries of: GSE97475; SuperSeries of: GSE97810; SuperSeries of: GSE97948	RA-MAP: mapping molecular immunological landscapes in early rheumatoid arthritis and healthy vaccine recipients
 GSE97531	C2	515	0	515	smoking field but too few in one arm (current+ever 229, never+non 0, former 286)				Whole blood RNA sequencing of current and former cigarette smokers
 GSE97545	GSM_smoking_blood;H1	60	0	0	no brain or blood samples (other tissue 60)				Gene and miRNA expression profiling of primary cell cultures of lung fibroblasts obtained from cancer or normal tissue of lung cancer patients
 GSE97644	S2a	97	0	97	no smoking field and no AD/control labels				Circulating Exosomal miRNA as a Biomarker for Age-Related Cognitive Decline and Decreased Hippocampal Volume
 GSE9770	A;GSM_AD_brain	34	34	0	AD 0 v control 0 (MCI 0, other disease 0)	ambiguous diagnosis values (34)			Non-demented individuals with intermediate Alzheimer's neuropathologies - neuronal expression (6 regions)
 GSE97760	A;C1;GSM_AD_blood	19	0	19	in gate table: AD:bulk expression				Blood genome-wide gene expression microarray profiles in female patients with advanced Alzheimer's Disease and healthy controls
-GSE97810	C2;GSM_smoking_blood	1068	0	876	in gate table: smoking:bulk expression		study_focus: rheumatoid arthritis (RA-MAP) | group: RA-MAP	SubSeries of: GSE97476	RA-MAP: mapping molecular immunological landscapes in early rheumatoid arthritis and healthy vaccine recipients [Baseline RA, Whole Blood, PBMC, CD4, CD8, CD14]
-GSE97948	C2;GSM_smoking_blood	1126	0	902	in gate table: smoking:bulk expression		study_focus: rheumatoid arthritis (RA-MAP) | group: RA-MAP	SubSeries of: GSE97476	RA-MAP: mapping the molecular immunological landscape in early rheumatoid arthritis with vaccine controls [6 month RA, Whole Blood, PBMC, CD4, CD8, CD14]
+GSE97810	C2;GSM_smoking_blood	1068	0	1068	in gate table: smoking:bulk expression		study_focus: rheumatoid arthritis (RA-MAP) | group: RA-MAP	SubSeries of: GSE97476	RA-MAP: mapping molecular immunological landscapes in early rheumatoid arthritis and healthy vaccine recipients [Baseline RA, Whole Blood, PBMC, CD4, CD8, CD14]
+GSE97948	C2;GSM_smoking_blood	1126	0	1126	in gate table: smoking:bulk expression		study_focus: rheumatoid arthritis (RA-MAP) | group: RA-MAP	SubSeries of: GSE97476	RA-MAP: mapping the molecular immunological landscape in early rheumatoid arthritis with vaccine controls [6 month RA, Whole Blood, PBMC, CD4, CD8, CD14]
 GSE98463	H1	16	0	0	no brain or blood samples (other tissue 16)				Differential Expression of microRNAs in Oral Squamous cell carcinoma (OSCC) [Frozen tissue samples]
 GSE98476	S2a	18	0	0	no brain or blood samples (other tissue 18)			SubSeries of: GSE98478	YY1 haploinsufficiency causes an intellectual disability syndrome featuring transcriptional and chromatin dysfunction [RNA-seq]
 GSE99287	B;GSM_smoking_brain	58	0	0	no brain or blood samples (other tissue 58)				A widespread decrease of chromatin accessibility in age-related macular degeneration
