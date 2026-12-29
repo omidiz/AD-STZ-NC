@@ -15,7 +15,7 @@ blood	GSE85426	GPL14550	whole blood	180	90	90	0	90	0	0	0	0	Expression profiling 
 blood	GSE338073	GPL37194	plasma	289	87	82	0	82	120	0	0	0			S2a	
 blood	GSE305625	GPL36133	plasma	160	77	83	0	77	0	0	0	0	Expression profiling by RT-PCR; Non-coding RNA profiling by array		GSM_AD_blood;GSM_AD_brain;H1	Comparison of Multi-MiRNA Models from Donor-Matched Plasma and Cerebrospinal Fluid as Candidate Biomarkers for
 blood	GSE29654	GPL13669	serum	344	50	80	0	50	214	0	0	0			GSM_AD_blood	
-blood	GSE62283	GPL13669	serum	368	50	156	0	50	162	0	0	0			GSM_AD_blood	
+blood	GSE62283	GPL13669	serum	398	50	156	0	50	162	0	0	0			GSM_AD_blood	
 blood	GSE248417	GPL24676	whole blood	98	49	49	0	49	0	0	0	0	Non-coding RNA profiling by high throughput sequencing; Expression profiling by high throughput sequencing	RNA-Seq	A;C1	Whole transcriptome gene expression in Alzheimer's disease (AD) patients [lncRNA]
 blood	GSE248422	GPL24676	whole blood	98	49	49	0	49	0	0	0	0		miRNA-Seq	S2a	
 blood	GSE226602	GPL24676	peripheral blood mononuclear cells	100	56	44	0	44	0	0	0	0	Expression profiling by high throughput sequencing; Other	OTHER;RNA-Seq	C1;GSM_AD_blood	Epigenetic dysregulation in Alzheimer s disease peripheral immunity - RNA+TCR+BCR
@@ -38,6 +38,7 @@ blood	GSE208623	GPL21145	blood leukocytes	60	40	20	0	20	0	0	0	0			GSM_AD_blood
 blood	GSE311885	GPL18573	small extracellular vesicles from plasma	53	20	21	0	20	12	0	0	0	Non-coding RNA profiling by high throughput sequencing	miRNA-Seq	H1	Plasma-derived miRNAs as fluid biomarkers to differentiate Alzheimer’s and Frontotemporal Dementia
 blood	GSE354056	GPL10999	serum	45	27	18	0	18	0	0	0	0	Non-coding RNA profiling by high throughput sequencing	miRNA-Seq	GSM_AD_blood;GSM_AD_brain;H1	Small RNA sequencing of serum and temporal cortex from the same Alzheimer's disease and control donors (ROW di
 blood	GSE49160	GPL10983	whole blood	36	18	18	0	18	0	0	0	0			GSM_AD_blood	
+blood	GSE226298	GPL21145	granulocytes	65	16	26	0	16	0	23	0	0			GSM_AD_blood	
 blood	GSE268073	GPL34511	peripheral whole blood	34	20	14	0	14	0	0	0	0			GSM_AD_blood	
 blood	GSE242923	GPL19117	adipocyte-dervied extracellular vesicles_serum	29	17	12	0	12	0	0	0	0	Non-coding RNA profiling by array		GSM_AD_blood;H1	miRNA expression profile from Adipocyte-derived Small Extracellular Vesicles from the Serum and cerebrospinal 
 blood	GSE244352	GPL16791	whole blood	24	12	12	0	12	0	0	0	0		Bisulfite-Seq	GSM_AD_blood	
@@ -53,10 +54,10 @@ blood	GSE243750	GPL18573	neutrophil	151	9	84	58	9	0	0	0	0	Expression profiling b
 blood	GSE316096	GPL24676	peripheral blood / peripheral blood mononuclear cells	18	9	9	0	9	0	0	0	0	Expression profiling by high throughput sequencing; Other	OTHER;RNA-Seq	C1	Clonal expansion of cytotoxic CD8+ T cells in lecanemab-associated ARIA
 blood	GSE97760	GPL16699	whole blood	19	9	10	0	9	0	0	0	0	Expression profiling by array		A;C1;GSM_AD_blood	Blood genome-wide gene expression microarray profiles in female patients with advanced Alzheimer's Disease and
 blood	GSE161199	GPL18573	blood	23	6	11	0	6	6	0	0	0	Expression profiling by high throughput sequencing	RNA-Seq	C1;GSM_AD_blood	Alzheimer’s, Parkinson’s disease and Amyotrophic Lateral Sclerosis gene expression patterns divergence reveals
+blood	GSE181279	GPL24676	homo sapiens mononuclear cells	15	9	6	0	6	0	0	0	0	Expression profiling by high throughput sequencing; Other	OTHER;RNA-Seq	C1	Single-cell RNA sequencing of peripheral blood reveals immune cell signatures in Alzheimer's disease
 blood	GSE147232	GPL18058	plasma	10	5	5	0	5	0	0	0	0	Non-coding RNA profiling by array		GSM_AD_blood;H1	microRNA microarray profile in the plasma of mild cognitive impairment due to Alzheimer's disease
 blood	GSE153881	GPL16791	extracellular vesicle from plasma	15	5	5	5	5	0	0	0	0	Expression profiling by high throughput sequencing	RNA-Seq	A;C1;GSM_AD_blood	Mitochondrial RNA in Alzheimer’s Disease Circulating Extracellular Vesicles
 blood	GSE168813	GPL17303	blood	15	5	10	0	5	0	0	0	0	Expression profiling by high throughput sequencing	RNA-Seq	C1;GSM_AD_blood	Inflammatory gene expression profiling in peripheral blood from patients with Alzheimer’s disease reveals key 
-blood	GSE195872	GPL23126	immortalized lymphocyte b	22	4	5	0	4	0	0	0	0	Expression profiling by array		A;C1	Differential gene expression in sporadic and genetic forms of Alzheimer’s disease and frontotemporal dementia 
 blood	GSE224443	GPL24676	blood	11	7	4	0	4	0	0	0	0	Non-coding RNA profiling by high throughput sequencing	miRNA-Seq	GSM_AD_blood;H1	Plasma miRNA as potential biomarkers for Alzheimer's Disease
 blood	GSE134576	GPL20301	blood / cd8+ temra cells	8	3	4	1	3	0	0	0	0	Expression profiling by high throughput sequencing	RNA-Seq	A;C1	Clonally expanded CD8 T cells patrol Alzheimer's cerebrospinal fluid [TEMRA]
 blood	GSE134578	GPL20301	blood / cd8+ temra cells	8	3	4	1	3	0	0	0	0	Expression profiling by high throughput sequencing; Other	OTHER;RNA-Seq	C1	Clonally expanded CD8 T cells patrol Alzheimer's cerebrospinal fluid
@@ -115,6 +116,7 @@ brain	GSE310554	GPL24676	prefrontal cortex	39	19	20	0	19	0	0	0	0	Expression prof
 brain	GSE354056	GPL10999	temporal cortex	45	27	18	0	18	0	0	0	0	Non-coding RNA profiling by high throughput sequencing	miRNA-Seq	GSM_AD_blood;GSM_AD_brain;H1	Small RNA sequencing of serum and temporal cortex from the same Alzheimer's disease and control donors (ROW di
 brain	GSE62699	GPL571	post mortem brain	36	18	18	0	18	0	0	0	0	Expression profiling by array; Non-coding RNA profiling by array		A;B;C2;D;H1	Integrating mRNA and miRNA Co-Expression Networks with eQTLs in the Nucleus Accumbens of Human Chronic Alcohol
 brain	GSE62699	GPL16384	post mortem brain	36	18	18	0	18	0	0	0	0	Expression profiling by array; Non-coding RNA profiling by array		A;B;C2;D;H1	Integrating mRNA and miRNA Co-Expression Networks with eQTLs in the Nucleus Accumbens of Human Chronic Alcohol
+brain	GSE125895	GPL13534	hippo	65	17	48	0	17	0	0	0	0			GSM_AD_brain	
 brain	GSE138260	GPL27556	brain	36	17	19	0	17	0	0	0	0	Expression profiling by array		A	Differential expression analysis of human brain samples with Alzheimer disease versus healthy control samples
 brain	GSE138261	GPL27556	brain	36	17	19	0	17	0	0	0	0	Expression profiling by genome tiling array; Expression profiling by array		A;GSM_AD_brain	Alzheimer-related genes show accelerated evolution
 brain	GSE161986	GPL571	prefrontal cortex	35	18	17	0	17	0	0	0	6	Expression profiling by array		B;D;GSM_smoking_brain	Network preservation reveals shared and unique biological processes associated with chronic alcohol abuse in t
@@ -258,6 +260,7 @@ brain	GSE303823	GPL20301	brain	20	4	4	0	4	12	0	0	0	Expression profiling by high 
 brain	GSE332610	GPL34382	hippocampus	8	4	4	0	4	0	0	0	0	Expression profiling by high throughput sequencing	RNA-Seq	A;GSM_AD_brain	Long-read transcriptome analysis identifies widespread isoform switching in the Alzheimer's disease hippocampu
 brain	GSE53695	GPL16791	brain	10	6	4	0	4	0	0	0	0	Expression profiling by high throughput sequencing	RNA-Seq	A;GSM_AD_brain	nELAVL HITS-CLIP in Alzheimer's Disease patients
 brain	GSE67333	GPL11154	hippocampus	8	4	4	0	4	0	0	0	0	Expression profiling by high throughput sequencing	RNA-Seq	A;GSM_AD_brain	Transcriptomics profiling of Alzheimer’s disease reveal novel molecular targets
+brain	GSE93885	GPL16686	olfactory bulb	18	14	4	0	4	0	0	0	0	Expression profiling by array		A	Progressive modulation of the human olfactory bulb transcriptome during Alzheimer's disease evolution: novel i
 brain	GSE121444	GPL16791	endothelium	7	3	3	0	3	0	0	0	0	Expression profiling by high throughput sequencing	RNA-Seq;ssRNA-seq	A;C1	Age-dependent modulation the microvasculature by human microenvironment and serum
 brain	GSE167492	GPL24676	prefrontal cortex	7	3	4	0	3	0	0	0	0	Expression profiling by high throughput sequencing	RNA-Seq	A	Single nuclei transcriptomic profiling of human astrocytes and oligodendrocytes in Alzheimer’s disease II
 brain	GSE220442	GPL24676	human postmortem brain	6	3	3	0	3	0	0	0	0	Expression profiling by high throughput sequencing	RNA-Seq	A	Spatially resolved transcriptomics reveals genes associated with the vulnerability of middle temporal gyrus in
