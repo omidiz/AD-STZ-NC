@@ -1,0 +1,551 @@
+id	platform	compartment	n_samples	n_donors	donor_field	tissues	has_age	has_sex	has_pmi	has_rin	has_ph	has_cause_of_death	has_alcohol	has_psychiatric	has_race	has_time_point	smoking_from_text	study_focus	cell	donors_A	donors_B	samples_A	samples_B	age_A	age_B	sex_A_m/f	sex_B_m/f	within_controls	flags
+E-GEOD-1297	A-AFFY-33	brain: hippocampus	31	31		hippocampus(31)	0	0	0	0	0	0	0	0	0	0	0		AD-C	22	9	22	9			0/0	0/0		NO-DONOR-ID
+E-GEOD-28146	A-AFFY-44	brain: hippocampus	30	30		ca1 field of hippocampus(30)	30	30	0	0	0	0	0	0	0	0	0		AD-C	22	8	22	8	86 [65-101]	86 [75-97]	6/16	6/2		NO-DONOR-ID
+E-GEOD-29378	A-MEXP-1171	brain: hippocampus	63	33	individual	ca1 field of hippocampus(32); ca3 field of hippocampus(31)	63	63	61	0	0	0	0	0	0	0	0		AD-C	17	16	31	32	79 [61-90]	84 [70-90]	16/15	22/10		REPEAT
+E-GEOD-36980	A-AFFY-141	brain: hippocampus	17	17	individual	hippocampus(17)	17	17	0	0	0	0	0	0	0	0	0		AD-C	7	10	7	10	95 [83-100]	79 [55-87]	3/4	5/5		AGE-GAP
+E-GEOD-36980	A-AFFY-141	brain: prefrontal / frontal cortex	33	33	individual	frontal cortex(33)	33	33	0	0	0	0	0	0	0	0	0		AD-C	15	18	15	18	92 [83-105]	80 [55-100]	7/8	9/9		
+E-GEOD-36980	A-AFFY-141	brain: temporal cortex	29	29	individual	temporal cortex(29)	29	29	0	0	0	0	0	0	0	0	0		AD-C	10	19	10	19	90 [83-95]	78 [54-89]	5/5	8/11		
+E-GEOD-44770	A-GEOD-4372	brain: other or unstated	460	460		brain(460)	229	230	0	0	0	0	0	0	0	0	0		AD-C	129	101	129	101	80 [37-106]	68 [50-95]	54/75	67/33		NO-DONOR-ID
+E-GEOD-48350	A-AFFY-44	brain: entorhinal cortex	54	54	individual	entorhinal cortex(54)	54	54	0	0	0	0	0	0	0	0	0		AD-C	15	39	15	39	86 [76-94]	48 [20-99]	7/8	21/18		AGE-GAP
+E-GEOD-48350	A-AFFY-44	brain: hippocampus	62	62	individual	hippocampus(62)	62	62	0	0	0	0	0	0	0	0	0		AD-C	19	43	19	43	85 [60-94]	69 [20-99]	9/10	23/20		AGE-GAP
+E-GEOD-48350	A-AFFY-44	brain: parietal / occipital / cingulate / insula	68	68	individual	postcentral gyrus(68)	68	68	0	0	0	0	0	0	0	0	0		AD-C	25	43	25	43	86 [60-95]	69 [20-99]	10/15	23/20		AGE-GAP
+E-GEOD-48350	A-AFFY-44	brain: prefrontal / frontal cortex	69	69	individual	superior frontal gyrus(69)	69	69	0	0	0	0	0	0	0	0	0		AD-C	21	48	21	48	88 [74-95]	68 [20-99]	7/14	24/24		AGE-GAP
+E-GEOD-5281	A-AFFY-44	brain: other or unstated	161	161	individual	layer iii neuron(82); pyramidal neuron(79)	161	161	0	0	0	0	0	0	82	0	0		AD-C	87	74	87	74	79 [68-97]	79 [63-102]	50/37	53/21		
+E-GEOD-63060	A-MEXP-1171	blood: whole blood	329	329		blood(329)	329	329	0	0	0	0	0	0	324	0	0		AD-C	145	104	145	104	76 [58-88]	73 [52-87]	46/99	42/62		NO-DONOR-ID
+E-GEOD-63060	A-MEXP-1171	blood: whole blood	329	329		blood(329)	329	329	0	0	0	0	0	0	324	0	0		AD-MCI	80	104	80	104	74 [63-90]	73 [52-87]	41/39	42/62		NO-DONOR-ID
+E-MEXP-2280	A-AFFY-44	brain: temporal cortex	31	31	individual	medial temporal lobe(31)	31	31	0	0	0	0	0	0	0	0	0		AD-C	7	5	7	5	78 [68-82]	78 [72-82]	4/3	3/2		
+E-MTAB-10600	A-GEOD-21145	blood: whole blood	68	34	subject	blood(68)	68	68	0	0	0	0	0	0	0	68	0		AD-C	17	17	17	34	81 [73-88]	78 [72-86]	3/14	16/18		REPEAT
+E-MTAB-11279	A-GEOD-21145	blood: whole blood	30	30	individual	blood(30)	30	30	0	0	0	0	0	0	0	0	30		SMK-CNC	19	11	19	11	68 [61-94]	88 [83-92]	10/9	2/9	10 v 6	AGE-GAP TEXT
+E-MTAB-11921	A-GEOD-21145	blood: whole blood	56	28	individual	blood cell(56)	56	56	0	0	0	0	0	0	0	56	56		SMK-CF	7	1	14	2	36 [25-43]	32 [32-32]	14/0	2/0		REPEAT TEXT
+E-MTAB-11921	A-GEOD-21145	blood: whole blood	56	28	individual	blood cell(56)	56	56	0	0	0	0	0	0	0	56	56		SMK-CNC	7	20	14	40	36 [25-43]	32 [18-60]	14/0	16/24		REPEAT TEXT
+E-MTAB-11975	A-MEXP-2255	blood: PBMC / leukocyte subsets	24	24		immortalized lymphocyte b(24)	24	24	0	0	0	0	0	0	0	0	0		AD-C	11	5	11	5	55 [42-63]	45 [40-65]	7/4	3/2		NO-DONOR-ID
+E-MTAB-11975	A-MEXP-2255	brain: prefrontal / frontal cortex	40	40		prefrontal cortex(40)	40	40	0	0	0	0	0	0	0	0	0		AD-C	10	5	10	5	60 [48-74]	58 [31-74]	4/6	3/2		NO-DONOR-ID
+E-MTAB-11983	A-MTAB-537	brain: other or unstated	20	20		brain(20)	20	20	0	0	0	0	0	0	0	0	0		AD-C	10	10	10	10	79 [69-94]	84 [65-103]	6/4	6/4		NO-DONOR-ID
+E-MTAB-12751	A-AFFY-44	blood: PBMC / leukocyte subsets	877	877		helper t cell(179); cytotoxic t cell(178); monocyte(174)	877	877	0	0	0	0	0	0	0	0	707		SMK-CNC	470	237	470	237	36 [21-54]	29 [21-45]	207/258	87/150	470 v 237	NO-DONOR-ID TEXT
+E-MTAB-12751	A-AFFY-44	blood: whole blood	516	516		platelet(181); blood(175); erythrocyte(160)	516	516	0	0	0	0	0	0	0	0	415		SMK-CNC	274	141	274	141	36 [21-54]	29 [21-45]	117/154	50/91	274 v 141	NO-DONOR-ID TEXT
+E-MTAB-13006	A-GEOD-21145	blood: whole blood	232	116	individual	blood(232)	232	232	0	0	0	0	232	232	232	232	0		SMK-CF	53	13	106	26	26 [18-40]	24 [20-39]	70/36	12/14		REPEAT
+E-MTAB-13006	A-GEOD-21145	blood: whole blood	232	116	individual	blood(232)	232	232	0	0	0	0	232	232	232	232	0		SMK-CNC	53	50	106	100	26 [18-40]	24 [18-42]	70/36	60/40		REPEAT
+E-MTAB-13809	sequencing assay	blood: PBMC / leukocyte subsets	26	26		mononuclear cell(26)	0	0	0	0	0	0	0	0	0	0	0		AD-C	18	8	18	8			0/0	0/0		NO-DONOR-ID
+E-MTAB-14167	sequencing assay	brain: cerebellum	51	51	individual	cerebellum(51)	51	51	0	0	0	0	0	0	0	0	0		AD-C	23	28	23	28	81 [66-96]	87 [74-99]	9/14	14/14		
+E-MTAB-14167	sequencing assay	brain: prefrontal / frontal cortex	41	41	individual	prefrontal cortex(41)	41	41	0	0	0	0	0	0	0	0	0		AD-C	20	21	20	21	81 [66-97]	89 [76-97]	9/11	11/10		
+E-MTAB-14179	sequencing assay	brain: cerebellum	21	21	individual	cerebellum(21)	21	21	0	0	0	0	0	0	0	0	0		AD-C	6	8	6	8	88 [66-94]	92 [76-99]	2/4	4/4		
+E-MTAB-14179	sequencing assay	brain: prefrontal / frontal cortex	21	21	individual	prefrontal cortex(21)	21	21	0	0	0	0	0	0	0	0	0		AD-C	7	7	7	7	88 [66-97]	91 [76-95]	3/4	4/3		
+E-MTAB-16535	sequencing assay	blood: whole blood	149	149	individual	blood component(149)	149	0	0	0	0	0	0	0	0	0	0		AD-C	76	73	76	73			0/0	0/0		
+E-MTAB-2325	A-AGIL-28	brain: other or unstated	41	41	patient code	v4 cortex(41)	41	41	41	0	0	0	0	0	41	31	0	sporadic ALS	SMK-CNC	8	10	8	10	51 [43-68]	64 [41-69]	6/2	5/5	0 v 2	STUDYFOCUS
+E-MTAB-3732	array assay	brain: temporal cortex	42	42		medial temporal lobe(30); temporal lobe(12)	0	0	0	0	0	0	0	0	0	0	0		AD-C	7	17	7	17			0/0	0/0		NO-DONOR-ID
+E-MTAB-5200	sequencing assay	blood: whole blood	385	374	individual	blood(385)	0	385	0	0	0	0	0	0	0	0	0		AD-C	6	304	6	315			2/4	191/124		REPEAT
+E-MTAB-5278	A-AFFY-44	blood: whole blood	233	233		blood(233)	233	233	0	0	0	0	0	0	233	0	233		SMK-CN	114	59	114	59	57 [41-70]	56 [41-67]	67/47	34/25	59 v 59	NO-DONOR-ID TEXT
+E-MTAB-5278	A-AFFY-44	blood: whole blood	233	233		blood(233)	233	233	0	0	0	0	0	0	233	0	233		SMK-CF	114	60	114	60	57 [41-70]	56 [43-70]	67/47	35/25	59 v 60	NO-DONOR-ID TEXT
+E-MTAB-5278	A-AFFY-44	blood: whole blood	233	233		blood(233)	233	233	0	0	0	0	0	0	233	0	233		SMK-EN	174	59	174	59	56 [41-70]	56 [41-67]	102/72	34/25	119 v 59	NO-DONOR-ID TEXT
+E-MTAB-5279	A-AFFY-44	blood: whole blood	89	89		blood(89)	89	89	0	0	0	0	0	0	89	0	89		SMK-CN	30	29	30	29	43 [24-65]	41 [24-63]	17/13	16/13	30 v 29	NO-DONOR-ID TEXT
+E-MTAB-5279	A-AFFY-44	blood: whole blood	89	89		blood(89)	89	89	0	0	0	0	0	0	89	0	89		SMK-CF	30	30	30	30	43 [24-65]	48 [24-64]	17/13	13/17	30 v 30	NO-DONOR-ID TEXT
+E-MTAB-5279	A-AFFY-44	blood: whole blood	89	89		blood(89)	89	89	0	0	0	0	0	0	89	0	89		SMK-EN	60	29	60	29	46 [24-65]	41 [24-63]	30/30	16/13	60 v 29	NO-DONOR-ID TEXT
+E-MTAB-5423	sequencing assay	blood: whole blood	173	173	individual	blood(173)	0	173	0	0	0	0	0	0	0	0	0		AD-C	6	103	6	103			2/4	53/50		
+E-MTAB-5621	A-MEXP-930	blood: PBMC / leukocyte subsets	68	34	individual	monocyte(68)	68	68	0	0	0	0	0	0	0	0	0	coronary atherothrombosis	SMK-CN	6	10	12	20	40 [26-49]	46 [44-61]	12/0	20/0	6 v 10	STUDYFOCUS REPEAT
+E-MTAB-5621	A-MEXP-930	blood: PBMC / leukocyte subsets	68	34	individual	monocyte(68)	68	68	0	0	0	0	0	0	0	0	0	coronary atherothrombosis	SMK-CF	6	8	12	16	40 [26-49]	38 [29-63]	12/0	16/0	6 v 8	STUDYFOCUS REPEAT
+E-MTAB-5621	A-MEXP-930	blood: PBMC / leukocyte subsets	68	34	individual	monocyte(68)	68	68	0	0	0	0	0	0	0	0	0	coronary atherothrombosis	SMK-CNC	6	10	12	20	40 [26-49]	31 [21-41]	12/0	20/0	6 v 10	STUDYFOCUS REPEAT
+E-MTAB-5621	A-MEXP-930	blood: PBMC / leukocyte subsets	68	34	individual	monocyte(68)	68	68	0	0	0	0	0	0	0	0	0	coronary atherothrombosis	SMK-EN	14	10	28	20	38 [26-63]	46 [44-61]	28/0	20/0	14 v 10	STUDYFOCUS REPEAT
+E-MTAB-6094	A-MEXP-2183	blood: PBMC / leukocyte subsets	35	35		mononuclear cell(35)	35	35	0	0	0	0	0	0	0	0	0		AD-C	22	13	22	13	79 [65-91]	78 [69-85]	8/14	3/10		NO-DONOR-ID
+E-MTAB-6555	sequencing assay	blood: whole blood	30	10	individual	blood(30)	30	30	0	0	0	0	0	0	0	30	30		SMK-CNC	1	9	3	27	34 [34-34]	44 [28-64]	3/0	21/6		REPEAT TEXT
+E-MTAB-6666	A-MTAB-614	blood: whole blood	346	342	individual	blood(346)	346	346	0	0	0	0	0	0	0	0	346		SMK-CNC	72	270	73	273	50 [18-73]	58 [17-85]	26/47	123/150	71 v 267	REPEAT TEXT
+E-MTAB-6667	A-MEXP-2072	blood: PBMC / leukocyte subsets	1415	1415		cd15 positive leukocyte(362); t cell(362); b cell(346)	1414	1414	0	0	0	0	0	0	0	0	1414		SMK-CNC	298	1116	298	1116	51 [19-73]	59 [17-86]	107/191	500/616	247 v 902	NO-DONOR-ID TEXT
+E-MTAB-6667	A-MEXP-2072	blood: whole blood	634	634		thymocyte(352); platelet(282)	632	632	0	0	0	0	0	0	0	0	632		SMK-CNC	139	493	139	493	51 [19-73]	59 [17-86]	52/87	228/265	115 v 390	NO-DONOR-ID TEXT
+E-MTAB-8065	A-GEOD-21145	blood: PBMC / leukocyte subsets	50	50		monocyte(25); alveolar-like monocyte-derived macrophage(25)	50	50	0	0	0	0	0	0	0	0	50		SMK-CNC	6	44	6	44	57 [51-76]	55 [30-82]	0/6	10/34	2 v 18	NO-DONOR-ID TEXT
+E-MTAB-8283	A-GEOD-20870	brain: other or unstated	15	15		brain(15)	15	15	0	0	0	0	0	0	0	0	0		AD-C	5	10	5	10	85 [70-100]	90 [80-100]	1/4	3/7		NO-DONOR-ID
+E-TABM-305	A-MEXP-691	blood: PBMC / leukocyte subsets	1240	1240	individual	lymphocyte(1240)	1240	1240	0	0	0	0	0	0	1240	0	1219		SMK-CNC	297	922	297	922	38 [16-86]	37 [15-92]	177/120	321/601	297 v 922	TEXT
+GSE102556	GPL11154	brain: hippocampus	43	43		subiculum (sub)(43)	43	43	43	43	43	43	0	0	0	0	0	major depressive disorder	SMK-CNC	18	12	18	12	41 [22-72]	54 [29-64]	7/11	7/5	6 v 6	STUDYFOCUS NO-DONOR-ID
+GSE102556	GPL11154	brain: nucleus accumbens	48	48		nucleus accumbens (nac)(48)	48	48	48	48	48	48	0	0	0	0	0	major depressive disorder	SMK-CNC	19	14	19	14	41 [22-72]	57 [29-82]	8/11	7/7	7 v 8	STUDYFOCUS NO-DONOR-ID AGE-GAP
+GSE102556	GPL11154	brain: parietal / occipital / cingulate / insula	76	76		anterior insula (ains)(48); cingulate gyrus 25 (cg25)(28)	76	76	76	76	76	76	0	0	0	0	0	major depressive disorder	SMK-CNC	32	25	32	25	41 [22-72]	55 [29-82]	11/21	12/13	13 v 15	STUDYFOCUS NO-DONOR-ID
+GSE102556	GPL11154	brain: prefrontal / frontal cortex	96	96		orbitofrontal (ofc; ba11)(48); dorsolateral prefrontal cortex (dlpfc; ba8/9)(48)	96	96	96	96	96	96	0	0	0	0	0	major depressive disorder	SMK-CNC	38	28	38	28	41 [22-72]	57 [29-82]	16/22	14/14	14 v 16	STUDYFOCUS NO-DONOR-ID AGE-GAP
+GSE102915	GPL20712	blood: PBMC / leukocyte subsets	12	12		pbmc(12)	12	12	0	0	0	0	0	0	0	0	0		SMK-CF	2	7	2	7	62 [61-62]	71 [66-76]	2/0	6/1	1 v 3	NO-DONOR-ID AGE-GAP
+GSE102915	GPL20712	blood: PBMC / leukocyte subsets	12	12		pbmc(12)	12	12	0	0	0	0	0	0	0	0	0		SMK-CNC	2	3	2	3	62 [61-62]	71 [55-75]	2/0	2/1	1 v 3	NO-DONOR-ID
+GSE103393	GPL23975	blood: plasma / serum (extracellular RNA)	118	118		plasma, before exercise(59); plasma, after acute exercise(59)	118	0	0	0	0	0	106	0	116	0	0		SMK-CN	6	72	6	72	37 [36-38]	47 [19-75]	0/0	0/0		NO-DONOR-ID
+GSE103393	GPL23975	blood: plasma / serum (extracellular RNA)	118	118		plasma, before exercise(59); plasma, after acute exercise(59)	118	0	0	0	0	0	106	0	116	0	0		SMK-CF	6	28	6	28	37 [36-38]	60 [36-79]	0/0	0/0		NO-DONOR-ID AGE-GAP
+GSE103393	GPL23975	blood: plasma / serum (extracellular RNA)	118	118		plasma, before exercise(59); plasma, after acute exercise(59)	118	0	0	0	0	0	106	0	116	0	0		SMK-EN	34	72	34	72	58 [36-79]	47 [19-75]	0/0	0/0		NO-DONOR-ID
+GSE105449	GPL22949	blood: PBMC / leukocyte subsets	105	76	patient_id	blood / monocyte(105)	105	105	0	0	0	0	0	0	0	0	0		SMK-CF	14	13	18	18	51 [46-56]	49 [39-58]	18/0	18/0	5 v 4	REPEAT
+GSE105449	GPL22949	blood: PBMC / leukocyte subsets	105	76	patient_id	blood / monocyte(105)	105	105	0	0	0	0	0	0	0	0	0		SMK-CNC	14	49	18	69	51 [46-56]	52 [39-60]	18/0	69/0	5 v 31	REPEAT
+GSE106241	GPL24170	brain: other or unstated	60	60		inferior termporal cortex(60)	60	60	0	0	0	0	0	0	0	0	0		AD-PATH	60	0	60	0	82 [50-100]		0/0	0/0		NO-DONOR-ID
+GSE106520	GPL16791	blood: PBMC / leukocyte subsets	32	32	sample id	neutrophils(32)	32	32	0	0	0	0	0	0	0	0	0		SMK-CNC	6	26	6	26	58 [47-71]	64 [23-83]	2/4	13/13	2 v 14	
+GSE107846	GPL13369	blood: whole blood	40	40	identifier	whole blood-cf(28); whole blood-healthy(12)	40	40	0	0	0	0	0	0	40	0	0		SMK-CNC	18	22	18	22	5 [2-8]	4 [1-10]	11/7	9/13	0 v 12	
+GSE108375	GPL10558	blood: whole blood	315	315		whole blood(315)	313	315	0	0	0	0	0	0	313	0	0		SMK-CN	94	16	94	16	63 [45-88]	60 [36-73]	38/56	3/13		NO-DONOR-ID
+GSE108375	GPL10558	blood: whole blood	315	315		whole blood(315)	313	315	0	0	0	0	0	0	313	0	0		SMK-CF	94	204	94	204	63 [45-88]	68 [36-93]	38/56	98/106		NO-DONOR-ID
+GSE108375	GPL10558	blood: whole blood	315	315		whole blood(315)	313	315	0	0	0	0	0	0	313	0	0		SMK-EN	298	16	298	16	67 [36-93]	60 [36-73]	136/162	3/13		NO-DONOR-ID
+GSE109887	GPL10904	brain: temporal cortex	78	78		brain, middle temporal gyrus(78)	78	78	0	0	0	0	0	0	0	0	0		AD-C	46	32	46	32	86 [70-95]	86 [73-94]	22/24	16/16		NO-DONOR-ID
+GSE110731	GPL18573	brain: prefrontal / frontal cortex	25	25		brain prefrontal cortex(25)	25	25	25	0	0	0	0	0	0	0	0		AD-PATH	25	0	25	0	88 [65-98]		13/12	0/0		NO-DONOR-ID
+GSE110732	GPL16791	brain: prefrontal / frontal cortex	129	129		brain prefrontal cortex neurons(neun+)(129)	129	129	129	0	0	0	0	0	0	0	0		AD-PATH	129	0	129	0	84 [54-105]		69/60	0/0		NO-DONOR-ID
+GSE110732	GPL18573	brain: prefrontal / frontal cortex	25	25		brain prefrontal cortex(25)	25	25	25	0	0	0	0	0	0	0	0		AD-PATH	25	0	25	0	88 [65-98]		13/12	0/0		NO-DONOR-ID
+GSE113524	GPL16791	brain: other or unstated	39	39		postmortem olfactory bulb(39)	0	0	0	0	0	0	0	0	0	0	0		AD-C	19	20	19	20			0/0	0/0		NO-DONOR-ID
+GSE117585	GPL25371	brain: other or unstated	11	9	subject	neurons(11)	0	0	0	0	0	0	0	0	0	0	0		AD-C	5	6	5	6			0/0	0/0		REPEAT
+GSE117589	GPL25371	brain: other or unstated	11	11		neurons(11)	0	0	0	0	0	0	0	0	0	0	0		AD-C	5	6	5	6			0/0	0/0		NO-DONOR-ID
+GSE118553	GPL10558	brain: cerebellum	92	92		cerebellum(92)	92	92	0	0	0	0	0	0	0	0	0		AD-C	38	22	38	22	84 [63-105]	73 [41-92]	18/20	12/10		NO-DONOR-ID
+GSE118553	GPL10558	brain: entorhinal cortex	98	98		entorhinal_cortex(98)	98	98	0	0	0	0	0	0	0	0	0		AD-C	37	24	37	24	84 [61-105]	78 [43-92]	14/23	12/12		NO-DONOR-ID
+GSE118553	GPL10558	brain: prefrontal / frontal cortex	96	96		frontal_cortex(96)	95	96	0	0	0	0	0	0	0	0	0		AD-C	40	23	40	23	84 [61-105]	73 [41-92]	14/26	12/11		NO-DONOR-ID
+GSE118553	GPL10558	brain: temporal cortex	115	115		temporal_cortex(115)	114	115	0	0	0	0	0	0	0	0	0		AD-C	52	31	52	31	83 [63-105]	73 [40-95]	23/29	19/12		NO-DONOR-ID
+GSE119533	GPL25533	blood: PBMC / leukocyte subsets	96	96		pbmc(96)	96	96	0	0	0	0	0	0	0	0	0		SMK-CNC	18	78	18	78	23 [18-41]	28 [18-52]	17/1	23/55	8 v 29	NO-DONOR-ID
+GSE120584	GPL21263	blood: plasma / serum (extracellular RNA)	1601	1601		serum(1601)	1601	1601	0	0	0	0	0	0	0	0	0		AD-C	1021	288	1021	288	80 [60-95]	71 [60-93]	307/714	151/137		NO-DONOR-ID
+GSE120584	GPL21263	blood: plasma / serum (extracellular RNA)	1601	1601		serum(1601)	1601	1601	0	0	0	0	0	0	0	0	0		AD-MCI	32	288	32	288	76 [61-87]	71 [60-93]	7/25	151/137		NO-DONOR-ID
+GSE120906	GPL17586	blood: whole blood	153	153		blood(153)	0	153	0	0	0	0	0	0	0	153	0	altitude hypoxia	SMK-CNC	77	76	77	76			38/39	38/38		STUDYFOCUS NO-DONOR-ID
+GSE120908	GPL17586	blood: whole blood	153	153		blood(153)	0	153	0	0	0	0	0	0	0	153	0	altitude hypoxia	SMK-CNC	77	76	77	76			38/39	38/38		STUDYFOCUS NO-DONOR-ID
+GSE121444	GPL16791	brain: other or unstated	7	7		endothelium(7)	5	0	0	0	0	0	0	0	0	0	0		AD-C	3	3	3	3	14 [14-14]	14 [14-14]	0/0	0/0		NO-DONOR-ID
+GSE122063	GPL16699	brain: prefrontal / frontal cortex	68	68		frontal cortex(68)	68	68	68	0	0	0	0	0	0	0	0		AD-C	28	22	28	22	82 [63-91]	81 [60-91]	6/22	10/12		NO-DONOR-ID
+GSE122063	GPL16699	brain: temporal cortex	68	68		temporal cortex(68)	68	68	68	0	0	0	0	0	0	0	0		AD-C	28	22	28	22	82 [63-91]	81 [60-91]	6/22	10/12		NO-DONOR-ID
+GSE122438	GPL15520	blood: PBMC / leukocyte subsets	69	69		peripheral blood mononuclear cells (pbmcs)(69)	0	0	0	0	0	0	0	0	0	0	0		AD-C	40	29	40	29			0/0	0/0		NO-DONOR-ID
+GSE124180	GPL16791	blood: whole blood	21	21		whole blood(21)	21	21	0	21	0	0	0	0	21	0	0		SMK-CN	7	4	7	4	61 [51-70]	57 [45-66]	3/4	4/0		NO-DONOR-ID
+GSE124180	GPL16791	blood: whole blood	21	21		whole blood(21)	21	21	0	21	0	0	0	0	21	0	0		SMK-CF	7	10	7	10	61 [51-70]	67 [59-74]	3/4	3/7		NO-DONOR-ID
+GSE124180	GPL16791	blood: whole blood	21	21		whole blood(21)	21	21	0	21	0	0	0	0	21	0	0		SMK-EN	17	4	17	4	61 [51-74]	57 [45-66]	6/11	4/0		NO-DONOR-ID
+GSE125050	GPL16791	brain: other or unstated	61	42	inventory_patient_id	neuron(42); astrocyte(19)	61	49	61	0	0	0	0	0	0	0	0		AD-C	21	21	28	33	78 [57-88]	81 [38-90]	11/9	21/8		REPEAT
+GSE125583	GPL16791	brain: temporal cortex	289	289	case id	fusiform gyrus(289)	288	288	0	0	0	0	0	0	0	0	0		AD-C	219	70	219	70	85 [60-103]	87 [71-103]	121/97	37/33		
+GSE12685	GPL96	brain: prefrontal / frontal cortex	14	14		frontal cortex synaptoneurosome(14)	0	0	0	0	0	0	0	0	0	0	0		AD-C	6	8	6	8			0/0	0/0		NO-DONOR-ID
+GSE129308	GPL24676	brain: prefrontal / frontal cortex	27	27		brodmann area 9 (ba9)(19); brain, prefrontal cortex, brodmann area 9 (ba9); postmortem,(8)	27	27	27	27	0	0	0	0	0	0	0		AD-C	19	8	19	8	79 [57-93]	68 [61-87]	6/13	5/3		NO-DONOR-ID
+GSE1297	GPL96	brain: hippocampus	31	31		hippocampal ca1 tissue(31)	31	31	31	0	0	0	0	0	0	0	0		AD-PATH	22	0	22	0	86 [65-101]		6/16	0/0		NO-DONOR-ID
+GSE131617	GPL5175	brain: entorhinal cortex	71	71		entorhinal cortex (ec)(71)	0	71	0	0	0	0	0	0	0	0	0		AD-PATH	71	0	71	0			35/36	0/0		NO-DONOR-ID
+GSE131617	GPL5175	brain: prefrontal / frontal cortex	71	71		frontal cortex (fc)(71)	0	71	0	0	0	0	0	0	0	0	0		AD-PATH	71	0	71	0			35/36	0/0		NO-DONOR-ID
+GSE131617	GPL5175	brain: temporal cortex	71	71		temporal cortex (tc)(71)	0	71	0	0	0	0	0	0	0	0	0		AD-PATH	71	0	71	0			35/36	0/0		NO-DONOR-ID
+GSE131617	GPL5188	brain: entorhinal cortex	71	71		entorhinal cortex (ec)(71)	0	71	0	0	0	0	0	0	0	0	0		AD-PATH	71	0	71	0			35/36	0/0		NO-DONOR-ID
+GSE131617	GPL5188	brain: prefrontal / frontal cortex	71	71		frontal cortex (fc)(71)	0	71	0	0	0	0	0	0	0	0	0		AD-PATH	71	0	71	0			35/36	0/0		NO-DONOR-ID
+GSE131617	GPL5188	brain: temporal cortex	71	71		temporal cortex (tc)(71)	0	71	0	0	0	0	0	0	0	0	0		AD-PATH	71	0	71	0			35/36	0/0		NO-DONOR-ID
+GSE13255	GPL6102	blood: PBMC / leukocyte subsets	291	273	patient.id	pbmc(291)	264	264	0	0	0	0	0	0	264	0	0		SMK-CF	35	185	36	200	64 [38-78]	68 [39-88]	16/20	114/86	34 v 170	REPEAT
+GSE13255	GPL6102	blood: PBMC / leukocyte subsets	291	273	patient.id	pbmc(291)	264	264	0	0	0	0	0	0	264	0	0		SMK-CNC	35	26	36	28	64 [38-78]	60 [44-83]	16/20	15/13	34 v 24	REPEAT
+GSE132903	GPL10558	brain: temporal cortex	195	195		middle temporal gyrus(195)	195	195	0	0	0	0	0	0	0	0	0		AD-C	97	98	97	98	86 [70-98]	85 [70-102]	49/48	50/48		NO-DONOR-ID
+GSE133298	GPL20301	blood: PBMC / leukocyte subsets	54	27	patient id	peripheral blood mononuclear cells(54)	54	54	0	0	0	0	0	0	54	54	0	idiopathic pulmonary fibrosis	SMK-EN	14	13	28	26	68 [55-79]	66 [54-78]	20/8	18/8		STUDYFOCUS REPEAT
+GSE134576	GPL20301	blood: PBMC / leukocyte subsets	8	8		blood / cd8+ temra cells(8)	0	0	0	0	0	0	0	0	0	0	0		AD-C	3	4	3	4			0/0	0/0		NO-DONOR-ID
+GSE134578	GPL20301	blood: PBMC / leukocyte subsets	8	8		blood / cd8+ temra cells(8)	0	0	0	0	0	0	0	0	0	0	0		AD-C	3	4	3	4			0/0	0/0		NO-DONOR-ID
+GSE135304	GPL10558	blood: whole blood	712	602	patient	whole blood(712)	709	712	0	0	0	0	0	0	712	0	0	non-small cell lung cancer	SMK-CN	188	26	219	29	62 [45-88]	60 [36-77]	96/123	7/22		STUDYFOCUS REPEAT
+GSE135304	GPL10558	blood: whole blood	712	602	patient	whole blood(712)	709	712	0	0	0	0	0	0	712	0	0	non-small cell lung cancer	SMK-CF	188	392	219	461	62 [45-88]	68 [26-93]	96/123	225/236		STUDYFOCUS REPEAT
+GSE135304	GPL10558	blood: whole blood	712	602	patient	whole blood(712)	709	712	0	0	0	0	0	0	712	0	0	non-small cell lung cancer	SMK-EN	577	26	680	29	66 [26-93]	60 [36-77]	321/359	7/22		STUDYFOCUS REPEAT
+GSE136243	GPL20301	blood: plasma / serum (extracellular RNA)	164	164		plasma(164)	164	164	0	0	0	0	0	0	0	0	0		AD-PATH	90	0	90	0	90 [73-96]		33/57	0/0		NO-DONOR-ID
+GSE138260	GPL27556	brain: other or unstated	36	36		brain(36)	36	35	0	0	0	0	0	0	0	0	0		AD-C	17	19	17	19	80 [52-98]	65 [21-86]	7/0	9/0		NO-DONOR-ID
+GSE138261	GPL27556	brain: other or unstated	36	36		brain(36)	36	35	0	0	0	0	0	0	0	0	0		AD-C	17	19	17	19	80 [52-98]	65 [21-86]	7/0	9/0		NO-DONOR-ID
+GSE138851	GPL18573	blood: whole blood	15	15		blood(15)	0	0	0	0	0	0	0	0	0	0	0		SMK-CNC	7	8	7	8			0/0	0/0		NO-DONOR-ID
+GSE138852	GPL18573	brain: entorhinal cortex	8	8	individuals	entorhinal cortex(8)	0	0	0	0	0	0	0	0	0	0	0		AD-C	4	4	4	4			0/0	0/0		
+GSE138867	GPL24676	blood: whole blood	8	8		blood(8)	0	0	0	0	0	0	0	0	0	0	0		SMK-CNC	4	4	4	4			0/0	0/0		NO-DONOR-ID
+GSE138974	GPL17586	blood: PBMC / leukocyte subsets	57	57		blood / cd4+(19); blood / cd8+(19); blood / cd14+(19)	0	0	0	0	0	0	0	0	0	0	0	smoking	SMK-CNC	27	30	27	30			0/0	0/0		STUDYFOCUS NO-DONOR-ID
+GSE138974	GPL17586	blood: whole blood	42	42		blood / cd56+(23); blood / cd19+(19)	0	0	0	0	0	0	0	0	0	0	0	smoking	SMK-CNC	21	21	21	21			0/0	0/0		STUDYFOCUS NO-DONOR-ID
+GSE139384	GPL10558	brain: other or unstated	33	33		human postmortem brain(33)	33	33	0	0	0	0	0	0	0	0	0		AD-C	6	6	6	6	74 [67-87]	84 [75-88]	6/0	6/0		NO-DONOR-ID
+GSE140829	GPL15988	blood: whole blood	587	587		whole blood(587)	587	587	0	0	0	0	0	0	0	0	0		AD-C	204	249	204	249	72 [61-88]	73 [61-89]	100/104	110/139		NO-DONOR-ID
+GSE140829	GPL15988	blood: whole blood	587	587		whole blood(587)	587	587	0	0	0	0	0	0	0	0	0		AD-MCI	134	249	134	249	73 [61-87]	73 [61-89]	72/62	110/139		NO-DONOR-ID
+GSE140831	GPL15988	blood: whole blood	1129	1129		whole blood(1129)	1129	1129	0	0	0	0	0	0	0	0	0		AD-C	204	530	204	530	72 [61-88]	73 [47-100]	100/104	235/295		NO-DONOR-ID
+GSE140831	GPL15988	blood: whole blood	1129	1129		whole blood(1129)	1129	1129	0	0	0	0	0	0	0	0	0		AD-MCI	134	530	134	530	73 [61-87]	73 [47-100]	72/62	235/295		NO-DONOR-ID
+GSE140841	GPL18573	brain: entorhinal cortex	63	63		entorhinal cortex(63)	63	63	0	63	0	0	0	0	0	0	0		AD-C	38	24	38	24	76 [41-96]	78 [33-90]	14/24	14/10		NO-DONOR-ID
+GSE140841	GPL18573	brain: prefrontal / frontal cortex	69	69		ba9(65); superior frontal gyrus(2); medial frontal gyrus(2)	69	69	0	69	0	0	0	0	0	0	0		AD-C	41	27	41	27	76 [41-96]	78 [33-90]	15/26	15/12		NO-DONOR-ID
+GSE146393	GPL21263	blood: PBMC / leukocyte subsets	16	16		cd8+ t cells(16)	0	16	0	0	0	0	0	0	0	0	0		SMK-CNC	8	8	8	8			0/8	0/8		NO-DONOR-ID
+GSE146560	GPL6480	blood: PBMC / leukocyte subsets	16	16		peripheral blood monocytes(16)	16	16	0	0	0	0	0	0	0	0	16		SMK-CN	8	4	8	4	56 [45-67]	48 [38-51]	8/0	4/0	4 v 4	NO-DONOR-ID TEXT
+GSE146560	GPL6480	blood: PBMC / leukocyte subsets	16	16		peripheral blood monocytes(16)	16	16	0	0	0	0	0	0	0	0	16		SMK-CF	8	4	8	4	56 [45-67]	66 [55-70]	8/0	4/0	4 v 1	NO-DONOR-ID TEXT
+GSE146560	GPL6480	blood: PBMC / leukocyte subsets	16	16		peripheral blood monocytes(16)	16	16	0	0	0	0	0	0	0	0	16		SMK-EN	12	4	12	4	59 [45-70]	48 [38-51]	12/0	4/0	5 v 4	NO-DONOR-ID TEXT
+GSE146639	GPL21697	brain: parietal / occipital / cingulate / insula	177	177		lps(177)	177	177	145	0	143	0	0	0	0	0	0		AD-C	59	42	59	42	81 [59-92]	82 [55-95]	27/32	16/26		NO-DONOR-ID
+GSE146639	GPL21697	brain: parietal / occipital / cingulate / insula	177	177		lps(177)	177	177	145	0	143	0	0	0	0	0	0		AD-MCI	13	42	13	42	76 [76-77]	82 [55-95]	0/13	16/26		NO-DONOR-ID
+GSE146639	GPL21697	brain: prefrontal / frontal cortex	12	12		gfs(12)	12	12	12	0	12	0	0	0	0	0	0		AD-C	6	2	6	2	83 [59-98]	71 [60-82]	5/1	0/2		NO-DONOR-ID
+GSE147232	GPL18058	blood: plasma / serum (extracellular RNA)	10	10		plasma(10)	10	10	0	0	0	0	0	0	0	0	0		AD-C	5	5	5	5	66 [66-72]	70 [67-72]	3/2	3/2		NO-DONOR-ID
+GSE147528	GPL24676	brain: entorhinal cortex	10	10	donor id	entorhinal cortex(10)	10	10	0	0	0	0	0	0	0	0	0		AD-PATH	10	0	10	0	74 [50-91]		10/0	0/0		
+GSE147528	GPL24676	brain: prefrontal / frontal cortex	10	10	donor id	superior frontal gyrus(10)	10	10	0	0	0	0	0	0	0	0	0		AD-PATH	10	0	10	0	74 [50-91]		10/0	0/0		
+GSE148822	GPL18573	brain: parietal / occipital / cingulate / insula	48	48		occipital cortex(48)	48	48	0	48	0	0	0	0	0	0	0		AD-C	28	20	28	20	76 [73-80]	73 [60-78]	6/22	11/9		NO-DONOR-ID
+GSE148822	GPL18573	brain: temporal cortex	47	47		occipitotemporal cortex(47)	47	47	0	47	0	0	0	0	0	0	0		AD-C	28	19	28	19	76 [73-80]	73 [60-78]	6/22	10/9		NO-DONOR-ID
+GSE150696	GPL17585	brain: prefrontal / frontal cortex	42	42		prefrontal cortex ba9 of dlb patient(12); prefrontal cortex ba9 of pdd patient(12); prefrontal cortex ba9 of ad patient(	42	42	42	0	0	0	0	0	0	0	0		AD-C	9	9	9	9	86 [72-97]	85 [77-96]	4/5	4/5		NO-DONOR-ID
+GSE15222	GPL2700	brain: other or unstated	363	363		alzheimer's disease frozen cortical tissue(176); neuropathologically normal frozen temporal cortex(135); neuropathologic	174	176	134	0	0	0	0	0	0	0	0		AD-C	176	187	176	187	84 [68-102]		88/88	0/0		NO-DONOR-ID
+GSE15289	GPL2986	blood: whole blood	286	286		whole blood(286)	286	0	0	0	0	0	0	0	0	0	0	population sample	SMK-CNC	74	211	74	211	53 [48-58]	53 [48-58]	0/0	0/0		STUDYFOCUS NO-DONOR-ID
+GSE153104	GPL16791	blood: PBMC / leukocyte subsets	166	166		cd8 memory t cells(56); pbmc(55); cd4 memory t cells(55)	0	166	0	0	0	0	0	0	0	0	0		AD-C	80	86	80	86			45/35	39/47		NO-DONOR-ID
+GSE153284	GPL11154	brain: prefrontal / frontal cortex	10	10		prefrontal cortex(10)	0	0	0	0	0	0	0	0	0	0	0		AD-C	6	4	6	4			0/0	0/0		NO-DONOR-ID
+GSE153881	GPL16791	blood: plasma / serum (extracellular RNA)	15	15		extracellular vesicle from plasma(15)	15	15	0	0	0	0	0	0	0	0	0		AD-C	5	5	5	5	77 [64-83]	75 [68-83]	3/2	3/2		NO-DONOR-ID
+GSE153881	GPL16791	blood: plasma / serum (extracellular RNA)	15	15		extracellular vesicle from plasma(15)	15	15	0	0	0	0	0	0	0	0	0		AD-MCI	5	5	5	5	79 [72-81]	75 [68-83]	3/2	3/2		NO-DONOR-ID
+GSE155644	GPL15520	blood: PBMC / leukocyte subsets	28	28	finn lab id	pbmc(28)	28	28	0	0	0	0	0	0	28	0	0		SMK-EN	17	11	17	11	3 [1-5]	3 [1-4]	8/9	2/9	9 v 5	
+GSE157239	GPL21572	brain: temporal cortex	16	16		temporal cortex (tc)(16)	16	16	0	0	0	0	0	0	0	0	0		AD-C	8	8	8	8	82 [62-94]	82 [69-90]	2/6	3/5		NO-DONOR-ID
+GSE157827	GPL24676	brain: prefrontal / frontal cortex	21	21		prefrontal cortex(21)	0	0	0	0	0	0	0	0	0	0	0		AD-C	12	9	12	9			0/0	0/0		NO-DONOR-ID
+GSE158699	GPL11154	blood: whole blood	2653	2653		blood(2653)	2653	2653	0	0	0	0	0	0	2653	0	0	COPD cohort (COPDGene)	SMK-CNC	941	1702	941	1702	59 [46-85]	68 [47-88]	0/0	0/0		STUDYFOCUS NO-DONOR-ID
+GSE159541	GPL23934	brain: temporal cortex	90	90		temporal and inferior parietal cortex(90)	0	0	0	0	0	0	0	0	0	0	0		AD-C	69	21	69	21			0/0	0/0		NO-DONOR-ID
+GSE160769	GPL23126	blood: plasma / serum (extracellular RNA)	30	30		plasma-derived exosomes(30)	0	0	0	0	0	0	0	0	0	0	0		SMK-CNC	12	6	12	6			0/0	0/0	0 v 6	NO-DONOR-ID
+GSE160936	GPL20301	brain: other or unstated	24	24		ssc(12); ec(12)	24	24	0	24	0	0	0	0	0	0	0		AD-C	12	12	12	12	83 [68-87]	78 [73-91]	8/4	8/4		NO-DONOR-ID
+GSE161045	GPL24676	brain: striatum (caudate, putamen)	12	12		putamen(12)	0	0	0	0	0	0	0	0	0	0	0		AD-C	4	4	4	4			0/0	0/0		NO-DONOR-ID
+GSE161199	GPL18573	blood: whole blood	23	23		blood(23)	0	0	0	0	0	0	0	0	0	0	0		AD-C	6	11	6	11			0/0	0/0		NO-DONOR-ID
+GSE161986	GPL571	brain: prefrontal / frontal cortex	35	35		prefrontal cortex(35)	35	35	35	35	35	0	0	0	0	0	0		AD-C	18	17	18	17	54 [39-73]	56 [43-82]	18/0	17/0		NO-DONOR-ID
+GSE161997	GPL16384	brain: prefrontal / frontal cortex	35	35		prefrontal cortex(35)	35	35	35	35	35	0	0	0	0	0	0		AD-C	18	17	18	17	54 [39-73]	56 [43-82]	18/0	17/0		NO-DONOR-ID
+GSE161999	GPL16384	brain: prefrontal / frontal cortex	35	35		prefrontal cortex(35)	35	35	35	35	35	0	0	0	0	0	0		AD-C	18	17	18	17	54 [39-73]	56 [43-82]	18/0	17/0		NO-DONOR-ID
+GSE161999	GPL571	brain: prefrontal / frontal cortex	35	35		prefrontal cortex(35)	35	35	35	35	35	0	0	0	0	0	0		AD-C	18	17	18	17	54 [39-73]	56 [43-82]	18/0	17/0		NO-DONOR-ID
+GSE163577	GPL24676	brain: hippocampus	17	17		hippocampus(17)	0	0	0	0	0	0	0	0	0	0	0		AD-C	9	8	9	8			0/0	0/0		NO-DONOR-ID
+GSE163577	GPL24676	brain: prefrontal / frontal cortex	8	8		superior frontal cortex(8)	0	0	0	0	0	0	0	0	0	0	0		AD-C	4	4	4	4			0/0	0/0		NO-DONOR-ID
+GSE164332	GPL18573	brain: prefrontal / frontal cortex	16	16		frontal cortex(16)	0	0	0	0	0	0	0	0	0	0	0		AD-C	6	4	6	4			0/0	0/0		NO-DONOR-ID
+GSE167490	GPL24676	brain: prefrontal / frontal cortex	17	17		prefrontal cortex(17)	17	17	0	0	0	0	0	0	0	0	0		AD-C	10	7	10	7	74 [56-89]	90 [86-100]	6/4	4/3		NO-DONOR-ID AGE-GAP
+GSE167492	GPL24676	brain: prefrontal / frontal cortex	7	7		prefrontal cortex(7)	7	7	0	0	0	0	0	0	0	0	0		AD-C	3	4	3	4	90 [80-90]	82 [60-90]	3/0	3/1		NO-DONOR-ID
+GSE167494	GPL24676	brain: prefrontal / frontal cortex	24	24		prefrontal cortex(24)	24	24	0	0	0	0	0	0	0	0	0		AD-C	13	11	13	11	77 [56-90]	90 [60-100]	9/4	7/4		NO-DONOR-ID
+GSE16759	GPL570	brain: parietal / occipital / cingulate / insula	8	8		parietal lobe(8)	8	8	8	0	0	0	0	0	0	0	0		AD-C	4	4	4	4	88 [82-92]	92 [90-95]	1/3	1/3		NO-DONOR-ID
+GSE16759	GPL8757	brain: parietal / occipital / cingulate / insula	8	8		parietal lobe(8)	8	8	8	0	0	0	0	0	0	0	0		AD-C	4	4	4	4	88 [82-92]	92 [90-95]	1/3	1/3		NO-DONOR-ID
+GSE168522	GPL11154	blood: PBMC / leukocyte subsets	6	6		blood / peripheral blood mononuclear cell(6)	6	0	0	0	0	0	0	0	0	0	0		AD-C	4	2	4	2	78 [71-90]	70 [67-73]	0/0	0/0		NO-DONOR-ID
+GSE168813	GPL17303	blood: whole blood	15	15		blood(15)	0	15	0	0	0	0	0	0	0	0	0		AD-C	5	10	5	10			0/5	0/10		NO-DONOR-ID
+GSE171730	GPL11154	blood: whole blood	1221	1221		blood(1221)	1221	1221	0	0	0	0	0	0	1221	0	0	COPD cohort (COPDGene)	SMK-CNC	454	767	454	767	59 [49-85]	68 [47-87]	0/0	0/0		STUDYFOCUS NO-DONOR-ID
+GSE171936	GPL21290	brain: nucleus accumbens	223	223		nucleus accumbens(223)	221	223	0	220	0	0	0	0	221	0	0		SMK-CNC	50	171	50	171	47 [19-74]	49 [17-76]	36/14	129/42		NO-DONOR-ID
+GSE173954	GPL17586	brain: hippocampus	18	18		postmortem human hippocampus brain(18)	18	18	0	0	0	0	0	0	0	0	0		AD-C	8	10	8	10	92 [83-100]	79 [55-87]	3/5	5/5		NO-DONOR-ID
+GSE173955	GPL18460	brain: hippocampus	18	18		postmortem human hippocampus brain(18)	18	18	0	0	0	0	0	0	0	0	0		AD-C	8	10	8	10	92 [83-100]	79 [55-87]	3/5	5/5		NO-DONOR-ID
+GSE174367	GPL24676	brain: cerebellum	96	96		cb(96)	96	96	94	0	0	0	0	0	0	0	0		AD-C	48	48	48	48	86 [58-90]	82 [52-90]	24/24	26/22		NO-DONOR-ID
+GSE174367	GPL24676	brain: prefrontal / frontal cortex	134	134		fc(134)	134	134	130	0	0	0	0	0	0	0	0		AD-C	70	64	70	64	88 [58-90]	82 [52-90]	33/37	38/26		NO-DONOR-ID
+GSE174409	GPL18573	brain: prefrontal / frontal cortex	40	40		dlpfc(40)	40	40	40	0	0	40	0	0	40	40	0	opioid use disorder	SMK-CNC	20	17	20	17	46 [35-58]	50 [23-59]	10/10	7/10	1 v 0	STUDYFOCUS NO-DONOR-ID
+GSE177034	GPL11154	blood: whole blood	196	98	individual	whole peripheral blood(196)	196	196	0	0	0	0	0	0	0	196	0		SMK-CNC	33	65	66	130	59 [21-79]	69 [25-92]	42/24	72/58		REPEAT
+GSE180081	GPL14761	blood: whole blood	96	96		whole blood(96)	96	96	0	0	0	0	0	0	96	0	0		SMK-CNC	11	85	11	85	61 [50-74]	60 [40-86]	5/6	44/41		NO-DONOR-ID
+GSE180083	GPL14761	blood: whole blood	176	176		whole blood(176)	96	176	0	0	0	0	0	0	96	0	0		SMK-CNC	11	85	11	85	61 [50-74]	60 [40-86]	5/6	44/41		NO-DONOR-ID
+GSE180700	GPL21572	brain: amygdala	16	16		human postmortem amygdala(16)	0	16	16	16	16	15	16	0	0	16	0		SMK-CN	8	4	8	4			8/0	4/0	3 v 3	NO-DONOR-ID
+GSE180700	GPL21572	brain: amygdala	16	16		human postmortem amygdala(16)	0	16	16	16	16	15	16	0	0	16	0		SMK-CF	8	4	8	4			8/0	4/0	3 v 2	NO-DONOR-ID
+GSE180700	GPL21572	brain: amygdala	16	16		human postmortem amygdala(16)	0	16	16	16	16	15	16	0	0	16	0		SMK-EN	12	4	12	4			12/0	4/0	5 v 3	NO-DONOR-ID
+GSE180700	GPL21572	brain: cerebellum	16	16		human postmortem cerebellum(16)	0	16	16	16	16	15	16	0	0	16	0		SMK-CN	8	4	8	4			8/0	4/0	3 v 3	NO-DONOR-ID
+GSE180700	GPL21572	brain: cerebellum	16	16		human postmortem cerebellum(16)	0	16	16	16	16	15	16	0	0	16	0		SMK-CF	8	4	8	4			8/0	4/0	3 v 2	NO-DONOR-ID
+GSE180700	GPL21572	brain: cerebellum	16	16		human postmortem cerebellum(16)	0	16	16	16	16	15	16	0	0	16	0		SMK-EN	12	4	12	4			12/0	4/0	5 v 3	NO-DONOR-ID
+GSE180700	GPL21572	brain: hippocampus	16	16		human postmortem hippocampus(16)	0	16	16	16	16	15	16	0	0	16	0		SMK-CN	8	4	8	4			8/0	4/0	3 v 3	NO-DONOR-ID
+GSE180700	GPL21572	brain: hippocampus	16	16		human postmortem hippocampus(16)	0	16	16	16	16	15	16	0	0	16	0		SMK-CF	8	4	8	4			8/0	4/0	3 v 2	NO-DONOR-ID
+GSE180700	GPL21572	brain: hippocampus	16	16		human postmortem hippocampus(16)	0	16	16	16	16	15	16	0	0	16	0		SMK-EN	12	4	12	4			12/0	4/0	5 v 3	NO-DONOR-ID
+GSE180700	GPL21572	brain: prefrontal / frontal cortex	16	16		human postmortem prefrontal cortex(16)	0	16	16	16	16	15	16	0	0	16	0		SMK-CN	8	4	8	4			8/0	4/0	3 v 3	NO-DONOR-ID
+GSE180700	GPL21572	brain: prefrontal / frontal cortex	16	16		human postmortem prefrontal cortex(16)	0	16	16	16	16	15	16	0	0	16	0		SMK-CF	8	4	8	4			8/0	4/0	3 v 2	NO-DONOR-ID
+GSE180700	GPL21572	brain: prefrontal / frontal cortex	16	16		human postmortem prefrontal cortex(16)	0	16	16	16	16	15	16	0	0	16	0		SMK-EN	12	4	12	4			12/0	4/0	5 v 3	NO-DONOR-ID
+GSE180700	GPL21572	brain: striatum (caudate, putamen)	32	32		human postmortem caudate(16); human postmortem putamen(16)	0	32	32	32	32	30	32	0	0	32	0		SMK-CN	16	8	16	8			16/0	8/0	6 v 6	NO-DONOR-ID
+GSE180700	GPL21572	brain: striatum (caudate, putamen)	32	32		human postmortem caudate(16); human postmortem putamen(16)	0	32	32	32	32	30	32	0	0	32	0		SMK-CF	16	8	16	8			16/0	8/0	6 v 4	NO-DONOR-ID
+GSE180700	GPL21572	brain: striatum (caudate, putamen)	32	32		human postmortem caudate(16); human postmortem putamen(16)	0	32	32	32	32	30	32	0	0	32	0		SMK-EN	24	8	24	8			24/0	8/0	10 v 6	NO-DONOR-ID
+GSE180722	GPL23126	brain: amygdala	16	16		human postmortem amygdala(16)	0	16	16	16	16	15	16	0	0	16	0	alcohol use disorder	SMK-CN	8	4	8	4			8/0	4/0	3 v 3	STUDYFOCUS NO-DONOR-ID
+GSE180722	GPL23126	brain: amygdala	16	16		human postmortem amygdala(16)	0	16	16	16	16	15	16	0	0	16	0	alcohol use disorder	SMK-CF	8	4	8	4			8/0	4/0	3 v 2	STUDYFOCUS NO-DONOR-ID
+GSE180722	GPL23126	brain: amygdala	16	16		human postmortem amygdala(16)	0	16	16	16	16	15	16	0	0	16	0	alcohol use disorder	SMK-EN	12	4	12	4			12/0	4/0	5 v 3	STUDYFOCUS NO-DONOR-ID
+GSE180722	GPL23126	brain: cerebellum	16	16		human postmortem cerebellum(16)	0	16	16	16	16	15	16	0	0	16	0	alcohol use disorder	SMK-CN	8	4	8	4			8/0	4/0	3 v 3	STUDYFOCUS NO-DONOR-ID
+GSE180722	GPL23126	brain: cerebellum	16	16		human postmortem cerebellum(16)	0	16	16	16	16	15	16	0	0	16	0	alcohol use disorder	SMK-CF	8	4	8	4			8/0	4/0	3 v 2	STUDYFOCUS NO-DONOR-ID
+GSE180722	GPL23126	brain: cerebellum	16	16		human postmortem cerebellum(16)	0	16	16	16	16	15	16	0	0	16	0	alcohol use disorder	SMK-EN	12	4	12	4			12/0	4/0	5 v 3	STUDYFOCUS NO-DONOR-ID
+GSE180722	GPL23126	brain: hippocampus	16	16		human postmortem hippocampus(16)	0	16	16	16	16	15	16	0	0	16	0	alcohol use disorder	SMK-CN	8	4	8	4			8/0	4/0	3 v 3	STUDYFOCUS NO-DONOR-ID
+GSE180722	GPL23126	brain: hippocampus	16	16		human postmortem hippocampus(16)	0	16	16	16	16	15	16	0	0	16	0	alcohol use disorder	SMK-CF	8	4	8	4			8/0	4/0	3 v 2	STUDYFOCUS NO-DONOR-ID
+GSE180722	GPL23126	brain: hippocampus	16	16		human postmortem hippocampus(16)	0	16	16	16	16	15	16	0	0	16	0	alcohol use disorder	SMK-EN	12	4	12	4			12/0	4/0	5 v 3	STUDYFOCUS NO-DONOR-ID
+GSE180722	GPL23126	brain: prefrontal / frontal cortex	16	16		human postmortem prefrontal cortex(16)	0	16	16	16	16	15	16	0	0	16	0	alcohol use disorder	SMK-CN	8	4	8	4			8/0	4/0	3 v 3	STUDYFOCUS NO-DONOR-ID
+GSE180722	GPL23126	brain: prefrontal / frontal cortex	16	16		human postmortem prefrontal cortex(16)	0	16	16	16	16	15	16	0	0	16	0	alcohol use disorder	SMK-CF	8	4	8	4			8/0	4/0	3 v 2	STUDYFOCUS NO-DONOR-ID
+GSE180722	GPL23126	brain: prefrontal / frontal cortex	16	16		human postmortem prefrontal cortex(16)	0	16	16	16	16	15	16	0	0	16	0	alcohol use disorder	SMK-EN	12	4	12	4			12/0	4/0	5 v 3	STUDYFOCUS NO-DONOR-ID
+GSE180722	GPL23126	brain: striatum (caudate, putamen)	32	32		human postmortem caudate(16); human postmortem putamen(16)	0	32	32	32	32	30	32	0	0	32	0	alcohol use disorder	SMK-CN	16	8	16	8			16/0	8/0	6 v 6	STUDYFOCUS NO-DONOR-ID
+GSE180722	GPL23126	brain: striatum (caudate, putamen)	32	32		human postmortem caudate(16); human postmortem putamen(16)	0	32	32	32	32	30	32	0	0	32	0	alcohol use disorder	SMK-CF	16	8	16	8			16/0	8/0	6 v 4	STUDYFOCUS NO-DONOR-ID
+GSE180722	GPL23126	brain: striatum (caudate, putamen)	32	32		human postmortem caudate(16); human postmortem putamen(16)	0	32	32	32	32	30	32	0	0	32	0	alcohol use disorder	SMK-EN	24	8	24	8			24/0	8/0	10 v 6	STUDYFOCUS NO-DONOR-ID
+GSE181520	GPL16791	brain: amygdala	24	24		human postmortem amygdala(24)	0	24	24	24	24	24	24	0	0	24	0		SMK-CN	15	5	15	5			7/8	3/2	5 v 4	NO-DONOR-ID
+GSE181520	GPL16791	brain: amygdala	24	24		human postmortem amygdala(24)	0	24	24	24	24	24	24	0	0	24	0		SMK-CF	15	2	15	2			7/8	2/0	5 v 1	NO-DONOR-ID
+GSE181520	GPL16791	brain: amygdala	24	24		human postmortem amygdala(24)	0	24	24	24	24	24	24	0	0	24	0		SMK-EN	17	5	17	5			9/8	3/2	6 v 4	NO-DONOR-ID
+GSE181520	GPL16791	brain: cerebellum	24	24		human postmortem cerebellum(24)	0	24	24	24	24	24	24	0	0	23	0		SMK-CN	15	5	15	5			7/8	3/2	5 v 4	NO-DONOR-ID
+GSE181520	GPL16791	brain: cerebellum	24	24		human postmortem cerebellum(24)	0	24	24	24	24	24	24	0	0	23	0		SMK-CF	15	2	15	2			7/8	2/0	5 v 1	NO-DONOR-ID
+GSE181520	GPL16791	brain: cerebellum	24	24		human postmortem cerebellum(24)	0	24	24	24	24	24	24	0	0	23	0		SMK-EN	17	5	17	5			9/8	3/2	6 v 4	NO-DONOR-ID
+GSE181520	GPL16791	brain: hippocampus	24	24		human postmortem hippocampus(24)	0	24	24	24	24	24	24	0	0	23	0		SMK-CN	15	5	15	5			7/8	3/2	5 v 4	NO-DONOR-ID
+GSE181520	GPL16791	brain: hippocampus	24	24		human postmortem hippocampus(24)	0	24	24	24	24	24	24	0	0	23	0		SMK-CF	15	2	15	2			7/8	2/0	5 v 1	NO-DONOR-ID
+GSE181520	GPL16791	brain: hippocampus	24	24		human postmortem hippocampus(24)	0	24	24	24	24	24	24	0	0	23	0		SMK-EN	17	5	17	5			9/8	3/2	6 v 4	NO-DONOR-ID
+GSE181520	GPL16791	brain: nucleus accumbens	24	24		human postmortem nucleus accumbens(24)	0	24	24	24	24	24	24	0	0	23	0		SMK-CN	15	5	15	5			7/8	3/2	5 v 4	NO-DONOR-ID
+GSE181520	GPL16791	brain: nucleus accumbens	24	24		human postmortem nucleus accumbens(24)	0	24	24	24	24	24	24	0	0	23	0		SMK-CF	15	2	15	2			7/8	2/0	5 v 1	NO-DONOR-ID
+GSE181520	GPL16791	brain: nucleus accumbens	24	24		human postmortem nucleus accumbens(24)	0	24	24	24	24	24	24	0	0	23	0		SMK-EN	17	5	17	5			9/8	3/2	6 v 4	NO-DONOR-ID
+GSE181520	GPL16791	brain: prefrontal / frontal cortex	24	24		human postmortem prefrontal cortex(24)	0	24	24	24	24	24	24	0	0	23	0		SMK-CN	15	5	15	5			7/8	3/2	5 v 4	NO-DONOR-ID
+GSE181520	GPL16791	brain: prefrontal / frontal cortex	24	24		human postmortem prefrontal cortex(24)	0	24	24	24	24	24	24	0	0	23	0		SMK-CF	15	2	15	2			7/8	2/0	5 v 1	NO-DONOR-ID
+GSE181520	GPL16791	brain: prefrontal / frontal cortex	24	24		human postmortem prefrontal cortex(24)	0	24	24	24	24	24	24	0	0	23	0		SMK-EN	17	5	17	5			9/8	3/2	6 v 4	NO-DONOR-ID
+GSE181520	GPL16791	brain: striatum (caudate, putamen)	48	48		human postmortem caudate(24); human postmortem putamen(24)	0	48	48	48	48	48	48	0	0	46	0		SMK-CN	30	10	30	10			14/16	6/4	10 v 8	NO-DONOR-ID
+GSE181520	GPL16791	brain: striatum (caudate, putamen)	48	48		human postmortem caudate(24); human postmortem putamen(24)	0	48	48	48	48	48	48	0	0	46	0		SMK-CF	30	4	30	4			14/16	4/0	10 v 2	NO-DONOR-ID
+GSE181520	GPL16791	brain: striatum (caudate, putamen)	48	48		human postmortem caudate(24); human postmortem putamen(24)	0	48	48	48	48	48	48	0	0	46	0		SMK-EN	34	10	34	10			18/16	6/4	12 v 8	NO-DONOR-ID
+GSE181741	GPL16791	brain: striatum (caudate, putamen)	24	24		human postmortem caudate(24)	0	24	24	24	24	24	24	0	0	23	0		SMK-CN	15	5	15	5			7/8	3/2	5 v 4	NO-DONOR-ID
+GSE181741	GPL16791	brain: striatum (caudate, putamen)	24	24		human postmortem caudate(24)	0	24	24	24	24	24	24	0	0	23	0		SMK-CF	15	2	15	2			7/8	2/0	5 v 1	NO-DONOR-ID
+GSE181741	GPL16791	brain: striatum (caudate, putamen)	24	24		human postmortem caudate(24)	0	24	24	24	24	24	24	0	0	23	0		SMK-EN	17	5	17	5			9/8	3/2	6 v 4	NO-DONOR-ID
+GSE181804	GPL16791	brain: hippocampus	24	24		human postmortem hippocampus(24)	0	24	24	24	24	24	24	0	0	23	0		SMK-CN	15	5	15	5			7/8	3/2	5 v 4	NO-DONOR-ID
+GSE181804	GPL16791	brain: hippocampus	24	24		human postmortem hippocampus(24)	0	24	24	24	24	24	24	0	0	23	0		SMK-CF	15	2	15	2			7/8	2/0	5 v 1	NO-DONOR-ID
+GSE181804	GPL16791	brain: hippocampus	24	24		human postmortem hippocampus(24)	0	24	24	24	24	24	24	0	0	23	0		SMK-EN	17	5	17	5			9/8	3/2	6 v 4	NO-DONOR-ID
+GSE181813	GPL16791	brain: cerebellum	24	24		human postmortem cerebellum(24)	0	24	24	24	24	24	24	0	0	23	0		SMK-CN	15	5	15	5			7/8	3/2	5 v 4	NO-DONOR-ID
+GSE181813	GPL16791	brain: cerebellum	24	24		human postmortem cerebellum(24)	0	24	24	24	24	24	24	0	0	23	0		SMK-CF	15	2	15	2			7/8	2/0	5 v 1	NO-DONOR-ID
+GSE181813	GPL16791	brain: cerebellum	24	24		human postmortem cerebellum(24)	0	24	24	24	24	24	24	0	0	23	0		SMK-EN	17	5	17	5			9/8	3/2	6 v 4	NO-DONOR-ID
+GSE181981	GPL16791	brain: amygdala	24	24		human postmortem amygdala(24)	0	24	24	24	24	24	24	0	0	24	0		SMK-CN	15	5	15	5			7/8	3/2	5 v 4	NO-DONOR-ID
+GSE181981	GPL16791	brain: amygdala	24	24		human postmortem amygdala(24)	0	24	24	24	24	24	24	0	0	24	0		SMK-CF	15	2	15	2			7/8	2/0	5 v 1	NO-DONOR-ID
+GSE181981	GPL16791	brain: amygdala	24	24		human postmortem amygdala(24)	0	24	24	24	24	24	24	0	0	24	0		SMK-EN	17	5	17	5			9/8	3/2	6 v 4	NO-DONOR-ID
+GSE181982	GPL16791	brain: amygdala	48	48		human postmortem amygdala(48)	0	48	48	48	48	48	48	0	0	48	0	alcohol use disorder	SMK-CN	30	10	30	10			14/16	6/4	10 v 8	STUDYFOCUS NO-DONOR-ID
+GSE181982	GPL16791	brain: amygdala	48	48		human postmortem amygdala(48)	0	48	48	48	48	48	48	0	0	48	0	alcohol use disorder	SMK-CF	30	4	30	4			14/16	4/0	10 v 2	STUDYFOCUS NO-DONOR-ID
+GSE181982	GPL16791	brain: amygdala	48	48		human postmortem amygdala(48)	0	48	48	48	48	48	48	0	0	48	0	alcohol use disorder	SMK-EN	34	10	34	10			18/16	6/4	12 v 8	STUDYFOCUS NO-DONOR-ID
+GSE181982	GPL16791	brain: cerebellum	48	48		human postmortem cerebellum(48)	0	48	48	48	48	48	48	0	0	46	0	alcohol use disorder	SMK-CN	30	10	30	10			14/16	6/4	10 v 8	STUDYFOCUS NO-DONOR-ID
+GSE181982	GPL16791	brain: cerebellum	48	48		human postmortem cerebellum(48)	0	48	48	48	48	48	48	0	0	46	0	alcohol use disorder	SMK-CF	30	4	30	4			14/16	4/0	10 v 2	STUDYFOCUS NO-DONOR-ID
+GSE181982	GPL16791	brain: cerebellum	48	48		human postmortem cerebellum(48)	0	48	48	48	48	48	48	0	0	46	0	alcohol use disorder	SMK-EN	34	10	34	10			18/16	6/4	12 v 8	STUDYFOCUS NO-DONOR-ID
+GSE181982	GPL16791	brain: hippocampus	48	48		human postmortem hippocampus(48)	0	48	48	48	48	48	48	0	0	46	0	alcohol use disorder	SMK-CN	30	10	30	10			14/16	6/4	10 v 8	STUDYFOCUS NO-DONOR-ID
+GSE181982	GPL16791	brain: hippocampus	48	48		human postmortem hippocampus(48)	0	48	48	48	48	48	48	0	0	46	0	alcohol use disorder	SMK-CF	30	4	30	4			14/16	4/0	10 v 2	STUDYFOCUS NO-DONOR-ID
+GSE181982	GPL16791	brain: hippocampus	48	48		human postmortem hippocampus(48)	0	48	48	48	48	48	48	0	0	46	0	alcohol use disorder	SMK-EN	34	10	34	10			18/16	6/4	12 v 8	STUDYFOCUS NO-DONOR-ID
+GSE181982	GPL16791	brain: nucleus accumbens	48	48		human postmortem nucleus accumbens(48)	0	48	48	48	48	48	48	0	0	46	0	alcohol use disorder	SMK-CN	30	10	30	10			14/16	6/4	10 v 8	STUDYFOCUS NO-DONOR-ID
+GSE181982	GPL16791	brain: nucleus accumbens	48	48		human postmortem nucleus accumbens(48)	0	48	48	48	48	48	48	0	0	46	0	alcohol use disorder	SMK-CF	30	4	30	4			14/16	4/0	10 v 2	STUDYFOCUS NO-DONOR-ID
+GSE181982	GPL16791	brain: nucleus accumbens	48	48		human postmortem nucleus accumbens(48)	0	48	48	48	48	48	48	0	0	46	0	alcohol use disorder	SMK-EN	34	10	34	10			18/16	6/4	12 v 8	STUDYFOCUS NO-DONOR-ID
+GSE181982	GPL16791	brain: prefrontal / frontal cortex	48	48		human postmortem prefrontal cortex(48)	0	48	48	48	48	48	48	0	0	46	0	alcohol use disorder	SMK-CN	30	10	30	10			14/16	6/4	10 v 8	STUDYFOCUS NO-DONOR-ID
+GSE181982	GPL16791	brain: prefrontal / frontal cortex	48	48		human postmortem prefrontal cortex(48)	0	48	48	48	48	48	48	0	0	46	0	alcohol use disorder	SMK-CF	30	4	30	4			14/16	4/0	10 v 2	STUDYFOCUS NO-DONOR-ID
+GSE181982	GPL16791	brain: prefrontal / frontal cortex	48	48		human postmortem prefrontal cortex(48)	0	48	48	48	48	48	48	0	0	46	0	alcohol use disorder	SMK-EN	34	10	34	10			18/16	6/4	12 v 8	STUDYFOCUS NO-DONOR-ID
+GSE181982	GPL16791	brain: striatum (caudate, putamen)	96	96		human postmortem caudate(48); human postmortem putamen(24); human postmortem putamen_control(12)	0	96	96	96	96	96	96	0	0	92	0	alcohol use disorder	SMK-CN	60	20	60	20			28/32	12/8	20 v 16	STUDYFOCUS NO-DONOR-ID
+GSE181982	GPL16791	brain: striatum (caudate, putamen)	96	96		human postmortem caudate(48); human postmortem putamen(24); human postmortem putamen_control(12)	0	96	96	96	96	96	96	0	0	92	0	alcohol use disorder	SMK-CF	60	8	60	8			28/32	8/0	20 v 4	STUDYFOCUS NO-DONOR-ID
+GSE181982	GPL16791	brain: striatum (caudate, putamen)	96	96		human postmortem caudate(48); human postmortem putamen(24); human postmortem putamen_control(12)	0	96	96	96	96	96	96	0	0	92	0	alcohol use disorder	SMK-EN	68	20	68	20			36/32	12/8	24 v 16	STUDYFOCUS NO-DONOR-ID
+GSE182173	GPL16791	brain: prefrontal / frontal cortex	24	24		human postmortem prefrontal cortex(24)	0	24	24	24	24	24	24	0	0	23	0		SMK-CN	15	5	15	5			7/8	3/2	5 v 4	NO-DONOR-ID
+GSE182173	GPL16791	brain: prefrontal / frontal cortex	24	24		human postmortem prefrontal cortex(24)	0	24	24	24	24	24	24	0	0	23	0		SMK-CF	15	2	15	2			7/8	2/0	5 v 1	NO-DONOR-ID
+GSE182173	GPL16791	brain: prefrontal / frontal cortex	24	24		human postmortem prefrontal cortex(24)	0	24	24	24	24	24	24	0	0	23	0		SMK-EN	17	5	17	5			9/8	3/2	6 v 4	NO-DONOR-ID
+GSE182223	GPL16791	brain: nucleus accumbens	24	24		human postmortem nucleus accumbens(24)	0	24	24	24	24	24	24	0	0	23	0		SMK-CN	15	5	15	5			7/8	3/2	5 v 4	NO-DONOR-ID
+GSE182223	GPL16791	brain: nucleus accumbens	24	24		human postmortem nucleus accumbens(24)	0	24	24	24	24	24	24	0	0	23	0		SMK-CF	15	2	15	2			7/8	2/0	5 v 1	NO-DONOR-ID
+GSE182223	GPL16791	brain: nucleus accumbens	24	24		human postmortem nucleus accumbens(24)	0	24	24	24	24	24	24	0	0	23	0		SMK-EN	17	5	17	5			9/8	3/2	6 v 4	NO-DONOR-ID
+GSE182440	GPL16791	brain: striatum (caudate, putamen)	24	24		human postmortem putamen_control(12); human postmortem putamen_alcoholusedisorder(12)	0	24	24	24	24	24	24	0	0	23	0		SMK-CN	15	5	15	5			7/8	3/2	5 v 4	NO-DONOR-ID
+GSE182440	GPL16791	brain: striatum (caudate, putamen)	24	24		human postmortem putamen_control(12); human postmortem putamen_alcoholusedisorder(12)	0	24	24	24	24	24	24	0	0	23	0		SMK-CF	15	2	15	2			7/8	2/0	5 v 1	NO-DONOR-ID
+GSE182440	GPL16791	brain: striatum (caudate, putamen)	24	24		human postmortem putamen_control(12); human postmortem putamen_alcoholusedisorder(12)	0	24	24	24	24	24	24	0	0	23	0		SMK-EN	17	5	17	5			9/8	3/2	6 v 4	NO-DONOR-ID
+GSE18309	GPL570	blood: PBMC / leukocyte subsets	9	9	patient id(s)	peripheral blood mononuclear cells (pbmcs)(9)	0	0	0	0	0	0	0	0	6	0	0		AD-C	3	3	3	3			0/0	0/0		
+GSE18309	GPL570	blood: PBMC / leukocyte subsets	9	9	patient id(s)	peripheral blood mononuclear cells (pbmcs)(9)	0	0	0	0	0	0	0	0	6	0	0		AD-MCI	3	3	3	3			0/0	0/0		
+GSE18312	GPL5175	blood: PBMC / leukocyte subsets	30	30		pbmc_scz(13); pbmc_bpd(9); pbmc_cnt(8)	30	30	0	0	0	0	0	0	30	0	0		SMK-CNC	15	15	15	15	42 [31-53]	47 [29-55]	13/2	8/7	0 v 8	NO-DONOR-ID
+GSE185909	GPL16025	brain: prefrontal / frontal cortex	35	35		superior frontal cortex(35)	35	35	35	0	0	0	0	0	0	0	0		AD-C	17	8	17	8	86 [80-88]	85 [76-92]	15/2	1/7		NO-DONOR-ID
+GSE185909	GPL16025	brain: prefrontal / frontal cortex	35	35		superior frontal cortex(35)	35	35	35	0	0	0	0	0	0	0	0		AD-MCI	10	8	10	8	89 [73-90]	85 [76-92]	6/4	1/7		NO-DONOR-ID
+GSE188232	GPL20301	blood: plasma / serum (extracellular RNA)	190	190		serum(190)	189	190	0	0	0	0	0	0	0	0	0		SMK-CN	68	17	68	17	1 [0-2]	1 [0-3]	38/30	8/9		NO-DONOR-ID
+GSE188232	GPL20301	blood: plasma / serum (extracellular RNA)	190	190		serum(190)	189	190	0	0	0	0	0	0	0	0	0		SMK-CF	68	105	68	105	1 [0-2]	1 [0-3]	38/30	64/41		NO-DONOR-ID
+GSE188232	GPL20301	blood: plasma / serum (extracellular RNA)	190	190		serum(190)	189	190	0	0	0	0	0	0	0	0	0		SMK-EN	173	17	173	17	1 [0-3]	1 [0-3]	102/71	8/9		NO-DONOR-ID
+GSE188545	GPL24676	brain: temporal cortex	12	12		middle temporal gyrus(12)	0	0	0	0	0	0	0	0	0	0	0		AD-C	6	6	6	6			0/0	0/0		NO-DONOR-ID
+GSE190251	GPL24676	blood: plasma / serum (extracellular RNA)	8	8		plasma(8)	0	8	0	0	0	0	8	0	0	0	0		SMK-CNC	2	6	2	6			2/0	3/3	0 v 4	NO-DONOR-ID
+GSE193391	GPL31198	brain: prefrontal / frontal cortex	24	24		dorsolateral prefrontal cortex(24)	24	24	24	0	0	0	0	0	24	0	0		AD-C	8	8	8	8	68 [61-77]	64 [52-78]	4/4	4/4		NO-DONOR-ID
+GSE193438	GPL18573	brain: VTA / midbrain / substantia nigra	12	12		substantia nigra(12)	0	0	0	0	0	0	0	0	0	0	0		AD-C	4	4	4	4			0/0	0/0		NO-DONOR-ID
+GSE193438	GPL18573	brain: hippocampus	12	12		hippocampus(12)	0	0	0	0	0	0	0	0	0	0	0		AD-C	4	4	4	4			0/0	0/0		NO-DONOR-ID
+GSE193438	GPL18573	brain: parietal / occipital / cingulate / insula	12	12		parietal lobe(12)	0	0	0	0	0	0	0	0	0	0	0		AD-C	4	4	4	4			0/0	0/0		NO-DONOR-ID
+GSE195872	GPL23126	blood: PBMC / leukocyte subsets	22	22		immortalized lymphocyte b(22)	0	22	0	0	0	0	0	0	0	0	0		AD-C	4	5	4	5			3/1	3/2		NO-DONOR-ID
+GSE195872	GPL23126	brain: prefrontal / frontal cortex	36	36		frozen prefrontal cortex(36)	0	36	0	0	0	0	0	0	0	0	0		AD-C	4	5	4	5			2/2	3/2		NO-DONOR-ID
+GSE19738	GPL6848	blood: whole blood	132	132		whole blood(132)	132	132	0	0	0	0	0	0	0	0	0	major depressive disorder	SMK-CF	57	36	57	36	43 [21-63]	45 [25-63]	19/38	16/20	27 v 18	STUDYFOCUS NO-DONOR-ID
+GSE19738	GPL6848	blood: whole blood	132	132		whole blood(132)	132	132	0	0	0	0	0	0	0	0	0	major depressive disorder	SMK-CNC	57	39	57	39	43 [21-63]	40 [23-60]	19/38	16/23	27 v 21	STUDYFOCUS NO-DONOR-ID
+GSE197505	GPL21290	brain: prefrontal / frontal cortex	18	18		brain frontal cortex(18)	0	0	0	0	0	0	0	0	0	0	0		AD-C	8	10	8	10			0/0	0/0		NO-DONOR-ID
+GSE198048	GPL20301	blood: whole blood	190	190		whole blood(190)	189	190	0	0	0	0	0	0	0	0	0		SMK-EN	173	17	173	17	1 [0-3]	1 [0-3]	102/71	8/9		NO-DONOR-ID
+GSE20189	GPL571	blood: whole blood	162	162		blood from control(80); blood from case(73); blood from case excluded(8)	0	0	0	0	0	0	0	0	0	0	0		SMK-CN	55	43	55	43			0/0	0/0	27 v 21	NO-DONOR-ID
+GSE20189	GPL571	blood: whole blood	162	162		blood from control(80); blood from case(73); blood from case excluded(8)	0	0	0	0	0	0	0	0	0	0	0		SMK-CF	55	64	55	64			0/0	0/0	27 v 33	NO-DONOR-ID
+GSE20189	GPL571	blood: whole blood	162	162		blood from control(80); blood from case(73); blood from case excluded(8)	0	0	0	0	0	0	0	0	0	0	0		SMK-EN	119	43	119	43			0/0	0/0	60 v 21	NO-DONOR-ID
+GSE203206	GPL20301	brain: parietal / occipital / cingulate / insula	47	47		occipital lobe(47)	0	0	0	0	0	0	0	0	0	0	0		AD-C	39	8	39	8			0/0	0/0		NO-DONOR-ID
+GSE203408	GPL18573	blood: PBMC / leukocyte subsets	23	8	individual	blood / pbmc(23)	0	0	0	0	0	0	0	0	0	0	0		AD-C	4	4	12	11			0/0	0/0		REPEAT
+GSE20568	GPL10117	brain: nucleus accumbens	20	20		nucleus accumbens, non alcoholic non smoker / nucleus accumb(5); nucleus accumbens, non alcoholic smoker / nucleus accum	0	20	0	0	0	20	0	0	0	0	20	alcohol abuse and nicotine addiction	SMK-CNC	10	10	10	10			10/0	8/2	5 v 10	STUDYFOCUS NO-DONOR-ID TEXT
+GSE20681	GPL4133	blood: whole blood	198	99	pair	whole-blood,1,pair-1(1); whole-blood,0,pair-1(1); whole-blood,1,pair-10(1)	0	198	0	0	0	0	0	0	0	0	0	coronary artery disease (CATHGEN)	SMK-CN	34	70	39	95			33/6	64/31	14 v 48	STUDYFOCUS REPEAT
+GSE20681	GPL4133	blood: whole blood	198	99	pair	whole-blood,1,pair-1(1); whole-blood,0,pair-1(1); whole-blood,1,pair-10(1)	0	198	0	0	0	0	0	0	0	0	0	coronary artery disease (CATHGEN)	SMK-CF	34	52	39	63			33/6	53/10	14 v 36	STUDYFOCUS REPEAT
+GSE20681	GPL4133	blood: whole blood	198	99	pair	whole-blood,1,pair-1(1); whole-blood,0,pair-1(1); whole-blood,1,pair-10(1)	0	198	0	0	0	0	0	0	0	0	0	coronary artery disease (CATHGEN)	SMK-EN	73	70	102	95			86/16	64/31	50 v 48	STUDYFOCUS REPEAT
+GSE20686	GPL4133	blood: whole blood	393	393		whole-blood_2(87); whole-blood_1(56); whole-blood_0(52)	0	198	0	0	0	0	0	0	0	0	0	coronary artery disease (CATHGEN)	SMK-CN	39	95	39	95			33/6	64/31	14 v 48	STUDYFOCUS NO-DONOR-ID
+GSE20686	GPL4133	blood: whole blood	393	393		whole-blood_2(87); whole-blood_1(56); whole-blood_0(52)	0	198	0	0	0	0	0	0	0	0	0	coronary artery disease (CATHGEN)	SMK-CF	39	63	39	63			33/6	53/10	14 v 36	STUDYFOCUS NO-DONOR-ID
+GSE20686	GPL4133	blood: whole blood	393	393		whole-blood_2(87); whole-blood_1(56); whole-blood_0(52)	0	198	0	0	0	0	0	0	0	0	0	coronary artery disease (CATHGEN)	SMK-EN	102	95	102	95			86/16	64/31	50 v 48	STUDYFOCUS NO-DONOR-ID
+GSE207715	GPL25134	blood: whole blood	174	174		no(153); yes(21)	174	174	0	0	0	0	0	0	0	0	0		SMK-CN	84	15	84	15	64 [37-85]	65 [42-78]	58/26	6/9		NO-DONOR-ID
+GSE207715	GPL25134	blood: whole blood	174	174		no(153); yes(21)	174	174	0	0	0	0	0	0	0	0	0		SMK-CF	84	75	84	75	64 [37-85]	70 [50-88]	58/26	59/16		NO-DONOR-ID
+GSE207715	GPL25134	blood: whole blood	174	174		no(153); yes(21)	174	174	0	0	0	0	0	0	0	0	0		SMK-EN	159	15	159	15	67 [37-88]	65 [42-78]	117/42	6/9		NO-DONOR-ID
+GSE207821	GPL18573	brain: other or unstated	35	35		brain(35)	35	35	0	0	0	0	0	0	0	0	0		AD-C	5	15	5	15	59 [44-60]	54 [49-60]	3/2	6/9		NO-DONOR-ID
+GSE213610	GPL24676	brain: hippocampus	12	12		ca3 neurons(12)	0	0	0	0	0	0	0	0	0	0	0		AD-C	8	4	8	4			0/0	0/0		NO-DONOR-ID
+GSE214637	GPL24676	brain: prefrontal / frontal cortex	47	47		dlpfc(22); ba46(22); ba9(1)	47	47	0	0	0	0	0	0	0	0	0		AD-C	18	29	18	29	79 [66-92]	63 [30-84]	8/10	16/13		NO-DONOR-ID AGE-GAP
+GSE214979	GPL24676	brain: prefrontal / frontal cortex	39	39		ba46(22); dlpfc(14); ba9(1)	39	39	0	0	0	0	0	0	0	0	0		AD-C	18	21	18	21	79 [66-92]	63 [49-84]	8/10	12/9		NO-DONOR-ID AGE-GAP
+GSE215789	GPL24676	blood: plasma / serum (extracellular RNA)	217	112	subject	serum(112); plasma(105)	215	217	0	0	0	0	0	0	0	0	0		AD-C	28	21	51	42	72 [58-85]	62 [47-83]	31/20	22/20		REPEAT
+GSE215789	GPL24676	blood: plasma / serum (extracellular RNA)	217	112	subject	serum(112); plasma(105)	215	217	0	0	0	0	0	0	0	0	0		AD-MCI	63	21	124	42	74 [49-85]	62 [47-83]	58/66	22/20		REPEAT
+GSE216918	GPL18573	blood: PBMC / leukocyte subsets	6	6		monocytes(6)	6	6	0	0	0	0	0	0	0	0	0		AD-C	2	2	2	2	88 [87-88]	67 [66-68]	2/0	2/0		NO-DONOR-ID AGE-GAP
+GSE216918	GPL18573	blood: PBMC / leukocyte subsets	6	6		monocytes(6)	6	6	0	0	0	0	0	0	0	0	0		AD-MCI	2	2	2	2	74 [69-79]	67 [66-68]	2/0	2/0		NO-DONOR-ID AGE-GAP
+GSE218203	GPL16791	brain: other or unstated	190	179	source subjectid	hc_nz-h131_mcpy_4_rep1(1); hc_nz-h150_mcpy_4_rep1(1); hc_nz-h152_mcpy_4_rep1(1)	0	0	0	0	0	0	0	0	0	0	0		AD-C	43	118	43	129			0/0	0/0		REPEAT
+GSE21862	GPL6104	blood: PBMC / leukocyte subsets	144	125	subject id	pbmc(144)	144	144	0	0	0	0	0	0	0	0	0		SMK-CNC	26	99	30	114	24 [18-42]	29 [18-52]	28/2	32/82		REPEAT
+GSE220113	GPL24676	blood: PBMC / leukocyte subsets	35	35	sample id	peripheral blood / peripheral blood cd19+ b cell(35)	0	0	0	0	0	0	0	0	0	0	35		SMK-CNC	18	17	18	17			0/0	0/0		TEXT
+GSE220442	GPL24676	brain: other or unstated	6	6		human postmortem brain(6)	0	0	0	0	0	0	0	0	0	0	0		AD-C	3	3	3	3			0/0	0/0		NO-DONOR-ID
+GSE221911	GPL18573	blood: whole blood	177	177		whole blood(177)	177	177	0	0	0	0	0	0	0	0	0		SMK-CN	13	102	13	102	63 [47-78]	65 [28-88]	11/2	60/42		NO-DONOR-ID
+GSE221911	GPL18573	blood: whole blood	177	177		whole blood(177)	177	177	0	0	0	0	0	0	0	0	0		SMK-CF	13	62	13	62	63 [47-78]	70 [44-90]	11/2	40/22		NO-DONOR-ID
+GSE221911	GPL18573	blood: whole blood	177	177		whole blood(177)	177	177	0	0	0	0	0	0	0	0	0		SMK-EN	75	102	75	102	68 [44-90]	65 [28-88]	51/24	60/42		NO-DONOR-ID
+GSE222007	GPL24676	brain: prefrontal / frontal cortex	40	20	donor id	brain frontal cortex(40)	40	40	40	0	40	0	0	0	0	0	0		AD-PATH	10	0	20	0	88 [82-95]		10/10	0/0		REPEAT
+GSE222494	GPL24676	brain: prefrontal / frontal cortex	27	24	donor	brain (frontal cortex)(27)	0	27	0	0	0	0	0	0	0	0	0		AD-C	16	8	19	8			10/9	5/3		REPEAT
+GSE222495	GPL24676	brain: prefrontal / frontal cortex	29	24	donor	brain (frontal cortex)(29)	0	29	0	0	0	0	0	0	0	0	0		AD-C	16	8	20	9			10/10	6/3		REPEAT
+GSE223043	GPL11154	blood: whole blood	141	141		peripheral blood(141)	141	141	0	0	0	0	139	0	0	0	0		SMK-CNC	54	83	54	83	35 [21-63]	43 [16-73]	45/9	41/42	21 v 49	NO-DONOR-ID
+GSE224443	GPL24676	blood: whole blood	11	11		blood(11)	0	0	0	0	0	0	0	0	0	0	0		AD-C	7	4	7	4			0/0	0/0		NO-DONOR-ID
+GSE225158	GPL18573	brain: striatum (caudate, putamen)	24	12	subject	caudate(12); putamen(12)	24	24	24	24	24	24	0	0	24	24	0		SMK-CNC	7	3	14	6	40 [35-54]	41 [23-55]	6/8	2/4		REPEAT
+GSE226602	GPL24676	blood: PBMC / leukocyte subsets	100	100		peripheral blood mononuclear cells(100)	100	100	0	0	0	0	0	0	0	0	0		AD-C	56	44	56	44	74 [47-89]	72 [57-87]	28/28	24/20		NO-DONOR-ID
+GSE226663	GPL24676	brain: temporal cortex	10	10	subject id	middle temporal gyrus(10)	10	10	0	0	0	0	0	0	0	0	0		AD-C	2	6	2	6	83 [83-83]	82 [75-82]	2/0	4/2		AGE-GAP
+GSE226901	GPL30173	brain: other or unstated	58	58		gm_close(10); gm_far(10); gm_plaque(10)	0	58	0	0	0	0	0	0	0	0	0		AD-C	40	18	40	18			20/20	4/4		NO-DONOR-ID
+GSE231922	GPL16791	blood: plasma / serum (extracellular RNA)	30	30		plasma(30)	0	0	0	0	0	0	0	0	0	0	20		SMK-CNC	10	10	10	10			0/0	0/0		NO-DONOR-ID TEXT
+GSE233208	GPL24676	brain: prefrontal / frontal cortex	88	88		prefrontal cortex(88)	46	46	0	0	0	0	0	0	0	0	0		AD-C	22	12	22	12	90 [79-90]	74 [64-90]	10/12	6/6		NO-DONOR-ID AGE-GAP
+GSE23323	GPL6480	blood: whole blood	44	44		blood(44)	0	0	0	0	0	0	0	0	0	0	0		SMK-CNC	22	22	22	22			0/0	0/0	0 v 22	NO-DONOR-ID
+GSE233279	GPL18573	brain: striatum (caudate, putamen)	24	12	subject	caudate(12); putamen(12)	24	24	24	24	24	24	0	0	24	24	0		SMK-CNC	7	3	14	6	40 [35-54]	41 [23-55]	6/8	2/4		REPEAT
+GSE233844	GPL20301	blood: PBMC / leukocyte subsets	38	38		pbmcs(38)	38	38	0	0	0	0	0	0	38	0	0		SMK-EN	27	11	27	11	72 [60-82]	67 [60-82]	22/5	8/3	9 v 4	NO-DONOR-ID
+GSE23515	GPL6480	blood: whole blood	95	95		whole blood(95)	95	95	0	0	0	0	0	0	0	0	0	radiation response	SMK-CNC	47	48	47	48	35 [27-64]	33 [21-52]	24/23	24/24	0 v 48	STUDYFOCUS NO-DONOR-ID
+GSE237718	GPL20301	brain: temporal cortex	56	56		brain (temporal cortex)(56)	0	56	0	0	0	0	0	0	0	0	0		AD-C	29	27	29	27			14/15	13/14		NO-DONOR-ID
+GSE239454	GPL29480	blood: PBMC / leukocyte subsets	39	39		blood / leukocyte(39)	0	0	0	0	0	0	0	0	0	0	0		AD-C	11	15	11	15			0/0	0/0		NO-DONOR-ID
+GSE239454	GPL30173	blood: PBMC / leukocyte subsets	39	39		blood / leukocyte(39)	0	0	0	0	0	0	0	0	0	0	0		AD-C	11	15	11	15			0/0	0/0		NO-DONOR-ID
+GSE239454	GPL30173	blood: whole blood	25	25		blood(25)	0	0	0	0	0	0	0	0	0	0	0		AD-C	9	15	9	15			0/0	0/0		NO-DONOR-ID
+GSE242923	GPL19117	blood: plasma / serum (extracellular RNA)	29	29		adipocyte-dervied extracellular vesicles_serum(29)	0	0	0	0	0	0	0	0	0	0	0		AD-C	17	12	17	12			0/0	0/0		NO-DONOR-ID
+GSE243292	GPL16791	brain: prefrontal / frontal cortex	15	15		dorsolateral prefrontal cortex(15)	0	0	0	0	0	0	0	0	0	0	0		AD-C	8	2	8	2			0/0	0/0		NO-DONOR-ID
+GSE243743	GPL18573	blood: PBMC / leukocyte subsets	94	94		neutrophil(94)	94	94	0	0	0	0	0	0	0	0	0		AD-C	9	47	9	47	68 [54-79]	66 [55-90]	6/3	24/23		NO-DONOR-ID
+GSE243743	GPL18573	blood: PBMC / leukocyte subsets	94	94		neutrophil(94)	94	94	0	0	0	0	0	0	0	0	0		AD-MCI	38	47	38	47	68 [56-82]	66 [55-90]	17/21	24/23		NO-DONOR-ID
+GSE243750	GPL18573	blood: PBMC / leukocyte subsets	151	151		neutrophil(151)	94	151	0	0	0	0	0	0	0	0	0		AD-C	9	84	9	84	68 [54-79]	66 [55-90]	6/3	24/60		NO-DONOR-ID
+GSE243750	GPL18573	blood: PBMC / leukocyte subsets	151	151		neutrophil(151)	94	151	0	0	0	0	0	0	0	0	0		AD-MCI	58	84	58	84	68 [56-82]	66 [55-90]	17/41	24/60		NO-DONOR-ID
+GSE243750	GPL37309	brain: parietal / occipital / cingulate / insula	37	37		superior parietal gyrus(37)	37	37	0	37	36	32	0	0	0	0	0		AD-C	14	14	14	14	78 [67-85]	86 [60-96]	7/7	5/9		NO-DONOR-ID
+GSE248417	GPL24676	blood: whole blood	98	98		whole blood(98)	0	0	0	0	0	0	0	0	0	0	0		AD-C	49	49	49	49			0/0	0/0		NO-DONOR-ID
+GSE248422	GPL24676	blood: whole blood	98	98		whole blood(98)	0	0	0	0	0	0	0	0	0	0	0		AD-C	49	49	49	49			0/0	0/0		NO-DONOR-ID
+GSE248423	GPL24676	blood: whole blood	196	196		whole blood(196)	0	0	0	0	0	0	0	0	0	0	0		AD-C	98	98	98	98			0/0	0/0		NO-DONOR-ID
+GSE249477	GPL18573	blood: whole blood	62	62		blood(62)	62	62	0	0	0	0	0	0	0	0	0		AD-C	41	21	41	21	83 [73-93]	84 [76-92]	19/22	10/11		NO-DONOR-ID
+GSE252168	GPL10558	blood: whole blood	303	303		peripheral whole blood(303)	303	303	0	0	0	0	0	0	0	0	0	lung cancer	SMK-CN	264	39	264	39	1 [0-3]	1 [0-2]	140/124	2/37	145 v 35	STUDYFOCUS NO-DONOR-ID
+GSE252168	GPL10558	blood: whole blood	303	303		peripheral whole blood(303)	303	303	0	0	0	0	0	0	0	0	0	lung cancer	SMK-EN	264	39	264	39	1 [0-3]	1 [0-2]	140/124	2/37	145 v 35	STUDYFOCUS NO-DONOR-ID
+GSE253155	GPL21290	brain: nucleus accumbens	98	98	brain number	nucleus accumbens(98)	98	98	98	98	0	0	98	98	0	0	0	alcohol use disorder	SMK-CNC	54	44	54	44	50 [25-74]	55 [25-78]	44/10	34/10	24 v 23	STUDYFOCUS
+GSE253155	GPL21290	brain: prefrontal / frontal cortex	96	96	brain number	dlpfc(96)	96	96	96	96	0	0	96	96	0	0	0	alcohol use disorder	SMK-CNC	50	46	50	46	51 [25-74]	53 [25-78]	40/10	33/13	24 v 22	STUDYFOCUS
+GSE254205	GPL24676	brain: prefrontal / frontal cortex	77	77		brain (frontal cortex)(77)	77	77	0	0	0	0	0	0	0	0	0		AD-C	54	23	54	23	82 [64-101]	93 [80-101]	27/27	13/10		NO-DONOR-ID
+GSE255952	GPL23126	blood: PBMC / leukocyte subsets	48	16	patient id	peripheral blood / cd19+ b cells(26); peripheral blood / cd4+ t cells(22)	48	48	0	47	0	0	0	0	0	48	0		SMK-CNC	6	8	18	26	36 [20-59]	41 [34-60]	6/12	6/20		REPEAT
+GSE260461	GPL37309	brain: parietal / occipital / cingulate / insula	37	37		superior parietal gyrus(37)	37	37	0	37	36	32	0	0	0	0	0		AD-C	14	14	14	14	78 [67-85]	86 [60-96]	7/7	5/9		NO-DONOR-ID
+GSE261050	GPL34281	brain: parietal / occipital / cingulate / insula	101	101		insula(56); ba32(45)	0	101	0	0	0	0	0	0	0	0	0		AD-C	76	25	76	25			34/42	18/7		NO-DONOR-ID
+GSE261775	GPL11154	brain: temporal cortex	94	94		temporal cortex(94)	0	0	0	0	0	0	0	0	0	0	0		AD-C	44	50	44	50			0/0	0/0		NO-DONOR-ID
+GSE261817	GPL24676	brain: prefrontal / frontal cortex	35	35		grey matter sfg(35)	0	35	0	0	0	0	0	0	0	0	0		AD-C	12	12	12	12			6/6	6/6		NO-DONOR-ID
+GSE263468	GPL18573	brain: parietal / occipital / cingulate / insula	53	53		primary visual cx (ba17)(39); precuneous (ba7)(14)	0	0	53	0	0	0	0	0	0	0	0		AD-C	45	6	45	6			0/0	0/0		NO-DONOR-ID
+GSE263468	GPL18573	brain: parietal / occipital / cingulate / insula	53	53		primary visual cx (ba17)(39); precuneous (ba7)(14)	0	0	53	0	0	0	0	0	0	0	0		AD-PATH	2	0	2	0			0/0	0/0		NO-DONOR-ID
+GSE263468	GPL18573	brain: prefrontal / frontal cortex	75	75		frontal cx (ba9)(75)	0	0	71	0	0	0	0	0	0	0	0		AD-PATH	5	0	5	0			0/0	0/0		NO-DONOR-ID
+GSE263468	GPL24676	brain: parietal / occipital / cingulate / insula	55	55		primary visual cx (ba17)(29); precuneous (ba7)(26)	0	0	55	0	0	0	0	0	0	0	0		AD-C	40	3	40	3			0/0	0/0		NO-DONOR-ID
+GSE263468	GPL24676	brain: parietal / occipital / cingulate / insula	55	55		primary visual cx (ba17)(29); precuneous (ba7)(26)	0	0	55	0	0	0	0	0	0	0	0		AD-PATH	12	0	12	0			0/0	0/0		NO-DONOR-ID
+GSE263468	GPL24676	brain: prefrontal / frontal cortex	61	61		frontal cx (ba9)(61)	0	0	59	0	0	0	0	0	0	0	0		AD-C	38	7	38	7			0/0	0/0		NO-DONOR-ID
+GSE263468	GPL24676	brain: prefrontal / frontal cortex	61	61		frontal cx (ba9)(61)	0	0	59	0	0	0	0	0	0	0	0		AD-PATH	16	0	16	0			0/0	0/0		NO-DONOR-ID
+GSE264648	GPL20301	brain: other or unstated	49	49		brain(49)	0	0	0	0	0	0	0	0	0	0	0		AD-PATH	49	0	49	0			0/0	0/0		NO-DONOR-ID
+GSE266459	GPL21697	brain: other or unstated	24	24		brain(24)	0	0	0	0	0	0	0	0	0	0	0		AD-C	12	12	12	12			0/0	0/0		NO-DONOR-ID
+GSE268073	GPL34511	blood: whole blood	34	34		peripheral whole blood(34)	0	34	0	0	0	0	0	0	34	0	0		AD-C	20	14	20	14			8/12	6/8		NO-DONOR-ID
+GSE268075	GPL34511	brain: other or unstated	16	16		brain(16)	0	0	0	0	0	0	0	0	16	0	0		AD-C	8	8	8	8			0/0	0/0		NO-DONOR-ID
+GSE26972	GPL5188	brain: entorhinal cortex	6	6		entorhinal cortex of non-demented control1(1); entorhinal cortex of non-demented control2(1); entorhinal cortex of non-d	6	0	0	0	0	0	0	0	0	0	0		AD-C	3	3	3	3	86 [57-87]	72 [59-88]	0/0	0/0		NO-DONOR-ID
+GSE269906	GPL29480	brain: other or unstated	12	12		brain(12)	0	0	0	0	0	0	0	0	0	0	0		AD-C	6	6	6	6			0/0	0/0		NO-DONOR-ID
+GSE271789	GPL20301	blood: PBMC / leukocyte subsets	42	42		pbmc(42)	42	42	0	0	0	0	0	0	0	0	0		SMK-CN	9	15	9	15	67 [53-76]	69 [59-84]	4/5	8/7	7 v 3	NO-DONOR-ID
+GSE271789	GPL20301	blood: PBMC / leukocyte subsets	42	42		pbmc(42)	42	42	0	0	0	0	0	0	0	0	0		SMK-CF	9	13	9	13	67 [53-76]	66 [54-86]	4/5	10/3	7 v 0	NO-DONOR-ID
+GSE271789	GPL20301	blood: PBMC / leukocyte subsets	42	42		pbmc(42)	42	42	0	0	0	0	0	0	0	0	0		SMK-EN	22	15	22	15	66 [53-86]	69 [59-84]	14/8	8/7	7 v 3	NO-DONOR-ID
+GSE27272	GPL6883	blood: whole blood	65	65	individual	maternal peripheral blood(65)	65	0	0	0	0	0	0	0	0	65	0		SMK-CNC	19	46	19	46	30 [18-35]	32 [20-41]	0/0	0/0	0 v 46	
+GSE272973	GPL23126	blood: PBMC / leukocyte subsets	14	14		t helper cells from the peripheral blood / cd4+ t cells(8); b cells from the peripheral blood / cd19+ b cells(6)	14	14	0	13	0	0	0	0	0	14	0		SMK-CNC	4	10	4	10	54 [54-54]	36 [30-43]	0/4	4/6		NO-DONOR-ID AGE-GAP
+GSE273435	GPL24676	blood: whole blood	124	124		blood(124)	124	124	0	0	0	0	0	0	0	0	0		SMK-CNC	12	83	12	83	70 [57-83]	80 [57-96]	9/3	15/68	9 v 41	NO-DONOR-ID
+GSE274848	GPL30173	blood: PBMC / leukocyte subsets	165	165		peripheral blood / monocyte(165)	0	0	0	0	0	0	0	0	0	0	165	HIV	SMK-CNC	66	99	66	99			0/0	0/0		STUDYFOCUS NO-DONOR-ID TEXT
+GSE276756	GPL24676	brain: other or unstated	41	41		brain(41)	0	0	0	0	0	0	0	0	0	0	0		AD-C	27	14	27	14			0/0	0/0		NO-DONOR-ID
+GSE276898	GPL16791	brain: other or unstated	41	41		brain(41)	0	0	0	0	0	0	0	0	0	0	0		AD-C	27	14	27	14			0/0	0/0		NO-DONOR-ID
+GSE278723	GPL11154	brain: hippocampus	248	248		hippocampus(248)	0	0	0	0	0	0	0	0	0	0	0		AD-C	74	64	74	64			0/0	0/0		NO-DONOR-ID
+GSE279624	GPL11154	blood: whole blood	20	20		total cell-free biofluid rna(20)	0	0	0	0	0	0	0	0	0	0	0		AD-C	10	10	10	10			0/0	0/0		NO-DONOR-ID
+GSE280268	GPL21697	brain: VTA / midbrain / substantia nigra	18	18		subtantia nigra(18)	18	18	0	0	0	0	0	0	0	0	0		AD-C	6	6	6	6	81 [78-89]	79 [71-81]	2/4	4/2		NO-DONOR-ID
+GSE280268	GPL21697	brain: hippocampus	18	18		hippocampus(18)	18	18	0	0	0	0	0	0	0	0	0		AD-C	6	6	6	6	81 [78-89]	79 [71-81]	2/4	4/2		NO-DONOR-ID
+GSE280268	GPL21697	brain: parietal / occipital / cingulate / insula	36	36		parietal cortex(18); cingulate gyrus(18)	36	36	0	0	0	0	0	0	0	0	0		AD-C	12	12	12	12	81 [78-89]	79 [71-81]	4/8	8/4		NO-DONOR-ID
+GSE280268	GPL21697	brain: temporal cortex	18	18		temporal cortex(18)	18	18	0	0	0	0	0	0	0	0	0		AD-C	6	6	6	6	81 [78-89]	79 [71-81]	2/4	4/2		NO-DONOR-ID
+GSE284141	GPL24676	brain: other or unstated	16	16		brain(16)	0	16	0	0	0	0	0	0	0	0	0		AD-C	4	4	4	4			1/3	3/1		NO-DONOR-ID
+GSE285831	GPL24676	brain: prefrontal / frontal cortex	20	20		frontal cortex (ba9)(20)	20	20	0	0	0	0	0	0	0	0	0		AD-C	7	8	7	8	71 [61-85]	64 [60-77]	3/4	6/2		NO-DONOR-ID
+GSE285831	GPL24676	brain: prefrontal / frontal cortex	20	20		frontal cortex (ba9)(20)	20	20	0	0	0	0	0	0	0	0	0		AD-MCI	5	8	5	8	83 [77-89]	64 [60-77]	1/4	6/2		NO-DONOR-ID AGE-GAP
+GSE288917	GPL30173	brain: other or unstated	32	32		brain(32)	0	32	0	0	0	0	0	0	0	0	0		AD-C	13	6	13	6			7/6	3/3		NO-DONOR-ID
+GSE29378	GPL6947	brain: hippocampus	63	33	subjectnumber	ca1(32); ca3(31)	63	63	61	0	0	0	0	0	0	0	0		AD-C	17	16	31	32	79 [61-90]	84 [70-90]	16/15	22/10		REPEAT
+GSE29652	GPL570	brain: temporal cortex	18	18		temporal cortex(18)	0	0	0	0	0	0	0	0	0	0	0		AD-PATH	18	0	18	0			0/0	0/0		NO-DONOR-ID
+GSE296695	GPL31223	brain: temporal cortex	10	10		temporal cortex(10)	0	10	0	0	0	0	0	0	0	0	0		AD-C	5	5	5	5			1/4	2/3		NO-DONOR-ID
+GSE29707	GPL13618	blood: whole blood	40	40		cellular fraction of peripheral human blood(40)	40	40	0	0	0	0	0	0	0	0	0		SMK-CF	6	15	6	15	67 [61-77]	67 [34-84]	6/0	13/2		NO-DONOR-ID
+GSE29707	GPL13618	blood: whole blood	40	40		cellular fraction of peripheral human blood(40)	40	40	0	0	0	0	0	0	0	0	0		SMK-CNC	6	18	6	18	67 [61-77]	70 [47-83]	6/0	14/4		NO-DONOR-ID
+GSE297551	GPL18573	brain: prefrontal / frontal cortex	60	60		dorsolateral prefrontal cortex (broadmann area 9)(60)	0	0	0	0	0	0	0	0	0	0	0		AD-C	30	30	30	30			0/0	0/0		NO-DONOR-ID
+GSE299043	GPL24676	blood: whole blood	56	56		pooled:blood,spleen,thymus,bone marrow,mesenteric lymph node(20); pooled:blood,jejunal epithelium,jejunum lamina propria	56	56	0	0	0	8	0	0	4	0	0		SMK-EN	4	4	4	4	25 [25-25]	50 [50-50]	4/0	4/0		NO-DONOR-ID AGE-GAP
+GSE300433	GPL34281	brain: striatum (caudate, putamen)	33	33		caudate(33)	33	33	0	0	0	0	0	0	0	0	0		AD-C	27	6	27	6	83 [65-94]	71 [68-82]	13/14	4/2		NO-DONOR-ID
+GSE30272	GPL4611	brain: prefrontal / frontal cortex	161	161		postmortem dorsolateral prefrontal cortex (dlpfc ba 46/9) / (161)	161	161	161	161	161	0	161	0	161	0	0		SMK-CN	42	116	42	116	47 [18-73]	43 [18-78]	28/13	82/34		NO-DONOR-ID
+GSE30272	GPL4611	brain: prefrontal / frontal cortex	161	161		postmortem dorsolateral prefrontal cortex (dlpfc ba 46/9) / (161)	161	161	161	161	161	0	161	0	161	0	0		SMK-CF	42	2	42	2	47 [18-73]	57 [45-69]	28/13	1/1		NO-DONOR-ID
+GSE30272	GPL4611	brain: prefrontal / frontal cortex	161	161		postmortem dorsolateral prefrontal cortex (dlpfc ba 46/9) / (161)	161	161	161	161	161	0	161	0	161	0	0		SMK-EN	44	116	44	116	47 [18-73]	43 [18-78]	29/14	82/34		NO-DONOR-ID
+GSE303823	GPL20301	brain: other or unstated	20	20		brain(20)	0	0	0	0	0	0	0	0	0	0	0		AD-C	4	4	4	4			0/0	0/0		NO-DONOR-ID
+GSE303974	GPL16686	blood: whole blood	6	6		whole blood(6)	0	6	0	0	0	0	0	0	0	0	0		AD-C	2	2	2	2			1/1	1/1		NO-DONOR-ID
+GSE305086	GPL570	blood: whole blood	173	173		baseline(76); follow-up(76); control group(21)	0	0	0	0	0	0	0	0	0	0	21		SMK-CNC	11	10	11	10			0/0	0/0	11 v 10	NO-DONOR-ID TEXT
+GSE305454	GPL11154	brain: other or unstated	12	12		brain(12)	0	0	0	0	0	0	0	0	0	0	0		AD-C	6	6	6	6			0/0	0/0		NO-DONOR-ID
+GSE305625	GPL36133	blood: plasma / serum (extracellular RNA)	160	160	donor id	plasma(160)	160	160	0	0	0	0	0	0	0	0	0		AD-C	77	83	77	83	76 [56-91]	73 [56-89]	46/31	44/39		
+GSE307931	GPL30173	blood: whole blood	164	164		whole blood(164)	164	164	0	0	0	0	0	0	0	0	0		SMK-EN	116	43	116	43	67 [44-87]	71 [49-88]	101/15	31/12		NO-DONOR-ID
+GSE309036	GPL18573	brain: temporal cortex	19	19		temporal superior t1 isocortex(19)	0	19	0	0	0	0	0	0	0	0	0		AD-C	10	9	10	9			3/7	8/1		NO-DONOR-ID
+GSE30945	GPL5639	brain: other or unstated	9	9		brain at several regions(5); brain from alzheihmer patient(4)	4	0	0	0	0	0	0	0	0	0	0		AD-C	2	2	2	2	87 [87-87]		0/0	0/0		NO-DONOR-ID
+GSE310554	GPL24676	brain: prefrontal / frontal cortex	39	39		prefrontal cortex(39)	0	0	0	0	0	0	0	0	0	0	0		AD-C	19	20	19	20			0/0	0/0		NO-DONOR-ID
+GSE311885	GPL18573	blood: plasma / serum (extracellular RNA)	53	53		small extracellular vesicles from plasma(53)	0	0	0	0	0	0	0	0	0	0	0		AD-C	20	21	20	21			0/0	0/0		NO-DONOR-ID
+GSE313307	GPL24676	brain: prefrontal / frontal cortex	202	202		prefrontal cortex(202)	202	202	0	0	0	0	0	0	0	0	0		AD-C	113	89	113	89	82 [65-99]	83 [65-103]	48/65	49/40		NO-DONOR-ID
+GSE316096	GPL24676	blood: PBMC / leukocyte subsets	18	18		peripheral blood / peripheral blood mononuclear cells(18)	18	18	0	0	0	0	0	0	0	0	0		AD-C	9	9	9	9	70 [65-70]	75 [70-75]	3/6	3/6		NO-DONOR-ID
+GSE317746	GPL30173	brain: prefrontal / frontal cortex	16	16		frontal cortex (motor)(12); frontal cortex (na)(4)	16	16	0	0	0	0	0	0	0	0	0		AD-C	4	4	4	4	84 [68-86]	72 [67-83]	1/3	2/2		NO-DONOR-ID
+GSE318560	GPL24676	brain: hippocampus	20	20		hippocampus(20)	20	20	20	0	0	0	0	0	0	0	0		AD-C	6	5	6	5	71 [62-90]	81 [73-89]	3/3	1/4		NO-DONOR-ID
+GSE318816	GPL24676	blood: whole blood	126	126		venous blood(126)	126	126	0	0	0	0	0	0	123	119	0	hypersensitivity pneumonitis	SMK-EN	56	70	56	70	69 [42-88]	66 [43-86]	29/27	29/41		STUDYFOCUS NO-DONOR-ID
+GSE324136	GPL11532	blood: whole blood	628	628		peripheral whole blood(628)	628	628	0	0	0	0	0	0	0	0	0		SMK-CNC	156	472	156	472	63 [49-75]	64 [49-75]	107/49	308/164	27 v 30	NO-DONOR-ID
+GSE325391	GPL24676	brain: hippocampus	27	27		dentate gyrus(24); hippocampus(3)	27	24	0	0	0	0	0	0	0	0	0		AD-C	12	6	12	6	82 [73-93]	85 [68-93]	8/4	4/2		NO-DONOR-ID
+GSE32645	GPL4133	brain: other or unstated	12	12		cortex(12)	0	0	0	0	0	0	0	0	0	0	0		AD-C	3	3	3	3			0/0	0/0		NO-DONOR-ID
+GSE327289	GPL24676	brain: temporal cortex	76	76		inferior temporal gyrus(76)	76	76	0	0	0	0	0	0	0	0	0		AD-C	16	12	16	12	84 [60-90]	86 [58-90]	6/10	5/7		NO-DONOR-ID
+GSE328648	GPL34284	brain: temporal cortex	7	7		brain_temporal lobe(7)	7	7	0	0	0	0	0	0	0	0	0		AD-C	3	4	3	4	83 [83-88]	84 [79-85]	2/1	1/3		NO-DONOR-ID
+GSE33000	GPL4372	brain: prefrontal / frontal cortex	624	624		prefrontal cortex brain(624)	624	624	0	0	0	0	0	0	0	0	0		AD-C	310	157	310	157	82 [53-100]	62 [22-106]	135/175	123/34		NO-DONOR-ID AGE-GAP
+GSE332610	GPL34382	brain: hippocampus	8	8		hippocampus(8)	8	8	8	8	0	0	0	0	8	0	0		AD-C	4	4	4	4	90 [87-97]	72 [64-84]	1/3	3/1		NO-DONOR-ID AGE-GAP
+GSE335667	GPL18573	brain: temporal cortex	10	10		fresh frozen brain, occipitotemporal cortex(10)	10	10	0	0	0	0	0	0	0	0	0		AD-C	5	5	5	5	79 [75-80]	73 [60-78]	1/4	2/3		NO-DONOR-ID
+GSE338073	GPL37194	blood: plasma / serum (extracellular RNA)	289	289	donor id	plasma(289)	289	289	0	0	0	0	0	0	0	0	0		AD-C	87	82	87	82	76 [54-91]	73 [56-89]	50/37	43/39		
+GSE34198	GPL6102	blood: whole blood	97	45	pair	whole blood(97)	97	97	0	0	0	0	0	0	0	0	0		SMK-CNC	10	35	22	75	58 [52-71]	68 [47-80]	20/2	45/30	10 v 35	REPEAT
+GSE342635	GPL24676	brain: other or unstated	42	42		hypothalamus(42)	0	0	0	0	0	0	0	0	0	0	0		AD-C	21	21	21	21			0/0	0/0		NO-DONOR-ID
+GSE345053	GPL24676	brain: temporal cortex	61	61		brain superior temporal gyrus (stg)(61)	0	0	0	0	0	0	0	0	0	0	0		AD-C	46	15	46	15			0/0	0/0		NO-DONOR-ID
+GSE350859	GPL24676	blood: plasma / serum (extracellular RNA)	75	75		blood serum(75)	0	0	0	0	0	0	0	0	0	0	0		AD-C	25	50	25	50			0/0	0/0		NO-DONOR-ID
+GSE350859	GPL24676	brain: other or unstated	55	55		brain(55)	0	0	0	0	0	0	0	0	0	0	0		AD-C	29	26	29	26			0/0	0/0		NO-DONOR-ID
+GSE350921	GPL24676	brain: prefrontal / frontal cortex	28	28		frontal cortex(28)	0	0	0	0	0	0	0	0	0	0	0		AD-C	12	7	12	7			0/0	0/0		NO-DONOR-ID
+GSE352256	GPL34284	blood: whole blood	20	20		whole blood(20)	0	0	0	0	0	0	0	0	0	0	0		AD-C	10	10	10	10			0/0	0/0		NO-DONOR-ID
+GSE352464	GPL31001	blood: plasma / serum (extracellular RNA)	34	34	patient code	blood plasma(34)	34	34	0	0	0	0	0	0	0	34	0		SMK-CN	8	12	8	12	60 [60-60]	60 [60-60]	8/0	3/9	8 v 12	
+GSE352464	GPL31001	blood: plasma / serum (extracellular RNA)	34	34	patient code	blood plasma(34)	34	34	0	0	0	0	0	0	0	34	0		SMK-CF	8	14	8	14	60 [60-60]	60 [60-60]	8/0	12/2	8 v 14	
+GSE352464	GPL31001	blood: plasma / serum (extracellular RNA)	34	34	patient code	blood plasma(34)	34	34	0	0	0	0	0	0	0	34	0		SMK-EN	22	12	22	12	60 [60-60]	60 [60-60]	20/2	3/9	22 v 12	
+GSE354056	GPL10999	blood: plasma / serum (extracellular RNA)	45	45	donor id	serum(45)	45	45	45	45	0	0	0	0	0	0	0		AD-C	27	18	27	18	80 [70-90]	70 [70-90]	10/17	13/5		
+GSE354056	GPL10999	brain: temporal cortex	45	45	donor id	temporal cortex(45)	45	45	45	45	0	0	0	0	0	0	0		AD-C	27	18	27	18	80 [70-90]	70 [70-90]	10/17	13/5		
+GSE36980	GPL6244	brain: hippocampus	18	18		hippocampus(18)	18	18	0	0	0	0	0	0	0	0	0		AD-C	8	10	8	10	92 [83-100]	79 [55-87]	3/5	5/5		NO-DONOR-ID
+GSE36980	GPL6244	brain: prefrontal / frontal cortex	33	33		frontal cortex(33)	33	33	0	0	0	0	0	0	0	0	0		AD-C	15	18	15	18	92 [83-105]	80 [55-100]	7/8	9/9		NO-DONOR-ID
+GSE36980	GPL6244	brain: temporal cortex	29	29		temporal cortex(29)	29	29	0	0	0	0	0	0	0	0	0		AD-C	10	19	10	19	90 [83-95]	78 [54-89]	5/5	8/11		NO-DONOR-ID
+GSE37263	GPL5175	brain: other or unstated	16	16		neocortex(16)	16	16	16	0	0	0	0	0	0	0	0		AD-C	8	8	8	8	68 [63-88]	80 [66-88]	5/3	5/3		NO-DONOR-ID
+GSE37264	GPL5188	brain: other or unstated	16	16		neocortex(16)	16	16	16	0	0	0	0	0	0	0	0		AD-C	8	8	8	8	68 [63-88]	80 [66-88]	5/3	5/3		NO-DONOR-ID
+GSE39400	GPL4133	blood: whole blood	39	39		nucleated peripheral blood cells(39)	0	0	0	0	0	0	0	0	0	0	0		SMK-CNC	22	16	22	16			0/0	0/0	6 v 5	NO-DONOR-ID
+GSE42057	GPL570	blood: PBMC / leukocyte subsets	136	136		pbmc(136)	136	136	0	0	0	0	0	0	0	0	0		SMK-CNC	35	100	35	100	56 [46-73]	66 [45-80]	0/0	0/0	13 v 28	NO-DONOR-ID
+GSE44456	GPL6244	brain: hippocampus	39	39	case_id	postmortem hippocampus(39)	39	39	39	0	39	0	0	0	0	39	0	alcoholism	SMK-CF	18	7	18	7	56 [48-70]	57 [44-81]	16/2	4/3	7 v 5	STUDYFOCUS
+GSE44456	GPL6244	brain: hippocampus	39	39	case_id	postmortem hippocampus(39)	39	39	39	0	39	0	0	0	0	39	0	alcoholism	SMK-CNC	18	12	18	12	56 [48-70]	61 [37-82]	16/2	7/5	7 v 5	STUDYFOCUS
+GSE44768	GPL4372	brain: cerebellum	230	230		brain(230)	230	230	230	230	229	0	0	0	0	0	0		AD-C	129	101	129	101	82 [55-100]	61 [22-106]	62/67	82/19		NO-DONOR-ID AGE-GAP
+GSE44770	GPL4372	brain: prefrontal / frontal cortex	230	230		brain(230)	230	230	230	230	230	0	0	0	0	0	0		AD-C	129	101	129	101	82 [55-100]	61 [22-106]	62/67	82/19		NO-DONOR-ID AGE-GAP
+GSE44771	GPL4372	brain: parietal / occipital / cingulate / insula	230	230		brain(230)	230	230	230	230	230	0	0	0	0	0	0		AD-C	129	101	129	101	82 [55-100]	61 [22-106]	62/67	82/19		NO-DONOR-ID AGE-GAP
+GSE45847	GPL16979	blood: PBMC / leukocyte subsets	42	42		patient 1 aia-3_pbmc / common reference rna(1); patient 2 aia-5_pbmc / common reference rna(1); patient 3 aia-7_pbmc / c	42	42	0	0	0	0	0	0	0	0	0	aspirin-intolerant asthma	SMK-CF	7	6	7	6	50 [41-70]	56 [37-77]	4/3	6/0		STUDYFOCUS NO-DONOR-ID
+GSE45847	GPL16979	blood: PBMC / leukocyte subsets	42	42		patient 1 aia-3_pbmc / common reference rna(1); patient 2 aia-5_pbmc / common reference rna(1); patient 3 aia-7_pbmc / c	42	42	0	0	0	0	0	0	0	0	0	aspirin-intolerant asthma	SMK-CNC	7	29	7	29	50 [41-70]	55 [28-78]	4/3	6/23		STUDYFOCUS NO-DONOR-ID
+GSE46131	GPL10999	brain: temporal cortex	20	20		temporal neocortex gray matter(20)	0	0	0	0	0	0	0	0	0	0	0		AD-C	6	2	6	2			0/0	0/0		NO-DONOR-ID
+GSE46579	GPL11154	blood: whole blood	70	70		whole blood(70)	70	70	0	0	0	0	0	0	0	0	0		AD-C	48	22	48	22	72 [51-81]	64 [60-83]	23/25	11/11		NO-DONOR-ID
+GSE47415	GPL6480	blood: whole blood	48	48		whole blood(48)	48	48	0	0	0	0	0	0	0	0	48		SMK-CNC	24	24	24	24	40 [20-64]	38 [21-60]	12/12	12/12	0 v 24	NO-DONOR-ID TEXT
+GSE4806	GPL571	blood: PBMC / leukocyte subsets	6	6		human cd3 positive t cells(6)	0	0	0	0	0	0	0	0	0	0	6		SMK-CNC	4	2	4	2			0/0	0/0	1 v 2	NO-DONOR-ID TEXT
+GSE48350	GPL570	brain: entorhinal cortex	54	54		entorhinal cortex(54)	54	54	0	0	0	0	0	0	0	0	0		AD-C	15	39	15	39	86 [76-94]	48 [20-99]	7/8	21/18		NO-DONOR-ID AGE-GAP
+GSE48350	GPL570	brain: hippocampus	62	62		hippocampus(62)	62	62	0	0	0	0	0	0	0	0	0		AD-C	19	43	19	43	85 [60-94]	69 [20-99]	9/10	23/20		NO-DONOR-ID AGE-GAP
+GSE48350	GPL570	brain: parietal / occipital / cingulate / insula	68	68		postcentral gyrus(43); post-central gyrus(25)	68	68	0	0	0	0	0	0	0	0	0		AD-C	25	43	25	43	86 [60-95]	69 [20-99]	10/15	23/20		NO-DONOR-ID AGE-GAP
+GSE48350	GPL570	brain: prefrontal / frontal cortex	69	69		superior frontal gyrus(69)	69	69	0	0	0	0	0	0	0	0	0		AD-C	21	48	21	48	88 [74-95]	68 [20-99]	7/14	24/24		NO-DONOR-ID AGE-GAP
+GSE52319	GPL10904	blood: PBMC / leukocyte subsets	261	80	participant id	cd14+ peripheral blood leukocytes(261)	261	261	0	0	0	0	261	0	261	261	0		SMK-CNC	7	73	13	248	59 [46-77]	52 [22-80]	10/3	94/154	5 v 42	REPEAT
+GSE5281	GPL570	brain: entorhinal cortex	23	23		entorhinal cortex(23)	23	23	0	0	0	0	0	0	13	0	0		AD-C	10	13	10	13	85 [78-97]	80 [63-102]	4/6	10/3		NO-DONOR-ID
+GSE5281	GPL570	brain: hippocampus	23	23		hippocampus(23)	23	23	0	0	0	0	0	0	14	0	0		AD-C	10	13	10	13	78 [70-88]	79 [63-102]	6/4	10/3		NO-DONOR-ID
+GSE5281	GPL570	brain: parietal / occipital / cingulate / insula	44	44		primary visual cortex(31); posterior cingulate(13)	44	44	0	0	0	0	0	0	26	0	0		AD-C	20	24	20	24	80 [68-95]	79 [63-102]	11/9	17/7		NO-DONOR-ID
+GSE5281	GPL570	brain: prefrontal / frontal cortex	34	34		superior frontal gyrus(34)	34	34	0	0	0	0	0	0	12	0	0		AD-C	23	11	23	11	79 [68-95]	79 [63-102]	13/10	7/4		NO-DONOR-ID
+GSE5281	GPL570	brain: temporal cortex	28	28		medial temporal gyrus(28)	28	28	0	0	0	0	0	0	16	0	0		AD-C	16	12	16	12	80 [68-90]	80 [63-102]	10/6	8/4		NO-DONOR-ID
+GSE53695	GPL10999	brain: other or unstated	6	6		brain(6)	0	0	0	0	0	0	0	0	0	0	0		AD-C	3	3	3	3			0/0	0/0		NO-DONOR-ID
+GSE53695	GPL16791	brain: other or unstated	10	10		brain(10)	0	0	0	0	0	0	0	0	0	0	0		AD-C	6	4	6	4			0/0	0/0		NO-DONOR-ID
+GSE53697	GPL16791	brain: other or unstated	17	17		brain(17)	0	0	0	0	0	0	0	0	0	0	0		AD-C	9	8	9	8			0/0	0/0		NO-DONOR-ID
+GSE53699	GPL10999	brain: other or unstated	6	6		brain(6)	0	0	0	0	0	0	0	0	0	0	0		AD-C	3	3	3	3			0/0	0/0		NO-DONOR-ID
+GSE53699	GPL16791	brain: other or unstated	27	27		brain(27)	0	0	0	0	0	0	0	0	0	0	0		AD-C	15	12	15	12			0/0	0/0		NO-DONOR-ID
+GSE54837	GPL570	blood: whole blood	226	226		blood(226)	226	226	0	0	0	0	0	0	0	0	90		SMK-CNC	84	6	84	6	63 [40-75]	66 [60-69]	55/29	2/4		NO-DONOR-ID TEXT
+GSE55962	GPL13667	blood: PBMC / leukocyte subsets	106	106		leukocyte(106)	106	106	0	0	0	0	0	0	0	0	0	COPD	SMK-CNC	66	40	66	40	50 [40-50]	45 [40-50]	36/30	20/20	42 v 40	STUDYFOCUS NO-DONOR-ID
+GSE56766	GPL570	blood: whole blood	206	206		whole blood(206)	0	0	0	0	0	0	0	0	0	0	67		SMK-CN	62	5	62	5			0/0	0/0		NO-DONOR-ID TEXT
+GSE56766	GPL570	blood: whole blood	206	206		whole blood(206)	0	0	0	0	0	0	0	0	0	0	67		SMK-EN	62	5	62	5			0/0	0/0		NO-DONOR-ID TEXT
+GSE56767	GPL570	blood: PBMC / leukocyte subsets	229	229		blood / t cell(154); blood / monocyte(75)	0	0	0	0	0	0	0	0	0	0	78		SMK-CN	71	7	71	7			0/0	0/0		NO-DONOR-ID TEXT
+GSE56767	GPL570	blood: PBMC / leukocyte subsets	229	229		blood / t cell(154); blood / monocyte(75)	0	0	0	0	0	0	0	0	0	0	78		SMK-EN	71	7	71	7			0/0	0/0		NO-DONOR-ID TEXT
+GSE56768	GPL570	blood: PBMC / leukocyte subsets	229	229		blood / t cell(154); blood / monocyte(75)	0	0	0	0	0	0	0	0	0	0	78		SMK-CN	71	7	71	7			0/0	0/0		NO-DONOR-ID TEXT
+GSE56768	GPL570	blood: PBMC / leukocyte subsets	229	229		blood / t cell(154); blood / monocyte(75)	0	0	0	0	0	0	0	0	0	0	78		SMK-EN	71	7	71	7			0/0	0/0		NO-DONOR-ID TEXT
+GSE56768	GPL570	blood: whole blood	206	206		whole blood(206)	0	0	0	0	0	0	0	0	0	0	67		SMK-CN	62	5	62	5			0/0	0/0		NO-DONOR-ID TEXT
+GSE56768	GPL570	blood: whole blood	206	206		whole blood(206)	0	0	0	0	0	0	0	0	0	0	67		SMK-EN	62	5	62	5			0/0	0/0		NO-DONOR-ID TEXT
+GSE57152	GPL16288	brain: temporal cortex	24	24		superior temporalis gyrus(21); inferior temporalis gyrus(2); medial temporalis gyrus(1)	0	0	0	0	0	0	0	0	0	0	0		AD-C	8	16	8	16			0/0	0/0		NO-DONOR-ID
+GSE60424	GPL15456	blood: PBMC / leukocyte subsets	100	100		neutrophils(20); monocytes(20); b-cells(20)	85	85	0	0	0	0	0	0	85	30	0		SMK-CNC	10	20	10	20	52 [52-52]	36 [35-36]	0/10	0/20		NO-DONOR-ID AGE-GAP
+GSE60424	GPL15456	blood: whole blood	34	34		whole blood(20); nk(14)	28	28	0	0	0	0	0	0	28	9	0		SMK-CNC	2	7	2	7	52 [52-52]	36 [35-36]	0/2	0/7		NO-DONOR-ID AGE-GAP
+GSE62699	GPL16384	brain: other or unstated	36	36		post mortem brain(36)	0	0	0	0	0	0	0	0	0	0	0		AD-C	18	18	18	18			0/0	0/0		NO-DONOR-ID
+GSE62699	GPL571	brain: other or unstated	36	36		post mortem brain(36)	0	0	0	0	0	0	0	0	0	0	0		AD-C	18	18	18	18			0/0	0/0		NO-DONOR-ID
+GSE63060	GPL6947	blood: whole blood	329	329		blood(329)	329	329	0	0	0	0	0	0	324	0	0		AD-C	145	104	145	104	76 [58-88]	73 [52-87]	46/99	42/62		NO-DONOR-ID
+GSE63060	GPL6947	blood: whole blood	329	329		blood(329)	329	329	0	0	0	0	0	0	324	0	0		AD-MCI	80	104	80	104	74 [63-90]	73 [52-87]	41/39	42/62		NO-DONOR-ID
+GSE63061	GPL10558	blood: whole blood	388	388		blood(388)	388	388	0	0	0	0	0	0	388	0	0		AD-C	139	134	139	134	79 [59-95]	74 [63-91]	54/85	53/81		NO-DONOR-ID
+GSE63061	GPL10558	blood: whole blood	388	388		blood(388)	388	388	0	0	0	0	0	0	388	0	0		AD-MCI	113	134	113	134	79 [57-100]	74 [63-91]	46/67	53/81		NO-DONOR-ID
+GSE63063	GPL10558	blood: whole blood	388	388		blood(388)	388	388	0	0	0	0	0	0	388	0	0		AD-C	139	134	139	134	79 [59-95]	74 [63-91]	54/85	53/81		NO-DONOR-ID
+GSE63063	GPL10558	blood: whole blood	388	388		blood(388)	388	388	0	0	0	0	0	0	388	0	0		AD-MCI	113	134	113	134	79 [57-100]	74 [63-91]	46/67	53/81		NO-DONOR-ID
+GSE63063	GPL6947	blood: whole blood	329	329		blood(329)	329	329	0	0	0	0	0	0	324	0	0		AD-C	145	104	145	104	76 [58-88]	73 [52-87]	46/99	42/62		NO-DONOR-ID
+GSE63063	GPL6947	blood: whole blood	329	329		blood(329)	329	329	0	0	0	0	0	0	324	0	0		AD-MCI	80	104	80	104	74 [63-90]	73 [52-87]	41/39	42/62		NO-DONOR-ID
+GSE64591	GPL18942	blood: plasma / serum (extracellular RNA)	200	200		plasma(200)	200	200	0	0	0	0	0	0	0	0	0		SMK-EN	149	51	149	51	61 [26-77]	62 [31-79]	136/13	21/30	149 v 51	NO-DONOR-ID
+GSE67333	GPL11154	brain: hippocampus	8	8		hippocampus(8)	8	8	0	0	0	0	0	0	0	0	0		AD-C	4	4	4	4	82 [82-87]	84 [77-90]	1/3	2/2		NO-DONOR-ID
+GSE6834	GPL4757	brain: temporal cortex	40	40		temporal cortex human brain(30); temporal neocortex human brain(10)	0	0	0	0	0	0	0	0	0	0	0		AD-C	10	10	10	10			0/0	0/0		NO-DONOR-ID
+GSE68549	GPL20148	blood: whole blood	48	48		blood(48)	48	48	0	0	0	0	0	0	0	0	0		SMK-CN	16	24	16	24	53 [24-77]	49 [25-87]	8/8	8/16		NO-DONOR-ID
+GSE68549	GPL20148	blood: whole blood	48	48		blood(48)	48	48	0	0	0	0	0	0	0	0	0		SMK-CF	16	8	16	8	53 [24-77]	66 [30-86]	8/8	8/0		NO-DONOR-ID
+GSE68549	GPL20148	blood: whole blood	48	48		blood(48)	48	48	0	0	0	0	0	0	0	0	0		SMK-EN	24	24	24	24	54 [24-86]	49 [25-87]	16/8	8/16		NO-DONOR-ID
+GSE68559	GPL20148	brain: amygdala	7	7		amygdala(7)	0	7	0	0	0	0	0	0	0	0	0		SMK-CNC	4	3	4	3			4/0	3/0		NO-DONOR-ID
+GSE68559	GPL20148	brain: cerebellum	7	7		cerebellum(7)	0	7	0	0	0	0	0	0	0	0	0		SMK-CNC	4	3	4	3			4/0	3/0		NO-DONOR-ID
+GSE68559	GPL20148	brain: hippocampus	7	7		hippocampus(7)	0	7	0	0	0	0	0	0	0	0	0		SMK-CNC	4	3	4	3			4/0	3/0		NO-DONOR-ID
+GSE68559	GPL20148	brain: parietal / occipital / cingulate / insula	7	7		ba24(7)	0	7	0	0	0	0	0	0	0	0	0		SMK-CNC	4	3	4	3			4/0	3/0		NO-DONOR-ID
+GSE68559	GPL20148	brain: prefrontal / frontal cortex	16	16		ba46(9); ba10(7)	0	16	0	0	0	0	0	0	0	0	0		SMK-CNC	8	8	8	8			8/0	8/0		NO-DONOR-ID
+GSE68559	GPL20148	brain: striatum (caudate, putamen)	7	7		posterior putamen(7)	0	7	0	0	0	0	0	0	0	0	0		SMK-CNC	4	3	4	3			4/0	3/0		NO-DONOR-ID
+GSE68559	GPL20148	brain: temporal cortex	7	7		ba22(7)	0	7	0	0	0	0	0	0	0	0	0		SMK-CNC	4	3	4	3			4/0	3/0		NO-DONOR-ID
+GSE69683	GPL13158	blood: whole blood	498	498		blood(498)	0	498	0	0	0	0	0	0	498	0	498		SMK-CNC	88	410	88	410			45/43	178/232		NO-DONOR-ID TEXT
+GSE69960	GPL18402	blood: whole blood	40	40		peripheral blood(40)	40	40	0	0	0	0	0	0	0	0	0		SMK-CN	28	12	28	12	23 [21-25]	24 [22-27]	28/0	12/0		NO-DONOR-ID
+GSE69960	GPL18402	blood: whole blood	40	40		peripheral blood(40)	40	40	0	0	0	0	0	0	0	0	0		SMK-EN	28	12	28	12	23 [21-25]	24 [22-27]	28/0	12/0		NO-DONOR-ID
+GSE71220	GPL11532	blood: whole blood	617	617		paxgene whole blood mrna(617)	617	617	0	0	0	0	0	0	0	0	0	COPD (statin use)	SMK-CN	131	27	131	27	65 [50-75]	61 [49-73]	90/41	16/11	91 v 27	STUDYFOCUS NO-DONOR-ID
+GSE71220	GPL11532	blood: whole blood	617	617		paxgene whole blood mrna(617)	617	617	0	0	0	0	0	0	0	0	0	COPD (statin use)	SMK-CF	131	459	131	459	65 [50-75]	64 [49-75]	90/41	302/157	91 v 344	STUDYFOCUS NO-DONOR-ID
+GSE71220	GPL11532	blood: whole blood	617	617		paxgene whole blood mrna(617)	617	617	0	0	0	0	0	0	0	0	0	COPD (statin use)	SMK-EN	590	27	590	27	64 [49-75]	61 [49-73]	392/198	16/11	435 v 27	STUDYFOCUS NO-DONOR-ID
+GSE73408	GPL11532	blood: whole blood	109	109		whole blood(109)	109	109	0	0	0	0	0	0	109	0	0	tuberculosis	SMK-CNC	34	75	34	75	48 [24-85]	42 [20-86]	25/9	41/34		STUDYFOCUS NO-DONOR-ID
+GSE84422	GPL570	brain: amygdala	51	51		amygdala(51)	51	51	51	0	51	0	0	0	51	0	0		AD-C	36	15	36	15	90 [72-102]	85 [64-102]	0/36	9/6		NO-DONOR-ID
+GSE84422	GPL570	brain: nucleus accumbens	51	51		nucleus accumbens(51)	51	51	51	0	51	0	0	0	51	0	0		AD-C	38	13	38	13	90 [72-102]	83 [62-102]	0/38	7/6		NO-DONOR-ID
+GSE84422	GPL96	brain: hippocampus	115	115		parahippocampal gyrus(60); hippocampus(55)	115	115	115	0	115	0	0	0	115	0	0		AD-C	89	26	89	26	88 [64-103]	82 [62-102]	20/69	12/14		NO-DONOR-ID
+GSE84422	GPL96	brain: other or unstated	49	49		precentral gyrus(49)	49	49	49	0	49	0	0	0	49	0	0		AD-C	44	5	44	5	89 [64-100]	86 [69-96]	12/32	2/3		NO-DONOR-ID
+GSE84422	GPL96	brain: parietal / occipital / cingulate / insula	220	220		anterior cingulate(59); posterior cingulate cortex(58); occipital visual cortex(53)	220	220	220	0	220	0	0	0	220	0	0		AD-C	166	54	166	54	89 [62-100]	84 [60-102]	46/120	23/31		NO-DONOR-ID
+GSE84422	GPL96	brain: prefrontal / frontal cortex	229	229		frontal pole(63); dorsolateral prefrontal cortex(57); prefrontal cortex(56)	229	229	229	0	229	0	0	0	229	0	0		AD-C	176	53	176	53	88 [62-100]	83 [60-102]	49/127	23/30		NO-DONOR-ID
+GSE84422	GPL96	brain: striatum (caudate, putamen)	104	104		caudate nucleus(52); putamen(52)	104	104	104	0	104	0	0	0	104	0	0		AD-C	84	20	84	20	88 [64-100]	85 [66-102]	22/62	7/13		NO-DONOR-ID
+GSE84422	GPL96	brain: temporal cortex	234	234		superior temporal gyrus(60); inferior temporal gyrus(58); middle temporal gyrus(58)	234	234	234	0	234	0	0	0	234	0	0		AD-C	178	56	178	56	89 [64-103]	85 [60-102]	47/131	23/33		NO-DONOR-ID
+GSE84422	GPL97	brain: hippocampus	115	115		parahippocampal gyrus(60); hippocampus(55)	115	115	115	0	115	0	0	0	115	0	0		AD-C	89	26	89	26	88 [64-103]	82 [62-102]	20/69	12/14		NO-DONOR-ID
+GSE84422	GPL97	brain: other or unstated	49	49		precentral gyrus(49)	49	49	49	0	49	0	0	0	49	0	0		AD-C	44	5	44	5	89 [64-100]	86 [69-96]	12/32	2/3		NO-DONOR-ID
+GSE84422	GPL97	brain: parietal / occipital / cingulate / insula	220	220		anterior cingulate(59); posterior cingulate cortex(58); occipital visual cortex(53)	220	220	220	0	220	0	0	0	220	0	0		AD-C	166	54	166	54	89 [62-100]	84 [60-102]	46/120	23/31		NO-DONOR-ID
+GSE84422	GPL97	brain: prefrontal / frontal cortex	229	229		frontal pole(63); dorsolateral prefrontal cortex(57); prefrontal cortex(56)	229	229	229	0	229	0	0	0	229	0	0		AD-C	176	53	176	53	88 [62-100]	83 [60-102]	49/127	23/30		NO-DONOR-ID
+GSE84422	GPL97	brain: striatum (caudate, putamen)	104	104		caudate nucleus(52); putamen(52)	104	104	104	0	104	0	0	0	104	0	0		AD-C	84	20	84	20	88 [64-100]	85 [66-102]	22/62	7/13		NO-DONOR-ID
+GSE84422	GPL97	brain: temporal cortex	234	234		superior temporal gyrus(60); inferior temporal gyrus(58); middle temporal gyrus(58)	234	234	234	0	234	0	0	0	234	0	0		AD-C	178	56	178	56	89 [64-103]	85 [60-102]	47/131	23/33		NO-DONOR-ID
+GSE85426	GPL14550	blood: whole blood	180	180		whole blood(180)	180	180	0	0	0	0	0	0	0	0	0		AD-C	90	90	90	90	77 [64-94]	76 [65-94]	45/45	47/43		NO-DONOR-ID
+GSE86434	GPL10558	blood: PBMC / leukocyte subsets	176	176		cd14(63); cd4(58); cd8(55)	176	176	0	0	0	0	0	0	0	0	0		SMK-CN	34	85	34	85	31 [19-56]	34 [18-62]	29/5	52/33	5 v 31	NO-DONOR-ID
+GSE86434	GPL10558	blood: PBMC / leukocyte subsets	176	176		cd14(63); cd4(58); cd8(55)	176	176	0	0	0	0	0	0	0	0	0		SMK-CF	34	48	34	48	31 [19-56]	35 [22-63]	29/5	24/24	5 v 8	NO-DONOR-ID
+GSE86434	GPL10558	blood: PBMC / leukocyte subsets	176	176		cd14(63); cd4(58); cd8(55)	176	176	0	0	0	0	0	0	0	0	0		SMK-CNC	34	6	34	6	31 [19-56]	38 [33-41]	29/5	6/0	5 v 6	NO-DONOR-ID
+GSE86434	GPL10558	blood: PBMC / leukocyte subsets	176	176		cd14(63); cd4(58); cd8(55)	176	176	0	0	0	0	0	0	0	0	0		SMK-EN	82	85	82	85	32 [19-63]	34 [18-62]	53/29	52/33	13 v 31	NO-DONOR-ID
+GSE87650	GPL10558	blood: PBMC / leukocyte subsets	176	176		cd14(63); cd4(58); cd8(55)	176	176	0	0	0	0	0	0	0	0	0		SMK-CN	34	85	34	85	31 [19-56]	34 [18-62]	29/5	52/33	5 v 31	NO-DONOR-ID
+GSE87650	GPL10558	blood: PBMC / leukocyte subsets	176	176		cd14(63); cd4(58); cd8(55)	176	176	0	0	0	0	0	0	0	0	0		SMK-CF	34	48	34	48	31 [19-56]	35 [22-63]	29/5	24/24	5 v 8	NO-DONOR-ID
+GSE87650	GPL10558	blood: PBMC / leukocyte subsets	176	176		cd14(63); cd4(58); cd8(55)	176	176	0	0	0	0	0	0	0	0	0		SMK-CNC	34	6	34	6	31 [19-56]	38 [33-41]	29/5	6/0	5 v 6	NO-DONOR-ID
+GSE87650	GPL10558	blood: PBMC / leukocyte subsets	176	176		cd14(63); cd4(58); cd8(55)	176	176	0	0	0	0	0	0	0	0	0		SMK-EN	82	85	82	85	32 [19-63]	34 [18-62]	53/29	52/33	13 v 31	NO-DONOR-ID
+GSE87650	GPL13534	blood: whole blood	449	440	patient_number	whole blood(384); wh blood(65)	449	449	0	0	0	0	0	0	0	0	0		SMK-CN	99	168	99	171	34 [18-78]	29 [17-79]	52/47	86/85	16 v 36	REPEAT
+GSE87650	GPL13534	blood: whole blood	449	440	patient_number	whole blood(384); wh blood(65)	449	449	0	0	0	0	0	0	0	0	0		SMK-CF	99	107	99	107	34 [18-78]	42 [20-79]	52/47	59/48	16 v 20	
+GSE87650	GPL13534	blood: whole blood	449	440	patient_number	whole blood(384); wh blood(65)	449	449	0	0	0	0	0	0	0	0	0		SMK-EN	206	168	206	171	38 [18-79]	29 [17-79]	111/95	86/85	36 v 36	REPEAT
+GSE95587	GPL16791	brain: temporal cortex	117	117	caseid	fusiform gyrus(117)	117	117	117	0	0	0	0	0	0	0	0		AD-C	84	33	84	33	87 [60-103]	82 [73-99]	42/42	23/10		
+GSE97476	GPL10904	blood: PBMC / leukocyte subsets	1905	1905		pbmcs_for_rna(280); pbmc_cd8(243); pbmc_cd14(242)	1880	1880	0	0	0	0	1745	0	1753	1753	0	rheumatoid arthritis (RA-MAP)	SMK-CN	454	616	454	616	53 [20-77]	50 [20-84]	135/319	105/511		STUDYFOCUS NO-DONOR-ID
+GSE97476	GPL10904	blood: PBMC / leukocyte subsets	1905	1905		pbmcs_for_rna(280); pbmc_cd8(243); pbmc_cd14(242)	1880	1880	0	0	0	0	1745	0	1753	1753	0	rheumatoid arthritis (RA-MAP)	SMK-CF	454	675	454	675	53 [20-77]	60 [24-84]	135/319	233/442		STUDYFOCUS NO-DONOR-ID
+GSE97476	GPL10904	blood: PBMC / leukocyte subsets	1905	1905		pbmcs_for_rna(280); pbmc_cd8(243); pbmc_cd14(242)	1880	1880	0	0	0	0	1745	0	1753	1753	0	rheumatoid arthritis (RA-MAP)	SMK-EN	1129	616	1129	616	57 [20-84]	50 [20-84]	368/761	105/511		STUDYFOCUS NO-DONOR-ID
+GSE97760	GPL16699	blood: whole blood	19	19		whole blood(19)	0	19	0	0	0	0	0	0	0	0	0		AD-C	9	10	9	10			0/9	0/10		NO-DONOR-ID
+GSE97810	GPL10904	blood: PBMC / leukocyte subsets	876	876		pbmcs_for_rna(247); pbmc_cd14(211); pbmc_cd8(211)	859	859	0	0	0	0	855	0	859	859	0	rheumatoid arthritis (RA-MAP)	SMK-CN	230	294	230	294	53 [20-77]	51 [20-84]	74/156	52/242		STUDYFOCUS NO-DONOR-ID
+GSE97810	GPL10904	blood: PBMC / leukocyte subsets	876	876		pbmcs_for_rna(247); pbmc_cd14(211); pbmc_cd8(211)	859	859	0	0	0	0	855	0	859	859	0	rheumatoid arthritis (RA-MAP)	SMK-CF	230	331	230	331	53 [20-77]	62 [24-84]	74/156	111/220		STUDYFOCUS NO-DONOR-ID
+GSE97810	GPL10904	blood: PBMC / leukocyte subsets	876	876		pbmcs_for_rna(247); pbmc_cd14(211); pbmc_cd8(211)	859	859	0	0	0	0	855	0	859	859	0	rheumatoid arthritis (RA-MAP)	SMK-EN	561	294	561	294	59 [20-84]	51 [20-84]	185/376	52/242		STUDYFOCUS NO-DONOR-ID
+GSE97948	GPL10904	blood: PBMC / leukocyte subsets	902	902		pbmcs for rna(229); pbmc cd8(225); pbmc cd14(224)	894	894	0	0	0	0	890	0	894	894	0	rheumatoid arthritis (RA-MAP)	SMK-CN	224	322	224	322	55 [20-77]	50 [20-84]	61/163	53/269		STUDYFOCUS NO-DONOR-ID
+GSE97948	GPL10904	blood: PBMC / leukocyte subsets	902	902		pbmcs for rna(229); pbmc cd8(225); pbmc cd14(224)	894	894	0	0	0	0	890	0	894	894	0	rheumatoid arthritis (RA-MAP)	SMK-CF	224	344	224	344	55 [20-77]	60 [24-84]	61/163	122/222		STUDYFOCUS NO-DONOR-ID
+GSE97948	GPL10904	blood: PBMC / leukocyte subsets	902	902		pbmcs for rna(229); pbmc cd8(225); pbmc cd14(224)	894	894	0	0	0	0	890	0	894	894	0	rheumatoid arthritis (RA-MAP)	SMK-EN	568	322	568	322	57 [20-84]	50 [20-84]	183/385	53/269		STUDYFOCUS NO-DONOR-ID

@@ -1,0 +1,17 @@
+Screen 2 sample audit, 2026-12-29 11:23 UTC
+records 681; read errors 15; samples 114875; cohort rows 550; overlap pairs 91
+  error E-GEOD-3790: ERROR <urlopen error [Errno 111] Connection refused>: https://www.ebi.ac.uk/biostudies/files/E-GEOD-3790/E
+  error E-GEOD-45547: ERROR <urlopen error [Errno 111] Connection refused>: https://www.ebi.ac.uk/biostudies/files/E-GEOD-45547/
+  error E-GEOD-85804: ERROR <urlopen error [Errno 111] Connection refused>: https://www.ebi.ac.uk/biostudies/files/E-GEOD-85804/
+  error E-MTAB-11222: ERROR <urlopen error [Errno 111] Connection refused>: https://www.ebi.ac.uk/biostudies/files/E-MTAB-11222/
+  error E-GEOD-53845: ERROR <urlopen error [Errno 111] Connection refused>: https://www.ebi.ac.uk/biostudies/files/E-GEOD-53845/
+  error E-GEOD-14543: ERROR <urlopen error [Errno 111] Connection refused>: https://www.ebi.ac.uk/biostudies/files/E-GEOD-14543/
+  error E-GEOD-20291: ERROR <urlopen error [Errno 111] Connection refused>: https://www.ebi.ac.uk/biostudies/files/E-GEOD-20291/
+  error E-GEOD-21137: ERROR <urlopen error [Errno 111] Connection refused>: https://www.ebi.ac.uk/biostudies/files/E-GEOD-21137/
+  error E-GEOD-49263: ERROR <urlopen error [Errno 111] Connection refused>: https://www.ebi.ac.uk/biostudies/files/E-GEOD-49263/
+  error E-GEOD-53197: ERROR <urlopen error [Errno 111] Connection refused>: https://www.ebi.ac.uk/biostudies/files/E-GEOD-53197/
+  error E-GEOD-53960: ERROR <urlopen error [Errno 111] Connection refused>: https://www.ebi.ac.uk/biostudies/files/E-GEOD-53960/
+  error E-GEOD-5698: ERROR <urlopen error [Errno 111] Connection refused>: https://www.ebi.ac.uk/biostudies/files/E-GEOD-5698/E
+  error E-GEOD-68820: ERROR <urlopen error [Errno 111] Connection refused>: https://www.ebi.ac.uk/biostudies/files/E-GEOD-68820/
+  error E-GEOD-19188: ERROR <urlopen error [Errno 111] Connection refused>: https://www.ebi.ac.uk/biostudies/files/E-GEOD-19188/
+  error E-GEOD-41368: ERROR <urlopen error [Errno 111] Connection refused>: https://www.ebi.ac.uk/biostudies/files/E-GEOD-41368/
