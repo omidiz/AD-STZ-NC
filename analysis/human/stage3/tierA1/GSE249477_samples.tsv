@@ -1,0 +1,63 @@
+gsm	title	platform_id	source_name_ch1	description	matrix_file
+GSM7948674	blood, Alzheimer's disease, 81y.o., male [DK22119_01 ]	GPL18573	blood	DK22119_01	GSE249477_series_matrix.txt.gz
+GSM7948675	blood, Alzheimer's disease, 80y.o., male [DK22119_02]	GPL18573	blood	DK22119_02	GSE249477_series_matrix.txt.gz
+GSM7948676	blood, Alzheimer's disease, 79y.o., female [DK22119_03]	GPL18573	blood	DK22119_03	GSE249477_series_matrix.txt.gz
+GSM7948677	blood, Alzheimer's disease, 80y.o., male [DK22119_04]	GPL18573	blood	DK22119_04	GSE249477_series_matrix.txt.gz
+GSM7948678	blood, Alzheimer's disease, 83y.o., female [DK22119_05]	GPL18573	blood	DK22119_05	GSE249477_series_matrix.txt.gz
+GSM7948679	blood, Alzheimer's disease, 90y.o., male [DK22119_06]	GPL18573	blood	DK22119_06	GSE249477_series_matrix.txt.gz
+GSM7948680	blood, Alzheimer's disease, 91y.o., female [DK22119_07]	GPL18573	blood	DK22119_07	GSE249477_series_matrix.txt.gz
+GSM7948681	blood, Alzheimer's disease, 91y.o., female [DK22119_08]	GPL18573	blood	DK22119_08	GSE249477_series_matrix.txt.gz
+GSM7948682	blood, Alzheimer's disease, 79y.o., female [DK22119_09]	GPL18573	blood	DK22119_09	GSE249477_series_matrix.txt.gz
+GSM7948683	blood, Alzheimer's disease, 83y.o., male [DK22119_10]	GPL18573	blood	DK22119_10	GSE249477_series_matrix.txt.gz
+GSM7948684	blood, Alzheimer's disease, 82y.o., male [DK22119_11]	GPL18573	blood	DK22119_11	GSE249477_series_matrix.txt.gz
+GSM7948685	blood, Alzheimer's disease, 87y.o., male [DK22119_12]	GPL18573	blood	DK22119_12	GSE249477_series_matrix.txt.gz
+GSM7948686	blood, Alzheimer's disease, 88y.o., female [DK22119_13]	GPL18573	blood	DK22119_13	GSE249477_series_matrix.txt.gz
+GSM7948687	blood, Alzheimer's disease, 83y.o., female [DK22119_14]	GPL18573	blood	DK22119_14	GSE249477_series_matrix.txt.gz
+GSM7948688	blood, Alzheimer's disease, 83y.o., male [DK22119_15]	GPL18573	blood	DK22119_15	GSE249477_series_matrix.txt.gz
+GSM7948689	blood, Alzheimer's disease, 90y.o., female [DK22119_16]	GPL18573	blood	DK22119_16	GSE249477_series_matrix.txt.gz
+GSM7948690	blood, Alzheimer's disease, 93y.o., female [DK22119_17]	GPL18573	blood	DK22119_17	GSE249477_series_matrix.txt.gz
+GSM7948691	blood, Alzheimer's disease, 81y.o., male [DK22119_18]	GPL18573	blood	DK22119_18	GSE249477_series_matrix.txt.gz
+GSM7948692	blood, Alzheimer's disease, 85y.o., female [DK22119_19]	GPL18573	blood	DK22119_19	GSE249477_series_matrix.txt.gz
+GSM7948693	blood, Alzheimer's disease, 80y.o., male [DK22119_20]	GPL18573	blood	DK22119_20	GSE249477_series_matrix.txt.gz
+GSM7948694	blood, Alzheimer's disease, 80y.o., male [DK22119_21]	GPL18573	blood	DK22119_21	GSE249477_series_matrix.txt.gz
+GSM7948695	blood, mild cognitive impairment due to Alzheimer's disease, 75y.o., male [DK22119_22]	GPL18573	blood	DK22119_22	GSE249477_series_matrix.txt.gz
+GSM7948696	blood, mild cognitive impairment due to Alzheimer's disease, 90y.o., female [DK22119_23]	GPL18573	blood	DK22119_23	GSE249477_series_matrix.txt.gz
+GSM7948697	blood, mild cognitive impairment due to Alzheimer's disease, 82y.o., female [DK22119_24]	GPL18573	blood	DK22119_24	GSE249477_series_matrix.txt.gz
+GSM7948698	blood, mild cognitive impairment due to Alzheimer's disease, 85y.o., female [DK22119_25]	GPL18573	blood	DK22119_25	GSE249477_series_matrix.txt.gz
+GSM7948699	blood, mild cognitive impairment due to Alzheimer's disease, 85y.o., female [DK22119_26]	GPL18573	blood	DK22119_26	GSE249477_series_matrix.txt.gz
+GSM7948700	blood, mild cognitive impairment due to Alzheimer's disease, 87y.o., female [DK22119_27]	GPL18573	blood	DK22119_27	GSE249477_series_matrix.txt.gz
+GSM7948701	blood, mild cognitive impairment due to Alzheimer's disease, 82y.o., male [DK22119_28]	GPL18573	blood	DK22119_28	GSE249477_series_matrix.txt.gz
+GSM7948702	blood, mild cognitive impairment due to Alzheimer's disease, 83y.o., female [DK22119_29]	GPL18573	blood	DK22119_29	GSE249477_series_matrix.txt.gz
+GSM7948703	blood, mild cognitive impairment due to Alzheimer's disease, 80y.o., female [DK22119_30]	GPL18573	blood	DK22119_30	GSE249477_series_matrix.txt.gz
+GSM7948704	blood, mild cognitive impairment due to Alzheimer's disease, 86y.o., female [DK22119_31]	GPL18573	blood	DK22119_31	GSE249477_series_matrix.txt.gz
+GSM7948705	blood, mild cognitive impairment due to Alzheimer's disease, 82y.o., male [DK22119_32]	GPL18573	blood	DK22119_32	GSE249477_series_matrix.txt.gz
+GSM7948706	blood, mild cognitive impairment due to Alzheimer's disease, 76y.o., female [DK22119_33]	GPL18573	blood	DK22119_33	GSE249477_series_matrix.txt.gz
+GSM7948707	blood, mild cognitive impairment due to Alzheimer's disease, 73y.o., male [DK22119_34]	GPL18573	blood	DK22119_34	GSE249477_series_matrix.txt.gz
+GSM7948708	blood, mild cognitive impairment due to Alzheimer's disease, 77y.o., male [DK22119_35]	GPL18573	blood	DK22119_35	GSE249477_series_matrix.txt.gz
+GSM7948709	blood, mild cognitive impairment due to Alzheimer's disease, 87y.o., female [DK22119_36]	GPL18573	blood	DK22119_36	GSE249477_series_matrix.txt.gz
+GSM7948710	blood, mild cognitive impairment due to Alzheimer's disease, 80y.o., male [DK22119_37]	GPL18573	blood	DK22119_37	GSE249477_series_matrix.txt.gz
+GSM7948711	blood, mild cognitive impairment due to Alzheimer's disease, 89y.o., female [DK22119_38]	GPL18573	blood	DK22119_38	GSE249477_series_matrix.txt.gz
+GSM7948712	blood, mild cognitive impairment due to Alzheimer's disease, 83y.o., male [DK22119_40]	GPL18573	blood	DK22119_40	GSE249477_series_matrix.txt.gz
+GSM7948713	blood, mild cognitive impairment due to Alzheimer's disease, 79y.o., female [DK22119_41]	GPL18573	blood	DK22119_41	GSE249477_series_matrix.txt.gz
+GSM7948714	blood, mild cognitive impairment due to Alzheimer's disease, 90y.o., male [DK22119_42]	GPL18573	blood	DK22119_42	GSE249477_series_matrix.txt.gz
+GSM7948715	blood, cognitively normal control, 80y.o., male [DK22119_43]	GPL18573	blood	DK22119_43	GSE249477_series_matrix.txt.gz
+GSM7948716	blood, cognitively normal control, 81y.o., female [DK22119_44]	GPL18573	blood	DK22119_44	GSE249477_series_matrix.txt.gz
+GSM7948717	blood, cognitively normal control, 82y.o., male [DK22119_45]	GPL18573	blood	DK22119_45	GSE249477_series_matrix.txt.gz
+GSM7948718	blood, cognitively normal control, 79y.o., female [DK22119_46]	GPL18573	blood	DK22119_46	GSE249477_series_matrix.txt.gz
+GSM7948719	blood, cognitively normal control, 83y.o., female [DK22119_47]	GPL18573	blood	DK22119_47	GSE249477_series_matrix.txt.gz
+GSM7948720	blood, cognitively normal control, 90y.o., male [DK22119_48]	GPL18573	blood	DK22119_48	GSE249477_series_matrix.txt.gz
+GSM7948721	blood, cognitively normal control, 78y.o., male [DK22119_49]	GPL18573	blood	DK22119_49	GSE249477_series_matrix.txt.gz
+GSM7948722	blood, cognitively normal control, 83y.o., female [DK22119_50]	GPL18573	blood	DK22119_50	GSE249477_series_matrix.txt.gz
+GSM7948723	blood, cognitively normal control, 80y.o., male [DK22119_51]	GPL18573	blood	DK22119_51	GSE249477_series_matrix.txt.gz
+GSM7948724	blood, cognitively normal control, 87y.o., female [DK22119_52]	GPL18573	blood	DK22119_52	GSE249477_series_matrix.txt.gz
+GSM7948725	blood, cognitively normal control, 89y.o., female [DK22119_53]	GPL18573	blood	DK22119_53	GSE249477_series_matrix.txt.gz
+GSM7948726	blood, cognitively normal control, 88y.o., female [DK22119_54]	GPL18573	blood	DK22119_54	GSE249477_series_matrix.txt.gz
+GSM7948727	blood, cognitively normal control, 85y.o., female [DK22119_55]	GPL18573	blood	DK22119_55	GSE249477_series_matrix.txt.gz
+GSM7948728	blood, cognitively normal control, 76y.o., male [DK22119_56]	GPL18573	blood	DK22119_56	GSE249477_series_matrix.txt.gz
+GSM7948729	blood, cognitively normal control, 84y.o., male [DK22119_57]	GPL18573	blood	DK22119_57	GSE249477_series_matrix.txt.gz
+GSM7948730	blood, cognitively normal control, 86y.o., male [DK22119_58]	GPL18573	blood	DK22119_58	GSE249477_series_matrix.txt.gz
+GSM7948731	blood, cognitively normal control, 76y.o., male [DK22119_59]	GPL18573	blood	DK22119_59	GSE249477_series_matrix.txt.gz
+GSM7948732	blood, cognitively normal control, 85y.o., female [DK22119_60]	GPL18573	blood	DK22119_60	GSE249477_series_matrix.txt.gz
+GSM7948733	blood, cognitively normal control, 92y.o., male [DK22119_61]	GPL18573	blood	DK22119_61	GSE249477_series_matrix.txt.gz
+GSM7948734	blood, cognitively normal control, 87y.o., female [DK22119_62]	GPL18573	blood	DK22119_62	GSE249477_series_matrix.txt.gz
+GSM7948735	blood, cognitively normal control, 89y.o., female [DK22119_63]	GPL18573	blood	DK22119_63	GSE249477_series_matrix.txt.gz

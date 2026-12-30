@@ -1,4 +1,4 @@
-GSE34198 method illumina_neqc (2026-12-30 15:43:43 UTC) 
+GSE34198 method illumina_neqc (2026-12-30 16:09:05 UTC) 
 series matrix: 1 file(s), 97 samples; platforms GPL6102 
 --- GSE34198_non-normalized.txt.gz (59.4 MB): first lines 
   # GEOarchive matrix file. 
@@ -7,4 +7,4 @@ series matrix: 1 file(s), 97 samples; platforms GPL6102
 skipped 1 comment line(s) 
 file columns: 389; id column 'ID_REF'; numeric 388 (detection 97, values 97) 
 neqc (normexp with detection p-values, quantile, log2) 
-columns matched to GSM: 0 of 97; unmatched e.g. C198.AVG_Signal, C204.AVG_Signal, C209.AVG_Signal, C124dup.AVG_Signal, C110.AVG_Signal 
+columns matched to GSM: 97 of 97 
