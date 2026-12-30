@@ -1,4 +1,4 @@
-GSE15289 method abi_quantile (2026-12-30 13:22:48 UTC) 
+GSE15289 method abi_quantile (2026-12-30 13:47:50 UTC) 
 series matrix: 1 file(s), 286 samples; platforms GPL2986 
 --- GSE15289_raw.txt (74.7 MB): first lines 
   ProbeID	NWbAB_ 1	NWbAB_ 2	NWbAB_ 3	NWbAB_ 4	NWbAB_ 5	NWbAB_ 6	NWbAB_ 7	NWbAB_ 8	NWbAB_ 9	NWbAB_ 10	NWbAB_ 11	NWbAB_ 12	NWbAB_ 13	NWbAB_ 14	NWbAB_ 15	NWbAB_ 16	NWbAB_ 17	NWbAB_ 18	NWbAB_ 19	NWbAB_ 20	NWbAB_ 21	NWbAB_ 22	NWbAB_ 23	NWbAB_ 24	NWbAB_ 25	NWbAB_ 26	NWbAB_ 27	NWbAB_ 28	NWbAB_ 29	NWbAB_ 30	NWbAB_ 31	NWbAB_ 32	NWbAB_ 33	NWbAB_ 34	NWbAB_ 35	NWbAB_ 36	NWbAB_ 37	NWbAB_ 38	NWbAB_ 39	NWbAB_ 40	N 
@@ -10,6 +10,7 @@ columns matched to GSM: 286 of 304; unmatched e.g. NWbAB_ 1, NWbAB_ 2, NWbAB_ 3,
 v the series-matrix values: 286 samples, 16185 features; Spearman r median 1, min 1; samples with r < 0.5: 0 
 GPL2986: symbols from column 'Gene Symbol' (32310 of 32878 rows) 
 features with a symbol: 32310 of 32878 
+no XIST probe: sex from the Y genes alone (2 clusters); separation 2.9 pooled SD: too weak, sex not predicted 
 sex check: metadata sex for 0 samples; mismatches 0 
 PCA on the 2000 most variable features (label-free): variance explained PC1-5 9.5 7.6 6.2 4.1 2.8 % 
 correlation outliers (flag only, no removal): 1 

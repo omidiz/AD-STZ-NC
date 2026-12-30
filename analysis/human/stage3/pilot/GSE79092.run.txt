@@ -1,7 +1,7 @@
   get GSE79092_GA_JITW_Matrix_Raw.txt.gz
   get GSE79092_series_matrix.txt.gz
 GSE79092: 2 files
-GSE79092 method illumina_neqc (2026-12-30 13:21:50 UTC) 
+GSE79092 method illumina_neqc (2026-12-30 13:47:49 UTC) 
 series matrix: 1 file(s), 106 samples; platforms GPL10904 
 --- GSE79092_GA_JITW_Matrix_Raw.txt.gz (20.5 MB): first lines 
   ID_REF	10010265114_A.AVG_Signal	10010265114_B.AVG_Signal	10010265114_C.AVG_Signal	10010265114_D.AVG_Signal	10010265114_E.AVG_Signal	10010265114_F.AVG_Signal	10010265114_G.AVG_Signal	10010265114_H.AVG_Signal	10010265114_I.AVG_Signal	10010265114_J.AVG_Signal	10010265114_L.AVG_Signal	10011068017_A.AVG_Signal	10011068017_B.AVG_Signal	10011068017_C.AVG_Signal	10011068017_D.AVG_Signal	10011068017_E.AVG_ 
@@ -12,7 +12,14 @@ FLAG NO-DETECTION: no detection p-values and no control probes in the file: neqc
 columns matched to GSM: 106 of 106 
 series-matrix values: no shared features or samples (0, 106) 
 GPL10904: symbols from column 'ORF' (34603 of 34695 rows) 
-Error in .testForValidKeys(x, keys, keytype, fks) : 
-  None of the keys entered are valid keys for 'SYMBOL'. Please use the keys method to see a listing of valid arguments.
-Calls: [ ... select -> .select -> testSelectArgs -> .testForValidKeys
-Execution halted
+Illumina probe ids, but the platform table is not by probe: symbols from GPL10558 (HumanHT-12 v4, ILMN ids) 
+GPL10558: symbols from column 'ILMN_Gene' (47323 of 48107 rows) 
+features with a symbol: 47286 of 47286 
+sex check: metadata sex for 0 samples; mismatches 0 
+PCA on the 2000 most variable features (label-free): variance explained PC1-5 39.8 10.6 8 4.6 3.7 % 
+correlation outliers (flag only, no removal): 7 
+panel blood: genes found 11; median score 0.09 
+panel brain: genes found 12; median score -0.05 
+panel choroid_plexus: genes found 16; median score 0.01 
+panel ieg: genes found 13; median score -0.01 
+written: 47286 features x 106 samples (log2) 

@@ -1,11 +1,11 @@
   get GSE23323_RAW.tar
   get GSE23323_series_matrix.txt.gz
 GSE23323: 2 files
-GSE23323 method imagene2 (2026-12-30 13:21:59 UTC) 
+GSE23323 method imagene2 (2026-12-30 13:47:58 UTC) 
 series matrix: 1 file(s), 44 samples; platforms GPL6480 
 RAW.tar: 88 files; types txt.gz 
 --- GSM572478_12956-B_pp-2_S_532.txt.gz (4.4 MB): first lines 
   Begin Header 
   	version	7.0.0 
-Error: all(file.exists(r)) is not TRUE
+Error: no 635 file for: GSM572517_12971-C_pp-L0_NS_532.txt.gz
 Execution halted

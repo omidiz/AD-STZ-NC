@@ -1,4 +1,4 @@
-GSE15289 method abi_quantile (2026-12-30 13:22:48 UTC) 
+GSE15289 method abi_quantile (2026-12-30 13:47:50 UTC) 
 series matrix: 1 file(s), 286 samples; platforms GPL2986 
 --- GSE15289_raw.txt (74.7 MB): first lines 
   ProbeID	NWbAB_ 1	NWbAB_ 2	NWbAB_ 3	NWbAB_ 4	NWbAB_ 5	NWbAB_ 6	NWbAB_ 7	NWbAB_ 8	NWbAB_ 9	NWbAB_ 10	NWbAB_ 11	NWbAB_ 12	NWbAB_ 13	NWbAB_ 14	NWbAB_ 15	NWbAB_ 16	NWbAB_ 17	NWbAB_ 18	NWbAB_ 19	NWbAB_ 20	NWbAB_ 21	NWbAB_ 22	NWbAB_ 23	NWbAB_ 24	NWbAB_ 25	NWbAB_ 26	NWbAB_ 27	NWbAB_ 28	NWbAB_ 29	NWbAB_ 30	NWbAB_ 31	NWbAB_ 32	NWbAB_ 33	NWbAB_ 34	NWbAB_ 35	NWbAB_ 36	NWbAB_ 37	NWbAB_ 38	NWbAB_ 39	NWbAB_ 40	N 
@@ -10,6 +10,7 @@ columns matched to GSM: 286 of 304; unmatched e.g. NWbAB_ 1, NWbAB_ 2, NWbAB_ 3,
 v the series-matrix values: 286 samples, 16185 features; Spearman r median 1, min 1; samples with r < 0.5: 0 
 GPL2986: symbols from column 'Gene Symbol' (32310 of 32878 rows) 
 features with a symbol: 32310 of 32878 
+no XIST probe: sex from the Y genes alone (2 clusters); separation 2.9 pooled SD: too weak, sex not predicted 
 sex check: metadata sex for 0 samples; mismatches 0 
 PCA on the 2000 most variable features (label-free): variance explained PC1-5 9.5 7.6 6.2 4.1 2.8 % 
 correlation outliers (flag only, no removal): 1 
@@ -34,7 +35,7 @@ panel brain: genes found 15; median score -0.02
 panel choroid_plexus: genes found 11; median score -0.03 
 panel ieg: genes found 17; median score 0.01 
 written: 22277 features x 162 samples (log2) 
-GSE23323 method imagene2 (2026-12-30 13:21:59 UTC) 
+GSE23323 method imagene2 (2026-12-30 13:47:58 UTC) 
 series matrix: 1 file(s), 44 samples; platforms GPL6480 
 RAW.tar: 88 files; types txt.gz 
 --- GSM572478_12956-B_pp-2_S_532.txt.gz (4.4 MB): first lines 
@@ -101,7 +102,7 @@ panel brain: genes found 6; median score 0.02
 panel choroid_plexus: genes found 8; median score -0.15 
 panel ieg: genes found 11; median score -0.07 
 written: 61125 features x 194 samples (counts) 
-GSE30272 method twocol_generic (2026-12-30 13:25:43 UTC) 
+GSE30272 method twocol_generic (2026-12-30 13:48:30 UTC) 
 series matrix: 1 file(s), 269 samples; platforms GPL4611 
 RAW.tar: 269 files; types txt.gz 
 --- GSM749899.txt.gz (4.1 MB): first lines 
@@ -109,6 +110,20 @@ RAW.tar: 269 files; types txt.gz
   24	1	1	1	345	211	358	224	1050649	20306.1	7604.6	1338.3	1.0000	294.9	11.3	345	211	358	224	1170579	22601.3	7630.5	2236.6	1.0000	351.2	6.4	51	1.0000	0.7422	1.0	99.0	0.2802	3.6132	1.2105	0.2698	1	"actin, beta"	hCP000024	HEEBO-001-CTRL1A24	0	1	ACTB	60-0.0 
 GPL4611: symbols from column 'Gene_Symbol' (39725 of 49152 rows) 
 probe ids from column 'PlatePos' (100% in the platform table) 
+sample channel dye: Cy3 269; the reference channel is not a sample (protocol 8.1) 
+two-colour: normexp (offset 50) + within-array loess; log2(sample/reference); 48672 probes x 269 arrays 
+v the series-matrix values: 269 samples, 30151 features; Spearman r median -0.953, min -0.996; samples with r < 0.5: 269 
+GPL4611: symbols from column 'Gene_Symbol' (39725 of 49152 rows) 
+features with a symbol: 39449 of 48672 
+no XIST probe: sex from the Y genes alone (2 clusters); separation 6.8 pooled SD 
+sex check: metadata sex for 160 samples; mismatches 112 
+PCA on the 2000 most variable features (label-free): variance explained PC1-5 59.9 10.1 4.2 3.3 2.6 % 
+correlation outliers (flag only, no removal): 0 
+panel blood: genes found 52; median score 0.1 
+panel brain: genes found 21; median score -0.16 
+panel choroid_plexus: genes found 14; median score 0.02 
+panel ieg: genes found 17; median score 0.02 
+written: 48672 features x 269 samples (log2) 
 GSE33000 method series_ratio_log10 (2026-12-30 13:23:32 UTC) 
 series matrix: 1 file(s), 624 samples; platforms GPL4372 
 FLAG PROCESSED: series-matrix log10 ratios v the common pool, multiplied by log2(10); 39280 features x 624 samples 
@@ -125,7 +140,7 @@ panel brain: genes found 9; median score 0.03
 panel choroid_plexus: genes found 15; median score -0.07 
 panel ieg: genes found 12; median score -0.09 
 written: 39280 features x 624 samples (log2) 
-GSE79092 method illumina_neqc (2026-12-30 13:21:50 UTC) 
+GSE79092 method illumina_neqc (2026-12-30 13:47:49 UTC) 
 series matrix: 1 file(s), 106 samples; platforms GPL10904 
 --- GSE79092_GA_JITW_Matrix_Raw.txt.gz (20.5 MB): first lines 
   ID_REF	10010265114_A.AVG_Signal	10010265114_B.AVG_Signal	10010265114_C.AVG_Signal	10010265114_D.AVG_Signal	10010265114_E.AVG_Signal	10010265114_F.AVG_Signal	10010265114_G.AVG_Signal	10010265114_H.AVG_Signal	10010265114_I.AVG_Signal	10010265114_J.AVG_Signal	10010265114_L.AVG_Signal	10011068017_A.AVG_Signal	10011068017_B.AVG_Signal	10011068017_C.AVG_Signal	10011068017_D.AVG_Signal	10011068017_E.AVG_ 
@@ -136,3 +151,14 @@ FLAG NO-DETECTION: no detection p-values and no control probes in the file: neqc
 columns matched to GSM: 106 of 106 
 series-matrix values: no shared features or samples (0, 106) 
 GPL10904: symbols from column 'ORF' (34603 of 34695 rows) 
+Illumina probe ids, but the platform table is not by probe: symbols from GPL10558 (HumanHT-12 v4, ILMN ids) 
+GPL10558: symbols from column 'ILMN_Gene' (47323 of 48107 rows) 
+features with a symbol: 47286 of 47286 
+sex check: metadata sex for 0 samples; mismatches 0 
+PCA on the 2000 most variable features (label-free): variance explained PC1-5 39.8 10.6 8 4.6 3.7 % 
+correlation outliers (flag only, no removal): 7 
+panel blood: genes found 11; median score 0.09 
+panel brain: genes found 12; median score -0.05 
+panel choroid_plexus: genes found 16; median score 0.01 
+panel ieg: genes found 13; median score -0.01 
+written: 47286 features x 106 samples (log2) 
