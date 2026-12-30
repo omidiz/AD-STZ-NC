@@ -1,12 +1,14 @@
   get GSE221911_Illumina_raw_read_count_177_pt.xlsx
   get GSE221911_series_matrix.txt.gz
 GSE221911: 2 files
-GSE221911 method counts (2026-12-30 14:50:32 UTC) 
+GSE221911 method counts (2026-12-30 15:46:37 UTC) 
 series matrix: 1 file(s), 177 samples; platforms GPL18573 
---- GSE221911_Illumina_raw_read_count_177_pt.xlsx (22 MB): first lines 
-  PK 
-Error in substr(x, 1, 400) : 
-  invalid multibyte string at '<97>Fm<e2><ef><fb><d9><8d><3d><1c><6f><6a><93><ad><21><a0><76><b6><64><fd><a2><c7><32><b0><d2><29><6d><17><25><fb><98><bd><e4><0f><2c><c3><28><ac><12><c6><59><28><d9><16><90><8d><47><b7><37><c3><d9><d6><03><66><14><6d><b1><64><55><8c><fe><91><73><94><15><d4><02><0b><e7><c1><d2><ce><dc><85><5a><44><7a>'
-Calls: peek -> say -> paste0 -> substr
-In addition: There were 41 warnings (use warnings() to see them)
+--- GSE221911_Illumina_raw_read_count_177_pt.xlsx (22 MB): Excel file 
+New names:
+• `` -> `...1`
+file columns: 179; id column '...1'; numeric 177 (detection 0, values 177) 
+author counts kept as counts 
+columns matched to GSM: 0 of 177; unmatched e.g. IN390, IN381, IN415, IN417, IN434 
+Error in match_cols(colnames(E)) : 
+  no column matched a GSM: read the sample names by hand
 Execution halted

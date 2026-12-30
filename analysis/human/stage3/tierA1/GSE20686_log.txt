@@ -1,9 +1,22 @@
-GSE20686 method agilent_auto (2026-12-30 14:45:37 UTC) 
+GSE20686 method agilent_auto (2026-12-30 15:45:36 UTC) 
 series matrix: 1 file(s), 393 samples; platforms GPL4133 
 RAW.tar: 394 files; types txt.gz 
 Agilent format: Feature Extraction, channels 1 -> method agilent1 
 RAW.tar: 394 files; types txt.gz 
---- GPL4133_old_annotations.txt.gz (7.3 MB): first lines 
-  ^PLATFORM = GPL4133 
-  #ID = Agilent feature number 
-  #COL = Column 
+--- GSM518638_US45102978_251485018376_S01_GE1-v5_95_Feb07_1_1.txt.gz (9.3 MB): first lines 
+  TYPE	text	text	text	text	integer	float	float	text	text	text	integer	integer	integer	integer	float	float	float	float	float	float	text	text	text	text	text	text	text	text	text	text	text	integer	integer	text	integer	integer	integer	float	float	float	float	float	integer	integer	float	integer	float	float	float	float	text	integer	integer	float	float	integer	float	float	float	float	float	float	float	integ 
+  FEPARAMS	Protocol_Name	Protocol_date	Scan_Date	Scan_ScannerName	Scan_NumChannels	Scan_MicronsPerPixelX	Scan_MicronsPerPixelY	Scan_OriginalGUID	Grid_Name	Grid_Date	Grid_NumSubGridRows	Grid_NumSubGridCols	Grid_NumRows	Grid_NumCols	Grid_RowSpacing	Grid_ColSpacing	Grid_OffsetX	Grid_OffsetY	Grid_NomSpotWidth	Grid_NomSpotHeight	Grid_GenomicBuild	FeatureExtractor_Barcode	FeatureExtractor_ScanFileName	Fea 
+  DATA	GE1-v5_95_Feb07 (Read Only)	07-Feb-2007 17:05	06-20-2007 13:46:27	Agilent Technologies Scanner G2505B US45102978	1	5	5	330d3b2d-7077-41f8-b6f5-5a68d18ddfdc	014850_D_F_20060807	07-Aug-2006 00:00	1	1	532	85	73.3235	63.5	0	36.6617	65	65	hg17:NCBI35:May2004	251485018376_1_1	D:\Microarray Data\Cardio DX 0607\CDX 9  10\\US45102978_251485018376_S01_H.tif	US45102978_251485018376_S01_H	014850_D_F_2006 
+Agilent single colour: normexp + quantile; 41000 probes x 393 arrays 
+series-matrix values: no shared features or samples (0, 393) 
+GPL4133: symbols from column 'GENE_SYMBOL' (32696 of 45220 rows) 
+no symbols from org.Hs.eg.db (SYMBOL) 
+features with a symbol: 0 of 41000 
+sex check: metadata sex for 198 samples; mismatches 0 
+PCA on the 2000 most variable features (label-free): variance explained PC1-5 63 12.7 3.7 1.9 1.5 % 
+correlation outliers (flag only, no removal): 0 
+panel blood: genes found 0; median score NA 
+panel brain: genes found 0; median score NA 
+panel choroid_plexus: genes found 0; median score NA 
+panel ieg: genes found 0; median score NA 
+written: 41000 features x 393 samples (log2) 
