@@ -1,11 +1,11 @@
 merged 4 parts: 2054 series
-H0 feasibility, run 2026-12-29 12:13 UTC
+H0 feasibility, run 2026-12-30 09:15 UTC
 series read: 2054 of 2054 (errors: 0); human samples: 176618
 series with a smoking field: 501
-series x tissue with >= 2 current and >= 2 non/never smokers: brain 79, blood 206
+series x tissue with >= 2 current and >= 2 non/never smokers: brain 80, blood 206
   of these with >= 20 per group: brain 10, blood 67
-series x tissue with >= 2 AD and >= 2 controls: brain 211, blood 69
-  of these with >= 20 per group: brain 42, blood 37
+series x tissue with >= 2 AD and >= 2 controls: brain 207, blood 69
+  of these with >= 20 per group: brain 44, blood 37
 
 
-Written: /kaggle/temp/AD-STZ-NC/analysis/human/H0_streams.tsv, H0_series.tsv.gz (2054 series), H0_samples.tsv.gz (176618 rows), H0_cells.tsv.gz, H0_fields.tsv.gz, H0_gate_smoking.tsv (285 rows), H0_gate_AD.tsv (280 rows), H0_summary.txt
+Written: /kaggle/temp/AD-STZ-NC/analysis/human/H0_streams.tsv, H0_series.tsv.gz (2054 series), H0_samples.tsv.gz (176618 rows), H0_cells.tsv.gz, H0_fields.tsv.gz, H0_gate_smoking.tsv (286 rows), H0_gate_AD.tsv (276 rows), H0_summary.txt

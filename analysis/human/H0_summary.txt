@@ -1,10 +1,10 @@
-H0 feasibility, run 2026-12-29 12:13 UTC
+H0 feasibility, run 2026-12-30 09:15 UTC
 series read: 2054 of 2054 (errors: 0); human samples: 176618
 series with a smoking field: 501
-series x tissue with >= 2 current and >= 2 non/never smokers: brain 79, blood 206
+series x tissue with >= 2 current and >= 2 non/never smokers: brain 80, blood 206
   of these with >= 20 per group: brain 10, blood 67
-series x tissue with >= 2 AD and >= 2 controls: brain 211, blood 69
-  of these with >= 20 per group: brain 42, blood 37
+series x tissue with >= 2 AD and >= 2 controls: brain 207, blood 69
+  of these with >= 20 per group: brain 44, blood 37
 
 brain, smoking (largest smaller group first):
   GSE30272 GPL4611 | postmortem dorsolateral prefrontal cor | current 60, never 171, non 34, former 2, ever 0 | Temporal Dynamics and Genetic Control of Transcription in th
@@ -17,6 +17,7 @@ brain, smoking (largest smaller group first):
   GSE254293 GPL21145 | postmortem brain | current 43, never 30, non 0, former 15, ever 0 | 
   GSE137364 GPL11154 | brain | current 24, never 0, non 33, former 0, ever 0 | 
   GSE182585 GPL11154 | brain | current 24, never 0, non 34, former 0, ever 0 | 
+  GSE174409 GPL18573 | nac | current 20, never 0, non 17, former 0, ever 0 | Transcriptional alterations in dorsolateral prefrontal corte
   GSE174409 GPL18573 | dlpfc | current 20, never 0, non 17, former 0, ever 0 | Transcriptional alterations in dorsolateral prefrontal corte
   GSE102556 GPL11154 | orbitofrontal (ofc; ba11) | current 19, never 0, non 14, former 0, ever 0 | Sex-specific Transcriptional Signatures in Human Depression
   GSE102556 GPL11154 | dorsolateral prefrontal cortex (dlpfc; | current 19, never 0, non 14, former 0, ever 0 | Sex-specific Transcriptional Signatures in Human Depression
@@ -46,4 +47,3 @@ brain, smoking (largest smaller group first):
   GSE181520 GPL16791 | human postmortem ventral tegmental are | current 15, never 5, non 0, former 2, ever 0 | Profiling of miRNA transcriptomic changes using small RNA-se
   GSE181741 GPL16791 | human postmortem caudate | current 15, never 5, non 0, former 2, ever 0 | Profiling of mRNA transcriptomic changes using RNA-seq in po
   GSE181804 GPL16791 | human postmortem hippocampus | current 15, never 5, non 0, former 2, ever 0 | Profiling of mRNA transcriptomic changes using RNA-seq in po
-  GSE181813 GPL16791 | human postmortem cerebellum | current 15, never 5, non 0, former 2, ever 0 | Profiling of mRNA transcriptomic changes using RNA-seq in po

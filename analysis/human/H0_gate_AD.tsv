@@ -93,6 +93,7 @@ brain	GSE140841	GPL18573	ba9	65	37	27	1	27	0	0	0	0	Expression profiling by high 
 brain	GSE237718	GPL20301	brain (temporal cortex)	56	29	27	0	27	0	0	0	0	Expression profiling by high throughput sequencing	RNA-Seq	A	APOE determines cell type-specific pathological landscape of Alzheimer's disease
 brain	GSE350859	GPL24676	brain	55	29	26	0	26	0	0	0	0	Non-coding RNA profiling by high throughput sequencing	ncRNA-Seq	GSM_AD_blood;GSM_AD_brain;H1	SECmeres outperform extracellular vesicles as potential blood RNA biomarkers for Alzheimer's disease
 brain	GSE118553	GPL10558	entorhinal_cortex	98	37	24	0	24	0	0	0	0	Expression profiling by array		A;C1	Transcriptomic analysis of probable asymptomatic and symptomatic Alzheimer Brains
+brain	GSE125895	GPL13534	crb	67	24	43	0	24	0	0	0	0			GSM_AD_brain	
 brain	GSE140841	GPL18573	entorhinal cortex	63	38	24	1	24	0	0	0	0	Expression profiling by high throughput sequencing	RNA-Seq	A;C1	Subtle changes in brain expression modules in Alzheimer’s disease TREM2 carriers compared to non-carriers
 brain	GSE245823	GPL24676	neurons	60	24	36	0	24	0	0	0	0	Expression profiling by high throughput sequencing	RNA-Seq	A	Restoring hippocampal glucose metabolism rescues cognition across Alzheimer disease pathologies
 brain	GSE245823	GPL24676	astrocytes	60	24	36	0	24	0	0	0	0	Expression profiling by high throughput sequencing	RNA-Seq	A	Restoring hippocampal glucose metabolism rescues cognition across Alzheimer disease pathologies
@@ -107,6 +108,7 @@ brain	GSE125050	GPL16791	neuron	42	21	21	0	21	0	0	0	0		RNA-Seq	S2a
 brain	GSE125895	GPL13534	dlpfc	68	21	47	0	21	0	0	0	0			GSM_AD_brain	
 brain	GSE159541	GPL23934	temporal and inferior parietal cortex	90	69	21	0	21	0	0	0	0	Expression profiling by high throughput sequencing	RNA-Seq	A;GSM_AD_brain	Small RNA sequencing of brain-derived extracellular vesicles from post-mortem brain tissue of controls and Alz
 brain	GSE342635	GPL24676	hypothalamus	42	21	21	0	21	0	0	0	0	Expression profiling by high throughput sequencing	RNA-Seq	A	HypoAD: volumetric and single-cell analysis reveals changes in the human hypothalamus in aging and Alzheimer's
+brain	GSE125895	GPL13534	erc	69	20	49	0	20	0	0	0	0			GSM_AD_brain	
 brain	GSE148822	GPL18573	occipital cortex	48	28	20	0	20	0	0	0	0	Expression profiling by high throughput sequencing	RNA-Seq	A	Distinct amyloid-b and tau associated microglia profiles in Alzheimer's disease
 brain	GSE79144	GPL13534	whole brain, temporal cortex	44	23	20	0	20	0	0	0	0			GSM_AD_brain	
 brain	GSE79262	GPL13534	whole brain, temporal cortex	44	23	20	0	20	0	0	0	0		Bisulfite-Seq	GSM_AD_brain	
@@ -114,15 +116,9 @@ brain	GSE113524	GPL16791	postmortem olfactory bulb	39	19	20	0	19	0	0	0	0	Express
 brain	GSE148822	GPL18573	occipitotemporal cortex	47	28	19	0	19	0	0	0	0	Expression profiling by high throughput sequencing	RNA-Seq	A	Distinct amyloid-b and tau associated microglia profiles in Alzheimer's disease
 brain	GSE310554	GPL24676	prefrontal cortex	39	19	20	0	19	0	0	0	0	Expression profiling by high throughput sequencing	RNA-Seq	A;C1	Paired Vascular-Parenchymal Single Nuclei Sequencing Reveals Perturbed Endothelial-to-Mesenchymal Transition i
 brain	GSE354056	GPL10999	temporal cortex	45	27	18	0	18	0	0	0	0	Non-coding RNA profiling by high throughput sequencing	miRNA-Seq	GSM_AD_blood;GSM_AD_brain;H1	Small RNA sequencing of serum and temporal cortex from the same Alzheimer's disease and control donors (ROW di
-brain	GSE62699	GPL571	post mortem brain	36	18	18	0	18	0	0	0	0	Expression profiling by array; Non-coding RNA profiling by array		A;B;C2;D;H1	Integrating mRNA and miRNA Co-Expression Networks with eQTLs in the Nucleus Accumbens of Human Chronic Alcohol
-brain	GSE62699	GPL16384	post mortem brain	36	18	18	0	18	0	0	0	0	Expression profiling by array; Non-coding RNA profiling by array		A;B;C2;D;H1	Integrating mRNA and miRNA Co-Expression Networks with eQTLs in the Nucleus Accumbens of Human Chronic Alcohol
 brain	GSE125895	GPL13534	hippo	65	17	48	0	17	0	0	0	0			GSM_AD_brain	
 brain	GSE138260	GPL27556	brain	36	17	19	0	17	0	0	0	0	Expression profiling by array		A	Differential expression analysis of human brain samples with Alzheimer disease versus healthy control samples
 brain	GSE138261	GPL27556	brain	36	17	19	0	17	0	0	0	0	Expression profiling by genome tiling array; Expression profiling by array		A;GSM_AD_brain	Alzheimer-related genes show accelerated evolution
-brain	GSE161986	GPL571	prefrontal cortex	35	18	17	0	17	0	0	0	6	Expression profiling by array		B;D;GSM_smoking_brain	Network preservation reveals shared and unique biological processes associated with chronic alcohol abuse in t
-brain	GSE161997	GPL16384	prefrontal cortex	35	18	17	0	17	0	0	0	6	Non-coding RNA profiling by array		GSM_smoking_brain;H1	Network preservation reveals shared and unique biological processes associated with chronic alcohol abuse in t
-brain	GSE161999	GPL571	prefrontal cortex	35	18	17	0	17	0	0	0	6	Expression profiling by array; Genome binding/occupancy profiling by high throughput sequencing		B;D;GSM_smoking_brain	Network preservation reveals shared and unique biological processes associated with chronic alcohol abuse in t
-brain	GSE161999	GPL16384	prefrontal cortex	35	18	17	0	17	0	0	0	6	Expression profiling by array; Genome binding/occupancy profiling by high throughput sequencing		B;D;GSM_smoking_brain	Network preservation reveals shared and unique biological processes associated with chronic alcohol abuse in t
 brain	GSE29378	GPL6947	ca1	32	16	16	0	16	0	0	0	0	Expression profiling by array		A	Genes and Pathways Underlying Regional and Cell Type Changes in Alzheimer's Disease
 brain	GSE84422	GPL96	anterior cingulate	59	43	16	0	16	0	0	0	0	Expression profiling by array		A;known	Molecular Signatures Underlying Selective Regional Vulnerability to Alzheimer's Disease
 brain	GSE84422	GPL96	dorsolateral prefrontal cortex	57	41	16	0	16	0	0	0	0	Expression profiling by array		A;known	Molecular Signatures Underlying Selective Regional Vulnerability to Alzheimer's Disease
