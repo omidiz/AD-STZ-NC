@@ -1,4 +1,4 @@
-E-MTAB-12751 method processed (2026-12-30 18:18:13 UTC) 
+E-MTAB-12751 method processed (2026-12-30 19:26:44 UTC) 
 series matrix: 1 file(s), 1393 samples; platforms GPL570 
 --- Rochester_Blood_Study_mRNA.processed.txt (489.7 MB): first lines 
   "Assay Name"	"1"	"2"	"3"	"4"	"5"	"6"	"7"	"8"	"9"	"10"	"11"	"12"	"13"	"14"	"15"	"16"	"17"	"18"	"19"	"20"	"21"	"22"	"23"	"24"	"25"	"26"	"27"	"28"	"29"	"30"	"31"	"32"	"33"	"34"	"35"	"36"	"37"	"38"	"39"	"40"	"41"	"42"	"43"	"44"	"45"	"46"	"47"	"48"	"49"	"50"	"51"	"52"	"53"	"54"	"55"	"56"	"57"	"58"	"59"	"60"	"61"	"62"	"63"	"64"	"65"	"66"	"67"	"68"	"69"	"70"	"71"	"72"	"73"	"74"	"75"	"76"	"77"	"78"	"79"	" 
@@ -8,4 +8,17 @@ file columns: 1394; id column 'Assay Name'; numeric 1393 (detection 0, values 13
 rows with missing values dropped: 1 of 18605 
 FLAG PROCESSED-LOG: values are on a log scale already (min 0.53, max 15.59): not logged again 
 FLAG PROCESSED: the authors' processed matrix, kept as it is (log scale) 
-columns matched to GSM: 0 of 1393; unmatched e.g. 1, 2, 3, 4, 5 
+numbered columns matched to the samples 'Sample <n>' of the SDRF (assumption, checked by the sex check): 1393 
+columns matched to GSM: 1393 of 1393 
+sample filter '^cell type: *$': 175 of 1393 samples kept 
+series matrix holds no value table (or not used) 
+GPL570: symbols from column 'Gene Symbol' (45782 of 54675 rows) 
+features with a symbol: 18604 of 18604 
+sex check: metadata sex for 174 samples; mismatches 2 
+PCA on the 2000 most variable features (label-free): variance explained PC1-5 15.6 9.7 7.9 5.7 3.7 % 
+correlation outliers (flag only, no removal): 3 
+panel blood: genes found 4; median score 0.01 
+panel brain: genes found 6; median score -0.07 
+panel choroid_plexus: genes found 8; median score -0.04 
+panel ieg: genes found 11; median score -0.03 
+written: 18604 features x 175 samples (log2) 
