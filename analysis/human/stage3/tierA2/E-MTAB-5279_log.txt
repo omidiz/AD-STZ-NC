@@ -1,0 +1,7 @@
+E-MTAB-5279 method affy_rma (2026-12-30 17:46:17 UTC) 
+series matrix: 1 file(s), 89 samples; platforms GPL570 
+CEL array types: HG-U133_Plus_2 89 
+HG-U133_Plus_2: RMA 54675 probe sets x 89 arrays 
+series matrix holds no value table (or not used) 
+GPL570: symbols from column 'Gene Symbol' (45782 of 54675 rows) 
+features with a symbol: 45782 of 54675 

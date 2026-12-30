@@ -40,3 +40,134 @@ E-MTAB-5279: 92 files listed, 89 match '\.CEL$', SDRF ['E-MTAB-5279.sdrf.txt']
   retry 4 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/279/E-MTAB-5279/Files/U133_20130117_Bioserve_41.CEL: <urlopen error [Errno 111] Connection refused>
   retry 1 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/279/E-MTAB-5279/Files/U133_20130117_Bioserve_44.CEL: <urlopen error [Errno 111] Connection refused>
   retry 2 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/279/E-MTAB-5279/Files/U133_20130117_Bioserve_44.CEL: <urlopen error [Errno 111] Connection refused>
+E-MTAB-5279 method affy_rma (2026-12-30 17:46:17 UTC) 
+series matrix: 1 file(s), 89 samples; platforms GPL570 
+CEL array types: HG-U133_Plus_2 89 
+Bioconductor version 3.20 (BiocManager 1.30.27), R 4.4.3 (2025-02-28)
+Installing package(s) 'pd.hg.u133.plus.2'
+trying URL 'https://bioconductor.org/packages/3.20/data/annotation/src/contrib/pd.hg.u133.plus.2_3.12.0.tar.gz'
+Content type 'application/gzip' length 24799467 bytes (23.7 MB)
+==================================================
+downloaded 23.7 MB
+
+* installing *source* package ‘pd.hg.u133.plus.2’ ...
+** using staged installation
+** R
+** data
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* DONE (pd.hg.u133.plus.2)
+
+The downloaded source packages are in
+	‘/tmp/RtmpqNMcYv/downloaded_packages’
+Updating HTML index of packages in '.Library'
+Making 'packages.html' ... done
+Loading required package: pd.hg.u133.plus.2
+Loading required package: RSQLite
+Loading required package: DBI
+Platform design info loaded.
+Reading in : /kaggle/temp/p3_raw/E-MTAB-5279/U133_20130117_Bioserve_1.CEL
+Reading in : /kaggle/temp/p3_raw/E-MTAB-5279/U133_20130117_Bioserve_10.CEL
+Reading in : /kaggle/temp/p3_raw/E-MTAB-5279/U133_20130117_Bioserve_11.CEL
+Reading in : /kaggle/temp/p3_raw/E-MTAB-5279/U133_20130117_Bioserve_12.CEL
+Reading in : /kaggle/temp/p3_raw/E-MTAB-5279/U133_20130117_Bioserve_13.CEL
+Reading in : /kaggle/temp/p3_raw/E-MTAB-5279/U133_20130117_Bioserve_14.CEL
+Reading in : /kaggle/temp/p3_raw/E-MTAB-5279/U133_20130117_Bioserve_15.CEL
+Reading in : /kaggle/temp/p3_raw/E-MTAB-5279/U133_20130117_Bioserve_16.CEL
+Reading in : /kaggle/temp/p3_raw/E-MTAB-5279/U133_20130117_Bioserve_17.CEL
+Reading in : /kaggle/temp/p3_raw/E-MTAB-5279/U133_20130117_Bioserve_18.CEL
+Reading in : /kaggle/temp/p3_raw/E-MTAB-5279/U133_20130117_Bioserve_19.CEL
+Reading in : /kaggle/temp/p3_raw/E-MTAB-5279/U133_20130117_Bioserve_2.CEL
+Reading in : /kaggle/temp/p3_raw/E-MTAB-5279/U133_20130117_Bioserve_20.CEL
+Reading in : /kaggle/temp/p3_raw/E-MTAB-5279/U133_20130117_Bioserve_21.CEL
+Reading in : /kaggle/temp/p3_raw/E-MTAB-5279/U133_20130117_Bioserve_22.CEL
+Reading in : /kaggle/temp/p3_raw/E-MTAB-5279/U133_20130117_Bioserve_23.CEL
+Reading in : /kaggle/temp/p3_raw/E-MTAB-5279/U133_20130117_Bioserve_24.CEL
+Reading in : /kaggle/temp/p3_raw/E-MTAB-5279/U133_20130117_Bioserve_25.CEL
+Reading in : /kaggle/temp/p3_raw/E-MTAB-5279/U133_20130117_Bioserve_26.CEL
+Reading in : /kaggle/temp/p3_raw/E-MTAB-5279/U133_20130117_Bioserve_27.CEL
+Reading in : /kaggle/temp/p3_raw/E-MTAB-5279/U133_20130117_Bioserve_28.CEL
+Reading in : /kaggle/temp/p3_raw/E-MTAB-5279/U133_20130117_Bioserve_29.CEL
+Reading in : /kaggle/temp/p3_raw/E-MTAB-5279/U133_20130117_Bioserve_3.CEL
+Reading in : /kaggle/temp/p3_raw/E-MTAB-5279/U133_20130117_Bioserve_30.CEL
+Reading in : /kaggle/temp/p3_raw/E-MTAB-5279/U133_20130117_Bioserve_31.CEL
+Reading in : /kaggle/temp/p3_raw/E-MTAB-5279/U133_20130117_Bioserve_32.CEL
+Reading in : /kaggle/temp/p3_raw/E-MTAB-5279/U133_20130117_Bioserve_33.CEL
+Reading in : /kaggle/temp/p3_raw/E-MTAB-5279/U133_20130117_Bioserve_34.CEL
+Reading in : /kaggle/temp/p3_raw/E-MTAB-5279/U133_20130117_Bioserve_35.CEL
+Reading in : /kaggle/temp/p3_raw/E-MTAB-5279/U133_20130117_Bioserve_36.CEL
+Reading in : /kaggle/temp/p3_raw/E-MTAB-5279/U133_20130117_Bioserve_37.CEL
+Reading in : /kaggle/temp/p3_raw/E-MTAB-5279/U133_20130117_Bioserve_38.CEL
+Reading in : /kaggle/temp/p3_raw/E-MTAB-5279/U133_20130117_Bioserve_39.CEL
+Reading in : /kaggle/temp/p3_raw/E-MTAB-5279/U133_20130117_Bioserve_4.CEL
+Reading in : /kaggle/temp/p3_raw/E-MTAB-5279/U133_20130117_Bioserve_40.CEL
+Reading in : /kaggle/temp/p3_raw/E-MTAB-5279/U133_20130117_Bioserve_41.CEL
+Reading in : /kaggle/temp/p3_raw/E-MTAB-5279/U133_20130117_Bioserve_42.CEL
+Reading in : /kaggle/temp/p3_raw/E-MTAB-5279/U133_20130117_Bioserve_43.CEL
+Reading in : /kaggle/temp/p3_raw/E-MTAB-5279/U133_20130117_Bioserve_44.CEL
+Reading in : /kaggle/temp/p3_raw/E-MTAB-5279/U133_20130117_Bioserve_45.CEL
+Reading in : /kaggle/temp/p3_raw/E-MTAB-5279/U133_20130117_Bioserve_46.CEL
+Reading in : /kaggle/temp/p3_raw/E-MTAB-5279/U133_20130117_Bioserve_47.CEL
+Reading in : /kaggle/temp/p3_raw/E-MTAB-5279/U133_20130117_Bioserve_48.CEL
+Reading in : /kaggle/temp/p3_raw/E-MTAB-5279/U133_20130117_Bioserve_49.CEL
+Reading in : /kaggle/temp/p3_raw/E-MTAB-5279/U133_20130117_Bioserve_5.CEL
+Reading in : /kaggle/temp/p3_raw/E-MTAB-5279/U133_20130117_Bioserve_50.CEL
+Reading in : /kaggle/temp/p3_raw/E-MTAB-5279/U133_20130117_Bioserve_51.CEL
+Reading in : /kaggle/temp/p3_raw/E-MTAB-5279/U133_20130117_Bioserve_52.CEL
+Reading in : /kaggle/temp/p3_raw/E-MTAB-5279/U133_20130117_Bioserve_53.CEL
+Reading in : /kaggle/temp/p3_raw/E-MTAB-5279/U133_20130117_Bioserve_54.CEL
+Reading in : /kaggle/temp/p3_raw/E-MTAB-5279/U133_20130117_Bioserve_55.CEL
+Reading in : /kaggle/temp/p3_raw/E-MTAB-5279/U133_20130117_Bioserve_56.CEL
+Reading in : /kaggle/temp/p3_raw/E-MTAB-5279/U133_20130117_Bioserve_57.CEL
+Reading in : /kaggle/temp/p3_raw/E-MTAB-5279/U133_20130117_Bioserve_58.CEL
+Reading in : /kaggle/temp/p3_raw/E-MTAB-5279/U133_20130117_Bioserve_59.CEL
+Reading in : /kaggle/temp/p3_raw/E-MTAB-5279/U133_20130117_Bioserve_6.CEL
+Reading in : /kaggle/temp/p3_raw/E-MTAB-5279/U133_20130117_Bioserve_60.CEL
+Reading in : /kaggle/temp/p3_raw/E-MTAB-5279/U133_20130117_Bioserve_62.CEL
+Reading in : /kaggle/temp/p3_raw/E-MTAB-5279/U133_20130117_Bioserve_63.CEL
+Reading in : /kaggle/temp/p3_raw/E-MTAB-5279/U133_20130117_Bioserve_64.CEL
+Reading in : /kaggle/temp/p3_raw/E-MTAB-5279/U133_20130117_Bioserve_65.CEL
+Reading in : /kaggle/temp/p3_raw/E-MTAB-5279/U133_20130117_Bioserve_66.CEL
+Reading in : /kaggle/temp/p3_raw/E-MTAB-5279/U133_20130117_Bioserve_67.CEL
+Reading in : /kaggle/temp/p3_raw/E-MTAB-5279/U133_20130117_Bioserve_68.CEL
+Reading in : /kaggle/temp/p3_raw/E-MTAB-5279/U133_20130117_Bioserve_69.CEL
+Reading in : /kaggle/temp/p3_raw/E-MTAB-5279/U133_20130117_Bioserve_7.CEL
+Reading in : /kaggle/temp/p3_raw/E-MTAB-5279/U133_20130117_Bioserve_70.CEL
+Reading in : /kaggle/temp/p3_raw/E-MTAB-5279/U133_20130117_Bioserve_71.CEL
+Reading in : /kaggle/temp/p3_raw/E-MTAB-5279/U133_20130117_Bioserve_72.CEL
+Reading in : /kaggle/temp/p3_raw/E-MTAB-5279/U133_20130117_Bioserve_73.CEL
+Reading in : /kaggle/temp/p3_raw/E-MTAB-5279/U133_20130117_Bioserve_74.CEL
+Reading in : /kaggle/temp/p3_raw/E-MTAB-5279/U133_20130117_Bioserve_75.CEL
+Reading in : /kaggle/temp/p3_raw/E-MTAB-5279/U133_20130117_Bioserve_76.CEL
+Reading in : /kaggle/temp/p3_raw/E-MTAB-5279/U133_20130117_Bioserve_77.CEL
+Reading in : /kaggle/temp/p3_raw/E-MTAB-5279/U133_20130117_Bioserve_78.CEL
+Reading in : /kaggle/temp/p3_raw/E-MTAB-5279/U133_20130117_Bioserve_79.CEL
+Reading in : /kaggle/temp/p3_raw/E-MTAB-5279/U133_20130117_Bioserve_8.CEL
+Reading in : /kaggle/temp/p3_raw/E-MTAB-5279/U133_20130117_Bioserve_80.CEL
+Reading in : /kaggle/temp/p3_raw/E-MTAB-5279/U133_20130117_Bioserve_81.CEL
+Reading in : /kaggle/temp/p3_raw/E-MTAB-5279/U133_20130117_Bioserve_82.CEL
+Reading in : /kaggle/temp/p3_raw/E-MTAB-5279/U133_20130117_Bioserve_83.CEL
+Reading in : /kaggle/temp/p3_raw/E-MTAB-5279/U133_20130117_Bioserve_84.CEL
+Reading in : /kaggle/temp/p3_raw/E-MTAB-5279/U133_20130117_Bioserve_85.CEL
+Reading in : /kaggle/temp/p3_raw/E-MTAB-5279/U133_20130117_Bioserve_86.CEL
+Reading in : /kaggle/temp/p3_raw/E-MTAB-5279/U133_20130117_Bioserve_87.CEL
+Reading in : /kaggle/temp/p3_raw/E-MTAB-5279/U133_20130117_Bioserve_88.CEL
+Reading in : /kaggle/temp/p3_raw/E-MTAB-5279/U133_20130117_Bioserve_89.CEL
+Reading in : /kaggle/temp/p3_raw/E-MTAB-5279/U133_20130117_Bioserve_9.CEL
+Reading in : /kaggle/temp/p3_raw/E-MTAB-5279/U133_20130117_Bioserve_90.CEL
+Background correcting
+Normalizing
+Calculating Expression
+HG-U133_Plus_2: RMA 54675 probe sets x 89 arrays 
+series matrix holds no value table (or not used) 
+GPL570: symbols from column 'Gene Symbol' (45782 of 54675 rows) 
+features with a symbol: 45782 of 54675 
+Error in svd(x, nu = 0, nv = k) : a dimension is zero
+Calls: prcomp -> prcomp.default -> svd
+Execution halted
