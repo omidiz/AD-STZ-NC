@@ -5,7 +5,8 @@ import csv, os, re, sys
 role = sys.argv[1]; H = os.path.dirname(os.path.abspath(__file__)) + "/"; D = H + role + "/"
 BATCH2 = {"GSE39400": "two people per two-colour array: separate-channel analysis (batch 2)",
           "GSE180081": "Excel with title rows; RPKM only (batch 2)",
-          "GSE221911": "sample names (IN###) not in GEO: hand check of the other files (batch 2)"}
+          "GSE221911": "sample names (IN###) not in GEO: hand check of the other files (batch 2)",
+          "GSE307931": "per-sample files hold TPM, not counts: FASTQ -> salmon (batch 3)"}
 REVIEW = {"GSE85426": "sex: about one third of GEO labels disagree with XIST / Y genes (data consistent: XIST v RPS4Y1 r = -0.87); "
                       "no independent link from arrays to labels (no GSM tables): label reliability in doubt",
           "GSE63060": "sex: 53 of 326 mismatches with values identical to GEO (r = 1)"}
@@ -14,7 +15,7 @@ for r in csv.DictReader(open(H + f"P3_{role}.tsv"), delimiter="\t"):
     i = r["id"]; lg = D + f"{i}_log.txt"; t = open(lg).read() if os.path.exists(lg) else ""
     g = lambda rx: (re.search(rx, t) or [None, ""])[1]
     ok = bool(re.search(r"^written", t, re.M))
-    rows.append({"id": i, "method": r["method"], "status": "done" if ok else ("batch 2" if i in BATCH2 else "failed"),
+    rows.append({"id": i, "method": r["method"], "status": "done" if ok else (("batch 3" if i == "GSE307931" else "batch 2") if i in BATCH2 else "failed"),
                  "written": g(r"written: (.*?)\s*$".replace("$", "\n")) if ok else "",
                  "flags": " ".join(sorted(set(re.findall(r"^FLAG ([A-Z-]+)", t, re.M)))),
                  "matched": g(r"columns matched to GSM: ([0-9]+ of [0-9]+)"),

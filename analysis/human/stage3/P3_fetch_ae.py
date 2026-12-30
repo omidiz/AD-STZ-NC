@@ -14,7 +14,7 @@ AFFY = {"A-AFFY-44": "GPL570", "A-AFFY-37": "GPL571", "A-AFFY-33": "GPL96", "A-A
 
 
 def get(url, dest=None):
-    for k in range(6):
+    for k in range(12):  # EBI refuses connections at times (P3 batch 2): longer back-off
         try:
             with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=300) as h:
                 if dest is None:
@@ -27,7 +27,7 @@ def get(url, dest=None):
                         f.write(b)
                 os.replace(dest + ".part", dest); return dest
         except Exception as e:
-            print(f"  retry {k + 1} {url}: {str(e)[:80]}", flush=True); time.sleep(10 * (k + 1))
+            print(f"  retry {k + 1} {url}: {str(e)[:80]}", flush=True); time.sleep(min(30 * (k + 1), 300))
     raise SystemExit(f"DOWNLOAD FAILED {url}")
 
 
@@ -43,7 +43,7 @@ with open(htsv, "a") as hf:
     for n in sdrf + want:
         dest = os.path.join(out, n)
         if not os.path.exists(dest):
-            get(base + n, dest)
+            get(base + n, dest); time.sleep(0.5)
         h = hashlib.sha256()
         with open(dest, "rb") as f:
             for b in iter(lambda: f.read(1 << 20), b""):

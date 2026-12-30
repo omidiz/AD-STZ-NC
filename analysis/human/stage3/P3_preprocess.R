@@ -96,6 +96,10 @@ match_cols <- function(cols) {  # map matrix columns (sample names in an author 
     new <- is.na(g) & !is.na(m); new[new] <- !pheno$geo_accession[m[new]] %in% g; g[new] <- pheno$geo_accession[m[new]]
     if (any(new)) say("  matched by a token of '", k, "': ", sum(new))
   }
+  if (all(is.na(g)) && all(grepl("^[0-9]+$", cn)) && mean(grepl("^Sample [0-9]+$", pheno$title)) > 0.9) {  # E-MTAB-12751: column k = "Sample k"
+    m <- match(paste("Sample", cn), pheno$title); g[!is.na(m)] <- pheno$geo_accession[m[!is.na(m)]]
+    say("numbered columns matched to the samples 'Sample <n>' of the SDRF (assumption, checked by the sex check): ", sum(!is.na(m)))
+  }
   for (j in which(is.na(g))) {  # fallback: the column name is a title followed by a suffix (e.g. R15183_merged)
     t <- which(startsWith(norm(cn[j]), norm(pheno$title)) & nchar(norm(pheno$title)) >= 4)
     if (length(t) == 1 && !pheno$geo_accession[t] %in% g) { g[j] <- pheno$geo_accession[t]; say("  matched by prefix: ", cols[j], " -> ", pheno$title[t]) }

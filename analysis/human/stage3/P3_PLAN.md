@@ -144,3 +144,12 @@ CHECK 6, PROCESSED 3, FPKM-ONLY 1, TARGETED 1.
   (GSE328687), kallisto files without "abundance" in the name (GSE307931), CEL columns named by file order (E-MTAB-5279), neqc
   fallback (FLAG NEQC-FAILED). GSE86434 holds whole blood and sorted cells: filter on cell type WB. Note: the stage-2 count of
   GSE87650 (99 v 168) may come mostly from its methylation samples; the expression cell counts are to be re-checked in P3.6.
+- 2026-12-30, Tier A batch 2, run 2: 3 more done.
+  GSE86434: whole blood 69 of 251 samples (cell type WB), values identical to GEO (r 1), 0 sex mismatches; neqc failed on this
+  file (FLAG NEQC-FAILED, log2 + quantile). E-MTAB-5279: 89 arrays, 4 sex mismatches. GSE328687: 120 "_count" columns, all
+  matched; FLAG NOT-INTEGER (the vendor's "read count" matrix holds non-integer values, probably expected counts): review in P3.6
+  before voom; no sex in the metadata (predicted 32 F / 88 M); repeated samples per person (Day 1 / Day 6), a covariate for P3.8.
+  GSE307931: the per-sample files are TPM (data processing: kallisto, "TPM data for every sample"), not counts: moved to batch 3
+  (FASTQ -> salmon). E-MTAB-12751: the processed matrix names its columns 1..1393; column k is matched to SDRF "Sample k"
+  (an assumption that the sex check tests). E-MTAB-5278: EBI refused the connections again (all retries): longer back-off.
+  Redo: E-MTAB-5278, E-MTAB-12751.

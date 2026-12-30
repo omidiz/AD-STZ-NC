@@ -1,10 +1,10 @@
 id	method	status	written	flags	matched	v_geo_r	sex_meta_n	sex_mismatch	cor_outliers	note
 GSE84422-GPL96	affy_rma	done	22283 features x 113 samples (log2)			0.73, min 0.598	113	3	2	
 GSE84422-GPL97	affy_rma	done	22645 features x 113 samples (log2)			0.572, min 0.38	113	4	2	
-GSE86434	illumina_neqc	failed								
+GSE86434	illumina_neqc	done	46835 features x 69 samples (log2)	NEQC-FAILED	251 of 252	1, min 1	69	0	1	
 GSE140841	kallisto	done	35175 features x 133 samples (counts)				133	0	4	
-GSE307931	kallisto	failed								
+GSE307931	kallisto	batch 3								per-sample files hold TPM, not counts: FASTQ -> salmon (batch 3)
 E-MTAB-5278	affy_rma	failed								
-E-MTAB-5279	affy_rma	failed								
-E-MTAB-12751	processed	failed								
-GSE328687	counts	done	61587 features x 120 samples (counts)	NOT-INTEGER	120 of 243		0	0	1	
+E-MTAB-5279	affy_rma	done	54675 features x 89 samples (log2)				89	4	9	
+E-MTAB-12751	processed	failed		PROCESSED PROCESSED-LOG	0 of 1393					
+GSE328687	counts	done	61587 features x 120 samples (counts)	NOT-INTEGER	120 of 120		0	0	1	
