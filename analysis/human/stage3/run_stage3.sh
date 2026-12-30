@@ -42,17 +42,21 @@ one() {  # one <id> <method> <files>
     && echo "$id: done" || echo "$id: R step failed (see $OUT/$id.run.txt)"
 }
 step "records ($ROLE, $JOBS at a time)"
+REDO=$OUT/REDO  # optional: only the records listed there are run again; the others keep their outputs
 while IFS=$'\t' read -r id m f note; do
+  [ -s "$REDO" ] && ! grep -qx "$id" "$REDO" && continue
   while [ "$(jobs -rp | wc -l)" -ge "$JOBS" ]; do sleep 5; done
   echo "start $id ($m)"; one "$id" "$m" "$f" &
 done < <(tail -n +2 $T/P3_$ROLE.tsv); wait
 step "matrices: notebook output and release assets"
-RID=$(release_id); echo "release id: ${RID:-none}"; : > "$OUT/matrices.hashes.tsv"
+RID=$(release_id); echo "release id: ${RID:-none}"
+touch "$OUT/matrices.hashes.tsv"
 for e in "$OUT"/*_expr.tsv.gz; do
   [ -e "$e" ] || continue; mv "$e" "$WORK/"; b=$WORK/$(basename "$e")
+  grep -v "^$(basename "$b")"$'\t' "$OUT/matrices.hashes.tsv" > "$OUT/m.tmp"; mv "$OUT/m.tmp" "$OUT/matrices.hashes.tsv"
   code=none; [ -n "$RID" ] && code=$(upload "$b"); echo "$(basename "$b"): upload $code"
   printf "%s\t%s\t%s\trelease upload HTTP %s\n" "$(basename "$b")" "$(stat -c %s "$b")" "$(sha256sum "$b" | cut -d' ' -f1)" "$code" >> "$OUT/matrices.hashes.tsv"
 done
-cat "$OUT"/*_log.txt > "$OUT/SUMMARY.txt" 2>/dev/null
+cat "$OUT"/*_log.txt > "$OUT/SUMMARY.txt" 2>/dev/null; rm -f "$REDO"
 push "Human stage 3 (Kaggle): $ROLE pre-processing and sample checks" "$OUT" $T/env
 step "STAGE 3 $ROLE COMPLETE"

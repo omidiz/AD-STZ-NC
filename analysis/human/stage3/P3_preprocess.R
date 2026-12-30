@@ -69,7 +69,7 @@ match_cols <- function(cols) {  # map matrix columns (sample names in an author 
   g
 }
 sample_dye <- function(g) {  # dye of the sample channel of a two-colour array; the reference channel names a pool or reference
-  r <- pheno[geo_accession == g]; txt <- function(ch) tolower(paste(unlist(r[, grep(paste0("_ch", ch, "(\\.[0-9]+)?$"), names(r)), with = FALSE]), collapse = " "))
+  r <- pheno[geo_accession == g]; txt <- function(ch) tolower(paste(unlist(r[, grep(paste0("^(source_name|characteristics)_ch", ch, "(\\.[0-9]+)?$"), names(r)), with = FALSE]), collapse = " "))
   ref1 <- grepl("reference|pool", txt(1)); ref2 <- grepl("reference|pool", txt(2))
   if (ref1 == ref2) stop("sample channel not clear for ", g)
   if (ref1) r$label_ch2 else r$label_ch1
@@ -121,7 +121,8 @@ if (method == "inspect") {
 } else if (method %in% c("twocol_generic", "imagene2")) {
   f <- untar_raw(); f <- f[grepl("\\.txt(\\.gz)?$", f)]; peek(f[1], 2)
   if (method == "imagene2") {  # one file per channel: 532 nm = Cy3 (green), 635 nm = Cy5 (red)
-    g <- sort(f[grepl("532", basename(f))]); r <- sub("532", "635", g); stopifnot(all(file.exists(r)))
+    g <- sort(f[grepl("_532\\.txt(\\.gz)?$", basename(f))]); r <- sub("_532(\\.txt(\\.gz)?)$", "_635\\1", g)
+    if (!all(file.exists(r))) stop("no 635 file for: ", paste(head(basename(g[!file.exists(r)]), 3), collapse = ", "))
     x <- read.maimages(cbind(g, r), source = "imagene"); arr <- gsm_of(basename(g))
   } else {
     x <- read.maimages(f, source = "generic", columns = list(R = "SR_Mean", G = "SG_Mean", Rb = "SR_bkMean", Gb = "SG_bkMean"),
@@ -140,9 +141,15 @@ if (method == "inspect") {
   say("FLAG PROCESSED: series-matrix log10 ratios v the common pool, multiplied by log2(10); ", nrow(E), " features x ", ncol(E), " samples")
   if (!is.na(a[6]) && nzchar(a[6])) {  # what is the supplementary 'raw' file? correlate it with the processed ratios (log only)
     d <- read_author(file.path(raw, a[6])); num <- setdiff(names(d)[sapply(d, is.numeric)], names(d)[1]); R <- as.matrix(d[, ..num]); rownames(R) <- as.character(d[[1]])
-    colnames(R) <- match_cols(colnames(R)); k <- intersect(rownames(R), rownames(E)); j <- intersect(colnames(R), colnames(E))[1:min(20, ncol(R))]
-    j <- j[!is.na(j)]; if (length(j)) say("supplementary file v processed ratios (", length(j), " samples): median Spearman r of raw values ",
-      round(median(sapply(j, function(s) cor(R[k, s], E[k, s], method = "spearman", use = "pair"))), 2))
+    rc <- colnames(R); g <- match_cols(rc); k <- intersect(rownames(R), rownames(E))
+    isref <- grepl("pool|reference", rc, ignore.case = TRUE); say("supplementary file: ", sum(isref), " pool columns, ", sum(!isref), " sample columns")
+    j <- intersect(g[!isref], g[isref]); j <- head(j[!is.na(j)], 30)
+    if (length(j)) {
+      r1 <- sapply(j, function(s) cor(log10(R[k, which(g == s & !isref)]), E[k, s], method = "spearman", use = "pair"))
+      r2 <- sapply(j, function(s) cor(log10(R[k, which(g == s & !isref)] / R[k, which(g == s & isref)]), E[k, s], method = "spearman", use = "pair"))
+      say("supplementary v processed ratios (", length(j), " samples): Spearman r of log10(sample) ", round(median(r1, na.rm = TRUE), 2),
+          "; of log10(sample/pool) ", round(median(r2, na.rm = TRUE), 2), " (if near 1, the file holds both channels: channel reading possible)")
+    }
   }
 } else if (method %in% c("illumina_neqc", "abi_quantile", "counts")) {
   f <- file.path(raw, strsplit(a[6], ";", fixed = TRUE)[[1]][1]); peek(f, 3)
@@ -189,10 +196,15 @@ if (!is.null(PV) && nrow(PV) > 100) {  # our values against the authors' process
 feat <- data.table(feature = rownames(E))
 ann <- rbindlist(lapply(unique(pheno$platform_id), gpl_symbols), fill = TRUE)
 if (nrow(ann)) feat <- merge(feat, unique(ann, by = "feature"), by = "feature", all.x = TRUE, sort = FALSE)
+if ((!"symbol" %in% names(feat) || mean(is.na(feat$symbol)) > 0.9) && mean(grepl("^ILMN_", feat$feature)) > 0.5) {
+  say("Illumina probe ids, but the platform table is not by probe: symbols from GPL10558 (HumanHT-12 v4, ILMN ids)")
+  feat <- merge(feat[, .(feature)], unique(gpl_symbols("GPL10558"), by = "feature"), by = "feature", all.x = TRUE, sort = FALSE)
+}
 if (!"symbol" %in% names(feat) || mean(is.na(feat$symbol)) > 0.9) {  # Ensembl or Entrez ids in an author file
   suppressPackageStartupMessages(library(org.Hs.eg.db)); k <- sub("\\..*", "", feat$feature)
   kt <- if (mean(grepl("^ENSG", k)) > 0.5) "ENSEMBL" else if (mean(grepl("^[0-9]+$", k)) > 0.5) "ENTREZID" else "SYMBOL"
-  feat[, symbol := suppressMessages(mapIds(org.Hs.eg.db, k, "SYMBOL", kt, multiVals = "first"))]; feat[, symbol_source := paste("org.Hs.eg.db from", kt)]
+  sy <- tryCatch(suppressMessages(mapIds(org.Hs.eg.db, k, "SYMBOL", kt, multiVals = "first")), error = function(e) { say("no symbols from org.Hs.eg.db (", kt, ")"); rep(NA_character_, length(k)) })
+  feat[, symbol := unname(sy)]; feat[, symbol_source := paste("org.Hs.eg.db from", kt)]
 }
 feat <- feat[match(rownames(E), feature)]; say("features with a symbol: ", sum(!is.na(feat$symbol)), " of ", nrow(feat))
 

@@ -80,3 +80,8 @@ CHECK 6, PROCESSED 3, FPKM-ONLY 1, TARGETED 1.
   pooled reference Cy5) and GSE33000 (Resolver log10 ratios v a common DLPFC pool; no raw channel files; 227 samples reused in
   GSE44770) got their own methods. New check: every study is correlated with the authors' series-matrix values, per sample
   (sample matching and ratio orientation).
+- 2026-12-30, pilot runs 2 and 3: run 2 stopped in the environment step (preprocessCore was rebuilt with threads again: the
+  unnamed configure.args went to BiocVersion; fixed). Run 3: GSE20189 (RMA; r = 1 with the authors' values), GSE253155 (194 of 194
+  samples matched; 3 sex mismatches), GSE15289 and GSE33000 (10 sex mismatches of 624) done. Fixed for run 4: ImaGene file pairs
+  (GSE23323), the sample channel of GSE30272 (both label protocols name "Reference"), ILMN probe symbols (GSE79092). Run 4 redoes
+  only these three (`pilot/REDO`).
