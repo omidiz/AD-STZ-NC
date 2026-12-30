@@ -136,3 +136,11 @@ CHECK 6, PROCESSED 3, FPKM-ONLY 1, TARGETED 1.
 - Batch 3 (FASTQ, salmon): PRJNA949611 (INCL; 138 paired-end runs, 327 GB), GSE102556 and GSE248417 (UNC), GSE328687 if its Excel
   file holds no counts. Hand items: GSE39400 (separate channels), GSE180081, GSE221911, GSE241957 (NanoString), GSE198048
   (normalised matrix only), GSE68559 (FPKM).
+- 2026-12-30, Tier A batch 2, run 1: 4 of 9 done (GSE84422 U133A and U133B, 113 arrays each; GSE140841; GSE328687, see below).
+  The MSBB values in GEO are RMA per region, then corrected for sex, PMI, pH and race by regression, which explains the lower
+  correlation with our plain RMA (median r 0.73 and 0.57); sex mismatches 3 and 4 of 113. Fixes: comment and blank lines before a
+  header, field counts that keep empty trailing fields, rows with another field count dropped before fread (GSE86434), quoted
+  numbers (E-MTAB-12751), a named id column first (PROBE_ID, ID_REF ...), "_count" columns of exports that also hold TPM
+  (GSE328687), kallisto files without "abundance" in the name (GSE307931), CEL columns named by file order (E-MTAB-5279), neqc
+  fallback (FLAG NEQC-FAILED). GSE86434 holds whole blood and sorted cells: filter on cell type WB. Note: the stage-2 count of
+  GSE87650 (99 v 168) may come mostly from its methylation samples; the expression cell counts are to be re-checked in P3.6.

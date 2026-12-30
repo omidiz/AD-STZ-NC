@@ -74,6 +74,7 @@ gsm_of <- function(x) regmatches(x, regexpr("GSM[0-9]+", x))
 match_cols <- function(cols) {  # map matrix columns (sample names in an author file) to GSM, using the series-matrix fields
   cn <- sub(":[^:]*$", "", cols); cn <- sub("\\.txt$", "", cn)  # e.g. "<FE file>.txt:gProcessedSignal" -> "<FE file>"
   cn <- sub("\\s*(\\(GE\\))?\\s*-\\s*(total counts|unique gene reads)$", "", cn, ignore.case = TRUE)  # CLC Genomics exports
+  cn <- sub("[_ .](count|counts|read_count)$", "", cn, ignore.case = TRUE)  # GSE328687: "<title>_count"
   g <- rep(NA_character_, length(cols)); hit <- grepl("^GSM[0-9]+$", cn); g[hit] <- cn[hit]
   fields <- c("title", grep("^(description|source_name|characteristics|supplementary_file)", names(pheno), value = TRUE))
   keys <- function(v) {  # candidate names in a field: the whole value, the value after ":", text in [ ], the part before the first ","
@@ -120,10 +121,18 @@ matrix_values <- function() {  # the processed VALUE table of the series matrix 
 read_author <- function(f) {  # a header one field shorter than the data rows means the first column (feature ids) has no name
   if (grepl("\\.xlsx?$", f)) return(as.data.table(readxl::read_excel(f)))
   con <- if (grepl("\\.gz$", f)) gzfile(f) else file(f); h0 <- readLines(con, n = 50); close(con)
-  nskip <- which(!grepl("^#", h0))[1] - 1; h1 <- h0[nskip + 1:2]; if (nskip) say("skipped ", nskip, " comment line(s)")
-  sep <- if (grepl("\t", h1[1])) "\t" else ","; nh <- length(strsplit(h1[1], sep, fixed = TRUE)[[1]]); nd <- length(strsplit(h1[2], sep, fixed = TRUE)[[1]])
-  d <- fread(f, sep = sep, header = FALSE, skip = nskip + 1)
-  hd <- gsub('^"|"$', "", strsplit(h1[1], sep, fixed = TRUE)[[1]])
+  nskip <- which(!grepl("^#|^\\s*$", h0))[1] - 1  # comment and blank lines before the header (GSE86434)
+  h1 <- h0[nskip + 1:2]; if (nskip) say("skipped ", nskip, " comment or blank line(s)")
+  sep <- if (grepl("\t", h1[1])) "\t" else ","  # fields counted as separators + 1 (strsplit drops empty trailing fields)
+  nf <- function(x) lengths(regmatches(x, gregexpr(sep, x, fixed = TRUE))) + 1; nh <- nf(h1[1]); nd <- nf(h1[2])
+  d <- if (sep == "\t") {  # keep only rows with the field count of the first data row (GSE86434: later short rows misled fread)
+    fread(cmd = sprintf("%s %s | awk -F'\\t' 'NR > %d && NF == %d'", if (grepl("\\.gz$", f)) "zcat" else "cat", shQuote(f), nskip + 1, nd),
+          sep = "\t", header = FALSE)
+  } else fread(f, sep = sep, header = FALSE, skip = nskip + 1)
+  for (k in names(d)) if (is.character(d[[k]])) {  # quoted numbers (E-MTAB-12751)
+    v <- suppressWarnings(as.numeric(d[[k]])); if (mean(!is.na(v[nzchar(d[[k]])])) > 0.95) set(d, j = k, value = v)
+  }
+  hd <- gsub('^"|"$', "", strsplit(paste0(h1[1], sep, "x"), sep, fixed = TRUE)[[1]]); hd <- trimws(hd[-length(hd)])  # keep empty fields
   if (nh == nd - 1) { hd <- c("feature_id", hd); say("header has one field fewer than the data rows: first column taken as feature ids") }
   hd[hd == ""] <- "feature_id"; setnames(d, make.unique(hd[seq_len(ncol(d))])); d
 }
@@ -151,7 +160,7 @@ if (method == "inspect") {
     pd <- oligo:::cleanPlatformName(t)
     if (!requireNamespace(pd, quietly = TRUE)) BiocManager::install(pd, update = FALSE, ask = FALSE)
     r <- oligo::rma(oligo::read.celfiles(f[ty == t], pkgname = pd))
-    e <- exprs(r); colnames(e) <- fg[colnames(e)]; say(t, ": RMA ", nrow(e), " probe sets x ", ncol(e), " arrays")
+    e <- exprs(r); colnames(e) <- fg[basename(f[ty == t])]; say(t, ": RMA ", nrow(e), " probe sets x ", ncol(e), " arrays")  # oligo keeps the file order
     E <- if (is.null(E)) e else { k <- intersect(rownames(E), rownames(e)); say("second array type: kept ", length(k), " shared probe sets"); cbind(E[k, ], e[k, ]) }
   }
 } else if (method == "agilent1") {
@@ -201,7 +210,9 @@ if (method == "inspect") {
     }
   }
 } else if (method == "kallisto") {  # per-sample kallisto abundance files -> gene counts with tximport (Ensembl 112 transcript-gene map)
-  f <- raw_files(); f <- f[grepl("abundance\\.(tsv|h5)(\\.gz)?$", f)]; say("kallisto files: ", length(f))
+  f <- raw_files(); fa <- f[grepl("abundance\\.(tsv|h5)(\\.gz)?$", f)]
+  if (!length(fa)) fa <- f[sapply(f, function(x) { con <- gzfile(x); h <- readLines(con, n = 1); close(con); grepl("target_id", h) && grepl("est_counts", h) })]
+  f <- fa; say("kallisto files: ", length(f))
   gtf <- Sys.getenv("P3_GTF", "/kaggle/temp/Homo_sapiens.GRCh38.112.gtf.gz")
   if (!file.exists(gtf)) download.file("https://ftp.ensembl.org/pub/release-112/gtf/homo_sapiens/Homo_sapiens.GRCh38.112.gtf.gz", gtf, quiet = TRUE)
   tl <- fread(cmd = paste("zcat", shQuote(gtf), "| awk -F'\\t' '$3==\"transcript\"' | cut -f9"), sep = "\n", header = FALSE)[[1]]
@@ -214,11 +225,14 @@ if (method == "inspect") {
   if (!file.exists(f)) { f2 <- grep(a[6], list.files(raw, full.names = TRUE), value = TRUE); if (length(f2)) f <- f2[1] }  # ArrayExpress: a regex
   peek(f, 3)
   d <- read_author(f)
-  idc <- names(d)[1]; num <- names(d)[sapply(d, is.numeric)]; num <- setdiff(num, idc)
+  idn <- grep("^(probe_?id|id_ref|probe_?name|probeid|gene[ _.]?id|ensembl([ _.]?gene)?([ _.]?id)?|ensid|target_id)$", names(d), ignore.case = TRUE, value = TRUE)
+  idc <- if (length(idn)) idn[1] else names(d)[1]  # a named id column first (GSE86434: PROBE_ID after a row index)
+  num <- names(d)[sapply(d, is.numeric)]; num <- setdiff(num, c(idc, grep("^(x|v1|feature_id|start|end|length|gene_start|gene_end|gene_length|chromosome|chr)$", names(d), ignore.case = TRUE, value = TRUE)))
   det <- grep("detection|pval|p[._ ]?value", num, ignore.case = TRUE, value = TRUE); val <- setdiff(num, det)
   if (any(grepl("avg_signal", val, ignore.case = TRUE))) val <- grep("avg_signal", val, ignore.case = TRUE, value = TRUE)  # not BEAD_STDERR, NBEADS
-  if (method == "counts" && any(grepl("rpkm|tpm|fpkm", val, ignore.case = TRUE)) && any(grepl("total counts|read count|raw count", val, ignore.case = TRUE)))
-    val <- grep("total counts|read count|raw count", val, ignore.case = TRUE, value = TRUE)  # count columns of an export with RPKM / TPM
+  crx <- "total counts|read count|raw count|[_ .]counts?$"
+  if (method == "counts" && any(grepl(crx, val, ignore.case = TRUE)) && !all(grepl(crx, val, ignore.case = TRUE)))
+    val <- grep(crx, val, ignore.case = TRUE, value = TRUE)  # the count columns of an export that also holds RPKM / TPM (GSE249477, GSE328687)
   say("file columns: ", ncol(d), "; id column '", idc, "'; numeric ", length(num), " (detection ", length(det), ", values ", length(val), ")")
   M <- as.matrix(d[, ..val]); rownames(M) <- as.character(d[[idc]])
   na <- rowSums(is.na(M)) > 0; if (any(na)) { say("rows with missing values dropped: ", sum(na), " of ", nrow(M)); M <- M[!na, , drop = FALSE] }
@@ -235,7 +249,9 @@ if (method == "inspect") {
       if (length(det) != length(val)) stop("detection and value columns do not pair: read by hand")
       P <- P0; if (median(P, na.rm = TRUE) > 0.5) { P <- 1 - P; say("detection given as 1 - p: converted") }
       x <- new("EListRaw", list(E = M, other = list(Detection = P), genes = data.frame(ID = rownames(M))))
-      E <- neqc(x, detection.p = "Detection")$E; say("neqc (normexp with detection p-values, quantile, log2)")
+      E <- tryCatch({ e <- neqc(x, detection.p = "Detection")$E; say("neqc (normexp with detection p-values, quantile, log2)"); e },
+        error = function(err) { say("FLAG NEQC-FAILED: ", conditionMessage(err), ": log2 + quantile instead (no sample removed)")
+                                normalizeBetweenArrays(log2(pmax(M, 1)), method = "quantile") })
     }
   } else if (method %in% c("abi_quantile", "table_quantile")) {
     E <- normalizeBetweenArrays(if (logscale) M else log2(pmax(M, 1)), method = "quantile"); say(if (logscale) "quantile (log values)" else "log2 + quantile")

@@ -36,7 +36,7 @@ base = info["httpLink"].rstrip("/") + "/Files/"
 names = re.findall(r'href="([^"?/][^"]*)"', get(base).decode("utf-8", "replace"))
 sdrf = [n for n in names if n.endswith(".sdrf.txt")]
 want = [n for n in names if re.search(rx, n)]
-print(f"{acc}: {len(names)} files listed, {len(want)} match '{rx}', SDRF {sdrf}")
+print(f"{acc}: {len(names)} files listed, {len(want)} match '{rx}', SDRF {sdrf}", flush=True)
 if not sdrf:
     raise SystemExit("NO SDRF")
 with open(htsv, "a") as hf:
