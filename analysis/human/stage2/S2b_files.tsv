@@ -25,144 +25,6 @@ E-GEOD-85804	12	0					ok
 E-HCAD-14	0	0					ok
 E-MTAB-11103	48	0					ok
 E-MTAB-14179	42	0					ok
-E-MTAB-6555	30	0					ok
-E-PROT-105	0	0					ok
-E-PROT-23	0	0					ok
-E-PROT-41	0	0					ok
-E-PROT-56	0	0					ok
-GSE103393	118	0	normalized(1); non-normalized(1)	GSE103393_Normalized_data.txt.gz; GSE103393_Raw_data.txt.gz		GSE103393_series_matrix.txt.gz: 118 samples x 33 lines	ok
-GSE110298	34	0	archive(1); other(1)	GSE110298_RAW.tar; filelist.txt	CEL(34)	GSE110298_series_matrix.txt.gz: 34 samples x 54675 lines	ok
-GSE117589	37	6	archive(1); other(1)	GSE117589_RAW.tar; filelist.txt	CEL(31)	GSE117589-GPL16791_series_matrix.txt.gz: 6 samples x 0 lines; GSE117589-GPL25371_series_matrix.txt.gz: 31 samples x 20027 lines	ok
-GSE124326	480	480	counts(1)	GSE124326_count_matrix.txt.gz		GSE124326_series_matrix.txt.gz: 480 samples x 0 lines	ok
-GSE131279	78	0	archive(1); other(1)	GSE131279_RAW.tar; filelist.txt	IDAT(78)	GSE131279_series_matrix.txt.gz: 78 samples x 48107 lines	ok
-GSE136243	164	164	TPM/FPKM(2)	GSE136243_TE_TPM_all_samples.txt.gz; GSE136243_gene_TPM_all_samples.txt.gz		GSE136243_series_matrix.txt.gz: 164 samples x 0 lines	ok
-GSE140829	587	0	normalized(1); non-normalized(1)	GSE140829_final_normalized_data.txt.gz; GSE140829_raw_data.txt.gz		GSE140829_series_matrix.txt.gz: 587 samples x 47008 lines	ok
-GSE150693	197	0	archive(1); other(1)	GSE150693_RAW.tar; filelist.txt	other(197)	GSE150693_series_matrix.txt.gz: 197 samples x 2562 lines	ok
-GSE157239	16	0	archive(1); other(1)	GSE157239_RAW.tar; filelist.txt	normalized(16); CEL(16)	GSE157239_series_matrix.txt.gz: 16 samples x 6658 lines	ok
-GSE161999	70	0	archive(1); other(1)	GSE161999_RAW.tar; filelist.txt	CEL(70)	GSE161999-GPL16384_series_matrix.txt.gz: 35 samples x 1733 lines; GSE161999-GPL571_series_matrix.txt.gz: 35 samples x 22215 lines	ok
-GSE168522	6	6	other(6); normalized(1)	GSE168522_B_cell_data.txt.gz; GSE168522_CD4_T_cell_data.txt.gz; GSE168522_CD8_T_cell_data.txt.gz; GSE168522_Gene_expression_of_six_samples_data.txt.gz; GSE168522_HSC_data.txt.gz; GSE168522_Monocytes_data.txt.gz; GSE168522_NK_cell_data.txt.gz		GSE168522_series_matrix.txt.gz: 6 samples x 0 lines	ok
-GSE180081	96	0	TPM/FPKM(2)	GSE180081_CathDx_HG38_realign_RPKMs.xlsx; GSE180081_CathDx_hg19_RPKMs.xlsx		GSE180081_series_matrix.txt.gz: 96 samples x 0 lines	ok
-GSE181981	24	24	counts(1)	GSE181981_Raw_gene_counts_matrix.txt.gz		GSE181981_series_matrix.txt.gz: 24 samples x 0 lines	ok
-GSE184942	10	10	other(1)	GSE184942_CA1_result.txt.gz		GSE184942_series_matrix.txt.gz: 10 samples x 0 lines	ok
-GSE195872	58	0	archive(1); other(1)	GSE195872_RAW.tar; filelist.txt	CEL(58)	GSE195872_series_matrix.txt.gz: 58 samples x 138745 lines	ok
-GSE20686	393	0	archive(1); other(1)	GSE20686_RAW.tar; filelist.txt	other(393)	GSE20686_series_matrix.txt.gz: 393 samples x 45015 lines	ok
-GSE21862	144	0	other(4); archive(1)	GSE21862_GSM543663-GSM543783.txt.gz; GSE21862_GSM543784-GSM543807.txt.gz; GSE21862_RAW.tar; GSE21862_readme.txt.gz; filelist.txt		GSE21862_series_matrix.txt.gz: 144 samples x 22177 lines	ok
-GSE224443	11	11	normalized(1)	GSE224443_miRNA_expression_norm.txt.gz		GSE224443_series_matrix.txt.gz: 11 samples x 0 lines	ok
-GSE233279	24	24				GSE233279-GPL18573_series_matrix.txt.gz: 24 samples x 0 lines; GSE233279-GPL27943_series_matrix.txt.gz: 16 samples x 0 lines	ok
-GSE243292	15	15	single-cell(3); normalized(1)	GSE243292_ADsnRNAseq_GEO.h5ad.gz; GSE243292_Astrocyte_GEO.h5ad.gz; GSE243292_Microglia_GEO.h5ad.gz; GSE243292_processed_data_readme.txt		GSE243292_series_matrix.txt.gz: 15 samples x 0 lines	ok
-GSE252168	303	0	normalized(2); archive(1); other(1)	GSE252168_Matrix_non-normalized.txt.gz; GSE252168_Matrix_normalized.txt.gz; GSE252168_RAW.tar; filelist.txt		GSE252168_series_matrix.txt.gz: 303 samples x 30715 lines	ok
-GSE263038	3	3	archive(1); other(1)	GSE263038_RAW.tar; filelist.txt	single-cell(48); other(24)	GSE263038_series_matrix.txt.gz: 3 samples x 0 lines	ok
-GSE269478	30	30	other(3); single-cell(1)	GSE269478_mono_RNA_protein_15.mtx.gz; GSE269478_mono_RNA_protein_obs.txt.gz; GSE269478_mono_RNA_protein_var.txt.gz; GSE269478_readme.txt		GSE269478_series_matrix.txt.gz: 30 samples x 0 lines	ok
-GSE276756	41	41	archive(1); counts(1); other(1)	GSE276756_RAW.tar; GSE276756_raw_counts.txt.gz; filelist.txt	normalized(41)	GSE276756_series_matrix.txt.gz: 41 samples x 0 lines	ok
-GSE288856	113	113	archive(1); other(1)	GSE288856_RAW.tar; filelist.txt	single-cell(114); other(113)	GSE288856_series_matrix.txt.gz: 113 samples x 0 lines	ok
-GSE297551	60	60	other(23); archive(1)	GSE297551_RAW.tar; GSE297551_WB_LJ_A10-WT_S29_Aligned.sortedByCoord.rm_dup.bed.gz; GSE297551_WB_LJ_A11-WT_S30_Aligned.sortedByCoord.rm_dup.bed.gz; GSE297551_WB_LJ_A12-WT_S31_Aligned.sortedByCoord.rm_dup.bed.gz; GSE297551_WB_LJ_A13-WT_S32_Aligned.sortedByCoord.rm_dup.bed.gz; GSE297551_WB_LJ_A15-WT_S34_Aligned.sortedByCoord.rm_dup.bed.gz; GSE297551_WB_LJ_A16-WT_S35_Aligned.sortedByCoord.rm_dup.bed.gz; GSE297551_WB_LJ_A18-WT_S37_Aligned.sortedByCoord.rm_dup.bed.gz; GSE297551_WB_LJ_A4-WT_S23_Aligned.sortedByCoord.rm_dup.bed.gz; GSE297551_WB_LJ_A5-WT_S24_Aligned.sortedByCoord.rm_dup.bed.gz; GSE2975	other(16)	GSE297551_series_matrix.txt.gz: 60 samples x 0 lines	ok
-GSE307931	164	164	archive(1); other(1)	GSE307931_RAW.tar; filelist.txt	other(164)	GSE307931_series_matrix.txt.gz: 164 samples x 0 lines	ok
-GSE318560	20	20	counts(1)	GSE318560_raw_counts_matrix.txt.gz		GSE318560_series_matrix.txt.gz: 20 samples x 0 lines	ok
-GSE329249	120	120	normalized(1)	GSE329249_PR2736_expression.xlsx		GSE329249_series_matrix.txt.gz: 120 samples x 0 lines	ok
-GSE3489	28	0				GSE3489_series_matrix.txt.gz: 28 samples x 12625 lines	ok
-GSE37264	16	0	other(2); archive(1)	GSE37264_RAW.tar; GSE37264_alternative_splicing_analysis.xlsx; filelist.txt	CEL(16)	GSE37264_series_matrix.txt.gz: 16 samples x 232479 lines	ok
-GSE45847	42	0	archive(1); other(1)	GSE45847_RAW.tar; filelist.txt	other(42)	GSE45847_series_matrix.txt.gz: 42 samples x 15049 lines	ok
-GSE53695	17	17	archive(1); other(1)	GSE53695_RAW.tar; filelist.txt	other(17)	GSE53695-GPL10999_series_matrix.txt.gz: 6 samples x 0 lines; GSE53695-GPL15520_series_matrix.txt.gz: 1 samples x 0 lines; GSE53695-GPL16791_series_matrix.txt.gz: 10 samples x 0 lines	ok
-GSE59206	198	0	normalized(1); archive(1); other(1)	GSE59206_Non-normalized_data.txt.gz; GSE59206_RAW.tar; filelist.txt		GSE59206_series_matrix.txt.gz: 198 samples x 47219 lines	ok
-GSE65298	62	0	non-normalized(1)	GSE65298_CHASRSY7_Matrix_Raw.txt.gz		GSE65298_series_matrix.txt.gz: 62 samples x 18629 lines	ok
-GSE68526	121	0	normalized(1)	GSE68526_non_normalized.txt.gz		GSE68526_series_matrix.txt.gz: 121 samples x 34581 lines	ok
-GSE79092	106	0	non-normalized(1)	GSE79092_GA_JITW_Matrix_Raw.txt.gz		GSE79092_series_matrix.txt.gz: 106 samples x 34667 lines	ok
-GSE93885	18	0	archive(1); other(1)	GSE93885_RAW.tar; filelist.txt	CEL(18)	GSE93885_series_matrix.txt.gz: 18 samples x 53617 lines	ok
-E-ATMX-25	0	0					ok
-E-GEOD-10072	107	0					ok
-E-GEOD-11097	0	0					ok
-E-GEOD-13035	0	0					ok
-E-GEOD-14275	0	0					ok
-E-GEOD-15641	92	0					ok
-E-GEOD-18517	0	0					ERROR <urlopen error [Errno 111] Connection refused>: https://www.ebi.ac.uk/biostudies/files/E-GEOD-18517/
-E-GEOD-20231	0	0					ok
-E-GEOD-21668	6	0					ok
-E-GEOD-2457	0	0					ok
-E-GEOD-29378	63	0					ok
-E-GEOD-3305	0	0					ok
-E-GEOD-34879	38	0					ok
-E-GEOD-38836	9	0					ok
-E-GEOD-40824	0	0					ok
-E-GEOD-43582	6	0					ok
-E-GEOD-4922	578	0					ok
-E-GEOD-52405	0	0					ok
-E-GEOD-54213	24	0					ok
-E-GEOD-60052	86	0					ok
-E-GEOD-65135	28	0					ok
-E-GEOD-7127	63	0					ok
-E-GEOD-8977	22	0					ok
-E-HCAD-35	0	0					ok
-E-MTAB-11222	9	0					ok
-E-MTAB-16535	149	0					ok
-E-MTAB-6666	346	0					ok
-E-PROT-106	0	0					ok
-E-PROT-29	0	0					ok
-E-PROT-42	0	0					ok
-E-PROT-57	0	0					ok
-GSE104640	248	0	archive(1); normalized(1); other(1)	GSE104640_RAW.tar; GSE104640_non_normalized.txt.gz; filelist.txt		GSE104640_series_matrix.txt.gz: 248 samples x 47192 lines	ok
-GSE110731	25	25	archive(1); other(1)	GSE110731_RAW.tar; filelist.txt	other(25)	GSE110731_series_matrix.txt.gz: 25 samples x 0 lines	ok
-GSE118553	401	0	archive(1); normalized(1); other(1)	GSE118553_RAW.tar; GSE118553_non-normalized_data.txt.gz; filelist.txt		GSE118553_series_matrix.txt.gz: 401 samples x 47323 lines	ok
-GSE125050	113	113	archive(1); other(1)	GSE125050_RAW.tar; filelist.txt	other(113)	GSE125050_series_matrix.txt.gz: 113 samples x 0 lines	ok
-GSE131617	426	0	other(2); archive(1)	GSE131617_RAW.tar; GSE131617_Subject_info_Miyashita_TranslPsychiatry_2014_Supple_TS8.xlsx; filelist.txt	CEL(426); normalized(426)	GSE131617-GPL5175_series_matrix.txt.gz: 213 samples x 22011 lines; GSE131617-GPL5188_series_matrix.txt.gz: 213 samples x 287329 lines	ok
-GSE138260	36	0	archive(1); other(1)	GSE138260_RAW.tar; filelist.txt	other(36)	GSE138260_series_matrix.txt.gz: 36 samples x 947672 lines	ok
-GSE140831	1129	0				GSE140831_series_matrix.txt.gz: 1129 samples x 47008 lines	ok
-GSE150696	42	0	archive(1); other(1)	GSE150696_RAW.tar; filelist.txt	CEL(42)	GSE150696_series_matrix.txt.gz: 42 samples x 925032 lines	ok
-GSE157827	21	21	archive(1); other(1)	GSE157827_RAW.tar; filelist.txt	single-cell(42); other(21)	GSE157827_series_matrix.txt.gz: 21 samples x 0 lines	ok
-GSE163296	22	0	normalized(1); archive(1); other(1)	GSE163296_Log2_Norm_Genes.xlsx; GSE163296_RAW.tar; filelist.txt	other(22)	GSE163296_series_matrix.txt.gz: 22 samples x 8104 lines	ok
-GSE168813	15	15	counts(1)	GSE168813_Matrix_counts.txt.gz		GSE168813_series_matrix.txt.gz: 15 samples x 0 lines	ok
-GSE180082	80	0	TPM/FPKM(1)	GSE180082_TruCAD_SeqLL_RPKMs.xlsx		GSE180082_series_matrix.txt.gz: 80 samples x 0 lines	ok
-GSE181982	384	384				GSE181982_series_matrix.txt.gz: 384 samples x 0 lines	ok
-GSE185101	94	94	non-normalized(1); normalized(1)	GSE185101_mirtop_rawData.tsv.gz; GSE185101_processed_data_header_key.txt.gz		GSE185101_series_matrix.txt.gz: 94 samples x 0 lines	ok
-GSE19738	132	0	archive(1); other(1)	GSE19738_RAW.tar; filelist.txt	other(132)	GSE19738_series_matrix.txt.gz: 132 samples x 41000 lines	ok
-GSE207715	282	0	archive(1); other(1)	GSE207715_RAW.tar; filelist.txt	other(282)	GSE207715-GPL21576_series_matrix.txt.gz: 108 samples x 5893 lines; GSE207715-GPL25134_series_matrix.txt.gz: 174 samples x 2549 lines	ok
-GSE220113	35	35	archive(1); other(1)	GSE220113_RAW.tar; filelist.txt	counts(35)	GSE220113_series_matrix.txt.gz: 35 samples x 0 lines	ok
-GSE225158	24	24	other(1); single-cell(1)	GSE225158_BU_OUD_Striatum_refined_all_SeuratObj_N22.h5Seurat; GSE225158_BU_OUD_Striatum_refined_all_SeuratObj_N22.h5ad.gz		GSE225158_series_matrix.txt.gz: 24 samples x 0 lines	ok
-GSE233387	18	18	archive(1); other(1)	GSE233387_RAW.tar; filelist.txt	single-cell(72); other(18); non-normalized(18)	GSE233387-GPL18573_series_matrix.txt.gz: 2 samples x 0 lines; GSE233387-GPL24676_series_matrix.txt.gz: 16 samples x 0 lines	ok
-GSE243743	94	94	archive(1); other(1)	GSE243743_RAW.tar; filelist.txt	archive(94)	GSE243743_series_matrix.txt.gz: 94 samples x 0 lines	ok
-GSE253155	194	194	counts(1)	GSE253155_counts.txt.gz		GSE253155_series_matrix.txt.gz: 194 samples x 0 lines	ok
-GSE263079	32	32	archive(1); other(1)	GSE263079_RAW.tar; filelist.txt	other(304); single-cell(64); normalized(16)	GSE263079-GPL24676_series_matrix.txt.gz: 12 samples x 0 lines; GSE263079-GPL34284_series_matrix.txt.gz: 20 samples x 0 lines	ok
-GSE26972	6	0	archive(1); other(1)	GSE26972_RAW.tar; filelist.txt	CEL(6)	GSE26972_series_matrix.txt.gz: 6 samples x 1411399 lines	ok
-GSE276898	41	41	counts(1)	GSE276898_raw_miRNA_counts.xlsx		GSE276898_series_matrix.txt.gz: 41 samples x 0 lines	ok
-GSE288917	32	32	other(2)	GSE288917_ApoEvcontrol_de_summary.csv.gz; GSE288917_PSENvControl_de_summary.csv.gz		GSE288917_series_matrix.txt.gz: 32 samples x 0 lines	ok
-GSE298758	36	36	counts(2)	GSE298758_Normalized_counts_RNAseq_decay.txt.gz; GSE298758_Rawcounts_RNAseq.txt.gz		GSE298758_series_matrix.txt.gz: 36 samples x 0 lines	ok
-GSE308007	31	0	archive(1); other(1)	GSE308007_RAW.tar; filelist.txt	single-cell(62); other(31)	GSE308007_series_matrix.txt.gz: 31 samples x 0 lines	ok
-GSE318816	126	126	other(1); counts(1)	GSE318816_clinical_info.txt.gz; GSE318816_counts.csv.gz		GSE318816_series_matrix.txt.gz: 126 samples x 0 lines	ok
-GSE33000	624	0	non-normalized(1)	GSE33000_raw_data.txt.gz		GSE33000_series_matrix.txt.gz: 624 samples x 39280 lines	ok
-GSE350329	24	24	counts(1)	GSE350329_raw_counts_all_samples.txt.gz		GSE350329_series_matrix.txt.gz: 24 samples x 0 lines	ok
-GSE39400	39	0	other(26); archive(1)	GSE39400_MAL_251485027356_S01_GE2-v5_95_Feb07_1_3.txt.gz; GSE39400_MAL_251485027356_S01_GE2-v5_95_Feb07_1_4.txt.gz; GSE39400_MAL_251485027357_S01_GE2-v5_95_Feb07_1_2.txt.gz; GSE39400_MAL_251485027357_S01_GE2-v5_95_Feb07_1_3.txt.gz; GSE39400_MAL_251485027358_S01_GE2-v5_95_Feb07_1_1.txt.gz; GSE39400_MAL_251485027358_S01_GE2-v5_95_Feb07_1_4.txt.gz; GSE39400_MAL_251485027359_S01_GE2-v5_95_Feb07_1_2.txt.gz; GSE39400_MAL_251485027359_S01_GE2-v5_95_Feb07_1_3.txt.gz; GSE39400_MAL_251485027360_S01_GE2-v5_95_Feb07_1_1.txt.gz; GSE39400_MAL_251485027360_S01_GE2-v5_95_Feb07_1_2.txt.gz; GSE39400_RAW.tar; GS		GSE39400_series_matrix.txt.gz: 39 samples x 41000 lines	ok
-GSE46131	20	20	other(2)	GSE46131_comparison.xls.gz; GSE46131_statistical_analysis.xls.gz		GSE46131_series_matrix.txt.gz: 20 samples x 0 lines	ok
-GSE53697	17	17	other(1)	GSE53697_RNAseq_AD.txt.gz		GSE53697_series_matrix.txt.gz: 17 samples x 0 lines	ok
-GSE60424	134	134	counts(1)	GSE60424_GEOSubmit_FC1to11_normalized_counts.txt.gz		GSE60424_series_matrix.txt.gz: 134 samples x 0 lines	ok
-GSE65317	93	0	non-normalized(1)	GSE65317_CHASRSY8_Matrix_Raw.txt.gz		GSE65317_series_matrix.txt.gz: 93 samples x 18629 lines	ok
-GSE68549	48	48	counts(1)	GSE68549_smoking_counts.txt.gz		GSE68549_series_matrix.txt.gz: 48 samples x 0 lines	ok
-GSE80696	26	0	archive(1); other(1)	GSE80696_RAW.tar; filelist.txt	other(26)	GSE80696_series_matrix.txt.gz: 26 samples x 16112 lines	ok
-GSE94138	94	0	other(3); archive(1); normalized(1); non-normalized(1)	GSE94138_GCF_2014_305_Ruth_Paulssen96HT_12_Sample_Probe_Profile.txt.gz; GSE94138_GEO_chrisf_supp_data.tab.gz; GSE94138_RAW.tar; GSE94138_vitD_data_normalized.tab.gz; GSE94138_vitD_data_raw.tab.gz; filelist.txt		GSE94138_series_matrix.txt.gz: 94 samples x 47323 lines	ok
-E-ATMX-26	0	0					ok
-E-GEOD-10255	161	0					ok
-E-GEOD-11121	200	0					ok
-E-GEOD-13070	364	0					ok
-E-GEOD-14383	36	0					ok
-E-GEOD-15757	0	0					ERROR <urlopen error [Errno 111] Connection refused>: https://www.ebi.ac.uk/biostudies/files/E-GEOD-15757/
-E-GEOD-18670	24	0					ok
-E-GEOD-20232	0	0					ok
-E-GEOD-21935	42	0					ok
-E-GEOD-24940	0	0					ok
-E-GEOD-30219	296	0					ok
-E-GEOD-3307	0	0					ERROR <urlopen error [Errno 111] Connection refused>: https://www.ebi.ac.uk/biostudies/files/E-GEOD-3307/E
-E-GEOD-3494	502	0					ok
-E-GEOD-3910	70	0					ok
-E-GEOD-41038	15	0					ok
-E-GEOD-44672	41	0					ok
-E-GEOD-49262	0	0					ok
-E-GEOD-5281	161	0					ok
-E-GEOD-54853	0	0					ok
-E-GEOD-6044	47	0					ok
-E-GEOD-6532	741	0					ok
-E-GEOD-7307	677	0					ok
-E-GEOD-9217	0	0					ok
-E-MARS-3	14	0					ok
-E-MTAB-11279	30	0					ok
-E-MTAB-2325	41	0					ok
 E-MTAB-6667	2967	0					ok
 E-PROT-107	0	0					ok
 E-PROT-31	0	0					ok
@@ -190,48 +52,48 @@ GSE233844	38	38	archive(1); other(1)	GSE233844_RAW.tar; filelist.txt	single-cell
 GSE243750	190	190	archive(1); other(1)	GSE243750_RAW.tar; filelist.txt	archive(151); single-cell(78); other(39)	GSE243750-GPL18573_series_matrix.txt.gz: 151 samples x 0 lines; GSE243750-GPL19057_series_matrix.txt.gz: 98 samples x 0 lines; GSE243750-GPL37309_series_matrix.txt.gz: 39 samples x 0 lines	ok
 GSE253603	30	30	other(1)	GSE253603_miRNA_plasma.csv.gz		GSE253603_series_matrix.txt.gz: 30 samples x 0 lines	ok
 GSE263468	244	244	normalized(1)	GSE263468_processed_data.h5ad		GSE263468-GPL18573_series_matrix.txt.gz: 128 samples x 0 lines; GSE263468-GPL24676_series_matrix.txt.gz: 116 samples x 0 lines	ok
-GSE269906	12	12	archive(1); other(1)	GSE269906_RAW.tar; filelist.txt	other(24)	GSE269906_series_matrix.txt.gz: 12 samples x 0 lines	ok
-GSE277313	485	485	single-cell(40)	GSE277313_Pool_10_int.rds.gz; GSE277313_Pool_11_int.rds.gz; GSE277313_Pool_12_int.rds.gz; GSE277313_Pool_13_int.rds.gz; GSE277313_Pool_14_int.rds.gz; GSE277313_Pool_15_int.rds.gz; GSE277313_Pool_16_int.rds.gz; GSE277313_Pool_17_int.rds.gz; GSE277313_Pool_1_int.rds.gz; GSE277313_Pool_2_int.rds.gz; GSE277313_Pool_3_int.rds.gz; GSE277313_Pool_4_int.rds.gz; GSE277313_Pool_5_int.rds.gz; GSE277313_Pool_6_int.rds.gz; GSE277313_Pool_7_int.rds.gz; GSE277313_Pool_8_int.rds.gz; GSE277313_Pool_9_int.rds.gz; GSE277313_g1.rds.gz; GSE277313_g10.rds.gz; GSE277313_g11.rds.gz; GSE277313_g12.rds.gz; GSE277313_g1		GSE277313_series_matrix.txt.gz: 485 samples x 0 lines	ok
-GSE291605	31	31	archive(1); other(1)	GSE291605_RAW.tar; filelist.txt	other(31)	GSE291605_series_matrix.txt.gz: 31 samples x 0 lines	ok
-GSE299043	654	654	single-cell(311)	GSE299043_582C_001.CZI-IA9924320.v1.h5ad; GSE299043_582C_001.CZI-IA9924321.v1.h5ad; GSE299043_582C_001.CZI-IA9924322.v1.h5ad; GSE299043_582C_001.CZI-IA9924323.v1.h5ad; GSE299043_582C_001.CZI-IA9924324.v1.h5ad; GSE299043_583B_002.CZI-IA9924325.v1.h5ad; GSE299043_583B_002.CZI-IA9924326.v1.h5ad; GSE299043_583B_002.CZI-IA9924327.v1.h5ad; GSE299043_583B_002.CZI-IA9924328.v1.h5ad; GSE299043_591C_003.CZI-IA10034920.v1.h5ad; GSE299043_591C_003.CZI-IA10034921.v1.h5ad; GSE299043_591C_003.CZI-IA10034922.v1.h5ad; GSE299043_591C_003.CZI-IA10034923.v1.h5ad; GSE299043_591C_003.CZI-IA10034924.v1.h5ad; GSE2990		GSE299043-GPL18573_series_matrix.txt.gz: 32 samples x 0 lines; GSE299043-GPL21697_series_matrix.txt.gz: 64 samples x 0 lines; GSE299043-GPL24676_series_matrix.txt.gz: 558 samples x 0 lines	ok
-GSE309036	19	19	counts(1)	GSE309036_counts_all_mature.tsv.gz		GSE309036_series_matrix.txt.gz: 19 samples x 0 lines	ok
-GSE318818	16	16	other(1)	GSE318818_Bulk_RNA-seq_iNeurons.xlsx		GSE318818_series_matrix.txt.gz: 16 samples x 0 lines	ok
-GSE331288	52	52	normalized(1); archive(1); other(1)	GSE331288_Donor_Sample_information.xlsx; GSE331288_RAW.tar; filelist.txt	other(52); single-cell(18)	GSE331288_series_matrix.txt.gz: 52 samples x 0 lines	ok
-GSE350676	4	4	archive(1); other(1)	GSE350676_RAW.tar; filelist.txt	single-cell(8); other(4)	GSE350676_series_matrix.txt.gz: 4 samples x 0 lines	ok
-GSE42057	136	0	archive(1); other(1)	GSE42057_RAW.tar; filelist.txt	CEL(136)	GSE42057_series_matrix.txt.gz: 136 samples x 12531 lines	ok
-GSE46579	70	70	other(1)	GSE46579_AD_ngs_data_summarized.xls.gz		GSE46579_series_matrix.txt.gz: 70 samples x 0 lines	ok
-GSE53699	64	64	archive(1); other(1)	GSE53699_RAW.tar; filelist.txt	other(26)	GSE53699-GPL10999_series_matrix.txt.gz: 6 samples x 0 lines; GSE53699-GPL15520_series_matrix.txt.gz: 10 samples x 0 lines; GSE53699-GPL16791_series_matrix.txt.gz: 48 samples x 0 lines	ok
-GSE62699	72	0	archive(1); other(1)	GSE62699_RAW.tar; filelist.txt	CEL(72)	GSE62699-GPL16384_series_matrix.txt.gz: 36 samples x 25119 lines; GSE62699-GPL571_series_matrix.txt.gz: 36 samples x 22277 lines	ok
-GSE65341	92	0	non-normalized(1)	GSE65341_CHASRSY9_Matrix_Raw.txt.gz		GSE65341_series_matrix.txt.gz: 92 samples x 34673 lines	ok
-GSE68559	98	98	archive(1); other(1)	GSE68559_RAW.tar; filelist.txt	other(98); normalized(98)	GSE68559-GPL16558_series_matrix.txt.gz: 27 samples x 0 lines; GSE68559-GPL20148_series_matrix.txt.gz: 71 samples x 0 lines	ok
-GSE83864	165	0	other(2); archive(1)	GSE83864_RAW.tar; GSE83864_supplementaryData.Rdata.gz; filelist.txt		GSE83864_series_matrix.txt.gz: 165 samples x 47295 lines	ok
-GSE95587	117	117	archive(1); other(1)	GSE95587_RAW.tar; filelist.txt	other(117)	GSE95587_series_matrix.txt.gz: 117 samples x 0 lines	ok
-E-ATMX-27	0	0					ok
-E-GEOD-10270	24	0					ok
-E-GEOD-11484	0	0					ok
-E-GEOD-13309	24	0					ok
-E-GEOD-14543	10	0					ok
-E-GEOD-15852	0	0					ERROR <urlopen error [Errno 111] Connection refused>: https://www.ebi.ac.uk/biostudies/files/E-GEOD-15852/
-E-GEOD-18842	91	0					ok
-E-GEOD-20291	30	0					ok
-E-GEOD-21942	29	0					ok
-E-GEOD-2508	195	0					ok
-E-GEOD-30249	0	0					ok
-E-GEOD-3309	0	0					ok
-E-GEOD-3526	353	0					ok
-E-GEOD-3911	59	0					ok
-E-GEOD-41194	50	0					ok
-E-GEOD-4475	221	0					ok
-E-GEOD-49263	0	0					ok
-E-GEOD-53197	0	0					ok
-E-GEOD-55048	8	0					ok
-E-GEOD-61086	0	0					ok
-E-GEOD-6570	0	0					ok
-E-GEOD-7390	198	0					ok
-E-GEOD-9624	11	0					ok
-E-MARS-4	2	0					ok
-E-MTAB-11921	56	0					ok
-E-MTAB-3732	27887	0					ok
+GSE271789	76	76	single-cell(2); archive(2); other(1)	GSE271789_BAL.seurat.object.rds.gz; GSE271789_PBMC.seurat.object.rds.gz; GSE271789_RAW.tar; GSE271789_demuxlet-outputs.zip; filelist.txt	single-cell(152); other(76)	GSE271789-GPL20301_series_matrix.txt.gz: 62 samples x 0 lines; GSE271789-GPL34281_series_matrix.txt.gz: 14 samples x 0 lines	ok
+GSE278723	248	248	counts(1); normalized(1)	GSE278723_Counts.txt.gz; GSE278723_sample_information.txt.gz		GSE278723_series_matrix.txt.gz: 248 samples x 0 lines	ok
+GSE292141	20	20	archive(1); other(1)	GSE292141_RAW.tar; filelist.txt	single-cell(40); other(20)	GSE292141_series_matrix.txt.gz: 20 samples x 0 lines	ok
+GSE300433	33	33	counts(1)	GSE300433_raw_counts.txt.gz		GSE300433_series_matrix.txt.gz: 33 samples x 0 lines	ok
+GSE309247	16	16	archive(1); other(1)	GSE309247_RAW.tar; filelist.txt	single-cell(32); other(16)	GSE309247_series_matrix.txt.gz: 16 samples x 0 lines	ok
+GSE324136	628	0	archive(1); other(1)	GSE324136_RAW.tar; filelist.txt	CEL(628)	GSE324136_series_matrix.txt.gz: 628 samples x 33297 lines	ok
+GSE332610	8	8	TPM/FPKM(1); counts(1)	GSE332610_TPMs_all_samples.csv.gz; GSE332610_counts_all_samples.csv.gz		GSE332610_series_matrix.txt.gz: 8 samples x 0 lines	ok
+GSE350859	140	140	counts(1)	GSE350859_SECmeres_counts_101226.csv.gz		GSE350859_series_matrix.txt.gz: 140 samples x 0 lines	ok
+GSE44456	39	0	archive(1); other(1)	GSE44456_RAW.tar; filelist.txt	CEL(39)	GSE44456_series_matrix.txt.gz: 39 samples x 28869 lines	ok
+GSE47415	48	0	archive(1); other(1)	GSE47415_RAW.tar; filelist.txt	other(48)	GSE47415_series_matrix.txt.gz: 48 samples x 41094 lines	ok
+GSE54837	226	0	archive(1); other(1)	GSE54837_RAW.tar; filelist.txt	CEL(226)	GSE54837_series_matrix.txt.gz: 226 samples x 54675 lines	ok
+GSE63061	388	0	normalized(2); archive(1); other(1)	GSE63061_RAW.tar; GSE63061_non-normalized.txt.gz; GSE63061_normalized.txt.gz; filelist.txt		GSE63061_series_matrix.txt.gz: 388 samples x 32049 lines	ok
+GSE66333	8	0	archive(1); other(1)	GSE66333_RAW.tar; filelist.txt	CEL(8)	GSE66333_series_matrix.txt.gz: 8 samples x 54675 lines	ok
+GSE69960	40	0	archive(1); other(1)	GSE69960_RAW.tar; filelist.txt	other(40)	GSE69960_series_matrix.txt.gz: 40 samples x 2027 lines	ok
+GSE85426	180	0	normalized(1); non-normalized(1)	GSE85426_normalized_data.txt.gz; GSE85426_raw_data.txt.gz		GSE85426_series_matrix.txt.gz: 180 samples x 0 lines	ok
+GSE97476	5066	2714	archive(1); other(1)	GSE97476_RAW.tar; filelist.txt	other(2714)	GSE97476-GPL10904_series_matrix.txt.gz: 2352 samples x 19309 lines; GSE97476-GPL11154_series_matrix.txt.gz: 2714 samples x 0 lines	ok
+E-ATMX-25	0	0					ok
+E-GEOD-10072	107	0					ok
+E-GEOD-11097	0	0					ok
+E-GEOD-13035	0	0					ok
+E-GEOD-14275	0	0					ok
+E-GEOD-15641	92	0					ok
+E-GEOD-18517	0	0					ok
+E-GEOD-20231	0	0					ok
+E-GEOD-21668	6	0					ok
+E-GEOD-2457	0	0					ok
+E-GEOD-29378	63	0					ok
+E-GEOD-3305	0	0					ok
+E-GEOD-34879	38	0					ok
+E-GEOD-38836	9	0					ok
+E-GEOD-40824	0	0					ok
+E-GEOD-43582	6	0					ok
+E-GEOD-4922	578	0					ok
+E-GEOD-52405	0	0					ok
+E-GEOD-54213	24	0					ok
+E-GEOD-60052	86	0					ok
+E-GEOD-65135	28	0					ok
+E-GEOD-7127	63	0					ok
+E-GEOD-8977	22	0					ok
+E-HCAD-35	0	0					ok
+E-MTAB-11222	9	0					ok
+E-MTAB-16535	149	0					ok
 E-MTAB-8065	50	0					ok
 E-PROT-108	0	0					ok
 E-PROT-32	0	0					ok
@@ -259,53 +121,53 @@ GSE23515	95	0	archive(1); other(1)	GSE23515_RAW.tar; filelist.txt	other(95)	GSE2
 GSE244985	138	138	other(2)	GSE244985_salmon_cutadapt.tsv.gz; GSE244985_star_gene.tsv.gz		GSE244985_series_matrix.txt.gz: 138 samples x 0 lines	ok
 GSE253782	77	77	counts(2)	GSE253782_counts_normalized_logrpkm.csv.gz; GSE253782_raw_counts.csv.gz		GSE253782_series_matrix.txt.gz: 77 samples x 0 lines	ok
 GSE264648	49	0	single-cell(8); counts(4)	GSE264648_UMAP_Liger_all_celltype.rds.gz; GSE264648_UMAP_astrocytes.rds.gz; GSE264648_UMAP_microglia.rds.gz; GSE264648_UMAP_oligodendrocytes.rds.gz; GSE264648_counts_all_celltype.rds.gz; GSE264648_counts_astrocytes.rds.gz; GSE264648_counts_microglia.rds.gz; GSE264648_counts_oligodendrocytes.rds.gz; GSE264648_metadata_all_celltype.rds.gz; GSE264648_metadata_astrocytes.rds.gz; GSE264648_metadata_microglia.rds.gz; GSE264648_metadata_oligodendrocytes.rds.gz		GSE264648_series_matrix.txt.gz: 49 samples x 0 lines	ok
-GSE271789	76	76	single-cell(2); archive(2); other(1)	GSE271789_BAL.seurat.object.rds.gz; GSE271789_PBMC.seurat.object.rds.gz; GSE271789_RAW.tar; GSE271789_demuxlet-outputs.zip; filelist.txt	single-cell(152); other(76)	GSE271789-GPL20301_series_matrix.txt.gz: 62 samples x 0 lines; GSE271789-GPL34281_series_matrix.txt.gz: 14 samples x 0 lines	ok
-GSE278723	248	248	counts(1); normalized(1)	GSE278723_Counts.txt.gz; GSE278723_sample_information.txt.gz		GSE278723_series_matrix.txt.gz: 248 samples x 0 lines	ok
-GSE292141	20	20	archive(1); other(1)	GSE292141_RAW.tar; filelist.txt	single-cell(40); other(20)	GSE292141_series_matrix.txt.gz: 20 samples x 0 lines	ok
-GSE300433	33	33	counts(1)	GSE300433_raw_counts.txt.gz		GSE300433_series_matrix.txt.gz: 33 samples x 0 lines	ok
-GSE309247	16	16	archive(1); other(1)	GSE309247_RAW.tar; filelist.txt	single-cell(32); other(16)	GSE309247_series_matrix.txt.gz: 16 samples x 0 lines	ok
-GSE324136	628	0	archive(1); other(1)	GSE324136_RAW.tar; filelist.txt	CEL(628)	GSE324136_series_matrix.txt.gz: 628 samples x 33297 lines	ok
-GSE332610	8	8	TPM/FPKM(1); counts(1)	GSE332610_TPMs_all_samples.csv.gz; GSE332610_counts_all_samples.csv.gz		GSE332610_series_matrix.txt.gz: 8 samples x 0 lines	ok
-GSE350859	140	140	counts(1)	GSE350859_SECmeres_counts_101226.csv.gz		GSE350859_series_matrix.txt.gz: 140 samples x 0 lines	ok
-GSE44456	39	0	archive(1); other(1)	GSE44456_RAW.tar; filelist.txt	CEL(39)	GSE44456_series_matrix.txt.gz: 39 samples x 28869 lines	ok
-GSE47415	48	0	archive(1); other(1)	GSE47415_RAW.tar; filelist.txt	other(48)	GSE47415_series_matrix.txt.gz: 48 samples x 41094 lines	ok
-GSE54837	226	0	archive(1); other(1)	GSE54837_RAW.tar; filelist.txt	CEL(226)	GSE54837_series_matrix.txt.gz: 226 samples x 54675 lines	ok
-GSE63060	329	0	normalized(2); archive(1); other(1)	GSE63060_RAW.tar; GSE63060_non-normalized.txt.gz; GSE63060_normalized.txt.gz; filelist.txt		GSE63060_series_matrix.txt.gz: 329 samples x 38323 lines	ok
-GSE65403	100	0	normalized(1)	GSE65403_non-normalized.txt.gz		GSE65403_series_matrix.txt.gz: 100 samples x 34670 lines	ok
-GSE69683	498	0	archive(1); other(1)	GSE69683_RAW.tar; filelist.txt	CEL(498)	GSE69683_series_matrix.txt.gz: 498 samples x 54715 lines	ok
-GSE84422	2004	0	archive(1); other(1)	GSE84422_RAW.tar; filelist.txt	CEL(2004)	GSE84422-GPL570_series_matrix.txt.gz: 102 samples x 54613 lines; GSE84422-GPL96_series_matrix.txt.gz: 951 samples x 22283 lines; GSE84422-GPL97_series_matrix.txt.gz: 951 samples x 22645 lines	ok
-GSE97474	2714	2714	archive(1); other(1)	GSE97474_RAW.tar; filelist.txt	other(2714)	GSE97474_series_matrix.txt.gz: 2714 samples x 0 lines	ok
-E-ATMX-28	0	0					ok
-E-GEOD-10524	120	0					ok
-E-GEOD-1159	293	0					ok
-E-GEOD-13355	180	0					ok
-E-GEOD-1456	318	0					ok
-E-GEOD-16011	284	0					ok
-E-GEOD-19188	156	0					ok
-E-GEOD-20292	26	0					ok
-E-GEOD-2240	70	0					ok
-E-GEOD-25136	79	0					ok
-E-GEOD-30282	65	0					ok
-E-GEOD-33245	0	0					ok
-E-GEOD-3594	0	0					ok
-E-GEOD-3912	113	0					ok
-E-GEOD-41368	12	0					ok
-E-GEOD-44770	460	0					ok
-E-GEOD-50081	181	0					ok
-E-GEOD-53325	16	0					ok
-E-GEOD-55267	69	0					ok
-E-GEOD-61146	0	0					ok
-E-GEOD-66384	14	0					ok
-E-GEOD-75343	45	0					ok
-E-GEOD-9716	38	0					ok
-E-MARS-5	20	0					ok
-E-MTAB-11975	64	0					ok
-E-MTAB-5200	3372	0					ok
-E-MTAB-8283	15	0					ok
-E-PROT-109	0	0					ok
-E-PROT-33	0	0					ok
-E-PROT-45	0	0					ok
-E-PROT-63	0	0					ok
+GSE27272	183	0	normalized(3); archive(1); other(1)	GSE27272_RAW.tar; GSE27272_non-normalized_cord_blood.txt.gz; GSE27272_non-normalized_maternal_blood.txt.gz; GSE27272_non-normalized_placenta.txt.gz; filelist.txt		GSE27272_series_matrix.txt.gz: 183 samples x 24526 lines	ok
+GSE279624	20	20	archive(1); other(1)	GSE279624_RAW.tar; filelist.txt	other(40)	GSE279624_series_matrix.txt.gz: 20 samples x 0 lines	ok
+GSE29378	63	0	archive(1); normalized(1); other(1)	GSE29378_RAW.tar; GSE29378_non-normalized.txt.gz; filelist.txt		GSE29378_series_matrix.txt.gz: 63 samples x 48803 lines	ok
+GSE30272	269	0	other(3); normalized(1); archive(1)	GSE30272_ExprsMtxCleanedN269_31SVN.txt.gz; GSE30272_ModelMatrix.txt.gz; GSE30272_RAW.tar; GSE30272_SVN31Matrix.txt.gz; filelist.txt	other(269)	GSE30272_series_matrix.txt.gz: 269 samples x 30176 lines	ok
+GSE30945	31	0	archive(1); other(1)	GSE30945_RAW.tar; filelist.txt	other(31)	GSE30945_series_matrix.txt.gz: 31 samples x 24267 lines	ok
+GSE325391	27	27	single-cell(2)	GSE325391_adultgc_filtered.RDS; GSE325391_fetal_filtered.RDS		GSE325391_series_matrix.txt.gz: 27 samples x 0 lines	ok
+GSE335667	10	10	archive(1); other(1)	GSE335667_RAW.tar; filelist.txt	single-cell(20)	GSE335667_series_matrix.txt.gz: 10 samples x 0 lines	ok
+GSE350921	28	28	archive(1); other(1)	GSE350921_RAW.tar; filelist.txt	single-cell(56); other(28)	GSE350921_series_matrix.txt.gz: 28 samples x 0 lines	ok
+GSE44768	230	0	other(1)	GSE44768_originalDataFile_CR.txt.gz		GSE44768_series_matrix.txt.gz: 230 samples x 39280 lines	ok
+GSE47443	225	0	archive(1); other(1)	GSE47443_RAW.tar; filelist.txt	other(225)	GSE47443_series_matrix.txt.gz: 225 samples x 173064 lines	ok
+GSE55762	122	0	normalized(1)	GSE55762_Non-normalized_data.txt.gz		GSE55762_series_matrix.txt.gz: 122 samples x 33869 lines	ok
+GSE63063	717	0	archive(1); other(1)	GSE63063_RAW.tar; filelist.txt		GSE63063-GPL10558_series_matrix.txt.gz: 388 samples x 32049 lines; GSE63063-GPL6947_series_matrix.txt.gz: 329 samples x 38323 lines	ok
+GSE67281	88	0	other(44)	GSE67281_041411_252523810011_S01_GE2_107_Sep09_1_1.txt.gz; GSE67281_041411_252523810011_S01_GE2_107_Sep09_1_2.txt.gz; GSE67281_041411_252523810011_S01_GE2_107_Sep09_1_3.txt.gz; GSE67281_041411_252523810011_S01_GE2_107_Sep09_1_4.txt.gz; GSE67281_041411_252523810013_S01_GE2_107_Sep09_1_1.txt.gz; GSE67281_041411_252523810013_S01_GE2_107_Sep09_1_2.txt.gz; GSE67281_041411_252523810013_S01_GE2_107_Sep09_1_3.txt.gz; GSE67281_041411_252523810013_S01_GE2_107_Sep09_1_4.txt.gz; GSE67281_041411_252523810014_S01_GE2_107_Sep09_1_1.txt.gz; GSE67281_041411_252523810014_S01_GE2_107_Sep09_1_2.txt.gz; GSE67281_0		GSE67281_series_matrix.txt.gz: 88 samples x 45220 lines	ok
+GSE71220	617	0	archive(1); other(1)	GSE71220_RAW.tar; filelist.txt	CEL(617)	GSE71220_series_matrix.txt.gz: 617 samples x 12381 lines	ok
+GSE86434	251	0	archive(1); normalized(1); other(1)	GSE86434_RAW.tar; GSE86434_non-normalized_data.txt.gz; filelist.txt	IDAT(251)	GSE86434_series_matrix.txt.gz: 251 samples x 46835 lines	ok
+GSE97644	97	97	other(1); counts(1)	GSE97644_ActiveBrainStudy-Age_Gender_MOCA-Score.csv.gz; GSE97644_Normalized-Counts-microRNA-Final-10-5-17.csv.gz		GSE97644_series_matrix.txt.gz: 97 samples x 0 lines	ok
+E-ATMX-26	0	0					ERROR <urlopen error [Errno 104] Connection reset by peer>: https://www.ebi.ac.uk/biostudies/files/E-ATMX-
+E-GEOD-10255	0	0					ERROR <urlopen error [Errno 104] Connection reset by peer>: https://www.ebi.ac.uk/biostudies/files/E-GEOD-
+E-GEOD-11121	0	0					ERROR <urlopen error [Errno 104] Connection reset by peer>: https://www.ebi.ac.uk/biostudies/files/E-GEOD-
+E-GEOD-13070	0	0					ERROR <urlopen error [Errno 104] Connection reset by peer>: https://www.ebi.ac.uk/biostudies/files/E-GEOD-
+E-GEOD-14383	0	0					ERROR <urlopen error [Errno 104] Connection reset by peer>: https://www.ebi.ac.uk/biostudies/files/E-GEOD-
+E-GEOD-15757	0	0					ERROR <urlopen error [Errno 104] Connection reset by peer>: https://www.ebi.ac.uk/biostudies/files/E-GEOD-
+E-GEOD-18670	0	0					ERROR <urlopen error [Errno 104] Connection reset by peer>: https://www.ebi.ac.uk/biostudies/files/E-GEOD-
+E-GEOD-20232	0	0					ERROR <urlopen error [Errno 104] Connection reset by peer>: https://www.ebi.ac.uk/biostudies/files/E-GEOD-
+E-GEOD-21935	0	0					ERROR <urlopen error [Errno 104] Connection reset by peer>: https://www.ebi.ac.uk/biostudies/files/E-GEOD-
+E-GEOD-24940	0	0					ERROR <urlopen error [Errno 104] Connection reset by peer>: https://www.ebi.ac.uk/biostudies/files/E-GEOD-
+E-GEOD-30219	0	0					ERROR <urlopen error [Errno 104] Connection reset by peer>: https://www.ebi.ac.uk/biostudies/files/E-GEOD-
+E-GEOD-3307	0	0					ERROR <urlopen error [Errno 104] Connection reset by peer>: https://www.ebi.ac.uk/biostudies/files/E-GEOD-
+E-GEOD-3494	0	0					ERROR <urlopen error [Errno 104] Connection reset by peer>: https://www.ebi.ac.uk/biostudies/files/E-GEOD-
+E-GEOD-3910	0	0					ERROR <urlopen error [Errno 104] Connection reset by peer>: https://www.ebi.ac.uk/biostudies/files/E-GEOD-
+E-GEOD-41038	0	0					ERROR <urlopen error [Errno 104] Connection reset by peer>: https://www.ebi.ac.uk/biostudies/files/E-GEOD-
+E-GEOD-44672	0	0					ERROR <urlopen error [Errno 104] Connection reset by peer>: https://www.ebi.ac.uk/biostudies/files/E-GEOD-
+E-GEOD-49262	0	0					ERROR <urlopen error [Errno 104] Connection reset by peer>: https://www.ebi.ac.uk/biostudies/files/E-GEOD-
+E-GEOD-5281	0	0					ERROR <urlopen error [Errno 104] Connection reset by peer>: https://www.ebi.ac.uk/biostudies/files/E-GEOD-
+E-GEOD-54853	0	0					ERROR <urlopen error [Errno 104] Connection reset by peer>: https://www.ebi.ac.uk/biostudies/files/E-GEOD-
+E-GEOD-6044	0	0					ERROR <urlopen error [Errno 104] Connection reset by peer>: https://www.ebi.ac.uk/biostudies/files/E-GEOD-
+E-GEOD-6532	0	0					ERROR <urlopen error [Errno 104] Connection reset by peer>: https://www.ebi.ac.uk/biostudies/files/E-GEOD-
+E-GEOD-7307	0	0					ERROR <urlopen error [Errno 104] Connection reset by peer>: https://www.ebi.ac.uk/biostudies/files/E-GEOD-
+E-GEOD-9217	0	0					ERROR <urlopen error [Errno 104] Connection reset by peer>: https://www.ebi.ac.uk/biostudies/files/E-GEOD-
+E-MARS-3	0	0					ERROR <urlopen error [Errno 104] Connection reset by peer>: https://www.ebi.ac.uk/biostudies/files/E-MARS-
+E-MTAB-11279	0	0					ERROR <urlopen error [Errno 104] Connection reset by peer>: https://www.ebi.ac.uk/biostudies/files/E-MTAB-
+E-MTAB-2325	0	0					ERROR <urlopen error [Errno 104] Connection reset by peer>: https://www.ebi.ac.uk/biostudies/files/E-MTAB-
+E-MTAB-8283	0	0					ERROR <urlopen error [Errno 104] Connection reset by peer>: https://www.ebi.ac.uk/biostudies/files/E-MTAB-
+E-PROT-109	0	0					ERROR <urlopen error [Errno 104] Connection reset by peer>: https://www.ebi.ac.uk/biostudies/files/E-PROT-
+E-PROT-33	0	0					ERROR <urlopen error [Errno 104] Connection reset by peer>: https://www.ebi.ac.uk/biostudies/files/E-PROT-
+E-PROT-45	0	0					ERROR <urlopen error [Errno 104] Connection reset by peer>: https://www.ebi.ac.uk/biostudies/files/E-PROT-
+E-PROT-63	0	0					ERROR <urlopen error [Errno 104] Connection reset by peer>: https://www.ebi.ac.uk/biostudies/files/E-PROT-
 GSE105449	105	0	archive(1); other(1)	GSE105449_RAW.tar; filelist.txt	other(105)	GSE105449_series_matrix.txt.gz: 105 samples x 461 lines	ok
 GSE113740	1817	0	archive(1); other(1)	GSE113740_RAW.tar; filelist.txt	other(1817)	GSE113740_series_matrix.txt.gz: 1817 samples x 2565 lines	ok
 GSE120906	153	0	archive(1); other(1)	GSE120906_RAW.tar; filelist.txt	CEL(153)	GSE120906_series_matrix.txt.gz: 153 samples x 70523 lines	ok
@@ -328,48 +190,48 @@ GSE237718	56	56	archive(1); other(1)	GSE237718_RAW.tar; filelist.txt	other(56)	G
 GSE248417	98	98	other(3)	GSE248417_ADvsControl.lncRNA.transcript_level.deg.txt.gz; GSE248417_ADvsControl.mRNA.gene_level.deg.txt.gz; GSE248417_circRNA_ADvsControl_deg.xlsx		GSE248417_series_matrix.txt.gz: 98 samples x 0 lines	ok
 GSE254205	102	102	other(3); single-cell(1)	GSE254205_ad_raw.h5ad.gz; GSE254205_human_APOE3_IPSCmicroglia_ATAC.tar.gz; GSE254205_iMG_AB_GNE_treatment_RNA_Seq.tar.gz; GSE254205_iMG_LD_sort_RNA_seq.tar.gz		GSE254205-GPL18573_series_matrix.txt.gz: 17 samples x 0 lines; GSE254205-GPL24676_series_matrix.txt.gz: 85 samples x 0 lines	ok
 GSE266459	28	28	archive(1); other(1)	GSE266459_RAW.tar; filelist.txt	other(32); normalized(24)	GSE266459_series_matrix.txt.gz: 28 samples x 0 lines	ok
-GSE27272	183	0	normalized(3); archive(1); other(1)	GSE27272_RAW.tar; GSE27272_non-normalized_cord_blood.txt.gz; GSE27272_non-normalized_maternal_blood.txt.gz; GSE27272_non-normalized_placenta.txt.gz; filelist.txt		GSE27272_series_matrix.txt.gz: 183 samples x 24526 lines	ok
-GSE279624	20	20	archive(1); other(1)	GSE279624_RAW.tar; filelist.txt	other(40)	GSE279624_series_matrix.txt.gz: 20 samples x 0 lines	ok
-GSE29378	63	0	archive(1); normalized(1); other(1)	GSE29378_RAW.tar; GSE29378_non-normalized.txt.gz; filelist.txt		GSE29378_series_matrix.txt.gz: 63 samples x 48803 lines	ok
-GSE30272	269	0	other(3); normalized(1); archive(1)	GSE30272_ExprsMtxCleanedN269_31SVN.txt.gz; GSE30272_ModelMatrix.txt.gz; GSE30272_RAW.tar; GSE30272_SVN31Matrix.txt.gz; filelist.txt	other(269)	GSE30272_series_matrix.txt.gz: 269 samples x 30176 lines	ok
-GSE30945	31	0	archive(1); other(1)	GSE30945_RAW.tar; filelist.txt	other(31)	GSE30945_series_matrix.txt.gz: 31 samples x 24267 lines	ok
-GSE325391	27	27	single-cell(2)	GSE325391_adultgc_filtered.RDS; GSE325391_fetal_filtered.RDS		GSE325391_series_matrix.txt.gz: 27 samples x 0 lines	ok
-GSE335667	10	10	archive(1); other(1)	GSE335667_RAW.tar; filelist.txt	single-cell(20)	GSE335667_series_matrix.txt.gz: 10 samples x 0 lines	ok
-GSE350921	28	28	archive(1); other(1)	GSE350921_RAW.tar; filelist.txt	single-cell(56); other(28)	GSE350921_series_matrix.txt.gz: 28 samples x 0 lines	ok
-GSE44768	230	0	other(1)	GSE44768_originalDataFile_CR.txt.gz		GSE44768_series_matrix.txt.gz: 230 samples x 39280 lines	ok
-GSE47443	225	0	archive(1); other(1)	GSE47443_RAW.tar; filelist.txt	other(225)	GSE47443_series_matrix.txt.gz: 225 samples x 173064 lines	ok
-GSE55762	122	0	normalized(1)	GSE55762_Non-normalized_data.txt.gz		GSE55762_series_matrix.txt.gz: 122 samples x 33869 lines	ok
-GSE63061	388	0	normalized(2); archive(1); other(1)	GSE63061_RAW.tar; GSE63061_non-normalized.txt.gz; GSE63061_normalized.txt.gz; filelist.txt		GSE63061_series_matrix.txt.gz: 388 samples x 32049 lines	ok
-GSE66333	8	0	archive(1); other(1)	GSE66333_RAW.tar; filelist.txt	CEL(8)	GSE66333_series_matrix.txt.gz: 8 samples x 54675 lines	ok
-GSE69960	40	0	archive(1); other(1)	GSE69960_RAW.tar; filelist.txt	other(40)	GSE69960_series_matrix.txt.gz: 40 samples x 2027 lines	ok
-GSE85426	180	0	normalized(1); non-normalized(1)	GSE85426_normalized_data.txt.gz; GSE85426_raw_data.txt.gz		GSE85426_series_matrix.txt.gz: 180 samples x 0 lines	ok
-GSE97476	5066	2714	archive(1); other(1)	GSE97476_RAW.tar; filelist.txt	other(2714)	GSE97476-GPL10904_series_matrix.txt.gz: 2352 samples x 19309 lines; GSE97476-GPL11154_series_matrix.txt.gz: 2714 samples x 0 lines	ok
-E-ATMX-3	0	0					ok
-E-GEOD-10700	52	0					ok
-E-GEOD-11882	172	0					ok
-E-GEOD-13471	18	0					ok
-E-GEOD-147507	0	0					ok
-E-GEOD-16361	0	0					ok
-E-GEOD-19249	53	0					ok
-E-GEOD-2034	286	0					ok
-E-GEOD-22529	104	0					ok
-E-GEOD-26284	84	0					ok
-E-GEOD-30352	18	0					ok
-E-GEOD-3325	19	0					ok
-E-GEOD-35978	312	0					ok
-E-GEOD-39981	73	0					ok
-E-GEOD-41414	0	0					ERROR <urlopen error [Errno 111] Connection refused>: https://www.ebi.ac.uk/biostudies/files/E-GEOD-41414/
-E-GEOD-45547	649	0					ok
-E-GEOD-50191	0	0					ok
-E-GEOD-53820	81	0					ok
-E-GEOD-56677	33	0					ok
-E-GEOD-61279	216	0					ok
-E-GEOD-6764	75	0					ok
-E-GEOD-7621	0	0					ERROR <urlopen error [Errno 111] Connection refused>: https://www.ebi.ac.uk/biostudies/files/E-GEOD-7621/E
-E-GEOD-9844	38	0					ok
-E-MARS-6	10	0					ok
-E-MTAB-11983	20	0					ok
-E-MTAB-5278	233	0					ok
+GSE272973	14	0	other(2); archive(1)	GSE272973_GA_affy_Transcriptomes_MS_APH_exon-level_Matrix.txt.gz; GSE272973_RAW.tar; filelist.txt	CEL(14); normalized(14)	GSE272973_series_matrix.txt.gz: 14 samples x 135750 lines	ok
+GSE280268	90	90	counts(10)	GSE280268_All_libnorml_AD_CG.counts.txt.gz; GSE280268_All_libnorml_AD_HI.counts.txt.gz; GSE280268_All_libnorml_AD_PC.counts.txt.gz; GSE280268_All_libnorml_AD_SN.counts.txt.gz; GSE280268_All_libnorml_AD_TC.counts.txt.gz; GSE280268_All_libnorml_LBD_CG.counts.txt.gz; GSE280268_All_libnorml_LBD_HI.counts.txt.gz; GSE280268_All_libnorml_LBD_PC.counts.txt.gz; GSE280268_All_libnorml_LBD_SN.counts.txt.gz; GSE280268_All_libnorml_LBD_TC.counts.txt.gz		GSE280268_series_matrix.txt.gz: 90 samples x 0 lines	ok
+GSE293791	16	16	archive(1); other(1)	GSE293791_RAW.tar; filelist.txt	single-cell(32); other(16)	GSE293791_series_matrix.txt.gz: 16 samples x 0 lines	ok
+GSE303823	20	20	single-cell(1)	GSE303823_rna_annotated.rds		GSE303823_series_matrix.txt.gz: 20 samples x 0 lines	ok
+GSE310554	39	39	other(1); normalized(1); counts(1)	GSE310554_cell_metadata.tsv.gz; GSE310554_processed_seurat_obj.qs.gz; GSE310554_raw_counts_matrix.tsv.gz		GSE310554_series_matrix.txt.gz: 39 samples x 0 lines	ok
+GSE32645	12	0	archive(1); normalized(1); other(1)	GSE32645_RAW.tar; GSE32645_imagene_annotation_normalized.txt.gz; filelist.txt	other(12)	GSE32645_series_matrix.txt.gz: 12 samples x 45015 lines	ok
+GSE336954	110	110	archive(1); other(1)	GSE336954_RAW.tar; filelist.txt	other(110); single-cell(55)	GSE336954-GPL24247_series_matrix.txt.gz: 16 samples x 0 lines; GSE336954-GPL24676_series_matrix.txt.gz: 110 samples x 0 lines	ok
+GSE352256	20	20	counts(1); TPM/FPKM(1)	GSE352256_gene_count.txt.gz; GSE352256_gene_fpkm.txt.gz		GSE352256_series_matrix.txt.gz: 20 samples x 0 lines	ok
+GSE44770	230	0	other(1)	GSE44770_originalDataFile_PFC.txt.gz		GSE44770_series_matrix.txt.gz: 230 samples x 39280 lines	ok
+GSE4806	6	0				GSE4806_series_matrix.txt.gz: 6 samples x 22277 lines	ok
+GSE55962	106	0	archive(1); other(1)	GSE55962_RAW.tar; filelist.txt	CEL(106)	GSE55962_series_matrix.txt.gz: 106 samples x 49386 lines	ok
+GSE63087	252	0	non-normalized(1); other(1); normalized(1)	GSE63087_Raw_data.txt.gz; GSE63087_Sample_Layout.xls.gz; GSE63087_normalized_without_technical_replicates.txt.gz		GSE63087_series_matrix.txt.gz: 252 samples x 734 lines	ok
+GSE67333	8	8	other(1)	GSE67333_Additional_File_3_final.gtf.gz		GSE67333_series_matrix.txt.gz: 8 samples x 0 lines	ok
+GSE72962	29	29	normalized(1); other(1)	GSE72962_PD_C_DESeq2_norm_cnts_VST_batch_adj.csv.gz; GSE72962_PD_miRNA_regression_results.csv.gz		GSE72962_series_matrix.txt.gz: 29 samples x 0 lines	ok
+GSE87005	40	0	archive(1); other(1)	GSE87005_RAW.tar; filelist.txt	other(40)	GSE87005_series_matrix.txt.gz: 40 samples x 41001 lines	ok
+GSE9770	34	0	archive(1); other(1)	GSE9770_RAW.tar; filelist.txt	CEL(34); other(34)	GSE9770_series_matrix.txt.gz: 34 samples x 54675 lines	ok
+E-ATMX-27	0	0					ok
+E-GEOD-10270	24	0					ok
+E-GEOD-11484	0	0					ok
+E-GEOD-13309	24	0					ok
+E-GEOD-14543	10	0					ok
+E-GEOD-15852	86	0					ok
+E-GEOD-18842	91	0					ok
+E-GEOD-20291	30	0					ok
+E-GEOD-21942	29	0					ok
+E-GEOD-2508	195	0					ok
+E-GEOD-30249	0	0					ok
+E-GEOD-3309	0	0					ok
+E-GEOD-3526	353	0					ok
+E-GEOD-3911	59	0					ok
+E-GEOD-41194	50	0					ok
+E-GEOD-4475	221	0					ok
+E-GEOD-49263	0	0					ok
+E-GEOD-53197	0	0					ok
+E-GEOD-55048	8	0					ok
+E-GEOD-61086	0	0					ok
+E-GEOD-6570	0	0					ok
+E-GEOD-7390	198	0					ok
+E-GEOD-9624	11	0					ok
+E-MARS-4	2	0					ok
+E-MTAB-11921	56	0					ok
+E-MTAB-3732	27887	0					ok
 E-PROT-100	0	0					ok
 E-PROT-110	0	0					ok
 E-PROT-34	0	0					ok
@@ -396,49 +258,49 @@ GSE226901	58	58	counts(1)	GSE226901_counts.txt.gz		GSE226901_series_matrix.txt.g
 GSE239454	103	0	other(3)	GSE239454_HG19_and_mapping_to_miRBase_V.20_for_every_sample_in_Leukocytes_miRNA_.xlsx; GSE239454_HG38_for_every_sample_in_Leukocytes_mRNA_and_lncRNA_.xlsx; GSE239454_HG38_for_every_sample_in_plasma_mRNA_and_lncRNA_.xlsx		GSE239454-GPL29480_series_matrix.txt.gz: 39 samples x 0 lines; GSE239454-GPL30173_series_matrix.txt.gz: 64 samples x 0 lines	ok
 GSE248422	98	98	other(1)	GSE248422_sRNA_ADvsControl.Differential_analysis_results.xlsx		GSE248422_series_matrix.txt.gz: 98 samples x 0 lines	ok
 GSE255952	48	0	other(2); archive(1)	GSE255952_GA_affy_Transcriptomes_MS_MP_exon-level_Matrix.txt.gz; GSE255952_RAW.tar; filelist.txt	CEL(48); normalized(48)	GSE255952_series_matrix.txt.gz: 48 samples x 135750 lines	ok
-GSE268073	34	0	archive(1); other(1)	GSE268073_RAW.tar; filelist.txt	IDAT(68)	GSE268073_series_matrix.txt.gz: 34 samples x 22819 lines	ok
-GSE272973	14	0	other(2); archive(1)	GSE272973_GA_affy_Transcriptomes_MS_APH_exon-level_Matrix.txt.gz; GSE272973_RAW.tar; filelist.txt	CEL(14); normalized(14)	GSE272973_series_matrix.txt.gz: 14 samples x 135750 lines	ok
-GSE280268	90	90	counts(10)	GSE280268_All_libnorml_AD_CG.counts.txt.gz; GSE280268_All_libnorml_AD_HI.counts.txt.gz; GSE280268_All_libnorml_AD_PC.counts.txt.gz; GSE280268_All_libnorml_AD_SN.counts.txt.gz; GSE280268_All_libnorml_AD_TC.counts.txt.gz; GSE280268_All_libnorml_LBD_CG.counts.txt.gz; GSE280268_All_libnorml_LBD_HI.counts.txt.gz; GSE280268_All_libnorml_LBD_PC.counts.txt.gz; GSE280268_All_libnorml_LBD_SN.counts.txt.gz; GSE280268_All_libnorml_LBD_TC.counts.txt.gz		GSE280268_series_matrix.txt.gz: 90 samples x 0 lines	ok
-GSE293791	16	16	archive(1); other(1)	GSE293791_RAW.tar; filelist.txt	single-cell(32); other(16)	GSE293791_series_matrix.txt.gz: 16 samples x 0 lines	ok
-GSE303823	20	20	single-cell(1)	GSE303823_rna_annotated.rds		GSE303823_series_matrix.txt.gz: 20 samples x 0 lines	ok
-GSE310554	39	39	other(1); normalized(1); counts(1)	GSE310554_cell_metadata.tsv.gz; GSE310554_processed_seurat_obj.qs.gz; GSE310554_raw_counts_matrix.tsv.gz		GSE310554_series_matrix.txt.gz: 39 samples x 0 lines	ok
-GSE32645	12	0	archive(1); normalized(1); other(1)	GSE32645_RAW.tar; GSE32645_imagene_annotation_normalized.txt.gz; filelist.txt	other(12)	GSE32645_series_matrix.txt.gz: 12 samples x 45015 lines	ok
-GSE336954	110	110	archive(1); other(1)	GSE336954_RAW.tar; filelist.txt	other(110); single-cell(55)	GSE336954-GPL24247_series_matrix.txt.gz: 16 samples x 0 lines; GSE336954-GPL24676_series_matrix.txt.gz: 110 samples x 0 lines	ok
-GSE352256	20	20	counts(1); TPM/FPKM(1)	GSE352256_gene_count.txt.gz; GSE352256_gene_fpkm.txt.gz		GSE352256_series_matrix.txt.gz: 20 samples x 0 lines	ok
-GSE44770	230	0	other(1)	GSE44770_originalDataFile_PFC.txt.gz		GSE44770_series_matrix.txt.gz: 230 samples x 39280 lines	ok
-GSE4806	6	0				GSE4806_series_matrix.txt.gz: 6 samples x 22277 lines	ok
-GSE55962	106	0	archive(1); other(1)	GSE55962_RAW.tar; filelist.txt	CEL(106)	GSE55962_series_matrix.txt.gz: 106 samples x 49386 lines	ok
-GSE63063	717	0	archive(1); other(1)	GSE63063_RAW.tar; filelist.txt		GSE63063-GPL10558_series_matrix.txt.gz: 388 samples x 32049 lines; GSE63063-GPL6947_series_matrix.txt.gz: 329 samples x 38323 lines	ok
-GSE67281	88	0	other(44)	GSE67281_041411_252523810011_S01_GE2_107_Sep09_1_1.txt.gz; GSE67281_041411_252523810011_S01_GE2_107_Sep09_1_2.txt.gz; GSE67281_041411_252523810011_S01_GE2_107_Sep09_1_3.txt.gz; GSE67281_041411_252523810011_S01_GE2_107_Sep09_1_4.txt.gz; GSE67281_041411_252523810013_S01_GE2_107_Sep09_1_1.txt.gz; GSE67281_041411_252523810013_S01_GE2_107_Sep09_1_2.txt.gz; GSE67281_041411_252523810013_S01_GE2_107_Sep09_1_3.txt.gz; GSE67281_041411_252523810013_S01_GE2_107_Sep09_1_4.txt.gz; GSE67281_041411_252523810014_S01_GE2_107_Sep09_1_1.txt.gz; GSE67281_041411_252523810014_S01_GE2_107_Sep09_1_2.txt.gz; GSE67281_0		GSE67281_series_matrix.txt.gz: 88 samples x 45220 lines	ok
-GSE71220	617	0	archive(1); other(1)	GSE71220_RAW.tar; filelist.txt	CEL(617)	GSE71220_series_matrix.txt.gz: 617 samples x 12381 lines	ok
-GSE86434	251	0	archive(1); normalized(1); other(1)	GSE86434_RAW.tar; GSE86434_non-normalized_data.txt.gz; filelist.txt	IDAT(251)	GSE86434_series_matrix.txt.gz: 251 samples x 46835 lines	ok
-GSE97644	97	97	other(1); counts(1)	GSE97644_ActiveBrainStudy-Age_Gender_MOCA-Score.csv.gz; GSE97644_Normalized-Counts-microRNA-Final-10-5-17.csv.gz		GSE97644_series_matrix.txt.gz: 97 samples x 0 lines	ok
-E-BASE-4	0	0					ok
-E-GEOD-10718	24	0					ok
-E-GEOD-12195	83	0					ok
-E-GEOD-13879	48	0					ok
-E-GEOD-1479	0	0					ok
-E-GEOD-16797	34	0					ok
-E-GEOD-19253	0	0					ok
-E-GEOD-20758	6	0					ok
-E-GEOD-2280	27	0					ok
-E-GEOD-2685	30	0					ok
-E-GEOD-32072	50	0					ok
-E-GEOD-33266	0	0					ok
-E-GEOD-36398	50	0					ok
-E-GEOD-40070	0	0					ok
-E-GEOD-41664	0	0					ERROR <urlopen error [Errno 111] Connection refused>: https://www.ebi.ac.uk/biostudies/files/E-GEOD-41664/
-E-GEOD-4698	60	0					ok
-E-GEOD-50760	54	0					ok
-E-GEOD-53845	96	0					ok
-E-GEOD-56785	20	0					ok
-E-GEOD-62452	130	0					ok
-E-GEOD-67785	28	0					ok
-E-GEOD-76775	21	0					ok
-E-GEOD-98817	0	0					ok
-E-MAXD-32	0	0					ok
-E-MTAB-12751	1393	0					ok
-E-MTAB-5279	89	0					ok
+GSE268075	16	0	archive(1); other(1)	GSE268075_RAW.tar; filelist.txt	IDAT(32)	GSE268075_series_matrix.txt.gz: 16 samples x 22819 lines	ok
+GSE273435	124	124	counts(1)	GSE273435_processed_data_gene_counts.txt.gz		GSE273435_series_matrix.txt.gz: 124 samples x 0 lines	ok
+GSE284141	16	16	single-cell(3); other(1)	GSE284141_Farrell_barcodes.tsv.gz; GSE284141_Farrell_features.tsv.gz; GSE284141_Farrell_matrix.mtx.gz; GSE284141_Farrell_seurat_object.rds.gz		GSE284141_series_matrix.txt.gz: 16 samples x 0 lines	ok
+GSE295758	120	120	counts(2)	GSE295758_combatVstTranscriptCounts.csv.gz; GSE295758_rawTranscriptCounts.csv.gz		GSE295758_series_matrix.txt.gz: 120 samples x 0 lines	ok
+GSE303974	6	0	archive(1); other(1)	GSE303974_RAW.tar; filelist.txt	CEL(6); normalized(6)	GSE303974_series_matrix.txt.gz: 6 samples x 53617 lines	ok
+GSE311885	53	53	archive(1); other(1)	GSE311885_RAW.tar; filelist.txt	counts(53)	GSE311885_series_matrix.txt.gz: 53 samples x 0 lines	ok
+GSE327021	24	24	archive(1); counts(1); other(1)	GSE327021_RAW.tar; GSE327021_raw_counts.txt.gz; filelist.txt	other(24)	GSE327021_series_matrix.txt.gz: 24 samples x 0 lines	ok
+GSE338073	289	0	normalized(2); archive(1); other(1)	GSE338073_RAW.tar; GSE338073_matrix_nonnormalized.csv.gz; GSE338073_matrix_normalized.csv.gz; filelist.txt		GSE338073_series_matrix.txt.gz: 289 samples x 0 lines	ok
+GSE352464	34	0	archive(1); other(1)	GSE352464_RAW.tar; filelist.txt	counts(34)	GSE352464_series_matrix.txt.gz: 34 samples x 798 lines	ok
+GSE44771	230	0	other(1)	GSE44771_originalDataFile_VC.txt.gz		GSE44771_series_matrix.txt.gz: 230 samples x 39280 lines	ok
+GSE48350	253	0	archive(1); other(1)	GSE48350_RAW.tar; filelist.txt	CEL(253)	GSE48350_series_matrix.txt.gz: 253 samples x 54675 lines	ok
+GSE56766	206	0	archive(1); other(1)	GSE56766_RAW.tar; filelist.txt	CEL(206)	GSE56766_series_matrix.txt.gz: 206 samples x 54675 lines	ok
+GSE63501	16	16	archive(1); other(1)	GSE63501_RAW.tar; filelist.txt	other(16)	GSE63501_series_matrix.txt.gz: 16 samples x 0 lines	ok
+GSE6774	10	0	archive(1); other(1)	GSE6774_RAW.tar; filelist.txt	other(10)	GSE6774_series_matrix.txt.gz: 10 samples x 8688 lines	ok
+GSE73408	109	0	archive(1); other(1)	GSE73408_RAW.tar; filelist.txt	CEL(109)	GSE73408_series_matrix.txt.gz: 109 samples x 21734 lines	ok
+GSE87650	875	0	archive(1); normalized(1); other(1)	GSE87650_RAW.tar; GSE87650_processedMethCombinedWb.txt.gz; filelist.txt	IDAT(1499)	GSE87650-GPL10558_series_matrix.txt.gz: 251 samples x 46835 lines; GSE87650-GPL13534_series_matrix.txt.gz: 624 samples x 485577 lines	ok
+GSE97760	19	0	other(2); archive(1)	GSE97760_RAW.tar; GSE97760_loess.txt.gz; filelist.txt	other(19)	GSE97760_series_matrix.txt.gz: 19 samples x 62976 lines	ok
+E-ATMX-28	0	0					ok
+E-GEOD-10524	120	0					ok
+E-GEOD-1159	293	0					ok
+E-GEOD-13355	180	0					ok
+E-GEOD-1456	318	0					ok
+E-GEOD-16011	284	0					ok
+E-GEOD-19188	156	0					ok
+E-GEOD-20292	26	0					ok
+E-GEOD-2240	70	0					ok
+E-GEOD-25136	79	0					ok
+E-GEOD-30282	65	0					ok
+E-GEOD-33245	0	0					ok
+E-GEOD-3594	0	0					ok
+E-GEOD-3912	113	0					ok
+E-GEOD-41368	12	0					ok
+E-GEOD-44770	460	0					ok
+E-GEOD-50081	181	0					ok
+E-GEOD-53325	16	0					ok
+E-GEOD-55267	69	0					ok
+E-GEOD-61146	0	0					ok
+E-GEOD-66384	14	0					ok
+E-GEOD-75343	45	0					ok
+E-GEOD-9716	38	0					ok
+E-MARS-5	20	0					ok
+E-MTAB-11975	64	0					ok
+E-MTAB-5278	233	0					ok
 E-PROT-101	0	0					ok
 E-PROT-13	0	0					ok
 E-PROT-35	0	0					ok
@@ -465,49 +327,49 @@ GSE230127	36	36	archive(1); other(1)	GSE230127_RAW.tar; filelist.txt	other(36)	G
 GSE240457	27	0	archive(1); single-cell(1); other(1)	GSE240457_RAW.tar; GSE240457_SeuratObject-GEO.rds.gz; filelist.txt	single-cell(27)	GSE240457_series_matrix.txt.gz: 27 samples x 0 lines	ok
 GSE248423	196	196				GSE248423_series_matrix.txt.gz: 196 samples x 0 lines	ok
 GSE260461	39	39	archive(1); other(1)	GSE260461_RAW.tar; filelist.txt	single-cell(78); other(39)	GSE260461_series_matrix.txt.gz: 39 samples x 0 lines	ok
-GSE268075	16	0	archive(1); other(1)	GSE268075_RAW.tar; filelist.txt	IDAT(32)	GSE268075_series_matrix.txt.gz: 16 samples x 22819 lines	ok
-GSE273435	124	124	counts(1)	GSE273435_processed_data_gene_counts.txt.gz		GSE273435_series_matrix.txt.gz: 124 samples x 0 lines	ok
-GSE284141	16	16	single-cell(3); other(1)	GSE284141_Farrell_barcodes.tsv.gz; GSE284141_Farrell_features.tsv.gz; GSE284141_Farrell_matrix.mtx.gz; GSE284141_Farrell_seurat_object.rds.gz		GSE284141_series_matrix.txt.gz: 16 samples x 0 lines	ok
-GSE295758	120	120	counts(2)	GSE295758_combatVstTranscriptCounts.csv.gz; GSE295758_rawTranscriptCounts.csv.gz		GSE295758_series_matrix.txt.gz: 120 samples x 0 lines	ok
-GSE303974	6	0	archive(1); other(1)	GSE303974_RAW.tar; filelist.txt	CEL(6); normalized(6)	GSE303974_series_matrix.txt.gz: 6 samples x 53617 lines	ok
-GSE311885	53	53	archive(1); other(1)	GSE311885_RAW.tar; filelist.txt	counts(53)	GSE311885_series_matrix.txt.gz: 53 samples x 0 lines	ok
-GSE327021	24	24	archive(1); counts(1); other(1)	GSE327021_RAW.tar; GSE327021_raw_counts.txt.gz; filelist.txt	other(24)	GSE327021_series_matrix.txt.gz: 24 samples x 0 lines	ok
-GSE338073	289	0	normalized(2); archive(1); other(1)	GSE338073_RAW.tar; GSE338073_matrix_nonnormalized.csv.gz; GSE338073_matrix_normalized.csv.gz; filelist.txt		GSE338073_series_matrix.txt.gz: 289 samples x 0 lines	ok
-GSE352464	34	0	archive(1); other(1)	GSE352464_RAW.tar; filelist.txt	counts(34)	GSE352464_series_matrix.txt.gz: 34 samples x 798 lines	ok
-GSE44771	230	0	other(1)	GSE44771_originalDataFile_VC.txt.gz		GSE44771_series_matrix.txt.gz: 230 samples x 39280 lines	ok
-GSE48350	253	0	archive(1); other(1)	GSE48350_RAW.tar; filelist.txt	CEL(253)	GSE48350_series_matrix.txt.gz: 253 samples x 54675 lines	ok
-GSE56766	206	0	archive(1); other(1)	GSE56766_RAW.tar; filelist.txt	CEL(206)	GSE56766_series_matrix.txt.gz: 206 samples x 54675 lines	ok
-GSE63087	252	0	non-normalized(1); other(1); normalized(1)	GSE63087_Raw_data.txt.gz; GSE63087_Sample_Layout.xls.gz; GSE63087_normalized_without_technical_replicates.txt.gz		GSE63087_series_matrix.txt.gz: 252 samples x 734 lines	ok
-GSE67333	8	8	other(1)	GSE67333_Additional_File_3_final.gtf.gz		GSE67333_series_matrix.txt.gz: 8 samples x 0 lines	ok
-GSE72962	29	29	normalized(1); other(1)	GSE72962_PD_C_DESeq2_norm_cnts_VST_batch_adj.csv.gz; GSE72962_PD_miRNA_regression_results.csv.gz		GSE72962_series_matrix.txt.gz: 29 samples x 0 lines	ok
-GSE87005	40	0	archive(1); other(1)	GSE87005_RAW.tar; filelist.txt	other(40)	GSE87005_series_matrix.txt.gz: 40 samples x 41001 lines	ok
-GSE9770	34	0	archive(1); other(1)	GSE9770_RAW.tar; filelist.txt	CEL(34); other(34)	GSE9770_series_matrix.txt.gz: 34 samples x 54675 lines	ok
-E-BUGS-144	0	0					ok
-E-GEOD-10780	185	0					ok
-E-GEOD-12452	41	0					ok
-E-GEOD-13907	0	0					ok
-E-GEOD-14882	16	0					ok
-E-GEOD-17400	27	0					ok
-E-GEOD-19419	60	0					ok
-E-GEOD-2110	3	0					ok
-E-GEOD-23558	32	0					ok
-E-GEOD-2742	27	0					ok
-E-GEOD-32158	8	0					ok
-E-GEOD-33294	6	0					ok
-E-GEOD-36456	0	0					ok
-E-GEOD-40231	0	0					ERROR <urlopen error [Errno 111] Connection refused>: https://www.ebi.ac.uk/biostudies/files/E-GEOD-40231/
-E-GEOD-41745	6	0					ok
-E-GEOD-47948	0	0					ok
-E-GEOD-50790	0	0					ERROR <urlopen error [Errno 111] Connection refused>: https://www.ebi.ac.uk/biostudies/files/E-GEOD-50790/
-E-GEOD-5388	61	0					ok
-E-GEOD-56899	48	0					ok
-E-GEOD-63060	329	0					ok
-E-GEOD-6832	0	0					ok
-E-GEOD-775	0	0					ok
-E-GEUV-1	462	0					ok
-E-MAXD-38	0	0					ok
-E-MTAB-13006	232	0					ok
-E-MTAB-5423	1359	0					ok
+GSE268499	10	10	other(10)	GSE268499_circRNA.fasta.fa.gz; GSE268499_circRNA.gtf.gz; GSE268499_circRNA.info.txt.gz; GSE268499_circRNA.txt.txt.gz; GSE268499_lncRNA.fasta.gz; GSE268499_lncRNA.gtf.gz; GSE268499_lncRNA.txt.txt.gz; GSE268499_mRNA.txt.txt.gz; GSE268499_miRNA.txt.txt.gz; GSE268499_novel_lncRNA.gtf.gz		GSE268499_series_matrix.txt.gz: 10 samples x 0 lines	ok
+GSE273630	99	0	archive(1); other(1)	GSE273630_RAW.tar; filelist.txt	counts(99)	GSE273630_series_matrix.txt.gz: 99 samples x 780 lines	ok
+GSE285831	20	20	archive(1); counts(1); other(1)	GSE285831_RAW.tar; GSE285831_counts_layer3.txt.gz; filelist.txt	other(20)	GSE285831_series_matrix.txt.gz: 20 samples x 0 lines	ok
+GSE29652	18	0	archive(1); other(1)	GSE29652_RAW.tar; filelist.txt	CEL(18)	GSE29652_series_matrix.txt.gz: 18 samples x 54675 lines	ok
+GSE305086	173	0	normalized(1); archive(1); other(1)	GSE305086_Expression_matrix_final.csv.gz; GSE305086_RAW.tar; filelist.txt	CEL(173)	GSE305086_series_matrix.txt.gz: 173 samples x 26452 lines	ok
+GSE313307	202	202	normalized(1); counts(1)	GSE313307_normalised_all_samples.csv.gz; GSE313307_raw_count.csv.gz		GSE313307_series_matrix.txt.gz: 202 samples x 0 lines	ok
+GSE327289	76	23	archive(1); single-cell(1); other(1)	GSE327289_RAW.tar; GSE327289_Vascular_Cells.rds; filelist.txt	single-cell(152); other(76)	GSE327289_series_matrix.txt.gz: 76 samples x 0 lines	ok
+GSE34198	97	0	other(2); archive(1); normalized(1)	GSE34198_RAW.tar; GSE34198_controlsTable.txt.gz; GSE34198_non-normalized.txt.gz; filelist.txt		GSE34198_series_matrix.txt.gz: 97 samples x 48701 lines	ok
+GSE354056	90	0	counts(4)	GSE354056_Serum_smallRNA_DESeq2_normalized_counts.txt.gz; GSE354056_Serum_smallRNA_raw_counts.txt.gz; GSE354056_TC_smallRNA_DESeq2_normalized_counts.txt.gz; GSE354056_TC_smallRNA_raw_counts.txt.gz		GSE354056_series_matrix.txt.gz: 90 samples x 0 lines	ok
+GSE45329	273	0	normalized(1)	GSE45329_non_normalized_ProbeData.txt.gz		GSE45329_series_matrix.txt.gz: 273 samples x 34573 lines	ok
+GSE50011	86	0	archive(1); normalized(1); other(1)	GSE50011_RAW.tar; GSE50011_non-normalized_data.txt.gz; filelist.txt		GSE50011_series_matrix.txt.gz: 86 samples x 47231 lines	ok
+GSE56767	229	0	archive(1); other(1)	GSE56767_RAW.tar; filelist.txt	CEL(229)	GSE56767_series_matrix.txt.gz: 229 samples x 54675 lines	ok
+GSE64591	200	0	normalized(2); other(1)	GSE64591_fold-change.txt.gz; GSE64591_non-normalized.txt.gz; GSE64591_normalized.txt.gz		GSE64591_series_matrix.txt.gz: 200 samples x 0 lines	ok
+GSE6778	10	0	archive(1); other(1)	GSE6778_RAW.tar; filelist.txt	other(10)	GSE6778_series_matrix.txt.gz: 10 samples x 8688 lines	ok
+GSE75511	249	0	non-normalized(1)	GSE75511_GA_DBSS_Matrix_Raw.txt.gz		GSE75511_series_matrix.txt.gz: 249 samples x 34441 lines	ok
+GSE87656	143	0	normalized(1)	GSE87656_non_normalized.txt.gz		GSE87656_series_matrix.txt.gz: 143 samples x 32340 lines	ok
+GSE97810	1068	0	normalized(1)	GSE97810_non-normalized_baseline.txt.gz		GSE97810_series_matrix.txt.gz: 1068 samples x 18415 lines	ok
+E-ATMX-3	0	0					ok
+E-GEOD-10700	52	0					ok
+E-GEOD-11882	172	0					ok
+E-GEOD-13471	18	0					ok
+E-GEOD-147507	0	0					ok
+E-GEOD-16361	0	0					ok
+E-GEOD-19249	53	0					ok
+E-GEOD-2034	286	0					ok
+E-GEOD-22529	104	0					ok
+E-GEOD-26284	84	0					ok
+E-GEOD-30352	18	0					ok
+E-GEOD-3325	19	0					ok
+E-GEOD-35978	312	0					ok
+E-GEOD-39981	73	0					ok
+E-GEOD-41414	14	0					ok
+E-GEOD-45547	649	0					ok
+E-GEOD-50191	0	0					ok
+E-GEOD-53820	81	0					ok
+E-GEOD-56677	33	0					ok
+E-GEOD-61279	216	0					ok
+E-GEOD-6764	75	0					ok
+E-GEOD-7621	25	0					ok
+E-GEOD-9844	38	0					ok
+E-MARS-6	10	0					ok
+E-MTAB-11983	20	0					ok
+E-MTAB-5279	89	0					ok
 E-PROT-102	0	0					ok
 E-PROT-137	0	0					ok
 E-PROT-36	0	0					ok
@@ -534,48 +396,48 @@ GSE231922	30	30	normalized(1)	GSE231922_Processed_data.xlsx		GSE231922_series_ma
 GSE240656	294	294	archive(1); other(1)	GSE240656_RAW.tar; filelist.txt	other(294)	GSE240656-GPL24676_series_matrix.txt.gz: 177 samples x 0 lines; GSE240656-GPL30209_series_matrix.txt.gz: 117 samples x 0 lines	ok
 GSE249315	398	398	counts(1); TPM/FPKM(1)	GSE249315_Raw_Counts.txt.gz; GSE249315_Raw_TPM.txt.gz		GSE249315_series_matrix.txt.gz: 398 samples x 0 lines	ok
 GSE261050	101	101	counts(1); other(1)	GSE261050_gene_counts_all.csv.gz; GSE261050_metadata.csv.gz		GSE261050_series_matrix.txt.gz: 101 samples x 0 lines	ok
-GSE268499	10	10	other(10)	GSE268499_circRNA.fasta.fa.gz; GSE268499_circRNA.gtf.gz; GSE268499_circRNA.info.txt.gz; GSE268499_circRNA.txt.txt.gz; GSE268499_lncRNA.fasta.gz; GSE268499_lncRNA.gtf.gz; GSE268499_lncRNA.txt.txt.gz; GSE268499_mRNA.txt.txt.gz; GSE268499_miRNA.txt.txt.gz; GSE268499_novel_lncRNA.gtf.gz		GSE268499_series_matrix.txt.gz: 10 samples x 0 lines	ok
-GSE273630	99	0	archive(1); other(1)	GSE273630_RAW.tar; filelist.txt	counts(99)	GSE273630_series_matrix.txt.gz: 99 samples x 780 lines	ok
-GSE285831	20	20	archive(1); counts(1); other(1)	GSE285831_RAW.tar; GSE285831_counts_layer3.txt.gz; filelist.txt	other(20)	GSE285831_series_matrix.txt.gz: 20 samples x 0 lines	ok
-GSE29652	18	0	archive(1); other(1)	GSE29652_RAW.tar; filelist.txt	CEL(18)	GSE29652_series_matrix.txt.gz: 18 samples x 54675 lines	ok
-GSE305086	173	0	normalized(1); archive(1); other(1)	GSE305086_Expression_matrix_final.csv.gz; GSE305086_RAW.tar; filelist.txt	CEL(173)	GSE305086_series_matrix.txt.gz: 173 samples x 26452 lines	ok
-GSE313307	202	202	normalized(1); counts(1)	GSE313307_normalised_all_samples.csv.gz; GSE313307_raw_count.csv.gz		GSE313307_series_matrix.txt.gz: 202 samples x 0 lines	ok
-GSE327289	76	23	archive(1); single-cell(1); other(1)	GSE327289_RAW.tar; GSE327289_Vascular_Cells.rds; filelist.txt	single-cell(152); other(76)	GSE327289_series_matrix.txt.gz: 76 samples x 0 lines	ok
-GSE34198	97	0	other(2); archive(1); normalized(1)	GSE34198_RAW.tar; GSE34198_controlsTable.txt.gz; GSE34198_non-normalized.txt.gz; filelist.txt		GSE34198_series_matrix.txt.gz: 97 samples x 48701 lines	ok
-GSE354056	90	0	counts(4)	GSE354056_Serum_smallRNA_DESeq2_normalized_counts.txt.gz; GSE354056_Serum_smallRNA_raw_counts.txt.gz; GSE354056_TC_smallRNA_DESeq2_normalized_counts.txt.gz; GSE354056_TC_smallRNA_raw_counts.txt.gz		GSE354056_series_matrix.txt.gz: 90 samples x 0 lines	ok
-GSE45329	273	0	normalized(1)	GSE45329_non_normalized_ProbeData.txt.gz		GSE45329_series_matrix.txt.gz: 273 samples x 34573 lines	ok
-GSE50011	86	0	archive(1); normalized(1); other(1)	GSE50011_RAW.tar; GSE50011_non-normalized_data.txt.gz; filelist.txt		GSE50011_series_matrix.txt.gz: 86 samples x 47231 lines	ok
-GSE56767	229	0	archive(1); other(1)	GSE56767_RAW.tar; filelist.txt	CEL(229)	GSE56767_series_matrix.txt.gz: 229 samples x 54675 lines	ok
-GSE63501	16	16	archive(1); other(1)	GSE63501_RAW.tar; filelist.txt	other(16)	GSE63501_series_matrix.txt.gz: 16 samples x 0 lines	ok
-GSE6774	10	0	archive(1); other(1)	GSE6774_RAW.tar; filelist.txt	other(10)	GSE6774_series_matrix.txt.gz: 10 samples x 8688 lines	ok
-GSE73408	109	0	archive(1); other(1)	GSE73408_RAW.tar; filelist.txt	CEL(109)	GSE73408_series_matrix.txt.gz: 109 samples x 21734 lines	ok
-GSE87650	875	0	archive(1); normalized(1); other(1)	GSE87650_RAW.tar; GSE87650_processedMethCombinedWb.txt.gz; filelist.txt	IDAT(1499)	GSE87650-GPL10558_series_matrix.txt.gz: 251 samples x 46835 lines; GSE87650-GPL13534_series_matrix.txt.gz: 624 samples x 485577 lines	ok
-GSE97760	19	0	other(2); archive(1)	GSE97760_RAW.tar; GSE97760_loess.txt.gz; filelist.txt	other(19)	GSE97760_series_matrix.txt.gz: 19 samples x 62976 lines	ok
-E-BUGS-58	0	0					ok
-E-GEOD-10927	65	0					ok
-E-GEOD-12649	102	0					ok
-E-GEOD-13921	0	0					ok
-E-GEOD-15471	78	0					ok
-E-GEOD-17612	51	0					ok
-E-GEOD-19804	120	0					ok
-E-GEOD-21137	0	0					ok
-E-GEOD-2361	36	0					ok
-E-GEOD-28146	30	0					ok
-E-GEOD-32160	14	0					ok
-E-GEOD-34248	28	0					ok
-E-GEOD-36701	221	0					ok
-E-GEOD-40275	84	0					ok
-E-GEOD-4183	53	0					ok
-E-GEOD-48350	253	0					ok
-E-GEOD-50878	0	0					ok
-E-GEOD-53960	0	0					ok
-E-GEOD-5698	0	0					ok
-E-GEOD-635	173	0					ok
-E-GEOD-68820	0	0					ok
-E-GEOD-8096	12	0					ok
-E-GEUV-2	452	0					ok
-E-MEXP-2280	31	0					ok
-E-MTAB-13809	26	0					ok
+GSE268599	146	146	archive(1); other(1)	GSE268599_RAW.tar; filelist.txt	single-cell(292); other(146)	GSE268599_series_matrix.txt.gz: 146 samples x 0 lines	ok
+GSE274848	165	165	counts(1)	GSE274848_Rsem_Raw_Counts_hg19.txt.gz		GSE274848_series_matrix.txt.gz: 165 samples x 0 lines	ok
+GSE287651	15	15	TPM/FPKM(2)	GSE287651_rpkm_NeuN.csv.gz; GSE287651_rpkm_NeuN_RBFOX1.csv.gz		GSE287651_series_matrix.txt.gz: 15 samples x 0 lines	ok
+GSE296695	10	0	archive(1); other(1)	GSE296695_RAW.tar; filelist.txt	other(10)	GSE296695_series_matrix.txt.gz: 10 samples x 9435 lines	ok
+GSE305454	12	12	TPM/FPKM(1)	GSE305454_INK4a_RNAseq_genes.fpkm_table.txt.gz		GSE305454_series_matrix.txt.gz: 12 samples x 0 lines	ok
+GSE316096	18	0	single-cell(6); other(4); archive(1)	GSE316096_Patient1_filtered_feature_bc_matrix.h5; GSE316096_Patient2_filtered_feature_bc_matrix.h5; GSE316096_Patient3_filtered_feature_bc_matrix.h5; GSE316096_Patient4_filtered_feature_bc_matrix.h5; GSE316096_Patient5_filtered_feature_bc_matrix.h5; GSE316096_Patient6_filtered_feature_bc_matrix.h5; GSE316096_RAW.tar; GSE316096_TotalSeq-C_antibody_panel.csv.gz; GSE316096_cell_annotations.csv.gz; GSE316096_feature_reference.csv.gz; filelist.txt	other(12)	GSE316096_series_matrix.txt.gz: 18 samples x 0 lines	ok
+GSE328648	7	7	other(1)	GSE328648_Control_AD_RNA-seq_matrix.ver2.txt.gz		GSE328648_series_matrix.txt.gz: 7 samples x 0 lines	ok
+GSE342635	42	42	single-cell(5)	GSE342635_HypoAD.RDS; GSE342635_HypoAD.h5ad; GSE342635_HypoAD_5xFAD.RDS; GSE342635_HypoAD_neuron.RDS; GSE342635_HypoAD_neuron.h5ad		GSE342635_series_matrix.txt.gz: 42 samples x 0 lines	ok
+GSE36980	80	0	archive(1); other(1)	GSE36980_RAW.tar; filelist.txt	CEL(80); other(79); normalized(1)	GSE36980_series_matrix.txt.gz: 80 samples x 33297 lines	ok
+GSE45330	79	0	normalized(1)	GSE45330_non_normalized_ProbeData.txt.gz		GSE45330_series_matrix.txt.gz: 79 samples x 34591 lines	ok
+GSE52319	261	0	normalized(1)	GSE52319_non_normalized.txt.gz		GSE52319_series_matrix.txt.gz: 261 samples x 34551 lines	ok
+GSE56768	435	0	archive(1); other(1)	GSE56768_RAW.tar; filelist.txt	CEL(435)	GSE56768_series_matrix.txt.gz: 435 samples x 54675 lines	ok
+GSE65213	98	0	non-normalized(1)	GSE65213_CHASRSY5_Matrix_Raw.txt.gz		GSE65213_series_matrix.txt.gz: 98 samples x 18384 lines	ok
+GSE6834	60	0	archive(1); other(1)	GSE6834_RAW.tar; filelist.txt	other(60)	GSE6834_series_matrix.txt.gz: 60 samples x 8688 lines	ok
+GSE76705	229	0	other(2); archive(1); normalized(1)	GSE76705_RAW.tar; GSE76705_metadata_364samples.txt.gz; GSE76705_normalize_data_364samples.txt.gz; filelist.txt	CEL(229)	GSE76705_series_matrix.txt.gz: 229 samples x 54675 lines	ok
+GSE90828	53	0	other(1); normalized(1)	GSE90828_fold_change.txt.gz; GSE90828_non-normalized.txt.gz		GSE90828_series_matrix.txt.gz: 53 samples x 745 lines	ok
+GSE97948	1126	0	normalized(1)	GSE97948_non-normalized_6month.txt.gz		GSE97948_series_matrix.txt.gz: 1126 samples x 17351 lines	ok
+E-BASE-4	0	0					ok
+E-GEOD-10718	24	0					ok
+E-GEOD-12195	83	0					ok
+E-GEOD-13879	48	0					ok
+E-GEOD-1479	0	0					ok
+E-GEOD-16797	34	0					ok
+E-GEOD-19253	0	0					ok
+E-GEOD-20758	6	0					ok
+E-GEOD-2280	27	0					ok
+E-GEOD-2685	30	0					ok
+E-GEOD-32072	50	0					ok
+E-GEOD-33266	0	0					ok
+E-GEOD-36398	50	0					ok
+E-GEOD-40070	0	0					ok
+E-GEOD-41664	157	0					ok
+E-GEOD-4698	60	0					ok
+E-GEOD-50760	54	0					ok
+E-GEOD-53845	96	0					ok
+E-GEOD-56785	20	0					ok
+E-GEOD-62452	130	0					ok
+E-GEOD-67785	28	0					ok
+E-GEOD-76775	21	0					ok
+E-GEOD-98817	0	0					ok
+E-MAXD-32	0	0					ok
+E-MTAB-12751	1393	0					ok
 E-MTAB-5621	68	0					ok
 E-PROT-103	0	0					ok
 E-PROT-147	0	0					ok
@@ -603,48 +465,47 @@ GSE233208	88	88	other(11); normalized(2); single-cell(1)	GSE233208_5XFAD_8sample
 GSE241957	88	0	archive(1); other(1)	GSE241957_RAW.tar; filelist.txt	counts(176)	GSE241957_series_matrix.txt.gz: 88 samples x 1186 lines	ok
 GSE249477	62	62	counts(1)	GSE249477_raw_count_normalize_04-10-2025.csv.gz		GSE249477_series_matrix.txt.gz: 62 samples x 0 lines	ok
 GSE261775	94	94	counts(1)	GSE261775_genes.htseqcount.cufflinks.TCPY.tsv.gz		GSE261775_series_matrix.txt.gz: 94 samples x 0 lines	ok
-GSE268599	146	146	archive(1); other(1)	GSE268599_RAW.tar; filelist.txt	single-cell(292); other(146)	GSE268599_series_matrix.txt.gz: 146 samples x 0 lines	ok
-GSE274848	165	165	counts(1)	GSE274848_Rsem_Raw_Counts_hg19.txt.gz		GSE274848_series_matrix.txt.gz: 165 samples x 0 lines	ok
-GSE287651	15	15	TPM/FPKM(2)	GSE287651_rpkm_NeuN.csv.gz; GSE287651_rpkm_NeuN_RBFOX1.csv.gz		GSE287651_series_matrix.txt.gz: 15 samples x 0 lines	ok
-GSE296695	10	0	archive(1); other(1)	GSE296695_RAW.tar; filelist.txt	other(10)	GSE296695_series_matrix.txt.gz: 10 samples x 9435 lines	ok
-GSE305454	12	12	TPM/FPKM(1)	GSE305454_INK4a_RNAseq_genes.fpkm_table.txt.gz		GSE305454_series_matrix.txt.gz: 12 samples x 0 lines	ok
-GSE316096	18	0	single-cell(6); other(4); archive(1)	GSE316096_Patient1_filtered_feature_bc_matrix.h5; GSE316096_Patient2_filtered_feature_bc_matrix.h5; GSE316096_Patient3_filtered_feature_bc_matrix.h5; GSE316096_Patient4_filtered_feature_bc_matrix.h5; GSE316096_Patient5_filtered_feature_bc_matrix.h5; GSE316096_Patient6_filtered_feature_bc_matrix.h5; GSE316096_RAW.tar; GSE316096_TotalSeq-C_antibody_panel.csv.gz; GSE316096_cell_annotations.csv.gz; GSE316096_feature_reference.csv.gz; filelist.txt	other(12)	GSE316096_series_matrix.txt.gz: 18 samples x 0 lines	ok
-GSE328648	7	7	other(1)	GSE328648_Control_AD_RNA-seq_matrix.ver2.txt.gz		GSE328648_series_matrix.txt.gz: 7 samples x 0 lines	ok
-GSE342635	42	42	single-cell(5)	GSE342635_HypoAD.RDS; GSE342635_HypoAD.h5ad; GSE342635_HypoAD_5xFAD.RDS; GSE342635_HypoAD_neuron.RDS; GSE342635_HypoAD_neuron.h5ad		GSE342635_series_matrix.txt.gz: 42 samples x 0 lines	ok
-GSE36980	80	0	archive(1); other(1)	GSE36980_RAW.tar; filelist.txt	CEL(80); other(79); normalized(1)	GSE36980_series_matrix.txt.gz: 80 samples x 33297 lines	ok
-GSE45330	79	0	normalized(1)	GSE45330_non_normalized_ProbeData.txt.gz		GSE45330_series_matrix.txt.gz: 79 samples x 34591 lines	ok
-GSE52319	261	0	normalized(1)	GSE52319_non_normalized.txt.gz		GSE52319_series_matrix.txt.gz: 261 samples x 34551 lines	ok
-GSE56768	435	0	archive(1); other(1)	GSE56768_RAW.tar; filelist.txt	CEL(435)	GSE56768_series_matrix.txt.gz: 435 samples x 54675 lines	ok
-GSE64591	200	0	normalized(2); other(1)	GSE64591_fold-change.txt.gz; GSE64591_non-normalized.txt.gz; GSE64591_normalized.txt.gz		GSE64591_series_matrix.txt.gz: 200 samples x 0 lines	ok
-GSE6778	10	0	archive(1); other(1)	GSE6778_RAW.tar; filelist.txt	other(10)	GSE6778_series_matrix.txt.gz: 10 samples x 8688 lines	ok
-GSE75511	249	0	non-normalized(1)	GSE75511_GA_DBSS_Matrix_Raw.txt.gz		GSE75511_series_matrix.txt.gz: 249 samples x 34441 lines	ok
-GSE87656	143	0	normalized(1)	GSE87656_non_normalized.txt.gz		GSE87656_series_matrix.txt.gz: 143 samples x 32340 lines	ok
-GSE97810	1068	0	normalized(1)	GSE97810_non-normalized_baseline.txt.gz		GSE97810_series_matrix.txt.gz: 1068 samples x 18415 lines	ok
-E-BUGS-83	0	0					ok
-E-GEOD-10964	0	0					ok
-E-GEOD-1297	31	0					ok
-E-GEOD-139324	0	0					ok
-E-GEOD-1561	49	0					ok
-E-GEOD-17624	60	0					ok
-E-GEOD-19826	27	0					ok
-E-GEOD-21138	59	0					ok
-E-GEOD-23878	59	0					ok
-E-GEOD-2848	0	0					ok
-E-GEOD-32671	0	0					ok
-E-GEOD-34309	18	0					ok
-E-GEOD-36980	79	0					ok
-E-GEOD-4032	0	0					ok
-E-GEOD-42677	25	0					ok
-E-GEOD-48911	0	0					ok
-E-GEOD-51386	0	0					ok
-E-GEOD-53987	205	0					ok
-E-GEOD-5720	120	0					ok
-E-GEOD-64417	0	0					ERROR <urlopen error [Errno 111] Connection refused>: https://www.ebi.ac.uk/biostudies/files/E-GEOD-64417/
-E-GEOD-6956	89	0					ok
-E-GEOD-8397	94	0					ok
-E-GEUV-3	465	0					ok
-E-MTAB-10600	68	0					ok
-E-MTAB-14167	92	0					ok
+GSE269335	118	118	other(2); single-cell(1)	GSE269335_monocyte_118_cts.mtx.gz; GSE269335_monocyte_118_obs.txt.gz; GSE269335_monocyte_var.txt.gz		GSE269335_series_matrix.txt.gz: 118 samples x 0 lines	ok
+GSE27606	22	0	archive(1); other(1)	GSE27606_RAW.tar; filelist.txt	non-normalized(22)	GSE27606_series_matrix.txt.gz: 22 samples x 535 lines	ok
+GSE287652	10	10	single-cell(7)	GSE287652_Astro.rds.gz; GSE287652_Exc_neu_integrated_with_Leng.rds.gz; GSE287652_General_clusters.RDS.gz; GSE287652_Inh_neu.rds.gz; GSE287652_Micro.rds.gz; GSE287652_OPC.rds.gz; GSE287652_Oligo.rds.gz		GSE287652_series_matrix.txt.gz: 10 samples x 0 lines	ok
+GSE29707	40	0	archive(1); other(1)	GSE29707_RAW.tar; filelist.txt	other(40)	GSE29707_series_matrix.txt.gz: 40 samples x 328 lines	ok
+GSE305625	320	0	normalized(2)	GSE305625_non_normalized.txt.gz; GSE305625_normalized_data.txt.gz		GSE305625_series_matrix.txt.gz: 320 samples x 0 lines	ok
+GSE317746	16	0	archive(1); other(1)	GSE317746_RAW.tar; filelist.txt	single-cell(48); other(16)	GSE317746_series_matrix.txt.gz: 16 samples x 0 lines	ok
+GSE328687	120	120	normalized(1)	GSE328687_PR2737_gene_expression.xlsx		GSE328687_series_matrix.txt.gz: 120 samples x 0 lines	ok
+GSE345053	61	61	counts(1)	GSE345053_filtered_feature_counts.txt.gz		GSE345053_series_matrix.txt.gz: 61 samples x 0 lines	ok
+GSE37263	16	0	archive(1); other(1)	GSE37263_RAW.tar; filelist.txt	CEL(16)	GSE37263_series_matrix.txt.gz: 16 samples x 22011 lines	ok
+GSE45596	20	0	other(2); archive(1)	GSE45596.txt.gz; GSE45596_RAW.tar; filelist.txt	other(20)	GSE45596_series_matrix.txt.gz: 20 samples x 45015 lines	ok
+GSE5281	161	0	other(2); archive(1)	GSE5281_RAW.tar; GSE5281_sample_characteristics.xls; filelist.txt	CEL(161); other(87)	GSE5281_series_matrix.txt.gz: 161 samples x 54675 lines	ok
+GSE57152	24	24	other(3); normalized(1); archive(1)	GSE57152_Gene_list.txt.gz; GSE57152_NormMatrix.txt.gz; GSE57152_RAW.tar; GSE57152_readme.txt; filelist.txt	other(24)	GSE57152_series_matrix.txt.gz: 24 samples x 0 lines	ok
+GSE65298	62	0	non-normalized(1)	GSE65298_CHASRSY7_Matrix_Raw.txt.gz		GSE65298_series_matrix.txt.gz: 62 samples x 18629 lines	ok
+GSE68526	121	0	normalized(1)	GSE68526_non_normalized.txt.gz		GSE68526_series_matrix.txt.gz: 121 samples x 34581 lines	ok
+GSE79092	106	0	non-normalized(1)	GSE79092_GA_JITW_Matrix_Raw.txt.gz		GSE79092_series_matrix.txt.gz: 106 samples x 34667 lines	ok
+GSE93885	18	0	archive(1); other(1)	GSE93885_RAW.tar; filelist.txt	CEL(18)	GSE93885_series_matrix.txt.gz: 18 samples x 53617 lines	ok
+E-BUGS-144	0	0					ok
+E-GEOD-10780	185	0					ok
+E-GEOD-12452	41	0					ok
+E-GEOD-13907	0	0					ok
+E-GEOD-14882	16	0					ok
+E-GEOD-17400	27	0					ok
+E-GEOD-19419	60	0					ok
+E-GEOD-2110	3	0					ok
+E-GEOD-23558	32	0					ok
+E-GEOD-2742	27	0					ok
+E-GEOD-32158	8	0					ok
+E-GEOD-33294	6	0					ok
+E-GEOD-36456	0	0					ok
+E-GEOD-40231	278	0					ok
+E-GEOD-41745	6	0					ok
+E-GEOD-47948	0	0					ok
+E-GEOD-50790	8	0					ok
+E-GEOD-5388	61	0					ok
+E-GEOD-56899	48	0					ok
+E-GEOD-63060	329	0					ok
+E-GEOD-6832	0	0					ok
+E-GEOD-775	0	0					ok
+E-GEUV-1	462	0					ok
+E-MAXD-38	0	0					ok
+E-MTAB-13006	232	0					ok
 E-MTAB-6094	35	0					ok
 E-PROT-104	0	0					ok
 E-PROT-148	0	0					ok
@@ -672,20 +533,155 @@ GSE23323	44	0	archive(1); other(1)	GSE23323_RAW.tar; filelist.txt	other(88)	GSE2
 GSE242923	53	0	archive(1); other(1)	GSE242923_RAW.tar; filelist.txt	CEL(53)	GSE242923_series_matrix.txt.gz: 53 samples x 36222 lines	ok
 GSE250254	8	8	normalized(2)	GSE250254_Processed_RNAseq.xlsx; GSE250254_Processed_data_all_reads.xls.gz		GSE250254_series_matrix.txt.gz: 8 samples x 0 lines	ok
 GSE261817	35	35	counts(1)	GSE261817_countmatrix.txt.gz		GSE261817_series_matrix.txt.gz: 35 samples x 0 lines	ok
-GSE269335	118	118	other(2); single-cell(1)	GSE269335_monocyte_118_cts.mtx.gz; GSE269335_monocyte_118_obs.txt.gz; GSE269335_monocyte_var.txt.gz		GSE269335_series_matrix.txt.gz: 118 samples x 0 lines	ok
-GSE27606	22	0	archive(1); other(1)	GSE27606_RAW.tar; filelist.txt	non-normalized(22)	GSE27606_series_matrix.txt.gz: 22 samples x 535 lines	ok
-GSE287652	10	10	single-cell(7)	GSE287652_Astro.rds.gz; GSE287652_Exc_neu_integrated_with_Leng.rds.gz; GSE287652_General_clusters.RDS.gz; GSE287652_Inh_neu.rds.gz; GSE287652_Micro.rds.gz; GSE287652_OPC.rds.gz; GSE287652_Oligo.rds.gz		GSE287652_series_matrix.txt.gz: 10 samples x 0 lines	ok
-GSE29707	40	0	archive(1); other(1)	GSE29707_RAW.tar; filelist.txt	other(40)	GSE29707_series_matrix.txt.gz: 40 samples x 328 lines	ok
-GSE305625	320	0	normalized(2)	GSE305625_non_normalized.txt.gz; GSE305625_normalized_data.txt.gz		GSE305625_series_matrix.txt.gz: 320 samples x 0 lines	ok
-GSE317746	16	0	archive(1); other(1)	GSE317746_RAW.tar; filelist.txt	single-cell(48); other(16)	GSE317746_series_matrix.txt.gz: 16 samples x 0 lines	ok
-GSE328687	120	120	normalized(1)	GSE328687_PR2737_gene_expression.xlsx		GSE328687_series_matrix.txt.gz: 120 samples x 0 lines	ok
-GSE345053	61	61	counts(1)	GSE345053_filtered_feature_counts.txt.gz		GSE345053_series_matrix.txt.gz: 61 samples x 0 lines	ok
-GSE37263	16	0	archive(1); other(1)	GSE37263_RAW.tar; filelist.txt	CEL(16)	GSE37263_series_matrix.txt.gz: 16 samples x 22011 lines	ok
-GSE45596	20	0	other(2); archive(1)	GSE45596.txt.gz; GSE45596_RAW.tar; filelist.txt	other(20)	GSE45596_series_matrix.txt.gz: 20 samples x 45015 lines	ok
-GSE5281	161	0	other(2); archive(1)	GSE5281_RAW.tar; GSE5281_sample_characteristics.xls; filelist.txt	CEL(161); other(87)	GSE5281_series_matrix.txt.gz: 161 samples x 54675 lines	ok
-GSE57152	24	24	other(3); normalized(1); archive(1)	GSE57152_Gene_list.txt.gz; GSE57152_NormMatrix.txt.gz; GSE57152_RAW.tar; GSE57152_readme.txt; filelist.txt	other(24)	GSE57152_series_matrix.txt.gz: 24 samples x 0 lines	ok
-GSE65213	98	0	non-normalized(1)	GSE65213_CHASRSY5_Matrix_Raw.txt.gz		GSE65213_series_matrix.txt.gz: 98 samples x 18384 lines	ok
-GSE6834	60	0	archive(1); other(1)	GSE6834_RAW.tar; filelist.txt	other(60)	GSE6834_series_matrix.txt.gz: 60 samples x 8688 lines	ok
-GSE76705	229	0	other(2); archive(1); normalized(1)	GSE76705_RAW.tar; GSE76705_metadata_364samples.txt.gz; GSE76705_normalize_data_364samples.txt.gz; filelist.txt	CEL(229)	GSE76705_series_matrix.txt.gz: 229 samples x 54675 lines	ok
-GSE90828	53	0	other(1); normalized(1)	GSE90828_fold_change.txt.gz; GSE90828_non-normalized.txt.gz		GSE90828_series_matrix.txt.gz: 53 samples x 745 lines	ok
-GSE97948	1126	0	normalized(1)	GSE97948_non-normalized_6month.txt.gz		GSE97948_series_matrix.txt.gz: 1126 samples x 17351 lines	ok
+GSE269478	30	30	other(3); single-cell(1)	GSE269478_mono_RNA_protein_15.mtx.gz; GSE269478_mono_RNA_protein_obs.txt.gz; GSE269478_mono_RNA_protein_var.txt.gz; GSE269478_readme.txt		GSE269478_series_matrix.txt.gz: 30 samples x 0 lines	ok
+GSE276756	41	41	archive(1); counts(1); other(1)	GSE276756_RAW.tar; GSE276756_raw_counts.txt.gz; filelist.txt	normalized(41)	GSE276756_series_matrix.txt.gz: 41 samples x 0 lines	ok
+GSE288856	113	113	archive(1); other(1)	GSE288856_RAW.tar; filelist.txt	single-cell(114); other(113)	GSE288856_series_matrix.txt.gz: 113 samples x 0 lines	ok
+GSE297551	60	60	other(23); archive(1)	GSE297551_RAW.tar; GSE297551_WB_LJ_A10-WT_S29_Aligned.sortedByCoord.rm_dup.bed.gz; GSE297551_WB_LJ_A11-WT_S30_Aligned.sortedByCoord.rm_dup.bed.gz; GSE297551_WB_LJ_A12-WT_S31_Aligned.sortedByCoord.rm_dup.bed.gz; GSE297551_WB_LJ_A13-WT_S32_Aligned.sortedByCoord.rm_dup.bed.gz; GSE297551_WB_LJ_A15-WT_S34_Aligned.sortedByCoord.rm_dup.bed.gz; GSE297551_WB_LJ_A16-WT_S35_Aligned.sortedByCoord.rm_dup.bed.gz; GSE297551_WB_LJ_A18-WT_S37_Aligned.sortedByCoord.rm_dup.bed.gz; GSE297551_WB_LJ_A4-WT_S23_Aligned.sortedByCoord.rm_dup.bed.gz; GSE297551_WB_LJ_A5-WT_S24_Aligned.sortedByCoord.rm_dup.bed.gz; GSE2975	other(16)	GSE297551_series_matrix.txt.gz: 60 samples x 0 lines	ok
+GSE307931	164	164	archive(1); other(1)	GSE307931_RAW.tar; filelist.txt	other(164)	GSE307931_series_matrix.txt.gz: 164 samples x 0 lines	ok
+GSE318560	20	20	counts(1)	GSE318560_raw_counts_matrix.txt.gz		GSE318560_series_matrix.txt.gz: 20 samples x 0 lines	ok
+GSE329249	120	120	normalized(1)	GSE329249_PR2736_expression.xlsx		GSE329249_series_matrix.txt.gz: 120 samples x 0 lines	ok
+GSE3489	28	0				GSE3489_series_matrix.txt.gz: 28 samples x 12625 lines	ok
+GSE37264	16	0	other(2); archive(1)	GSE37264_RAW.tar; GSE37264_alternative_splicing_analysis.xlsx; filelist.txt	CEL(16)	GSE37264_series_matrix.txt.gz: 16 samples x 232479 lines	ok
+GSE45847	42	0	archive(1); other(1)	GSE45847_RAW.tar; filelist.txt	other(42)	GSE45847_series_matrix.txt.gz: 42 samples x 15049 lines	ok
+GSE53695	17	17	archive(1); other(1)	GSE53695_RAW.tar; filelist.txt	other(17)	GSE53695-GPL10999_series_matrix.txt.gz: 6 samples x 0 lines; GSE53695-GPL15520_series_matrix.txt.gz: 1 samples x 0 lines; GSE53695-GPL16791_series_matrix.txt.gz: 10 samples x 0 lines	ok
+GSE59206	198	0	normalized(1); archive(1); other(1)	GSE59206_Non-normalized_data.txt.gz; GSE59206_RAW.tar; filelist.txt		GSE59206_series_matrix.txt.gz: 198 samples x 47219 lines	ok
+GSE65317	93	0	non-normalized(1)	GSE65317_CHASRSY8_Matrix_Raw.txt.gz		GSE65317_series_matrix.txt.gz: 93 samples x 18629 lines	ok
+GSE68549	48	48	counts(1)	GSE68549_smoking_counts.txt.gz		GSE68549_series_matrix.txt.gz: 48 samples x 0 lines	ok
+GSE80696	26	0	archive(1); other(1)	GSE80696_RAW.tar; filelist.txt	other(26)	GSE80696_series_matrix.txt.gz: 26 samples x 16112 lines	ok
+GSE94138	94	0	other(3); archive(1); normalized(1); non-normalized(1)	GSE94138_GCF_2014_305_Ruth_Paulssen96HT_12_Sample_Probe_Profile.txt.gz; GSE94138_GEO_chrisf_supp_data.tab.gz; GSE94138_RAW.tar; GSE94138_vitD_data_normalized.tab.gz; GSE94138_vitD_data_raw.tab.gz; filelist.txt		GSE94138_series_matrix.txt.gz: 94 samples x 47323 lines	ok
+E-BUGS-58	0	0					ok
+E-GEOD-10927	65	0					ok
+E-GEOD-12649	102	0					ok
+E-GEOD-13921	0	0					ok
+E-GEOD-15471	78	0					ok
+E-GEOD-17612	51	0					ok
+E-GEOD-19804	120	0					ok
+E-GEOD-21137	0	0					ok
+E-GEOD-2361	36	0					ok
+E-GEOD-28146	30	0					ok
+E-GEOD-32160	14	0					ok
+E-GEOD-34248	28	0					ok
+E-GEOD-36701	221	0					ok
+E-GEOD-40275	84	0					ok
+E-GEOD-4183	53	0					ok
+E-GEOD-48350	253	0					ok
+E-GEOD-50878	0	0					ok
+E-GEOD-53960	0	0					ok
+E-GEOD-5698	0	0					ok
+E-GEOD-635	173	0					ok
+E-GEOD-68820	0	0					ok
+E-GEOD-8096	12	0					ok
+E-GEUV-2	452	0					ok
+E-MEXP-2280	31	0					ok
+E-MTAB-13809	26	0					ok
+E-MTAB-6555	30	0					ok
+E-PROT-105	0	0					ok
+E-PROT-23	0	0					ok
+E-PROT-41	0	0					ok
+E-PROT-56	0	0					ok
+GSE103393	118	0	normalized(1); non-normalized(1)	GSE103393_Normalized_data.txt.gz; GSE103393_Raw_data.txt.gz		GSE103393_series_matrix.txt.gz: 118 samples x 33 lines	ok
+GSE110298	34	0	archive(1); other(1)	GSE110298_RAW.tar; filelist.txt	CEL(34)	GSE110298_series_matrix.txt.gz: 34 samples x 54675 lines	ok
+GSE117589	37	6	archive(1); other(1)	GSE117589_RAW.tar; filelist.txt	CEL(31)	GSE117589-GPL16791_series_matrix.txt.gz: 6 samples x 0 lines; GSE117589-GPL25371_series_matrix.txt.gz: 31 samples x 20027 lines	ok
+GSE124326	480	480	counts(1)	GSE124326_count_matrix.txt.gz		GSE124326_series_matrix.txt.gz: 480 samples x 0 lines	ok
+GSE131279	78	0	archive(1); other(1)	GSE131279_RAW.tar; filelist.txt	IDAT(78)	GSE131279_series_matrix.txt.gz: 78 samples x 48107 lines	ok
+GSE136243	164	164	TPM/FPKM(2)	GSE136243_TE_TPM_all_samples.txt.gz; GSE136243_gene_TPM_all_samples.txt.gz		GSE136243_series_matrix.txt.gz: 164 samples x 0 lines	ok
+GSE140829	587	0	normalized(1); non-normalized(1)	GSE140829_final_normalized_data.txt.gz; GSE140829_raw_data.txt.gz		GSE140829_series_matrix.txt.gz: 587 samples x 47008 lines	ok
+GSE150693	197	0	archive(1); other(1)	GSE150693_RAW.tar; filelist.txt	other(197)	GSE150693_series_matrix.txt.gz: 197 samples x 2562 lines	ok
+GSE157239	16	0	archive(1); other(1)	GSE157239_RAW.tar; filelist.txt	normalized(16); CEL(16)	GSE157239_series_matrix.txt.gz: 16 samples x 6658 lines	ok
+GSE161999	70	0	archive(1); other(1)	GSE161999_RAW.tar; filelist.txt	CEL(70)	GSE161999-GPL16384_series_matrix.txt.gz: 35 samples x 1733 lines; GSE161999-GPL571_series_matrix.txt.gz: 35 samples x 22215 lines	ok
+GSE168522	6	6	other(6); normalized(1)	GSE168522_B_cell_data.txt.gz; GSE168522_CD4_T_cell_data.txt.gz; GSE168522_CD8_T_cell_data.txt.gz; GSE168522_Gene_expression_of_six_samples_data.txt.gz; GSE168522_HSC_data.txt.gz; GSE168522_Monocytes_data.txt.gz; GSE168522_NK_cell_data.txt.gz		GSE168522_series_matrix.txt.gz: 6 samples x 0 lines	ok
+GSE180081	96	0	TPM/FPKM(2)	GSE180081_CathDx_HG38_realign_RPKMs.xlsx; GSE180081_CathDx_hg19_RPKMs.xlsx		GSE180081_series_matrix.txt.gz: 96 samples x 0 lines	ok
+GSE181981	24	24	counts(1)	GSE181981_Raw_gene_counts_matrix.txt.gz		GSE181981_series_matrix.txt.gz: 24 samples x 0 lines	ok
+GSE184942	10	10	other(1)	GSE184942_CA1_result.txt.gz		GSE184942_series_matrix.txt.gz: 10 samples x 0 lines	ok
+GSE195872	58	0	archive(1); other(1)	GSE195872_RAW.tar; filelist.txt	CEL(58)	GSE195872_series_matrix.txt.gz: 58 samples x 138745 lines	ok
+GSE20686	393	0	archive(1); other(1)	GSE20686_RAW.tar; filelist.txt	other(393)	GSE20686_series_matrix.txt.gz: 393 samples x 45015 lines	ok
+GSE21862	144	0	other(4); archive(1)	GSE21862_GSM543663-GSM543783.txt.gz; GSE21862_GSM543784-GSM543807.txt.gz; GSE21862_RAW.tar; GSE21862_readme.txt.gz; filelist.txt		GSE21862_series_matrix.txt.gz: 144 samples x 22177 lines	ok
+GSE224443	11	11	normalized(1)	GSE224443_miRNA_expression_norm.txt.gz		GSE224443_series_matrix.txt.gz: 11 samples x 0 lines	ok
+GSE233279	24	24				GSE233279-GPL18573_series_matrix.txt.gz: 24 samples x 0 lines; GSE233279-GPL27943_series_matrix.txt.gz: 16 samples x 0 lines	ok
+GSE243292	15	15	single-cell(3); normalized(1)	GSE243292_ADsnRNAseq_GEO.h5ad.gz; GSE243292_Astrocyte_GEO.h5ad.gz; GSE243292_Microglia_GEO.h5ad.gz; GSE243292_processed_data_readme.txt		GSE243292_series_matrix.txt.gz: 15 samples x 0 lines	ok
+GSE252168	303	0	normalized(2); archive(1); other(1)	GSE252168_Matrix_non-normalized.txt.gz; GSE252168_Matrix_normalized.txt.gz; GSE252168_RAW.tar; filelist.txt		GSE252168_series_matrix.txt.gz: 303 samples x 30715 lines	ok
+GSE263038	3	3	archive(1); other(1)	GSE263038_RAW.tar; filelist.txt	single-cell(48); other(24)	GSE263038_series_matrix.txt.gz: 3 samples x 0 lines	ok
+GSE26972	6	0	archive(1); other(1)	GSE26972_RAW.tar; filelist.txt	CEL(6)	GSE26972_series_matrix.txt.gz: 6 samples x 1411399 lines	ok
+GSE276898	41	41	counts(1)	GSE276898_raw_miRNA_counts.xlsx		GSE276898_series_matrix.txt.gz: 41 samples x 0 lines	ok
+GSE288917	32	32	other(2)	GSE288917_ApoEvcontrol_de_summary.csv.gz; GSE288917_PSENvControl_de_summary.csv.gz		GSE288917_series_matrix.txt.gz: 32 samples x 0 lines	ok
+GSE298758	36	36	counts(2)	GSE298758_Normalized_counts_RNAseq_decay.txt.gz; GSE298758_Rawcounts_RNAseq.txt.gz		GSE298758_series_matrix.txt.gz: 36 samples x 0 lines	ok
+GSE308007	31	0	archive(1); other(1)	GSE308007_RAW.tar; filelist.txt	single-cell(62); other(31)	GSE308007_series_matrix.txt.gz: 31 samples x 0 lines	ok
+GSE318816	126	126	other(1); counts(1)	GSE318816_clinical_info.txt.gz; GSE318816_counts.csv.gz		GSE318816_series_matrix.txt.gz: 126 samples x 0 lines	ok
+GSE33000	624	0	non-normalized(1)	GSE33000_raw_data.txt.gz		GSE33000_series_matrix.txt.gz: 624 samples x 39280 lines	ok
+GSE350329	24	24	counts(1)	GSE350329_raw_counts_all_samples.txt.gz		GSE350329_series_matrix.txt.gz: 24 samples x 0 lines	ok
+GSE39400	39	0	other(26); archive(1)	GSE39400_MAL_251485027356_S01_GE2-v5_95_Feb07_1_3.txt.gz; GSE39400_MAL_251485027356_S01_GE2-v5_95_Feb07_1_4.txt.gz; GSE39400_MAL_251485027357_S01_GE2-v5_95_Feb07_1_2.txt.gz; GSE39400_MAL_251485027357_S01_GE2-v5_95_Feb07_1_3.txt.gz; GSE39400_MAL_251485027358_S01_GE2-v5_95_Feb07_1_1.txt.gz; GSE39400_MAL_251485027358_S01_GE2-v5_95_Feb07_1_4.txt.gz; GSE39400_MAL_251485027359_S01_GE2-v5_95_Feb07_1_2.txt.gz; GSE39400_MAL_251485027359_S01_GE2-v5_95_Feb07_1_3.txt.gz; GSE39400_MAL_251485027360_S01_GE2-v5_95_Feb07_1_1.txt.gz; GSE39400_MAL_251485027360_S01_GE2-v5_95_Feb07_1_2.txt.gz; GSE39400_RAW.tar; GS		GSE39400_series_matrix.txt.gz: 39 samples x 41000 lines	ok
+GSE46131	20	20	other(2)	GSE46131_comparison.xls.gz; GSE46131_statistical_analysis.xls.gz		GSE46131_series_matrix.txt.gz: 20 samples x 0 lines	ok
+GSE53697	17	17	other(1)	GSE53697_RNAseq_AD.txt.gz		GSE53697_series_matrix.txt.gz: 17 samples x 0 lines	ok
+GSE60424	134	134	counts(1)	GSE60424_GEOSubmit_FC1to11_normalized_counts.txt.gz		GSE60424_series_matrix.txt.gz: 134 samples x 0 lines	ok
+GSE65341	92	0	non-normalized(1)	GSE65341_CHASRSY9_Matrix_Raw.txt.gz		GSE65341_series_matrix.txt.gz: 92 samples x 34673 lines	ok
+GSE68559	98	98	archive(1); other(1)	GSE68559_RAW.tar; filelist.txt	other(98); normalized(98)	GSE68559-GPL16558_series_matrix.txt.gz: 27 samples x 0 lines; GSE68559-GPL20148_series_matrix.txt.gz: 71 samples x 0 lines	ok
+GSE83864	165	0	other(2); archive(1)	GSE83864_RAW.tar; GSE83864_supplementaryData.Rdata.gz; filelist.txt		GSE83864_series_matrix.txt.gz: 165 samples x 47295 lines	ok
+GSE95587	117	117	archive(1); other(1)	GSE95587_RAW.tar; filelist.txt	other(117)	GSE95587_series_matrix.txt.gz: 117 samples x 0 lines	ok
+E-BUGS-83	0	0					ok
+E-GEOD-10964	0	0					ok
+E-GEOD-1297	31	0					ok
+E-GEOD-139324	0	0					ok
+E-GEOD-1561	49	0					ok
+E-GEOD-17624	60	0					ok
+E-GEOD-19826	27	0					ok
+E-GEOD-21138	59	0					ok
+E-GEOD-23878	59	0					ok
+E-GEOD-2848	0	0					ok
+E-GEOD-32671	0	0					ok
+E-GEOD-34309	18	0					ok
+E-GEOD-36980	79	0					ok
+E-GEOD-4032	0	0					ok
+E-GEOD-42677	25	0					ok
+E-GEOD-48911	0	0					ok
+E-GEOD-51386	0	0					ok
+E-GEOD-53987	205	0					ok
+E-GEOD-5720	120	0					ok
+E-GEOD-64417	71	0					ok
+E-GEOD-6956	89	0					ok
+E-GEOD-8397	94	0					ok
+E-GEUV-3	465	0					ok
+E-MTAB-10600	68	0					ok
+E-MTAB-14167	92	0					ok
+E-MTAB-6666	346	0					ok
+E-PROT-106	0	0					ok
+E-PROT-29	0	0					ok
+E-PROT-42	0	0					ok
+E-PROT-57	0	0					ok
+GSE104640	248	0	archive(1); normalized(1); other(1)	GSE104640_RAW.tar; GSE104640_non_normalized.txt.gz; filelist.txt		GSE104640_series_matrix.txt.gz: 248 samples x 47192 lines	ok
+GSE110731	25	25	archive(1); other(1)	GSE110731_RAW.tar; filelist.txt	other(25)	GSE110731_series_matrix.txt.gz: 25 samples x 0 lines	ok
+GSE118553	401	0	archive(1); normalized(1); other(1)	GSE118553_RAW.tar; GSE118553_non-normalized_data.txt.gz; filelist.txt		GSE118553_series_matrix.txt.gz: 401 samples x 47323 lines	ok
+GSE125050	113	113	archive(1); other(1)	GSE125050_RAW.tar; filelist.txt	other(113)	GSE125050_series_matrix.txt.gz: 113 samples x 0 lines	ok
+GSE131617	426	0	other(2); archive(1)	GSE131617_RAW.tar; GSE131617_Subject_info_Miyashita_TranslPsychiatry_2014_Supple_TS8.xlsx; filelist.txt	CEL(426); normalized(426)	GSE131617-GPL5175_series_matrix.txt.gz: 213 samples x 22011 lines; GSE131617-GPL5188_series_matrix.txt.gz: 213 samples x 287329 lines	ok
+GSE138260	36	0	archive(1); other(1)	GSE138260_RAW.tar; filelist.txt	other(36)	GSE138260_series_matrix.txt.gz: 36 samples x 947672 lines	ok
+GSE140831	1129	0				GSE140831_series_matrix.txt.gz: 1129 samples x 47008 lines	ok
+GSE150696	42	0	archive(1); other(1)	GSE150696_RAW.tar; filelist.txt	CEL(42)	GSE150696_series_matrix.txt.gz: 42 samples x 925032 lines	ok
+GSE157827	21	21	archive(1); other(1)	GSE157827_RAW.tar; filelist.txt	single-cell(42); other(21)	GSE157827_series_matrix.txt.gz: 21 samples x 0 lines	ok
+GSE163296	22	0	normalized(1); archive(1); other(1)	GSE163296_Log2_Norm_Genes.xlsx; GSE163296_RAW.tar; filelist.txt	other(22)	GSE163296_series_matrix.txt.gz: 22 samples x 8104 lines	ok
+GSE168813	15	15	counts(1)	GSE168813_Matrix_counts.txt.gz		GSE168813_series_matrix.txt.gz: 15 samples x 0 lines	ok
+GSE180082	80	0	TPM/FPKM(1)	GSE180082_TruCAD_SeqLL_RPKMs.xlsx		GSE180082_series_matrix.txt.gz: 80 samples x 0 lines	ok
+GSE181982	384	384				GSE181982_series_matrix.txt.gz: 384 samples x 0 lines	ok
+GSE185101	94	94	non-normalized(1); normalized(1)	GSE185101_mirtop_rawData.tsv.gz; GSE185101_processed_data_header_key.txt.gz		GSE185101_series_matrix.txt.gz: 94 samples x 0 lines	ok
+GSE19738	132	0	archive(1); other(1)	GSE19738_RAW.tar; filelist.txt	other(132)	GSE19738_series_matrix.txt.gz: 132 samples x 41000 lines	ok
+GSE207715	282	0	archive(1); other(1)	GSE207715_RAW.tar; filelist.txt	other(282)	GSE207715-GPL21576_series_matrix.txt.gz: 108 samples x 5893 lines; GSE207715-GPL25134_series_matrix.txt.gz: 174 samples x 2549 lines	ok
+GSE220113	35	35	archive(1); other(1)	GSE220113_RAW.tar; filelist.txt	counts(35)	GSE220113_series_matrix.txt.gz: 35 samples x 0 lines	ok
+GSE225158	24	24	other(1); single-cell(1)	GSE225158_BU_OUD_Striatum_refined_all_SeuratObj_N22.h5Seurat; GSE225158_BU_OUD_Striatum_refined_all_SeuratObj_N22.h5ad.gz		GSE225158_series_matrix.txt.gz: 24 samples x 0 lines	ok
+GSE233387	18	18	archive(1); other(1)	GSE233387_RAW.tar; filelist.txt	single-cell(72); other(18); non-normalized(18)	GSE233387-GPL18573_series_matrix.txt.gz: 2 samples x 0 lines; GSE233387-GPL24676_series_matrix.txt.gz: 16 samples x 0 lines	ok
+GSE243743	94	94	archive(1); other(1)	GSE243743_RAW.tar; filelist.txt	archive(94)	GSE243743_series_matrix.txt.gz: 94 samples x 0 lines	ok
+GSE253155	194	194	counts(1)	GSE253155_counts.txt.gz		GSE253155_series_matrix.txt.gz: 194 samples x 0 lines	ok
+GSE263079	32	32	archive(1); other(1)	GSE263079_RAW.tar; filelist.txt	other(304); single-cell(64); normalized(16)	GSE263079-GPL24676_series_matrix.txt.gz: 12 samples x 0 lines; GSE263079-GPL34284_series_matrix.txt.gz: 20 samples x 0 lines	ok
+GSE269906	12	12	archive(1); other(1)	GSE269906_RAW.tar; filelist.txt	other(24)	GSE269906_series_matrix.txt.gz: 12 samples x 0 lines	ok
+GSE277313	485	485	single-cell(40)	GSE277313_Pool_10_int.rds.gz; GSE277313_Pool_11_int.rds.gz; GSE277313_Pool_12_int.rds.gz; GSE277313_Pool_13_int.rds.gz; GSE277313_Pool_14_int.rds.gz; GSE277313_Pool_15_int.rds.gz; GSE277313_Pool_16_int.rds.gz; GSE277313_Pool_17_int.rds.gz; GSE277313_Pool_1_int.rds.gz; GSE277313_Pool_2_int.rds.gz; GSE277313_Pool_3_int.rds.gz; GSE277313_Pool_4_int.rds.gz; GSE277313_Pool_5_int.rds.gz; GSE277313_Pool_6_int.rds.gz; GSE277313_Pool_7_int.rds.gz; GSE277313_Pool_8_int.rds.gz; GSE277313_Pool_9_int.rds.gz; GSE277313_g1.rds.gz; GSE277313_g10.rds.gz; GSE277313_g11.rds.gz; GSE277313_g12.rds.gz; GSE277313_g1		GSE277313_series_matrix.txt.gz: 485 samples x 0 lines	ok
+GSE291605	31	31	archive(1); other(1)	GSE291605_RAW.tar; filelist.txt	other(31)	GSE291605_series_matrix.txt.gz: 31 samples x 0 lines	ok
+GSE299043	654	654	single-cell(311)	GSE299043_582C_001.CZI-IA9924320.v1.h5ad; GSE299043_582C_001.CZI-IA9924321.v1.h5ad; GSE299043_582C_001.CZI-IA9924322.v1.h5ad; GSE299043_582C_001.CZI-IA9924323.v1.h5ad; GSE299043_582C_001.CZI-IA9924324.v1.h5ad; GSE299043_583B_002.CZI-IA9924325.v1.h5ad; GSE299043_583B_002.CZI-IA9924326.v1.h5ad; GSE299043_583B_002.CZI-IA9924327.v1.h5ad; GSE299043_583B_002.CZI-IA9924328.v1.h5ad; GSE299043_591C_003.CZI-IA10034920.v1.h5ad; GSE299043_591C_003.CZI-IA10034921.v1.h5ad; GSE299043_591C_003.CZI-IA10034922.v1.h5ad; GSE299043_591C_003.CZI-IA10034923.v1.h5ad; GSE299043_591C_003.CZI-IA10034924.v1.h5ad; GSE2990		GSE299043-GPL18573_series_matrix.txt.gz: 32 samples x 0 lines; GSE299043-GPL21697_series_matrix.txt.gz: 64 samples x 0 lines; GSE299043-GPL24676_series_matrix.txt.gz: 558 samples x 0 lines	ok
+GSE309036	19	19	counts(1)	GSE309036_counts_all_mature.tsv.gz		GSE309036_series_matrix.txt.gz: 19 samples x 0 lines	ok
+GSE318818	16	16	other(1)	GSE318818_Bulk_RNA-seq_iNeurons.xlsx		GSE318818_series_matrix.txt.gz: 16 samples x 0 lines	ok
+GSE331288	52	52	normalized(1); archive(1); other(1)	GSE331288_Donor_Sample_information.xlsx; GSE331288_RAW.tar; filelist.txt	other(52); single-cell(18)	GSE331288_series_matrix.txt.gz: 52 samples x 0 lines	ok
+GSE350676	4	4	archive(1); other(1)	GSE350676_RAW.tar; filelist.txt	single-cell(8); other(4)	GSE350676_series_matrix.txt.gz: 4 samples x 0 lines	ok
+GSE42057	136	0	archive(1); other(1)	GSE42057_RAW.tar; filelist.txt	CEL(136)	GSE42057_series_matrix.txt.gz: 136 samples x 12531 lines	ok
+GSE46579	70	70	other(1)	GSE46579_AD_ngs_data_summarized.xls.gz		GSE46579_series_matrix.txt.gz: 70 samples x 0 lines	ok
+GSE53699	64	64	archive(1); other(1)	GSE53699_RAW.tar; filelist.txt	other(26)	GSE53699-GPL10999_series_matrix.txt.gz: 6 samples x 0 lines; GSE53699-GPL15520_series_matrix.txt.gz: 10 samples x 0 lines; GSE53699-GPL16791_series_matrix.txt.gz: 48 samples x 0 lines	ok
+GSE63060	329	0	normalized(2); archive(1); other(1)	GSE63060_RAW.tar; GSE63060_non-normalized.txt.gz; GSE63060_normalized.txt.gz; filelist.txt		GSE63060_series_matrix.txt.gz: 329 samples x 38323 lines	ok
+GSE65403	100	0	normalized(1)	GSE65403_non-normalized.txt.gz		GSE65403_series_matrix.txt.gz: 100 samples x 34670 lines	ok
+GSE69683	498	0	archive(1); other(1)	GSE69683_RAW.tar; filelist.txt	CEL(498)	GSE69683_series_matrix.txt.gz: 498 samples x 54715 lines	ok
+GSE84422	2004	0	archive(1); other(1)	GSE84422_RAW.tar; filelist.txt	CEL(2004)	GSE84422-GPL570_series_matrix.txt.gz: 102 samples x 54613 lines; GSE84422-GPL96_series_matrix.txt.gz: 951 samples x 22283 lines; GSE84422-GPL97_series_matrix.txt.gz: 951 samples x 22645 lines	ok
+GSE97474	2714	2714	archive(1); other(1)	GSE97474_RAW.tar; filelist.txt	other(2714)	GSE97474_series_matrix.txt.gz: 2714 samples x 0 lines	ok
