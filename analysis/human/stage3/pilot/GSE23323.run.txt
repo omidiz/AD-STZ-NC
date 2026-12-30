@@ -1,11 +1,211 @@
   get GSE23323_RAW.tar
   get GSE23323_series_matrix.txt.gz
 GSE23323: 2 files
-GSE23323 method imagene2 (2026-12-30 13:47:58 UTC) 
+GSE23323 method imagene2 (2026-12-30 14:12:33 UTC) 
 series matrix: 1 file(s), 44 samples; platforms GPL6480 
 RAW.tar: 88 files; types txt.gz 
 --- GSM572478_12956-B_pp-2_S_532.txt.gz (4.4 MB): first lines 
   Begin Header 
   	version	7.0.0 
-Error: no 635 file for: GSM572517_12971-C_pp-L0_NS_532.txt.gz
-Execution halted
+Read header information
+Read /kaggle/temp/p3_raw/GSE23323/untar/GSM572478_12956-B_pp-2_S_532.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23323/untar/GSM572478_12956-B_pp-2_S_635.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23323/untar/GSM572479_12956-D_pp-4_S_532.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23323/untar/GSM572479_12956-D_pp-4_S_635.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23323/untar/GSM572480_12957-B_pp-6_S_532.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23323/untar/GSM572480_12957-B_pp-6_S_635.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23323/untar/GSM572481_12957-D_pp-8_S_532.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23323/untar/GSM572481_12957-D_pp-8_S_635.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23323/untar/GSM572482_12958-A_pp-9_S_532.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23323/untar/GSM572482_12958-A_pp-9_S_635.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23323/untar/GSM572483_12958-C_pp-11_S_532.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23323/untar/GSM572483_12958-C_pp-11_S_635.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23323/untar/GSM572484_12959-B_pp-A1_S_532.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23323/untar/GSM572484_12959-B_pp-A1_S_635.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23323/untar/GSM572485_12959-D_pp-B1_S_532.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23323/untar/GSM572485_12959-D_pp-B1_S_635.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23323/untar/GSM572486_12967-B_pp-E1_S_532.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23323/untar/GSM572486_12967-B_pp-E1_S_635.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23323/untar/GSM572487_12967-D_pp-G1_S_532.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23323/untar/GSM572487_12967-D_pp-G1_S_635.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23323/untar/GSM572488_12968-B_pp-14_S_532.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23323/untar/GSM572488_12968-B_pp-14_S_635.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23323/untar/GSM572489_12968-C_pp-15_S_532.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23323/untar/GSM572489_12968-C_pp-15_S_635.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23323/untar/GSM572490_12969-B_pp-18_S_532.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23323/untar/GSM572490_12969-B_pp-18_S_635.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23323/untar/GSM572491_12969-D_pp-20_S_532.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23323/untar/GSM572491_12969-D_pp-20_S_635.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23323/untar/GSM572492_12970-A_pp-21_S_532.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23323/untar/GSM572492_12970-A_pp-21_S_635.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23323/untar/GSM572493_12970-B_pp-22_S_532.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23323/untar/GSM572493_12970-B_pp-22_S_635.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23323/untar/GSM572494_12971-B_pp-H1_S_532.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23323/untar/GSM572494_12971-B_pp-H1_S_635.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23323/untar/GSM572495_12971-D_pp-L1_S_532.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23323/untar/GSM572495_12971-D_pp-L1_S_635.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23323/untar/GSM572496_12977-B_pp-C1_S_532.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23323/untar/GSM572496_12977-B_pp-C1_S_635.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23323/untar/GSM572497_12977-D_pp-D1_S_532.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23323/untar/GSM572497_12977-D_pp-D1_S_635.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23323/untar/GSM572498_12978-B_pp-M1_S_532.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23323/untar/GSM572498_12978-B_pp-M1_S_635.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23323/untar/GSM572499_12978-C_pp-25_S_532.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23323/untar/GSM572499_12978-C_pp-25_S_635.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23323/untar/GSM572500_12956-A_pp-1_NS_532.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23323/untar/GSM572500_12956-A_pp-1_NS_635.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23323/untar/GSM572501_12956-C_pp-3_NS_532.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23323/untar/GSM572501_12956-C_pp-3_NS_635.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23323/untar/GSM572502_12957-A_pp-5_NS_532.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23323/untar/GSM572502_12957-A_pp-5_NS_635.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23323/untar/GSM572503_12957-C_pp-7_NS_532.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23323/untar/GSM572503_12957-C_pp-7_NS_635.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23323/untar/GSM572504_12958-B_pp-10_NS_532.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23323/untar/GSM572504_12958-B_pp-10_NS_635.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23323/untar/GSM572505_12958-D_pp-12_NS_532.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23323/untar/GSM572505_12958-D_pp-12_NS_635.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23323/untar/GSM572506_12959-A_pp-A0_NS_532.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23323/untar/GSM572506_12959-A_pp-A0_NS_635.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23323/untar/GSM572507_12959-C_pp-B0_NS_532.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23323/untar/GSM572507_12959-C_pp-B0_NS_635.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23323/untar/GSM572508_12967-A_pp-E0_NS_532.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23323/untar/GSM572508_12967-A_pp-E0_NS_635.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23323/untar/GSM572509_12967-C_pp-G0_NS_532.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23323/untar/GSM572509_12967-C_pp-G0_NS_635.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23323/untar/GSM572510_12968-A_pp-13_NS_532.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23323/untar/GSM572510_12968-A_pp-13_NS_635.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23323/untar/GSM572511_12968-D_pp-16_NS_532.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23323/untar/GSM572511_12968-D_pp-16_NS_635.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23323/untar/GSM572512_12969-A_pp-17_NS_532.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23323/untar/GSM572512_12969-A_pp-17_NS_635.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23323/untar/GSM572513_12969-C_pp-19_NS_532.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23323/untar/GSM572513_12969-C_pp-19_NS_635.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23323/untar/GSM572514_12970-C_pp-23_NS_532.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23323/untar/GSM572514_12970-C_pp-23_NS_635.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23323/untar/GSM572515_12970-D_pp-24_NS_532.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23323/untar/GSM572515_12970-D_pp-24_NS_635.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23323/untar/GSM572516_12971-A_pp-H0_NS_532.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23323/untar/GSM572516_12971-A_pp-H0_NS_635.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23323/untar/GSM572517_12971-C_pp-L0_NS_532.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23323/untar/GSM572517_12971-C_pp-L0_NSr_635.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23323/untar/GSM572518_12977-A_pp-C0_NS_532.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23323/untar/GSM572518_12977-A_pp-C0_NS_635.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23323/untar/GSM572519_12977-C_pp-D0_NS_532.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23323/untar/GSM572519_12977-C_pp-D0_NS_635.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23323/untar/GSM572520_12978-A_pp-M0_NS_532.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23323/untar/GSM572520_12978-A_pp-M0_NS_635.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23323/untar/GSM572521_12978-D_pp-26_NS_532.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23323/untar/GSM572521_12978-D_pp-26_NS_635.txt.gz 
+GPL6480: symbols from column 'GENE_SYMBOL' (30936 of 41108 rows) 
+GPL6480: symbols from column 'GENE_SYMBOL' (30936 of 41108 rows) 
+GPL6480: symbols from column 'GENE_SYMBOL' (30936 of 41108 rows) 
+GPL6480: symbols from column 'GENE_SYMBOL' (30936 of 41108 rows) 
+GPL6480: symbols from column 'GENE_SYMBOL' (30936 of 41108 rows) 
+GPL6480: symbols from column 'GENE_SYMBOL' (30936 of 41108 rows) 
+probe ids from column 'Gene ID' (100% in the platform table) 
+Array 1 corrected
+Array 2 corrected
+Array 3 corrected
+Array 4 corrected
+Array 5 corrected
+Array 6 corrected
+Array 7 corrected
+Array 8 corrected
+Array 9 corrected
+Array 10 corrected
+Array 11 corrected
+Array 12 corrected
+Array 13 corrected
+Array 14 corrected
+Array 15 corrected
+Array 16 corrected
+Array 17 corrected
+Array 18 corrected
+Array 19 corrected
+Array 20 corrected
+Array 21 corrected
+Array 22 corrected
+Array 23 corrected
+Array 24 corrected
+Array 25 corrected
+Array 26 corrected
+Array 27 corrected
+Array 28 corrected
+Array 29 corrected
+Array 30 corrected
+Array 31 corrected
+Array 32 corrected
+Array 33 corrected
+Array 34 corrected
+Array 35 corrected
+Array 36 corrected
+Array 37 corrected
+Array 38 corrected
+Array 39 corrected
+Array 40 corrected
+Array 41 corrected
+Array 42 corrected
+Array 43 corrected
+Array 44 corrected
+Array 1 corrected
+Array 2 corrected
+Array 3 corrected
+Array 4 corrected
+Array 5 corrected
+Array 6 corrected
+Array 7 corrected
+Array 8 corrected
+Array 9 corrected
+Array 10 corrected
+Array 11 corrected
+Array 12 corrected
+Array 13 corrected
+Array 14 corrected
+Array 15 corrected
+Array 16 corrected
+Array 17 corrected
+Array 18 corrected
+Array 19 corrected
+Array 20 corrected
+Array 21 corrected
+Array 22 corrected
+Array 23 corrected
+Array 24 corrected
+Array 25 corrected
+Array 26 corrected
+Array 27 corrected
+Array 28 corrected
+Array 29 corrected
+Array 30 corrected
+Array 31 corrected
+Array 32 corrected
+Array 33 corrected
+Array 34 corrected
+Array 35 corrected
+Array 36 corrected
+Array 37 corrected
+Array 38 corrected
+Array 39 corrected
+Array 40 corrected
+Array 41 corrected
+Array 42 corrected
+Array 43 corrected
+Array 44 corrected
+sample channel dye: Cy5 44; the reference channel is not a sample (protocol 8.1) 
+two-colour: normexp (offset 50) + within-array loess; log2(sample/reference); 41093 probes x 44 arrays 
+Warning messages:
+1: In rowsum.default(x, ID, reorder = FALSE, na.rm = TRUE) :
+  missing values for 'group'
+2: In rowsum.default(1L - is.na(x), ID, reorder = FALSE) :
+  missing values for 'group'
+v the series-matrix values: 44 samples, 41000 features; Spearman r median 0.943, min 0.836; samples with r < 0.5: 0 
+GPL6480: symbols from column 'GENE_SYMBOL' (30936 of 41108 rows) 
+features with a symbol: 30936 of 41093 
+sex check: metadata sex for 0 samples; mismatches 0 
+PCA on the 2000 most variable features (label-free): variance explained PC1-5 20.3 11.2 8.8 5.5 4.6 % 
+correlation outliers (flag only, no removal): 0 
+panel blood: genes found 9; median score 0.02 
+panel brain: genes found 13; median score -0.02 
+panel choroid_plexus: genes found 10; median score -0.02 
+panel ieg: genes found 14; median score 0.07 
+written: 41093 features x 44 samples (log2) 

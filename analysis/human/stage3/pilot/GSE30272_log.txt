@@ -1,4 +1,4 @@
-GSE30272 method twocol_generic (2026-12-30 13:48:30 UTC) 
+GSE30272 method twocol_generic (2026-12-30 14:12:47 UTC) 
 series matrix: 1 file(s), 269 samples; platforms GPL4611 
 RAW.tar: 269 files; types txt.gz 
 --- GSM749899.txt.gz (4.1 MB): first lines 
@@ -8,15 +8,15 @@ GPL4611: symbols from column 'Gene_Symbol' (39725 of 49152 rows)
 probe ids from column 'PlatePos' (100% in the platform table) 
 sample channel dye: Cy3 269; the reference channel is not a sample (protocol 8.1) 
 two-colour: normexp (offset 50) + within-array loess; log2(sample/reference); 48672 probes x 269 arrays 
-v the series-matrix values: 269 samples, 30151 features; Spearman r median -0.953, min -0.996; samples with r < 0.5: 269 
+v the series-matrix values: 269 samples, 30151 features; Spearman r median 0.953, min 0.799; samples with r < 0.5: 0 
 GPL4611: symbols from column 'Gene_Symbol' (39725 of 49152 rows) 
 features with a symbol: 39449 of 48672 
 no XIST probe: sex from the Y genes alone (2 clusters); separation 6.8 pooled SD 
-sex check: metadata sex for 160 samples; mismatches 112 
+sex check: metadata sex for 268 samples; mismatches 90 
 PCA on the 2000 most variable features (label-free): variance explained PC1-5 59.9 10.1 4.2 3.3 2.6 % 
 correlation outliers (flag only, no removal): 0 
-panel blood: genes found 52; median score 0.1 
-panel brain: genes found 21; median score -0.16 
-panel choroid_plexus: genes found 14; median score 0.02 
-panel ieg: genes found 17; median score 0.02 
+panel blood: genes found 52; median score -0.1 
+panel brain: genes found 21; median score 0.16 
+panel choroid_plexus: genes found 14; median score -0.02 
+panel ieg: genes found 17; median score -0.02 
 written: 48672 features x 269 samples (log2) 

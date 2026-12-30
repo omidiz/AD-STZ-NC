@@ -1,6 +1,26 @@
-GSE23323 method imagene2 (2026-12-30 13:47:58 UTC) 
+GSE23323 method imagene2 (2026-12-30 14:12:33 UTC) 
 series matrix: 1 file(s), 44 samples; platforms GPL6480 
 RAW.tar: 88 files; types txt.gz 
 --- GSM572478_12956-B_pp-2_S_532.txt.gz (4.4 MB): first lines 
   Begin Header 
   	version	7.0.0 
+GPL6480: symbols from column 'GENE_SYMBOL' (30936 of 41108 rows) 
+GPL6480: symbols from column 'GENE_SYMBOL' (30936 of 41108 rows) 
+GPL6480: symbols from column 'GENE_SYMBOL' (30936 of 41108 rows) 
+GPL6480: symbols from column 'GENE_SYMBOL' (30936 of 41108 rows) 
+GPL6480: symbols from column 'GENE_SYMBOL' (30936 of 41108 rows) 
+GPL6480: symbols from column 'GENE_SYMBOL' (30936 of 41108 rows) 
+probe ids from column 'Gene ID' (100% in the platform table) 
+sample channel dye: Cy5 44; the reference channel is not a sample (protocol 8.1) 
+two-colour: normexp (offset 50) + within-array loess; log2(sample/reference); 41093 probes x 44 arrays 
+v the series-matrix values: 44 samples, 41000 features; Spearman r median 0.943, min 0.836; samples with r < 0.5: 0 
+GPL6480: symbols from column 'GENE_SYMBOL' (30936 of 41108 rows) 
+features with a symbol: 30936 of 41093 
+sex check: metadata sex for 0 samples; mismatches 0 
+PCA on the 2000 most variable features (label-free): variance explained PC1-5 20.3 11.2 8.8 5.5 4.6 % 
+correlation outliers (flag only, no removal): 0 
+panel blood: genes found 9; median score 0.02 
+panel brain: genes found 13; median score -0.02 
+panel choroid_plexus: genes found 10; median score -0.02 
+panel ieg: genes found 14; median score 0.07 
+written: 41093 features x 44 samples (log2) 
