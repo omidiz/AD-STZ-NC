@@ -1,137 +1,17 @@
-GSE328687 method counts (2026-12-30 17:14:40 UTC) 
+GSE328687 method counts (2026-12-30 18:12:00 UTC) 
 series matrix: 1 file(s), 120 samples; platforms GPL24676 
 --- GSE328687_PR2737_gene_expression.xlsx (84.2 MB): Excel file 
-file columns: 260; id column 'Gene ID'; numeric 243 (detection 0, values 243) 
+file columns: 260; id column 'Gene ID'; numeric 241 (detection 0, values 120) 
 FLAG NOT-INTEGER: the count file holds non-integer values (normalised?) 
 author counts kept as counts 
-  matched by prefix: F039-D1_peripheral blood, DT3.0a, Day 1_TPM -> F039-D1_peripheral blood, DT3.0a, Day 1 
-  matched by prefix: F039-D6_peripheral blood, DT3.0a, Day 6_TPM -> F039-D6_peripheral blood, DT3.0a, Day 6 
-  matched by prefix: F040-D1_peripheral blood, THS, Day 1_TPM -> F040-D1_peripheral blood, THS, Day 1 
-  matched by prefix: F040-D6_peripheral blood, THS, Day 6_TPM -> F040-D6_peripheral blood, THS, Day 6 
-  matched by prefix: F043-D1_peripheral blood, DT3.0a, Day 1_TPM -> F043-D1_peripheral blood, DT3.0a, Day 1 
-  matched by prefix: F043-D6_peripheral blood, DT3.0a, Day 6_TPM -> F043-D6_peripheral blood, DT3.0a, Day 6 
-  matched by prefix: F045-D1_peripheral blood, DT3.0a, Day 1_TPM -> F045-D1_peripheral blood, DT3.0a, Day 1 
-  matched by prefix: F045-D6_peripheral blood, DT3.0a, Day 6_TPM -> F045-D6_peripheral blood, DT3.0a, Day 6 
-  matched by prefix: F050-D1_peripheral blood, THS, Day 1_TPM -> F050-D1_peripheral blood, THS, Day 1 
-  matched by prefix: F050-D6_peripheral blood, THS, Day 6_TPM -> F050-D6_peripheral blood, THS, Day 6 
-  matched by prefix: F067-1-D1_peripheral blood, THS, Day 1_TPM -> F067-1-D1_peripheral blood, THS, Day 1 
-  matched by prefix: F067-1-D6_peripheral blood, THS, Day 6_TPM -> F067-1-D6_peripheral blood, THS, Day 6 
-  matched by prefix: F068-D1_peripheral blood, DT3.0a, Day 1_TPM -> F068-D1_peripheral blood, DT3.0a, Day 1 
-  matched by prefix: F068-D6_peripheral blood, DT3.0a, Day 6_TPM -> F068-D6_peripheral blood, DT3.0a, Day 6 
-  matched by prefix: F075-D1_peripheral blood, DT3.0a, Day 1_TPM -> F075-D1_peripheral blood, DT3.0a, Day 1 
-  matched by prefix: F075-D6_peripheral blood, DT3.0a, Day 6_TPM -> F075-D6_peripheral blood, DT3.0a, Day 6 
-  matched by prefix: F078-D1_peripheral blood, THS, Day 1_TPM -> F078-D1_peripheral blood, THS, Day 1 
-  matched by prefix: F078-D6_peripheral blood, THS, Day 6_TPM -> F078-D6_peripheral blood, THS, Day 6 
-  matched by prefix: F079-D1_peripheral blood, DT3.0a, Day 1_TPM -> F079-D1_peripheral blood, DT3.0a, Day 1 
-  matched by prefix: F079-D6_peripheral blood, DT3.0a, Day 6_TPM -> F079-D6_peripheral blood, DT3.0a, Day 6 
-  matched by prefix: F080-D1_peripheral blood, THS, Day 1_TPM -> F080-D1_peripheral blood, THS, Day 1 
-  matched by prefix: F080-D6_peripheral blood, THS, Day 6_TPM -> F080-D6_peripheral blood, THS, Day 6 
-  matched by prefix: F084-D1_peripheral blood, CC, Day 1_TPM -> F084-D1_peripheral blood, CC, Day 1 
-  matched by prefix: F084-D6_peripheral blood, CC, Day 6_TPM -> F084-D6_peripheral blood, CC, Day 6 
-  matched by prefix: F087-D1_peripheral blood, SS, Day 1_TPM -> F087-D1_peripheral blood, SS, Day 1 
-  matched by prefix: F087-D6_peripheral blood, SS, Day 6_TPM -> F087-D6_peripheral blood, SS, Day 6 
-  matched by prefix: F090-D1_peripheral blood, THS, Day 1_TPM -> F090-D1_peripheral blood, THS, Day 1 
-  matched by prefix: F090-D6_peripheral blood, THS, Day 6_TPM -> F090-D6_peripheral blood, THS, Day 6 
-  matched by prefix: F098-D1_peripheral blood, THS, Day 1_TPM -> F098-D1_peripheral blood, THS, Day 1 
-  matched by prefix: F098-D6_peripheral blood, THS, Day 6_TPM -> F098-D6_peripheral blood, THS, Day 6 
-  matched by prefix: F099-1-D1_peripheral blood, SS, Day 1_TPM -> F099-1-D1_peripheral blood, SS, Day 1 
-  matched by prefix: F099-1-D6_peripheral blood, SS, Day 6_TPM -> F099-1-D6_peripheral blood, SS, Day 6 
-  matched by prefix: F100-D1_peripheral blood, THS, Day 1_TPM -> F100-D1_peripheral blood, THS, Day 1 
-  matched by prefix: F100-D6_peripheral blood, THS, Day 6_TPM -> F100-D6_peripheral blood, THS, Day 6 
-  matched by prefix: F104-D1_peripheral blood, DT3.0a, Day 1_TPM -> F104-D1_peripheral blood, DT3.0a, Day 1 
-  matched by prefix: F104-D6_peripheral blood, DT3.0a, Day 6_TPM -> F104-D6_peripheral blood, DT3.0a, Day 6 
-  matched by prefix: F106-D1_peripheral blood, CC, Day 1_TPM -> F106-D1_peripheral blood, CC, Day 1 
-  matched by prefix: F106-D6_peripheral blood, CC, Day 6_TPM -> F106-D6_peripheral blood, CC, Day 6 
-  matched by prefix: F107-D1_peripheral blood, SS, Day 1_TPM -> F107-D1_peripheral blood, SS, Day 1 
-  matched by prefix: F107-D6_peripheral blood, SS, Day 6_TPM -> F107-D6_peripheral blood, SS, Day 6 
-  matched by prefix: F108-1-D1_peripheral blood, CC, Day 1_TPM -> F108-1-D1_peripheral blood, CC, Day 1 
-  matched by prefix: F108-1-D6_peripheral blood, CC, Day 6_TPM -> F108-1-D6_peripheral blood, CC, Day 6 
-  matched by prefix: F109-D1_peripheral blood, SS, Day 1_TPM -> F109-D1_peripheral blood, SS, Day 1 
-  matched by prefix: F109-D6_peripheral blood, SS, Day 6_TPM -> F109-D6_peripheral blood, SS, Day 6 
-  matched by prefix: F112-D1_peripheral blood, CC, Day 1_TPM -> F112-D1_peripheral blood, CC, Day 1 
-  matched by prefix: F112-D6_peripheral blood, CC, Day 6_TPM -> F112-D6_peripheral blood, CC, Day 6 
-  matched by prefix: F115-D1_peripheral blood, SS, Day 1_TPM -> F115-D1_peripheral blood, SS, Day 1 
-  matched by prefix: F115-D6_peripheral blood, SS, Day 6_TPM -> F115-D6_peripheral blood, SS, Day 6 
-  matched by prefix: F120-D1_peripheral blood, CC, Day 1_TPM -> F120-D1_peripheral blood, CC, Day 1 
-  matched by prefix: F120-D6_peripheral blood, CC, Day 6_TPM -> F120-D6_peripheral blood, CC, Day 6 
-  matched by prefix: F122-D1_peripheral blood, SS, Day 1_TPM -> F122-D1_peripheral blood, SS, Day 1 
-  matched by prefix: F122-D6_peripheral blood, SS, Day 6_TPM -> F122-D6_peripheral blood, SS, Day 6 
-  matched by prefix: F124-D1_peripheral blood, CC, Day 1_TPM -> F124-D1_peripheral blood, CC, Day 1 
-  matched by prefix: F124-D6_peripheral blood, CC, Day 6_TPM -> F124-D6_peripheral blood, CC, Day 6 
-  matched by prefix: F126-D1_peripheral blood, SS, Day 1_TPM -> F126-D1_peripheral blood, SS, Day 1 
-  matched by prefix: F126-D6_peripheral blood, SS, Day 6_TPM -> F126-D6_peripheral blood, SS, Day 6 
-  matched by prefix: F127-D1_peripheral blood, CC, Day 1_TPM -> F127-D1_peripheral blood, CC, Day 1 
-  matched by prefix: F127-D6_peripheral blood, CC, Day 6_TPM -> F127-D6_peripheral blood, CC, Day 6 
-  matched by prefix: F131-D1_peripheral blood, SS, Day 1_TPM -> F131-D1_peripheral blood, SS, Day 1 
-  matched by prefix: F131-D6_peripheral blood, SS, Day 6_TPM -> F131-D6_peripheral blood, SS, Day 6 
-  matched by prefix: J044-D1_peripheral blood, DT3.0a, Day 1_TPM -> J044-D1_peripheral blood, DT3.0a, Day 1 
-  matched by prefix: J044-D6_peripheral blood, DT3.0a, Day 6_TPM -> J044-D6_peripheral blood, DT3.0a, Day 6 
-  matched by prefix: J046-D1_peripheral blood, THS, Day 1_TPM -> J046-D1_peripheral blood, THS, Day 1 
-  matched by prefix: J046-D6_peripheral blood, THS, Day 6_TPM -> J046-D6_peripheral blood, THS, Day 6 
-  matched by prefix: J061-D1_peripheral blood, THS, Day 1_TPM -> J061-D1_peripheral blood, THS, Day 1 
-  matched by prefix: J061-D6_peripheral blood, THS, Day 6_TPM -> J061-D6_peripheral blood, THS, Day 6 
-  matched by prefix: J063-D1_peripheral blood, DT3.0a, Day 1_TPM -> J063-D1_peripheral blood, DT3.0a, Day 1 
-  matched by prefix: J063-D6_peripheral blood, DT3.0a, Day 6_TPM -> J063-D6_peripheral blood, DT3.0a, Day 6 
-  matched by prefix: J065-D1_peripheral blood, DT3.0a, Day 1_TPM -> J065-D1_peripheral blood, DT3.0a, Day 1 
-  matched by prefix: J065-D6_peripheral blood, DT3.0a, Day 6_TPM -> J065-D6_peripheral blood, DT3.0a, Day 6 
-  matched by prefix: J066-D1_peripheral blood, THS, Day 1_TPM -> J066-D1_peripheral blood, THS, Day 1 
-  matched by prefix: J066-D6_peripheral blood, THS, Day 6_TPM -> J066-D6_peripheral blood, THS, Day 6 
-  matched by prefix: J072-D1_peripheral blood, THS, Day 1_TPM -> J072-D1_peripheral blood, THS, Day 1 
-  matched by prefix: J072-D6_peripheral blood, THS, Day 6_TPM -> J072-D6_peripheral blood, THS, Day 6 
-  matched by prefix: J074-D1_peripheral blood, DT3.0a, Day 1_TPM -> J074-D1_peripheral blood, DT3.0a, Day 1 
-  matched by prefix: J074-D6_peripheral blood, DT3.0a, Day 6_TPM -> J074-D6_peripheral blood, DT3.0a, Day 6 
-  matched by prefix: J075-D1_peripheral blood, THS, Day 1_TPM -> J075-D1_peripheral blood, THS, Day 1 
-  matched by prefix: J075-D6_peripheral blood, THS, Day 6_TPM -> J075-D6_peripheral blood, THS, Day 6 
-  matched by prefix: J076-D1_peripheral blood, DT3.0a, Day 1_TPM -> J076-D1_peripheral blood, DT3.0a, Day 1 
-  matched by prefix: J076-D6_peripheral blood, DT3.0a, Day 6_TPM -> J076-D6_peripheral blood, DT3.0a, Day 6 
-  matched by prefix: J081-D1_peripheral blood, DT3.0a, Day 1_TPM -> J081-D1_peripheral blood, DT3.0a, Day 1 
-  matched by prefix: J081-D6_peripheral blood, DT3.0a, Day 6_TPM -> J081-D6_peripheral blood, DT3.0a, Day 6 
-  matched by prefix: J083-D1_peripheral blood, DT3.0a, Day 1_TPM -> J083-D1_peripheral blood, DT3.0a, Day 1 
-  matched by prefix: J083-D6_peripheral blood, DT3.0a, Day 6_TPM -> J083-D6_peripheral blood, DT3.0a, Day 6 
-  matched by prefix: J085-D1_peripheral blood, THS, Day 1_TPM -> J085-D1_peripheral blood, THS, Day 1 
-  matched by prefix: J085-D6_peripheral blood, THS, Day 6_TPM -> J085-D6_peripheral blood, THS, Day 6 
-  matched by prefix: J095-D1_peripheral blood, CC, Day 1_TPM -> J095-D1_peripheral blood, CC, Day 1 
-  matched by prefix: J095-D6_peripheral blood, CC, Day 6_TPM -> J095-D6_peripheral blood, CC, Day 6 
-  matched by prefix: J097-D1_peripheral blood, SS, Day 1_TPM -> J097-D1_peripheral blood, SS, Day 1 
-  matched by prefix: J097-D6_peripheral blood, SS, Day 6_TPM -> J097-D6_peripheral blood, SS, Day 6 
-  matched by prefix: J100-D1_peripheral blood, DT3.0a, Day 1_TPM -> J100-D1_peripheral blood, DT3.0a, Day 1 
-  matched by prefix: J100-D6_peripheral blood, DT3.0a, Day 6_TPM -> J100-D6_peripheral blood, DT3.0a, Day 6 
-  matched by prefix: J102-D1_peripheral blood, THS, Day 1_TPM -> J102-D1_peripheral blood, THS, Day 1 
-  matched by prefix: J102-D6_peripheral blood, THS, Day 6_TPM -> J102-D6_peripheral blood, THS, Day 6 
-  matched by prefix: J103-D1_peripheral blood, SS, Day 1_TPM -> J103-D1_peripheral blood, SS, Day 1 
-  matched by prefix: J103-D6_peripheral blood, SS, Day 6_TPM -> J103-D6_peripheral blood, SS, Day 6 
-  matched by prefix: J107-D1_peripheral blood, CC, Day 1_TPM -> J107-D1_peripheral blood, CC, Day 1 
-  matched by prefix: J107-D6_peripheral blood, CC, Day 6_TPM -> J107-D6_peripheral blood, CC, Day 6 
-  matched by prefix: J117-D1_peripheral blood, SS, Day 1_TPM -> J117-D1_peripheral blood, SS, Day 1 
-  matched by prefix: J117-D6_peripheral blood, SS, Day 6_TPM -> J117-D6_peripheral blood, SS, Day 6 
-  matched by prefix: J118-D1_peripheral blood, CC, Day 1_TPM -> J118-D1_peripheral blood, CC, Day 1 
-  matched by prefix: J118-D6_peripheral blood, CC, Day 6_TPM -> J118-D6_peripheral blood, CC, Day 6 
-  matched by prefix: J122-D1_peripheral blood, SS, Day 1_TPM -> J122-D1_peripheral blood, SS, Day 1 
-  matched by prefix: J122-D6_peripheral blood, SS, Day 6_TPM -> J122-D6_peripheral blood, SS, Day 6 
-  matched by prefix: J132-D1_peripheral blood, CC, Day 1_TPM -> J132-D1_peripheral blood, CC, Day 1 
-  matched by prefix: J132-D6_peripheral blood, CC, Day 6_TPM -> J132-D6_peripheral blood, CC, Day 6 
-  matched by prefix: J135-D1_peripheral blood, SS, Day 1_TPM -> J135-D1_peripheral blood, SS, Day 1 
-  matched by prefix: J135-D6_peripheral blood, SS, Day 6_TPM -> J135-D6_peripheral blood, SS, Day 6 
-  matched by prefix: J136-D1_peripheral blood, SS, Day 1_TPM -> J136-D1_peripheral blood, SS, Day 1 
-  matched by prefix: J136-D6_peripheral blood, SS, Day 6_TPM -> J136-D6_peripheral blood, SS, Day 6 
-  matched by prefix: J138-D1_peripheral blood, CC, Day 1_TPM -> J138-D1_peripheral blood, CC, Day 1 
-  matched by prefix: J138-D6_peripheral blood, CC, Day 6_TPM -> J138-D6_peripheral blood, CC, Day 6 
-  matched by prefix: J139-D1_peripheral blood, CC, Day 1_TPM -> J139-D1_peripheral blood, CC, Day 1 
-  matched by prefix: J139-D6_peripheral blood, CC, Day 6_TPM -> J139-D6_peripheral blood, CC, Day 6 
-  matched by prefix: J146-D1_peripheral blood, CC, Day 1_TPM -> J146-D1_peripheral blood, CC, Day 1 
-  matched by prefix: J146-D6_peripheral blood, CC, Day 6_TPM -> J146-D6_peripheral blood, CC, Day 6 
-  matched by prefix: J149-D1_peripheral blood, SS, Day 1_TPM -> J149-D1_peripheral blood, SS, Day 1 
-  matched by prefix: J149-D6_peripheral blood, SS, Day 6_TPM -> J149-D6_peripheral blood, SS, Day 6 
-  matched by prefix: J155-D1_peripheral blood, CC, Day 1_TPM -> J155-D1_peripheral blood, CC, Day 1 
-  matched by prefix: J155-D6_peripheral blood, CC, Day 6_TPM -> J155-D6_peripheral blood, CC, Day 6 
-columns matched to GSM: 120 of 243; unmatched e.g. F039-D1_peripheral blood, DT3.0a, Day 1_count, F039-D6_peripheral blood, DT3.0a, Day 6_count, F040-D1_peripheral blood, THS, Day 1_count, F040-D6_peripheral blood, THS, Day 6_count, F043-D1_peripheral blood, DT3.0a, Day 1_count 
+columns matched to GSM: 120 of 120 
 series matrix holds no value table (or not used) 
 features with a symbol: 36462 of 61587 
 sex check: metadata sex for 0 samples; mismatches 0 
-PCA on the 2000 most variable features (label-free): variance explained PC1-5 52.2 13.8 5.8 4 1.9 % 
+PCA on the 2000 most variable features (label-free): variance explained PC1-5 18.1 8 6.5 3.5 2.4 % 
 correlation outliers (flag only, no removal): 1 
-panel blood: genes found 6; median score 0.03 
-panel brain: genes found 6; median score -0.12 
-panel choroid_plexus: genes found 8; median score -0.15 
-panel ieg: genes found 11; median score -0.11 
+panel blood: genes found 6; median score -0.03 
+panel brain: genes found 6; median score -0.1 
+panel choroid_plexus: genes found 8; median score -0.04 
+panel ieg: genes found 11; median score 0.03 
 written: 61587 features x 120 samples (counts) 
