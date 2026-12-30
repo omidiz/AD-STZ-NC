@@ -1,0 +1,17 @@
+GSE84422-GPL96 method affy_rma (2026-12-30 17:15:00 UTC) 
+series matrix: 3 file(s), 2004 samples; platforms GPL570 GPL96 GPL97 
+CEL array types: HG-U133A 113 
+HG-U133A: RMA 22283 probe sets x 113 arrays 
+v the series-matrix values: 113 samples, 22283 features; Spearman r median 0.73, min 0.598; samples with r < 0.5: 0 
+GPL570: symbols from column 'Gene Symbol' (45782 of 54675 rows) 
+GPL96: symbols from column 'Gene Symbol' (21225 of 22283 rows) 
+GPL97: symbols from column 'Gene Symbol' (17023 of 22645 rows) 
+features with a symbol: 21225 of 22283 
+sex check: metadata sex for 113 samples; mismatches 3 
+PCA on the 2000 most variable features (label-free): variance explained PC1-5 32.1 20 9.7 5.1 4 % 
+correlation outliers (flag only, no removal): 2 
+panel blood: genes found 14; median score 0.08 
+panel brain: genes found 15; median score 0.13 
+panel choroid_plexus: genes found 11; median score -0.06 
+panel ieg: genes found 17; median score -0.08 
+written: 22283 features x 113 samples (log2) 

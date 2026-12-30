@@ -96,3 +96,6 @@ GSE84422: 113 per-sample files on GPL96 with titles matching 'region (Dorsolater
   get GSM2234394_33478hg133a11.CEL.gz
   get GSM2234395_33482hg133a11.CEL.gz
   get GSM2234396_45421hg133a11.CEL.gz
+  get GSM2234397_33489hg133a11.CEL.gz
+  get GSM2234398_19814hg133a11.CEL.gz
+GSE84422-GPL96 method affy_rma (2026-12-30 17:15:00 UTC) 
