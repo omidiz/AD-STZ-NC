@@ -1,0 +1,213 @@
+  get GSE20189_RAW.tar
+  get GSE20189_series_matrix.txt.gz
+GSE20189: 2 files
+GSE20189 method affy_rma (2026-12-30 15:03:52 UTC) 
+series matrix: 1 file(s), 162 samples; platforms GPL571 
+RAW.tar: 162 files; types CEL.gz 
+CEL array types: HG-U133A_2 162 
+Bioconductor version 3.20 (BiocManager 1.30.27), R 4.4.3 (2025-02-28)
+Installing package(s) 'pd.hg.u133a.2'
+trying URL 'https://bioconductor.org/packages/3.20/data/annotation/src/contrib/pd.hg.u133a.2_3.12.0.tar.gz'
+Content type 'application/gzip' length 9843108 bytes (9.4 MB)
+==================================================
+downloaded 9.4 MB
+
+* installing *source* package ‘pd.hg.u133a.2’ ...
+** using staged installation
+** R
+** data
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* DONE (pd.hg.u133a.2)
+
+The downloaded source packages are in
+	‘/tmp/Rtmp9e2R8B/downloaded_packages’
+Updating HTML index of packages in '.Library'
+Making 'packages.html' ... done
+Loading required package: pd.hg.u133a.2
+Loading required package: RSQLite
+Loading required package: DBI
+Platform design info loaded.
+Reading in : /kaggle/temp/p3_raw/GSE20189/untar/GSM506423.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE20189/untar/GSM506424.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE20189/untar/GSM506425.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE20189/untar/GSM506426.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE20189/untar/GSM506427.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE20189/untar/GSM506428.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE20189/untar/GSM506429.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE20189/untar/GSM506430.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE20189/untar/GSM506431.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE20189/untar/GSM506432.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE20189/untar/GSM506433.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE20189/untar/GSM506434.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE20189/untar/GSM506435.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE20189/untar/GSM506436.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE20189/untar/GSM506437.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE20189/untar/GSM506438.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE20189/untar/GSM506439.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE20189/untar/GSM506440.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE20189/untar/GSM506441.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE20189/untar/GSM506442.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE20189/untar/GSM506443.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE20189/untar/GSM506444.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE20189/untar/GSM506445.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE20189/untar/GSM506446.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE20189/untar/GSM506447.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE20189/untar/GSM506448.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE20189/untar/GSM506449.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE20189/untar/GSM506450.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE20189/untar/GSM506451.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE20189/untar/GSM506452.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE20189/untar/GSM506453.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE20189/untar/GSM506454.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE20189/untar/GSM506455.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE20189/untar/GSM506456.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE20189/untar/GSM506457.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE20189/untar/GSM506458.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE20189/untar/GSM506459.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE20189/untar/GSM506460.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE20189/untar/GSM506461.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE20189/untar/GSM506462.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE20189/untar/GSM506463.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE20189/untar/GSM506464.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE20189/untar/GSM506465.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE20189/untar/GSM506466.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE20189/untar/GSM506467.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE20189/untar/GSM506468.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE20189/untar/GSM506469.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE20189/untar/GSM506470.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE20189/untar/GSM506471.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE20189/untar/GSM506472.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE20189/untar/GSM506473.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE20189/untar/GSM506474.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE20189/untar/GSM506475.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE20189/untar/GSM506476.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE20189/untar/GSM506477.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE20189/untar/GSM506478.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE20189/untar/GSM506479.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE20189/untar/GSM506480.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE20189/untar/GSM506481.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE20189/untar/GSM506482.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE20189/untar/GSM506483.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE20189/untar/GSM506484.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE20189/untar/GSM506485.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE20189/untar/GSM506486.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE20189/untar/GSM506487.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE20189/untar/GSM506488.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE20189/untar/GSM506489.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE20189/untar/GSM506490.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE20189/untar/GSM506491.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE20189/untar/GSM506492.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE20189/untar/GSM506493.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE20189/untar/GSM506494.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE20189/untar/GSM506495.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE20189/untar/GSM506496.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE20189/untar/GSM506497.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE20189/untar/GSM506498.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE20189/untar/GSM506499.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE20189/untar/GSM506500.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE20189/untar/GSM506501.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE20189/untar/GSM506502.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE20189/untar/GSM506503.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE20189/untar/GSM506504.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE20189/untar/GSM506505.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE20189/untar/GSM506506.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE20189/untar/GSM506507.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE20189/untar/GSM506508.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE20189/untar/GSM506509.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE20189/untar/GSM506510.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE20189/untar/GSM506511.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE20189/untar/GSM506512.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE20189/untar/GSM506513.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE20189/untar/GSM506514.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE20189/untar/GSM506515.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE20189/untar/GSM506516.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE20189/untar/GSM506517.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE20189/untar/GSM506518.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE20189/untar/GSM506519.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE20189/untar/GSM506520.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE20189/untar/GSM506521.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE20189/untar/GSM506522.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE20189/untar/GSM506523.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE20189/untar/GSM506524.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE20189/untar/GSM506525.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE20189/untar/GSM506526.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE20189/untar/GSM506527.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE20189/untar/GSM506528.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE20189/untar/GSM506529.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE20189/untar/GSM506530.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE20189/untar/GSM506531.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE20189/untar/GSM506532.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE20189/untar/GSM506533.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE20189/untar/GSM506534.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE20189/untar/GSM506535.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE20189/untar/GSM506536.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE20189/untar/GSM506537.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE20189/untar/GSM506538.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE20189/untar/GSM506539.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE20189/untar/GSM506540.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE20189/untar/GSM506541.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE20189/untar/GSM506542.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE20189/untar/GSM506543.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE20189/untar/GSM506544.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE20189/untar/GSM506545.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE20189/untar/GSM506546.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE20189/untar/GSM506547.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE20189/untar/GSM506548.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE20189/untar/GSM506549.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE20189/untar/GSM506550.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE20189/untar/GSM506551.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE20189/untar/GSM506552.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE20189/untar/GSM506553.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE20189/untar/GSM506554.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE20189/untar/GSM506555.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE20189/untar/GSM506556.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE20189/untar/GSM506557.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE20189/untar/GSM506558.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE20189/untar/GSM506559.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE20189/untar/GSM506560.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE20189/untar/GSM506561.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE20189/untar/GSM506562.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE20189/untar/GSM506563.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE20189/untar/GSM506564.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE20189/untar/GSM506565.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE20189/untar/GSM506566.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE20189/untar/GSM506567.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE20189/untar/GSM506568.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE20189/untar/GSM506569.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE20189/untar/GSM506570.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE20189/untar/GSM506571.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE20189/untar/GSM506572.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE20189/untar/GSM506573.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE20189/untar/GSM506574.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE20189/untar/GSM506575.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE20189/untar/GSM506576.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE20189/untar/GSM506577.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE20189/untar/GSM506578.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE20189/untar/GSM506579.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE20189/untar/GSM506580.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE20189/untar/GSM506581.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE20189/untar/GSM506582.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE20189/untar/GSM506583.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE20189/untar/GSM506584.CEL.gz
+Background correcting
+Normalizing
+Calculating Expression
+HG-U133A_2: RMA 22277 probe sets x 162 arrays 
+v the series-matrix values: 162 samples, 22277 features; Spearman r median 1, min 1; samples with r < 0.5: 0 
+GPL571: symbols from column 'Gene Symbol' (21225 of 22277 rows) 
+features with a symbol: 21225 of 22277 
+sex check: metadata sex for 0 samples; mismatches 0 
+PCA on the 2000 most variable features (label-free): variance explained PC1-5 46.1 6.7 6.3 4.5 3.5 % 
+correlation outliers (flag only, no removal): 3 
+panel blood: genes found 14; median score 0.08 
+panel brain: genes found 15; median score -0.02 
+panel choroid_plexus: genes found 11; median score -0.03 
+panel ieg: genes found 17; median score 0.01 
+written: 22277 features x 162 samples (log2) 

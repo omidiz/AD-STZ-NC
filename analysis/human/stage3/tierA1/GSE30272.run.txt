@@ -1,0 +1,832 @@
+  get GSE30272_RAW.tar
+  get GSE30272_series_matrix.txt.gz
+GSE30272: 2 files
+GSE30272 method twocol_generic (2026-12-30 15:01:44 UTC) 
+series matrix: 1 file(s), 269 samples; platforms GPL4611 
+RAW.tar: 269 files; types txt.gz 
+--- GSM749899.txt.gz (4.1 MB): first lines 
+  CloneIndex	PenAt	RowAt	ColumnAt	SR_top	SR_left	SR_bottom	SR_right	SR_T. Int.	SR_Mean	SR_S.Dev	SR_SNR	SR_iQuality	SR_bkMean	SR_bkDev	SG_top	SG_left	SG_bottom	SG_right	SG_T. Int.	SG_Mean	SG_S.Dev	SG_SNR	SG_iQuality	SG_bkMean	SG_bkDev	unionArea	propArea	calRatio	rQuality	confLevel	lowerLimit	upperLimit	M	CV	Flag	CloneTitle	CloneID	PlatePos	HKFlag	GelBand	Cytoband	geneMap 
+  24	1	1	1	345	211	358	224	1050649	20306.1	7604.6	1338.3	1.0000	294.9	11.3	345	211	358	224	1170579	22601.3	7630.5	2236.6	1.0000	351.2	6.4	51	1.0000	0.7422	1.0	99.0	0.2802	3.6132	1.2105	0.2698	1	"actin, beta"	hCP000024	HEEBO-001-CTRL1A24	0	1	ACTB	60-0.0 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM749899.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM749900.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM749901.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM749902.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM749903.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM749904.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM749905.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM749906.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM749907.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM749908.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM749909.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM749910.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM749911.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM749912.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM749913.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM749914.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM749915.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM749916.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM749917.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM749918.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM749919.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM749920.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM749921.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM749922.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM749923.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM749924.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM749925.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM749926.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM749927.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM749928.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM749929.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM749930.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM749931.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM749932.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM749933.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM749934.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM749935.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM749936.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM749937.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM749938.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM749939.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM749940.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM749941.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM749942.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM749943.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM749944.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM749945.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM749946.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM749947.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM749948.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM749949.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM749950.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM749951.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM749952.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM749953.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM749954.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM749955.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM749956.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM749957.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM749958.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM749959.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM749960.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM749961.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM749962.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM749963.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM749964.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM749965.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM749966.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM749967.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM749968.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM749969.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM749970.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM749971.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM749972.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM749973.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM749974.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM749975.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM749976.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM749977.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM749978.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM749979.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM749980.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM749981.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM749982.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM749983.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM749984.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM749985.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM749986.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM749987.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM749988.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM749989.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM749990.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM749991.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM749992.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM749993.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM749994.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM749995.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM749996.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM749997.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM749998.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM749999.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750000.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750001.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750002.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750003.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750004.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750005.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750006.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750007.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750008.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750009.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750010.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750011.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750012.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750013.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750014.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750015.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750016.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750017.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750018.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750019.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750020.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750021.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750022.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750023.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750024.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750025.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750026.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750027.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750028.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750029.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750030.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750031.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750032.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750033.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750034.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750035.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750036.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750037.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750038.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750039.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750040.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750041.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750042.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750043.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750044.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750045.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750046.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750047.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750048.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750049.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750050.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750051.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750052.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750053.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750054.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750055.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750056.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750057.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750058.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750059.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750060.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750061.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750062.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750063.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750064.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750065.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750066.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750067.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750068.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750069.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750070.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750071.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750072.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750073.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750074.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750075.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750076.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750077.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750078.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750079.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750080.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750081.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750082.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750083.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750084.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750085.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750086.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750087.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750088.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750089.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750090.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750091.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750092.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750093.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750094.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750095.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750096.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750097.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750098.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750099.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750100.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750101.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750102.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750103.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750104.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750105.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750106.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750107.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750108.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750109.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750110.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750111.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750112.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750113.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750114.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750115.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750116.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750117.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750118.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750119.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750120.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750121.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750122.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750123.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750124.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750125.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750126.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750127.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750128.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750129.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750130.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750131.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750132.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750133.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750134.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750135.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750136.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750137.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750138.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750139.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750140.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750141.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750142.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750143.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750144.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750145.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750146.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750147.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750148.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750149.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750150.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750151.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750152.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750153.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750154.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750155.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750156.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750157.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750158.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750159.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750160.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750161.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750162.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750163.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750164.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750165.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750166.txt.gz 
+Read /kaggle/temp/p3_raw/GSE30272/untar/GSM750167.txt.gz 
+GPL4611: symbols from column 'Gene_Symbol' (39725 of 49152 rows) 
+probe ids from column 'PlatePos' (100% in the platform table) 
+Array 1 corrected
+Array 2 corrected
+Array 3 corrected
+Array 4 corrected
+Array 5 corrected
+Array 6 corrected
+Array 7 corrected
+Array 8 corrected
+Array 9 corrected
+Array 10 corrected
+Array 11 corrected
+Array 12 corrected
+Array 13 corrected
+Array 14 corrected
+Array 15 corrected
+Array 16 corrected
+Array 17 corrected
+Array 18 corrected
+Array 19 corrected
+Array 20 corrected
+Array 21 corrected
+Array 22 corrected
+Array 23 corrected
+Array 24 corrected
+Array 25 corrected
+Array 26 corrected
+Array 27 corrected
+Array 28 corrected
+Array 29 corrected
+Array 30 corrected
+Array 31 corrected
+Array 32 corrected
+Array 33 corrected
+Array 34 corrected
+Array 35 corrected
+Array 36 corrected
+Array 37 corrected
+Array 38 corrected
+Array 39 corrected
+Array 40 corrected
+Array 41 corrected
+Array 42 corrected
+Array 43 corrected
+Array 44 corrected
+Array 45 corrected
+Array 46 corrected
+Array 47 corrected
+Array 48 corrected
+Array 49 corrected
+Array 50 corrected
+Array 51 corrected
+Array 52 corrected
+Array 53 corrected
+Array 54 corrected
+Array 55 corrected
+Array 56 corrected
+Array 57 corrected
+Array 58 corrected
+Array 59 corrected
+Array 60 corrected
+Array 61 corrected
+Array 62 corrected
+Array 63 corrected
+Array 64 corrected
+Array 65 corrected
+Array 66 corrected
+Array 67 corrected
+Array 68 corrected
+Array 69 corrected
+Array 70 corrected
+Array 71 corrected
+Array 72 corrected
+Array 73 corrected
+Array 74 corrected
+Array 75 corrected
+Array 76 corrected
+Array 77 corrected
+Array 78 corrected
+Array 79 corrected
+Array 80 corrected
+Array 81 corrected
+Array 82 corrected
+Array 83 corrected
+Array 84 corrected
+Array 85 corrected
+Array 86 corrected
+Array 87 corrected
+Array 88 corrected
+Array 89 corrected
+Array 90 corrected
+Array 91 corrected
+Array 92 corrected
+Array 93 corrected
+Array 94 corrected
+Array 95 corrected
+Array 96 corrected
+Array 97 corrected
+Array 98 corrected
+Array 99 corrected
+Array 100 corrected
+Array 101 corrected
+Array 102 corrected
+Array 103 corrected
+Array 104 corrected
+Array 105 corrected
+Array 106 corrected
+Array 107 corrected
+Array 108 corrected
+Array 109 corrected
+Array 110 corrected
+Array 111 corrected
+Array 112 corrected
+Array 113 corrected
+Array 114 corrected
+Array 115 corrected
+Array 116 corrected
+Array 117 corrected
+Array 118 corrected
+Array 119 corrected
+Array 120 corrected
+Array 121 corrected
+Array 122 corrected
+Array 123 corrected
+Array 124 corrected
+Array 125 corrected
+Array 126 corrected
+Array 127 corrected
+Array 128 corrected
+Array 129 corrected
+Array 130 corrected
+Array 131 corrected
+Array 132 corrected
+Array 133 corrected
+Array 134 corrected
+Array 135 corrected
+Array 136 corrected
+Array 137 corrected
+Array 138 corrected
+Array 139 corrected
+Array 140 corrected
+Array 141 corrected
+Array 142 corrected
+Array 143 corrected
+Array 144 corrected
+Array 145 corrected
+Array 146 corrected
+Array 147 corrected
+Array 148 corrected
+Array 149 corrected
+Array 150 corrected
+Array 151 corrected
+Array 152 corrected
+Array 153 corrected
+Array 154 corrected
+Array 155 corrected
+Array 156 corrected
+Array 157 corrected
+Array 158 corrected
+Array 159 corrected
+Array 160 corrected
+Array 161 corrected
+Array 162 corrected
+Array 163 corrected
+Array 164 corrected
+Array 165 corrected
+Array 166 corrected
+Array 167 corrected
+Array 168 corrected
+Array 169 corrected
+Array 170 corrected
+Array 171 corrected
+Array 172 corrected
+Array 173 corrected
+Array 174 corrected
+Array 175 corrected
+Array 176 corrected
+Array 177 corrected
+Array 178 corrected
+Array 179 corrected
+Array 180 corrected
+Array 181 corrected
+Array 182 corrected
+Array 183 corrected
+Array 184 corrected
+Array 185 corrected
+Array 186 corrected
+Array 187 corrected
+Array 188 corrected
+Array 189 corrected
+Array 190 corrected
+Array 191 corrected
+Array 192 corrected
+Array 193 corrected
+Array 194 corrected
+Array 195 corrected
+Array 196 corrected
+Array 197 corrected
+Array 198 corrected
+Array 199 corrected
+Array 200 corrected
+Array 201 corrected
+Array 202 corrected
+Array 203 corrected
+Array 204 corrected
+Array 205 corrected
+Array 206 corrected
+Array 207 corrected
+Array 208 corrected
+Array 209 corrected
+Array 210 corrected
+Array 211 corrected
+Array 212 corrected
+Array 213 corrected
+Array 214 corrected
+Array 215 corrected
+Array 216 corrected
+Array 217 corrected
+Array 218 corrected
+Array 219 corrected
+Array 220 corrected
+Array 221 corrected
+Array 222 corrected
+Array 223 corrected
+Array 224 corrected
+Array 225 corrected
+Array 226 corrected
+Array 227 corrected
+Array 228 corrected
+Array 229 corrected
+Array 230 corrected
+Array 231 corrected
+Array 232 corrected
+Array 233 corrected
+Array 234 corrected
+Array 235 corrected
+Array 236 corrected
+Array 237 corrected
+Array 238 corrected
+Array 239 corrected
+Array 240 corrected
+Array 241 corrected
+Array 242 corrected
+Array 243 corrected
+Array 244 corrected
+Array 245 corrected
+Array 246 corrected
+Array 247 corrected
+Array 248 corrected
+Array 249 corrected
+Array 250 corrected
+Array 251 corrected
+Array 252 corrected
+Array 253 corrected
+Array 254 corrected
+Array 255 corrected
+Array 256 corrected
+Array 257 corrected
+Array 258 corrected
+Array 259 corrected
+Array 260 corrected
+Array 261 corrected
+Array 262 corrected
+Array 263 corrected
+Array 264 corrected
+Array 265 corrected
+Array 266 corrected
+Array 267 corrected
+Array 268 corrected
+Array 269 corrected
+Array 1 corrected
+Array 2 corrected
+Array 3 corrected
+Array 4 corrected
+Array 5 corrected
+Array 6 corrected
+Array 7 corrected
+Array 8 corrected
+Array 9 corrected
+Array 10 corrected
+Array 11 corrected
+Array 12 corrected
+Array 13 corrected
+Array 14 corrected
+Array 15 corrected
+Array 16 corrected
+Array 17 corrected
+Array 18 corrected
+Array 19 corrected
+Array 20 corrected
+Array 21 corrected
+Array 22 corrected
+Array 23 corrected
+Array 24 corrected
+Array 25 corrected
+Array 26 corrected
+Array 27 corrected
+Array 28 corrected
+Array 29 corrected
+Array 30 corrected
+Array 31 corrected
+Array 32 corrected
+Array 33 corrected
+Array 34 corrected
+Array 35 corrected
+Array 36 corrected
+Array 37 corrected
+Array 38 corrected
+Array 39 corrected
+Array 40 corrected
+Array 41 corrected
+Array 42 corrected
+Array 43 corrected
+Array 44 corrected
+Array 45 corrected
+Array 46 corrected
+Array 47 corrected
+Array 48 corrected
+Array 49 corrected
+Array 50 corrected
+Array 51 corrected
+Array 52 corrected
+Array 53 corrected
+Array 54 corrected
+Array 55 corrected
+Array 56 corrected
+Array 57 corrected
+Array 58 corrected
+Array 59 corrected
+Array 60 corrected
+Array 61 corrected
+Array 62 corrected
+Array 63 corrected
+Array 64 corrected
+Array 65 corrected
+Array 66 corrected
+Array 67 corrected
+Array 68 corrected
+Array 69 corrected
+Array 70 corrected
+Array 71 corrected
+Array 72 corrected
+Array 73 corrected
+Array 74 corrected
+Array 75 corrected
+Array 76 corrected
+Array 77 corrected
+Array 78 corrected
+Array 79 corrected
+Array 80 corrected
+Array 81 corrected
+Array 82 corrected
+Array 83 corrected
+Array 84 corrected
+Array 85 corrected
+Array 86 corrected
+Array 87 corrected
+Array 88 corrected
+Array 89 corrected
+Array 90 corrected
+Array 91 corrected
+Array 92 corrected
+Array 93 corrected
+Array 94 corrected
+Array 95 corrected
+Array 96 corrected
+Array 97 corrected
+Array 98 corrected
+Array 99 corrected
+Array 100 corrected
+Array 101 corrected
+Array 102 corrected
+Array 103 corrected
+Array 104 corrected
+Array 105 corrected
+Array 106 corrected
+Array 107 corrected
+Array 108 corrected
+Array 109 corrected
+Array 110 corrected
+Array 111 corrected
+Array 112 corrected
+Array 113 corrected
+Array 114 corrected
+Array 115 corrected
+Array 116 corrected
+Array 117 corrected
+Array 118 corrected
+Array 119 corrected
+Array 120 corrected
+Array 121 corrected
+Array 122 corrected
+Array 123 corrected
+Array 124 corrected
+Array 125 corrected
+Array 126 corrected
+Array 127 corrected
+Array 128 corrected
+Array 129 corrected
+Array 130 corrected
+Array 131 corrected
+Array 132 corrected
+Array 133 corrected
+Array 134 corrected
+Array 135 corrected
+Array 136 corrected
+Array 137 corrected
+Array 138 corrected
+Array 139 corrected
+Array 140 corrected
+Array 141 corrected
+Array 142 corrected
+Array 143 corrected
+Array 144 corrected
+Array 145 corrected
+Array 146 corrected
+Array 147 corrected
+Array 148 corrected
+Array 149 corrected
+Array 150 corrected
+Array 151 corrected
+Array 152 corrected
+Array 153 corrected
+Array 154 corrected
+Array 155 corrected
+Array 156 corrected
+Array 157 corrected
+Array 158 corrected
+Array 159 corrected
+Array 160 corrected
+Array 161 corrected
+Array 162 corrected
+Array 163 corrected
+Array 164 corrected
+Array 165 corrected
+Array 166 corrected
+Array 167 corrected
+Array 168 corrected
+Array 169 corrected
+Array 170 corrected
+Array 171 corrected
+Array 172 corrected
+Array 173 corrected
+Array 174 corrected
+Array 175 corrected
+Array 176 corrected
+Array 177 corrected
+Array 178 corrected
+Array 179 corrected
+Array 180 corrected
+Array 181 corrected
+Array 182 corrected
+Array 183 corrected
+Array 184 corrected
+Array 185 corrected
+Array 186 corrected
+Array 187 corrected
+Array 188 corrected
+Array 189 corrected
+Array 190 corrected
+Array 191 corrected
+Array 192 corrected
+Array 193 corrected
+Array 194 corrected
+Array 195 corrected
+Array 196 corrected
+Array 197 corrected
+Array 198 corrected
+Array 199 corrected
+Array 200 corrected
+Array 201 corrected
+Array 202 corrected
+Array 203 corrected
+Array 204 corrected
+Array 205 corrected
+Array 206 corrected
+Array 207 corrected
+Array 208 corrected
+Array 209 corrected
+Array 210 corrected
+Array 211 corrected
+Array 212 corrected
+Array 213 corrected
+Array 214 corrected
+Array 215 corrected
+Array 216 corrected
+Array 217 corrected
+Array 218 corrected
+Array 219 corrected
+Array 220 corrected
+Array 221 corrected
+Array 222 corrected
+Array 223 corrected
+Array 224 corrected
+Array 225 corrected
+Array 226 corrected
+Array 227 corrected
+Array 228 corrected
+Array 229 corrected
+Array 230 corrected
+Array 231 corrected
+Array 232 corrected
+Array 233 corrected
+Array 234 corrected
+Array 235 corrected
+Array 236 corrected
+Array 237 corrected
+Array 238 corrected
+Array 239 corrected
+Array 240 corrected
+Array 241 corrected
+Array 242 corrected
+Array 243 corrected
+Array 244 corrected
+Array 245 corrected
+Array 246 corrected
+Array 247 corrected
+Array 248 corrected
+Array 249 corrected
+Array 250 corrected
+Array 251 corrected
+Array 252 corrected
+Array 253 corrected
+Array 254 corrected
+Array 255 corrected
+Array 256 corrected
+Array 257 corrected
+Array 258 corrected
+Array 259 corrected
+Array 260 corrected
+Array 261 corrected
+Array 262 corrected
+Array 263 corrected
+Array 264 corrected
+Array 265 corrected
+Array 266 corrected
+Array 267 corrected
+Array 268 corrected
+Array 269 corrected
+sample channel dye: Cy3 269; the reference channel is not a sample (protocol 8.1) 
+two-colour: normexp (offset 50) + within-array loess; log2(sample/reference); 48672 probes x 269 arrays 
+v the series-matrix values: 269 samples, 30151 features; Spearman r median 0.953, min 0.799; samples with r < 0.5: 0 
+GPL4611: symbols from column 'Gene_Symbol' (39725 of 49152 rows) 
+features with a symbol: 39449 of 48672 
+no XIST probe: sex from the Y genes alone (2 clusters); separation 6.8 pooled SD 
+sex check: metadata sex for 268 samples; mismatches 1 
+PCA on the 2000 most variable features (label-free): variance explained PC1-5 59.9 10.1 4.2 3.3 2.6 % 
+correlation outliers (flag only, no removal): 0 
+panel blood: genes found 52; median score -0.1 
+panel brain: genes found 21; median score 0.16 
+panel choroid_plexus: genes found 14; median score -0.02 
+panel ieg: genes found 17; median score -0.02 
+written: 48672 features x 269 samples (log2) 

@@ -1,0 +1,20 @@
+  get GSE249477_raw_count_normalize_04-10-2025.csv.gz
+  get GSE249477_series_matrix.txt.gz
+GSE249477: 2 files
+GSE249477 method counts (2026-12-30 15:07:06 UTC) 
+series matrix: 1 file(s), 62 samples; platforms GPL18573 
+--- GSE249477_raw_count_normalize_04-10-2025.csv.gz (21 MB): first lines 
+  Name,Chromosome,Region,Identifier,Feature ID,Database,Database identifier,Database symbol,Qualifier,GO biological process,GO cellular component,GO molecular function,Database object name,Synonym,Database object type,Taxon ID,Date,Assigned by,Annotation extension,Gene product form ID,DK22119_01 (GE) - Total counts,DK22119_01 (GE) - RPKM,DK22119_01 (GE) - TPM,DK22119_01 (GE) - CPM,DK22119_02 (GE) -  
+  OR4F5,1,65419..71585,ENSG00000186092,OR4F5,UniProtKB,Q8NH21,OR4F5,enables,0007186 // G-protein coupled receptor signaling pathway (GO_REF:0000043 [IEA] UniProtKB-KW:KW-0297) /// 0050911 // detection of chemical stimulus involved in sensory perception of smell (GO_REF:0000108 [IEA] GO:0004984),0005887 // integral component of plasma membrane (PMID:21873635 [IBA] PANTHER:PTN001240761|UniProtKB:Q8NGD 
+  OR4F29,1,complement(450740..451678),ENSG00000284733,,,,,,,,,,,,,,,,,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0, 
+file columns: 268; id column 'Name'; numeric 250 (detection 0, values 250) 
+FLAG NOT-INTEGER: the count file holds non-integer values (normalised?) 
+author counts kept as counts 
+columns matched to GSM: 0 of 250; unmatched e.g. Date, Gene product form ID, DK22119_01 (GE) - Total counts, DK22119_01 (GE) - RPKM, DK22119_01 (GE) - TPM 
+series matrix holds no value table (or not used) 
+features with a symbol: 21492 of 21492 
+Warning message:
+In min(y) : no non-missing arguments to min; returning Inf
+Error in eval(jsub, SDenv, parent.frame()) : object 'ygenes' not found
+Calls: [ -> [.data.table -> eval -> eval -> ifelse
+Execution halted

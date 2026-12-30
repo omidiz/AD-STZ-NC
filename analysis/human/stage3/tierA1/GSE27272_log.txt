@@ -1,0 +1,21 @@
+GSE27272 method illumina_neqc (2026-12-30 15:02:25 UTC) 
+series matrix: 1 file(s), 183 samples; platforms GPL6883 
+--- GSE27272_non-normalized_maternal_blood.txt.gz (8.5 MB): first lines 
+  ID_REF 	302M	303M	305M	306M	307M	308M	311M	312M	313M	314M	315M	316M	317M	318M	320M	322M	324M	327M	328M	329M	330M	331M	332M	334M	335M	336M	337M	338M	339M	340M	342M	343M	344M	347M	349M	350M	351M	352M	353M	354M	355M	356M	368M	369M	371M	372M	374M	377M	378M	379M	381M	383M	384M	388M	389M	391M	392M	395M	398M	399M	400M	401M	407M	409M	410M 
+  ILMN_1802380	1477.74951	2087.361576	1787.377936	1040.147754	1046.309249	1362.888326	1258.783895	658.1099051	761.0066875	602.3099619	824.0659527	664.0453097	507.1167677	1208.935264	1020.133698	1327.50575	1287.513864	1033.758153	1010.965212	698.3289944	1019.791376	603.5239283	967.2330897	946.0171934	691.8342499	544.786891	1774.426304	690.2314163	437.6206422	770.9304185	1480.808272	930.6016256	1042.5 
+  ILMN_1792389	20.68101142	47.66157575	115.677936	145.7477545	61.10924885	14.46693216	30.08390779	27.20993082	52.60668753	28.30996196	32.96595274	9.939867121	32.81676893	44.43526406	101.033698	12.91105135	55.11386358	22.45909884	10.45381083	181.4289944	70.69137621	35.82392879	7.191433451	36.81719834	17.17389683	64.88689096	22.8337195	20.25411428	9.317171299	32.23045442	5.841727348	38.00162562	95.840 
+file columns: 66; id column 'ID_REF '; numeric 65 (detection 0, values 65) 
+FLAG NO-DETECTION: no detection p-values and no control probes in the file: neqc is not possible; log2 + quantile (no background correction) 
+columns matched to GSM: 65 of 65 
+v the series-matrix values: 65 samples, 24526 features; Spearman r median 1, min 1; samples with r < 0.5: 0 
+GPL6883: symbols from column 'ILMN_Gene' (24526 of 24526 rows) 
+features with a symbol: 24526 of 24526 
+no XIST probe: sex from the Y genes alone (2 clusters); separation 2.5 pooled SD: too weak, sex not predicted 
+sex check: metadata sex for 0 samples; mismatches 0 
+PCA on the 2000 most variable features (label-free): variance explained PC1-5 16.4 9.3 7.1 4.9 4.7 % 
+correlation outliers (flag only, no removal): 0 
+panel blood: genes found 9; median score 0.04 
+panel brain: genes found 12; median score 0.05 
+panel choroid_plexus: genes found 15; median score -0.04 
+panel ieg: genes found 13; median score 0.02 
+written: 24526 features x 65 samples (log2) 

@@ -1,0 +1,22 @@
+GSE30272 method twocol_generic (2026-12-30 15:01:44 UTC) 
+series matrix: 1 file(s), 269 samples; platforms GPL4611 
+RAW.tar: 269 files; types txt.gz 
+--- GSM749899.txt.gz (4.1 MB): first lines 
+  CloneIndex	PenAt	RowAt	ColumnAt	SR_top	SR_left	SR_bottom	SR_right	SR_T. Int.	SR_Mean	SR_S.Dev	SR_SNR	SR_iQuality	SR_bkMean	SR_bkDev	SG_top	SG_left	SG_bottom	SG_right	SG_T. Int.	SG_Mean	SG_S.Dev	SG_SNR	SG_iQuality	SG_bkMean	SG_bkDev	unionArea	propArea	calRatio	rQuality	confLevel	lowerLimit	upperLimit	M	CV	Flag	CloneTitle	CloneID	PlatePos	HKFlag	GelBand	Cytoband	geneMap 
+  24	1	1	1	345	211	358	224	1050649	20306.1	7604.6	1338.3	1.0000	294.9	11.3	345	211	358	224	1170579	22601.3	7630.5	2236.6	1.0000	351.2	6.4	51	1.0000	0.7422	1.0	99.0	0.2802	3.6132	1.2105	0.2698	1	"actin, beta"	hCP000024	HEEBO-001-CTRL1A24	0	1	ACTB	60-0.0 
+GPL4611: symbols from column 'Gene_Symbol' (39725 of 49152 rows) 
+probe ids from column 'PlatePos' (100% in the platform table) 
+sample channel dye: Cy3 269; the reference channel is not a sample (protocol 8.1) 
+two-colour: normexp (offset 50) + within-array loess; log2(sample/reference); 48672 probes x 269 arrays 
+v the series-matrix values: 269 samples, 30151 features; Spearman r median 0.953, min 0.799; samples with r < 0.5: 0 
+GPL4611: symbols from column 'Gene_Symbol' (39725 of 49152 rows) 
+features with a symbol: 39449 of 48672 
+no XIST probe: sex from the Y genes alone (2 clusters); separation 6.8 pooled SD 
+sex check: metadata sex for 268 samples; mismatches 1 
+PCA on the 2000 most variable features (label-free): variance explained PC1-5 59.9 10.1 4.2 3.3 2.6 % 
+correlation outliers (flag only, no removal): 0 
+panel blood: genes found 52; median score -0.1 
+panel brain: genes found 21; median score 0.16 
+panel choroid_plexus: genes found 14; median score -0.02 
+panel ieg: genes found 17; median score -0.02 
+written: 48672 features x 269 samples (log2) 

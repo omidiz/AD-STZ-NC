@@ -1,0 +1,16 @@
+GSE69683 method affy_rma (2026-12-30 14:43:14 UTC) 
+series matrix: 1 file(s), 498 samples; platforms GPL13158 
+RAW.tar: 498 files; types CEL.gz 
+CEL array types: HT_HG-U133_Plus_PM 498 
+HT_HG-U133_Plus_PM: RMA 54715 probe sets x 498 arrays 
+v the series-matrix values: 498 samples, 54715 features; Spearman r median 1, min 1; samples with r < 0.5: 0 
+GPL13158: symbols from column 'Gene Symbol' (41796 of 54715 rows) 
+features with a symbol: 41796 of 54715 
+sex check: metadata sex for 498 samples; mismatches 0 
+PCA on the 2000 most variable features (label-free): variance explained PC1-5 27.2 11.2 9.8 5.7 3.7 % 
+correlation outliers (flag only, no removal): 14 
+panel blood: genes found 17; median score 0.05 
+panel brain: genes found 21; median score -0.03 
+panel choroid_plexus: genes found 19; median score -0.04 
+panel ieg: genes found 19; median score 0 
+written: 54715 features x 498 samples (log2) 

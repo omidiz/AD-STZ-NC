@@ -1,0 +1,41 @@
+  get GSE39400_MAL_251485027356_S01_GE2-v5_95_Feb07_1_3.txt.gz
+  get GSE39400_MAL_251485027356_S01_GE2-v5_95_Feb07_1_4.txt.gz
+  get GSE39400_MAL_251485027357_S01_GE2-v5_95_Feb07_1_2.txt.gz
+  get GSE39400_MAL_251485027357_S01_GE2-v5_95_Feb07_1_3.txt.gz
+  get GSE39400_MAL_251485027358_S01_GE2-v5_95_Feb07_1_1.txt.gz
+  get GSE39400_MAL_251485027358_S01_GE2-v5_95_Feb07_1_4.txt.gz
+  get GSE39400_MAL_251485027359_S01_GE2-v5_95_Feb07_1_2.txt.gz
+  get GSE39400_MAL_251485027359_S01_GE2-v5_95_Feb07_1_3.txt.gz
+  get GSE39400_MAL_251485027360_S01_GE2-v5_95_Feb07_1_1.txt.gz
+  get GSE39400_MAL_251485027360_S01_GE2-v5_95_Feb07_1_2.txt.gz
+  get GSE39400_RAW.tar
+  get GSE39400_US22502676_251485056689_S01_GE2-v5_95_Feb07_1_1.txt.gz
+  get GSE39400_US22502676_251485056689_S01_GE2-v5_95_Feb07_1_2.txt.gz
+  get GSE39400_US22502676_251485056689_S01_GE2-v5_95_Feb07_1_3.txt.gz
+  get GSE39400_US22502676_251485056689_S01_GE2-v5_95_Feb07_1_4.txt.gz
+  get GSE39400_US22502676_251485059323_S01_GE2-v5_95_Feb07_1_1.txt.gz
+  get GSE39400_US22502676_251485059323_S01_GE2-v5_95_Feb07_1_2.txt.gz
+  get GSE39400_US22502676_251485059323_S01_GE2-v5_95_Feb07_1_4.txt.gz
+  get GSE39400_US22502676_251485059324_S01_GE2-v5_95_Feb07_1_1.txt.gz
+  get GSE39400_US22502676_251485059324_S01_GE2-v5_95_Feb07_1_2.txt.gz
+  get GSE39400_US22502676_251485059324_S01_GE2-v5_95_Feb07_1_3.txt.gz
+  get GSE39400_US22502676_251485059325_S01_GE2-v5_95_Feb07_1_1.txt.gz
+  get GSE39400_US22502676_251485059325_S01_GE2-v5_95_Feb07_1_2.txt.gz
+  get GSE39400_US22502676_251485059325_S01_GE2-v5_95_Feb07_1_3.txt.gz
+  get GSE39400_US22502676_251485059325_S01_GE2-v5_95_Feb07_1_4.txt.gz
+  get GSE39400_US22502676_251485060061_S01_GE2-v5_95_Feb07_1_1.txt.gz
+  get GSE39400_series_matrix.txt.gz
+GSE39400: 27 files
+GSE39400 method agilent_auto (2026-12-30 15:07:36 UTC) 
+series matrix: 1 file(s), 39 samples; platforms GPL4133 
+RAW.tar: 1 files; types txt.gz 
+Agilent format: Feature Extraction, channels 1 -> method agilent1 
+RAW.tar: 1 files; types txt.gz 
+--- GPL4133_old_annotations.txt.gz (7.3 MB): first lines 
+  ^PLATFORM = GPL4133 
+  #ID = Agilent feature number 
+  #COL = Column 
+Error in readGenericHeader(fullname, columns = columns, sep = sep) : 
+  Specified column headings not found in file
+Calls: read.maimages -> readGenericHeader
+Execution halted
