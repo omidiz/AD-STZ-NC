@@ -12,3 +12,14 @@ file columns: 389; id column 'ID_REF'; numeric 388 (detection 97, values 97)
 Note: inferring mean and variance of negative control probe intensities from the detection p-values.
 neqc (normexp with detection p-values, quantile, log2) 
 columns matched to GSM: 97 of 97 
+v the series-matrix values: 97 samples, 48701 features; Spearman r median 1, min 1; samples with r < 0.5: 0 
+GPL6102: symbols from column 'ILMN_Gene' (48702 of 48702 rows) 
+features with a symbol: 48701 of 48701 
+sex check: metadata sex for 97 samples; mismatches 3 
+PCA on the 2000 most variable features (label-free): variance explained PC1-5 19.3 10.6 7.9 6.3 5 % 
+correlation outliers (flag only, no removal): 0 
+panel blood: genes found 7; median score -0.02 
+panel brain: genes found 10; median score 0.01 
+panel choroid_plexus: genes found 11; median score -0.02 
+panel ieg: genes found 12; median score -0.04 
+written: 48701 features x 97 samples (log2) 
