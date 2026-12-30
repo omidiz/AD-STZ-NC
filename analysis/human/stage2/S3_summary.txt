@@ -1,0 +1,8 @@
+S3 paper audit, 2026-12-30 08:30 UTC
+records: 313 (165 INCL/UNC in the Screen 2 hand review)
+records with a paper: 264 (found only by accession mining: 44)
+papers with open full text read: 276
+retracted papers: 1
+records with a tobacco-industry match (to check by hand): 3
+records with a smoking column in a supplementary table: 33
+record errors: 4

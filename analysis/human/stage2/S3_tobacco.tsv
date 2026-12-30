@@ -1,0 +1,36 @@
+record	pmid	where	match	text
+E-MTAB-12751		record contact	PMI R&D	PMI R&D Biomedical
+E-MTAB-12751	38383592	affiliation	PMI R&D	PMI R&D, Philip Morris Products S.A., Quai Jeanrenaud 5, 2000, Neuchâtel, Switzerland.
+E-MTAB-12751	38383592	affiliation	Philip Morris	PMI R&D, Philip Morris Products S.A., Quai Jeanrenaud 5, 2000, Neuchâtel, Switzerland.
+E-MTAB-12751	38383592	affiliation	PMI R&D	PMI R&D, Philip Morris Products S.A., Quai Jeanrenaud 5, 2000, Neuchâtel, Switzerland. nikolai.ivanov@unine.ch.
+E-MTAB-12751	38383592	affiliation	Philip Morris	PMI R&D, Philip Morris Products S.A., Quai Jeanrenaud 5, 2000, Neuchâtel, Switzerland. nikolai.ivanov@unine.ch.
+E-MTAB-12751	38383592	affiliation	PMI R&D	PMI R&D, Philip Morris Products S.A., Quai Jeanrenaud 5, 2000, Neuchâtel, Switzerland. philippalexandre.guy@pmi.com.
+E-MTAB-12751	38383592	affiliation	Philip Morris	PMI R&D, Philip Morris Products S.A., Quai Jeanrenaud 5, 2000, Neuchâtel, Switzerland. philippalexandre.guy@pmi.com.
+E-MTAB-12751	38383592	affiliation	PMI R&D	PMI R&D, Philip Morris Products S.A., Quai Jeanrenaud 5, 2000, Neuchâtel, Switzerland. yang.xiang@pmi.com.
+E-MTAB-12751	38383592	affiliation	Philip Morris	PMI R&D, Philip Morris Products S.A., Quai Jeanrenaud 5, 2000, Neuchâtel, Switzerland. yang.xiang@pmi.com.
+E-MTAB-12751	38383592	affiliation	Philip Morris	1grid.480337.b0000 0004 0513 9810PMI R&D, Philip Morris Products S.A., Quai Jeanrenaud 5, 2000 Neuchâtel, Switzerland
+E-MTAB-12751	38383592	grant	Philip Morris	Philip Morris International is the sole source of funding and sponsor of this research.
+E-MTAB-12751	38383592	funding	Philip Morris	Philip Morris International is the sole source of funding and sponsor of this research.
+E-MTAB-12751	38383592	body	R. J. Reynolds	dative challenge of cigarette smoke exposure. Notably, carotene-diol levels increased within 5 days for smokers who switched to a specific EVP (Vuse, R. J. Reynolds Vapor Company)31.
+E-MTAB-5278		record contact	PMI R&D	PMI R&D Neuchatel
+E-MTAB-5278	30221212	affiliation	PMI R&D	PMI R&D, Philip Morris Products S.A. Quai Jeanrenaud 5, 2000 Neuchatel, Switzerland (part of Philip Morris International group of companies).
+E-MTAB-5278	30221212	affiliation	Philip Morris	PMI R&D, Philip Morris Products S.A. Quai Jeanrenaud 5, 2000 Neuchatel, Switzerland (part of Philip Morris International group of companies).
+E-MTAB-5278	30221212	affiliation	Philip Morris	PMI R&D, Philip Morris Products S.A. Quai Jeanrenaud 5, 2000 Neuchatel, Switzerland (part of Philip Morris International group of companies).
+E-MTAB-5278	30221212	affiliation	Philip Morris	aPMI R&D, Philip Morris Products S.A. Quai Jeanrenaud 5, 2000 Neuchatel, Switzerland (part of Philip Morris International group of companies)
+E-MTAB-5278	30221212	affiliation	Philip Morris	aPMI R&D, Philip Morris Products S.A. Quai Jeanrenaud 5, 2000 Neuchatel, Switzerland (part of Philip Morris International group of companies)
+E-MTAB-5278	30221212	grant	Philip Morris	Philip Morris Products S.A
+E-MTAB-5278	30221212	ack	Philip Morris	statistical analysis; and Dr. Alain Sewer for his scientific expertise and discussions during the challenge preparation. The work was fully funded by Philip Morris Products S.A.
+E-MTAB-5278	30221212	body	Philip Morris	Whole blood samples were acquired in the context of clinical and in vivo mouse studies conducted by Philip Morris International, or from a Biobank repository. Populations and designs for the different studies are described below. Whole blood was collected in PAXg
+E-MTAB-5278	29536823	body	Philip Morris	The sbv IMPROVER project [14] is a collaborative effort led and funded by Philip Morris International Research and Development which focuses on the verification of methods and concepts in systems biology research within an industrial fra
+E-MTAB-5278	29536823	body	Philip Morris	Table 9 shows the overlapping matrix of the gene signature resulting from our method with genes signatures produced by Philip Morris International (PMI) and by the three winning teams of the challenge (T264, T225 and T259) [27]. As we can see, in the overlap matrix our signature sh
+E-MTAB-5279		record contact	PMI R&D	PMI R&D Neuchatel
+E-MTAB-5279	30221212	affiliation	PMI R&D	PMI R&D, Philip Morris Products S.A. Quai Jeanrenaud 5, 2000 Neuchatel, Switzerland (part of Philip Morris International group of companies).
+E-MTAB-5279	30221212	affiliation	Philip Morris	PMI R&D, Philip Morris Products S.A. Quai Jeanrenaud 5, 2000 Neuchatel, Switzerland (part of Philip Morris International group of companies).
+E-MTAB-5279	30221212	affiliation	Philip Morris	PMI R&D, Philip Morris Products S.A. Quai Jeanrenaud 5, 2000 Neuchatel, Switzerland (part of Philip Morris International group of companies).
+E-MTAB-5279	30221212	affiliation	Philip Morris	aPMI R&D, Philip Morris Products S.A. Quai Jeanrenaud 5, 2000 Neuchatel, Switzerland (part of Philip Morris International group of companies)
+E-MTAB-5279	30221212	affiliation	Philip Morris	aPMI R&D, Philip Morris Products S.A. Quai Jeanrenaud 5, 2000 Neuchatel, Switzerland (part of Philip Morris International group of companies)
+E-MTAB-5279	30221212	grant	Philip Morris	Philip Morris Products S.A
+E-MTAB-5279	30221212	ack	Philip Morris	statistical analysis; and Dr. Alain Sewer for his scientific expertise and discussions during the challenge preparation. The work was fully funded by Philip Morris Products S.A.
+E-MTAB-5279	30221212	body	Philip Morris	Whole blood samples were acquired in the context of clinical and in vivo mouse studies conducted by Philip Morris International, or from a Biobank repository. Populations and designs for the different studies are described below. Whole blood was collected in PAXg
+E-MTAB-5279	29536823	body	Philip Morris	The sbv IMPROVER project [14] is a collaborative effort led and funded by Philip Morris International Research and Development which focuses on the verification of methods and concepts in systems biology research within an industrial fra
+E-MTAB-5279	29536823	body	Philip Morris	Table 9 shows the overlapping matrix of the gene signature resulting from our method with genes signatures produced by Philip Morris International (PMI) and by the three winning teams of the challenge (T264, T225 and T259) [27]. As we can see, in the overlap matrix our signature sh
