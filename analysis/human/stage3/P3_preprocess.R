@@ -72,6 +72,11 @@ match_cols <- function(cols) {  # map matrix columns (sample names in an author 
     nk <- norm(kv); nk[nk == "" | duplicated(nk) | duplicated(nk, fromLast = TRUE)] <- NA  # only unique keys
     m <- match(norm(cn), nk); new <- is.na(g) & !is.na(m) & !pheno$geo_accession[m] %in% g; g[new] <- pheno$geo_accession[m[new]]
   }
+  cs <- sub("\\.(avg_signal|avg signal)$", "", cn, ignore.case = TRUE)  # Illumina column suffix (GSE34198: C198.AVG_Signal)
+  if (any(is.na(g) & cs != cn)) for (k in fields) for (kv in keys(pheno[[k]])) {
+    nk <- norm(kv); nk[nk == "" | duplicated(nk) | duplicated(nk, fromLast = TRUE)] <- NA
+    m <- match(norm(cs), nk); new <- is.na(g) & !is.na(m) & !pheno$geo_accession[m] %in% g; g[new] <- pheno$geo_accession[m[new]]
+  }
   for (j in which(is.na(g))) {  # fallback: the column name is a title followed by a suffix (e.g. R15183_merged)
     t <- which(startsWith(norm(cn[j]), norm(pheno$title)) & nchar(norm(pheno$title)) >= 4)
     if (length(t) == 1 && !pheno$geo_accession[t] %in% g) { g[j] <- pheno$geo_accession[t]; say("  matched by prefix: ", cols[j], " -> ", pheno$title[t]) }
@@ -187,22 +192,28 @@ if (method == "inspect") {
     val <- grep("total counts|read count|raw count", val, ignore.case = TRUE, value = TRUE)  # count columns of an export with RPKM / TPM
   say("file columns: ", ncol(d), "; id column '", idc, "'; numeric ", length(num), " (detection ", length(det), ", values ", length(val), ")")
   M <- as.matrix(d[, ..val]); rownames(M) <- as.character(d[[idc]])
-  if (method == "illumina_neqc") {
+  na <- rowSums(is.na(M)) > 0; if (any(na)) { say("rows with missing values dropped: ", sum(na), " of ", nrow(M)); M <- M[!na, , drop = FALSE] }
+  logscale <- any(M < 0) || max(M) < 30  # a "raw" table already on a log scale (GSE85426: gProcessedSignal as log values)
+  if (logscale) say("FLAG PROCESSED-LOG: values are on a log scale already (min ", round(min(M), 2), ", max ", round(max(M), 2), "): not logged again")
+  if (method == "illumina_neqc" && logscale) {
+    E <- normalizeBetweenArrays(M, method = "quantile"); say("Illumina values on a log scale: quantile only (neqc needs raw intensities)")
+  } else if (method == "illumina_neqc") {
+    if (length(det)) { P0 <- as.matrix(d[, ..det]); if (any(na)) P0 <- P0[!na, , drop = FALSE] }
     if (!length(det)) {
       E <- normalizeBetweenArrays(log2(pmax(M, 1)), method = "quantile")
       say("FLAG NO-DETECTION: no detection p-values and no control probes in the file: neqc is not possible; log2 + quantile (no background correction)")
     } else {
       if (length(det) != length(val)) stop("detection and value columns do not pair: read by hand")
-      P <- as.matrix(d[, ..det]); if (median(P, na.rm = TRUE) > 0.5) { P <- 1 - P; say("detection given as 1 - p: converted") }
+      P <- P0; if (median(P, na.rm = TRUE) > 0.5) { P <- 1 - P; say("detection given as 1 - p: converted") }
       x <- new("EListRaw", list(E = M, other = list(Detection = P), genes = data.frame(ID = rownames(M))))
       E <- neqc(x, detection.p = "Detection")$E; say("neqc (normexp with detection p-values, quantile, log2)")
     }
   } else if (method %in% c("abi_quantile", "table_quantile")) {
-    E <- normalizeBetweenArrays(log2(pmax(M, 1)), method = "quantile"); say("log2 + quantile")
+    E <- normalizeBetweenArrays(if (logscale) M else log2(pmax(M, 1)), method = "quantile"); say(if (logscale) "quantile (log values)" else "log2 + quantile")
   } else if (method == "fpkm_log") {
     E <- log2(M + 1); say("FLAG FPKM-ONLY: RPKM / FPKM values, log2(x + 1); not counts (limma-trend only)")
   } else {
-    if (any(M < 0, na.rm = TRUE)) {
+    if (logscale) {
       E <- M; say("FLAG PROCESSED-LOG: the 'count' file holds negative values, so it is on a log scale (normalised): used as log expression (limma-trend), not counts")
     } else {
       if (any(abs(M - round(M)) > 1e-6, na.rm = TRUE)) say("FLAG NOT-INTEGER: the count file holds non-integer values (normalised?)")

@@ -107,3 +107,12 @@ CHECK 6, PROCESSED 3, FPKM-ONLY 1, TARGETED 1.
   GSE221911); a platform annotation file inside the RAW.tar (GSE20686). GSE39400 moves to batch 2: two different people on each
   two-colour array ("each individual sample in a single channel"), so a separate-channel analysis is needed. Run 2 redoes 13 records
   (`tierA1/REDO`).
+- 2026-12-30, Tier A batch 1, run 2: 6 of 13 done (GSE174409, GSE318816, GSE33000, GSE352256, GSE44770, GSE85426). Slot 0 pushed
+  nothing (its 3 records keep the run-1 files); the runner now pushes each record as soon as it is done. Fixed: GSE85426's
+  "raw_data" is gProcessedSignal on a log scale (negative values); it had been logged again (values 0-2.8, the sex genes flattened,
+  62 sex "mismatches"). Rule: a table with negative values or a maximum below 30 is on a log scale (flag PROCESSED-LOG). Rows with
+  missing values are dropped (GSE249477, GSE140829); ".AVG_Signal" is removed before name matching (GSE34198). GSE180081 (Excel with
+  title rows; UNC, RPKM only) moves to batch 2. Run 3 redoes 7 records.
+- Review items for P3.6 (no automatic removal, protocol 8.2): GSE63060 53 of 326 sex mismatches with values identical to GEO
+  (r = 1), so the labels or the arrays themselves; GSE124326 55 of 480 correlation outliers; GSE63061 25; GSE69683 14; GSE19738 9 of
+  132 sex mismatches; GSE33000 10 of 624.

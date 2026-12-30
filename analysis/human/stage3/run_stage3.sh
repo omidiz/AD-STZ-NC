@@ -15,7 +15,7 @@ step() { echo; echo "=== $(date -u '+%Y-%m-%d %H:%M UTC') $1"; }
 push() {
   local msg=$1; shift; for p in "$@"; do git add -A -- "$p"; done
   git diff --cached --quiet && return 0; git commit -qm "$msg"
-  for i in 1 2 3 4 5 6; do git pull -q --rebase origin "$BRANCH" && git push -q origin "HEAD:$BRANCH" && { echo "pushed: $msg"; return 0; }; sleep $((15 * i)); done
+  for i in 1 2 3 4 5 6; do git pull -q --rebase --autostash origin "$BRANCH" && git push -q origin "HEAD:$BRANCH" && { echo "pushed: $msg"; return 0; }; sleep $((15 * i)); done
   echo "PUSH FAILED: $msg"
 }
 TOKEN=$(git remote get-url origin | sed -nE 's#https://x-access-token:([^@]+)@.*#\1#p'); API=https://api.github.com/repos/omidiz/AD-STZ-NC
@@ -37,6 +37,18 @@ EL=$T/env/p3_env_log$SFX.txt  # one file per slot: notebooks running at the same
 P3_ENV_LOG=$T/env/p3_env_explicit$SFX.txt source $T/p3_env.sh > $EL 2>&1; st=$?; cat $EL
 for f in /kaggle/temp/mm/preprocessCore_build_*.log; do [ -e "$f" ] && cp "$f" "$T/env/$(basename "$f" .log)$SFX.log"; done
 [ $st -ne 0 ] && { push "Human stage 3 (Kaggle): $ROLE environment failed (logs)" $T/env; echo "STAGE 3 $ROLE STOPPED: environment"; exit 1; }
+finish() {  # finish <id>: matrix to the notebook output and the release, then push this record's files
+  local id=$1 e=$OUT/${1}_expr.tsv.gz b code=none
+  ( flock 9
+    if [ -e "$e" ]; then
+      mv "$e" "$WORK/"; b=$WORK/$(basename "$e"); [ -n "$RID" ] && code=$(upload "$b")
+      grep -v "^$(basename "$b")"$'\t' "$OUT/matrices.hashes$SFX.tsv" > "$OUT/m$SFX.tmp" 2>/dev/null; mv "$OUT/m$SFX.tmp" "$OUT/matrices.hashes$SFX.tsv"
+      printf "%s\t%s\t%s\trelease upload HTTP %s\n" "$(basename "$b")" "$(stat -c %s "$b")" "$(sha256sum "$b" | cut -d' ' -f1)" "$code" >> "$OUT/matrices.hashes$SFX.tsv"
+      echo "$id: matrix upload $code"
+    fi
+    push "Human stage 3 (Kaggle): $ROLE${SFX} $id" "$OUT"
+  ) 9> /kaggle/temp/p3_push.lock
+}
 one() {  # one <id> <method> <files>
   local id=$1 m=$2 f=$3 d=$RAW/$1
   rm -f "$OUT/$id".* "$OUT/${id}"_*  # a re-run replaces the outputs of the record
@@ -44,8 +56,10 @@ one() {  # one <id> <method> <files>
   "$P3_R" $T/P3_preprocess.R "$id" "$m" "$d" "$OUT" analysis/human/stage2/S2b_samples.tsv.gz "$f" >> "$OUT/$id.run.txt" 2>&1 \
     && echo "$id: done" || echo "$id: R step failed (see $OUT/$id.run.txt)"
   [ "$KEEP_RAW" = 1 ] || rm -rf "$d"
+  finish "$id"
 }
-step "records ($ROLE, $JOBS at a time)"
+RID=$(release_id); echo "release id: ${RID:-none}"; touch "$OUT/matrices.hashes$SFX.tsv"
+step "records ($ROLE, $JOBS at a time; each record is pushed when it is done)"
 REDO=$OUT/REDO  # optional: only the records listed there are run again; the others keep their outputs
 k=-1
 while IFS=$'\t' read -r id m f note; do
@@ -55,15 +69,7 @@ while IFS=$'\t' read -r id m f note; do
   while [ "$(jobs -rp | wc -l)" -ge "$JOBS" ]; do sleep 5; done
   echo "start $id ($m)"; one "$id" "$m" "$f" &
 done < <(tail -n +2 $T/P3_$ROLE.tsv); wait
-step "matrices: notebook output and release assets"
-RID=$(release_id); echo "release id: ${RID:-none}"
-touch "$OUT/matrices.hashes$SFX.tsv"
-for e in "$OUT"/*_expr.tsv.gz; do
-  [ -e "$e" ] || continue; mv "$e" "$WORK/"; b=$WORK/$(basename "$e")
-  grep -v "^$(basename "$b")"$'\t' "$OUT/matrices.hashes$SFX.tsv" > "$OUT/m$SFX.tmp"; mv "$OUT/m$SFX.tmp" "$OUT/matrices.hashes$SFX.tsv"
-  code=none; [ -n "$RID" ] && code=$(upload "$b"); echo "$(basename "$b"): upload $code"
-  printf "%s\t%s\t%s\trelease upload HTTP %s\n" "$(basename "$b")" "$(stat -c %s "$b")" "$(sha256sum "$b" | cut -d' ' -f1)" "$code" >> "$OUT/matrices.hashes$SFX.tsv"
-done
+step "summary"
 [ "$NSLOTS" -eq 1 ] && { cat "$OUT"/*_log.txt > "$OUT/SUMMARY.txt" 2>/dev/null; rm -f "$REDO"; }
 push "Human stage 3 (Kaggle): $ROLE${SFX} pre-processing and sample checks" "$OUT" $T/env
 step "STAGE 3 $ROLE${SFX} COMPLETE"
