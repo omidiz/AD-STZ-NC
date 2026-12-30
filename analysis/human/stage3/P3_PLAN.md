@@ -46,8 +46,9 @@ primary. This is recorded in the SAP as a dated decision (flexible element, prot
 ## Storage
 
 - The repository keeps scripts, manifests, sample tables, QC summaries, logs and the SHA-256 hash and size of every data file.
-- Large files (raw downloads and normalised expression matrices) do not go into git. Normalised matrices are uploaded as assets of a
-  GitHub release of this repository (`p3-data`), one asset per study, with the hash recorded in the repository. Raw downloads stay in
+- Large files (raw downloads and normalised expression matrices) do not go into git. Normalised matrices are kept in the notebook
+  output and uploaded as assets of a draft GitHub release of this repository (`p3-data`; a draft makes no tag), one asset per study,
+  with the hash recorded in the repository. Raw downloads stay in
   the Kaggle working folder only and can be fetched again from GEO / ArrayExpress / ENA.
 
 ## Pre-processing (protocol 8.1)
@@ -65,3 +66,9 @@ primary. This is recorded in the SAP as a dated decision (flexible element, prot
 
 56 records: RNA-seq 21, Illumina beadarray 12, Affymetrix 11, Agilent 7, two-colour 3, ABI 1, NanoString 1. Source flags: FASTQ 4,
 CHECK 6, PROCESSED 3, FPKM-ONLY 1, TARGETED 1.
+
+## Status
+
+- 2026-12-30: plan, manifest and the pilot scripts (`run_stage3.sh`, `p3_env.sh`, `P3_fetch.py`, `P3_preprocess.R`,
+  `P3_pilot.tsv`, notebook `kaggle/hs3_pilot.ipynb`). The R script was tested in the session on synthetic data only (Illumina and
+  counts paths); the array paths are tested by the pilot.

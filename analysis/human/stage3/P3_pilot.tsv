@@ -1,0 +1,8 @@
+id	method	files	note
+GSE20189	affy_rma	GSE20189_RAW.tar	Affymetrix HG-U133A_2, CEL; whole blood, SMK-CN
+GSE23323	agilent1	GSE23323_RAW.tar	Agilent 4x44K single colour (to be confirmed from the files); whole blood, SMK-CNC
+GSE79092	illumina_neqc	GSE79092_GA_JITW_Matrix_Raw.txt.gz	Illumina HumanHT-12 v4, non-normalized with detection; whole blood, SMK-EN
+GSE253155	counts	GSE253155_counts.txt.gz	author gene counts (HiSeq 3000); DLPFC and nucleus accumbens, SMK-CNC
+GSE15289	abi_quantile	GSE15289_raw.txt	ABI 1700 single channel; whole blood, SMK-CNC
+GSE33000	inspect	GSE33000_raw_data.txt.gz	Rosetta/Merck 44k two-colour v pool; DLPFC, AD-C: read the format first
+GSE30272	inspect	GSE30272_RAW.tar	HEEBO two-colour (BrainCloud); DLPFC, SMK-CN: read the format first

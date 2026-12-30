@@ -1,0 +1,46 @@
+"""P3 download (Kaggle): fetch the chosen files of one GEO series and its series matrix into a new empty folder, and record the
+SHA-256 and size of each file (protocol 12). Usage: python3 -I P3_fetch.py <GSE> <file1;file2;...> <outdir> <hash_tsv>
+Files are named as in GEO supplementary (S2b_files.tsv); the series matrix files are found from the GEO matrix folder."""
+import hashlib, os, re, sys, time, urllib.request
+
+gse, names, out, htsv = sys.argv[1], [x for x in sys.argv[2].split(";") if x], sys.argv[3], sys.argv[4]
+os.makedirs(out, exist_ok=True)
+base = f"https://ftp.ncbi.nlm.nih.gov/geo/series/{gse[:-3]}nnn/{gse}/"
+UA = {"User-Agent": "research-script"}
+
+
+def get(url, dest=None):
+    for k in range(6):
+        try:
+            with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=300) as h:
+                if dest is None:
+                    return h.read().decode("utf-8", "replace")
+                tmp = dest + ".part"
+                with open(tmp, "wb") as f:
+                    while True:
+                        b = h.read(1 << 20)
+                        if not b:
+                            break
+                        f.write(b)
+                os.replace(tmp, dest)
+                return dest
+        except Exception as e:
+            print(f"  retry {k + 1} {url}: {str(e)[:80]}", flush=True)
+            time.sleep(10 * (k + 1))
+    raise SystemExit(f"DOWNLOAD FAILED {url}")
+
+
+mat = sorted(set(re.findall(r'href="([^"]+_series_matrix\.txt\.gz)"', get(base + "matrix/"))))
+todo = [("suppl/" + n, n) for n in names] + [("matrix/" + m, m) for m in mat]
+with open(htsv, "a") as hf:
+    for rel, n in todo:
+        dest = os.path.join(out, n)
+        if not os.path.exists(dest):
+            print(f"  get {n}", flush=True)
+            get(base + rel, dest)
+        h = hashlib.sha256()
+        with open(dest, "rb") as f:
+            for b in iter(lambda: f.read(1 << 20), b""):
+                h.update(b)
+        hf.write(f"{gse}\t{n}\t{os.path.getsize(dest)}\t{h.hexdigest()}\t{base + rel}\n")
+print(f"{gse}: {len(todo)} files")
