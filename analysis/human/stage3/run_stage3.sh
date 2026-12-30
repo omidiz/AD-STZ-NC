@@ -49,11 +49,12 @@ finish() {  # finish <id>: matrix to the notebook output and the release, then p
     push "Human stage 3 (Kaggle): $ROLE${SFX} $id" "$OUT"
   ) 9> /kaggle/temp/p3_push.lock
 }
-one() {  # one <id> <method> <files>
-  local id=$1 m=$2 f=$3 d=$RAW/$1
+one() {  # one <id> <method> <files> [<sample filter>]
+  local id=$1 m=$2 f=$3 sf=${4:--} d=$RAW/$1 fetch=P3_fetch.py
+  [[ $id == E-* ]] && fetch=P3_fetch_ae.py
   rm -f "$OUT/$id".* "$OUT/${id}"_*  # a re-run replaces the outputs of the record
-  python3 -I $T/P3_fetch.py "$id" "$f" "$d" "$OUT/$id.hashes.tsv" > "$OUT/$id.run.txt" 2>&1 || { echo "$id: download failed"; return; }
-  "$P3_R" $T/P3_preprocess.R "$id" "$m" "$d" "$OUT" analysis/human/stage2/S2b_samples.tsv.gz "$f" >> "$OUT/$id.run.txt" 2>&1 \
+  python3 -I $T/$fetch "$id" "$f" "$d" "$OUT/$id.hashes.tsv" > "$OUT/$id.run.txt" 2>&1 || { echo "$id: download failed"; finish "$id"; return; }
+  "$P3_R" $T/P3_preprocess.R "$id" "$m" "$d" "$OUT" analysis/human/stage2/S2b_samples.tsv.gz "$f" "$sf" >> "$OUT/$id.run.txt" 2>&1 \
     && echo "$id: done" || echo "$id: R step failed (see $OUT/$id.run.txt)"
   [ "$KEEP_RAW" = 1 ] || rm -rf "$d"
   finish "$id"
@@ -62,12 +63,12 @@ RID=$(release_id); echo "release id: ${RID:-none}"; touch "$OUT/matrices.hashes$
 step "records ($ROLE, $JOBS at a time; each record is pushed when it is done)"
 REDO=$OUT/REDO  # optional: only the records listed there are run again; the others keep their outputs
 k=-1
-while IFS=$'\t' read -r id m f note; do
+while IFS=$'\t' read -r id m f note sf; do
   k=$((k + 1)); [ $((k % NSLOTS)) -ne "$SLOT" ] && continue
   [ -s "$REDO" ] && ! grep -qx "$id" "$REDO" && continue
   [ "$f" = "-" ] && f=""  # "-": no supplementary file (bash read merges empty tab-separated fields)
   while [ "$(jobs -rp | wc -l)" -ge "$JOBS" ]; do sleep 5; done
-  echo "start $id ($m)"; one "$id" "$m" "$f" &
+  echo "start $id ($m)"; one "$id" "$m" "$f" "${sf:--}" &
 done < <(tail -n +2 $T/P3_$ROLE.tsv); wait
 step "summary"
 [ "$NSLOTS" -eq 1 ] && { cat "$OUT"/*_log.txt > "$OUT/SUMMARY.txt" 2>/dev/null; rm -f "$REDO"; }

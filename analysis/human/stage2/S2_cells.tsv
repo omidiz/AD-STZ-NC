@@ -93,7 +93,6 @@ SMK-CN	whole blood	blood	bulk	GSE68549	GSE68549	INCL	16	24	healthy	16	no	NOT-OPE
 SMK-CN	whole blood	blood	bulk	GSE19738	GSE19738	UNC	28	20	about 14 v 10 (healthy)	10	no	NOT-OPEN REPEAT STUDYFOCUS	U	D or T only through the within-control or adjusted contrast (about 14 v 10 (healthy))	bulk	hand
 SMK-CN	whole blood	blood	bulk	GSE221911	GSE221911	UNC	13	102	none (all patients)		no	STUDYFOCUS	U	D or T only through the within-control or adjusted contrast (none (all patients))	bulk	hand
 SMK-CN	whole blood	blood	bulk	GSE241957	GSE241957	UNC	22	36	none (all patients)		no	STUDYFOCUS TARGETED	U	D or T only through the within-control or adjusted contrast (none (all patients))	bulk	hand
-SMK-CN	whole blood	blood	bulk	GSE97474 SuperSeries	GSE97474	UNC	51	66			no	REPEAT STUDYFOCUS	U	D or T only through the within-control or adjusted contrast (within-control counts not given)	bulk	hand
 SMK-CNC	whole blood	blood	bulk	GSE15289	GSE15289	INCL	74	211	population sample	74	yes		D		bulk	hand
 SMK-CNC	whole blood	blood	bulk	PRJNA949611	PRJNA949611	INCL	39	99			no	NO-PAPER STUDYFOCUS YESNO	D	D or T only through the within-control or adjusted contrast (within-control counts not given)	bulk	hand (BioSamples); Screen 3 2026-12-30
 SMK-CNC	whole blood	blood	bulk	GSE23323	GSE23323	INCL	22	22	healthy	22	yes		T		bulk	hand
@@ -120,13 +119,13 @@ AD-C	whole blood	blood	miRNA (M1)	GSE248423 SuperSeries	GSE248422	INCL	49	49		49
 AD-C	whole blood	blood	miRNA (M1)	GSE46579	GSE46579	INCL	48	22		22	yes	M1	D		miRNA / small RNA	hand
 SMK-CN	whole blood	blood	miRNA (M1)	GSE63087	GSE63087	INCL	47	69	47 v 69 (all healthy workers)	47	yes	M1 REPEAT STUDYFOCUS	D	D or T only through the within-control or adjusted contrast (47 v 69 (all healthy workers))	miRNA / small RNA	hand (samples; two visits); Screen 3 2026-12-30
 SMK-CN	whole blood	blood	miRNA (M1)	GSE207715	GSE207715	UNC	84	15	none (all patients)		no	M1 STUDYFOCUS	U	D or T only through the within-control or adjusted contrast (none (all patients))	miRNA / small RNA	hand
+SMK-CN	whole blood	blood	miRNA (M1)	GSE97474 SuperSeries	GSE97474	UNC	51	66			no	REPEAT STUDYFOCUS	U	D or T only through the within-control or adjusted contrast (within-control counts not given)	miRNA / small RNA	hand; P3 2026-12-30: miRNA counts (miRBase), not mRNA
 SMK-CNC	whole blood	blood	miRNA (M1)	GSE223043	GSE223043	INCL	54	83	21 v 49 (controls)	21	yes	M1 STUDYFOCUS	D	D or T only through the within-control or adjusted contrast (21 v 49 (controls))	miRNA / small RNA	hand
 SMK-EN	whole blood	blood	miRNA (M1)	GSE29707	GSE29707	UNC	21	18			no	M1 STUDYFOCUS	U	D or T only through the within-control or adjusted contrast (within-control counts not given)	miRNA / small RNA	hand
 SMK-INT	whole blood	blood	miRNA (M1)	Japan Tobacco switching study	GSE329249	INCL	15	15	continuing smokers v quitters	15	no	M1 REPEAT TOBACCO	D		miRNA / small RNA	hand (switching study; donors in P3); Screen 3 2026-12-30
 AD-C	DLPFC (BA9/46)	brain	bulk	HBTRC	GSE33000	INCL	310	157		157	yes	AGE-GAP BANK	D	same donor set, not counted again: GSE44770	bulk	paper: DLPFC (BA9), HBTRC
 AD-C	DLPFC (BA9/46)	brain	bulk	GSE84422	GSE84422	INCL	66	18		18	no		D		bulk	S2b row pools frontal pole, IFG, DLPFC (BM46) and PFC; per-region donors in P3
 AD-C	DLPFC (BA9/46)	brain	bulk	GSE140841	GSE140841	INCL	37	27		27	yes	NO-PAPER	T		bulk	S2b
-AD-C	DLPFC (BA9/46)	brain	bulk	GSE297551	GSE297551	UNC	30	30		30	no	REPEAT	U		bulk	hand
 SMK-CN	DLPFC (BA9/46)	brain	bulk	GSE30272	GSE30272	INCL	42	116	all non-psychiatric controls	42	yes	BANK CHECK-DEF	D		bulk	hand
 SMK-CNC	DLPFC (BA9/46)	brain	bulk	LIBD NAc / DLPFC	GSE253155	INCL	50	46	18 v 22 (no AUD); 18 v 8 (no AUD, no MDD)	18	no	STUDYFOCUS	D	D or T only through the within-control or adjusted contrast (18 v 22 (no AUD); 18 v 8 (no AUD, no MDD))	bulk	S2b
 SMK-CNC	DLPFC (BA9/46)	brain	bulk	GSE102556	GSE102556	UNC	19	14	about 7 v 8 per region (controls)	7	no	NO-DONOR-ID SMK-INT STUDYFOCUS	U	D or T only through the within-control or adjusted contrast (about 7 v 8 per region (controls))	bulk	S2b

@@ -4,7 +4,7 @@ GSE135304	illumina_neqc	done	48107 features x 712 samples (log2)		712 of 712	0.9
 GSE324136	affy_rma	done	33297 features x 628 samples (log2)			1, min 1	628	3	5	
 GSE33000	series_ratio_log10	done	39280 features x 624 samples (log2)	PROCESSED			624	10	0	
 GSE71220	affy_rma	done	33297 features x 617 samples (log2)			0.972, min 0.937	617	4	5	
-GSE140829	illumina_neqc	failed			0 of 587					
+GSE140829	illumina_neqc	done	47009 features x 587 samples (log2)		587 of 587		587	3	6	
 GSE69683	affy_rma	done	54715 features x 498 samples (log2)			1, min 1	498	0	14	
 GSE124326	counts	done	57820 features x 480 samples (counts)		480 of 480		478	5	55	
 GSE20686	agilent_auto	done	41000 features x 393 samples (log2)				198	0	0	

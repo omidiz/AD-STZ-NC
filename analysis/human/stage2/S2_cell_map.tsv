@@ -39,7 +39,7 @@ GSE225158	SMK-CNC	UNC	caudate	single-cell	7	3	hand (multi)
 GSE225158	SMK-CNC	UNC	putamen	single-cell	7	3	hand (multi)
 E-MTAB-2325	SMK-CNC	UNC	occipital / visual cortex	bulk	8	10	hand
 GSE158699	SMK-CF	INCL	whole blood	bulk	941	1702	hand (COPDGene)
-GSE97474	SMK-CN	UNC	whole blood	bulk	51	66	hand
+GSE97474	SMK-CN	UNC	whole blood	miRNA / small RNA	51	66	hand; P3 2026-12-30: miRNA counts (miRBase), not mRNA
 E-TABM-305	SMK-CNC	UNC	lymphocytes	bulk	297	922	hand
 GSE324136	SMK-CF	UNC	whole blood	bulk	156	472	hand
 GSE87650	SMK-CN	INCL	whole blood	bulk	99	168	S2b
@@ -168,7 +168,6 @@ GSE122063	AD-C	INCL	temporal cortex	bulk	12	11	S2b
 GSE174367	AD-C	UNC	cerebellum	single-cell	48	48	S2b
 GSE174367	AD-C	UNC	frontal cortex (other or unstated subregion)	single-cell	70	64	S2b
 GSE218203	AD-C	UNC	cortex, region not stated	bulk	43	118	hand
-GSE297551	AD-C	UNC	DLPFC (BA9/46)	bulk	30	30	hand
 GSE237718	AD-C	UNC	temporal cortex	bulk	29	27	hand
 GSE254205	AD-C	UNC	frontal cortex (other or unstated subregion)	sorted fraction (microglia)	54	23	hand; paper: superior frontal and fusiform gyrus
 GSE125050	AD-C	UNC	frontal cortex (other or unstated subregion)	sorted fraction (cell types)	21	21	hand (superior frontal gyrus)

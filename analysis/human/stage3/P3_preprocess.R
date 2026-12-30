@@ -55,16 +55,27 @@ untar_raw <- function() {
   f <- list.files(d, full.names = TRUE); say("RAW.tar: ", length(f), " files; types ", paste(names(table(sub(".*?\\.", "", basename(f)))), collapse = " "))
   f
 }
-raw_files <- function() {  # per-sample files: from the RAW.tar, else the supplementary text files of the series
+raw_files <- function() {  # per-sample files: from the RAW.tar, else the files in the download folder (GSM subsets, ArrayExpress)
   if (length(list.files(raw, "_RAW\\.tar$"))) { f <- untar_raw(); return(f[grepl("^GSM[0-9]+", basename(f))]) }
-  f <- list.files(raw, "\\.txt(\\.gz)?$", full.names = TRUE); f[!grepl("_series_matrix|\\.annot\\.txt$|filelist", f)]
+  f <- list.files(raw, full.names = TRUE); f[!dir.exists(f) & !grepl("_series_matrix|\\.annot\\.txt$|filelist|\\.part$|\\.(sdrf|idf)\\.txt$", f)]
+}
+file_gsm <- function(f) {  # sample of a per-sample file: the GSM in its name, else the sample whose supplementary_file names it
+  b <- basename(f); g <- ifelse(grepl("GSM[0-9]+", b), sub(".*?(GSM[0-9]+).*", "\\1", b), NA_character_)
+  sc <- grep("^supplementary_file", names(pheno), value = TRUE)
+  if (anyNA(g) && length(sc)) for (k in sc) {
+    tok <- strsplit(as.character(pheno[[k]]), " ", fixed = TRUE)
+    own <- rep(seq_along(tok), lengths(tok)); key <- sub("\\.gz$", "", basename(unlist(tok)))
+    m <- own[match(sub("\\.gz$", "", b), key)]; g[is.na(g) & !is.na(m)] <- pheno$geo_accession[m[is.na(g) & !is.na(m)]]
+  }
+  if (anyNA(g)) say("files without a sample: ", sum(is.na(g)), " (e.g. ", paste(head(b[is.na(g)], 3), collapse = ", "), ")")
+  g
 }
 gsm_of <- function(x) regmatches(x, regexpr("GSM[0-9]+", x))
 match_cols <- function(cols) {  # map matrix columns (sample names in an author file) to GSM, using the series-matrix fields
   cn <- sub(":[^:]*$", "", cols); cn <- sub("\\.txt$", "", cn)  # e.g. "<FE file>.txt:gProcessedSignal" -> "<FE file>"
   cn <- sub("\\s*(\\(GE\\))?\\s*-\\s*(total counts|unique gene reads)$", "", cn, ignore.case = TRUE)  # CLC Genomics exports
   g <- rep(NA_character_, length(cols)); hit <- grepl("^GSM[0-9]+$", cn); g[hit] <- cn[hit]
-  fields <- c("title", grep("^(description|source_name|characteristics)", names(pheno), value = TRUE))
+  fields <- c("title", grep("^(description|source_name|characteristics|supplementary_file)", names(pheno), value = TRUE))
   keys <- function(v) {  # candidate names in a field: the whole value, the value after ":", text in [ ], the part before the first ","
     v <- as.character(v); list(v, sub("^[^:]*:\\s*", "", v), sub(".*\\[\\s*([^]]*?)\\s*\\].*", "\\1", v), sub(",.*", "", v))
   }
@@ -134,13 +145,13 @@ if (method == "inspect") {
   for (x in f[!dir.exists(f) & !grepl("\\.(tar|annot\\.txt|part)$", f)]) peek(x, 6)
 } else if (method == "affy_rma") {
   suppressPackageStartupMessages(library(oligo))
-  f <- untar_raw(); f <- f[grepl("\\.cel(\\.gz)?$", f, ignore.case = TRUE)]
+  f <- raw_files(); f <- f[grepl("\\.cel(\\.gz)?$", f, ignore.case = TRUE)]; fg <- setNames(file_gsm(f), basename(f))
   ty <- sapply(f, function(x) affyio::read.celfile.header(x)$cdfName); say("CEL array types: ", paste(names(table(ty)), table(ty), collapse = "; "))
   for (t in unique(ty)) {
     pd <- oligo:::cleanPlatformName(t)
     if (!requireNamespace(pd, quietly = TRUE)) BiocManager::install(pd, update = FALSE, ask = FALSE)
     r <- oligo::rma(oligo::read.celfiles(f[ty == t], pkgname = pd))
-    e <- exprs(r); colnames(e) <- gsm_of(colnames(e)); say(t, ": RMA ", nrow(e), " probe sets x ", ncol(e), " arrays")
+    e <- exprs(r); colnames(e) <- fg[colnames(e)]; say(t, ": RMA ", nrow(e), " probe sets x ", ncol(e), " arrays")
     E <- if (is.null(E)) e else { k <- intersect(rownames(E), rownames(e)); say("second array type: kept ", length(k), " shared probe sets"); cbind(E[k, ], e[k, ]) }
   }
 } else if (method == "agilent1") {
@@ -189,8 +200,19 @@ if (method == "inspect") {
           "; of log10(sample/pool) ", round(median(r2, na.rm = TRUE), 2), " (if near 1, the file holds both channels: channel reading possible)")
     }
   }
-} else if (method %in% c("illumina_neqc", "abi_quantile", "table_quantile", "counts", "fpkm_log")) {
-  f <- file.path(raw, strsplit(a[6], ";", fixed = TRUE)[[1]][1]); peek(f, 3)
+} else if (method == "kallisto") {  # per-sample kallisto abundance files -> gene counts with tximport (Ensembl 112 transcript-gene map)
+  f <- raw_files(); f <- f[grepl("abundance\\.(tsv|h5)(\\.gz)?$", f)]; say("kallisto files: ", length(f))
+  gtf <- Sys.getenv("P3_GTF", "/kaggle/temp/Homo_sapiens.GRCh38.112.gtf.gz")
+  if (!file.exists(gtf)) download.file("https://ftp.ensembl.org/pub/release-112/gtf/homo_sapiens/Homo_sapiens.GRCh38.112.gtf.gz", gtf, quiet = TRUE)
+  tl <- fread(cmd = paste("zcat", shQuote(gtf), "| awk -F'\\t' '$3==\"transcript\"' | cut -f9"), sep = "\n", header = FALSE)[[1]]
+  t2g <- data.table(tx = sub('.*transcript_id "([^"]+)".*', "\\1", tl), gene = sub('.*gene_id "([^"]+)".*', "\\1", tl))
+  txi <- tximport::tximport(f, type = "kallisto", tx2gene = t2g, ignoreTxVersion = TRUE, ignoreAfterBar = TRUE, countsFromAbundance = "no")
+  E <- txi$counts; colnames(E) <- file_gsm(f); counts <- TRUE
+  say("kallisto est_counts summed to genes (tximport, Ensembl 112 map; non-integer counts expected): ", nrow(E), " genes x ", ncol(E), " samples")
+} else if (method %in% c("illumina_neqc", "abi_quantile", "table_quantile", "counts", "fpkm_log", "processed")) {
+  f <- file.path(raw, strsplit(a[6], ";", fixed = TRUE)[[1]][1])
+  if (!file.exists(f)) { f2 <- grep(a[6], list.files(raw, full.names = TRUE), value = TRUE); if (length(f2)) f <- f2[1] }  # ArrayExpress: a regex
+  peek(f, 3)
   d <- read_author(f)
   idc <- names(d)[1]; num <- names(d)[sapply(d, is.numeric)]; num <- setdiff(num, idc)
   det <- grep("detection|pval|p[._ ]?value", num, ignore.case = TRUE, value = TRUE); val <- setdiff(num, det)
@@ -217,6 +239,8 @@ if (method == "inspect") {
     }
   } else if (method %in% c("abi_quantile", "table_quantile")) {
     E <- normalizeBetweenArrays(if (logscale) M else log2(pmax(M, 1)), method = "quantile"); say(if (logscale) "quantile (log values)" else "log2 + quantile")
+  } else if (method == "processed") {
+    E <- if (logscale) M else log2(pmax(M, 1)); say("FLAG PROCESSED: the authors' processed matrix, ", if (logscale) "kept as it is (log scale)" else "log2")
   } else if (method == "fpkm_log") {
     E <- log2(M + 1); say("FLAG FPKM-ONLY: RPKM / FPKM values, log2(x + 1); not counts (limma-trend only)")
   } else {
@@ -231,6 +255,12 @@ if (method == "inspect") {
 }
 if (is.null(E)) { say("no matrix (", method, ")"); quit(save = "no") }
 E <- E[, !is.na(colnames(E)), drop = FALSE]
+if (!is.na(a[7]) && nzchar(a[7]) && a[7] != "-") {  # sample filter, e.g. "^cell type: *$" (E-MTAB-12751 whole blood)
+  fc <- c("title", grep("^(source_name|characteristics)", names(pheno), value = TRUE))
+  hit <- pheno$geo_accession[apply(pheno[, ..fc], 1, function(v) any(grepl(a[7], v, ignore.case = TRUE)))]
+  say("sample filter '", a[7], "': ", sum(colnames(E) %in% hit), " of ", ncol(E), " samples kept"); E <- E[, colnames(E) %in% hit, drop = FALSE]
+  if (!ncol(E)) stop("the sample filter kept no sample")
+}
 if (any(duplicated(colnames(E)))) stop("two columns matched the same GSM: ", paste(unique(colnames(E)[duplicated(colnames(E))]), collapse = ", "))
 PV <- if (method != "series_ratio_log10") tryCatch(matrix_values(), error = function(e) NULL) else NULL
 proc_cor <- setNames(rep(NA_real_, ncol(E)), colnames(E))

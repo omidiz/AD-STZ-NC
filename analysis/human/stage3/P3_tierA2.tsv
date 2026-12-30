@@ -1,0 +1,10 @@
+id	method	files	note	samples
+GSE84422-GPL96	affy_rma	GSM:GPL96:region (Dorsolateral Prefrontal Cortex|Prefrontal Cortex)$	MSBB U133A: DLPFC and prefrontal cortex arrays only (113); region chosen before DE	-
+GSE84422-GPL97	affy_rma	GSM:GPL97:region (Dorsolateral Prefrontal Cortex|Prefrontal Cortex)$	MSBB U133B: the same samples (113)	-
+GSE86434	illumina_neqc	GSE86434_non-normalized_data.txt.gz	expression sub-series of the SuperSeries GSE87650 (the other two are methylation)	-
+GSE140841	kallisto	GSE140841_RAW.tar	per-sample kallisto abundance files (DLPFC and entorhinal cortex)	-
+GSE307931	kallisto	GSE307931_RAW.tar	per-sample kallisto files (whole blood)	-
+E-MTAB-5278	affy_rma	\.CEL$	ArrayExpress, HG-U133 Plus 2 CEL (COPD / smokers, whole blood)	-
+E-MTAB-5279	affy_rma	\.CEL$	ArrayExpress, HG-U133 Plus 2 CEL (smokers, whole blood)	-
+E-MTAB-12751	processed	Rochester_Blood_Study_mRNA\.processed\.txt	ArrayExpress, processed matrix only; whole blood = samples without a cell type	^cell type: *$
+GSE328687	counts	GSE328687_PR2737_gene_expression.xlsx	Excel 'gene_expression': the integer and log-scale checks decide; else FASTQ (batch 3)	-

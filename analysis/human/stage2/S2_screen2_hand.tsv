@@ -138,7 +138,7 @@ GSE261817	AD-C	cortex	INCL		12	12			AD, resilient and controls; resilient is a s
 GSE122063	AD-C	frontal and temporal cortex	INCL		12	11		REPEAT	Vascular dementia, AD and controls; replicate arrays per donor (31 donors).
 GSE174367	AD-C	prefrontal cortex and cerebellum (single nucleus)	UNC		70	64		SC	snRNA-seq and snATAC: secondary (single-cell).
 GSE218203	AD-C	cortex	UNC		43	118		REPEAT CHECK-ASSAY	Circular RNA study across diseases (AD, PD, ILB, HC); total RNA-seq, sorted neurons in part.
-GSE297551	AD-C	dlpfc	UNC		30	30		REPEAT	m6A study: each donor has a DART wild-type and a mutant library; the wild-type libraries are the usable ones.
+GSE297551	AD-C	dlpfc	EXCL	HX09	30	30		REPEAT	m6A study: each donor has a DART wild-type and a mutant library; the wild-type libraries are the usable ones. P3 data-type check 2026-12-30: DART-seq (m6A editing assay on enzyme-treated RNA), not expression profiling; 19 v 19 donors: EXCL HX09.
 GSE237718	AD-C	cortex	UNC		29	27		CHECK-ASSAY	APOE cell-type landscape: may be single-nucleus or spatial data.
 GSE254205	AD-C	microglia	UNC		54	23		SC	Sorted microglia and iPSC microglia (in vitro samples are HX03).
 GSE125050	AD-C	sorted cell types (SFG)	UNC		21	21		REPEAT BANK	Sorted astrocytes, neurons, myeloid and endothelial cells per donor (Banner); 8 age-sex-PMI tuples and 1 donor ID shared with GSE95587.

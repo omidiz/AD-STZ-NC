@@ -125,3 +125,14 @@ CHECK 6, PROCESSED 3, FPKM-ONLY 1, TARGETED 1.
   data tables, so the only link from arrays to labels is the file name in each GEO record; if the sex labels are wrong, the
   diagnosis labels may be wrong too. Proposal: no D role; sensitivity analysis only, unless the authors confirm the mapping.
   GSE63060 (53 of 326, AddNeuroMed batch 1) is a milder case of the same question.
+- 2026-12-30, Tier A batch 1 complete: 37 records (GSE140829: 587 of 587 matched, 3 sex mismatches).
+- Tier A batch 2 (`P3_tierA2.tsv`, 9 records). Findings while preparing it: GSE297551 is DART-seq (m6A assay; EXCL HX09);
+  GSE97474 holds miRNA counts (its cell is now miRNA); the expression part of GSE87650 is GSE86434; GSE140841 and GSE307931 have
+  per-sample kallisto files (tximport, no FASTQ needed); GSE68559 has cufflinks FPKM and SOLiD reads (salmon cannot read
+  colour space); E-MTAB-12751 has only a processed matrix (whole blood = samples without a cell type); MSBB (GSE84422) has the
+  two frontal regions on U133A and U133B only (113 arrays each), each platform normalised on its own. New code: ArrayExpress
+  download with a GEO-like series matrix built from the SDRF (`P3_fetch_ae.py`), GSM-subset download, kallisto (tximport with the
+  Ensembl 112 transcript-gene map), processed method, sample filter.
+- Batch 3 (FASTQ, salmon): PRJNA949611 (INCL; 138 paired-end runs, 327 GB), GSE102556 and GSE248417 (UNC), GSE328687 if its Excel
+  file holds no counts. Hand items: GSE39400 (separate channels), GSE180081, GSE221911, GSE241957 (NanoString), GSE198048
+  (normalised matrix only), GSE68559 (FPKM).

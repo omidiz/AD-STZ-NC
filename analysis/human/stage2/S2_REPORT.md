@@ -14,7 +14,7 @@ GSE80696, an AD pathology cohort in the nucleus accumbens (NIA-Reagan scores for
 
 - **Records:**
   - 36228 unique dataset records were screened, from 22 search routes.
-  - 92 records are included (INCL) and 102 are uncertain (UNC).
+  - 92 records are included (INCL) and 101 are uncertain (UNC).
   - The included records form 27 independent smoking groups and 50 independent AD groups.
   - 482 controlled-access records (dbGaP, EGA, Synapse, GSA-Human, CNGBdb) are listed. They are not used (protocol 12: open data only).
 - **Gate (protocol 5.3), bulk mRNA, counted in independence groups:**
@@ -62,11 +62,11 @@ Diagram: `S2_prisma.svg`. Counts: `S2_prisma.tsv` (sheet PRISMA of the workbook)
 | Controlled access, sought but not retrieved (PEND) | 482 (dbGaP 233, EGA 176, Synapse 67, GSA-Human 3, CNGBdb 2, dbGaP through a BioProject 1) |
 | **Passed to Screen 2** | **353** (INCL 302, UNC 51) |
 | Evidence map only (MAP: eligible, fewer than 10 donors in an arm; all hand-checked) | 120 |
-| Screen 2 hand review: LINK / EXCL / duplicate | 25 / 13 (HX09 7, HX03 4, HX02 1, HX04 1) / 1 |
-| **Assessed at Screen 3** | **194** (Screen 2 INCL 81, UNC 112; added by hand 1) |
+| Screen 2 hand review: LINK / EXCL / duplicate | 25 / 14 (HX09 8, HX03 4, HX02 1, HX04 1) / 1 |
+| **Assessed at Screen 3** | **193** (Screen 2 INCL 81, UNC 111; added by hand 1) |
 | Excluded at Screen 3 | 0 |
 | **Included (INCL)** | **92** records (3 of them S1 controls) |
-| Uncertain (UNC, to resolve in P3) | 102 records |
+| Uncertain (UNC, to resolve in P3) | 101 records |
 
 ## 4. Inventory (records, then independence groups)
 
@@ -95,7 +95,7 @@ Full table: `S2_gate.tsv`.
 
 | Tissue | Smoking groups: INCL / clean ≥ 20 / with UNC | AD-C groups: INCL / clean ≥ 20 | Level | SMK-CN only |
 |---|---|---|---|---|
-| Whole blood | 12 / 6 / 25 | 5 / 4 | **Level 2** | Level 2 |
+| Whole blood | 12 / 6 / 24 | 5 / 4 | **Level 2** | Level 2 |
 | DLPFC (BA9/46) | 2 / 1 / 5 | 3 / 2 | **Level 2** | Level 1 |
 | PBMC | 1 / 1 / 8 | 3 / 2 | **Level 1** | below Level 1 |
 | CD4 T cells | 3 / 2 / 4 | 1 / 1 | **Level 1** | Level 1 |
@@ -160,7 +160,7 @@ Full table: `S2_gate.tsv`.
 
 ## 7. Independence groups
 
-159 groups for 193 records (`S2_groups.tsv`). Two accessions are not two cohorts (protocol 5.4).
+158 groups for 192 records (`S2_groups.tsv`). Two accessions are not two cohorts (protocol 5.4).
 
 **Hand groups with a reason**
 
@@ -231,6 +231,9 @@ Full table: `S2_gate.tsv`.
   methylation arrays, E-MTAB-6666 is CEDAR genotyping (CEDAR expression is E-MTAB-6667: six cell types, no whole blood), and GSE114043
   is a serum protein array. All are EXCL HX09 now. CEDAR had held a T role in SMK-CNC whole blood; whole blood stays Level 2.
   GSE241957 is a targeted NanoString panel (flag TARGETED: supporting role only, protocol 6.1).
+- **Data-type check, P3 batch 2 (2026-12-30).** GSE297551 is DART-seq (an m6A editing assay on enzyme-treated RNA; 19 v 19
+  donors), not expression profiling: EXCL HX09. GSE97474 holds miRNA counts (miRBase), so its whole-blood SMK-CN cell is a miRNA
+  cell (M1), not mRNA. The expression part of the SuperSeries GSE87650 is GSE86434 (the other two sub-series are methylation).
 - **Role rule.** `S2_build.py` gave the second of two cohorts the role T. Protocol 5.4 says that with 1 or 2 cohorts all are D; fixed
   (affects small cells only, e.g. AD-C whole-blood miRNA, SMK-CN monocytes).
 - **`S2_screen1_hand.tsv` had two rows for 52 records**: an early UNC row and a later decision. The later row was the one applied; the
@@ -285,7 +288,7 @@ sent on, in `S2_screen2_hand.tsv`. The record, its sample fields (S2b) and, wher
 3. **Controlled access:** settled by protocol section 12 (open data only): ROSMAP and the PEND records are listed, not used. Only the
    two CNGBdb records (CNP0005077, CNP0006908) need a browser check, in case their data are open.
 4. **In P3:**
-   - resolve the 102 UNC records (19 lack a smoking definition: CHECK-DEF; GSE15222 needs the regions of its AD samples);
+   - resolve the 101 UNC records (19 lack a smoking definition: CHECK-DEF; GSE15222 needs the regions of its AD samples);
    - check the BANK overlaps with donor tuples and, after download, with expression-based duplicate checks;
    - fix the roles in the SAP.
 

@@ -25,3 +25,12 @@
 4. Output: `stage3/tierA1/` (per-record logs, sample, feature and QC tables, hashes; one `matrices.hashes.slotK.tsv` per slot);
    matrices as assets of the draft release `p3-data`.
 5. When all 4 logs end with `STAGE 3 tierA1.slotK COMPLETE`, tell the session.
+
+## P3 round 3: Tier A batch 2 (9 records, 3 notebooks at the same time)
+
+1. Import `analysis/human/stage3/kaggle/hs3_tierA2_slot0.ipynb`, `hs3_tierA2_slot1.ipynb`, `hs3_tierA2_slot2.ipynb`.
+2. Same settings (Accelerator None, Internet On, secret GITHUB_AD); Save & Run All (Commit) for all 3.
+3. Records (`P3_tierA2.tsv`): MSBB DLPFC arrays (GSE84422, U133A and U133B, only the 113 arrays of the two frontal regions),
+   GSE86434 (expression part of GSE87650), kallisto files (GSE140841, GSE307931), ArrayExpress (E-MTAB-5278, E-MTAB-5279 CEL;
+   E-MTAB-12751 processed matrix, whole-blood samples only), GSE328687 (Excel). Each record is pushed when it is done.
+4. When all 3 logs end with `STAGE 3 tierA2.slotK COMPLETE`, tell the session.
