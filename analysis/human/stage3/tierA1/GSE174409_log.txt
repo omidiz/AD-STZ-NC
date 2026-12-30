@@ -1,10 +1,19 @@
-GSE174409 method counts (2026-12-30 14:56:26 UTC) 
+GSE174409 method counts (2026-12-30 15:45:32 UTC) 
 series matrix: 1 file(s), 80 samples; platforms GPL18573 
 --- GSE174409_raw_counts_02102020.csv.gz (4.1 MB): first lines 
   "","HN1","HN2","HN3","HN4","HN5","HN6","HN7","HN8","HN9","HN10","HN11","HN12","HN13","HN14","HN15","HN16","HN17","HN18","HN19","HN20","HN21","HN22","HN23","HN24","HN25","HN26","HN27","HN28","HN29","HN30","HN31","HN32","HN33","HN34","HN35","HN36","HN37","HN38","HN39","HN40","HBA1","HBA2","HBA3","HBA4","HBA5","HBA6","HBA7","HBA8","HBA9","HBA10","HBA11","HBA12","HBA13","HBA14","HBA15","HBA16","HBA17" 
   "ENSG00000000003",700,400,344,559,633,336,424,773,524,353,362,554,568,445,421,586,401,505,513,366,723,497,533,518,579,323,593,569,441,696,824,359,442,500,560,517,351,551,312,402,298,187,274,321,291,239,339,326,429,229,308,347,358,276,254,252,226,308,296,273,359,266,278,284,270,222,319,235,334,245,218,251,336,272,267,229,224,265,277,253 
   "ENSG00000000005",1,0,1,4,0,0,0,3,3,1,1,5,0,0,0,1,0,3,0,2,3,2,3,6,7,0,0,2,1,8,3,0,0,2,3,0,1,4,0,2,6,0,0,3,2,4,5,1,0,2,10,1,4,3,4,1,1,11,1,2,3,2,2,2,4,4,7,2,1,9,4,2,0,7,6,6,1,5,0,1 
-file columns: 81; id column ''; numeric 80 (detection 0, values 80) 
+file columns: 81; id column 'feature_id'; numeric 80 (detection 0, values 80) 
 author counts kept as counts 
 columns matched to GSM: 80 of 80 
 series matrix holds no value table (or not used) 
+features with a symbol: 36302 of 60676 
+sex check: metadata sex for 80 samples; mismatches 0 
+PCA on the 2000 most variable features (label-free): variance explained PC1-5 61.2 8.3 3.7 2.8 2 % 
+correlation outliers (flag only, no removal): 0 
+panel blood: genes found 6; median score -0.01 
+panel brain: genes found 6; median score -0.02 
+panel choroid_plexus: genes found 8; median score -0.13 
+panel ieg: genes found 11; median score -0.01 
+written: 60676 features x 80 samples (counts) 
