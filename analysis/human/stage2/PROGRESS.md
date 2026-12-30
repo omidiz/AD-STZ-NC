@@ -347,9 +347,14 @@ Decisions are in `S2_screen2_hand.tsv` (one row per record and cell; regions and
   unchanged.
 - GSE63087's TOBACCO match was false (a cited author named Gallaher).
 
+## 2026-12-30: hand check of the 109 evidence-map records
+
+- 102 stay MAP, 6 EXCL (HX03 4, HX09 2), 1 UNC: GSE15222 (Webster 2009, 176 AD v 188 controls, cortex). S2b's region split had left it
+  at 176 v 6 because its AD samples have no region; a check of all records found no other case. New flag REGION-MIX.
+- Every record that passed Screen 1 now has a hand decision at Screen 2. Totals: 93 INCL, 106 UNC; gate unchanged.
+
 ## Next
 
-1. Screens 1 to 3 are complete; `S2_REPORT.md` is up to date (draft).
-2. Before stage 2 closes: a short check of the 109 evidence-map records, and the access decisions (ROSMAP; PRJCA068672, PRJNA972172,
-   PRJCA016717; the two CNGBdb records).
-3. Then P3: resolve the 105 UNC records, check the BANK overlaps, and fix the roles in the SAP.
+1. Screens 1 to 3 and the evidence-map check are complete; `S2_REPORT.md` is up to date (draft).
+2. Before stage 2 closes: the access decisions (ROSMAP; PRJCA068672, PRJNA972172, PRJCA016717; the two CNGBdb records).
+3. Then P3: resolve the 106 UNC records, check the BANK overlaps, and fix the roles in the SAP.

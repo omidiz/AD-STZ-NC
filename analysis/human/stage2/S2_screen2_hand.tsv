@@ -246,3 +246,112 @@ PRJNA949611	SMK-CNC	whole blood	UNC		39	99		YESNO STUDYFOCUS NO-PAPER	Hand scree
 PRJNA726043	AD-C	PBMC	MAP		10	8			Hand screening 2026-12-30: PBMC RNA-seq, AD 10 v healthy 8 (BioSamples): evidence map only.
 PRJCA012174	AD-C	whole blood	MAP					NOT-OPEN	Hand screening 2026-12-30: Blood RNA-seq of AD, vascular dementia and controls, 9 samples in all (GSA-Human): evidence map only.
 PRJCA014095	AD-C	plasma (miRNA)	MAP		6	6		M1 NOT-OPEN	Hand screening 2026-12-30: Plasma miRNA, AD 6 v healthy 6 (with post-stroke groups; GSA-Human): evidence map only.
+E-MEXP-2280	AD-C	temporal cortex	MAP		7	5			Evidence-map check 2026-12-30: fewer than 10 donors in an arm (largest row AD-C 7 v 5): evidence map only (MAP).
+E-MTAB-11222	AD-C	plasma / serum (extracellular RNA)	MAP		3	3		NO-DONOR-ID	Evidence-map check 2026-12-30: fewer than 10 donors in an arm (largest row AD-C 3 v 3): evidence map only (MAP).
+E-MTAB-11921	SMK-CNC	whole blood	MAP		7	20		REPEAT TEXT	Evidence-map check 2026-12-30: fewer than 10 donors in an arm (largest row SMK-CNC 7 v 20): evidence map only (MAP).
+E-MTAB-11975	AD-C	prefrontal / frontal cortex (frontal)	MAP		10	5		NO-DONOR-ID	Evidence-map check 2026-12-30: fewer than 10 donors in an arm (largest row AD-C 10 v 5): evidence map only (MAP).
+E-MTAB-13809	AD-C	PBMC / leukocyte subsets (PBMC)	MAP		18	8		NO-DONOR-ID	Evidence-map check 2026-12-30: fewer than 10 donors in an arm (largest row AD-C 18 v 8): evidence map only (MAP).
+E-MTAB-14179	AD-C	prefrontal / frontal cortex	MAP		7	7			Evidence-map check 2026-12-30: fewer than 10 donors in an arm (largest row AD-C 7 v 7): evidence map only (MAP).
+E-MTAB-3732	AD-C	temporal cortex (temporal)	MAP		7	17		NO-DONOR-ID	Evidence-map check 2026-12-30: fewer than 10 donors in an arm (largest row AD-C 7 v 17); Affymetrix compendium of many studies: arms are small fragments: evidence map only (MAP).
+E-MTAB-6555	SMK-CNC	whole blood	MAP		1	9		REPEAT TEXT	Evidence-map check 2026-12-30: fewer than 10 donors in an arm (largest row SMK-CNC 1 v 9): evidence map only (MAP).
+E-MTAB-8065	SMK-CNC	PBMC / leukocyte subsets (monocytes)	MAP		3	22	1 v 9	NO-DONOR-ID TEXT	Evidence-map check 2026-12-30: fewer than 10 donors in an arm (largest row SMK-CNC 3 v 22): evidence map only (MAP).
+E-MTAB-8283	AD-C	other or unstated	MAP		5	10		NO-DONOR-ID	Evidence-map check 2026-12-30: fewer than 10 donors in an arm (largest row AD-C 5 v 10): evidence map only (MAP).
+GSE102915	SMK-EN	PBMC / leukocyte subsets (PBMC)	MAP		9	3	4 v 3	NO-DONOR-ID	Evidence-map check 2026-12-30: fewer than 10 donors in an arm (largest row SMK-EN 9 v 3): evidence map only (MAP).
+GSE106520	SMK-CNC	PBMC / leukocyte subsets (neutrophils)	MAP		6	26	2 v 14		Evidence-map check 2026-12-30: fewer than 10 donors in an arm (largest row SMK-CNC 6 v 26): evidence map only (MAP).
+GSE113740	SMK-CNC	plasma / serum (extracellular RNA)	MAP		8	56	8 v 56	NO-DONOR-ID YESNO	Evidence-map check 2026-12-30: fewer than 10 donors in an arm (largest row SMK-CNC 8 v 56): evidence map only (MAP).
+GSE117585			EXCL	HX03					Evidence-map check 2026-12-30: iPS cell models of AD (neurons from iPSC).
+GSE117589			EXCL	HX03					Evidence-map check 2026-12-30: iPS cell models of AD (SubSeries of GSE117585 data).
+GSE121444	AD-C	other or unstated	MAP		3	3		NO-DONOR-ID	Evidence-map check 2026-12-30: fewer than 10 donors in an arm (largest row AD-C 3 v 3); probably in vitro (microvasculature exposed to human serum); small either way: evidence map only (MAP).
+GSE124180	SMK-CF	whole blood	MAP		7	10		NO-DONOR-ID	Evidence-map check 2026-12-30: fewer than 10 donors in an arm (largest row SMK-CF 7 v 10): evidence map only (MAP).
+GSE12685	AD-C	prefrontal / frontal cortex (frontal)	MAP		6	8		NO-DONOR-ID	Evidence-map check 2026-12-30: fewer than 10 donors in an arm (largest row AD-C 6 v 8): evidence map only (MAP).
+GSE129308	AD-C	prefrontal / frontal cortex (dlpfc)	MAP		19	8		NO-DONOR-ID	Evidence-map check 2026-12-30: fewer than 10 donors in an arm (largest row AD-C 19 v 8): evidence map only (MAP).
+GSE134576	AD-C	PBMC / leukocyte subsets (CD8 T cells)	MAP		3	4		NO-DONOR-ID	Evidence-map check 2026-12-30: fewer than 10 donors in an arm (largest row AD-C 3 v 4); same donors as GSE134578: evidence map only (MAP).
+GSE134578	AD-C	PBMC / leukocyte subsets (CD8 T cells)	MAP		3	4		NO-DONOR-ID	Evidence-map check 2026-12-30: fewer than 10 donors in an arm (largest row AD-C 3 v 4); same donors as GSE134576: evidence map only (MAP).
+GSE138851	SMK-CNC	whole blood	MAP		7	8		NO-DONOR-ID	Evidence-map check 2026-12-30: fewer than 10 donors in an arm (largest row SMK-CNC 7 v 8); CD8 T cells (not whole blood), 7 v 8: evidence map only (MAP).
+GSE138852	AD-C	entorhinal cortex	MAP		4	4			Evidence-map check 2026-12-30: fewer than 10 donors in an arm (largest row AD-C 4 v 4): evidence map only (MAP).
+GSE138867	SMK-CNC	whole blood	MAP		4	4		NO-DONOR-ID	Evidence-map check 2026-12-30: fewer than 10 donors in an arm (largest row SMK-CNC 4 v 4); single-cell PBMC (not whole blood), 4 v 4: evidence map only (MAP).
+GSE139384	AD-C	other or unstated	MAP		3	3		REPEAT	Evidence-map check 2026-12-30: fewer than 10 donors in an arm (largest row AD-C 3 v 3): evidence map only (MAP).
+GSE146393	SMK-CNC	PBMC / leukocyte subsets (CD8 T cells)	MAP		8	8		NO-DONOR-ID	Evidence-map check 2026-12-30: fewer than 10 donors in an arm (largest row SMK-CNC 8 v 8): evidence map only (MAP).
+GSE146560	SMK-CN	PBMC / leukocyte subsets (monocytes)	MAP		8	4	4 v 4	NO-DONOR-ID TEXT	Evidence-map check 2026-12-30: fewer than 10 donors in an arm (largest row SMK-CN 8 v 4): evidence map only (MAP).
+GSE146639	AD-C	parietal / occipital / cingulate / insula	MAP		8	6		REPEAT	Evidence-map check 2026-12-30: fewer than 10 donors in an arm (largest row AD-C 8 v 6): evidence map only (MAP).
+GSE147232	AD-C	plasma / serum (extracellular RNA)	MAP		5	5		NO-DONOR-ID	Evidence-map check 2026-12-30: fewer than 10 donors in an arm (largest row AD-C 5 v 5): evidence map only (MAP).
+GSE150696	AD-C	prefrontal / frontal cortex (dlpfc)	MAP		9	9		NO-DONOR-ID	Evidence-map check 2026-12-30: fewer than 10 donors in an arm (largest row AD-C 9 v 9): evidence map only (MAP).
+GSE15222	AD-C	cortex, region not stated	UNC		176	187		NO-DONOR-ID REGION-MIX	Evidence-map check 2026-12-30: Webster 2009 (AJHG): 176 late-onset AD v 188 controls with pathologic diagnosis (abstract). S2b had split the controls by region (temporal 138, frontal 40, other 9) while the AD samples have no region ('cortical tissue'), which left 176 v 6 in one row. Region of the AD samples to read in the paper (full text not reachable today); region is a confounder (REGION-MIX).
+GSE153284	AD-C	prefrontal / frontal cortex (frontal)	MAP		6	4		NO-DONOR-ID	Evidence-map check 2026-12-30: fewer than 10 donors in an arm (largest row AD-C 6 v 4): evidence map only (MAP).
+GSE153881	AD-C	plasma / serum (extracellular RNA)	MAP		5	5		NO-DONOR-ID	Evidence-map check 2026-12-30: fewer than 10 donors in an arm (largest row AD-C 5 v 5): evidence map only (MAP).
+GSE157239	AD-C	temporal cortex (temporal)	MAP		8	8		NO-DONOR-ID	Evidence-map check 2026-12-30: fewer than 10 donors in an arm (largest row AD-C 8 v 8): evidence map only (MAP).
+GSE157827	AD-C	prefrontal / frontal cortex (frontal)	MAP		12	9		NO-DONOR-ID	Evidence-map check 2026-12-30: fewer than 10 donors in an arm (largest row AD-C 12 v 9): evidence map only (MAP).
+GSE160769	SMK-CNC	plasma / serum (extracellular RNA)	MAP		12	6	0 v 6	NO-DONOR-ID	Evidence-map check 2026-12-30: fewer than 10 donors in an arm (largest row SMK-CNC 12 v 6): evidence map only (MAP).
+GSE161045	AD-C	striatum (caudate, putamen) (putamen)	MAP		4	4		NO-DONOR-ID	Evidence-map check 2026-12-30: fewer than 10 donors in an arm (largest row AD-C 4 v 4): evidence map only (MAP).
+GSE161199	AD-C	whole blood	MAP		6	11		NO-DONOR-ID	Evidence-map check 2026-12-30: fewer than 10 donors in an arm (largest row AD-C 6 v 11): evidence map only (MAP).
+GSE163577	AD-C	hippocampus (hippocampus)	MAP		9	8		NO-DONOR-ID	Evidence-map check 2026-12-30: fewer than 10 donors in an arm (largest row AD-C 9 v 8): evidence map only (MAP).
+GSE164332	AD-C	prefrontal / frontal cortex (frontal)	MAP		6	4		NO-DONOR-ID	Evidence-map check 2026-12-30: fewer than 10 donors in an arm (largest row AD-C 6 v 4): evidence map only (MAP).
+GSE167490	AD-C	prefrontal / frontal cortex (frontal)	MAP		10	7		NO-DONOR-ID AGE-GAP	Evidence-map check 2026-12-30: fewer than 10 donors in an arm (largest row AD-C 10 v 7); same donors as GSE167492: evidence map only (MAP).
+GSE167492	AD-C	prefrontal / frontal cortex (frontal)	MAP		3	4		NO-DONOR-ID	Evidence-map check 2026-12-30: fewer than 10 donors in an arm (largest row AD-C 3 v 4); same donors as GSE167490: evidence map only (MAP).
+GSE16759	AD-C	parietal / occipital / cingulate / insula (parietal)	MAP		4	4		NO-DONOR-ID	Evidence-map check 2026-12-30: fewer than 10 donors in an arm (largest row AD-C 4 v 4): evidence map only (MAP).
+GSE168522	AD-C	PBMC / leukocyte subsets (PBMC)	MAP		4	2		NO-DONOR-ID	Evidence-map check 2026-12-30: fewer than 10 donors in an arm (largest row AD-C 4 v 2): evidence map only (MAP).
+GSE168813	AD-C	whole blood	MAP		5	10		NO-DONOR-ID	Evidence-map check 2026-12-30: fewer than 10 donors in an arm (largest row AD-C 5 v 10): evidence map only (MAP).
+GSE173954	AD-C	hippocampus (hippocampus)	MAP		8	10		NO-DONOR-ID	Evidence-map check 2026-12-30: fewer than 10 donors in an arm (largest row AD-C 8 v 10); same donors as GSE173955: evidence map only (MAP).
+GSE173955	AD-C	hippocampus (hippocampus)	MAP		8	10		NO-DONOR-ID	Evidence-map check 2026-12-30: fewer than 10 donors in an arm (largest row AD-C 8 v 10); same donors as GSE173954: evidence map only (MAP).
+GSE181279	AD-C	PBMC / leukocyte subsets (PBMC)	MAP		9	6		NO-DONOR-ID	Evidence-map check 2026-12-30: fewer than 10 donors in an arm (largest row AD-C 9 v 6): evidence map only (MAP).
+GSE181804	SMK-CN	hippocampus (hippocampus)	MAP		15	5	5 v 4	NO-DONOR-ID	Evidence-map check 2026-12-30: fewer than 10 donors in an arm (largest row SMK-CN 15 v 5); 8-region alcohol study (GSE181982 group); smoking within controls 5 v 4: evidence map only (MAP).
+GSE181813	SMK-CN	cerebellum (cerebellum)	MAP		15	5	5 v 4	NO-DONOR-ID	Evidence-map check 2026-12-30: fewer than 10 donors in an arm (largest row SMK-CN 15 v 5); 8-region alcohol study (GSE181982 group): evidence map only (MAP).
+GSE181981	SMK-CN	amygdala (amygdala)	MAP		15	5	5 v 4	NO-DONOR-ID	Evidence-map check 2026-12-30: fewer than 10 donors in an arm (largest row SMK-CN 15 v 5); 8-region alcohol study (GSE181982 group): evidence map only (MAP).
+GSE182173	SMK-CN	prefrontal / frontal cortex (frontal)	MAP		15	5	5 v 4	NO-DONOR-ID	Evidence-map check 2026-12-30: fewer than 10 donors in an arm (largest row SMK-CN 15 v 5); 8-region alcohol study (GSE181982 group): evidence map only (MAP).
+GSE182223	SMK-CN	nucleus accumbens (nucleus accumbens)	MAP		15	5	5 v 4	NO-DONOR-ID	Evidence-map check 2026-12-30: fewer than 10 donors in an arm (largest row SMK-CN 15 v 5); 8-region alcohol study (GSE181982 group): evidence map only (MAP).
+GSE182440	SMK-CN	striatum (caudate, putamen) (putamen)	MAP		15	5	5 v 4	NO-DONOR-ID	Evidence-map check 2026-12-30: fewer than 10 donors in an arm (largest row SMK-CN 15 v 5); 8-region alcohol study (GSE181982 group): evidence map only (MAP).
+GSE18309	AD-C	PBMC / leukocyte subsets (PBMC)	MAP		3	3			Evidence-map check 2026-12-30: fewer than 10 donors in an arm (largest row AD-C 3 v 3): evidence map only (MAP).
+GSE185909	AD-C	prefrontal / frontal cortex (frontal)	MAP		17	8		NO-DONOR-ID	Evidence-map check 2026-12-30: fewer than 10 donors in an arm (largest row AD-C 17 v 8): evidence map only (MAP).
+GSE188545	AD-C	temporal cortex (temporal)	MAP		6	6		NO-DONOR-ID	Evidence-map check 2026-12-30: fewer than 10 donors in an arm (largest row AD-C 6 v 6): evidence map only (MAP).
+GSE190251	SMK-CNC	plasma / serum (extracellular RNA)	MAP		2	6	0 v 4	NO-DONOR-ID	Evidence-map check 2026-12-30: fewer than 10 donors in an arm (largest row SMK-CNC 2 v 6): evidence map only (MAP).
+GSE193391	AD-C	prefrontal / frontal cortex (dlpfc)	MAP		8	8		NO-DONOR-ID	Evidence-map check 2026-12-30: fewer than 10 donors in an arm (largest row AD-C 8 v 8): evidence map only (MAP).
+GSE193438	AD-C	VTA / midbrain / substantia nigra	MAP		4	4		NO-DONOR-ID	Evidence-map check 2026-12-30: fewer than 10 donors in an arm (largest row AD-C 4 v 4): evidence map only (MAP).
+GSE195872	AD-C	prefrontal / frontal cortex (frontal)	MAP		4	5		NO-DONOR-ID	Evidence-map check 2026-12-30: fewer than 10 donors in an arm (largest row AD-C 4 v 5): evidence map only (MAP).
+GSE197505	AD-C	prefrontal / frontal cortex (frontal)	MAP		8	10		NO-DONOR-ID	Evidence-map check 2026-12-30: fewer than 10 donors in an arm (largest row AD-C 8 v 10): evidence map only (MAP).
+GSE203206	AD-C	parietal / occipital / cingulate / insula (occipital)	MAP		39	8		NO-DONOR-ID	Evidence-map check 2026-12-30: fewer than 10 donors in an arm (largest row AD-C 39 v 8): evidence map only (MAP).
+GSE203408			EXCL	HX03					Evidence-map check 2026-12-30: PBMC treated in vitro with curcumin nanocages.
+GSE207821	AD-C	other or unstated	MAP		5	15		NO-DONOR-ID	Evidence-map check 2026-12-30: fewer than 10 donors in an arm (largest row AD-C 5 v 15): evidence map only (MAP).
+GSE213610	AD-C	hippocampus	MAP		8	4		NO-DONOR-ID	Evidence-map check 2026-12-30: fewer than 10 donors in an arm (largest row AD-C 8 v 4): evidence map only (MAP).
+GSE216918	AD-C	PBMC / leukocyte subsets (monocytes)	MAP		2	2		NO-DONOR-ID AGE-GAP	Evidence-map check 2026-12-30: fewer than 10 donors in an arm (largest row AD-C 2 v 2): evidence map only (MAP).
+GSE220442	AD-C	other or unstated	MAP		3	3		NO-DONOR-ID	Evidence-map check 2026-12-30: fewer than 10 donors in an arm (largest row AD-C 3 v 3): evidence map only (MAP).
+GSE222494	AD-C	prefrontal / frontal cortex	MAP		16	8		REPEAT	Evidence-map check 2026-12-30: fewer than 10 donors in an arm (largest row AD-C 16 v 8); same donors as GSE222495: evidence map only (MAP).
+GSE222495	AD-C	prefrontal / frontal cortex	MAP		16	8		REPEAT	Evidence-map check 2026-12-30: fewer than 10 donors in an arm (largest row AD-C 16 v 8); same donors as GSE222494: evidence map only (MAP).
+GSE224443	AD-C	whole blood	MAP		7	4		NO-DONOR-ID	Evidence-map check 2026-12-30: fewer than 10 donors in an arm (largest row AD-C 7 v 4): evidence map only (MAP).
+GSE226663	AD-C	temporal cortex	MAP		2	6		AGE-GAP	Evidence-map check 2026-12-30: fewer than 10 donors in an arm (largest row AD-C 2 v 6): evidence map only (MAP).
+GSE255952	SMK-CNC	PBMC / leukocyte subsets (B cells)	MAP		4	7		REPEAT	Evidence-map check 2026-12-30: fewer than 10 donors in an arm (largest row SMK-CNC 4 v 7): evidence map only (MAP).
+GSE268075			EXCL	HX09					Evidence-map check 2026-12-30: DNA methylation array.
+GSE269906	AD-C	other or unstated	MAP		6	6		NO-DONOR-ID	Evidence-map check 2026-12-30: fewer than 10 donors in an arm (largest row AD-C 6 v 6): evidence map only (MAP).
+GSE272973	SMK-CNC	PBMC / leukocyte subsets (B cells)	MAP		1	2		REPEAT AGE-GAP	Evidence-map check 2026-12-30: fewer than 10 donors in an arm (largest row SMK-CNC 1 v 2): evidence map only (MAP).
+GSE27606	SMK-CN	PBMC / leukocyte subsets (PBMC)	MAP		2	2	2 v 2	NO-DONOR-ID AGE-GAP	Evidence-map check 2026-12-30: fewer than 10 donors in an arm (largest row SMK-CN 2 v 2): evidence map only (MAP).
+GSE280268	AD-C	VTA / midbrain / substantia nigra	MAP		6	6		NO-DONOR-ID	Evidence-map check 2026-12-30: fewer than 10 donors in an arm (largest row AD-C 6 v 6): evidence map only (MAP).
+GSE284141	AD-C	other or unstated	MAP		4	4		NO-DONOR-ID	Evidence-map check 2026-12-30: fewer than 10 donors in an arm (largest row AD-C 4 v 4): evidence map only (MAP).
+GSE285831	AD-C	prefrontal / frontal cortex (dlpfc)	MAP		7	8		NO-DONOR-ID	Evidence-map check 2026-12-30: fewer than 10 donors in an arm (largest row AD-C 7 v 8): evidence map only (MAP).
+GSE288917			EXCL	HX03					Evidence-map check 2026-12-30: neural stem cells derived in culture.
+GSE296695	AD-C	temporal cortex (temporal)	MAP		5	5		NO-DONOR-ID	Evidence-map check 2026-12-30: fewer than 10 donors in an arm (largest row AD-C 5 v 5): evidence map only (MAP).
+GSE300433	AD-C	striatum (caudate, putamen) (caudate)	MAP		27	6		NO-DONOR-ID	Evidence-map check 2026-12-30: fewer than 10 donors in an arm (largest row AD-C 27 v 6): evidence map only (MAP).
+GSE303823	AD-C	other or unstated	MAP		4	4		NO-DONOR-ID	Evidence-map check 2026-12-30: fewer than 10 donors in an arm (largest row AD-C 4 v 4): evidence map only (MAP).
+GSE303974	AD-C	whole blood	MAP		2	2		NO-DONOR-ID	Evidence-map check 2026-12-30: fewer than 10 donors in an arm (largest row AD-C 2 v 2): evidence map only (MAP).
+GSE305454	AD-C	other or unstated	MAP		6	6		NO-DONOR-ID	Evidence-map check 2026-12-30: fewer than 10 donors in an arm (largest row AD-C 6 v 6): evidence map only (MAP).
+GSE309036	AD-C	temporal cortex (temporal)	MAP		10	9		NO-DONOR-ID	Evidence-map check 2026-12-30: fewer than 10 donors in an arm (largest row AD-C 10 v 9): evidence map only (MAP).
+GSE316096	AD-C	PBMC / leukocyte subsets (PBMC)	MAP		9	9		NO-DONOR-ID	Evidence-map check 2026-12-30: fewer than 10 donors in an arm (largest row AD-C 9 v 9): evidence map only (MAP).
+GSE318560	AD-C	hippocampus (hippocampus)	MAP		6	5		NO-DONOR-ID	Evidence-map check 2026-12-30: fewer than 10 donors in an arm (largest row AD-C 6 v 5): evidence map only (MAP).
+GSE325391	AD-C	hippocampus (dentate gyrus)	MAP		12	6		NO-DONOR-ID	Evidence-map check 2026-12-30: fewer than 10 donors in an arm (largest row AD-C 12 v 6): evidence map only (MAP).
+GSE32645	AD-C	other or unstated	MAP		3	3		NO-DONOR-ID	Evidence-map check 2026-12-30: fewer than 10 donors in an arm (largest row AD-C 3 v 3): evidence map only (MAP).
+GSE328648	AD-C	temporal cortex (temporal)	MAP		3	4		NO-DONOR-ID	Evidence-map check 2026-12-30: fewer than 10 donors in an arm (largest row AD-C 3 v 4): evidence map only (MAP).
+GSE332610	AD-C	hippocampus (hippocampus)	MAP		4	4		NO-DONOR-ID AGE-GAP	Evidence-map check 2026-12-30: fewer than 10 donors in an arm (largest row AD-C 4 v 4): evidence map only (MAP).
+GSE335667	AD-C	temporal cortex (temporal)	MAP		5	5		NO-DONOR-ID	Evidence-map check 2026-12-30: fewer than 10 donors in an arm (largest row AD-C 5 v 5): evidence map only (MAP).
+GSE350921	AD-C	prefrontal / frontal cortex (frontal)	MAP		12	7		NO-DONOR-ID	Evidence-map check 2026-12-30: fewer than 10 donors in an arm (largest row AD-C 12 v 7): evidence map only (MAP).
+GSE37263	AD-C	other or unstated	MAP		8	8		NO-DONOR-ID	Evidence-map check 2026-12-30: fewer than 10 donors in an arm (largest row AD-C 8 v 8); same donors as GSE37264: evidence map only (MAP).
+GSE37264	AD-C	other or unstated	MAP		8	8		NO-DONOR-ID	Evidence-map check 2026-12-30: fewer than 10 donors in an arm (largest row AD-C 8 v 8); same donors as GSE37263: evidence map only (MAP).
+GSE45329	SMK-CNC	PBMC / leukocyte subsets (PBMC)	MAP		6	101		NO-DONOR-ID YESNO	Evidence-map check 2026-12-30: fewer than 10 donors in an arm (largest row SMK-CNC 6 v 101): evidence map only (MAP).
+GSE46131	AD-C	temporal cortex (temporal)	MAP		6	2		NO-DONOR-ID	Evidence-map check 2026-12-30: fewer than 10 donors in an arm (largest row AD-C 6 v 2): evidence map only (MAP).
+GSE4806	SMK-CNC	PBMC / leukocyte subsets (T cells)	MAP		4	2	1 v 2	NO-DONOR-ID TEXT	Evidence-map check 2026-12-30: fewer than 10 donors in an arm (largest row SMK-CNC 4 v 2): evidence map only (MAP).
+GSE52319	SMK-CNC	PBMC / leukocyte subsets (monocytes)	MAP		7	73	5 v 42	REPEAT	Evidence-map check 2026-12-30: fewer than 10 donors in an arm (largest row SMK-CNC 7 v 73): evidence map only (MAP).
+GSE53695			EXCL	HX09					Evidence-map check 2026-12-30: HITS-CLIP (RNA-protein binding), not expression.
+GSE53697	AD-C	other or unstated	MAP		9	8		NO-DONOR-ID	Evidence-map check 2026-12-30: fewer than 10 donors in an arm (largest row AD-C 9 v 8): evidence map only (MAP).
+GSE55762	SMK-CNC	PBMC / leukocyte subsets (PBMC)	MAP		4	118		NO-DONOR-ID YESNO	Evidence-map check 2026-12-30: fewer than 10 donors in an arm (largest row SMK-CNC 4 v 118): evidence map only (MAP).
+GSE57152	AD-C	temporal cortex (superior temporal)	MAP		7	14		NO-DONOR-ID	Evidence-map check 2026-12-30: fewer than 10 donors in an arm (largest row AD-C 7 v 14): evidence map only (MAP).
+GSE60424	SMK-CNC	PBMC / leukocyte subsets (B cells)	MAP		2	4		AGE-GAP	Evidence-map check 2026-12-30: fewer than 10 donors in an arm (largest row SMK-CNC 2 v 4): evidence map only (MAP).
+GSE67333	AD-C	hippocampus (hippocampus)	MAP		4	4		NO-DONOR-ID	Evidence-map check 2026-12-30: fewer than 10 donors in an arm (largest row AD-C 4 v 4): evidence map only (MAP).
+GSE93885	AD-C	other or unstated	MAP		14	4		NO-DONOR-ID	Evidence-map check 2026-12-30: fewer than 10 donors in an arm (largest row AD-C 14 v 4): evidence map only (MAP).
+GSE97760	AD-C	whole blood	MAP		9	10		NO-DONOR-ID	Evidence-map check 2026-12-30: fewer than 10 donors in an arm (largest row AD-C 9 v 10): evidence map only (MAP).

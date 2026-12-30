@@ -161,6 +161,7 @@ AD-C	cingulate cortex	brain	bulk	GSE261050	GSE261050	INCL	34	11		11	no	CHECK-DEF
 SMK-CNC	cingulate cortex	brain	bulk	GSE102556	GSE102556	UNC	13	11	about 7 v 8 per region (controls)	7	no	NO-DONOR-ID SMK-INT STUDYFOCUS	U	D or T only through the within-control or adjusted contrast (about 7 v 8 per region (controls))	bulk	S2b (subgenual cingulate, Cg25)
 SMK-CNC	cingulate cortex	brain	bulk	GSE68559	GSE68559	UNC	4	3		3	no	NO-DONOR-ID	U		bulk	S2b (BA24)
 AD-C	cortex, region not stated	brain	bulk	GSE138261	GSE138261	INCL	31	33		31	yes		D		bulk	hand
+AD-C	cortex, region not stated	brain	bulk	GSE15222	GSE15222	UNC	176	187		176	no	NO-DONOR-ID NOT-OPEN REGION-MIX	U		bulk	hand (evidence-map check; S2b region split corrected)
 AD-C	cortex, region not stated	brain	bulk	GSE218203	GSE218203	UNC	43	118		43	no	CHECK-ASSAY REPEAT	U		bulk	hand
 AD-C	cortex, region not stated	brain	bulk	GSE266459	GSE266459	UNC	12	12		12	no	REPEAT	U		bulk	hand
 AD-C	cortex, region not stated	brain	miRNA (M1)	GSE276756 / GSE276898	GSE276898	INCL	27	14		14	no	M1	D		miRNA / small RNA	hand

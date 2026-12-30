@@ -28,19 +28,18 @@ Screen 1 (title, summary, record metadata)	excluded	35212	HX01 15192; HX02 13878
 Screen 1 (title, summary, record metadata)	linked to another record (LINK)	181	
 Screen 1 (title, summary, record metadata)	controlled access: sought, not retrieved (PEND)	482	dbGaP 233; EGA 176; Synapse 67; BioProject (NGDC) 3; CNGBdb 2; BioProject 1
 Screen 1 (title, summary, record metadata)	passed to Screen 2 (INCL + UNC)	353	INCL 302, UNC 51
-Screen 2 (sample metadata)	hand review: UNC	115	
-Screen 2 (sample metadata)	evidence map only: cohorts of 2 to 9 donors per arm (not hand-reviewed)	109	
+Screen 2 (sample metadata)	hand review: MAP	120	
+Screen 2 (sample metadata)	hand review: UNC	116	
 Screen 2 (sample metadata)	hand review: INCL	82	
 Screen 2 (sample metadata)	hand review: LINK	25	
-Screen 2 (sample metadata)	hand review: MAP	18	
-Screen 2 (sample metadata)	hand review: EXCL	2	HX04 1; HX02 1
+Screen 2 (sample metadata)	hand review: EXCL	8	HX04 1; HX03 4; HX02 1; HX09 2
 Screen 2 (sample metadata)	duplicate (ArrayExpress copy of a GEO series)	1	
 Screen 2 (sample metadata)	added by hand at Screen 3	1	
-Screen 3 (papers and files)	records assessed	198	
+Screen 3 (papers and files)	records assessed	199	
 Screen 3 (papers and files)	records INCL	93	
-Screen 3 (papers and files)	records UNC	105	
+Screen 3 (papers and files)	records UNC	106	
 Screen 3 (papers and files)	records EXCL	0	
 Included	records included (INCL)	93	
 Included	independence groups with an INCL smoking cell	27	
 Included	independence groups with an INCL AD cell	50	
-Included	records still uncertain (UNC, to resolve in P3)	105	
+Included	records still uncertain (UNC, to resolve in P3)	106	

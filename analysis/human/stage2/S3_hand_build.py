@@ -173,6 +173,8 @@ O = {
      ss="psychological autopsy (next of kin): smoking history recorded", note="Screen 3: groups found (27 v 14), but the per-sample labels are not in the record: kept UNC until they are matched. S1 control (DLPFC)."),
  ("GSE336954", "*"): dict(decision="INCL", dc="DSM-IV consensus diagnoses: AUD v controls; tobacco use per donor in Supplementary Data 1",
      note="Screen 3: labels in the sample titles; tobacco use per donor is in the supplement (to read in P3). S1 control, single-nucleus."),
+ ("GSE15222", "*"): dict(dc="confirmed pathologic diagnosis of late-onset AD; controls neuropathologically normal (abstract; full text not reachable on 2026-12-30)",
+     note="Screen 3: paper found (Webster 2009, PMC2667989), 176 AD v 188 controls; the AD samples have no region in GEO while the controls are mostly temporal (138) and frontal (40) cortex: kept UNC until the regions are read (REGION-MIX). Controls include the Myers 2007 normal-brain series (BANK)."),
 }
 NEW = [dict(id="GSE62699", cell="SMK-CN", region="nucleus accumbens", decision="UNC", code="", donors_A="42", donors_B="18", within_controls="20 v 7",
             flags="STUDYFOCUS BANK SUPP-LABELS", ss="not stated (NSW Brain Tissue Resource Centre records)",

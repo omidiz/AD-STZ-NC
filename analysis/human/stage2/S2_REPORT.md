@@ -14,7 +14,7 @@ GSE80696, an AD pathology cohort in the nucleus accumbens (NIA-Reagan scores for
 
 - **Records:**
   - 36228 unique dataset records were screened, from 22 search routes.
-  - 93 records are included (INCL) and 105 are uncertain (UNC).
+  - 93 records are included (INCL) and 106 are uncertain (UNC).
   - The included records form 27 independent smoking groups and 50 independent AD groups.
   - 482 controlled-access records (dbGaP, EGA, Synapse, GSA-Human, CNGBdb) are listed for access requests.
 - **Gate (protocol 5.3), bulk mRNA, counted in independence groups:**
@@ -61,12 +61,12 @@ Diagram: `S2_prisma.svg`. Counts: `S2_prisma.tsv` (sheet PRISMA of the workbook)
 | Linked to another record (LINK; mostly copies and BioProjects of GEO series) | 181 |
 | Controlled access, sought but not retrieved (PEND) | 482 (dbGaP 233, EGA 176, Synapse 67, GSA-Human 3, CNGBdb 2, dbGaP through a BioProject 1) |
 | **Passed to Screen 2** | **353** (INCL 302, UNC 51) |
-| Evidence map only: cohorts of 2 to 9 donors per arm, not hand-reviewed / hand-reviewed (MAP) | 109 / 18 |
-| Screen 2 hand review: LINK / EXCL / duplicate | 25 / 2 / 1 |
-| **Assessed at Screen 3** | **198** (Screen 2 INCL 82, UNC 115; added by hand 1) |
+| Evidence map only (MAP: eligible, fewer than 10 donors in an arm; all hand-checked) | 120 |
+| Screen 2 hand review: LINK / EXCL / duplicate | 25 / 8 (HX03 4, HX09 2, HX02 1, HX04 1) / 1 |
+| **Assessed at Screen 3** | **199** (Screen 2 INCL 82, UNC 116; added by hand 1) |
 | Excluded at Screen 3 | 0 |
 | **Included (INCL)** | **93** records (3 of them S1 controls) |
-| Uncertain (UNC, to resolve in P3) | 105 records |
+| Uncertain (UNC, to resolve in P3) | 106 records |
 
 ## 4. Inventory (records, then independence groups)
 
@@ -79,7 +79,7 @@ Bulk mRNA unless stated. INCL / UNC.
 | SMK-CF (current v former) | — | 3 (2) / 1 (1) | — |
 | SMK-EN (ever v never) | — | 2 (2) / 12 (12); serum (extracellular RNA) 0 / 1 | blood 0 / 4 |
 | SMK-INT (cessation trial) | — | 1 (1) / 0 | blood 1 / 0 |
-| AD-C (AD v controls) | 25 (23) / 5 (5) | 8 (8) / 4 (4) | blood 8 / 2; brain 2 / 2 |
+| AD-C (AD v controls) | 25 (23) / 6 (6) | 8 (8) / 4 (4) | blood 8 / 2; brain 2 / 2 |
 | AD-MCI | — | 1 (1) / 0 | blood 2 / 0 |
 | AD-PATH (pathology stage) | 6 (6) / 1 (1) | — | — |
 
@@ -160,7 +160,7 @@ Full table: `S2_gate.tsv`.
 
 ## 7. Independence groups
 
-162 groups for 197 records (`S2_groups.tsv`). Two accessions are not two cohorts (protocol 5.4).
+163 groups for 198 records (`S2_groups.tsv`). Two accessions are not two cohorts (protocol 5.4).
 
 **Hand groups with a reason**
 
@@ -221,6 +221,11 @@ Full table: `S2_gate.tsv`.
 - **SRA projects ignored hand decisions** in `S2_screen1.py`, and passed any project with a cohort row, even one with DNA data only.
   Both are fixed: hand decisions now apply to SRA projects, and the SRA rule has the same data-kind check as GEO. Three DNA projects
   (PRJNA217892, PRJNA422489, PRJEB45628) had been INCL; they are EXCL HX09 now.
+- **S2b split one AD cohort by region.** When a series has no donor ID, S2b splits its rows by brain region (so that one row holds
+  one sample per donor). In GSE15222 (Webster 2009) the AD samples have no region while the controls do (temporal 138, frontal 40,
+  other 9), so the split left 176 AD v 6 controls and the record fell into the evidence map. It is now a Screen 2 UNC record
+  (176 v 188, flag REGION-MIX). A check of every record found no other case: the other split rows are the same donors in several
+  regions or cell types, as intended.
 - **`S2_screen1_hand.tsv` had two rows for 52 records**: an early UNC row and a later decision. The later row was the one applied; the
   early rows are removed.
 
@@ -268,12 +273,12 @@ sent on, in `S2_screen2_hand.tsv`. The record, its sample fields (S2b) and, wher
 ## 11. Still open before stage 2 closes
 
 1. **Done on 2026-12-30:** the hand screening, Kaggle round 5 and the Screen 3 decisions of the added records.
-2. **The 109 evidence-map records** (2 to 9 donors per arm): a short hand check before the SAP lock. They are eligible (protocol 6.1)
-   but low priority.
+2. **Done on 2026-12-30: the hand check of the 109 evidence-map records.** 102 stay in the evidence map (MAP), 6 are excluded (iPSC or
+   cell models, an in-vitro treatment, a methylation array, HITS-CLIP) and 1 goes on: GSE15222 (see section 9).
 3. **Access requests:** a decision on ROSMAP and on the three new candidates (section 8), and a title check of the PEND list for other
    cohorts with smoking per donor. Two CNGBdb records (CNP0005077, CNP0006908) need a browser check of their sample tables and access.
 4. **In P3:**
-   - resolve the 105 UNC records (19 lack a smoking definition: CHECK-DEF);
+   - resolve the 106 UNC records (19 lack a smoking definition: CHECK-DEF; GSE15222 needs the regions of its AD samples);
    - check the BANK overlaps with donor tuples and, after download, with expression-based duplicate checks;
    - fix the roles in the SAP.
 
