@@ -1,0 +1,22 @@
+  get GSE15289_raw.txt
+  get GSE15289_series_matrix.txt.gz
+GSE15289: 2 files
+GSE15289 method abi_quantile (2026-12-30 12:29:03 UTC) 
+series matrix: 1 file(s), 286 samples; platforms GPL2986 
+--- GSE15289_raw.txt (74.7 MB): first lines 
+  ProbeID	NWbAB_ 1	NWbAB_ 2	NWbAB_ 3	NWbAB_ 4	NWbAB_ 5	NWbAB_ 6	NWbAB_ 7	NWbAB_ 8	NWbAB_ 9	NWbAB_ 10	NWbAB_ 11	NWbAB_ 12	NWbAB_ 13	NWbAB_ 14	NWbAB_ 15	NWbAB_ 16	NWbAB_ 17	NWbAB_ 18	NWbAB_ 19	NWbAB_ 20	NWbAB_ 21	NWbAB_ 22	NWbAB_ 23	NWbAB_ 24	NWbAB_ 25	NWbAB_ 26	NWbAB_ 27	NWbAB_ 28	NWbAB_ 29	NWbAB_ 30	NWbAB_ 31	NWbAB_ 32	NWbAB_ 33	NWbAB_ 34	NWbAB_ 35	NWbAB_ 36	NWbAB_ 37	NWbAB_ 38	NWbAB_ 39	NWbAB_ 40	N 
+  100002	28627.56	22229.46	13209.15	39107.19	16292.16	10675.02	9062.32	11219.24	22133.95	23834.75	23270.23	25772.13	14672.68	14462.13	22218.42	33124.45	14617.85	21191.69	19711.91	14421.55	16088.88	22961.93	26388.47	21678.03	36724.08	26737.66	22268.63	13258.84	21004.49	30767.22	26466.75	32414.39	24873.82	29165.85	16240.04	18917.33	13458.52	21642.68	22109.08	15096.58	36290.98	27212.82	24925.15	23632.2 
+  100003	70.17	73.11	86.9	235.03	220.69	150.98	55.37	132.83	98.74	95.02	95.42	85.96	127.36	145.8	188.62	232.38	394.45	201.56	143.19	238.96	272.97	286.31	205.51	248.02	194.12	296.52	118.06	266.66	211.35	127.12	157.1	289.44	194.48	102.99	242.6	675.82	121.63	176.26	163.24	151.34	183.79	230.14	250.46	221.98	213.93	108.52	101.43	1023.25	328.77	356.7	188.88	257.38	351.68	190.55	375.24	275.93	501.96	714.84 
+file columns: 305; id column 'ProbeID'; numeric 304 (detection 0, values 304) 
+log2 + quantile 
+columns matched to GSM: 286 of 304; unmatched e.g. NWbAB_ 1, NWbAB_ 2, NWbAB_ 3, NWbAB_ 4, NWbAB_ 5 
+GPL2986: symbols from column 'Gene Symbol' (32310 of 32878 rows) 
+features with a symbol: 32310 of 32878 
+sex check: metadata sex for 0 samples; mismatches 0 
+PCA on the 2000 most variable features (label-free): variance explained PC1-5 9.5 7.6 6.2 4.1 2.8 % 
+correlation outliers (flag only, no removal): 1 
+panel blood: genes found 5; median score 0.01 
+panel brain: genes found 2; median score 0.05 
+panel choroid_plexus: genes found 2; median score 0.07 
+panel ieg: genes found 7; median score 0 
+written: 32878 features x 286 samples (log2) 

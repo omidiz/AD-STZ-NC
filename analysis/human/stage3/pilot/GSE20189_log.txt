@@ -1,0 +1,4 @@
+GSE20189 method affy_rma (2026-12-30 12:28:55 UTC) 
+series matrix: 1 file(s), 162 samples; platforms GPL571 
+RAW.tar: 162 files; types CEL.gz 
+CEL array types: HG-U133A_2 162 

@@ -1,0 +1,14 @@
+  get GSE23323_RAW.tar
+  get GSE23323_series_matrix.txt.gz
+GSE23323: 2 files
+GSE23323 method agilent1 (2026-12-30 12:28:52 UTC) 
+series matrix: 1 file(s), 44 samples; platforms GPL6480 
+RAW.tar: 88 files; types txt.gz 
+--- GSM572478_12956-B_pp-2_S_532.txt.gz (4.4 MB): first lines 
+  Begin Header 
+  	version	7.0.0 
+  	Date	Wed Jan 03 16:56:05 CET 2007 
+Error in readGenericHeader(fullname, columns = columns, sep = sep) : 
+  Specified column headings not found in file
+Calls: read.maimages -> readGenericHeader
+Execution halted
