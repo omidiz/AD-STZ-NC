@@ -1,0 +1,46 @@
+S3 paper audit: 313 records, mode shard
+  1/32 E-GEOD-28146: 1 papers, status ok
+  2/32 E-MTAB-11222: 2 papers, status ok
+  3/32 E-MTAB-16535: 1 papers, status ok
+  4/32 GSE106520: 2 papers, status ok
+  5/32 GSE136243: 1 papers, status ok
+/usr/local/lib/python3.13/dist-packages/openpyxl/worksheet/_reader.py:329: UserWarning: Unknown extension is not supported and will be removed
+  warn(msg)
+/usr/local/lib/python3.13/dist-packages/openpyxl/worksheet/_reader.py:329: UserWarning: Unknown extension is not supported and will be removed
+  warn(msg)
+  6/32 GSE140841: 0 papers, status ok
+/usr/local/lib/python3.13/dist-packages/openpyxl/worksheet/_reader.py:329: UserWarning: Unknown extension is not supported and will be removed
+  warn(msg)
+  7/32 GSE119533: 1 papers, status ok
+  8/32 GSE153104: 1 papers, status ok
+  9/32 GSE161045: 1 papers, status ok
+  10/32 GSE12685: 1 papers, status ok
+  11/32 GSE181982: 1 papers, status ok
+  12/32 GSE16759: 1 papers, status ok
+  13/32 GSE188232: 2 papers, status ok
+  14/32 GSE180081: 2 papers, status ok
+  15/32 GSE215789: 1 papers, status ok
+  16/32 GSE233844: 1 papers, status ok
+  17/32 GSE203206: 1 papers, status ok
+  18/32 GSE223043: 1 papers, status ok
+  19/32 E-MTAB-6666: 2 papers, status ok
+  20/32 GSE248422: 1 papers, status ok
+  21/32 GSE272973: 1 papers, status ok
+  22/32 GSE303974: 1 papers, status ok
+  23/32 GSE332610: 0 papers, status ok
+  24/32 GSE354056: 1 papers, status ok
+  25/32 GSE45847: 1 papers, status ok
+  26/32 GSE316096: 1 papers, status ok
+  27/32 GSE285831: 2 papers, status ok
+  28/32 GSE73408: 1 papers, status ok
+/usr/local/lib/python3.13/dist-packages/openpyxl/worksheet/_reader.py:329: UserWarning: Unknown extension is not supported and will be removed
+  warn(msg)
+  29/32 GSE63061: 1 papers, status ok
+  30/32 GSE97810: 1 papers, status ok
+/usr/local/lib/python3.13/dist-packages/openpyxl/worksheet/_reader.py:329: UserWarning: Unknown extension is not supported and will be removed
+  warn(msg)
+  31/32 GSE261817: 2 papers, status ok
+/usr/local/lib/python3.13/dist-packages/openpyxl/worksheet/_reader.py:329: UserWarning: Unknown extension is not supported and will be removed
+  warn(msg)
+  32/32 GSE53699: 1 papers, status ok
+shard 1 of 10: 32 records written
