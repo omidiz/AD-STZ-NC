@@ -249,3 +249,4 @@ GSE314342	EXCL	HX03	perturb-seq of CD4 T cells
 E-MTAB-11106	EXCL	HX01	mouse N2A cell-line exosomes
 GSE90871	EXCL	HX04	fetal brain; maternal smoking exposure in utero
 GSE253603	UNC		plasma exosomal miRNA of exclusive e-cigarette users v non-users (vaping = exposure_other); check for a cigarette-smoker arm
+GSE62699	UNC		Screen 3 (2026-12-30): NAc of alcohol cases and controls; per-donor smoking only in supplementary Table S10 (Yes 42 / No 18 / Ex 7 / Unknown 15), to be linked to the GEO samples; also S1 (alcohol). Its AD rows were a false call (alcohol dependence)

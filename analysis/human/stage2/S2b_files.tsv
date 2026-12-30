@@ -93,7 +93,6 @@ E-GEOD-7127	63	0					ok
 E-GEOD-8977	22	0					ok
 E-HCAD-35	0	0					ok
 E-MTAB-11222	9	0					ok
-E-MTAB-16535	149	0					ok
 E-MTAB-8065	50	0					ok
 E-PROT-108	0	0					ok
 E-PROT-32	0	0					ok
@@ -685,3 +684,35 @@ GSE65403	100	0	normalized(1)	GSE65403_non-normalized.txt.gz		GSE65403_series_mat
 GSE69683	498	0	archive(1); other(1)	GSE69683_RAW.tar; filelist.txt	CEL(498)	GSE69683_series_matrix.txt.gz: 498 samples x 54715 lines	ok
 GSE84422	2004	0	archive(1); other(1)	GSE84422_RAW.tar; filelist.txt	CEL(2004)	GSE84422-GPL570_series_matrix.txt.gz: 102 samples x 54613 lines; GSE84422-GPL96_series_matrix.txt.gz: 951 samples x 22283 lines; GSE84422-GPL97_series_matrix.txt.gz: 951 samples x 22645 lines	ok
 GSE97474	2714	2714	archive(1); other(1)	GSE97474_RAW.tar; filelist.txt	other(2714)	GSE97474_series_matrix.txt.gz: 2714 samples x 0 lines	ok
+E-ATMX-26	0	0					ok
+E-GEOD-10255	161	0					ok
+E-GEOD-11121	200	0					ok
+E-GEOD-13070	364	0					ok
+E-GEOD-14383	36	0					ok
+E-GEOD-15757	9	0					ok
+E-GEOD-18670	24	0					ok
+E-GEOD-20232	0	0					ok
+E-GEOD-21935	42	0					ok
+E-GEOD-24940	0	0					ok
+E-GEOD-30219	296	0					ok
+E-GEOD-3307	242	0					ok
+E-GEOD-3494	502	0					ok
+E-GEOD-3910	70	0					ok
+E-GEOD-41038	15	0					ok
+E-GEOD-44672	41	0					ok
+E-GEOD-49262	0	0					ok
+E-GEOD-5281	161	0					ok
+E-GEOD-54853	0	0					ok
+E-GEOD-6044	47	0					ok
+E-GEOD-6532	741	0					ok
+E-GEOD-7307	677	0					ok
+E-GEOD-9217	0	0					ok
+E-MARS-3	14	0					ok
+E-MTAB-11279	30	0					ok
+E-MTAB-2325	41	0					ok
+E-MTAB-8283	15	0					ok
+E-PROT-109	0	0					ok
+E-PROT-33	0	0					ok
+E-PROT-45	0	0					ok
+E-PROT-63	0	0					ok
+GSE62699	72	0	archive(1); other(1)	GSE62699_RAW.tar; filelist.txt	CEL(72)	GSE62699-GPL16384_series_matrix.txt.gz: 36 samples x 25119 lines; GSE62699-GPL571_series_matrix.txt.gz: 36 samples x 22277 lines	ok

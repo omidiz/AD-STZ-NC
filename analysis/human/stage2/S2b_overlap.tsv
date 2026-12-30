@@ -5,6 +5,7 @@ E-GEOD-36980	E-GEOD-48350	brain	donor IDs	0	0	0	7	34	85	0	0	0	patient11; patient
 E-GEOD-36980	GSE36980	brain	ArrayExpress copy	0	0	80	0	34	0	0	0	0	
 E-GEOD-44770	GSE44770	brain	ArrayExpress copy	0	0	230	0	0	0	0	0	228	
 E-GEOD-48350	GSE48350	brain	ArrayExpress copy	0	0	253	0	85	16	0	0	0	
+E-GEOD-5281	GSE5281	brain	ArrayExpress copy	0	0	161	0	161	0	0	0	0	
 E-GEOD-63060	GSE63060	blood	ArrayExpress copy	0	0	329	0	0	0	0	0	0	
 E-MTAB-6666	E-MTAB-6667	blood	donor IDs	0	0	0	342	342	359	0	0	0	ipc001; ipc002; ipc003; ipc005; ipc006
 GSE104704	GSE104705	brain	shared GSM	30	30	92	0	0	0	0	0	0	

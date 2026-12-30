@@ -10,6 +10,7 @@ E-GEOD-48350	A-AFFY-44	brain: entorhinal cortex		54	54	individual	entorhinal cor
 E-GEOD-48350	A-AFFY-44	brain: hippocampus		62	62	individual	hippocampus(62)	62	62	0	0	0	0	0	0	0	0	0		AD-C	19	43	19	43	85 [60-94]	69 [20-99]	9/10	23/20		AGE-GAP
 E-GEOD-48350	A-AFFY-44	brain: parietal / occipital / cingulate / insula		68	68	individual	postcentral gyrus(68)	68	68	0	0	0	0	0	0	0	0	0		AD-C	25	43	25	43	86 [60-95]	69 [20-99]	10/15	23/20		AGE-GAP
 E-GEOD-48350	A-AFFY-44	brain: prefrontal / frontal cortex		69	69	individual	superior frontal gyrus(69)	69	69	0	0	0	0	0	0	0	0	0		AD-C	21	48	21	48	88 [74-95]	68 [20-99]	7/14	24/24		AGE-GAP
+E-GEOD-5281	A-AFFY-44	brain: other or unstated		161	161	individual	layer iii neuron(82); pyramidal neuron(79)	161	161	0	0	0	0	0	0	82	0	0		AD-C	87	74	87	74	79 [68-97]	79 [63-102]	50/37	53/21		
 E-GEOD-63060	A-MEXP-1171	blood: whole blood		329	329		blood(329)	329	329	0	0	0	0	0	0	324	0	0		AD-C	145	104	145	104	76 [58-88]	73 [52-87]	46/99	42/62		NO-DONOR-ID
 E-GEOD-63060	A-MEXP-1171	blood: whole blood		329	329		blood(329)	329	329	0	0	0	0	0	0	324	0	0		AD-MCI	80	104	80	104	74 [63-90]	73 [52-87]	41/39	42/62		NO-DONOR-ID
 E-MEXP-2280	A-AFFY-44	brain: temporal cortex		31	31	individual	medial temporal lobe(31)	31	31	0	0	0	0	0	0	0	0	0		AD-C	7	5	7	5	78 [68-82]	78 [72-82]	4/3	3/2		
@@ -17,6 +18,7 @@ E-MTAB-10600	A-GEOD-21145	blood: whole blood		68	34	subject	blood(68)	68	68	0	0	
 E-MTAB-11103	sequencing assay	blood: plasma / serum (extracellular RNA)		48	48		blood plasma(48)	48	0	0	0	0	0	0	0	0	0	0		AD-C	28	20	28	20	70 [62-78]	68 [59-75]	0/0	0/0		NO-DONOR-ID
 E-MTAB-11222	sequencing assay	blood: plasma / serum (extracellular RNA)		9	9		blood serum(9)	9	9	0	0	0	0	0	0	0	0	0		AD-C	3	3	3	3	60 [60-60]	60 [60-60]	3/0	3/0		NO-DONOR-ID
 E-MTAB-11222	sequencing assay	blood: plasma / serum (extracellular RNA)		9	9		blood serum(9)	9	9	0	0	0	0	0	0	0	0	0		AD-MCI	3	3	3	3	60 [60-60]	60 [60-60]	3/0	3/0		NO-DONOR-ID
+E-MTAB-11279	A-GEOD-21145	blood: whole blood		30	30	individual	blood(30)	30	30	0	0	0	0	0	0	0	0	30		SMK-CNC	19	11	19	11	68 [61-94]	88 [83-92]	10/9	2/9	10 v 6	AGE-GAP TEXT
 E-MTAB-11921	A-GEOD-21145	blood: whole blood		56	28	individual	blood cell(56)	56	56	0	0	0	0	0	0	0	56	56		SMK-CF	7	1	14	2	36 [25-43]	32 [32-32]	14/0	2/0		REPEAT TEXT
 E-MTAB-11921	A-GEOD-21145	blood: whole blood		56	28	individual	blood cell(56)	56	56	0	0	0	0	0	0	0	56	56		SMK-CNC	7	20	14	40	36 [25-43]	32 [18-60]	14/0	16/24		REPEAT TEXT
 E-MTAB-11975	A-MEXP-2255	brain: prefrontal / frontal cortex	frontal	40	40		prefrontal cortex(40)	40	40	0	0	0	0	0	0	0	0	0		AD-C	10	5	10	5	60 [48-74]	58 [31-74]	4/6	3/2		NO-DONOR-ID
@@ -43,7 +45,7 @@ E-MTAB-14167	sequencing assay	brain: cerebellum		51	51	individual	cerebellum(51)
 E-MTAB-14167	sequencing assay	brain: prefrontal / frontal cortex		41	41	individual	prefrontal cortex(41)	41	41	0	0	0	0	0	0	0	0	0		AD-C	20	21	20	21	81 [66-97]	89 [76-97]	9/11	11/10		
 E-MTAB-14179	sequencing assay	brain: cerebellum		21	21	individual	cerebellum(21)	21	21	0	0	0	0	0	0	0	0	0		AD-C	6	8	6	8	88 [66-94]	92 [76-99]	2/4	4/4		
 E-MTAB-14179	sequencing assay	brain: prefrontal / frontal cortex		21	21	individual	prefrontal cortex(21)	21	21	0	0	0	0	0	0	0	0	0		AD-C	7	7	7	7	88 [66-97]	91 [76-95]	3/4	4/3		
-E-MTAB-16535	sequencing assay	blood: whole blood		149	149	individual	blood component(149)	149	0	0	0	0	0	0	0	0	0	0		AD-C	76	73	76	73			0/0	0/0		
+E-MTAB-2325	A-AGIL-28	brain: other or unstated		41	41	patient code	v4 cortex(41)	41	41	41	0	0	0	0	0	41	31	0	sporadic ALS	SMK-CNC	8	10	8	10	51 [43-68]	64 [41-69]	6/2	5/5	0 v 2	STUDYFOCUS
 E-MTAB-3732	array assay	blood: PBMC / leukocyte subsets	PBMC	1826	1826		mononuclear cell(1507); blasts and mononuclear cells(297); cd34 positive mononuclear(17)	0	0	0	0	0	0	0	0	0	0	0		AD-C	3	361	3	361			0/0	0/0		NO-DONOR-ID
 E-MTAB-3732	array assay	blood: PBMC / leukocyte subsets	PBMC	1826	1826		mononuclear cell(1507); blasts and mononuclear cells(297); cd34 positive mononuclear(17)	0	0	0	0	0	0	0	0	0	0	0		AD-MCI	3	361	3	361			0/0	0/0		NO-DONOR-ID
 E-MTAB-3732	array assay	brain: temporal cortex	temporal	42	42		medial temporal lobe(30); temporal lobe(12)	0	0	0	0	0	0	0	0	0	0	0		AD-C	7	17	7	17			0/0	0/0		NO-DONOR-ID
@@ -66,6 +68,7 @@ E-MTAB-6667	A-MEXP-2072	blood: PBMC / leukocyte subsets	monocytes	345	330	indivi
 E-MTAB-6667	A-MEXP-2072	blood: PBMC / leukocyte subsets	platelets	282	280	individual	platelet(282)	282	282	0	0	0	0	0	0	0	0	282		SMK-CNC	59	221	59	223	50 [21-73]	59 [17-86]	22/37	109/114	49 v 169	REPEAT TEXT
 E-MTAB-6667	A-MEXP-2072	blood: whole blood		352	320	individual	thymocyte(352)	350	350	0	0	0	0	0	0	0	0	350		SMK-CNC	71	248	80	270	51 [19-73]	59 [17-86]	30/50	119/151	58 v 198	REPEAT TEXT
 E-MTAB-8065	A-GEOD-21145	blood: PBMC / leukocyte subsets	monocytes	25	25		monocyte(25)	25	25	0	0	0	0	0	0	0	0	25		SMK-CNC	3	22	3	22	57 [51-76]	55 [30-82]	0/3	5/17	1 v 9	NO-DONOR-ID TEXT
+E-MTAB-8283	A-GEOD-20870	brain: other or unstated		15	15		brain(15)	15	15	0	0	0	0	0	0	0	0	0		AD-C	5	10	5	10	85 [70-100]	90 [80-100]	1/4	3/7		NO-DONOR-ID
 E-TABM-305	A-MEXP-691	blood: PBMC / leukocyte subsets		1240	1240	individual	lymphocyte(1240)	1240	1240	0	0	0	0	0	0	1240	0	1219		SMK-CNC	297	922	297	922	38 [16-86]	37 [15-92]	177/120	321/601	297 v 922	TEXT
 GSE102556	GPL11154	brain: hippocampus	subiculum	43	43		subiculum (sub)(43)	43	43	43	43	43	43	0	0	0	0	0	major depressive disorder	SMK-CNC	18	12	18	12	41 [22-72]	54 [29-64]	7/11	7/5	6 v 6	STUDYFOCUS NO-DONOR-ID
 GSE102556	GPL11154	brain: nucleus accumbens	nucleus accumbens	48	48		nucleus accumbens (nac)(48)	48	48	48	48	48	48	0	0	0	0	0	major depressive disorder	SMK-CNC	19	14	19	14	41 [22-72]	57 [29-82]	8/11	7/7	7 v 8	STUDYFOCUS NO-DONOR-ID AGE-GAP

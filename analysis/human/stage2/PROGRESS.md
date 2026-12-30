@@ -292,9 +292,23 @@ Decisions are in `S2_screen2_hand.tsv` (one row per record and cell; regions and
   - E-MTAB-16535 still has AD calls at sample level (the 'atopic dermatitis' words are only in the study title). It is excluded through `H0c_curation.tsv`.
 - **After the round:** compare the new S2b cohort table with the hand decisions of Screens 2 and 3, and carry over any count changes.
 
+## 2026-12-30: round 4 done (re-classification with the fixed rules)
+
+- **Kaggle:** H0 and H0e were re-classified from the saved raw records, then H0c and Screen 1, then 10 S2b shards and the merge (09:04 to 10:17 UTC).
+- **EBI refused 31 ArrayExpress reads from Kaggle.** The read retries did not help there. In the session all 31 were read in 28 s, so EBI probably limits the Kaggle addresses. They were merged with the 10 round-4 parts: S2b read errors 0.
+- **Screen 1:** INCL 306, UNC 501, PEND 476, EXCL 34944, LINK 1.
+  - E-MTAB-5200 and E-MTAB-5423 (pan-cancer, false AD calls): HX07.
+  - GSE268073: HX09 (methylation, curation exclusion).
+  - E-MTAB-16535: HX02. A bug was fixed: Screen 1 did not apply the curation exclusions to ArrayExpress records.
+  - GSE62699: hand decision UNC. Without the false AD call it had fallen to HX06, but it is a smoking candidate (Screen 3).
+- **S2b:** 686 records, 114477 samples, 673 cohort rows, 69 overlap pairs.
+  - Compared with round 2, the rows of hand-reviewed records changed only where expected: E-MTAB-12751 (former smokers now apart: SMK-CN 66 v 50, SMK-CF 66 v 34), the GSE174409 NAc row (LIBD code fix), and the false AD rows of GSE161986 and GSE62699, which are gone.
+  - No new cohort with ≥ 10 donors per arm lacks a hand decision. `S2_screen3_hand.tsv` stays valid.
+- **Smoking curation:** the GSE161986 / GSE161997 codes are recorded in `H0c_curation.tsv` (counts_smoking 20;6), so later rounds count them.
+
 ## Next
 
 1. Kaggle rounds 1 and 2 are done (`hs2_slot0..9.ipynb`).
 2. In the session: Screen 2 hand review done for smoking and AD (see above). Next: Screen 1 hand screening of the new S2a records (`S2_screen1.tsv`, decision UNC), then Screen 3 (papers: definitions, donor overlaps, smoking per donor in AD cohorts).
-3. Kaggle round 4 (set up): re-run H0, H0e, H0c, Screen 1 and S2b with the fixed rules; retry the 10 E-GEOD read errors.
+3. Kaggle round 4 done (see above).
 4. Next in the session: roles D / R / T per cell, independence groups, the human workbook, PRISMA 2020 flow and `S2_REPORT.md`.

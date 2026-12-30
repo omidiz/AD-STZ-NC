@@ -1,33 +1,3 @@
-Screen 2 sample audit, 2026-12-30 10:17 UTC
-records 686; read errors 31; samples 110826; cohort rows 670; overlap pairs 68
-  error E-ATMX-26: ERROR <urlopen error [Errno 104] Connection reset by peer>: https://www.ebi.ac.uk/biostudies/files/E-ATMX-
-  error E-GEOD-10255: ERROR <urlopen error [Errno 104] Connection reset by peer>: https://www.ebi.ac.uk/biostudies/files/E-GEOD-
-  error E-GEOD-11121: ERROR <urlopen error [Errno 104] Connection reset by peer>: https://www.ebi.ac.uk/biostudies/files/E-GEOD-
-  error E-GEOD-13070: ERROR <urlopen error [Errno 104] Connection reset by peer>: https://www.ebi.ac.uk/biostudies/files/E-GEOD-
-  error E-GEOD-14383: ERROR <urlopen error [Errno 104] Connection reset by peer>: https://www.ebi.ac.uk/biostudies/files/E-GEOD-
-  error E-GEOD-15757: ERROR <urlopen error [Errno 104] Connection reset by peer>: https://www.ebi.ac.uk/biostudies/files/E-GEOD-
-  error E-GEOD-18670: ERROR <urlopen error [Errno 104] Connection reset by peer>: https://www.ebi.ac.uk/biostudies/files/E-GEOD-
-  error E-GEOD-20232: ERROR <urlopen error [Errno 104] Connection reset by peer>: https://www.ebi.ac.uk/biostudies/files/E-GEOD-
-  error E-GEOD-21935: ERROR <urlopen error [Errno 104] Connection reset by peer>: https://www.ebi.ac.uk/biostudies/files/E-GEOD-
-  error E-GEOD-24940: ERROR <urlopen error [Errno 104] Connection reset by peer>: https://www.ebi.ac.uk/biostudies/files/E-GEOD-
-  error E-GEOD-30219: ERROR <urlopen error [Errno 104] Connection reset by peer>: https://www.ebi.ac.uk/biostudies/files/E-GEOD-
-  error E-GEOD-3307: ERROR <urlopen error [Errno 104] Connection reset by peer>: https://www.ebi.ac.uk/biostudies/files/E-GEOD-
-  error E-GEOD-3494: ERROR <urlopen error [Errno 104] Connection reset by peer>: https://www.ebi.ac.uk/biostudies/files/E-GEOD-
-  error E-GEOD-3910: ERROR <urlopen error [Errno 104] Connection reset by peer>: https://www.ebi.ac.uk/biostudies/files/E-GEOD-
-  error E-GEOD-41038: ERROR <urlopen error [Errno 104] Connection reset by peer>: https://www.ebi.ac.uk/biostudies/files/E-GEOD-
-  error E-GEOD-44672: ERROR <urlopen error [Errno 104] Connection reset by peer>: https://www.ebi.ac.uk/biostudies/files/E-GEOD-
-  error E-GEOD-49262: ERROR <urlopen error [Errno 104] Connection reset by peer>: https://www.ebi.ac.uk/biostudies/files/E-GEOD-
-  error E-GEOD-5281: ERROR <urlopen error [Errno 104] Connection reset by peer>: https://www.ebi.ac.uk/biostudies/files/E-GEOD-
-  error E-GEOD-54853: ERROR <urlopen error [Errno 104] Connection reset by peer>: https://www.ebi.ac.uk/biostudies/files/E-GEOD-
-  error E-GEOD-6044: ERROR <urlopen error [Errno 104] Connection reset by peer>: https://www.ebi.ac.uk/biostudies/files/E-GEOD-
-  error E-GEOD-6532: ERROR <urlopen error [Errno 104] Connection reset by peer>: https://www.ebi.ac.uk/biostudies/files/E-GEOD-
-  error E-GEOD-7307: ERROR <urlopen error [Errno 104] Connection reset by peer>: https://www.ebi.ac.uk/biostudies/files/E-GEOD-
-  error E-GEOD-9217: ERROR <urlopen error [Errno 104] Connection reset by peer>: https://www.ebi.ac.uk/biostudies/files/E-GEOD-
-  error E-MARS-3: ERROR <urlopen error [Errno 104] Connection reset by peer>: https://www.ebi.ac.uk/biostudies/files/E-MARS-
-  error E-MTAB-11279: ERROR <urlopen error [Errno 104] Connection reset by peer>: https://www.ebi.ac.uk/biostudies/files/E-MTAB-
-  error E-MTAB-2325: ERROR <urlopen error [Errno 104] Connection reset by peer>: https://www.ebi.ac.uk/biostudies/files/E-MTAB-
-  error E-MTAB-8283: ERROR <urlopen error [Errno 104] Connection reset by peer>: https://www.ebi.ac.uk/biostudies/files/E-MTAB-
-  error E-PROT-109: ERROR <urlopen error [Errno 104] Connection reset by peer>: https://www.ebi.ac.uk/biostudies/files/E-PROT-
-  error E-PROT-33: ERROR <urlopen error [Errno 104] Connection reset by peer>: https://www.ebi.ac.uk/biostudies/files/E-PROT-
-  error E-PROT-45: ERROR <urlopen error [Errno 104] Connection reset by peer>: https://www.ebi.ac.uk/biostudies/files/E-PROT-
-  error E-PROT-63: ERROR <urlopen error [Errno 104] Connection reset by peer>: https://www.ebi.ac.uk/biostudies/files/E-PROT-
+Screen 2 sample audit, 2026-12-30 10:30 UTC
+records 686; read errors 0; samples 114477; cohort rows 673; overlap pairs 69
+Retries in the session (2026-12-30): the 31 records with EBI read errors in round 4 (connection resets from Kaggle) were read again in the session, all without error; GSE62699 was added (Screen 1 hand decision UNC); E-MTAB-16535 (atopic dermatitis, curation exclusion now applied to ArrayExpress records in Screen 1) was removed. Merged with the 10 round-4 parts.

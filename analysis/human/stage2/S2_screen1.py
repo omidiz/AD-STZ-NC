@@ -54,7 +54,8 @@ def main():
         if d.startswith("read error"):
             put(i, "GEO", r["found_by"], "UNC", "", d, t); continue
         if d.startswith("excluded by hand"):
-            code = "HX01" if re.search(r"mouse|rat\b", d) else "HX05" if re.search(r"kidney|buccal|lung", d) else "HX09" if re.search(r"array|mitochip", d, re.I) else "HX03"
+            code = "HX01" if re.search(r"mouse|rat\b", d) else "HX05" if re.search(r"kidney|buccal|lung", d) else "HX09" if re.search(r"array|mitochip", d, re.I) \
+                else "HX02" if re.search(r"not alzheimer|dermatitis|pan-cancer|not an ad", d, re.I) else "HX03"
             put(i, "GEO", r["found_by"], "EXCL", code, d, t, basis="curation"); continue
         if d.startswith("in gate"):
             kinds = {c["kind"] for c in coh[i]}
@@ -80,7 +81,13 @@ def main():
         i = r["accession"]; done.add(i)
         if i in hand:
             h = hand[i]; put(i, "ArrayExpress", r.get("queries", ""), h["decision"], h["code"], h["reason"], r["title"], cells_of(i), "hand"); continue
-        if coh[i]:
+        kinds = {c["kind"] for c in coh[i]}
+        if kinds and all(k.startswith("excluded") for k in kinds):  # curation exclusions (H0c_curation.tsv) apply to ArrayExpress too (fixed 2026-12-30)
+            why = sorted(kinds)[0].split(":", 1)[-1].strip()
+            code = "HX09" if re.search(r"methylation|genotyp|array", why, re.I) else "HX02" if re.search(r"not alzheimer|dermatitis|pan-cancer|not an ad", why, re.I) \
+                else "HX01" if re.search(r"mouse|rat\b", why) else "HX05" if re.search(r"kidney|buccal|lung", why) else "HX03"
+            put(i, "ArrayExpress", r.get("queries", ""), "EXCL", code, "excluded by hand: " + why, r["title"], basis="curation")
+        elif coh[i]:
             put(i, "ArrayExpress", r.get("queries", ""), "INCL", "", "cohort(s) in the gate tables", r["title"], cells_of(i))
         elif int(r["brain"] or 0) + int(r["blood"] or 0) == 0:
             put(i, "ArrayExpress", r.get("queries", ""), "EXCL", "HX05", "no brain or blood samples", r["title"])

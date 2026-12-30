@@ -96,3 +96,5 @@ E-MTAB-16535	.	exclude	atopic dermatitis (AD) in children, not Alzheimer disease
 GSE268073	.	exclude	DNA methylation array (Infinium imprintome, genomic DNA)	Screen 2 review 2026-12-29: assay out of scope (HX09)
 E-MTAB-5200	.	exclude	pan-cancer compendium (PCAWG); AD calls came from UUID titles	Screen 2 review 2026-12-29: not an AD or smoking cohort
 E-MTAB-5423	.	exclude	pan-cancer compendium (PCAWG); AD calls came from UUID titles	Screen 2 review 2026-12-29: not an AD or smoking cohort
+GSE161986	.	counts_smoking	20;6	Screen 3 (2026-12-30): supplementary Table S3 legend 0 = No, 1 = Yes, 2 = Ex-smoker, 9 = Unknown; Yes 20 v No 6 (current v never); Ex-smoker 4, Unknown 5
+GSE161997	.	counts_smoking	20;6	Screen 3 (2026-12-30): miRNA of the GSE161986 donors; same legend (Yes 20 v No 6)
