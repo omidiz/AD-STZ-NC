@@ -1,0 +1,24 @@
+  get GSE135304_raw.txt.gz
+  get GSE135304_series_matrix.txt.gz
+GSE135304: 2 files
+GSE135304 method illumina_neqc (2026-12-30 14:42:16 UTC) 
+series matrix: 1 file(s), 712 samples; platforms GPL10558 
+--- GSE135304_raw.txt.gz (231.7 MB): first lines 
+  ID_REF	SAMPLE_001	Detection Pval	SAMPLE_002	Detection Pval	SAMPLE_003	Detection Pval	SAMPLE_004	Detection Pval	SAMPLE_005	Detection Pval	SAMPLE_006	Detection Pval	SAMPLE_007	Detection Pval	SAMPLE_008	Detection Pval	SAMPLE_009	Detection Pval	SAMPLE_010	Detection Pval	SAMPLE_011	Detection Pval	SAMPLE_012	Detection Pval	SAMPLE_013	Detection Pval	SAMPLE_014	Detection Pval	SAMPLE_015	Detection Pval	SAM 
+  ILMN_1343048	69941.55	0.0	66853.28	0.0	67995.55	0.0	67710.84	0.0	71323.31	0.0	69379.69	0.0	71546.44	0.0	68331.14	0.0	69206.53	0.0	72140.81	0.0	71040.19	0.0	70886.82	0.0	70804.7	0.0	70231.88	0.0	60026.46	0.0	69860.52	0.0	69250.04	0.0	69481.13	0.0	69839.23	0.0	68718.24	0.0	67919.68	0.0	69402.1	0.0	69076.88	0.0	70369.23	0.0	68260.66	0.0	69751.08	0.0	70169.27	0.0	69782.04	0.0	69611.62	0.0	70342.69	0.0 
+  ILMN_1343049	67358.92	0.0	70072.0	0.0	61919.32	0.0	63871.82	0.0	63935.84	0.0	63470.8	0.0	71873.57	0.0	63036.21	0.0	67111.73	0.0	60176.28	0.0	71720.09	0.0	70801.48	0.0	71656.36	0.0	71396.52	0.0	43166.5	0.0	70678.57	0.0	70176.08	0.0	70118.13	0.0	69449.06	0.0	70026.77	0.0	70570.84	0.0	69969.07	0.0	68208.46	0.0	70333.46	0.0	64181.38	0.0	69264.09	0.0	69179.1	0.0	70048.02	0.0	67697.62	0.0	68569.88	0.0	6 
+file columns: 1425; id column 'ID_REF'; numeric 1424 (detection 712, values 712) 
+Note: inferring mean and variance of negative control probe intensities from the detection p-values.
+neqc (normexp with detection p-values, quantile, log2) 
+columns matched to GSM: 712 of 712 
+v the series-matrix values: 712 samples, 47323 features; Spearman r median 0.992, min 0.724; samples with r < 0.5: 0 
+GPL10558: symbols from column 'ILMN_Gene' (47323 of 48107 rows) 
+features with a symbol: 47323 of 48107 
+sex check: metadata sex for 712 samples; mismatches 4 
+PCA on the 2000 most variable features (label-free): variance explained PC1-5 23.6 10.3 6.4 5.6 4.6 % 
+correlation outliers (flag only, no removal): 5 
+panel blood: genes found 11; median score 0.08 
+panel brain: genes found 12; median score 0.01 
+panel choroid_plexus: genes found 16; median score -0.01 
+panel ieg: genes found 13; median score 0.01 
+written: 48107 features x 712 samples (log2) 

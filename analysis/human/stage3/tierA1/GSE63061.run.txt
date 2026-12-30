@@ -1,0 +1,23 @@
+  get GSE63061_non-normalized.txt.gz
+  get GSE63061_series_matrix.txt.gz
+GSE63061: 2 files
+GSE63061 method illumina_neqc (2026-12-30 14:42:51 UTC) 
+series matrix: 1 file(s), 388 samples; platforms GPL10558 
+--- GSE63061_non-normalized.txt.gz (31.3 MB): first lines 
+  IND_ID	7196843081_A	7196843081_B	7196843081_C	7196843081_D	7196843081_E	7196843081_F	7196843081_G	7196843081_H	7196843081_I	7196843081_J	7196843081_K	7196843081_L	7196843052_A	7196843052_B	7196843052_C	7196843052_D	7196843052_E	7196843052_F	7196843052_G	7196843052_H	7196843052_I	7196843052_J	7196843052_K	7196843052_L	7196843090_A	7196843090_B	7196843090_C	7196843090_D	7196843090_E	7196843090_F	719 
+  ILMN_1762337	83.3	84.5	80.6	82.1	81.3	82.2	80.2	80.6	80	78.6	82.4	79.3	84.8	85.9	91	97.6	93	88.5	89	88.8	93.1	87.7	89.5	95.6	86.9	85.2	84.4	82	86.7	89.2	83.1	87	92.8	76.6	83.2	85.3	105.3	94.4	81.1	89.9	87.2	85.8	93.8	89.8	83.2	84.5	90.5	76.3	75.7	86.6	85.3	87.8	82.5	79.9	77.9	82.5	79.2	109.1	87.8	84	82.3	84.1	81.1	82.2	85.5	79.4	81.8	84	84.5	84.9	82.3	88	83.7	86.2	85.5	88.6	86.7	115.2	86.5	86.5	81 
+  ILMN_2055271	91.5	88.6	90.8	84.3	92.3	87	104.9	91.6	84.1	88	84.1	82.6	95.2	100	111	98.2	103.3	106	100.5	99.8	100.7	98.3	101.4	105.8	95	88	83.8	90.6	100.6	99	91	103.9	127	97.7	95.9	95.2	124.3	93.4	98.8	88.7	96.7	96.3	100	97.6	95.4	112.1	92.4	79.4	79.5	92.9	84.7	87.4	79.5	84.8	82.7	79.5	82.4	102.7	99.9	85.5	85.7	84.3	86.9	91.3	87.7	88.2	87.4	92.5	81.8	92.8	93.7	94.7	96.1	88.9	98.1	92.8	101.5	160.2	9 
+file columns: 389; id column 'IND_ID'; numeric 388 (detection 0, values 388) 
+FLAG NO-DETECTION: no detection p-values and no control probes in the file: neqc is not possible; log2 + quantile (no background correction) 
+columns matched to GSM: 388 of 388 
+v the series-matrix values: 388 samples, 32049 features; Spearman r median 0.976, min 0.667; samples with r < 0.5: 0 
+GPL10558: symbols from column 'ILMN_Gene' (47323 of 48107 rows) 
+features with a symbol: 47323 of 47323 
+sex check: metadata sex for 388 samples; mismatches 5 
+PCA on the 2000 most variable features (label-free): variance explained PC1-5 51.2 11.8 8.1 4.5 2.6 % 
+correlation outliers (flag only, no removal): 25 
+panel blood: genes found 11; median score 0.06 
+panel brain: genes found 12; median score -0.08 
+panel choroid_plexus: genes found 16; median score -0.02 
+panel ieg: genes found 13; median score 0 
+written: 47323 features x 388 samples (log2) 

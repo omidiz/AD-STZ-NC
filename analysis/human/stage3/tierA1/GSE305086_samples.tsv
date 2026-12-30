@@ -1,0 +1,174 @@
+gsm	title	platform_id	source_name_ch1	matrix_file
+GSM9161914	C1 baseline	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9161915	C7 baseline	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9161916	C9 baseline	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9161917	C10 baseline	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9161918	C15 baseline	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9161919	C16 baseline	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9161920	C17 baseline	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9161921	C20 baseline	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9161922	C21 baseline	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9161923	C23 baseline	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9161924	C30 baseline	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9161925	C33 baseline	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9161926	C34 baseline	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9161927	C36 baseline	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9161928	C37 baseline	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9161929	C42 baseline	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9161930	C44 baseline	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9161931	C47 baseline	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9161932	C50 baseline	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9161933	C51 baseline	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9161934	C61 baseline	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9161935	C63 baseline	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9161936	C65 baseline	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9161937	C67 baseline	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9161938	C72 baseline	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9161939	C74 baseline	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9161940	C78 baseline	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9161941	C82 baseline	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9161942	C84 baseline	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9161943	C89 baseline	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9161944	C95 baseline	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9161945	C102 baseline	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9161946	C107 baseline	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9161947	C109 baseline	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9161948	C112 baseline	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9161949	C113 baseline	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9161950	C116 baseline	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9161951	C129 baseline	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9161952	C133 baseline	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9161953	C138 baseline	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9161954	C139 baseline	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9161955	C149 baseline	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9161956	C150 baseline	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9161957	C159 baseline	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9161958	C161 baseline	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9161959	C162 baseline	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9161960	C169 baseline	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9161961	C176 baseline	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9161962	C180 baseline	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9161963	C185 baseline	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9161964	C198 baseline	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9161965	C202 baseline	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9161966	C204 baseline	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9161967	C206 baseline	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9161968	C210 baseline	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9161969	C217 baseline	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9161970	C218 baseline	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9161971	C220 baseline	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9161972	C221 baseline	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9161973	C235 baseline	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9161974	C238 baseline	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9161975	C239 baseline	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9161976	C251 baseline	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9161977	C261 baseline	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9161978	C262 baseline	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9161979	C280 baseline	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9161980	C283 baseline	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9161981	C288 baseline	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9161982	C289 baseline	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9161983	C290 baseline	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9161984	C312 baseline	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9161985	C320 baseline	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9161986	C322 baseline	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9161987	C323 baseline	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9161988	C331 baseline	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9161989	C400 baseline	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9161991	C1+4 follow-up	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9161992	C7+4 follow-up	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9161993	C9+4 follow-up	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9161994	C10+4 follow-up	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9161995	C15+4 follow-up	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9161996	C16+4 follow-up	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9161997	C17+4 follow-up	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9161998	C20+4 follow-up	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9161999	C21+4 follow-up	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9162000	C23+4 follow-up	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9162001	C30+4 follow-up	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9162002	C33+4 follow-up	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9162003	C34+4 follow-up	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9162004	C36+4 follow-up	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9162005	C37+4 follow-up	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9162006	C42+4 follow-up	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9162007	C44+4 follow-up	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9162008	C47+4 follow-up	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9162009	C50+4 follow-up	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9162010	C51+4 follow-up	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9162011	C61+4 follow-up	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9162012	C63+4 follow-up	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9162013	C65+4 follow-up	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9162014	C67+4 follow-up	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9162015	C72+4 follow-up	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9162016	C74+4 follow-up	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9162017	C78+4 follow-up	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9162018	C82+4 follow-up	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9162019	C84+4 follow-up	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9162020	C89+4 follow-up	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9162021	C95+4 follow-up	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9162022	C102+4 follow-up	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9162023	C107+4 follow-up	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9162024	C109+4 follow-up	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9162025	C112+4 follow-up	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9162026	C113+4 follow-up	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9162027	C116+4 follow-up	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9162028	C129+4 follow-up	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9162029	C133+4 follow-up	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9162030	C138+4 follow-up	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9162031	C139+4 follow-up	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9162032	C149+4 follow-up	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9162033	C150+4 follow-up	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9162034	C159+4 follow-up	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9162035	C161+4 follow-up	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9162036	C162+4 follow-up	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9162037	C169+4 follow-up	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9162038	C176+4 follow-up	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9162039	C180+4 follow-up	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9162040	C185+4 follow-up	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9162041	C198+4 follow-up	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9162042	C202+4 follow-up	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9162043	C204+4 follow-up	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9162044	C206+4 follow-up	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9162045	C210+4 follow-up	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9162046	C217+4 follow-up	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9162047	C218+4 follow-up	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9162048	C220+4 follow-up	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9162049	C221+4 follow-up	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9162050	C235+4 follow-up	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9162051	C238+4 follow-up	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9162052	C239+4 follow-up	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9162053	C251+4 follow-up	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9162054	C261+4 follow-up	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9162055	C262+4 follow-up	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9162056	C280+4 follow-up	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9162057	C283+4 follow-up	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9162058	C288+4 follow-up	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9162059	C289+4 follow-up	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9162060	C290+4 follow-up	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9162061	C312+4 follow-up	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9162062	C320+4 follow-up	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9162063	C322+4 follow-up	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9162064	C323+4 follow-up	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9162065	C331+4 follow-up	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9162066	C400+4 follow-up	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9162071	N1 ctrl non-smoker	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9162072	N2 ctrl non-smoker	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9162073	N3 ctrl non-smoker	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9162074	N4 ctrl non-smoker	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9162075	N5 ctrl non-smoker	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9162076	N6 ctrl non-smoker	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9162077	N7 ctrl non-smoker	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9162078	N8 ctrl non-smoker	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9162079	N9 ctrl non-smoker	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9162080	N10 ctrl non-smoker	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9162081	R1 ctrl smoker	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9162082	R2 ctrl smoker	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9162083	R3 ctrl smoker	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9162084	R4 ctrl smoker	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9162085	R5 ctrl smoker	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9162086	R6 ctrl smoker	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9162087	R7 ctrl smoker	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9162088	R8 ctrl smoker	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9162089	R9 ctrl smoker	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9162090	R10 ctrl smoker	GPL570	Whole blood	GSE305086_series_matrix.txt.gz
+GSM9162091	R11 ctrl smoker	GPL570	Whole blood	GSE305086_series_matrix.txt.gz

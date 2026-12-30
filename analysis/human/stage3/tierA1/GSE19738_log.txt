@@ -1,0 +1,21 @@
+GSE19738 method agilent_auto (2026-12-30 14:53:37 UTC) 
+series matrix: 1 file(s), 132 samples; platforms GPL6848 
+RAW.tar: 132 files; types txt.gz 
+Agilent format: Feature Extraction, channels 1 -> method agilent1 
+RAW.tar: 132 files; types txt.gz 
+--- GSM492850_Con01_251239141958.txt.gz (12.4 MB): first lines 
+  TYPE	text	text	text	text	integer	float	float	text	text	text	integer	integer	integer	integer	float	float	float	float	text	text	text	text	text	text	text	text	text	text	text	integer	integer	float	float	float	float	float	integer	integer	float	integer	float	text	integer	float	float	integer	float	float	float	float	float	float	float	integer	integer	float	float	integer	float	float	integer	text	integer	flo 
+  FEPARAMS	Protocol_Name	Protocol_date	Scan_Date	Scan_ScannerName	Scan_NumChannels	Scan_MicronsPerPixelX	Scan_MicronsPerPixelY	Scan_OriginalGUID	Grid_Name	Grid_Date	Grid_NumSubGridRows	Grid_NumSubGridCols	Grid_NumRows	Grid_NumCols	Grid_OffsetX	Grid_OffsetY	Grid_NomSpotWidth	Grid_NomSpotHeight	FeatureExtractor_Barcode	FeatureExtractor_ScanFileName	FeatureExtractor_ArrayName	FeatureExtractor_DesignFil 
+  DATA	44k (Read Only)	18-Apr-2005 16:33	04-12-2006 12:03:53	Agilent Technologies Scanner G2505B US22502676	2	10	10	4b7d2ccf-4892-45f4-8ff5-6287ff5965a7	mal_251239141958_S01_grid	12-Apr-2006 14:06	1	1	206	215	0	97.13	110	110	251239141958	Z:\Expression\Agilent\scan12apr06\\mal_251239141958_S01.tif	mal_251239141958_S01	mal_251239141958_S01_grid.csv		Agilent-012391	12-Apr-2006 14:39:15	Administrator	MA 
+Agilent single colour: normexp + quantile; 41000 probes x 132 arrays 
+v the series-matrix values: 132 samples, 41000 features; Spearman r median 0.979, min 0.827; samples with r < 0.5: 0 
+GPL6848: symbols from column 'GENE_SYMBOL' (30936 of 41073 rows) 
+features with a symbol: 30936 of 41000 
+sex check: metadata sex for 132 samples; mismatches 9 
+PCA on the 2000 most variable features (label-free): variance explained PC1-5 55 8.9 5.4 3.1 2.4 % 
+correlation outliers (flag only, no removal): 0 
+panel blood: genes found 9; median score 0.09 
+panel brain: genes found 13; median score -0.02 
+panel choroid_plexus: genes found 10; median score -0.05 
+panel ieg: genes found 14; median score -0.1 
+written: 41000 features x 132 samples (log2) 
