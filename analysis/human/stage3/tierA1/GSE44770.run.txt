@@ -1,0 +1,8 @@
+  get Rosetta 44k v a common pool
+  retry 1 https://ftp.ncbi.nlm.nih.gov/geo/series/GSE44nnn/GSE44770/suppl/Rosetta 44k v a common pool: URL can't contain control characters. '/geo/series/GSE44nnn/GSE44770/suppl/Roset
+  retry 2 https://ftp.ncbi.nlm.nih.gov/geo/series/GSE44nnn/GSE44770/suppl/Rosetta 44k v a common pool: URL can't contain control characters. '/geo/series/GSE44nnn/GSE44770/suppl/Roset
+  retry 3 https://ftp.ncbi.nlm.nih.gov/geo/series/GSE44nnn/GSE44770/suppl/Rosetta 44k v a common pool: URL can't contain control characters. '/geo/series/GSE44nnn/GSE44770/suppl/Roset
+  retry 4 https://ftp.ncbi.nlm.nih.gov/geo/series/GSE44nnn/GSE44770/suppl/Rosetta 44k v a common pool: URL can't contain control characters. '/geo/series/GSE44nnn/GSE44770/suppl/Roset
+  retry 5 https://ftp.ncbi.nlm.nih.gov/geo/series/GSE44nnn/GSE44770/suppl/Rosetta 44k v a common pool: URL can't contain control characters. '/geo/series/GSE44nnn/GSE44770/suppl/Roset
+  retry 6 https://ftp.ncbi.nlm.nih.gov/geo/series/GSE44nnn/GSE44770/suppl/Rosetta 44k v a common pool: URL can't contain control characters. '/geo/series/GSE44nnn/GSE44770/suppl/Roset
+DOWNLOAD FAILED https://ftp.ncbi.nlm.nih.gov/geo/series/GSE44nnn/GSE44770/suppl/Rosetta 44k v a common pool

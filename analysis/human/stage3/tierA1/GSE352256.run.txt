@@ -1,0 +1,19 @@
+  get GSE352256_gene_count.txt.gz
+  get GSE352256_series_matrix.txt.gz
+GSE352256: 2 files
+GSE352256 method counts (2026-12-30 14:52:24 UTC) 
+series matrix: 1 file(s), 20 samples; platforms GPL34284 
+--- GSE352256_gene_count.txt.gz (3.6 MB): first lines 
+  gene_id	AD01	AD02	AD03	AD04	AD05	AD06	AD07	AD08	AD09	AD10	NC01	NC02	NC03	NC04	NC05	NC06	NC07	NC08	NC09	NC10	gene_name	gene_chr	gene_start	gene_end	gene_strand	gene_length	gene_biotype	gene_description	Family 
+  ENSG00000244734	3268857	4180433	2350509	3805810	4055920	5520453	4838571	1925120	3773604	4102113	4732611	3744079	4904292	4778599	1945449	1927728	3087614	2793923	5255363	4064775	HBB	11	5225464	5229395	-	1304	protein_coding	- && sp|P68871|HBB_HUMAN Hemoglobin subunit beta OS=Homo sapiens OX=9606 GN=HBB PE=1 SV=2 && PF00042:Globin	- 
+  ENSG00000188536	485117	226676	352988	512432	445084	580702	322063	294136	399690	411749	661356	300453	534035	504820	156938	225921	444099	331216	383339	353515	HBA2	16	172876	173710	+	827	protein_coding	- && sp|P69905|HBA_HUMAN Hemoglobin subunit alpha OS=Homo sapiens OX=9606 GN=HBA1 PE=1 SV=2 && PF00042:Globin	- 
+file columns: 30; id column 'gene_id'; numeric 23 (detection 0, values 23) 
+author counts kept as counts 
+columns matched to GSM: 0 of 23; unmatched e.g. AD01, AD02, AD03, AD04, AD05 
+series matrix holds no value table (or not used) 
+features with a symbol: 36871 of 62867 
+Warning message:
+In min(y) : no non-missing arguments to min; returning Inf
+Error in eval(jsub, SDenv, parent.frame()) : object 'ygenes' not found
+Calls: [ -> [.data.table -> eval -> eval -> ifelse
+Execution halted

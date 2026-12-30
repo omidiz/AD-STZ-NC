@@ -1,0 +1,12 @@
+  get GSE180081_CathDx_HG38_realign_RPKMs.xlsx
+  get GSE180081_series_matrix.txt.gz
+GSE180081: 2 files
+GSE180081 method fpkm_log (2026-12-30 14:50:16 UTC) 
+series matrix: 1 file(s), 96 samples; platforms GPL14761 
+--- GSE180081_CathDx_HG38_realign_RPKMs.xlsx (159.9 MB): first lines 
+  PK 
+Error in substr(x, 1, 400) : 
+  invalid multibyte string at '<88>9L<ec>ҙ<15><c8>sbgٮ|<c8>l!<f5><f9>USh9i<b0>b<9e>r:"y_dl<c0><f3>D<9b><bf><fd>|-N<9c><c8>R"4<f8>2<cf>G<c7>%<a0><f5>Z<b4>4<f1>˝y<c4>7	ë<c8><f0>ɂ<8b><a8><de>'
+Calls: peek -> say -> paste0 -> substr
+In addition: There were 43 warnings (use warnings() to see them)
+Execution halted

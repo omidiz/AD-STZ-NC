@@ -1,0 +1,120 @@
+  get GSE47415_RAW.tar
+  get GSE47415_series_matrix.txt.gz
+GSE47415: 2 files
+GSE47415 method agilent_auto (2026-12-30 14:50:35 UTC) 
+series matrix: 1 file(s), 48 samples; platforms GPL6480 
+RAW.tar: 48 files; types txt.gz 
+Agilent format: Feature Extraction, channels 1 -> method agilent1 
+RAW.tar: 48 files; types txt.gz 
+--- GSM1149106_M_Ns3.txt.gz (6.9 MB): first lines 
+  TYPE	text	text	text	text	integer	float	float	text	text	text	integer	integer	integer	integer	float	float	float	float	float	float	text	text	text	text	text	text	text	text	text	text	integer	integer	text	integer	integer	integer	float	float	float	float	float	integer	integer	float	integer	float	float	float	float	text	integer	integer	float	float	integer	float	float	float	float	float	float	float	integer	in 
+  FEPARAMS	Protocol_Name	Protocol_date	Scan_Date	Scan_ScannerName	Scan_NumChannels	Scan_MicronsPerPixelX	Scan_MicronsPerPixelY	Scan_OriginalGUID	Grid_Name	Grid_Date	Grid_NumSubGridRows	Grid_NumSubGridCols	Grid_NumRows	Grid_NumCols	Grid_RowSpacing	Grid_ColSpacing	Grid_OffsetX	Grid_OffsetY	Grid_NomSpotWidth	Grid_NomSpotHeight	FeatureExtractor_Barcode	FeatureExtractor_ScanFileName	FeatureExtractor_Arra 
+  DATA	GE1-v1_91 (Read Only)	6-June-2006 11:37	08-19-2008 15:01:48	Agilent Technologies Scanner G2505B US22502562	1	5	5	f634a9d6-dd27-4c60-8129-94548249f8d9	014850_D_20070207	07-Feb-2007 00:00	1	1	532	85	73.3235	63.5	0	36.6617	65	65	251485033588_1_1	C:\Documents and Settings\Administrator\Desktop\Sunirmal\\S_251485033588_S01_H.tif	S_251485033588_S01_H	014850_D_20070207.xml		Agilent-014850	19-Aug-200 
+Read /kaggle/temp/p3_raw/GSE47415/untar/GSM1149106_M_Ns3.txt.gz 
+Read /kaggle/temp/p3_raw/GSE47415/untar/GSM1149107_M_Ns4.txt.gz 
+Read /kaggle/temp/p3_raw/GSE47415/untar/GSM1149108_M_Ns5.txt.gz 
+Read /kaggle/temp/p3_raw/GSE47415/untar/GSM1149109_M_Ns6.txt.gz 
+Read /kaggle/temp/p3_raw/GSE47415/untar/GSM1149110_M_Ns7.txt.gz 
+Read /kaggle/temp/p3_raw/GSE47415/untar/GSM1149111_M_Ns8.txt.gz 
+Read /kaggle/temp/p3_raw/GSE47415/untar/GSM1149112_M_Ns9.txt.gz 
+Read /kaggle/temp/p3_raw/GSE47415/untar/GSM1149113_M_Ns10.txt.gz 
+Read /kaggle/temp/p3_raw/GSE47415/untar/GSM1149114_M_Ns11.txt.gz 
+Read /kaggle/temp/p3_raw/GSE47415/untar/GSM1149115_M_Ns12.txt.gz 
+Read /kaggle/temp/p3_raw/GSE47415/untar/GSM1149116_M_Ns13.txt.gz 
+Read /kaggle/temp/p3_raw/GSE47415/untar/GSM1149117_M_Ns14.txt.gz 
+Read /kaggle/temp/p3_raw/GSE47415/untar/GSM1149118_M_Sm1.txt.gz 
+Read /kaggle/temp/p3_raw/GSE47415/untar/GSM1149119_M_Sm2.txt.gz 
+Read /kaggle/temp/p3_raw/GSE47415/untar/GSM1149120_M_Sm3.txt.gz 
+Read /kaggle/temp/p3_raw/GSE47415/untar/GSM1149121_M_Sm4.txt.gz 
+Read /kaggle/temp/p3_raw/GSE47415/untar/GSM1149122_M_Sm5.txt.gz 
+Read /kaggle/temp/p3_raw/GSE47415/untar/GSM1149123_M_Sm6.txt.gz 
+Read /kaggle/temp/p3_raw/GSE47415/untar/GSM1149124_M_Sm8.txt.gz 
+Read /kaggle/temp/p3_raw/GSE47415/untar/GSM1149125_M_Sm9.txt.gz 
+Read /kaggle/temp/p3_raw/GSE47415/untar/GSM1149126_M_Sm10.txt.gz 
+Read /kaggle/temp/p3_raw/GSE47415/untar/GSM1149127_M_SM11.txt.gz 
+Read /kaggle/temp/p3_raw/GSE47415/untar/GSM1149128_M_Sm12.txt.gz 
+Read /kaggle/temp/p3_raw/GSE47415/untar/GSM1149129_M_Sm13.txt.gz 
+Read /kaggle/temp/p3_raw/GSE47415/untar/GSM1149130_F_Ns1.txt.gz 
+Read /kaggle/temp/p3_raw/GSE47415/untar/GSM1149131_F_Ns3.txt.gz 
+Read /kaggle/temp/p3_raw/GSE47415/untar/GSM1149132_F_Ns5.txt.gz 
+Read /kaggle/temp/p3_raw/GSE47415/untar/GSM1149133_F_Ns6.txt.gz 
+Read /kaggle/temp/p3_raw/GSE47415/untar/GSM1149134_F_Ns7.txt.gz 
+Read /kaggle/temp/p3_raw/GSE47415/untar/GSM1149135_F_Ns8.txt.gz 
+Read /kaggle/temp/p3_raw/GSE47415/untar/GSM1149136_F_Ns9.txt.gz 
+Read /kaggle/temp/p3_raw/GSE47415/untar/GSM1149137_F_Ns10.txt.gz 
+Read /kaggle/temp/p3_raw/GSE47415/untar/GSM1149138_F_Ns11.txt.gz 
+Read /kaggle/temp/p3_raw/GSE47415/untar/GSM1149139_F_Ns12.txt.gz 
+Read /kaggle/temp/p3_raw/GSE47415/untar/GSM1149140_F_Ns13.txt.gz 
+Read /kaggle/temp/p3_raw/GSE47415/untar/GSM1149141_F_Ns14.txt.gz 
+Read /kaggle/temp/p3_raw/GSE47415/untar/GSM1149142_F_Sm1.txt.gz 
+Read /kaggle/temp/p3_raw/GSE47415/untar/GSM1149143_F_Sm2.txt.gz 
+Read /kaggle/temp/p3_raw/GSE47415/untar/GSM1149144_F_Sm3.txt.gz 
+Read /kaggle/temp/p3_raw/GSE47415/untar/GSM1149145_F_Sm4.txt.gz 
+Read /kaggle/temp/p3_raw/GSE47415/untar/GSM1149146_F_Sm5.txt.gz 
+Read /kaggle/temp/p3_raw/GSE47415/untar/GSM1149147_F_Sm6.txt.gz 
+Read /kaggle/temp/p3_raw/GSE47415/untar/GSM1149148_F_Sm7.txt.gz 
+Read /kaggle/temp/p3_raw/GSE47415/untar/GSM1149149_F_Sm8.txt.gz 
+Read /kaggle/temp/p3_raw/GSE47415/untar/GSM1149150_F_Sm9.txt.gz 
+Read /kaggle/temp/p3_raw/GSE47415/untar/GSM1149151_F_Sm10.txt.gz 
+Read /kaggle/temp/p3_raw/GSE47415/untar/GSM1149152_F_Sm11.txt.gz 
+Read /kaggle/temp/p3_raw/GSE47415/untar/GSM1149153_F_Sm12.txt.gz 
+Array 1 corrected
+Array 2 corrected
+Array 3 corrected
+Array 4 corrected
+Array 5 corrected
+Array 6 corrected
+Array 7 corrected
+Array 8 corrected
+Array 9 corrected
+Array 10 corrected
+Array 11 corrected
+Array 12 corrected
+Array 13 corrected
+Array 14 corrected
+Array 15 corrected
+Array 16 corrected
+Array 17 corrected
+Array 18 corrected
+Array 19 corrected
+Array 20 corrected
+Array 21 corrected
+Array 22 corrected
+Array 23 corrected
+Array 24 corrected
+Array 25 corrected
+Array 26 corrected
+Array 27 corrected
+Array 28 corrected
+Array 29 corrected
+Array 30 corrected
+Array 31 corrected
+Array 32 corrected
+Array 33 corrected
+Array 34 corrected
+Array 35 corrected
+Array 36 corrected
+Array 37 corrected
+Array 38 corrected
+Array 39 corrected
+Array 40 corrected
+Array 41 corrected
+Array 42 corrected
+Array 43 corrected
+Array 44 corrected
+Array 45 corrected
+Array 46 corrected
+Array 47 corrected
+Array 48 corrected
+Agilent single colour: normexp + quantile; 41000 probes x 48 arrays 
+v the series-matrix values: 48 samples, 41000 features; Spearman r median 0.998, min 0.995; samples with r < 0.5: 0 
+GPL6480: symbols from column 'GENE_SYMBOL' (30936 of 41108 rows) 
+features with a symbol: 30936 of 41000 
+sex check: metadata sex for 48 samples; mismatches 0 
+PCA on the 2000 most variable features (label-free): variance explained PC1-5 47.6 6.6 5.3 3.6 3.3 % 
+correlation outliers (flag only, no removal): 1 
+panel blood: genes found 9; median score 0.07 
+panel brain: genes found 13; median score -0.02 
+panel choroid_plexus: genes found 10; median score -0.08 
+panel ieg: genes found 14; median score 0.13 
+written: 41000 features x 48 samples (log2) 
