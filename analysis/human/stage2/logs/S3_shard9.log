@@ -1,0 +1,41 @@
+S3 paper audit: 313 records, mode shard
+  1/31 E-MTAB-14167: 0 papers, status ok
+  2/31 GSE105449: 2 papers, status ok
+  3/31 E-MTAB-10600: 1 papers, status ok
+  4/31 E-MTAB-6094: 2 papers, status ok
+  5/31 GSE140829: 2 papers, status ok
+  6/31 GSE15222: 1 papers, status ok
+/usr/local/lib/python3.13/dist-packages/openpyxl/styles/stylesheet.py:237: UserWarning: Workbook contains no default style, apply openpyxl's default
+  warn("Workbook contains no default style, apply openpyxl's default")
+  7/31 GSE160769: 1 papers, status ok
+  8/31 GSE167492: 1 papers, status ok
+  9/31 GSE134578: 2 papers, status ok
+  10/31 GSE181813: 1 papers, status ok
+  11/31 GSE125050: 1 papers, status ok
+  12/31 GSE198048: 1 papers, status ok
+  13/31 GSE185909: 2 papers, status ok
+  14/31 GSE222494: 1 papers, status ok
+  15/31 GSE117589: 1 papers, status ok
+  16/31 GSE243750: 1 papers, status ok
+  17/31 GSE261050: 1 papers, status ok
+  18/31 GSE23323: 2 papers, status ok
+/usr/local/lib/python3.13/dist-packages/openpyxl/worksheet/_reader.py:329: UserWarning: Unknown extension is not supported and will be removed
+  warn(msg)
+  19/31 GSE174409: 4 papers, status ok
+  20/31 GSE280268: 1 papers, status ok
+  21/31 GSE271789: 1 papers, status ok
+  22/31 GSE30272: 1 papers, status ok
+  23/31 GSE311885: 1 papers, status ok
+  24/31 GSE44770: 1 papers, status ok
+  25/31 GSE328648: 1 papers, status ok
+/usr/local/lib/python3.13/dist-packages/openpyxl/worksheet/_reader.py:329: UserWarning: Unknown extension is not supported and will be removed
+  warn(msg)
+  26/31 GSE214637: 2 papers, status ok
+/usr/local/lib/python3.13/dist-packages/openpyxl/worksheet/_reader.py:329: UserWarning: Unknown extension is not supported and will be removed
+  warn(msg)
+  27/31 GSE62699: 1 papers, status ok
+  28/31 GSE97476: 1 papers, status ok
+  29/31 GSE69960: 2 papers, status ok
+  30/31 GSE352256: 1 papers, status ok
+  31/31 GSE53695: 1 papers, status ok
+shard 9 of 10: 31 records written
