@@ -1,4 +1,6 @@
 record	pmid_or_geo	file	sheet	header_row	column	n_rows	n_values	values	by_group	other_columns
+E-MTAB-11279	34948253	Additional_File_S1.xlsx	Whole Blood DNAm Age Prediction	1	Smoker (Yes/No)	30	30	"[[""Yes"", 19], [""No"", 11]]"	"{""Disease State (AMD/Normal)"": [[""Normal x Yes"", 10], [""AMD x Yes"", 9], [""Normal x No"", 6], [""AMD x No"", 5]]}"	Sample_Name; Chronological Age (Years); Smoker (Yes/No); Gender (Male/Female); Disease State (AMD/Normal); Horvath Multi Tissue Clock Predicted DNA; Hannum Clock Predicted DNAm Age (Years); Skin & Blood Clock Predicted DNAm Age (Y; Horvath Multi Tissue Clock Age Accelerat; Hannum Clock Age Acceleration Difference; Skin & Blood Clock Age Acceleration Diff
+E-MTAB-11279	34948253	Additional_File_S3.xlsx	RPE_IPA_CNA	0	(row) nicotinic acid |  | chemical - endogenous mammalian | nicotinic acid | 1 |  | 1 | 0.0118 | 0.0339 | ANGPT1	255	0	[]	{}	
 E-MTAB-12751	38383592	41598_2024_54474_MOESM1_ESM.docx	table 1	0	(row)  | NICOTINE & METABOLITE | 20579 | Nicotine | ng/mL	15	0	[]	{}	Category; Analyte - URMC Central Lab; Code Analyte - URMC Central Lab; Description; Unit
 E-MTAB-12751	38383592	41598_2024_54474_MOESM2_ESM.docx	table 1	0	(row)  | - Currently smoking ≥10 cigarettes/day for ≥3 years | - Used E-cigs ≥ 6 months | - Previously smoked ≥10 cigarettes/day for ≥3 years | - Never smoked	14	0	[]	{}	INCLUSION
 E-MTAB-12751	38383592	41598_2024_54474_MOESM2_ESM.docx	table 2	1	Cigarettes per day	77	77	"[[""10"", 24], [""20"", 23], [""15"", 14], [""17"", 7], [""12"", 7], [""50"", 1], [""40"", 1]]"	{}	SubjectID; Brand; Cigarettes per day; Number of years; Pack years
@@ -227,6 +229,7 @@ GSE47415	25621181	NIHMS653150-supplement-SI_Table_5.xlsx	p1	0	(row) Table of sig
 GSE47415	25621181	NIHMS653150-supplement-SI_Table_6.xlsx	Sheet1	0	(row) Hierarchical clustering of smoking correlated genes in male (A) and female (B) smokers |  |  |  | 	113	0	[]	{}	Hierarchical clustering of smoking corre
 GSE47415	25621181	NIHMS653150-supplement-SI_Table_8.xlsx	Sheet1	0	(row) a) Oncogenic gene sets significantly enriched in female smokers |  |  | 	31	0	[]	{}	a) Oncogenic gene sets significantly enr
 GSE47415	25621181	NIHMS653150-supplement-SI_Table_8.xlsx	Sheet1	0	(row) b) Oncogenic gene sets significantly enriched in male smokers |  |  | 	31	0	[]	{}	a) Oncogenic gene sets significantly enr
+GSE54837	25265030	pone.0107381.s001.docx	table 1	0	(row) Mean Pack Years | 48.4	15	0	[]	{}	Number; 138
 GSE55962	24830457	pone.0097491.s004.docx	table 1	0	(row) Females TOP 10 genes COPD vs. Smokers	44	0	[]	{}	Females TOP 10 genes COPD vs. Smokers
 GSE55962	24830457	pone.0097491.s004.docx	table 1	0	(row) Males TOP 10 genes COPD vs. Smokers	44	0	[]	{}	Females TOP 10 genes COPD vs. Smokers
 GSE55962	24830457	pone.0097491.s005.docx	table 1	0	(row) TOP 10 genes different at baseline in Smoker males vs. smokers females	36	0	[]	{}	TOP 10 genes different at baseline in CO

@@ -677,7 +677,8 @@ def write(res, prio):
          f"papers with open full text read: {n['full_text']}\nretracted papers: {n['retracted']}\n"
          f"records with a tobacco-industry match (to check by hand): {len(n['tobacco_records'])}\n"
          f"records with a smoking column in a supplementary table: {len(n['supp_smoking_records'])}\n"
-         f"record errors: {sum(1 for r in res.values() if r['status'] != 'ok')}\n")
+         f"record errors: {sum(1 for r in res.values() if r['status'] != 'ok')}\n"
+         f"paper errors (retry these records): {sum(1 for r in res.values() for p in r['papers'] if 'title' not in p)}\n")
     open(OUT + "S3_summary.txt", "w").write(s)
     print(s)
 

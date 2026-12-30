@@ -225,8 +225,59 @@ Decisions are in `S2_screen2_hand.tsv` (one row per record and cell; regions and
   - GSE85426 and GSE140829 have no linked paper; the mined papers are reuse papers, so these records need a hand check.
 - **Round 3.** `ROUND` is set to 3: the Kaggle notebooks run 10 S3 shards and the merge.
 
+## 2026-12-30: round 3 done (Screen 3 harvest) and Screen 3 hand decisions
+
+- **Kaggle round 3:** 10 shards and the merge in about 8 minutes.
+  - EBI connection resets hit 4 BioStudies records and 23 records at the Europe PMC paper step; all were retried in the session (short).
+  - Result: 313 records, 291 with a paper (47 found only by accession mining), 312 open full texts read, 0 errors left.
+  - The summary now also counts paper-level errors.
+- **Decisions** are in `S2_screen3_hand.tsv`: 167 rows, built by `S3_hand_build.py` from the Screen 2 rows plus the hand overrides written in that script.
+  - Columns added: smoking source, smoking definition, diagnosis criteria, papers, tobacco.
+  - Totals: smoking INCL 28 / UNC 57; AD INCL 54 / UNC 28. No record was excluded at Screen 3.
+- **Tobacco industry (D-25):** only E-MTAB-5278, E-MTAB-5279 and E-MTAB-12751 (PMI R&D, Philip Morris Products S.A.). They were already flagged TOBACCO. No other record matched in affiliations, grants, funding, conflict-of-interest or acknowledgement statements.
+- **Retraction:** one paper (PMID 34845413, a reuse paper of GSE140831, which is LINK). No primary paper is retracted.
+- **Smoking definitions found; cells changed:**
+  - SMK-CNC → SMK-CN: GSE18723 (39 v 39, after dropping 1 former smoker), GSE47415 and GSE220113 (never = < 100 cigarettes in lifetime).
+  - SMK-CN → SMK-CNC: GSE105449 (its 'non-smokers' include people who quit more than 5 years ago).
+  - E-MTAB-12751: SMK-CN 66 v 50. Screen 2 had counted 34 former smokers as current: 'former cigarette smoker' did not match the former rule. The rule is fixed in H0; no other S2b record was affected.
+  - GSE161986: codes resolved from supplementary Table S3 (0 No, 1 Yes, 2 Ex-smoker, 9 Unknown): SMK-CN 20 v 6, within controls 8 v 3.
+  - COPDGene: definition found (current = 'smoke cigarettes now, as of one month ago'). GSE324136 is the same cohort and compartment as GSE158699: one independence group, now UNC.
+  - The source of the status was found for:
+    - GSE253155 (LIBD): cotinine or nicotine toxicology plus next-of-kin;
+    - GSE15289 (NOWAC): smoking in the past week;
+    - GSE274848: breath CO;
+    - GSE27272: cotinine;
+    - GSE71220: self-report and / or eCO.
+- **New smoking brain candidate:** GSE62699 (NAc, alcohol study).
+  - Per-donor smoking is given only in supplementary Table S10: Yes 42 / No 18 / Ex 7 / Unknown 15; within controls 20 v 7.
+  - To be linked to the GEO samples by age, sex, PMI, pH and RIN. Probable donor overlap with GSE161986.
+- **AD criteria found** for most records (NINCDS-ADRDA, NIA-AA, IWG-2, CERAD / Braak). Flags added:
+  - E-MTAB-11103 moved to AD-MCI: its 'AD' group is MCI due to AD plus preclinical AD.
+  - GSE63060 / GSE63061 (AddNeuroMed): POSSIBLE-AD, because the AD group includes possible AD.
+  - GSE113524: CTRL-PATH (controls up to Braak IV).
+  - GSE261050: CHECK-DEF (how its AD group was cut is not stated).
+- **Papers:**
+  - No primary paper: 15 records (flag NO-PAPER; the definitions rest on the record only, e.g. GSE85426, GSE140829, GSE23323).
+  - Paper not open: 24 records (flag NOT-OPEN).
+- **Smoking in AD cohorts:** no AD record has a smoking column in any open supplementary table, and none reports smoking per donor in the text (GSE249477 gives it at group level only). This confirms the Screen 2 finding: the joint smoking and AD analysis is cross-cohort unless controlled-access cohorts give smoking per donor.
+- **Cells after Screen 3** (records with ≥ 10 donors per arm):
+
+  | Cell | INCL | UNC |
+  |---|---|---|
+  | SMK-CN, brain | 1 (GSE30272 DLPFC) | 2 |
+  | SMK-CNC, brain | 3 (GSE171936 NAc; GSE253155 NAc and DLPFC) | 3 |
+  | SMK-CN, blood | 11 | 9 |
+  | SMK-CNC, blood | 9 | 17 |
+  | SMK-CF, blood | 3 | 3 |
+  | SMK-EN, blood | 1 | 14 |
+  | AD-C, brain | 28 | 17 |
+  | AD-C, blood | 16 | 8 |
+  | AD-MCI, blood | 2 | 0 |
+  | AD-PATH, brain | 7 | 2 |
+
 ## Next
 
 1. Kaggle rounds 1 and 2 are done (`hs2_slot0..9.ipynb`).
 2. In the session: Screen 2 hand review done for smoking and AD (see above). Next: Screen 1 hand screening of the new S2a records (`S2_screen1.tsv`, decision UNC), then Screen 3 (papers: definitions, donor overlaps, smoking per donor in AD cohorts).
-3. Kaggle round 3: Screen 3 harvest (run the notebooks). A later round: re-run H0 with the fixed region and AD rules, and retry the 10 E-GEOD read errors.
+3. Kaggle round 3 done. A later round: re-run H0 and S2b with the fixed region, AD and 'former cigarette smoker' rules, and retry the 10 E-GEOD read errors.
+4. Next in the session: roles D / R / T per cell, independence groups, the human workbook, PRISMA 2020 flow and `S2_REPORT.md`.

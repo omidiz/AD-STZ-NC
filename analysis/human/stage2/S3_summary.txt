@@ -1,8 +1,9 @@
-S3 paper audit, 2026-12-30 08:30 UTC
+S3 paper audit, 2026-12-30 08:45 UTC
 records: 313 (165 INCL/UNC in the Screen 2 hand review)
-records with a paper: 264 (found only by accession mining: 44)
-papers with open full text read: 276
+records with a paper: 291 (found only by accession mining: 47)
+papers with open full text read: 312
 retracted papers: 1
 records with a tobacco-industry match (to check by hand): 3
-records with a smoking column in a supplementary table: 33
-record errors: 4
+records with a smoking column in a supplementary table: 35
+record errors: 0
+S3 paper audit: 4 records with BioStudies errors and 23 records with Europe PMC paper errors (connection resets) were retried in the session on 2026-12-30; all succeeded. Paper errors left: 0.

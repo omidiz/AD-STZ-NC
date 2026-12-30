@@ -220,7 +220,9 @@ def smoke_cat(key, val, values=()):
     return c
 
 
-SMOKE_TEXT = [("never", r"never[- ]?smok"), ("former", r"\b(ex|former)[- ]?smok"), ("non", r"\bnon[- ]?smok"), ("current", r"\bcurrent[- ]?smok|\bsmokers?\b")]
+# 'former cigarette smoker' (E-MTAB-12751) was read as current: an optional 'cigarette' / 'tobacco' between the words (Screen 3, 2026-12-30)
+SMOKE_TEXT = [("never", r"never[- ]?((cigarette|tobacco)[- ])?smok"), ("former", r"\b(ex|former|past|previous)[- ]?((cigarette|tobacco)[- ])?smok|\bquit(ted)? smok|stopped smok"),
+              ("non", r"\bnon[- ]?((cigarette|tobacco)[- ])?smok"), ("current", r"\bcurrent[- ]?((cigarette|tobacco)[- ])?smok|\bsmokers?\b")]
 SMOKE_TEXT_VALUE = SMOKE_TEXT[:3] + [("non", r"\bno[- ]smok|not smok"), ("current", r"\bcurrent[- ]?smok|\bsmokers?\b|\bsmoking\b|^cigarettes?$")]
 
 
