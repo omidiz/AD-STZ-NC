@@ -53,8 +53,8 @@
 ++ echo '"BIOCONDUCTOR/packages/3.20/data/annotation/src/contrib/GenomeInfoDbData_1.2.13.tar.gz"'
 ++ tr -d '"'
 + URL=BIOCONDUCTOR/packages/3.20/data/annotation/src/contrib/GenomeInfoDbData_1.2.13.tar.gz
-++ echo BIOCONDUCTOR/packages/3.20/data/annotation/src/contrib/GenomeInfoDbData_1.2.13.tar.gz
 ++ sed -e 's#^BIOCONDUCTOR#https://bioconductor.org# ; s#^GALAXY_BIOARCHIVE#https://bioarchive.galaxyproject.org# ; s#^GALAXY_DEPOT#https://depot.galaxyproject.org#'
+++ echo BIOCONDUCTOR/packages/3.20/data/annotation/src/contrib/GenomeInfoDbData_1.2.13.tar.gz
 + URL=https://bioconductor.org/packages/3.20/data/annotation/src/contrib/GenomeInfoDbData_1.2.13.tar.gz
 ++ echo 8798e58b89d84d9fa6a85f2191704668
 ++ tr -d '"'
@@ -62,7 +62,7 @@
 + curl -L https://bioconductor.org/packages/3.20/data/annotation/src/contrib/GenomeInfoDbData_1.2.13.tar.gz
   % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
                                  Dload  Upload  Total   Spent   Left   Speed
-  0      0   0      0   0      0      0      0                              0100 12.32M 100 12.32M   0      0 15.07M      0                              0100 12.32M 100 12.32M   0      0 15.07M      0                              0100 12.32M 100 12.32M   0      0 15.07M      0                              0
+  0      0   0      0   0      0      0      0                              0100 12.32M 100 12.32M   0      0 64.20M      0                              0100 12.32M 100 12.32M   0      0 64.18M      0                              0100 12.32M 100 12.32M   0      0 64.17M      0                              0
 + [[ 0 == 0 ]]
 ++ uname -s
 + [[ Linux == \L\i\n\u\x ]]
@@ -150,13 +150,13 @@ packaged installation of ‘GenomeInfoDbData’ as ‘GenomeInfoDbData_1.2.13_R_
 ++ echo BIOCONDUCTOR/packages/3.20/data/annotation/src/contrib/org.Hs.eg.db_3.20.0.tar.gz
 ++ sed -e 's#^BIOCONDUCTOR#https://bioconductor.org# ; s#^GALAXY_BIOARCHIVE#https://bioarchive.galaxyproject.org# ; s#^GALAXY_DEPOT#https://depot.galaxyproject.org#'
 + URL=https://bioconductor.org/packages/3.20/data/annotation/src/contrib/org.Hs.eg.db_3.20.0.tar.gz
-++ echo 191276f1fde82d731babe624c7a9063f
 ++ tr -d '"'
+++ echo 191276f1fde82d731babe624c7a9063f
 + MD5=191276f1fde82d731babe624c7a9063f
 + curl -L https://bioconductor.org/packages/3.20/data/annotation/src/contrib/org.Hs.eg.db_3.20.0.tar.gz
   % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
                                  Dload  Upload  Total   Spent   Left   Speed
-  0      0   0      0   0      0      0      0                              0 95 93.68M  95 89.90M   0      0 87.54M      0   00:01   00:01         89.89M100 93.68M 100 93.68M   0      0 86.90M      0   00:01   00:01         89.89M100 93.68M 100 93.68M   0      0 86.89M      0   00:01   00:01         89.89M100 93.68M 100 93.68M   0      0 86.89M      0   00:01   00:01         89.89M
+  0      0   0      0   0      0      0      0                              0 40 93.68M  40 38.18M   0      0 36.09M      0   00:02   00:01   00:01 37.96M 71 93.68M  71 66.73M   0      0 32.41M      0   00:02   00:02         33.25M 97 93.68M  97 91.59M   0      0 29.94M      0   00:03   00:03         30.45M100 93.68M 100 93.68M   0      0 29.35M      0   00:03   00:03         30.45M100 93.68M 100 93.68M   0      0 29.35M      0   00:03   00:03         30.45M100 93.68M 100 93.68M   0      0 29.35M      0   00:03   00:03         30.45M
 + [[ 0 == 0 ]]
 ++ uname -s
 + [[ Linux == \L\i\n\u\x ]]
