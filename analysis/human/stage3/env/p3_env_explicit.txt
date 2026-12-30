@@ -28,6 +28,7 @@ https://conda.anaconda.org/conda-forge/noarch/argcomplete-3.9.3-pyh5ded981_0.con
 https://conda.anaconda.org/conda-forge/noarch/kernel-headers_linux-64-6.12.0-he073ed8_6.conda#ad5a27ffc9350af2624927dd79edf2be
 https://conda.anaconda.org/conda-forge/noarch/sysroot_linux-64-2.39-hc4b9eeb_6.conda#bc073c887526f93b09b8ca490192790b
 https://conda.anaconda.org/conda-forge/linux-64/binutils_impl_linux-64-2.46.1-default_hfdba357_103.conda#e86f9dc615d7533c5be8b15b3a1dee8d
+https://conda.anaconda.org/conda-forge/linux-64/binutils_linux-64-2.46.1-default_h4852527_103.conda#ca26f0a4f8d04fd83147af557fbd932c
 https://conda.anaconda.org/conda-forge/linux-64/libgfortran5-16.2.0-h6b99dfc_10.conda#31d37ca7806267e740d5a790f25a80c2
 https://conda.anaconda.org/conda-forge/linux-64/libgfortran-16.2.0-h69a702a_10.conda#5da6cfe2a2aa1d9c20456bcbdd64ccf1
 https://conda.anaconda.org/conda-forge/linux-64/libopenblas-0.3.34-pthreads_hf13c14d_2.conda#7e19fcd73d7f0997d3cb3326d2586a86
@@ -214,6 +215,9 @@ https://conda.anaconda.org/conda-forge/linux-64/libboost-1.85.0-h0ccab89_4.conda
 https://conda.anaconda.org/conda-forge/linux-64/libboost-headers-1.85.0-ha770c72_4.conda#00e4848983222729ccb7c69f1039f4b9
 https://conda.anaconda.org/conda-forge/linux-64/libboost-devel-1.85.0-h00ab1b0_4.conda#ded76b8670cb505006c891c4d45844a5
 https://conda.anaconda.org/conda-forge/linux-64/boost-cpp-1.85.0-h3c6214e_4.conda#cc4533eabf5caa8b4fbb56418d1617a9
+https://conda.anaconda.org/conda-forge/linux-64/gcc_linux-64-16.2.0-h0ab548f_4.conda#2888e44d60dc46c7adf725a54616f531
+https://conda.anaconda.org/conda-forge/linux-64/gfortran_linux-64-16.2.0-hf502a2e_4.conda#b4c087e57fd65a1a29bf494cac77898c
+https://conda.anaconda.org/conda-forge/linux-64/gxx_linux-64-16.2.0-h223162a_4.conda#da103ced41615a38f2aefeb3673c48ee
 https://conda.anaconda.org/conda-forge/linux-64/libhwloc-2.13.0-default_he001693_1000.conda#c197985b58bc813d26b42881f0021c82
 https://conda.anaconda.org/conda-forge/linux-64/libjemalloc-5.4.0-hee9eb32_3.conda#083982d36c8b9474acb766c4277397fc
 https://conda.anaconda.org/conda-forge/noarch/r-rematch-2.0.0-r44hc72bb7e_2.conda#9f6f463b456d1f8c99308fc1022f900a

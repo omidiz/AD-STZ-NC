@@ -1,18 +1,61 @@
-GSE253155 method counts (2026-12-30 12:28:51 UTC) 
+GSE253155 method counts (2026-12-30 13:22:09 UTC) 
 series matrix: 1 file(s), 194 samples; platforms GPL21290 
 --- GSE253155_counts.txt.gz (9.1 MB): first lines 
   R15181	R15183_merged	R15207	R15274	R15394	R15395	R15396	R15399	R15402	R15428	R15477	R15480	R15481	R19315	R19362	R19425	R19457_merged	R19469	R19487	R19592	R19598	R19652	R19728_merged	R19752_merged	R19802	R19862	R21876	R21877	R21878	R21879	R21880	R21881	R21882_merged	R21883	R21885	R21886	R21887	R21889	R21890	R21891	R21892	R21893	R21894	R21896	R21897.1	R21898	R21899	R21900	R21901	R21902	R21904_merged 
   ENSG00000000003.15	236	370	159	482	356	353	368	859	409	291	338	394	640	184	448	303	263	300	492	385	265	234	365	261	337	364	613	306	547	459	327	293	1296	271	386	385	217	308	366	331	410	305	198	365	318	441	623	473	314	2088	79	203	302	323	240	345	212	463	418	552	394	615	237	351	255	219	285	338	220	459	492	753	320	197	385	386	104	293	292	320	438	161	315	401	256	292	283	356	327	547	481	935	443	557	236	 
   ENSG00000000005.6	1	1	0	0	3	0	1	0	1	1	2	0	1	0	3	1	0	0	1	0	1	1	0	1	1	7	6	0	1	3	0	1	2	3	1	3	1	0	1	2	4	0	0	0	0	1	2	2	2	2	0	3	0	0	0	1	0	0	0	1	0	3	1	0	0	0	0	0	1	0	3	1	2	0	0	0	0	0	3	2	0	1	0	2	3	2	0	3	0	1	1	1	1	2	0	1	2	0	0	4	4	5	3	0	4	3	1	2	2	3	6	2	5	5	2	1	2	1	17	4	5	5	1	5	3	6	4	1	8	1	4	1	4	6	2	5	4	6	3	2	2	6	2	4	2	3	2	5	7	4	2	2	6	4	3	0	5	1	6	6	4	8	3	4	3	0	3	3	5	4	4	8	3	2	1	3	7	5	4	3	7	6	4	1	2	2	2	6	7	2	2 
-file columns: 195; id column 'R15181'; numeric 194 (detection 0, values 194) 
+header has one field fewer than the data rows: first column taken as feature ids 
+file columns: 195; id column 'feature_id'; numeric 194 (detection 0, values 194) 
 author counts kept as counts 
-columns matched to GSM: 152 of 194; unmatched e.g. R15183_merged, R19457_merged, R19728_merged, R19752_merged, R21882_merged 
+  matched by prefix: R15183_merged -> R15183 
+  matched by prefix: R19457_merged -> R19457 
+  matched by prefix: R19728_merged -> R19728 
+  matched by prefix: R19752_merged -> R19752 
+  matched by prefix: R21882_merged -> R21882 
+  matched by prefix: R21897.1 -> R21897 
+  matched by prefix: R21904_merged -> R21904 
+  matched by prefix: R21910_merged -> R21910 
+  matched by prefix: R21914.1 -> R21914 
+  matched by prefix: R21918.1 -> R21918 
+  matched by prefix: R21924_merged -> R21924 
+  matched by prefix: R21926_merged -> R21926 
+  matched by prefix: R21940_merged -> R21940 
+  matched by prefix: R21941.1 -> R21941 
+  matched by prefix: R21945_merged -> R21945 
+  matched by prefix: R21951_merged -> R21951 
+  matched by prefix: R21956_merged -> R21956 
+  matched by prefix: R21961_merged -> R21961 
+  matched by prefix: R15915_merged -> R15915 
+  matched by prefix: R15973.1 -> R15973 
+  matched by prefix: R16262_merged -> R16262 
+  matched by prefix: R16643_merged -> R16643 
+  matched by prefix: R16881_merged -> R16881 
+  matched by prefix: R17068_merged -> R17068 
+  matched by prefix: R17156_merged -> R17156 
+  matched by prefix: R21790_merged -> R21790 
+  matched by prefix: R21791_merged -> R21791 
+  matched by prefix: R21795_merged -> R21795 
+  matched by prefix: R21805_merged -> R21805 
+  matched by prefix: R21808.1 -> R21808 
+  matched by prefix: R21809_merged -> R21809 
+  matched by prefix: R21811.1 -> R21811 
+  matched by prefix: R21824_merged -> R21824 
+  matched by prefix: R21829_merged -> R21829 
+  matched by prefix: R21830_merged -> R21830 
+  matched by prefix: R21835_merged -> R21835 
+  matched by prefix: R21855_merged -> R21855 
+  matched by prefix: R21856_merged -> R21856 
+  matched by prefix: R21859_merged -> R21859 
+  matched by prefix: R21860_merged -> R21860 
+  matched by prefix: R21863.1 -> R21863 
+columns matched to GSM: 194 of 194 
+series matrix holds no value table (or not used) 
 features with a symbol: 36157 of 61125 
-sex check: metadata sex for 152 samples; mismatches 54 
-PCA on the 2000 most variable features (label-free): variance explained PC1-5 56.3 3.6 3.4 2.3 2 % 
+sex check: metadata sex for 194 samples; mismatches 3 
+PCA on the 2000 most variable features (label-free): variance explained PC1-5 56.4 3.7 3.6 2.2 1.9 % 
 correlation outliers (flag only, no removal): 0 
 panel blood: genes found 6; median score -0.08 
-panel brain: genes found 6; median score 0.03 
-panel choroid_plexus: genes found 8; median score -0.16 
-panel ieg: genes found 11; median score -0.04 
-written: 61125 features x 152 samples (counts) 
+panel brain: genes found 6; median score 0.02 
+panel choroid_plexus: genes found 8; median score -0.15 
+panel ieg: genes found 11; median score -0.07 
+written: 61125 features x 194 samples (counts) 

@@ -1,12 +1,18 @@
   get GSE79092_GA_JITW_Matrix_Raw.txt.gz
   get GSE79092_series_matrix.txt.gz
 GSE79092: 2 files
-GSE79092 method illumina_neqc (2026-12-30 12:28:42 UTC) 
+GSE79092 method illumina_neqc (2026-12-30 13:21:50 UTC) 
 series matrix: 1 file(s), 106 samples; platforms GPL10904 
 --- GSE79092_GA_JITW_Matrix_Raw.txt.gz (20.5 MB): first lines 
   ID_REF	10010265114_A.AVG_Signal	10010265114_B.AVG_Signal	10010265114_C.AVG_Signal	10010265114_D.AVG_Signal	10010265114_E.AVG_Signal	10010265114_F.AVG_Signal	10010265114_G.AVG_Signal	10010265114_H.AVG_Signal	10010265114_I.AVG_Signal	10010265114_J.AVG_Signal	10010265114_L.AVG_Signal	10011068017_A.AVG_Signal	10011068017_B.AVG_Signal	10011068017_C.AVG_Signal	10011068017_D.AVG_Signal	10011068017_E.AVG_ 
   ILMN_1762337	87.97762	81.12262	92.26343	91.99738	100.71930	90.60060	88.76537	83.72209	100.60250	101.33450	94.94787	98.06656	99.16795	96.80094	95.34761	101.30720	98.48956	103.96370	93.79168	100.71510	104.37180	94.63264	96.76605	104.94580	99.75140	89.46491	113.53560	96.75073	95.30733	102.59580	101.90660	100.13560	102.38950	98.82755	99.95605	103.43390	107.56010	102.00320	116.30430	111.88150	106.80860 
   ILMN_2055271	95.59138	87.33125	100.95580	95.24014	101.76380	95.97747	93.25024	95.50493	98.73759	109.41260	97.10874	115.48950	104.44460	104.38600	106.63920	99.07725	102.71590	113.76830	113.10350	108.87640	110.50790	108.41240	119.22490	108.29960	107.41730	106.89570	124.88390	114.54670	108.28210	115.23140	108.07750	110.42450	132.85910	106.04990	127.48530	114.44300	126.07820	114.52980	125.88190	123.16 
 file columns: 107; id column 'ID_REF'; numeric 106 (detection 0, values 106) 
-Error: detection and value columns do not pair: read by hand
+FLAG NO-DETECTION: no detection p-values and no control probes in the file: neqc is not possible; log2 + quantile (no background correction) 
+columns matched to GSM: 106 of 106 
+series-matrix values: no shared features or samples (0, 106) 
+GPL10904: symbols from column 'ORF' (34603 of 34695 rows) 
+Error in .testForValidKeys(x, keys, keytype, fks) : 
+  None of the keys entered are valid keys for 'SYMBOL'. Please use the keys method to see a listing of valid arguments.
+Calls: [ ... select -> .select -> testSelectArgs -> .testForValidKeys
 Execution halted

@@ -1,31 +1,17 @@
   get GSE20189_RAW.tar
   get GSE20189_series_matrix.txt.gz
 GSE20189: 2 files
-GSE20189 method affy_rma (2026-12-30 12:28:55 UTC) 
+GSE20189 method affy_rma (2026-12-30 13:21:57 UTC) 
 series matrix: 1 file(s), 162 samples; platforms GPL571 
 RAW.tar: 162 files; types CEL.gz 
 CEL array types: HG-U133A_2 162 
 Bioconductor version 3.20 (BiocManager 1.30.27), R 4.4.3 (2025-02-28)
-Installing package(s) 'BiocVersion', 'pd.hg.u133a.2'
-trying URL 'https://bioconductor.org/packages/3.20/bioc/src/contrib/BiocVersion_3.20.0.tar.gz'
-Content type 'application/gzip' length 983 bytes
-==================================================
-downloaded 983 bytes
-
+Installing package(s) 'pd.hg.u133a.2'
 trying URL 'https://bioconductor.org/packages/3.20/data/annotation/src/contrib/pd.hg.u133a.2_3.12.0.tar.gz'
 Content type 'application/gzip' length 9843108 bytes (9.4 MB)
 ==================================================
 downloaded 9.4 MB
 
-* installing *source* package ‘BiocVersion’ ...
-** using staged installation
-** help
-*** installing help indices
-** building package indices
-** testing if installed package can be loaded from temporary location
-** testing if installed package can be loaded from final location
-** testing if installed package keeps a record of temporary installation path
-* DONE (BiocVersion)
 * installing *source* package ‘pd.hg.u133a.2’ ...
 ** using staged installation
 ** R
@@ -41,7 +27,7 @@ downloaded 9.4 MB
 * DONE (pd.hg.u133a.2)
 
 The downloaded source packages are in
-	‘/tmp/RtmpyrH5hw/downloaded_packages’
+	‘/tmp/RtmpZ3zJkM/downloaded_packages’
 Updating HTML index of packages in '.Library'
 Making 'packages.html' ... done
 Loading required package: pd.hg.u133a.2
@@ -211,7 +197,17 @@ Reading in : /kaggle/temp/p3_raw/GSE20189/untar/GSM506582.CEL.gz
 Reading in : /kaggle/temp/p3_raw/GSE20189/untar/GSM506583.CEL.gz
 Reading in : /kaggle/temp/p3_raw/GSE20189/untar/GSM506584.CEL.gz
 Background correcting
-Error in basicRMA(pms, pnVec, normalize, background) : 
-  ERROR; return code from pthread_create() is 22
-Calls: <Anonymous> -> <Anonymous> -> .local -> basicRMA
-Execution halted
+Normalizing
+Calculating Expression
+HG-U133A_2: RMA 22277 probe sets x 162 arrays 
+v the series-matrix values: 162 samples, 22277 features; Spearman r median 1, min 1; samples with r < 0.5: 0 
+GPL571: symbols from column 'Gene Symbol' (21225 of 22277 rows) 
+features with a symbol: 21225 of 22277 
+sex check: metadata sex for 0 samples; mismatches 0 
+PCA on the 2000 most variable features (label-free): variance explained PC1-5 46.1 6.7 6.3 4.5 3.5 % 
+correlation outliers (flag only, no removal): 3 
+panel blood: genes found 14; median score 0.08 
+panel brain: genes found 15; median score -0.02 
+panel choroid_plexus: genes found 11; median score -0.03 
+panel ieg: genes found 17; median score 0.01 
+written: 22277 features x 162 samples (log2) 
