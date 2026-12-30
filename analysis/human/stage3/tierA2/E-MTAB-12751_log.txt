@@ -1,7 +1,0 @@
-E-MTAB-12751 method processed (2026-12-30 17:16:36 UTC) 
-series matrix: 1 file(s), 1393 samples; platforms GPL570 
---- Rochester_Blood_Study_mRNA.processed.txt (42 MB): first lines 
-  "Assay Name"	"1"	"2"	"3"	"4"	"5"	"6"	"7"	"8"	"9"	"10"	"11"	"12"	"13"	"14"	"15"	"16"	"17"	"18"	"19"	"20"	"21"	"22"	"23"	"24"	"25"	"26"	"27"	"28"	"29"	"30"	"31"	"32"	"33"	"34"	"35"	"36"	"37"	"38"	"39"	"40"	"41"	"42"	"43"	"44"	"45"	"46"	"47"	"48"	"49"	"50"	"51"	"52"	"53"	"54"	"55"	"56"	"57"	"58"	"59"	"60"	"61"	"62"	"63"	"64"	"65"	"66"	"67"	"68"	"69"	"70"	"71"	"72"	"73"	"74"	"75"	"76"	"77"	"78"	"79"	" 
-  "Composite Element REF"	"signal"	"signal"	"signal"	"signal"	"signal"	"signal"	"signal"	"signal"	"signal"	"signal"	"signal"	"signal"	"signal"	"signal"	"signal"	"signal"	"signal"	"signal"	"signal"	"signal"	"signal"	"signal"	"signal"	"signal"	"signal"	"signal"	"signal"	"signal"	"signal"	"signal"	"signal"	"signal"	"signal"	"signal"	"signal"	"signal"	"signal"	"signal"	"signal"	"signal"	"signal"	"signal 
-  "A1BG"	"5.08241283037271"	"5.12157142097326"	"4.9304554081602"	"5.03007482222169"	"5.071926906347"	"5.46167106056961"	"4.78045590241245"	"4.98030725139094"	"4.89197306842145"	"5.18391410617747"	"5.55545977406155"	"5.17725912676333"	"5.09184925089724"	"5.33136099329551"	"5.1049521117276"	"4.81295499585065"	"5.10783111543387"	"4.94322623131219"	"5.10889847326899"	"5.65010301391714"	"5.10023467397431 
-file columns: 1394; id column 'Assay Name'; numeric 0 (detection 0, values 0) 
