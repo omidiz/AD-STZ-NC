@@ -1,46 +1,74 @@
+  retry 1 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/279/E-MTAB-5279/Files/: <urlopen error [Errno 111] Connection refused>
 E-MTAB-5279: 92 files listed, 89 match '\.CEL$', SDRF ['E-MTAB-5279.sdrf.txt']
-  retry 1 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/279/E-MTAB-5279/Files/E-MTAB-5279.sdrf.txt: <urlopen error [Errno 111] Connection refused>
+  retry 1 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/279/E-MTAB-5279/Files/U133_20130117_Bioserve_3.CEL: <urlopen error [Errno 111] Connection refused>
+  retry 2 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/279/E-MTAB-5279/Files/U133_20130117_Bioserve_3.CEL: <urlopen error [Errno 111] Connection refused>
+  retry 3 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/279/E-MTAB-5279/Files/U133_20130117_Bioserve_3.CEL: <urlopen error [Errno 111] Connection refused>
   retry 1 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/279/E-MTAB-5279/Files/U133_20130117_Bioserve_7.CEL: <urlopen error [Errno 111] Connection refused>
-  retry 2 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/279/E-MTAB-5279/Files/U133_20130117_Bioserve_7.CEL: <urlopen error [Errno 111] Connection refused>
-  retry 3 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/279/E-MTAB-5279/Files/U133_20130117_Bioserve_7.CEL: <urlopen error [Errno 111] Connection refused>
-  retry 1 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/279/E-MTAB-5279/Files/U133_20130117_Bioserve_11.CEL: <urlopen error [Errno 111] Connection refused>
-  retry 2 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/279/E-MTAB-5279/Files/U133_20130117_Bioserve_11.CEL: <urlopen error [Errno 111] Connection refused>
+  retry 1 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/279/E-MTAB-5279/Files/U133_20130117_Bioserve_12.CEL: <urlopen error [Errno 111] Connection refused>
+  retry 1 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/279/E-MTAB-5279/Files/U133_20130117_Bioserve_13.CEL: <urlopen error [Errno 111] Connection refused>
+  retry 2 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/279/E-MTAB-5279/Files/U133_20130117_Bioserve_13.CEL: <urlopen error [Errno 111] Connection refused>
   retry 1 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/279/E-MTAB-5279/Files/U133_20130117_Bioserve_14.CEL: <urlopen error [Errno 111] Connection refused>
-  retry 1 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/279/E-MTAB-5279/Files/U133_20130117_Bioserve_16.CEL: <urlopen error [Errno 111] Connection refused>
+  retry 2 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/279/E-MTAB-5279/Files/U133_20130117_Bioserve_14.CEL: <urlopen error [Errno 111] Connection refused>
+  retry 3 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/279/E-MTAB-5279/Files/U133_20130117_Bioserve_14.CEL: <urlopen error [Errno 111] Connection refused>
+  retry 1 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/279/E-MTAB-5279/Files/U133_20130117_Bioserve_15.CEL: <urlopen error [Errno 111] Connection refused>
   retry 1 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/279/E-MTAB-5279/Files/U133_20130117_Bioserve_17.CEL: <urlopen error [Errno 111] Connection refused>
-  retry 2 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/279/E-MTAB-5279/Files/U133_20130117_Bioserve_17.CEL: <urlopen error [Errno 111] Connection refused>
-  retry 3 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/279/E-MTAB-5279/Files/U133_20130117_Bioserve_17.CEL: <urlopen error [Errno 111] Connection refused>
   retry 1 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/279/E-MTAB-5279/Files/U133_20130117_Bioserve_18.CEL: <urlopen error [Errno 111] Connection refused>
-  retry 1 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/279/E-MTAB-5279/Files/U133_20130117_Bioserve_19.CEL: <urlopen error [Errno 111] Connection refused>
-  retry 2 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/279/E-MTAB-5279/Files/U133_20130117_Bioserve_19.CEL: <urlopen error [Errno 111] Connection refused>
-  retry 1 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/279/E-MTAB-5279/Files/U133_20130117_Bioserve_21.CEL: <urlopen error [Errno 111] Connection refused>
-  retry 2 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/279/E-MTAB-5279/Files/U133_20130117_Bioserve_21.CEL: <urlopen error [Errno 111] Connection refused>
-  retry 1 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/279/E-MTAB-5279/Files/U133_20130117_Bioserve_22.CEL: <urlopen error [Errno 111] Connection refused>
-  retry 2 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/279/E-MTAB-5279/Files/U133_20130117_Bioserve_22.CEL: <urlopen error [Errno 111] Connection refused>
-  retry 1 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/279/E-MTAB-5279/Files/U133_20130117_Bioserve_24.CEL: <urlopen error [Errno 111] Connection refused>
-  retry 1 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/279/E-MTAB-5279/Files/U133_20130117_Bioserve_25.CEL: <urlopen error [Errno 111] Connection refused>
-  retry 2 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/279/E-MTAB-5279/Files/U133_20130117_Bioserve_25.CEL: <urlopen error [Errno 111] Connection refused>
-  retry 1 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/279/E-MTAB-5279/Files/U133_20130117_Bioserve_26.CEL: <urlopen error [Errno 111] Connection refused>
-  retry 2 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/279/E-MTAB-5279/Files/U133_20130117_Bioserve_26.CEL: <urlopen error [Errno 111] Connection refused>
-  retry 3 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/279/E-MTAB-5279/Files/U133_20130117_Bioserve_26.CEL: <urlopen error [Errno 111] Connection refused>
-  retry 4 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/279/E-MTAB-5279/Files/U133_20130117_Bioserve_26.CEL: <urlopen error [Errno 111] Connection refused>
-  retry 1 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/279/E-MTAB-5279/Files/U133_20130117_Bioserve_27.CEL: <urlopen error [Errno 111] Connection refused>
-  retry 2 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/279/E-MTAB-5279/Files/U133_20130117_Bioserve_27.CEL: <urlopen error [Errno 111] Connection refused>
-  retry 3 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/279/E-MTAB-5279/Files/U133_20130117_Bioserve_27.CEL: <urlopen error [Errno 111] Connection refused>
-  retry 4 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/279/E-MTAB-5279/Files/U133_20130117_Bioserve_27.CEL: <urlopen error [Errno 111] Connection refused>
+  retry 1 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/279/E-MTAB-5279/Files/U133_20130117_Bioserve_20.CEL: <urlopen error [Errno 111] Connection refused>
+  retry 1 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/279/E-MTAB-5279/Files/U133_20130117_Bioserve_23.CEL: <urlopen error [Errno 111] Connection refused>
+  retry 2 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/279/E-MTAB-5279/Files/U133_20130117_Bioserve_23.CEL: <urlopen error [Errno 111] Connection refused>
+  retry 3 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/279/E-MTAB-5279/Files/U133_20130117_Bioserve_23.CEL: <urlopen error [Errno 111] Connection refused>
+  retry 1 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/279/E-MTAB-5279/Files/U133_20130117_Bioserve_28.CEL: <urlopen error [Errno 111] Connection refused>
+  retry 2 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/279/E-MTAB-5279/Files/U133_20130117_Bioserve_28.CEL: <urlopen error [Errno 111] Connection refused>
   retry 1 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/279/E-MTAB-5279/Files/U133_20130117_Bioserve_29.CEL: <urlopen error [Errno 111] Connection refused>
   retry 1 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/279/E-MTAB-5279/Files/U133_20130117_Bioserve_33.CEL: <urlopen error [Errno 111] Connection refused>
   retry 2 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/279/E-MTAB-5279/Files/U133_20130117_Bioserve_33.CEL: <urlopen error [Errno 111] Connection refused>
   retry 3 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/279/E-MTAB-5279/Files/U133_20130117_Bioserve_33.CEL: <urlopen error [Errno 111] Connection refused>
-  retry 1 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/279/E-MTAB-5279/Files/U133_20130117_Bioserve_37.CEL: <urlopen error [Errno 111] Connection refused>
+  retry 4 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/279/E-MTAB-5279/Files/U133_20130117_Bioserve_33.CEL: <urlopen error [Errno 111] Connection refused>
+  retry 1 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/279/E-MTAB-5279/Files/U133_20130117_Bioserve_34.CEL: <urlopen error [Errno 111] Connection refused>
   retry 1 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/279/E-MTAB-5279/Files/U133_20130117_Bioserve_38.CEL: <urlopen error [Errno 111] Connection refused>
+  retry 1 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/279/E-MTAB-5279/Files/U133_20130117_Bioserve_40.CEL: <urlopen error [Errno 111] Connection refused>
   retry 1 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/279/E-MTAB-5279/Files/U133_20130117_Bioserve_41.CEL: <urlopen error [Errno 111] Connection refused>
   retry 2 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/279/E-MTAB-5279/Files/U133_20130117_Bioserve_41.CEL: <urlopen error [Errno 111] Connection refused>
-  retry 3 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/279/E-MTAB-5279/Files/U133_20130117_Bioserve_41.CEL: <urlopen error [Errno 111] Connection refused>
-  retry 4 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/279/E-MTAB-5279/Files/U133_20130117_Bioserve_41.CEL: <urlopen error [Errno 111] Connection refused>
+  retry 1 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/279/E-MTAB-5279/Files/U133_20130117_Bioserve_43.CEL: <urlopen error [Errno 111] Connection refused>
   retry 1 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/279/E-MTAB-5279/Files/U133_20130117_Bioserve_44.CEL: <urlopen error [Errno 111] Connection refused>
-  retry 2 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/279/E-MTAB-5279/Files/U133_20130117_Bioserve_44.CEL: <urlopen error [Errno 111] Connection refused>
-E-MTAB-5279 method affy_rma (2026-12-30 17:46:17 UTC) 
+  retry 1 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/279/E-MTAB-5279/Files/U133_20130117_Bioserve_45.CEL: <urlopen error [Errno 111] Connection refused>
+  retry 1 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/279/E-MTAB-5279/Files/U133_20130117_Bioserve_48.CEL: <urlopen error [Errno 111] Connection refused>
+  retry 1 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/279/E-MTAB-5279/Files/U133_20130117_Bioserve_50.CEL: <urlopen error [Errno 111] Connection refused>
+  retry 2 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/279/E-MTAB-5279/Files/U133_20130117_Bioserve_50.CEL: <urlopen error [Errno 111] Connection refused>
+  retry 1 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/279/E-MTAB-5279/Files/U133_20130117_Bioserve_53.CEL: <urlopen error [Errno 111] Connection refused>
+  retry 1 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/279/E-MTAB-5279/Files/U133_20130117_Bioserve_57.CEL: <urlopen error [Errno 111] Connection refused>
+  retry 1 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/279/E-MTAB-5279/Files/U133_20130117_Bioserve_59.CEL: <urlopen error [Errno 111] Connection refused>
+  retry 1 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/279/E-MTAB-5279/Files/U133_20130117_Bioserve_60.CEL: <urlopen error [Errno 111] Connection refused>
+  retry 2 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/279/E-MTAB-5279/Files/U133_20130117_Bioserve_60.CEL: <urlopen error [Errno 111] Connection refused>
+  retry 1 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/279/E-MTAB-5279/Files/U133_20130117_Bioserve_62.CEL: <urlopen error [Errno 111] Connection refused>
+  retry 2 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/279/E-MTAB-5279/Files/U133_20130117_Bioserve_62.CEL: <urlopen error [Errno 111] Connection refused>
+  retry 1 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/279/E-MTAB-5279/Files/U133_20130117_Bioserve_65.CEL: <urlopen error [Errno 111] Connection refused>
+  retry 2 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/279/E-MTAB-5279/Files/U133_20130117_Bioserve_65.CEL: <urlopen error [Errno 111] Connection refused>
+  retry 1 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/279/E-MTAB-5279/Files/U133_20130117_Bioserve_67.CEL: <urlopen error [Errno 111] Connection refused>
+  retry 2 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/279/E-MTAB-5279/Files/U133_20130117_Bioserve_67.CEL: <urlopen error [Errno 111] Connection refused>
+  retry 3 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/279/E-MTAB-5279/Files/U133_20130117_Bioserve_67.CEL: <urlopen error [Errno 111] Connection refused>
+  retry 1 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/279/E-MTAB-5279/Files/U133_20130117_Bioserve_68.CEL: <urlopen error [Errno 111] Connection refused>
+  retry 2 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/279/E-MTAB-5279/Files/U133_20130117_Bioserve_68.CEL: <urlopen error [Errno 111] Connection refused>
+  retry 3 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/279/E-MTAB-5279/Files/U133_20130117_Bioserve_68.CEL: <urlopen error [Errno 111] Connection refused>
+  retry 4 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/279/E-MTAB-5279/Files/U133_20130117_Bioserve_68.CEL: <urlopen error [Errno 111] Connection refused>
+  retry 1 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/279/E-MTAB-5279/Files/U133_20130117_Bioserve_72.CEL: <urlopen error [Errno 111] Connection refused>
+  retry 1 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/279/E-MTAB-5279/Files/U133_20130117_Bioserve_73.CEL: <urlopen error [Errno 111] Connection refused>
+  retry 2 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/279/E-MTAB-5279/Files/U133_20130117_Bioserve_73.CEL: <urlopen error [Errno 111] Connection refused>
+  retry 1 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/279/E-MTAB-5279/Files/U133_20130117_Bioserve_74.CEL: <urlopen error [Errno 111] Connection refused>
+  retry 2 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/279/E-MTAB-5279/Files/U133_20130117_Bioserve_74.CEL: <urlopen error [Errno 111] Connection refused>
+  retry 1 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/279/E-MTAB-5279/Files/U133_20130117_Bioserve_75.CEL: <urlopen error [Errno 111] Connection refused>
+  retry 1 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/279/E-MTAB-5279/Files/U133_20130117_Bioserve_76.CEL: <urlopen error [Errno 111] Connection refused>
+  retry 1 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/279/E-MTAB-5279/Files/U133_20130117_Bioserve_79.CEL: <urlopen error [Errno 111] Connection refused>
+  retry 2 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/279/E-MTAB-5279/Files/U133_20130117_Bioserve_79.CEL: <urlopen error [Errno 111] Connection refused>
+  retry 3 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/279/E-MTAB-5279/Files/U133_20130117_Bioserve_79.CEL: <urlopen error [Errno 111] Connection refused>
+  retry 1 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/279/E-MTAB-5279/Files/U133_20130117_Bioserve_80.CEL: <urlopen error [Errno 111] Connection refused>
+  retry 1 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/279/E-MTAB-5279/Files/U133_20130117_Bioserve_81.CEL: <urlopen error [Errno 111] Connection refused>
+  retry 2 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/279/E-MTAB-5279/Files/U133_20130117_Bioserve_81.CEL: <urlopen error [Errno 111] Connection refused>
+  retry 1 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/279/E-MTAB-5279/Files/U133_20130117_Bioserve_82.CEL: <urlopen error [Errno 111] Connection refused>
+  retry 1 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/279/E-MTAB-5279/Files/U133_20130117_Bioserve_86.CEL: <urlopen error [Errno 111] Connection refused>
+  retry 1 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/279/E-MTAB-5279/Files/U133_20130117_Bioserve_89.CEL: <urlopen error [Errno 111] Connection refused>
+E-MTAB-5279: pseudo series matrix with 89 samples (platforms ['GPL570'])
+E-MTAB-5279 method affy_rma (2026-12-30 18:42:49 UTC) 
 series matrix: 1 file(s), 89 samples; platforms GPL570 
 CEL array types: HG-U133_Plus_2 89 
 Bioconductor version 3.20 (BiocManager 1.30.27), R 4.4.3 (2025-02-28)
@@ -65,7 +93,7 @@ downloaded 23.7 MB
 * DONE (pd.hg.u133.plus.2)
 
 The downloaded source packages are in
-	‘/tmp/RtmpqNMcYv/downloaded_packages’
+	‘/tmp/RtmpHDlpvV/downloaded_packages’
 Updating HTML index of packages in '.Library'
 Making 'packages.html' ... done
 Loading required package: pd.hg.u133.plus.2
@@ -168,6 +196,11 @@ HG-U133_Plus_2: RMA 54675 probe sets x 89 arrays
 series matrix holds no value table (or not used) 
 GPL570: symbols from column 'Gene Symbol' (45782 of 54675 rows) 
 features with a symbol: 45782 of 54675 
-Error in svd(x, nu = 0, nv = k) : a dimension is zero
-Calls: prcomp -> prcomp.default -> svd
-Execution halted
+sex check: metadata sex for 89 samples; mismatches 4 
+PCA on the 2000 most variable features (label-free): variance explained PC1-5 25.1 10.5 8.8 5.9 3.6 % 
+correlation outliers (flag only, no removal): 9 
+panel blood: genes found 17; median score 0.14 
+panel brain: genes found 23; median score -0.07 
+panel choroid_plexus: genes found 19; median score -0.13 
+panel ieg: genes found 21; median score -0.05 
+written: 54675 features x 89 samples (log2) 
