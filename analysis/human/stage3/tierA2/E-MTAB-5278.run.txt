@@ -1,0 +1,2 @@
+E-MTAB-5278: 237 files listed, 234 match '\.CEL$', SDRF ['E-MTAB-5278.sdrf.txt']
+  retry 1 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/278/E-MTAB-5278/Files/E-MTAB-5278.sdrf.txt: <urlopen error [Errno 111] Connection refused>

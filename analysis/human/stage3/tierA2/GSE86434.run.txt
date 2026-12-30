@@ -1,0 +1,19 @@
+  get GSE86434_non-normalized_data.txt.gz
+  get GSE86434_series_matrix.txt.gz
+GSE86434: 2 files
+GSE86434 method illumina_neqc (2026-12-30 17:14:26 UTC) 
+series matrix: 1 file(s), 251 samples; platforms GPL10558 
+--- GSE86434_non-normalized_data.txt.gz (78.9 MB): first lines 
+  # Outlying samples or incorrectly labelled samples removed based on sex or cell-type mismatch (Sample 247, i.e., P008902.TTCgP.01).  
+  X	PROBE_ID	SYMBOL	P009051.12012014.TTC8.01.AVG_Signal	P009051.12012014.TTC8.01.Detection.Pval	P008874.13052013.TTC4.02.AVG_Signal	P008874.13052013.TTC4.02.Detection.Pval	X9157.PAX.GC.AVG_Signal	X9157.PAX.GC.Detection.Pval	X9080.CD4.AVG_Signal	X9080.CD4.Detection.Pval	P007821.10102013.TTCgP.01.AVG_Signal	P007821.10102013.TTCgP.01.Detection.Pval	P009028.09122013.TTCgP.01.AVG_Signal	P009028.09122013. 
+  1	1	ILMN_1762337	7A5	114.4469	0.7051948	107.2688	0.5701299	99.0887	0.6038961	115.1418	0.3662338	113.5659	0.274026	114.0138	0.5623376	115.6961	0.1220779	117.5852	0.3961039	110.7791	0.5805195	106.3235	0.8363636	101.8643	0.9766234	117.0682	0.8038961	120.7947	0.3935065	93.39262	0.9337662	113.5923	0.2571429	99.8536	0.9246753	103.1067	0.8545455	116.4873	0.4662338	105.2627	0.338961	107.8334	0.3337662	106 
+skipped 1 comment line(s) 
+header has one field fewer than the data rows: first column taken as feature ids 
+file columns: 4; id column 'feature_id'; numeric 0 (detection 0, values 0) 
+Error in dimnames(x) <- dn : 
+  length of 'dimnames' [1] not equal to array extent
+Calls: rownames<-
+In addition: Warning message:
+In fread(f, sep = sep, header = FALSE, skip = nskip + 1) :
+  Stopped early on line 7. Expected 4 fields but found 14. Consider fill=TRUE. First discarded non-empty line: <<4	4	ILMN_2383229	A1CF	124.6412	0.2194805	110.2639	0.4051948	99.57545	0.5779221	110.8845	0.6181818	115.5513	0.1909091	121.0115	0.3012987	105.81	0.5844156	113.1337	0.6454545	112.5378	0.4818182	111.7261	0.5272727	116.1799	0.5467532	132.617	0.2194805	114.4878	0.6662338	98.7172	0.6675324	100.9775	0.8545455	109.6002	0.4324675	111.4024	0.4181818	109.4589	0.8220779	106.686	0.2727273	105.8176	0.4337662	110.1032	0.3571429	103.3081	0.6	104.2228	0.7077922	100.6109	0.7766234	101.9853	0.3727273	110.3934	0.879>>
+Execution halted
