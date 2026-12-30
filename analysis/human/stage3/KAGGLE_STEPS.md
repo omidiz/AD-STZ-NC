@@ -15,3 +15,13 @@
 5. Output: `stage3/pilot/` on the branch (logs, sample, feature and QC tables, hashes); the expression matrices in the notebook
    output (`/kaggle/working/p3`) and as assets of the draft release `p3-data`.
 6. When the log ends with `STAGE 3 pilot COMPLETE`, tell the session; it reads `stage3/pilot/SUMMARY.txt` and the run logs.
+
+## P3 round 2: Tier A batch 1 (40 records, 4 notebooks at the same time)
+
+1. Import the 4 notebooks `analysis/human/stage3/kaggle/hs3_tierA1_slot0.ipynb` … `hs3_tierA1_slot3.ipynb`.
+2. Same settings as the pilot (Accelerator None, Internet On, secret GITHUB_AD); Save & Run All (Commit) for all 4.
+3. Each slot builds the environment (about 5 minutes), then runs its 10 records of `P3_tierA1.tsv`, two at a time. The raw
+   downloads of a record are deleted after it is processed (hashes are kept). Expected time: 2–5 hours per slot.
+4. Output: `stage3/tierA1/` (per-record logs, sample, feature and QC tables, hashes; one `matrices.hashes.slotK.tsv` per slot);
+   matrices as assets of the draft release `p3-data`.
+5. When all 4 logs end with `STAGE 3 tierA1.slotK COMPLETE`, tell the session.

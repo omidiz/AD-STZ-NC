@@ -54,6 +54,10 @@ untar_raw <- function() {
   f <- list.files(d, full.names = TRUE); say("RAW.tar: ", length(f), " files; types ", paste(names(table(sub(".*?\\.", "", basename(f)))), collapse = " "))
   f
 }
+raw_files <- function() {  # per-sample files: from the RAW.tar, else the supplementary text files of the series
+  if (length(list.files(raw, "_RAW\\.tar$"))) return(untar_raw())
+  f <- list.files(raw, "\\.txt(\\.gz)?$", full.names = TRUE); f[!grepl("_series_matrix|\\.annot\\.txt$|filelist", f)]
+}
 gsm_of <- function(x) regmatches(x, regexpr("GSM[0-9]+", x))
 match_cols <- function(cols) {  # map matrix columns (sample names in an author file) to GSM, using the series-matrix fields
   g <- rep(NA_character_, length(cols)); hit <- grepl("^GSM[0-9]+$", cols); g[hit] <- cols[hit]
@@ -97,6 +101,12 @@ peek <- function(f, n = 4) {  # write the first lines of a file to the log (form
 }
 
 E <- NULL; feat <- NULL; counts <- FALSE
+if (method == "agilent_auto") {  # Agilent: Feature Extraction or ImaGene files; one or two channels (series-matrix channel_count)
+  f <- raw_files(); f <- f[grepl("\\.txt(\\.gz)?$", f)]; con <- gzfile(f[1]); h <- readLines(con, n = 1); close(con)
+  nch <- suppressWarnings(as.integer(pheno$channel_count[1]))
+  method <- if (grepl("^Begin Header", h)) "imagene2" else if (identical(nch, 2L)) "agilent2" else "agilent1"
+  say("Agilent format: ", if (method == "imagene2") "ImaGene" else "Feature Extraction", ", channels ", nch, " -> method ", method)
+}
 if (method == "inspect") {
   f <- c(setdiff(list.files(raw, full.names = TRUE), mats), if (length(list.files(raw, "_RAW\\.tar$"))) head(untar_raw(), 3))
   for (x in f[!dir.exists(f) & !grepl("\\.(tar|annot\\.txt|part)$", f)]) peek(x, 6)
@@ -112,15 +122,18 @@ if (method == "inspect") {
     E <- if (is.null(E)) e else { k <- intersect(rownames(E), rownames(e)); say("second array type: kept ", length(k), " shared probe sets"); cbind(E[k, ], e[k, ]) }
   }
 } else if (method == "agilent1") {
-  f <- untar_raw(); f <- f[grepl("\\.txt(\\.gz)?$", f)]; peek(f[1], 3)
+  f <- raw_files(); f <- f[grepl("\\.txt(\\.gz)?$", f)]; peek(f[1], 3)
   x <- read.maimages(f, source = "agilent", green.only = TRUE, other.columns = "gIsWellAboveBG")
   ctl <- if (!is.null(x$genes$ControlType)) x$genes$ControlType != 0 else rep(FALSE, nrow(x))
   y <- normalizeBetweenArrays(backgroundCorrect(x, method = "normexp", offset = 16), method = "quantile")
   y <- avereps(y[!ctl, ], ID = y$genes$ProbeName[!ctl])  # replicate spots of the same probe (not probes sharing a symbol)
   E <- y$E; colnames(E) <- gsm_of(colnames(E)); say("Agilent single colour: normexp + quantile; ", nrow(E), " probes x ", ncol(E), " arrays")
-} else if (method %in% c("twocol_generic", "imagene2")) {
-  f <- untar_raw(); f <- f[grepl("\\.txt(\\.gz)?$", f)]; peek(f[1], 2)
-  if (method == "imagene2") {  # one file per channel: 532 nm = Cy3 (green), 635 nm = Cy5 (red)
+} else if (method %in% c("twocol_generic", "imagene2", "agilent2")) {
+  f <- raw_files(); f <- f[grepl("\\.txt(\\.gz)?$", f)]; peek(f[1], 2)
+  if (method == "agilent2") {
+    x <- read.maimages(f, source = "agilent"); arr <- gsm_of(basename(f))
+    if (!is.null(x$genes$ControlType)) x <- x[x$genes$ControlType == 0, ]
+  } else if (method == "imagene2") {  # one file per channel: 532 nm = Cy3 (green), 635 nm = Cy5 (red)
     g <- sort(f[grepl("_532\\.txt(\\.gz)?$", basename(f))]); r5 <- f[grepl("_635\\.txt(\\.gz)?$", basename(f))]
     r <- r5[match(gsm_of(basename(g)), gsm_of(basename(r5)))]  # pair by GSM (file names differ, e.g. GSM572517 ..._NSr_635)
     if (anyNA(r)) stop("no 635 file for: ", paste(head(basename(g[is.na(r)]), 3), collapse = ", "))
@@ -154,7 +167,7 @@ if (method == "inspect") {
           "; of log10(sample/pool) ", round(median(r2, na.rm = TRUE), 2), " (if near 1, the file holds both channels: channel reading possible)")
     }
   }
-} else if (method %in% c("illumina_neqc", "abi_quantile", "counts")) {
+} else if (method %in% c("illumina_neqc", "abi_quantile", "table_quantile", "counts", "fpkm_log")) {
   f <- file.path(raw, strsplit(a[6], ";", fixed = TRUE)[[1]][1]); peek(f, 3)
   d <- read_author(f)
   idc <- names(d)[1]; num <- names(d)[sapply(d, is.numeric)]; num <- setdiff(num, idc)
@@ -171,8 +184,10 @@ if (method == "inspect") {
       x <- new("EListRaw", list(E = M, other = list(Detection = P), genes = data.frame(ID = rownames(M))))
       E <- neqc(x, detection.p = "Detection")$E; say("neqc (normexp with detection p-values, quantile, log2)")
     }
-  } else if (method == "abi_quantile") {
+  } else if (method %in% c("abi_quantile", "table_quantile")) {
     E <- normalizeBetweenArrays(log2(pmax(M, 1)), method = "quantile"); say("log2 + quantile")
+  } else if (method == "fpkm_log") {
+    E <- log2(M + 1); say("FLAG FPKM-ONLY: RPKM / FPKM values, log2(x + 1); not counts (limma-trend only)")
   } else {
     if (any(abs(M - round(M)) > 1e-6, na.rm = TRUE)) say("FLAG NOT-INTEGER: the count file holds non-integer values (normalised?)")
     E <- M; counts <- TRUE; say("author counts kept as counts")
@@ -221,7 +236,7 @@ panels <- list(xist = "XIST", ygenes = c("RPS4Y1", "DDX3Y", "KDM5D", "UTY", "EIF
                choroid_plexus = c("TTR", "FOLR1", "KCNJ13", "CLIC6", "SLC4A5", "OTX2", "KL", "PRLR"),
                ieg = c("FOS", "FOSB", "JUN", "JUNB", "EGR1", "EGR2", "ARC", "NPAS4", "NR4A1", "DUSP1", "IER2"))
 q <- data.table(gsm = colnames(L), sapply(panels, score))
-q[, sex_pred := ifelse(is.na(ygenes - xist), NA, ifelse(ygenes - xist > 0, "M", "F"))]
+q[, sex_pred := as.character(ifelse(is.na(ygenes - xist), NA, ifelse(ygenes - xist > 0, "M", "F")))]  # character: "F" in a logical column becomes FALSE
 if (all(is.na(q$xist)) && sum(!is.na(q$ygenes)) > 10) {  # no XIST on the platform: two clusters of the Y-gene score, kept only if well separated
   y <- q$ygenes; ok <- !is.na(y); km <- kmeans(y[ok], centers = range(y[ok]))
   sep <- abs(diff(km$centers[, 1])) / sqrt(km$tot.withinss / (sum(ok) - 2))

@@ -7,6 +7,8 @@ set -u
 REPO="$(cd "$(dirname "$0")/../../.." && pwd)"; cd "$REPO"
 T=analysis/human/stage3; BRANCH=${BRANCH:-claude/optimistic-wright-0ydy29}; ROLE=${ROLE:-pilot}
 RAW=${RAW:-/kaggle/temp/p3_raw}; OUT=$T/$ROLE; WORK=/kaggle/working/p3; JOBS=${JOBS:-3}
+NSLOTS=${NSLOTS:-1}; SLOT=${SLOT:-0}; SFX=""; [ "$NSLOTS" -gt 1 ] && SFX=".slot$SLOT"  # record k of the table goes to slot k mod NSLOTS
+KEEP_RAW=${KEEP_RAW:-0}  # 0: the downloaded files of a record are deleted after it is processed (their hashes are kept)
 mkdir -p "$RAW" "$OUT" "$WORK" $T/env
 git config user.name "Hossein Omidi"; git config user.email "343078013+omidiz@users.noreply.github.com"
 step() { echo; echo "=== $(date -u '+%Y-%m-%d %H:%M UTC') $1"; }
@@ -31,8 +33,9 @@ upload() {  # upload <file>: replace the asset of the same name
 }
 
 step "environment"
-P3_ENV_LOG=$T/env/p3_env_explicit.txt source $T/p3_env.sh > $T/env/p3_env_log.txt 2>&1; st=$?; cat $T/env/p3_env_log.txt
-cp /kaggle/temp/mm/preprocessCore_build_*.log $T/env/ 2>/dev/null
+EL=$T/env/p3_env_log$SFX.txt  # one file per slot: notebooks running at the same time do not write the same file
+P3_ENV_LOG=$T/env/p3_env_explicit$SFX.txt source $T/p3_env.sh > $EL 2>&1; st=$?; cat $EL
+for f in /kaggle/temp/mm/preprocessCore_build_*.log; do [ -e "$f" ] && cp "$f" "$T/env/$(basename "$f" .log)$SFX.log"; done
 [ $st -ne 0 ] && { push "Human stage 3 (Kaggle): $ROLE environment failed (logs)" $T/env; echo "STAGE 3 $ROLE STOPPED: environment"; exit 1; }
 one() {  # one <id> <method> <files>
   local id=$1 m=$2 f=$3 d=$RAW/$1
@@ -40,23 +43,26 @@ one() {  # one <id> <method> <files>
   python3 -I $T/P3_fetch.py "$id" "$f" "$d" "$OUT/$id.hashes.tsv" > "$OUT/$id.run.txt" 2>&1 || { echo "$id: download failed"; return; }
   "$P3_R" $T/P3_preprocess.R "$id" "$m" "$d" "$OUT" analysis/human/stage2/S2b_samples.tsv.gz "$f" >> "$OUT/$id.run.txt" 2>&1 \
     && echo "$id: done" || echo "$id: R step failed (see $OUT/$id.run.txt)"
+  [ "$KEEP_RAW" = 1 ] || rm -rf "$d"
 }
 step "records ($ROLE, $JOBS at a time)"
 REDO=$OUT/REDO  # optional: only the records listed there are run again; the others keep their outputs
+k=-1
 while IFS=$'\t' read -r id m f note; do
+  k=$((k + 1)); [ $((k % NSLOTS)) -ne "$SLOT" ] && continue
   [ -s "$REDO" ] && ! grep -qx "$id" "$REDO" && continue
   while [ "$(jobs -rp | wc -l)" -ge "$JOBS" ]; do sleep 5; done
   echo "start $id ($m)"; one "$id" "$m" "$f" &
 done < <(tail -n +2 $T/P3_$ROLE.tsv); wait
 step "matrices: notebook output and release assets"
 RID=$(release_id); echo "release id: ${RID:-none}"
-touch "$OUT/matrices.hashes.tsv"
+touch "$OUT/matrices.hashes$SFX.tsv"
 for e in "$OUT"/*_expr.tsv.gz; do
   [ -e "$e" ] || continue; mv "$e" "$WORK/"; b=$WORK/$(basename "$e")
-  grep -v "^$(basename "$b")"$'\t' "$OUT/matrices.hashes.tsv" > "$OUT/m.tmp"; mv "$OUT/m.tmp" "$OUT/matrices.hashes.tsv"
+  grep -v "^$(basename "$b")"$'\t' "$OUT/matrices.hashes$SFX.tsv" > "$OUT/m$SFX.tmp"; mv "$OUT/m$SFX.tmp" "$OUT/matrices.hashes$SFX.tsv"
   code=none; [ -n "$RID" ] && code=$(upload "$b"); echo "$(basename "$b"): upload $code"
-  printf "%s\t%s\t%s\trelease upload HTTP %s\n" "$(basename "$b")" "$(stat -c %s "$b")" "$(sha256sum "$b" | cut -d' ' -f1)" "$code" >> "$OUT/matrices.hashes.tsv"
+  printf "%s\t%s\t%s\trelease upload HTTP %s\n" "$(basename "$b")" "$(stat -c %s "$b")" "$(sha256sum "$b" | cut -d' ' -f1)" "$code" >> "$OUT/matrices.hashes$SFX.tsv"
 done
-cat "$OUT"/*_log.txt > "$OUT/SUMMARY.txt" 2>/dev/null; rm -f "$REDO"
-push "Human stage 3 (Kaggle): $ROLE pre-processing and sample checks" "$OUT" $T/env
-step "STAGE 3 $ROLE COMPLETE"
+[ "$NSLOTS" -eq 1 ] && { cat "$OUT"/*_log.txt > "$OUT/SUMMARY.txt" 2>/dev/null; rm -f "$REDO"; }
+push "Human stage 3 (Kaggle): $ROLE${SFX} pre-processing and sample checks" "$OUT" $T/env
+step "STAGE 3 $ROLE${SFX} COMPLETE"

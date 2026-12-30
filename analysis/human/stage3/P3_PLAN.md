@@ -90,3 +90,11 @@ CHECK 6, PROCESSED 3, FPKM-ONLY 1, TARGETED 1.
   269 arrays, and the Y-gene score was reversed by sex (all 111 males low): in this file format SR holds Cy3 (sample), SG Cy5
   (reference); mapping fixed. GSE23323: one 635 file has another name (pairing by GSM). Sex now also read from the GEO
   characteristics when stage 2 has none. Run 5 redoes GSE23323 and GSE30272.
+- 2026-12-30, pilot run 5: GSE23323 (r = 0.94 with the authors' values; sample Cy5 on all 44 arrays) and GSE30272 (r = 0.95 after
+  the channel fix) done. The Y-gene sex split of GSE30272 is complete (one borderline case, GSM750157); the 90 mismatches in the
+  pilot QC table are a coding error (sex written into a logical column), fixed. **Pilot complete: all 7 technologies work.**
+- Tier A batch 1 (`P3_tierA1.tsv`, 40 records: the 33 GEO arrays and author-count records of Tier A with a clear method, plus the
+  7 pilot records again, so that every Tier A output comes from one code version). New methods: agilent_auto (Feature Extraction
+  or ImaGene, one or two channels), table_quantile, fpkm_log. Batch 2 (later): FASTQ records (salmon), ArrayExpress records,
+  GSE84422 (MSBB: only the BA9/46 arrays), GSE87650 and GSE97474 (SuperSeries: subsets), GSE241957 (NanoString, supporting
+  only), GSE198048 (normalised matrix only).

@@ -30,6 +30,8 @@ def get(url, dest=None):
     raise SystemExit(f"DOWNLOAD FAILED {url}")
 
 
+if names == ["*"]:  # all supplementary files of the series (per-sample files outside a RAW.tar)
+    names = sorted(set(n for n in re.findall(r'href="([^"/?]+)"', get(base + "suppl/")) if n != "filelist.txt" and not n.startswith("..")))
 mat = sorted(set(re.findall(r'href="([^"]+_series_matrix\.txt\.gz)"', get(base + "matrix/"))))
 todo = [("suppl/" + n, n) for n in names] + [("matrix/" + m, m) for m in mat]
 with open(htsv, "a") as hf:

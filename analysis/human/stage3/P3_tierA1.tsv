@@ -1,0 +1,41 @@
+id	method	files	note
+GSE158699	counts	GSE158699_gene_TMM_counts.csv.gz	TMM counts: the integer check decides
+GSE135304	illumina_neqc	GSE135304_raw.txt.gz	HT-12 v4 raw
+GSE324136	affy_rma	GSE324136_RAW.tar	HuGene 1.1 ST CEL
+GSE33000	series_ratio_log10		Rosetta/Merck 44k v a common DLPFC pool; no raw channel files: Resolver log10 ratios; DLPFC, AD-C
+GSE71220	affy_rma	GSE71220_RAW.tar	HuGene 1.1 ST CEL
+GSE140829	illumina_neqc	GSE140829_raw_data.txt.gz	HT-12 v4 raw
+GSE69683	affy_rma	GSE69683_RAW.tar	HT HG-U133 Plus PM CEL
+GSE124326	counts	GSE124326_count_matrix.txt.gz	author counts
+GSE20686	agilent_auto	GSE20686_RAW.tar	Agilent 014850
+GSE63061	illumina_neqc	GSE63061_non-normalized.txt.gz	HT-12 v4 non-normalized (AddNeuroMed batch 2)
+GSE63060	illumina_neqc	GSE63060_non-normalized.txt.gz	HT-12 v3 non-normalized (AddNeuroMed batch 1)
+GSE108375	illumina_neqc	GSE108375_non-normalized.txt.gz	HT-12 v4 non-normalized
+GSE252168	illumina_neqc	GSE252168_Matrix_non-normalized.txt.gz	HT-12 v4 non-normalized
+GSE15289	abi_quantile	GSE15289_raw.txt	ABI 1700 single channel; whole blood, SMK-CNC
+GSE30272	twocol_generic	GSE30272_RAW.tar	HEEBO two-colour (BrainCloud), sample Cy3 v pooled reference Cy5; DLPFC, SMK-CN
+GSE44770	series_ratio_log10		Rosetta 44k v a common pool; same donors as GSE33000 (one group)
+GSE177034	counts	GSE177034_lbp_featurecounts.txt.gz	featureCounts
+GSE253155	counts	GSE253155_counts.txt.gz	author gene counts (HiSeq 3000); DLPFC and nucleus accumbens, SMK-CNC
+GSE27272	illumina_neqc	GSE27272_non-normalized_maternal_blood.txt.gz	HumanRef-8 v3; maternal blood file only (cord blood and placenta are out of scope)
+GSE85426	table_quantile	GSE85426_raw_data.txt.gz	Agilent SurePrint G3 8x60K: non-normalized table (no per-array files)
+GSE221911	counts	GSE221911_Illumina_raw_read_count_177_pt.xlsx	raw read counts (xlsx)
+GSE305086	affy_rma	GSE305086_RAW.tar	HG-U133 Plus 2 CEL
+GSE20189	affy_rma	GSE20189_RAW.tar	Affymetrix HG-U133A_2, CEL; whole blood, SMK-CN
+GSE120906	affy_rma	GSE120906_RAW.tar	HTA 2.0 CEL
+GSE87656	illumina_neqc	GSE87656_non_normalized.txt.gz	HT-12 v4 non-normalized
+GSE19738	agilent_auto	GSE19738_RAW.tar	Agilent 012391; format and channels read from the files
+GSE318816	counts	GSE318816_counts.csv.gz	author counts
+GSE68526	illumina_neqc	GSE68526_non_normalized.txt.gz	HT-12 v4 non-normalized
+GSE73408	affy_rma	GSE73408_RAW.tar	HuGene 1.1 ST CEL
+GSE79092	illumina_neqc	GSE79092_GA_JITW_Matrix_Raw.txt.gz	Illumina HumanHT-12 v4, non-normalized with detection; whole blood, SMK-EN
+GSE34198	illumina_neqc	GSE34198_non-normalized.txt.gz	human-6 v2 non-normalized
+GSE180081	fpkm_log	GSE180081_CathDx_HG38_realign_RPKMs.xlsx	Helicos DGE; RPKM only (FLAG FPKM-ONLY)
+GSE23515	agilent_auto	GSE23515_RAW.tar	Agilent 014850
+GSE174409	counts	GSE174409_raw_counts_02102020.csv.gz	author raw counts (DLPFC and NAc)
+GSE249477	counts	GSE249477_raw_count_normalize_04-10-2025.csv.gz	'raw_count_normalize': the integer check decides
+GSE47415	agilent_auto	GSE47415_RAW.tar	Agilent 014850
+GSE68549	counts	GSE68549_smoking_counts.txt.gz	author counts (SOLiD)
+GSE23323	imagene2	GSE23323_RAW.tar	Agilent 44K scanned with ImaGene, one file per channel; sample v a common pool of smokers (same pool on all 44 arrays); whole blood, SMK-CNC
+GSE39400	agilent_auto	*	Agilent 014850; per-array files outside a RAW.tar
+GSE352256	counts	GSE352256_gene_count.txt.gz	author counts
