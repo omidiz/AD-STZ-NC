@@ -34,6 +34,7 @@ step "environment"
 P3_ENV_LOG=$T/env/p3_env_explicit.txt source $T/p3_env.sh || exit 1
 one() {  # one <id> <method> <files>
   local id=$1 m=$2 f=$3 d=$RAW/$1
+  rm -f "$OUT/$id".* "$OUT/${id}"_*  # a re-run replaces the outputs of the record
   python3 -I $T/P3_fetch.py "$id" "$f" "$d" "$OUT/$id.hashes.tsv" > "$OUT/$id.run.txt" 2>&1 || { echo "$id: download failed"; return; }
   "$P3_R" $T/P3_preprocess.R "$id" "$m" "$d" "$OUT" analysis/human/stage2/S2b_samples.tsv.gz "$f" >> "$OUT/$id.run.txt" 2>&1 \
     && echo "$id: done" || echo "$id: R step failed (see $OUT/$id.run.txt)"
@@ -44,11 +45,11 @@ while IFS=$'\t' read -r id m f note; do
   echo "start $id ($m)"; one "$id" "$m" "$f" &
 done < <(tail -n +2 $T/P3_$ROLE.tsv); wait
 step "matrices: notebook output and release assets"
-RID=$(release_id); echo "release id: ${RID:-none}"
+RID=$(release_id); echo "release id: ${RID:-none}"; : > "$OUT/matrices.hashes.tsv"
 for e in "$OUT"/*_expr.tsv.gz; do
   [ -e "$e" ] || continue; mv "$e" "$WORK/"; b=$WORK/$(basename "$e")
-  printf "%s\t%s\t%s\n" "$(basename "$b")" "$(stat -c %s "$b")" "$(sha256sum "$b" | cut -d' ' -f1)" >> "$OUT/matrices.hashes.tsv"
-  [ -n "$RID" ] && echo "$(basename "$b"): upload $(upload "$b")"
+  code=none; [ -n "$RID" ] && code=$(upload "$b"); echo "$(basename "$b"): upload $code"
+  printf "%s\t%s\t%s\trelease upload HTTP %s\n" "$(basename "$b")" "$(stat -c %s "$b")" "$(sha256sum "$b" | cut -d' ' -f1)" "$code" >> "$OUT/matrices.hashes.tsv"
 done
 cat "$OUT"/*_log.txt > "$OUT/SUMMARY.txt" 2>/dev/null
 push "Human stage 3 (Kaggle): $ROLE pre-processing and sample checks" "$OUT" $T/env

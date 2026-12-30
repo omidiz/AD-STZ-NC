@@ -61,8 +61,35 @@ match_cols <- function(cols) {  # map matrix columns (sample names in an author 
     if (!k %in% names(pheno)) next
     m <- match(norm(cols), norm(pheno[[k]])); g[is.na(g) & !is.na(m)] <- pheno$geo_accession[m[is.na(g) & !is.na(m)]]
   }
+  for (j in which(is.na(g))) {  # fallback: the column name is a title followed by a suffix (e.g. R15183_merged)
+    t <- which(startsWith(norm(cols[j]), norm(pheno$title)) & nchar(norm(pheno$title)) >= 4)
+    if (length(t) == 1 && !pheno$geo_accession[t] %in% g) { g[j] <- pheno$geo_accession[t]; say("  matched by prefix: ", cols[j], " -> ", pheno$title[t]) }
+  }
   say("columns matched to GSM: ", sum(!is.na(g)), " of ", length(cols), if (any(is.na(g))) paste0("; unmatched e.g. ", paste(head(cols[is.na(g)], 5), collapse = ", ")) else "")
   g
+}
+sample_dye <- function(g) {  # dye of the sample channel of a two-colour array; the reference channel names a pool or reference
+  r <- pheno[geo_accession == g]; txt <- function(ch) tolower(paste(unlist(r[, grep(paste0("_ch", ch, "(\\.[0-9]+)?$"), names(r)), with = FALSE]), collapse = " "))
+  ref1 <- grepl("reference|pool", txt(1)); ref2 <- grepl("reference|pool", txt(2))
+  if (ref1 == ref2) stop("sample channel not clear for ", g)
+  if (ref1) r$label_ch2 else r$label_ch1
+}
+matrix_values <- function() {  # the processed VALUE table of the series matrix (for the comparison check and series_ratio)
+  m <- rbindlist(lapply(mats, function(f) {
+    l <- readLines(gzfile(f)); b <- grep("^!series_matrix_table_begin", l); e <- grep("^!series_matrix_table_end", l)
+    if (!length(b) || e - b < 3) return(NULL); d <- fread(text = l[(b + 1):(e - 1)], sep = "\t"); melt(d, id.vars = 1, variable.factor = FALSE)
+  }), fill = TRUE)
+  if (!nrow(m)) return(NULL); setnames(m, c("feature", "gsm", "value")); m[, value := suppressWarnings(as.numeric(value))]
+  dcast(m, feature ~ gsm, value.var = "value", fun.aggregate = mean)
+}
+read_author <- function(f) {  # a header one field shorter than the data rows means the first column (feature ids) has no name
+  if (grepl("\\.xlsx?$", f)) return(as.data.table(readxl::read_excel(f)))
+  con <- if (grepl("\\.gz$", f)) gzfile(f) else file(f); h1 <- readLines(con, n = 2); close(con)
+  sep <- if (grepl("\t", h1[1])) "\t" else ","; nh <- length(strsplit(h1[1], sep, fixed = TRUE)[[1]]); nd <- length(strsplit(h1[2], sep, fixed = TRUE)[[1]])
+  d <- fread(f, sep = sep, header = FALSE, skip = 1)
+  hd <- gsub('^"|"$', "", strsplit(h1[1], sep, fixed = TRUE)[[1]])
+  if (nh == nd - 1) { hd <- c("feature_id", hd); say("header has one field fewer than the data rows: first column taken as feature ids") }
+  setnames(d, make.unique(hd[seq_len(ncol(d))])); d
 }
 peek <- function(f, n = 4) {  # write the first lines of a file to the log (format notes for hand review)
   con <- if (grepl("\\.gz$", f)) gzfile(f) else file(f); l <- readLines(con, n = 40, warn = FALSE); close(con)
@@ -91,18 +118,49 @@ if (method == "inspect") {
   y <- normalizeBetweenArrays(backgroundCorrect(x, method = "normexp", offset = 16), method = "quantile")
   y <- avereps(y[!ctl, ], ID = y$genes$ProbeName[!ctl])  # replicate spots of the same probe (not probes sharing a symbol)
   E <- y$E; colnames(E) <- gsm_of(colnames(E)); say("Agilent single colour: normexp + quantile; ", nrow(E), " probes x ", ncol(E), " arrays")
+} else if (method %in% c("twocol_generic", "imagene2")) {
+  f <- untar_raw(); f <- f[grepl("\\.txt(\\.gz)?$", f)]; peek(f[1], 2)
+  if (method == "imagene2") {  # one file per channel: 532 nm = Cy3 (green), 635 nm = Cy5 (red)
+    g <- sort(f[grepl("532", basename(f))]); r <- sub("532", "635", g); stopifnot(all(file.exists(r)))
+    x <- read.maimages(cbind(g, r), source = "imagene"); arr <- gsm_of(basename(g))
+  } else {
+    x <- read.maimages(f, source = "generic", columns = list(R = "SR_Mean", G = "SG_Mean", Rb = "SR_bkMean", Gb = "SG_bkMean"),
+                       annotation = c("PlatePos", "CloneID", "CloneTitle", "Flag")); arr <- gsm_of(basename(f))
+  }
+  ids <- NULL; gp <- unique(pheno$platform_id)
+  for (k in names(x$genes)) { v <- as.character(x$genes[[k]]); o <- mean(v %in% unlist(lapply(gp, function(p) gpl_symbols(p)$feature))); if (o > 0.5) { ids <- v; say("probe ids from column '", k, "' (", round(100 * o), "% in the platform table)"); break } }
+  if (is.null(ids)) stop("no probe id column matches the platform table: ", paste(names(x$genes), collapse = ", "))
+  y <- normalizeWithinArrays(backgroundCorrect(x, method = "normexp", offset = 50), method = "loess")
+  dye <- sapply(arr, sample_dye); say("sample channel dye: ", paste(names(table(dye)), table(dye), collapse = "; "), "; the reference channel is not a sample (protocol 8.1)")
+  Mv <- y$M; Mv[, toupper(dye) == "CY3"] <- -Mv[, toupper(dye) == "CY3"]  # log2(sample / reference) on every array
+  E <- avereps(Mv, ID = ids); E <- E[!is.na(rownames(E)) & rownames(E) != "", ]; colnames(E) <- arr
+  say("two-colour: normexp (offset 50) + within-array loess; log2(sample/reference); ", nrow(E), " probes x ", ncol(E), " arrays")
+} else if (method == "series_ratio_log10") {  # no raw channel files: processed log10(sample/reference) of the series matrix, as log2
+  E <- matrix_values(); rn <- as.character(E$feature); E <- as.matrix(E[, -1]); rownames(E) <- rn; E <- E * log2(10)
+  say("FLAG PROCESSED: series-matrix log10 ratios v the common pool, multiplied by log2(10); ", nrow(E), " features x ", ncol(E), " samples")
+  if (!is.na(a[6]) && nzchar(a[6])) {  # what is the supplementary 'raw' file? correlate it with the processed ratios (log only)
+    d <- read_author(file.path(raw, a[6])); num <- setdiff(names(d)[sapply(d, is.numeric)], names(d)[1]); R <- as.matrix(d[, ..num]); rownames(R) <- as.character(d[[1]])
+    colnames(R) <- match_cols(colnames(R)); k <- intersect(rownames(R), rownames(E)); j <- intersect(colnames(R), colnames(E))[1:min(20, ncol(R))]
+    j <- j[!is.na(j)]; if (length(j)) say("supplementary file v processed ratios (", length(j), " samples): median Spearman r of raw values ",
+      round(median(sapply(j, function(s) cor(R[k, s], E[k, s], method = "spearman", use = "pair"))), 2))
+  }
 } else if (method %in% c("illumina_neqc", "abi_quantile", "counts")) {
   f <- file.path(raw, strsplit(a[6], ";", fixed = TRUE)[[1]][1]); peek(f, 3)
-  d <- if (grepl("\\.xlsx?$", f)) as.data.table(readxl::read_excel(f)) else fread(f, sep = "auto", fill = TRUE)
+  d <- read_author(f)
   idc <- names(d)[1]; num <- names(d)[sapply(d, is.numeric)]; num <- setdiff(num, idc)
   det <- grep("detection|pval|p[._ ]?value", num, ignore.case = TRUE, value = TRUE); val <- setdiff(num, det)
   say("file columns: ", ncol(d), "; id column '", idc, "'; numeric ", length(num), " (detection ", length(det), ", values ", length(val), ")")
   M <- as.matrix(d[, ..val]); rownames(M) <- as.character(d[[idc]])
   if (method == "illumina_neqc") {
-    if (length(det) != length(val)) stop("detection and value columns do not pair: read by hand")
-    P <- as.matrix(d[, ..det]); if (median(P, na.rm = TRUE) > 0.5) { P <- 1 - P; say("detection given as 1 - p: converted") }
-    x <- new("EListRaw", list(E = M, other = list(Detection = P), genes = data.frame(ID = rownames(M))))
-    E <- neqc(x, detection.p = "Detection")$E; say("neqc (normexp with detection p-values, quantile, log2)")
+    if (!length(det)) {
+      E <- normalizeBetweenArrays(log2(pmax(M, 1)), method = "quantile")
+      say("FLAG NO-DETECTION: no detection p-values and no control probes in the file: neqc is not possible; log2 + quantile (no background correction)")
+    } else {
+      if (length(det) != length(val)) stop("detection and value columns do not pair: read by hand")
+      P <- as.matrix(d[, ..det]); if (median(P, na.rm = TRUE) > 0.5) { P <- 1 - P; say("detection given as 1 - p: converted") }
+      x <- new("EListRaw", list(E = M, other = list(Detection = P), genes = data.frame(ID = rownames(M))))
+      E <- neqc(x, detection.p = "Detection")$E; say("neqc (normexp with detection p-values, quantile, log2)")
+    }
   } else if (method == "abi_quantile") {
     E <- normalizeBetweenArrays(log2(pmax(M, 1)), method = "quantile"); say("log2 + quantile")
   } else {
@@ -113,6 +171,19 @@ if (method == "inspect") {
 }
 if (is.null(E)) { say("no matrix (", method, ")"); quit(save = "no") }
 E <- E[, !is.na(colnames(E)), drop = FALSE]
+if (any(duplicated(colnames(E)))) stop("two columns matched the same GSM: ", paste(unique(colnames(E)[duplicated(colnames(E))]), collapse = ", "))
+PV <- if (method != "series_ratio_log10") tryCatch(matrix_values(), error = function(e) NULL) else NULL
+proc_cor <- setNames(rep(NA_real_, ncol(E)), colnames(E))
+if (!is.null(PV) && nrow(PV) > 100) {  # our values against the authors' processed values, per sample (sample matching and orientation check)
+  rn <- as.character(PV$feature); PV <- as.matrix(PV[, -1]); rownames(PV) <- rn
+  k <- intersect(rownames(E), rownames(PV)); j <- intersect(colnames(E), colnames(PV))
+  if (length(k) > 100 && length(j)) {
+    Lq <- if (method == "counts") log2(E[k, j, drop = FALSE] + 1) else E[k, j, drop = FALSE]
+    proc_cor[j] <- sapply(j, function(s) suppressWarnings(cor(Lq[, s], PV[k, s], method = "spearman", use = "pair")))
+    say("v the series-matrix values: ", length(j), " samples, ", length(k), " features; Spearman r median ", round(median(proc_cor, na.rm = TRUE), 3),
+        ", min ", round(min(proc_cor, na.rm = TRUE), 3), "; samples with r < 0.5: ", sum(proc_cor < 0.5, na.rm = TRUE))
+  } else say("series-matrix values: no shared features or samples (", length(k), ", ", length(j), ")")
+} else say("series matrix holds no value table (or not used)")
 
 # ---- features and symbols ----
 feat <- data.table(feature = rownames(E))
@@ -139,6 +210,7 @@ q[, sex_pred := ifelse(is.na(ygenes - xist), NA, ifelse(ygenes - xist > 0, "M", 
 v <- apply(L, 1, var); top <- order(v, decreasing = TRUE)[seq_len(min(2000, length(v)))]
 pc <- prcomp(t(L[top, ]), scale. = FALSE); q[, paste0("PC", 1:5) := as.data.table(pc$x[, 1:min(5, ncol(pc$x))])]
 mc <- apply(cor(L[top, ]), 2, median); q[, median_cor := mc]
+q[, processed_cor := proc_cor[gsm]]
 q[, cor_outlier := median_cor < quantile(median_cor, 0.25) - 3 * IQR(median_cor)]
 if (!is.null(meta)) q <- merge(q, meta, by = "gsm", all.x = TRUE, sort = FALSE)
 if ("sex" %in% names(q)) {

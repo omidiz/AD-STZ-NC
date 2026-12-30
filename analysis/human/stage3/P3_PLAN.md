@@ -72,3 +72,11 @@ CHECK 6, PROCESSED 3, FPKM-ONLY 1, TARGETED 1.
 - 2026-12-30: plan, manifest and the pilot scripts (`run_stage3.sh`, `p3_env.sh`, `P3_fetch.py`, `P3_preprocess.R`,
   `P3_pilot.tsv`, notebook `kaggle/hs3_pilot.ipynb`). The R script was tested in the session on synthetic data only (Illumina and
   counts paths); the array paths are tested by the pilot.
+- 2026-12-30, pilot run 1 (Kaggle): GSE15289 and GSE253155 processed; matrices uploaded to the draft release. Problems found and
+  fixed: (1) GSE253155: the count file header has one field fewer than the rows, so sample names were shifted by one column; the
+  sex check caught it (54 of 152 mismatches); (2) the conda build of preprocessCore fails on Kaggle (pthread error 22) and is
+  rebuilt without threads; (3) GSE23323 is two-colour (ImaGene, one file per channel; sample v a common pool of smokers, the same
+  pool on all 44 arrays); (4) GSE79092 has no detection p-values (flag NO-DETECTION: log2 + quantile); (5) GSE30272 (sample Cy3 v
+  pooled reference Cy5) and GSE33000 (Resolver log10 ratios v a common DLPFC pool; no raw channel files; 227 samples reused in
+  GSE44770) got their own methods. New check: every study is correlated with the authors' series-matrix values, per sample
+  (sample matching and ratio orientation).
