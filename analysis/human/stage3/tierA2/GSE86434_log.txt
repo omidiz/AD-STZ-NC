@@ -1,9 +1,23 @@
-GSE86434 method illumina_neqc (2026-12-30 17:14:26 UTC) 
+GSE86434 method illumina_neqc (2026-12-30 18:08:21 UTC) 
 series matrix: 1 file(s), 251 samples; platforms GPL10558 
 --- GSE86434_non-normalized_data.txt.gz (78.9 MB): first lines 
   # Outlying samples or incorrectly labelled samples removed based on sex or cell-type mismatch (Sample 247, i.e., P008902.TTCgP.01).  
   X	PROBE_ID	SYMBOL	P009051.12012014.TTC8.01.AVG_Signal	P009051.12012014.TTC8.01.Detection.Pval	P008874.13052013.TTC4.02.AVG_Signal	P008874.13052013.TTC4.02.Detection.Pval	X9157.PAX.GC.AVG_Signal	X9157.PAX.GC.Detection.Pval	X9080.CD4.AVG_Signal	X9080.CD4.Detection.Pval	P007821.10102013.TTCgP.01.AVG_Signal	P007821.10102013.TTCgP.01.Detection.Pval	P009028.09122013.TTCgP.01.AVG_Signal	P009028.09122013. 
   1	1	ILMN_1762337	7A5	114.4469	0.7051948	107.2688	0.5701299	99.0887	0.6038961	115.1418	0.3662338	113.5659	0.274026	114.0138	0.5623376	115.6961	0.1220779	117.5852	0.3961039	110.7791	0.5805195	106.3235	0.8363636	101.8643	0.9766234	117.0682	0.8038961	120.7947	0.3935065	93.39262	0.9337662	113.5923	0.2571429	99.8536	0.9246753	103.1067	0.8545455	116.4873	0.4662338	105.2627	0.338961	107.8334	0.3337662	106 
-skipped 1 comment line(s) 
+skipped 2 comment or blank line(s) 
 header has one field fewer than the data rows: first column taken as feature ids 
-file columns: 4; id column 'feature_id'; numeric 0 (detection 0, values 0) 
+file columns: 518; id column 'PROBE_ID'; numeric 507 (detection 252, values 252) 
+FLAG NEQC-FAILED: missing value where TRUE/FALSE needed: log2 + quantile instead (no sample removed) 
+columns matched to GSM: 251 of 252; unmatched e.g. P008902.TTCgP.01.AVG_Signal 
+sample filter '^cell type: *(WB|whole blood)$': 69 of 251 samples kept 
+v the series-matrix values: 69 samples, 46835 features; Spearman r median 1, min 1; samples with r < 0.5: 0 
+GPL10558: symbols from column 'ILMN_Gene' (47323 of 48107 rows) 
+features with a symbol: 46835 of 46835 
+sex check: metadata sex for 69 samples; mismatches 0 
+PCA on the 2000 most variable features (label-free): variance explained PC1-5 21 11.8 10.7 8.6 4.9 % 
+correlation outliers (flag only, no removal): 1 
+panel blood: genes found 11; median score 0.04 
+panel brain: genes found 12; median score 0.11 
+panel choroid_plexus: genes found 16; median score -0.01 
+panel ieg: genes found 13; median score -0.02 
+written: 46835 features x 69 samples (log2) 

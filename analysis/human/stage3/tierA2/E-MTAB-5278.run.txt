@@ -1,3 +1,12 @@
 E-MTAB-5278: 237 files listed, 234 match '\.CEL$', SDRF ['E-MTAB-5278.sdrf.txt']
-  retry 1 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/278/E-MTAB-5278/Files/E-MTAB-5278.sdrf.txt: <urlopen error [Errno 111] Connection refused>
-  retry 1 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/278/E-MTAB-5278/Files/A1994-004.CEL: <urlopen error [Errno 111] Connection refused>
+  retry 1 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/278/E-MTAB-5278/Files/A1994-002.CEL: <urlopen error [Errno 111] Connection refused>
+  retry 1 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/278/E-MTAB-5278/Files/A1994-005.CEL: <urlopen error [Errno 111] Connection refused>
+  retry 2 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/278/E-MTAB-5278/Files/A1994-005.CEL: <urlopen error [Errno 111] Connection refused>
+  retry 1 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/278/E-MTAB-5278/Files/A1994-009.CEL: <urlopen error [Errno 111] Connection refused>
+  retry 1 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/278/E-MTAB-5278/Files/A1994-010rh.CEL: <urlopen error [Errno 111] Connection refused>
+  retry 1 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/278/E-MTAB-5278/Files/A1994-011.CEL: <urlopen error [Errno 111] Connection refused>
+  retry 2 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/278/E-MTAB-5278/Files/A1994-011.CEL: <urlopen error [Errno 111] Connection refused>
+  retry 1 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/278/E-MTAB-5278/Files/A1994-021.CEL: <urlopen error [Errno 111] Connection refused>
+  retry 2 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/278/E-MTAB-5278/Files/A1994-021.CEL: <urlopen error [Errno 111] Connection refused>
+  retry 3 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/278/E-MTAB-5278/Files/A1994-021.CEL: <urlopen error [Errno 111] Connection refused>
+  retry 4 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/278/E-MTAB-5278/Files/A1994-021.CEL: <urlopen error [Errno 111] Connection refused>
