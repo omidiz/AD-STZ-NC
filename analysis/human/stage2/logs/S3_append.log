@@ -1,0 +1,56 @@
+S3 paper audit: 345 records, mode append
+S3 append: 37 records without Screen 3 rows: GSE104640 GSE104704 GSE113740 GSE114043 GSE117064 GSE124326 GSE132607 GSE13850 GSE182183 GSE182321 GSE189139 GSE240457 GSE277313 GSE328687 GSE329249 GSE336954 GSE45329 GSE45330 GSE45596 GSE50011 GSE55762 GSE63087 GSE65213 GSE65298 GSE65317 GSE65341 GSE65403 GSE67281 GSE68526 GSE75511 GSE79092 GSE80696 GSE87656 GSE90828 GSE94138 PRJNA492904 PRJNA949611
+  1/37 GSE104640: 1 papers, status ok
+  2/37 GSE104704: 1 papers, status ok
+  3/37 GSE113740: 1 papers, status ok
+  4/37 GSE114043: 1 papers, status ok
+  5/37 GSE117064: 1 papers, status ok
+  6/37 GSE124326: 1 papers, status ok
+  7/37 GSE132607: 1 papers, status ok
+  8/37 GSE13850: 0 papers, status ok
+  9/37 GSE182183: 1 papers, status ok
+  10/37 GSE189139: 1 papers, status ok
+  11/37 GSE240457: 1 papers, status ok
+  12/37 GSE328687: 1 papers, status ok
+  13/37 GSE329249: 1 papers, status ok
+  14/37 GSE45329: 1 papers, status ok
+  15/37 GSE45330: 1 papers, status ok
+  16/37 GSE45596: 1 papers, status ok
+  17/37 GSE50011: 1 papers, status ok
+  18/37 GSE55762: 1 papers, status ok
+  19/37 GSE336954: 1 papers, status ok
+  20/37 GSE65213: 1 papers, status ok
+  21/37 GSE65298: 1 papers, status ok
+  22/37 GSE65317: 1 papers, status ok
+  23/37 GSE63087: 2 papers, status ok
+  24/37 GSE65341: 1 papers, status ok
+  25/37 GSE65403: 1 papers, status ok
+  26/37 GSE68526: 1 papers, status ok
+  27/37 GSE75511: 1 papers, status ok
+  28/37 GSE67281: 1 papers, status ok
+  29/37 GSE79092: 1 papers, status ok
+  30/37 GSE87656: 1 papers, status ok
+  31/37 GSE90828: 1 papers, status ok
+  32/37 GSE182321: 4 papers, status ok
+  33/37 GSE277313: 2 papers, status ok
+  34/37 GSE80696: 1 papers, status ok
+  35/37 PRJNA492904: 2 papers, status ok
+  36/37 GSE94138: 2 papers, status ok
+  37/37 PRJNA949611: 2 papers, status ok
+S3 paper audit, 2026-12-30 11:22 UTC
+records: 37 (199 INCL/UNC in the Screen 2 hand review)
+records with a paper: 29 (found only by accession mining: 2)
+papers with open full text read: 28
+retracted papers: 0
+records with a tobacco-industry match (to check by hand): 3
+records with a smoking column in a supplementary table: 4
+record errors: 0
+paper errors (retry these records): 7
+
+  S3_papers.tsv: 393 kept + 45 added
+  S3_snippets.tsv.gz: 10177 kept + 930 added
+  S3_tables.tsv.gz: 223 kept + 30 added
+  S3_tobacco.tsv: 35 kept + 13 added
+  S3_supp_tables.tsv: 236 kept + 12 added
+  S3_statements.tsv: 814 kept + 71 added
+  S3_mined_candidates.tsv: 217 kept + 6 added
