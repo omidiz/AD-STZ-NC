@@ -264,7 +264,7 @@ E-MEXP-3756	Blood Gene Expression Profiling in Colorectal Cancer	transcription p
 E-MEXP-3768		added by stage-2 search (type not checked)		0		0	0	0		0	0	0	0	0	0	0	0	0	S2a	no SDRF or no human samples
 E-MEXP-3802	Everolimus	transcription profiling	2013-11-12	18		0	0	18		0	0	0	0	0	0	0	3	0	brain	ok
 E-MEXP-3805	Transcriptome of M. tuberculosis-infected human macrophages in the presence of ATP	transcription profiling	2013-06-01	12		0	0	12		0	0	0	0	0	0	0	6	0	blood;whole blood	ok
-E-MEXP-3810	Gamma-Catenin is expressed throughout normal human hematopoietic development and is required for normal PU.1-dependent monocyte differentiation	transcription profiling	2013-03-01	34		0	0	34		0	0	0	0	0	0	0	17	0	blood;monocyte;whole blood	ok
+E-MEXP-3810	Gamma-Catenin is expressed throughout normal human hematopoietic development and is required for normal PU.1-dependent monocyte differentiation	transcription profiling	2013-03-01	34		0	0	34		0	0	0	0	0	0	0	9	0	blood;monocyte;whole blood	ok
 E-MEXP-384	Transcription profiling of human precursor-B-cell differentiation	Transcription profiling	2005-10-01	14		0	4	10		0	0	0	0	0	0	0	0	0	blood;whole blood	ok
 E-MEXP-3850	Transcriptional instability in sepsis	transcription profiling	2013-04-03	5		0	0	5		0	0	0	0	0	0	0	0	0	blood;whole blood	ok
 E-MEXP-3866		added by stage-2 search (type not checked)		0	ERROR <urlopen error [Errno 111] Connection refused>: https://www.	0	0	0		0	0	0	0	0	0	0	0	0	S2a	ERROR <urlopen error [Errno 111] Connection refused>: https://www.
@@ -620,7 +620,7 @@ E-MTAB-12728		added by stage-2 search (type not checked)		90		0	51	39		0	0	0	0	0
 E-MTAB-12731	smRNA-sequencing of human post-mortem brain tissue of the frontal lobe from patients with Frontotemporal Dementia and healthy controls	RNA-seq	2023-02-26	45		45	0	0		0	0	0	0	0	0	0	12	33	brain;dementia;post-mortem	ok
 E-MTAB-12733	Single-cell characterization of anti-LAG3+anti-PD1 treatment in melanoma patients	Single-cell	2023-02-03	18		0	18	0		0	0	0	0	0	0	0	0	9	blood;lymphocyte;plasma;whole blood	ok
 E-MTAB-12743	Single-cell transcription profiling human dorsal forebrain organoids treated with Hyper-IL-6	Single-cell	2023-03-08	2		2	0	0		0	0	0	0	0	0	0	2	0	brain;post-mortem	ok
-E-MTAB-12751	Blood and urine multi-omics analysis of the impact of e-vaping, smoking and cessation – from exposome to molecular responses	transcription profiling	2024-02-22	1393		0	1393	0		744	0	378	0	0	0	0	1393	0	blood;cigarette;leukocyte;lymphocyte;monocyte;serum;smoker;smokers;smoking;whole blood	ok
+E-MTAB-12751	Blood and urine multi-omics analysis of the impact of e-vaping, smoking and cessation – from exposome to molecular responses	transcription profiling	2024-02-22	1393		0	1393	0		487	0	378	257	0	0	0	1393	0	blood;cigarette;leukocyte;lymphocyte;monocyte;serum;smoker;smokers;smoking;whole blood	ok
 E-MTAB-12759		added by stage-2 search (type not checked)		0		0	0	0		0	0	0	0	0	0	0	0	0	S2a	no SDRF or no human samples
 E-MTAB-12760	An IL-1β driven neutrophil-stromal cell axis fosters a BAFF-rich microenvironment in multiple myeloma	RNA-seq of coding RNA	2023-03-31	28		0	0	28		0	0	0	0	0	0	0	10	0	blood;dementia;plasma;post-mortem;serum;whole blood	ok
 E-MTAB-12761		added by stage-2 search (type not checked)		0		0	0	0		0	0	0	0	0	0	0	0	0	S2a	no SDRF or no human samples
@@ -1367,7 +1367,7 @@ E-MTAB-5172		added by stage-2 search (type not checked)		0		0	0	0		0	0	0	0	0	0	0
 E-MTAB-5179		added by stage-2 search (type not checked)		364		0	0	364	nicotine concentration mean; smoke run	62	0	0	26	16	0	0	0	0	S2a	ok
 E-MTAB-5191	RNA-seq analysis of cell-line models for monocyte to macrophage transformation: Project 2 of Open Targets - Epigenomes of Cell Lines	RNA-seq	2016-10-22	24		0	24	0		0	0	0	0	0	0	0	4	0	monocyte	ok
 E-MTAB-5195	Blood mRNA profiling to support prognosis of disease severity in respiratory syncytial virus infected infants	transcription profiling	2016-11-11	64		0	64	0		0	0	0	0	0	0	0	0	0	blood;mild cognitive impairment;whole blood	ok
-E-MTAB-5200		added by stage-2 search (type not checked)		3372		384	385	2603		0	0	0	0	0	103	0	2266	19	S2a	ok
+E-MTAB-5200		added by stage-2 search (type not checked)		3372		384	385	2603		0	0	0	0	0	0	0	2266	18	S2a	ok
 E-MTAB-5201	PBMCs from stage IV melanoma patients after vaccination with melanoma-targeted mature dendritic cells (mDCs).	transcription profiling	2017-06-01	142		0	142	0		0	0	0	0	0	0	0	0	0	PBMC;blood;whole blood	ok
 E-MTAB-5212	Transcription profiling by array of human CD138 purified bone marrow plasma cells, CD27 memory B-cells, polyclonal plasmablastic cells and human myeloma cell lines	Transcription profiling	2017-02-23	58		0	58	0		0	0	0	0	0	0	0	20	0	blood;lymphocyte;plasma;whole blood	ok
 E-MTAB-5214		added by stage-2 search (type not checked)		9668		1127	594	7947		0	0	0	0	0	0	0	9668	0	S2a	ok
@@ -1402,7 +1402,7 @@ E-MTAB-54	Transcription profiling of gluteal and abdominal fat biopsies and whol
 E-MTAB-5403		added by stage-2 search (type not checked)		78		0	0	78		0	0	0	0	0	0	0	0	0	S2a	ok
 E-MTAB-5420		added by stage-2 search (type not checked)		14		0	0	14		0	0	0	0	0	0	0	4	0	S2a	ok
 E-MTAB-5421		added by stage-2 search (type not checked)		14		0	0	14		0	0	0	0	0	0	0	4	0	S2a	ok
-E-MTAB-5423		added by stage-2 search (type not checked)		1359		46	173	1140		0	0	0	0	0	103	0	253	19	S2a	ok
+E-MTAB-5423		added by stage-2 search (type not checked)		1359		46	173	1140		0	0	0	0	0	0	0	253	18	S2a	ok
 E-MTAB-5436	Microarray of iPSC-derived macrophages generated in a bioreactor process compared to PBMC-derived macrophages and exposed to P. aeruginosa	transcription profiling	2018-10-23	10		0	0	10		0	0	0	0	0	0	0	0	0	blood;whole blood	ok
 E-MTAB-5437		added by stage-2 search (type not checked)		12		0	0	12		0	0	0	0	0	0	0	6	0	S2a	ok
 E-MTAB-5447		added by stage-2 search (type not checked)		0		0	0	0		0	0	0	0	0	0	0	0	0	S2a	no SDRF or no human samples
