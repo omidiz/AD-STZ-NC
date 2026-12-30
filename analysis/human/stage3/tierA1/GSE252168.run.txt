@@ -1,0 +1,24 @@
+  get GSE252168_Matrix_non-normalized.txt.gz
+  get GSE252168_series_matrix.txt.gz
+GSE252168: 2 files
+GSE252168 method illumina_neqc (2026-12-30 14:46:38 UTC) 
+series matrix: 1 file(s), 303 samples; platforms GPL10558 
+--- GSE252168_Matrix_non-normalized.txt.gz (53.6 MB): first lines 
+  ID_REF	HUNT_1	Detection Pval	HUNT_10	Detection Pval	HUNT_100	Detection Pval	HUNT_101	Detection Pval	HUNT_102	Detection Pval	HUNT_103	Detection Pval	HUNT_104	Detection Pval	HUNT_105	Detection Pval	HUNT_106	Detection Pval	HUNT_107	Detection Pval	HUNT_108	Detection Pval	HUNT_11	Detection Pval	HUNT_110	Detection Pval	HUNT_112	Detection Pval	HUNT_113	Detection Pval	HUNT_114	Detection Pval	HUNT_115	Dete 
+  ILMN_1762337	105	0.14156	87.9	0.60909	91.7	0.38182	92.5	0.34675	103	0.14026	105.8	0.27403	115.8	0.13377	99.8	0.02468	97.1	0.16494	102.5	0.3961	95.1	0.19351	92.8	0.31688	102.3	0.30779	102.3	0.0961	96.2	0.55195	96.5	0.48831	98.1	0.29481	101.3	0.08052	104.9	0.17662	107.4	0.03896	97	0.15974	93.1	0.44805	95.3	0.30649	95.2	0.26104	104.6	0.10649	88.5	0.75844	107.1	0.0519500000000001	100.1	0.15714	91.1	0. 
+  ILMN_2055271	113.1	0.0194800000000001	95.3	0.19481	95.3	0.16234	98.7	0.08831	112.9	0.00909000000000004	124.2	0.00390000000000001	131.4	0.01039	92.7	0.19221	100.4	0.07403	106.6	0.18442	97.4	0.12078	98.3	0.0753200000000001	111.5	0.05065	98.1	0.25844	98.6	0.45065	102.6	0.17013	97.2	0.34935	101.9	0.07143	97.5	0.56104	103.2	0.14026	100.6	0.05844	98.4	0.14935	100.8	0.08052	106.9	0.00519000000000003	112. 
+file columns: 607; id column 'ID_REF'; numeric 606 (detection 303, values 303) 
+Note: inferring mean and variance of negative control probe intensities from the detection p-values.
+neqc (normexp with detection p-values, quantile, log2) 
+columns matched to GSM: 303 of 303 
+v the series-matrix values: 303 samples, 30715 features; Spearman r median 1, min 0.927; samples with r < 0.5: 0 
+GPL10558: symbols from column 'ILMN_Gene' (47323 of 48107 rows) 
+features with a symbol: 47323 of 47323 
+sex check: metadata sex for 303 samples; mismatches 3 
+PCA on the 2000 most variable features (label-free): variance explained PC1-5 23.6 22.3 8.2 6.4 4.5 % 
+correlation outliers (flag only, no removal): 3 
+panel blood: genes found 11; median score 0.03 
+panel brain: genes found 12; median score -0.03 
+panel choroid_plexus: genes found 16; median score -0.04 
+panel ieg: genes found 13; median score 0.01 
+written: 47323 features x 303 samples (log2) 

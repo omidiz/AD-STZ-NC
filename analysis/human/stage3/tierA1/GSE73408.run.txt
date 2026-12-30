@@ -1,0 +1,136 @@
+  get GSE73408_RAW.tar
+  get GSE73408_series_matrix.txt.gz
+GSE73408: 2 files
+GSE73408 method affy_rma (2026-12-30 14:52:36 UTC) 
+series matrix: 1 file(s), 109 samples; platforms GPL11532 
+RAW.tar: 109 files; types CEL.gz 
+CEL array types: HuGene-1_1-st-v1 109 
+Loading required package: pd.hugene.1.1.st.v1
+Loading required package: RSQLite
+Loading required package: DBI
+Platform design info loaded.
+Reading in : /kaggle/temp/p3_raw/GSE73408/untar/GSM1892913_PAXgene_1003_0_a.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE73408/untar/GSM1892914_PAXgene_1004_0_a.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE73408/untar/GSM1892915_PAXgene_1006_0_a.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE73408/untar/GSM1892916_PAXgene_1009_0_a.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE73408/untar/GSM1892917_PAXgene_1010_0_a.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE73408/untar/GSM1892918_PAXgene_1013_0_a.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE73408/untar/GSM1892919_PAXgene_1017_0_a.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE73408/untar/GSM1892920_PAXgene_1018_0.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE73408/untar/GSM1892921_PAXgene_1019_0_a.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE73408/untar/GSM1892922_PAXgene_1020_0.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE73408/untar/GSM1892923_PAXgene_1027_0.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE73408/untar/GSM1892924_PAXgene_1030_0.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE73408/untar/GSM1892925_PAXgene_1032_0.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE73408/untar/GSM1892926_PAXgene_1033_0_a.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE73408/untar/GSM1892927_PAXgene_1035_0_a.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE73408/untar/GSM1892928_PAXgene_1101_0.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE73408/untar/GSM1892929_PAXgene_1102_0.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE73408/untar/GSM1892930_PAXgene_1103_0.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE73408/untar/GSM1892931_PAXgene_1104_0_a.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE73408/untar/GSM1892932_PAXgene_1105_0_a.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE73408/untar/GSM1892933_PAXgene_1200_0.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE73408/untar/GSM1892934_PAXgene_1204_0.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE73408/untar/GSM1892935_PAXgene_1206_0.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE73408/untar/GSM1892936_PAXgene_1207_0.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE73408/untar/GSM1892937_PAXgene_1209_0_a.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE73408/untar/GSM1892938_PAXgene_1211_0_a.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE73408/untar/GSM1892939_PAXgene_1213_0_a.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE73408/untar/GSM1892940_PAXgene_1214_0_a.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE73408/untar/GSM1892941_PAXgene_1215_0_a.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE73408/untar/GSM1892942_PAXgene_1216_0_a.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE73408/untar/GSM1892943_PAXgene_1219_0_a.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE73408/untar/GSM1892944_PAXgene_1220_0_a.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE73408/untar/GSM1892945_PAXgene_1221_0_a.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE73408/untar/GSM1892946_PAXgene_1225_0_a.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE73408/untar/GSM1892947_PAXgene_1227_0_a.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE73408/untar/GSM1892948_PAXgene_2000_0_a.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE73408/untar/GSM1892949_PAXgene_2003_0a.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE73408/untar/GSM1892950_PAXgene_2004_0_a.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE73408/untar/GSM1892951_PAXgene_2005_0_a.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE73408/untar/GSM1892952_PAXgene_2006_0_a.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE73408/untar/GSM1892953_PAXgene_2007_0_a.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE73408/untar/GSM1892954_PAXgene_2008_0_a.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE73408/untar/GSM1892955_PAXgene_2009_0.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE73408/untar/GSM1892956_PAXgene_2010_0.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE73408/untar/GSM1892957_PAXgene_2011_0.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE73408/untar/GSM1892958_PAXgene_2013_0.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE73408/untar/GSM1892959_PAXgene_2014_0_a.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE73408/untar/GSM1892960_PAXgene_2015_0_a.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE73408/untar/GSM1892961_PAXgene_2016_0.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE73408/untar/GSM1892962_PAXgene_2017_0_a.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE73408/untar/GSM1892963_PAXgene_2020_0_a.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE73408/untar/GSM1892964_PAXgene_2024_0.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE73408/untar/GSM1892965_PAXgene_2026_0_a.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE73408/untar/GSM1892966_PAXgene_2027_0.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE73408/untar/GSM1892967_PAXgene_2028_0_a.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE73408/untar/GSM1892968_PAXgene_2029_0_a.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE73408/untar/GSM1892969_PAXgene_2030_0_a.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE73408/untar/GSM1892970_PAXgene_2032_0_a.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE73408/untar/GSM1892971_PAXgene_2033_0_a.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE73408/untar/GSM1892972_PAXgene_2036_0_a.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE73408/untar/GSM1892973_PAXgene_2039_0.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE73408/untar/GSM1892974_PAXgene_2042_0.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE73408/untar/GSM1892975_PAXgene_2047_0.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE73408/untar/GSM1892976_PAXgene_2048_0.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE73408/untar/GSM1892977_PAXgene_2102_0_a.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE73408/untar/GSM1892978_PAXgene_2103_0_a.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE73408/untar/GSM1892979_PAXgene_2104_0_a.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE73408/untar/GSM1892980_PAXgene_2105_0_a.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE73408/untar/GSM1892981_PAXgene_2108_0_a.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE73408/untar/GSM1892982_PAXgene_2109_0_a.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE73408/untar/GSM1892983_PAXgene_3000_0A.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE73408/untar/GSM1892984_PAXgene_3001_0B.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE73408/untar/GSM1892985_PAXgene_3002_0b.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE73408/untar/GSM1892986_PAXgene_3003_0B.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE73408/untar/GSM1892987_PAXgene_3005_0_a.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE73408/untar/GSM1892988_PAXgene_3006_0_a.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE73408/untar/GSM1892989_PAXgene_3007_0B.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE73408/untar/GSM1892990_PAXgene_3008_0.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE73408/untar/GSM1892991_PAXgene_3010_0.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE73408/untar/GSM1892992_PAXgene_3011_0.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE73408/untar/GSM1892993_PAXgene_3012_0_a.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE73408/untar/GSM1892994_PAXgene_3013_0_a.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE73408/untar/GSM1892995_PAXgene_3014_0.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE73408/untar/GSM1892996_PAXgene_3015_0_a.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE73408/untar/GSM1892997_PAXgene_3017_0_a.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE73408/untar/GSM1892998_PAXgene_3018_0_a.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE73408/untar/GSM1892999_PAXgene_3021_0_a.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE73408/untar/GSM1893000_PAXgene_3023_0_a.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE73408/untar/GSM1893001_PAXgene_3024_0_a.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE73408/untar/GSM1893002_PAXgene_3025_0_a.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE73408/untar/GSM1893003_PAXgene_3026_0_a.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE73408/untar/GSM1893004_PAXgene_3027_0.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE73408/untar/GSM1893005_PAXgene_3028_0_a.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE73408/untar/GSM1893006_PAXgene_3029_0_a.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE73408/untar/GSM1893007_PAXgene_3030_0.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE73408/untar/GSM1893008_PAXgene_3031_0.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE73408/untar/GSM1893009_PAXgene_3032_0_a.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE73408/untar/GSM1893010_PAXgene_3033_0_a.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE73408/untar/GSM1893011_PAXgene_3034_0_a.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE73408/untar/GSM1893012_PAXgene_3035_0_a.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE73408/untar/GSM1893013_PAXgene_3037_0_a.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE73408/untar/GSM1893014_PAXgene_3038_0_a.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE73408/untar/GSM1893015_PAXgene_3039_0_a.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE73408/untar/GSM1893016_PAXgene_3040_0_a.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE73408/untar/GSM1893017_PAXgene_3041_0_a.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE73408/untar/GSM1893018_PAXgene_3042_0_a.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE73408/untar/GSM1893019_PAXgene_3043_0_a.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE73408/untar/GSM1893020_PAXgene_3044_0_a.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE73408/untar/GSM1893021_PAXgene_3046_0_a.CEL.gz
+Background correcting
+Normalizing
+Calculating Expression
+HuGene-1_1-st-v1: RMA 33297 probe sets x 109 arrays 
+v the series-matrix values: 109 samples, 21734 features; Spearman r median 1, min 0.999; samples with r < 0.5: 0 
+GPL11532: symbols from column 'gene_assignment' (22148 of 33297 rows) 
+features with a symbol: 22148 of 33297 
+no XIST probe: sex from the Y genes alone (2 clusters); separation 15 pooled SD 
+sex check: metadata sex for 109 samples; mismatches 3 
+PCA on the 2000 most variable features (label-free): variance explained PC1-5 24.2 7.1 6 4.1 3.3 % 
+correlation outliers (flag only, no removal): 0 
+panel blood: genes found 6; median score 0.05 
+panel brain: genes found 6; median score -0.04 
+panel choroid_plexus: genes found 8; median score -0.04 
+panel ieg: genes found 11; median score 0.04 
+written: 33297 features x 109 samples (log2) 

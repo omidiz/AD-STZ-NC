@@ -1,0 +1,9 @@
+GSE20686 method agilent_auto (2026-12-30 14:45:37 UTC) 
+series matrix: 1 file(s), 393 samples; platforms GPL4133 
+RAW.tar: 394 files; types txt.gz 
+Agilent format: Feature Extraction, channels 1 -> method agilent1 
+RAW.tar: 394 files; types txt.gz 
+--- GPL4133_old_annotations.txt.gz (7.3 MB): first lines 
+  ^PLATFORM = GPL4133 
+  #ID = Agilent feature number 
+  #COL = Column 

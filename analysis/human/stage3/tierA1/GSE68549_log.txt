@@ -1,0 +1,19 @@
+GSE68549 method counts (2026-12-30 14:59:18 UTC) 
+series matrix: 1 file(s), 48 samples; platforms GPL20148 
+--- GSE68549_smoking_counts.txt.gz (1.3 MB): first lines 
+  symbol	nr1	nr2	nr3	nr4	nr5	nr6	nr7	nr8	nr9	nr10	nr11	nr12	nr13	nr14	nr15	nr16	nr17	nr18	nr19	nr20	nr21	nr22	nr23	nr24	nr25	nr26	nr27	nr28	nr29	nr30	nr31	nr32	nr33	nr34	nr35	nr36	nr37	nr38	nr39	nr40	nr41	nr42	nr43	nr44	nr45	nr46	nr47	nr48 
+  WASH7P	0	1	2	1	0	1	0	0	0	0	0	2	0	2	0	2	0	0	0	0	0	0	0	0	2	0	2	0	0	0	1	0	2	0	2	1	1	0	0	0	1	1	3	6	2	0	0	0 
+  FAM138A	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0 
+file columns: 49; id column 'symbol'; numeric 48 (detection 0, values 48) 
+author counts kept as counts 
+columns matched to GSM: 48 of 48 
+series matrix holds no value table (or not used) 
+features with a symbol: 24364 of 24364 
+sex check: metadata sex for 48 samples; mismatches 0 
+PCA on the 2000 most variable features (label-free): variance explained PC1-5 12.2 7.4 4.9 4.4 3.5 % 
+correlation outliers (flag only, no removal): 0 
+panel blood: genes found 6; median score -0.11 
+panel brain: genes found 6; median score 0 
+panel choroid_plexus: genes found 8; median score -0.1 
+panel ieg: genes found 11; median score 0.06 
+written: 24364 features x 48 samples (counts) 

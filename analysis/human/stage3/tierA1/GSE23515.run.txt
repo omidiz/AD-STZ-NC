@@ -1,0 +1,214 @@
+  get GSE23515_RAW.tar
+  get GSE23515_series_matrix.txt.gz
+GSE23515: 2 files
+GSE23515 method agilent_auto (2026-12-30 14:56:09 UTC) 
+series matrix: 1 file(s), 95 samples; platforms GPL6480 
+RAW.tar: 95 files; types txt.gz 
+Agilent format: Feature Extraction, channels 1 -> method agilent1 
+RAW.tar: 95 files; types txt.gz 
+--- GSM575908.txt.gz (6.9 MB): first lines 
+  TYPE	text	text	text	text	integer	float	float	text	text	text	integer	integer	integer	integer	float	float	float	float	float	float	text	text	text	text	text	text	text	text	text	text	integer	integer	text	integer	integer	integer	float	float	float	float	float	integer	integer	float	integer	float	float	float	float	text	integer	integer	float	float	integer	float	float	float	float	float	float	float	integer	in 
+  FEPARAMS	Protocol_Name	Protocol_date	Scan_Date	Scan_ScannerName	Scan_NumChannels	Scan_MicronsPerPixelX	Scan_MicronsPerPixelY	Scan_OriginalGUID	Grid_Name	Grid_Date	Grid_NumSubGridRows	Grid_NumSubGridCols	Grid_NumRows	Grid_NumCols	Grid_RowSpacing	Grid_ColSpacing	Grid_OffsetX	Grid_OffsetY	Grid_NomSpotWidth	Grid_NomSpotHeight	FeatureExtractor_Barcode	FeatureExtractor_ScanFileName	FeatureExtractor_Arra 
+  DATA	GE1-v1_91 (Read Only)	6-June-2006 11:37	08-19-2008 14:30:26	Agilent Technologies Scanner G2505B US22502562	1	5	5	8e176e67-cfc2-48ff-9f77-c95ef2937a1d	014850_D_20070207	07-Feb-2007 00:00	1	1	532	85	73.3235	63.5	0	36.6617	65	65	251485033589_1_2	C:\Documents and Settings\Administrator\Desktop\Sunirmal\\S_251485033589_S01_H.tif	S_251485033589_S01_H	014850_D_20070207.xml		Agilent-014850	19-Aug-200 
+Read /kaggle/temp/p3_raw/GSE23515/untar/GSM575908.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23515/untar/GSM575909.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23515/untar/GSM575910.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23515/untar/GSM575911.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23515/untar/GSM575912.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23515/untar/GSM575913.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23515/untar/GSM575914.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23515/untar/GSM575915.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23515/untar/GSM575916.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23515/untar/GSM575917.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23515/untar/GSM575918.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23515/untar/GSM575919.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23515/untar/GSM575920.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23515/untar/GSM575921.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23515/untar/GSM575922.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23515/untar/GSM575923.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23515/untar/GSM575924.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23515/untar/GSM575925.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23515/untar/GSM575926.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23515/untar/GSM575927.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23515/untar/GSM575928.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23515/untar/GSM575929.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23515/untar/GSM575930.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23515/untar/GSM575931.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23515/untar/GSM575932.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23515/untar/GSM575933.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23515/untar/GSM575934.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23515/untar/GSM575935.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23515/untar/GSM575936.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23515/untar/GSM575937.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23515/untar/GSM575938.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23515/untar/GSM575939.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23515/untar/GSM575940.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23515/untar/GSM575941.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23515/untar/GSM575942.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23515/untar/GSM575943.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23515/untar/GSM575944.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23515/untar/GSM575945.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23515/untar/GSM575946.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23515/untar/GSM575947.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23515/untar/GSM575948.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23515/untar/GSM575949.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23515/untar/GSM575950.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23515/untar/GSM575951.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23515/untar/GSM575952.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23515/untar/GSM575953.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23515/untar/GSM575954.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23515/untar/GSM575955.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23515/untar/GSM575956.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23515/untar/GSM575957.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23515/untar/GSM575958.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23515/untar/GSM575959.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23515/untar/GSM575960.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23515/untar/GSM575961.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23515/untar/GSM575962.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23515/untar/GSM575963.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23515/untar/GSM575964.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23515/untar/GSM575965.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23515/untar/GSM575966.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23515/untar/GSM575967.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23515/untar/GSM575968.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23515/untar/GSM575969.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23515/untar/GSM575970.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23515/untar/GSM575971.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23515/untar/GSM575972.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23515/untar/GSM575973.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23515/untar/GSM575974.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23515/untar/GSM575975.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23515/untar/GSM575976.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23515/untar/GSM575977.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23515/untar/GSM575978.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23515/untar/GSM575979.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23515/untar/GSM575980.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23515/untar/GSM575981.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23515/untar/GSM575982.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23515/untar/GSM575983.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23515/untar/GSM575984.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23515/untar/GSM575985.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23515/untar/GSM575986.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23515/untar/GSM575987.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23515/untar/GSM575988.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23515/untar/GSM575989.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23515/untar/GSM575990.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23515/untar/GSM575991.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23515/untar/GSM575992.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23515/untar/GSM575993.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23515/untar/GSM575994.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23515/untar/GSM575995.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23515/untar/GSM575996.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23515/untar/GSM575997.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23515/untar/GSM575998.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23515/untar/GSM575999.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23515/untar/GSM576000.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23515/untar/GSM576001.txt.gz 
+Read /kaggle/temp/p3_raw/GSE23515/untar/GSM576002.txt.gz 
+Array 1 corrected
+Array 2 corrected
+Array 3 corrected
+Array 4 corrected
+Array 5 corrected
+Array 6 corrected
+Array 7 corrected
+Array 8 corrected
+Array 9 corrected
+Array 10 corrected
+Array 11 corrected
+Array 12 corrected
+Array 13 corrected
+Array 14 corrected
+Array 15 corrected
+Array 16 corrected
+Array 17 corrected
+Array 18 corrected
+Array 19 corrected
+Array 20 corrected
+Array 21 corrected
+Array 22 corrected
+Array 23 corrected
+Array 24 corrected
+Array 25 corrected
+Array 26 corrected
+Array 27 corrected
+Array 28 corrected
+Array 29 corrected
+Array 30 corrected
+Array 31 corrected
+Array 32 corrected
+Array 33 corrected
+Array 34 corrected
+Array 35 corrected
+Array 36 corrected
+Array 37 corrected
+Array 38 corrected
+Array 39 corrected
+Array 40 corrected
+Array 41 corrected
+Array 42 corrected
+Array 43 corrected
+Array 44 corrected
+Array 45 corrected
+Array 46 corrected
+Array 47 corrected
+Array 48 corrected
+Array 49 corrected
+Array 50 corrected
+Array 51 corrected
+Array 52 corrected
+Array 53 corrected
+Array 54 corrected
+Array 55 corrected
+Array 56 corrected
+Array 57 corrected
+Array 58 corrected
+Array 59 corrected
+Array 60 corrected
+Array 61 corrected
+Array 62 corrected
+Array 63 corrected
+Array 64 corrected
+Array 65 corrected
+Array 66 corrected
+Array 67 corrected
+Array 68 corrected
+Array 69 corrected
+Array 70 corrected
+Array 71 corrected
+Array 72 corrected
+Array 73 corrected
+Array 74 corrected
+Array 75 corrected
+Array 76 corrected
+Array 77 corrected
+Array 78 corrected
+Array 79 corrected
+Array 80 corrected
+Array 81 corrected
+Array 82 corrected
+Array 83 corrected
+Array 84 corrected
+Array 85 corrected
+Array 86 corrected
+Array 87 corrected
+Array 88 corrected
+Array 89 corrected
+Array 90 corrected
+Array 91 corrected
+Array 92 corrected
+Array 93 corrected
+Array 94 corrected
+Array 95 corrected
+Agilent single colour: normexp + quantile; 41000 probes x 95 arrays 
+v the series-matrix values: 95 samples, 41000 features; Spearman r median 0.997, min 0.995; samples with r < 0.5: 0 
+GPL6480: symbols from column 'GENE_SYMBOL' (30936 of 41108 rows) 
+features with a symbol: 30936 of 41000 
+sex check: metadata sex for 95 samples; mismatches 0 
+PCA on the 2000 most variable features (label-free): variance explained PC1-5 22.7 10.2 6.4 5.3 4.6 % 
+correlation outliers (flag only, no removal): 4 
+panel blood: genes found 9; median score -0.05 
+panel brain: genes found 13; median score -0.01 
+panel choroid_plexus: genes found 10; median score -0.04 
+panel ieg: genes found 14; median score -0.04 
+written: 41000 features x 95 samples (log2) 

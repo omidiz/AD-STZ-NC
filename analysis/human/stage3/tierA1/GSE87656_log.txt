@@ -1,0 +1,23 @@
+GSE87656 method illumina_neqc (2026-12-30 14:50:44 UTC) 
+series matrix: 1 file(s), 143 samples; platforms GPL10904 
+--- GSE87656_non_normalized.txt.gz (24.1 MB): first lines 
+  ID_REF	9248833108_A.AVG_Signal	9248833108_C.AVG_Signal	9248833108_E.AVG_Signal	9248833108_G.AVG_Signal	9248833108_I.AVG_Signal	9248833108_K.AVG_Signal	9248833125_A.AVG_Signal	9248833125_C.AVG_Signal	9248833125_F.AVG_Signal	9248833125_H.AVG_Signal	9248833125_J.AVG_Signal	9248833127_A.AVG_Signal	9248833127_C.AVG_Signal	9248833127_E.AVG_Signal	9248833127_G.AVG_Signal	9248833127_I.AVG_Signal	924883312 
+  ILMN_1762337	95.4885	127.1423	126.2464	103.0541	111.4250	124.5429	116.8484	123.4698	110.0812	121.8000	104.5527	104.7259	105.1116	104.0147	112.9903	100.6825	103.2859	109.7525	107.8992	108.7831	108.4302	117.2929	128.1936	99.5591	110.9933	118.9369	113.3814	112.0712	110.1277	103.1299	124.5685	124.1365	119.8001	118.5294	120.6278	144.4817	126.4523	118.8157	123.7035	125.2848	105.4344	108.8412	114.9532	12 
+  ILMN_2055271	114.2417	135.0173	149.2479	107.8932	126.7647	128.3036	123.5087	119.3682	100.5978	127.2047	109.9816	111.6293	112.0192	120.4968	120.0519	118.5041	121.8631	123.2596	116.6395	131.8338	119.5276	131.1848	129.5447	104.5037	129.2860	127.1476	141.2811	133.0175	134.2676	130.7848	125.5038	144.9522	138.9951	188.5081	156.1479	179.2893	131.3145	130.0578	140.4300	127.0593	142.4354	127.5588	139.5496	 
+file columns: 144; id column 'ID_REF'; numeric 143 (detection 0, values 143) 
+FLAG NO-DETECTION: no detection p-values and no control probes in the file: neqc is not possible; log2 + quantile (no background correction) 
+columns matched to GSM: 143 of 143 
+series-matrix values: no shared features or samples (0, 143) 
+GPL10904: symbols from column 'ORF' (34603 of 34695 rows) 
+Illumina probe ids, but the platform table is not by probe: symbols from GPL10558 (HumanHT-12 v4, ILMN ids) 
+GPL10558: symbols from column 'ILMN_Gene' (47323 of 48107 rows) 
+features with a symbol: 43160 of 43160 
+no XIST probe: sex from the Y genes alone (2 clusters); separation 10.9 pooled SD 
+sex check: metadata sex for 0 samples; mismatches 0 
+PCA on the 2000 most variable features (label-free): variance explained PC1-5 22.3 12.5 9.4 5.2 5.1 % 
+correlation outliers (flag only, no removal): 5 
+panel blood: genes found 8; median score 0.04 
+panel brain: genes found 12; median score 0 
+panel choroid_plexus: genes found 16; median score 0 
+panel ieg: genes found 10; median score 0.01 
+written: 43160 features x 143 samples (log2) 
