@@ -1,0 +1,43 @@
+S3 paper audit: 313 records, mode shard
+  1/31 E-GEOD-5281: 2 papers, status ok
+/usr/local/lib/python3.13/dist-packages/openpyxl/reader/workbook.py:118: UserWarning: Print area cannot be set to Defined name: Table3[#All].
+  warn(f"Print area cannot be set to Defined name: {defn.value}.")
+/usr/local/lib/python3.13/dist-packages/openpyxl/reader/workbook.py:118: UserWarning: Print area cannot be set to Defined name: Table34[#All].
+  warn(f"Print area cannot be set to Defined name: {defn.value}.")
+/usr/local/lib/python3.13/dist-packages/openpyxl/worksheet/header_footer.py:48: UserWarning: Cannot parse header or footer so it will be ignored
+  warn("""Cannot parse header or footer so it will be ignored""")
+  2/31 E-MTAB-12751: 1 papers, status ok
+  3/31 E-MTAB-5279: 2 papers, status ok
+  4/31 GSE122063: 1 papers, status ok
+  5/31 GSE132903: 1 papers, status ok
+  6/31 GSE147528: 1 papers, status ok
+  7/31 GSE110732: 1 papers, status ok
+/usr/local/lib/python3.13/dist-packages/openpyxl/styles/stylesheet.py:237: UserWarning: Workbook contains no default style, apply openpyxl's default
+  warn("Workbook contains no default style, apply openpyxl's default")
+  8/31 GSE102556: 2 papers, status ok
+  9/31 GSE163577: 2 papers, status ok
+  10/31 GSE181520: 1 papers, status ok
+  11/31 GSE18309: 2 papers, status ok
+  12/31 GSE195872: 1 papers, status ok
+  13/31 GSE173954: 2 papers, status ok
+  14/31 GSE157827: 2 papers, status ok
+  15/31 GSE207715: 2 papers, status ok
+  16/31 GSE242923: 1 papers, status ok
+  17/31 GSE254205: 1 papers, status ok
+  18/31 GSE268075: 0 papers, status ok
+  19/31 GSE220442: 2 papers, status ok
+  20/31 GSE276898: 1 papers, status ok
+  21/31 GSE29707: 1 papers, status ok
+  22/31 GSE325391: 1 papers, status ok
+  23/31 GSE309036: 1 papers, status ok
+  24/31 GSE226901: 1 papers, status ok
+  25/31 GSE138867: 1 papers, status ok
+/usr/local/lib/python3.13/dist-packages/openpyxl/worksheet/header_footer.py:48: UserWarning: Cannot parse header or footer so it will be ignored
+  warn("""Cannot parse header or footer so it will be ignored""")
+  26/31 GSE56768: 2 papers, status ok
+  27/31 GSE42057: 4 papers, status ok
+  28/31 GSE68549: 1 papers, status ok
+  29/31 GSE48350: 4 papers, status ok
+  30/31 GSE93885: 1 papers, status ok
+  31/31 GSE345053: 1 papers, status ok
+shard 6 of 10: 31 records written
