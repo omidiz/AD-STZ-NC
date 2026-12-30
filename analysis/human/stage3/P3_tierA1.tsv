@@ -2,7 +2,7 @@ id	method	files	note
 GSE158699	counts	GSE158699_gene_TMM_counts.csv.gz	TMM counts: the integer check decides
 GSE135304	illumina_neqc	GSE135304_raw.txt.gz	HT-12 v4 raw
 GSE324136	affy_rma	GSE324136_RAW.tar	HuGene 1.1 ST CEL
-GSE33000	series_ratio_log10		Rosetta/Merck 44k v a common DLPFC pool; no raw channel files: Resolver log10 ratios; DLPFC, AD-C
+GSE33000	series_ratio_log10	-	Rosetta/Merck 44k v a common DLPFC pool; no raw channel files: Resolver log10 ratios; DLPFC, AD-C
 GSE71220	affy_rma	GSE71220_RAW.tar	HuGene 1.1 ST CEL
 GSE140829	illumina_neqc	GSE140829_raw_data.txt.gz	HT-12 v4 raw
 GSE69683	affy_rma	GSE69683_RAW.tar	HT HG-U133 Plus PM CEL
@@ -14,7 +14,7 @@ GSE108375	illumina_neqc	GSE108375_non-normalized.txt.gz	HT-12 v4 non-normalized
 GSE252168	illumina_neqc	GSE252168_Matrix_non-normalized.txt.gz	HT-12 v4 non-normalized
 GSE15289	abi_quantile	GSE15289_raw.txt	ABI 1700 single channel; whole blood, SMK-CNC
 GSE30272	twocol_generic	GSE30272_RAW.tar	HEEBO two-colour (BrainCloud), sample Cy3 v pooled reference Cy5; DLPFC, SMK-CN
-GSE44770	series_ratio_log10		Rosetta 44k v a common pool; same donors as GSE33000 (one group)
+GSE44770	series_ratio_log10	-	Rosetta 44k v a common pool; same donors as GSE33000 (one group)
 GSE177034	counts	GSE177034_lbp_featurecounts.txt.gz	featureCounts
 GSE253155	counts	GSE253155_counts.txt.gz	author gene counts (HiSeq 3000); DLPFC and nucleus accumbens, SMK-CNC
 GSE27272	illumina_neqc	GSE27272_non-normalized_maternal_blood.txt.gz	HumanRef-8 v3; maternal blood file only (cord blood and placenta are out of scope)
@@ -37,5 +37,4 @@ GSE249477	counts	GSE249477_raw_count_normalize_04-10-2025.csv.gz	'raw_count_norm
 GSE47415	agilent_auto	GSE47415_RAW.tar	Agilent 014850
 GSE68549	counts	GSE68549_smoking_counts.txt.gz	author counts (SOLiD)
 GSE23323	imagene2	GSE23323_RAW.tar	Agilent 44K scanned with ImaGene, one file per channel; sample v a common pool of smokers (same pool on all 44 arrays); whole blood, SMK-CNC
-GSE39400	agilent_auto	*	Agilent 014850; per-array files outside a RAW.tar
 GSE352256	counts	GSE352256_gene_count.txt.gz	author counts

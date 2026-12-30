@@ -51,6 +51,7 @@ k=-1
 while IFS=$'\t' read -r id m f note; do
   k=$((k + 1)); [ $((k % NSLOTS)) -ne "$SLOT" ] && continue
   [ -s "$REDO" ] && ! grep -qx "$id" "$REDO" && continue
+  [ "$f" = "-" ] && f=""  # "-": no supplementary file (bash read merges empty tab-separated fields)
   while [ "$(jobs -rp | wc -l)" -ge "$JOBS" ]; do sleep 5; done
   echo "start $id ($m)"; one "$id" "$m" "$f" &
 done < <(tail -n +2 $T/P3_$ROLE.tsv); wait

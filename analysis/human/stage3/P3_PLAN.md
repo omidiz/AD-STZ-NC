@@ -98,3 +98,12 @@ CHECK 6, PROCESSED 3, FPKM-ONLY 1, TARGETED 1.
   or ImaGene, one or two channels), table_quantile, fpkm_log. Batch 2 (later): FASTQ records (salmon), ArrayExpress records,
   GSE84422 (MSBB: only the BA9/46 arrays), GSE87650 and GSE97474 (SuperSeries: subsets), GSE241957 (NanoString, supporting
   only), GSE198048 (normalised matrix only).
+- 2026-12-30, Tier A batch 1, run 1: 26 of 40 records done and uploaded. 14 failed; causes and fixes: empty files field merged by
+  bash read (GSE33000, GSE44770; now "-"); Illumina files with BEAD_STDERR and NBEADS columns (GSE140829, GSE34198; only AVG_SIGNAL is
+  read) and a leading comment line (GSE34198); GSE158699 "TMM counts" are log values with negatives (new flag PROCESSED-LOG: log
+  expression, limma-trend); CLC Genomics export with RPKM / TPM and annotation columns (GSE249477: only the "Total counts" columns);
+  sample names matched through the value after ":" ("Library name: ..."), text in [ ], the title before "," and FE file names
+  (GSE318816, GSE352256, GSE85426, GSE249477); empty first header name (GSE174409); Excel files in the format note (GSE180081,
+  GSE221911); a platform annotation file inside the RAW.tar (GSE20686). GSE39400 moves to batch 2: two different people on each
+  two-colour array ("each individual sample in a single channel"), so a separate-channel analysis is needed. Run 2 redoes 13 records
+  (`tierA1/REDO`).

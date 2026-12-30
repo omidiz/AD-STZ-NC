@@ -26,6 +26,7 @@ pheno <- rbindlist(lapply(mats, read_pheno), fill = TRUE)
 say("series matrix: ", length(mats), " file(s), ", nrow(pheno), " samples; platforms ", paste(unique(pheno$platform_id), collapse = " "))
 meta <- tryCatch(fread(s2b, sep = "\t", quote = "\"", select = c("gsm", "sex", "age", "rin", "ph", "pmi", "tissue", "compartment")),
                  error = function(e) NULL)
+if (!is.null(meta) && !"gsm" %in% names(meta)) meta <- NULL
 if (!is.null(meta)) meta <- unique(meta[sub(" .*", "", gsm) %in% pheno$geo_accession][, gsm := sub(" .*", "", gsm)], by = "gsm")
 
 # ---- feature annotation (symbol) from the GEO platform table ----
@@ -55,21 +56,28 @@ untar_raw <- function() {
   f
 }
 raw_files <- function() {  # per-sample files: from the RAW.tar, else the supplementary text files of the series
-  if (length(list.files(raw, "_RAW\\.tar$"))) return(untar_raw())
+  if (length(list.files(raw, "_RAW\\.tar$"))) { f <- untar_raw(); return(f[grepl("^GSM[0-9]+", basename(f))]) }
   f <- list.files(raw, "\\.txt(\\.gz)?$", full.names = TRUE); f[!grepl("_series_matrix|\\.annot\\.txt$|filelist", f)]
 }
 gsm_of <- function(x) regmatches(x, regexpr("GSM[0-9]+", x))
 match_cols <- function(cols) {  # map matrix columns (sample names in an author file) to GSM, using the series-matrix fields
-  g <- rep(NA_character_, length(cols)); hit <- grepl("^GSM[0-9]+$", cols); g[hit] <- cols[hit]
-  for (k in c("title", "description", "source_name_ch1", grep("^characteristics|^description", names(pheno), value = TRUE))) {
-    if (!k %in% names(pheno)) next
-    m <- match(norm(cols), norm(pheno[[k]])); g[is.na(g) & !is.na(m)] <- pheno$geo_accession[m[is.na(g) & !is.na(m)]]
+  cn <- sub(":[^:]*$", "", cols); cn <- sub("\\.txt$", "", cn)  # e.g. "<FE file>.txt:gProcessedSignal" -> "<FE file>"
+  cn <- sub("\\s*(\\(GE\\))?\\s*-\\s*(total counts|unique gene reads)$", "", cn, ignore.case = TRUE)  # CLC Genomics exports
+  g <- rep(NA_character_, length(cols)); hit <- grepl("^GSM[0-9]+$", cn); g[hit] <- cn[hit]
+  fields <- c("title", grep("^(description|source_name|characteristics)", names(pheno), value = TRUE))
+  keys <- function(v) {  # candidate names in a field: the whole value, the value after ":", text in [ ], the part before the first ","
+    v <- as.character(v); list(v, sub("^[^:]*:\\s*", "", v), sub(".*\\[\\s*([^]]*?)\\s*\\].*", "\\1", v), sub(",.*", "", v))
+  }
+  for (k in fields) for (kv in keys(pheno[[k]])) {
+    nk <- norm(kv); nk[nk == "" | duplicated(nk) | duplicated(nk, fromLast = TRUE)] <- NA  # only unique keys
+    m <- match(norm(cn), nk); new <- is.na(g) & !is.na(m) & !pheno$geo_accession[m] %in% g; g[new] <- pheno$geo_accession[m[new]]
   }
   for (j in which(is.na(g))) {  # fallback: the column name is a title followed by a suffix (e.g. R15183_merged)
-    t <- which(startsWith(norm(cols[j]), norm(pheno$title)) & nchar(norm(pheno$title)) >= 4)
+    t <- which(startsWith(norm(cn[j]), norm(pheno$title)) & nchar(norm(pheno$title)) >= 4)
     if (length(t) == 1 && !pheno$geo_accession[t] %in% g) { g[j] <- pheno$geo_accession[t]; say("  matched by prefix: ", cols[j], " -> ", pheno$title[t]) }
   }
   say("columns matched to GSM: ", sum(!is.na(g)), " of ", length(cols), if (any(is.na(g))) paste0("; unmatched e.g. ", paste(head(cols[is.na(g)], 5), collapse = ", ")) else "")
+  if (!any(!is.na(g))) stop("no column matched a GSM: read the sample names by hand")
   g
 }
 sample_dye <- function(g) {  # dye of the sample channel of a two-colour array; the reference channel names a pool or reference
@@ -88,14 +96,16 @@ matrix_values <- function() {  # the processed VALUE table of the series matrix 
 }
 read_author <- function(f) {  # a header one field shorter than the data rows means the first column (feature ids) has no name
   if (grepl("\\.xlsx?$", f)) return(as.data.table(readxl::read_excel(f)))
-  con <- if (grepl("\\.gz$", f)) gzfile(f) else file(f); h1 <- readLines(con, n = 2); close(con)
+  con <- if (grepl("\\.gz$", f)) gzfile(f) else file(f); h0 <- readLines(con, n = 50); close(con)
+  nskip <- which(!grepl("^#", h0))[1] - 1; h1 <- h0[nskip + 1:2]; if (nskip) say("skipped ", nskip, " comment line(s)")
   sep <- if (grepl("\t", h1[1])) "\t" else ","; nh <- length(strsplit(h1[1], sep, fixed = TRUE)[[1]]); nd <- length(strsplit(h1[2], sep, fixed = TRUE)[[1]])
-  d <- fread(f, sep = sep, header = FALSE, skip = 1)
+  d <- fread(f, sep = sep, header = FALSE, skip = nskip + 1)
   hd <- gsub('^"|"$', "", strsplit(h1[1], sep, fixed = TRUE)[[1]])
   if (nh == nd - 1) { hd <- c("feature_id", hd); say("header has one field fewer than the data rows: first column taken as feature ids") }
-  setnames(d, make.unique(hd[seq_len(ncol(d))])); d
+  hd[hd == ""] <- "feature_id"; setnames(d, make.unique(hd[seq_len(ncol(d))])); d
 }
 peek <- function(f, n = 4) {  # write the first lines of a file to the log (format notes for hand review)
+  if (grepl("\\.xlsx?$", f)) { say("--- ", basename(f), " (", round(file.size(f) / 1e6, 1), " MB): Excel file"); return(invisible()) }
   con <- if (grepl("\\.gz$", f)) gzfile(f) else file(f); l <- readLines(con, n = 40, warn = FALSE); close(con)
   l <- l[!grepl("^\\s*$", l)]; say("--- ", basename(f), " (", round(file.size(f) / 1e6, 1), " MB): first lines"); for (x in head(l, n)) say("  ", substr(x, 1, 400))
 }
@@ -172,6 +182,9 @@ if (method == "inspect") {
   d <- read_author(f)
   idc <- names(d)[1]; num <- names(d)[sapply(d, is.numeric)]; num <- setdiff(num, idc)
   det <- grep("detection|pval|p[._ ]?value", num, ignore.case = TRUE, value = TRUE); val <- setdiff(num, det)
+  if (any(grepl("avg_signal", val, ignore.case = TRUE))) val <- grep("avg_signal", val, ignore.case = TRUE, value = TRUE)  # not BEAD_STDERR, NBEADS
+  if (method == "counts" && any(grepl("rpkm|tpm|fpkm", val, ignore.case = TRUE)) && any(grepl("total counts|read count|raw count", val, ignore.case = TRUE)))
+    val <- grep("total counts|read count|raw count", val, ignore.case = TRUE, value = TRUE)  # count columns of an export with RPKM / TPM
   say("file columns: ", ncol(d), "; id column '", idc, "'; numeric ", length(num), " (detection ", length(det), ", values ", length(val), ")")
   M <- as.matrix(d[, ..val]); rownames(M) <- as.character(d[[idc]])
   if (method == "illumina_neqc") {
@@ -189,8 +202,12 @@ if (method == "inspect") {
   } else if (method == "fpkm_log") {
     E <- log2(M + 1); say("FLAG FPKM-ONLY: RPKM / FPKM values, log2(x + 1); not counts (limma-trend only)")
   } else {
-    if (any(abs(M - round(M)) > 1e-6, na.rm = TRUE)) say("FLAG NOT-INTEGER: the count file holds non-integer values (normalised?)")
-    E <- M; counts <- TRUE; say("author counts kept as counts")
+    if (any(M < 0, na.rm = TRUE)) {
+      E <- M; say("FLAG PROCESSED-LOG: the 'count' file holds negative values, so it is on a log scale (normalised): used as log expression (limma-trend), not counts")
+    } else {
+      if (any(abs(M - round(M)) > 1e-6, na.rm = TRUE)) say("FLAG NOT-INTEGER: the count file holds non-integer values (normalised?)")
+      E <- M; counts <- TRUE; say("author counts kept as counts")
+    }
   }
   colnames(E) <- match_cols(colnames(E))
 }
@@ -214,11 +231,11 @@ if (!is.null(PV) && nrow(PV) > 100) {  # our values against the authors' process
 feat <- data.table(feature = rownames(E))
 ann <- rbindlist(lapply(unique(pheno$platform_id), gpl_symbols), fill = TRUE)
 if (nrow(ann)) feat <- merge(feat, unique(ann, by = "feature"), by = "feature", all.x = TRUE, sort = FALSE)
-if ((!"symbol" %in% names(feat) || mean(is.na(feat$symbol)) > 0.9) && mean(grepl("^ILMN_", feat$feature)) > 0.5) {
+if ((!"symbol" %in% names(feat) || isTRUE(mean(is.na(feat$symbol)) > 0.9)) && isTRUE(mean(grepl("^ILMN_", feat$feature)) > 0.5)) {
   say("Illumina probe ids, but the platform table is not by probe: symbols from GPL10558 (HumanHT-12 v4, ILMN ids)")
   feat <- merge(feat[, .(feature)], unique(gpl_symbols("GPL10558"), by = "feature"), by = "feature", all.x = TRUE, sort = FALSE)
 }
-if (!"symbol" %in% names(feat) || mean(is.na(feat$symbol)) > 0.9) {  # Ensembl or Entrez ids in an author file
+if (!"symbol" %in% names(feat) || isTRUE(mean(is.na(feat$symbol)) > 0.9)) {  # Ensembl or Entrez ids in an author file
   suppressPackageStartupMessages(library(org.Hs.eg.db)); k <- sub("\\..*", "", feat$feature)
   kt <- if (mean(grepl("^ENSG", k)) > 0.5) "ENSEMBL" else if (mean(grepl("^[0-9]+$", k)) > 0.5) "ENTREZID" else "SYMBOL"
   sy <- tryCatch(suppressMessages(mapIds(org.Hs.eg.db, k, "SYMBOL", kt, multiVals = "first")), error = function(e) { say("no symbols from org.Hs.eg.db (", kt, ")"); rep(NA_character_, length(k)) })
@@ -228,7 +245,7 @@ feat <- feat[match(rownames(E), feature)]; say("features with a symbol: ", sum(!
 
 # ---- sample checks (protocol 8.2, 8.3); no group labels ----
 L <- if (counts) { suppressPackageStartupMessages(library(edgeR)); cpm(E, log = TRUE, prior.count = 2) } else E
-keep <- rowSums(is.finite(L)) == ncol(L); L <- L[keep, ]; sym <- feat$symbol[keep]
+keep <- rowSums(is.finite(L)) == ncol(L); L <- L[keep, , drop = FALSE]; sym <- feat$symbol[keep]
 z <- t(scale(t(L))); z[!is.finite(z)] <- NA
 score <- function(g) { i <- which(sym %in% g); if (!length(i)) return(rep(NA, ncol(L))); colMeans(z[i, , drop = FALSE], na.rm = TRUE) }
 panels <- list(xist = "XIST", ygenes = c("RPS4Y1", "DDX3Y", "KDM5D", "UTY", "EIF1AY", "USP9Y", "ZFY"),
@@ -244,7 +261,7 @@ if (all(is.na(q$xist)) && sum(!is.na(q$ygenes)) > 10) {  # no XIST on the platfo
   if (sep >= 4) q[ok, sex_pred := ifelse(km$cluster == which.max(km$centers[, 1]), "M", "F")]
 }
 v <- apply(L, 1, var); top <- order(v, decreasing = TRUE)[seq_len(min(2000, length(v)))]
-pc <- prcomp(t(L[top, ]), scale. = FALSE); q[, paste0("PC", 1:5) := as.data.table(pc$x[, 1:min(5, ncol(pc$x))])]
+pc <- prcomp(t(L[top, ]), scale. = FALSE); npc <- min(5, ncol(pc$x)); q[, paste0("PC", 1:npc) := as.data.table(pc$x[, 1:npc, drop = FALSE])]
 mc <- apply(cor(L[top, ]), 2, median); q[, median_cor := mc]
 q[, processed_cor := proc_cor[gsm]]
 q[, cor_outlier := median_cor < quantile(median_cor, 0.25) - 3 * IQR(median_cor)]
@@ -264,7 +281,8 @@ say("PCA on the 2000 most variable features (label-free): variance explained PC1
 say("correlation outliers (flag only, no removal): ", sum(q$cor_outlier))
 for (k in c("blood", "brain", "choroid_plexus", "ieg")) say("panel ", k, ": genes found ", sum(sym %in% panels[[k]]), "; median score ", round(median(q[[k]], na.rm = TRUE), 2))
 
-smp <- pheno[geo_accession %in% colnames(E), .(gsm = geo_accession, title, platform_id, source_name_ch1, matrix_file)]
+sc <- intersect(c("geo_accession", "title", "platform_id", "source_name_ch1", "description", "matrix_file"), names(pheno))
+smp <- pheno[geo_accession %in% colnames(E), ..sc]; setnames(smp, "geo_accession", "gsm")
 fwrite(smp, file.path(out, paste0(id, "_samples.tsv")), sep = "\t")
 fwrite(feat, file.path(out, paste0(id, "_features.tsv")), sep = "\t")
 fwrite(q, file.path(out, paste0(id, "_qc.tsv")), sep = "\t")
