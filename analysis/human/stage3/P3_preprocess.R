@@ -219,6 +219,12 @@ panels <- list(xist = "XIST", ygenes = c("RPS4Y1", "DDX3Y", "KDM5D", "UTY", "EIF
                ieg = c("FOS", "FOSB", "JUN", "JUNB", "EGR1", "EGR2", "ARC", "NPAS4", "NR4A1", "DUSP1", "IER2"))
 q <- data.table(gsm = colnames(L), sapply(panels, score))
 q[, sex_pred := ifelse(is.na(ygenes - xist), NA, ifelse(ygenes - xist > 0, "M", "F"))]
+if (all(is.na(q$xist)) && sum(!is.na(q$ygenes)) > 10) {  # no XIST on the platform: two clusters of the Y-gene score, kept only if well separated
+  y <- q$ygenes; ok <- !is.na(y); km <- kmeans(y[ok], centers = range(y[ok]))
+  sep <- abs(diff(km$centers[, 1])) / sqrt(km$tot.withinss / (sum(ok) - 2))
+  say("no XIST probe: sex from the Y genes alone (2 clusters); separation ", round(sep, 1), " pooled SD", if (sep < 4) ": too weak, sex not predicted" else "")
+  if (sep >= 4) q[ok, sex_pred := ifelse(km$cluster == which.max(km$centers[, 1]), "M", "F")]
+}
 v <- apply(L, 1, var); top <- order(v, decreasing = TRUE)[seq_len(min(2000, length(v)))]
 pc <- prcomp(t(L[top, ]), scale. = FALSE); q[, paste0("PC", 1:5) := as.data.table(pc$x[, 1:min(5, ncol(pc$x))])]
 mc <- apply(cor(L[top, ]), 2, median); q[, median_cor := mc]
