@@ -85,3 +85,8 @@ CHECK 6, PROCESSED 3, FPKM-ONLY 1, TARGETED 1.
   samples matched; 3 sex mismatches), GSE15289 and GSE33000 (10 sex mismatches of 624) done. Fixed for run 4: ImaGene file pairs
   (GSE23323), the sample channel of GSE30272 (both label protocols name "Reference"), ILMN probe symbols (GSE79092). Run 4 redoes
   only these three (`pilot/REDO`).
+- 2026-12-30, pilot run 4: GSE79092 (NO-DETECTION; symbols from GPL10558) and GSE15289 done (no XIST probe; Y genes too weakly
+  separated, 2.9 SD: sex not predicted). GSE30272: values correlated at r = -0.95 with the authors' log2(sample/reference) on all
+  269 arrays, and the Y-gene score was reversed by sex (all 111 males low): in this file format SR holds Cy3 (sample), SG Cy5
+  (reference); mapping fixed. GSE23323: one 635 file has another name (pairing by GSM). Sex now also read from the GEO
+  characteristics when stage 2 has none. Run 5 redoes GSE23323 and GSE30272.

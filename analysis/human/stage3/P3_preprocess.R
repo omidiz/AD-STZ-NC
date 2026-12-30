@@ -121,11 +121,14 @@ if (method == "inspect") {
 } else if (method %in% c("twocol_generic", "imagene2")) {
   f <- untar_raw(); f <- f[grepl("\\.txt(\\.gz)?$", f)]; peek(f[1], 2)
   if (method == "imagene2") {  # one file per channel: 532 nm = Cy3 (green), 635 nm = Cy5 (red)
-    g <- sort(f[grepl("_532\\.txt(\\.gz)?$", basename(f))]); r <- sub("_532(\\.txt(\\.gz)?)$", "_635\\1", g)
-    if (!all(file.exists(r))) stop("no 635 file for: ", paste(head(basename(g[!file.exists(r)]), 3), collapse = ", "))
+    g <- sort(f[grepl("_532\\.txt(\\.gz)?$", basename(f))]); r5 <- f[grepl("_635\\.txt(\\.gz)?$", basename(f))]
+    r <- r5[match(gsm_of(basename(g)), gsm_of(basename(r5)))]  # pair by GSM (file names differ, e.g. GSM572517 ..._NSr_635)
+    if (anyNA(r)) stop("no 635 file for: ", paste(head(basename(g[is.na(r)]), 3), collapse = ", "))
     x <- read.maimages(cbind(g, r), source = "imagene"); arr <- gsm_of(basename(g))
   } else {
-    x <- read.maimages(f, source = "generic", columns = list(R = "SR_Mean", G = "SG_Mean", Rb = "SR_bkMean", Gb = "SG_bkMean"),
+    # GSE30272 (pilot run 4): with SR as red, log2(sample/reference) correlated at r = -0.95 with the authors' values on all 269
+    # arrays and the Y genes were reversed by sex: in this format SR holds Cy3 (the sample) and SG Cy5 (the reference)
+    x <- read.maimages(f, source = "generic", columns = list(R = "SG_Mean", G = "SR_Mean", Rb = "SG_bkMean", Gb = "SR_bkMean"),
                        annotation = c("PlatePos", "CloneID", "CloneTitle", "Flag")); arr <- gsm_of(basename(f))
   }
   ids <- NULL; gp <- unique(pheno$platform_id)
@@ -231,8 +234,13 @@ mc <- apply(cor(L[top, ]), 2, median); q[, median_cor := mc]
 q[, processed_cor := proc_cor[gsm]]
 q[, cor_outlier := median_cor < quantile(median_cor, 0.25) - 3 * IQR(median_cor)]
 if (!is.null(meta)) q <- merge(q, meta, by = "gsm", all.x = TRUE, sort = FALSE)
-if ("sex" %in% names(q)) {
-  ms <- toupper(substr(q$sex, 1, 1)); q[, sex_meta := ifelse(ms %in% c("M", "F"), ms, NA)]
+ch <- grep("^characteristics", names(pheno), value = TRUE)  # sex as given in the GEO characteristics (fallback for stage-2 gaps)
+gs <- apply(pheno[, ..ch], 1, function(v) { v <- v[grepl("^\\s*(sex|gender)\\s*:", v, ignore.case = TRUE)]; if (length(v)) sub("^[^:]*:\\s*", "", v[1]) else NA })
+geo_sex <- setNames(toupper(substr(trimws(gs), 1, 1)), pheno$geo_accession)
+if (!"sex" %in% names(q)) q[, sex := NA_character_]
+{  # sex from metadata, then the sex check
+  ms <- toupper(substr(q$sex, 1, 1)); ms[!ms %in% c("M", "F")] <- geo_sex[q$gsm][!ms %in% c("M", "F")]
+  q[, sex_meta := ifelse(ms %in% c("M", "F"), ms, NA)]
   q[, sex_mismatch := !is.na(sex_meta) & !is.na(sex_pred) & sex_meta != sex_pred]
   say("sex check: metadata sex for ", sum(!is.na(q$sex_meta)), " samples; mismatches ", sum(q$sex_mismatch))
 }
