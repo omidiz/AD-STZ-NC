@@ -62,7 +62,7 @@
 + curl -L https://bioconductor.org/packages/3.20/data/annotation/src/contrib/GenomeInfoDbData_1.2.13.tar.gz
   % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
                                  Dload  Upload  Total   Spent   Left   Speed
-  0      0   0      0   0      0      0      0                              0100 12.32M 100 12.32M   0      0 17.89M      0                              0100 12.32M 100 12.32M   0      0 17.89M      0                              0100 12.32M 100 12.32M   0      0 17.89M      0                              0
+  0      0   0      0   0      0      0      0                              0100 12.32M 100 12.32M   0      0 65.01M      0                              0100 12.32M 100 12.32M   0      0 64.99M      0                              0100 12.32M 100 12.32M   0      0 64.98M      0                              0
 + [[ 0 == 0 ]]
 ++ uname -s
 + [[ Linux == \L\i\n\u\x ]]
@@ -156,7 +156,7 @@ packaged installation of ‘GenomeInfoDbData’ as ‘GenomeInfoDbData_1.2.13_R_
 + curl -L https://bioconductor.org/packages/3.20/data/annotation/src/contrib/org.Hs.eg.db_3.20.0.tar.gz
   % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
                                  Dload  Upload  Total   Spent   Left   Speed
-  0      0   0      0   0      0      0      0                              0100 93.68M 100 93.68M   0      0 104.0M      0                              0100 93.68M 100 93.68M   0      0 104.0M      0                              0100 93.68M 100 93.68M   0      0 104.0M      0                              0
+  0      0   0      0   0      0      0      0                              0 46 93.68M  46 43.58M   0      0 41.50M      0   00:02   00:01   00:01 43.55M 78 93.68M  78 73.46M   0      0 35.79M      0   00:02   00:02         36.68M100 93.68M 100 93.68M   0      0 35.36M      0   00:02   00:02         36.68M100 93.68M 100 93.68M   0      0 35.36M      0   00:02   00:02         36.68M100 93.68M 100 93.68M   0      0 35.36M      0   00:02   00:02         36.68M
 + [[ 0 == 0 ]]
 ++ uname -s
 + [[ Linux == \L\i\n\u\x ]]
