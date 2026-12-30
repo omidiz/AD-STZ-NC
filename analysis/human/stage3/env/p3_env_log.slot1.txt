@@ -39,8 +39,8 @@
 + BIOCONDUCTOR_URL=https://bioconductor.org
 + GALAXY_BIOARCHIVE_URL=https://bioarchive.galaxyproject.org
 + GALAXY_DEPOT_URL=https://depot.galaxyproject.org
-++ sed 's#/$##'
 ++ echo https://bioconductor.org
+++ sed 's#/$##'
 + BIOCONDUCTOR_URL=https://bioconductor.org
 ++ echo https://bioarchive.galaxyproject.org
 ++ sed 's#/$##'
@@ -56,13 +56,13 @@
 ++ echo BIOCONDUCTOR/packages/3.20/data/annotation/src/contrib/GenomeInfoDbData_1.2.13.tar.gz
 ++ sed -e 's#^BIOCONDUCTOR#https://bioconductor.org# ; s#^GALAXY_BIOARCHIVE#https://bioarchive.galaxyproject.org# ; s#^GALAXY_DEPOT#https://depot.galaxyproject.org#'
 + URL=https://bioconductor.org/packages/3.20/data/annotation/src/contrib/GenomeInfoDbData_1.2.13.tar.gz
-++ tr -d '"'
 ++ echo 8798e58b89d84d9fa6a85f2191704668
+++ tr -d '"'
 + MD5=8798e58b89d84d9fa6a85f2191704668
 + curl -L https://bioconductor.org/packages/3.20/data/annotation/src/contrib/GenomeInfoDbData_1.2.13.tar.gz
   % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
                                  Dload  Upload  Total   Spent   Left   Speed
-  0      0   0      0   0      0      0      0                              0100 12.32M 100 12.32M   0      0 23.73M      0                              0100 12.32M 100 12.32M   0      0 23.72M      0                              0100 12.32M 100 12.32M   0      0 23.72M      0                              0
+  0      0   0      0   0      0      0      0                              0100 12.32M 100 12.32M   0      0 38.47M      0                              0100 12.32M 100 12.32M   0      0 38.46M      0                              0100 12.32M 100 12.32M   0      0 38.45M      0                              0
 + [[ 0 == 0 ]]
 ++ uname -s
 + [[ Linux == \L\i\n\u\x ]]
@@ -156,7 +156,7 @@ packaged installation of ‘GenomeInfoDbData’ as ‘GenomeInfoDbData_1.2.13_R_
 + curl -L https://bioconductor.org/packages/3.20/data/annotation/src/contrib/org.Hs.eg.db_3.20.0.tar.gz
   % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
                                  Dload  Upload  Total   Spent   Left   Speed
-  0      0   0      0   0      0      0      0                              0100 93.68M 100 93.68M   0      0 125.3M      0                              0100 93.68M 100 93.68M   0      0 125.2M      0                              0100 93.68M 100 93.68M   0      0 125.2M      0                              0
+  0      0   0      0   0      0      0      0                              0 87 93.68M  87 81.57M   0      0 78.56M      0   00:01   00:01         81.56M100 93.68M 100 93.68M   0      0 76.31M      0   00:01   00:01         81.56M100 93.68M 100 93.68M   0      0 76.31M      0   00:01   00:01         81.56M100 93.68M 100 93.68M   0      0 76.31M      0   00:01   00:01         81.56M
 + [[ 0 == 0 ]]
 ++ uname -s
 + [[ Linux == \L\i\n\u\x ]]
