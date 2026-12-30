@@ -72,6 +72,7 @@ HAND_GROUPS = [
     ("GSE276756 / GSE276898", "GSE276756 GSE276898", "same donors (mRNA and miRNA)"),
     ("GSE243750 SuperSeries", "GSE243743 GSE260461", "SuperSeries of blood neutrophils and parietal cortex; the donors probably differ, kept "
      "together to be safe (different cells)"),
+    ("Japan Tobacco switching study", "GSE329249 GSE328687", "same donors (miRNA and mRNA; hand screening)"),
     ("CHASRS (Cole)", "GSE65213 GSE65298 GSE65317 GSE65341 GSE65403", "one cohort measured in years 5, 7, 8, 9 and 10 (Screen 2)"),
 ]
 par = {}
@@ -306,7 +307,7 @@ copies = {r["record_1"] for r in OVL if "ArrayExpress copy" in r["basis"]}
 s2h = collections.defaultdict(list)
 for r in S2:
     s2h[r["id"]].append(r)
-RANK = ["INCL", "UNC", "LINK", "PEND", "EXCL"]
+RANK = ["INCL", "UNC", "MAP", "LINK", "PEND", "EXCL"]
 
 
 def best(rows):
@@ -517,7 +518,7 @@ text = [
     ("Cell_map: hand-reviewed map of each decision row to tissue, data kind and donors.", False),
     ("PRISMA: counts for the PRISMA 2020 flow (diagram in S2_prisma.svg).", False),
     ("Screen2_disposition: Screen 2 outcome of every record that passed Screen 1.", False),
-    ("Controlled_access: PEND records (dbGaP, EGA, Synapse) for access requests.", False),
+    ("Controlled_access: PEND records (dbGaP, EGA, Synapse, GSA-Human, CNGBdb) for access requests.", False),
     ("Tobacco: tobacco-industry matches (D-25).", False),
     ("Search_log: S2a routes and the GEO streams of Appendix A.", False),
     ("", False),

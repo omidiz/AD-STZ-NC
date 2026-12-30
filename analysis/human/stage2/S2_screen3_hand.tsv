@@ -181,4 +181,22 @@ GSE87656	SMK-CNC	whole blood	UNC		11	119	healthy	REPEAT S3-PENDING YESNO				none
 GSE45330	SMK-CNC	PBMC	UNC		11	66	healthy	NO-DONOR-ID S3-PENDING YESNO				none found		Screen 3 pending: no paper harvest yet (record added at Screen 2 on 2026-12-30; Kaggle round 5).
 GSE182183	SMK-CNC	serum (miRNA)	UNC		11	17	none (all COVID-19 ARDS patients)	NO-DONOR-ID S3-PENDING STUDYFOCUS YESNO				none found		Screen 3 pending: no paper harvest yet (record added at Screen 2 on 2026-12-30; Kaggle round 5).
 GSE75511	SMK-CNC	whole blood	UNC		12	152	healthy	AGE-GAP NO-DONOR-ID S3-PENDING YESNO				none found		Screen 3 pending: no paper harvest yet (record added at Screen 2 on 2026-12-30; Kaggle round 5).
+GSE104704	AD-C	temporal cortex	UNC		12	10	aged controls	S3-PENDING				none found		Screen 3 pending: no paper harvest yet (record added at Screen 2 on 2026-12-30; Kaggle round 5).
+GSE80696	AD-PATH	nucleus accumbens	UNC		26		NIA-Reagan 1 / 2 / 3: 3 / 14 / 9	BANK S3-PENDING STUDYFOCUS				none found		Screen 3 pending: no paper harvest yet (record added at Screen 2 on 2026-12-30; Kaggle round 5).
+GSE90828	AD-MCI	plasma (miRNA)	UNC		23	30	normal controls	M1 S3-PENDING				none found		Screen 3 pending: no paper harvest yet (record added at Screen 2 on 2026-12-30; Kaggle round 5).
+GSE13850	SMK-CNC	B cells	UNC		20	20	healthy postmenopausal women	S3-PENDING TEXT				none found		Screen 3 pending: no paper harvest yet (record added at Screen 2 on 2026-12-30; Kaggle round 5).
+GSE45596	AD-C	brain microvessels	UNC				two-colour arrays	NO-DONOR-ID S3-PENDING				none found		Screen 3 pending: no paper harvest yet (record added at Screen 2 on 2026-12-30; Kaggle round 5).
+GSE63087	SMK-CNC	whole blood (miRNA)	UNC		138	94		CODES M1 REPEAT S3-PENDING STUDYFOCUS				none found		Screen 3 pending: no paper harvest yet (record added at Screen 2 on 2026-12-30; Kaggle round 5).
+GSE50011	SMK-CNC	monocytes	UNC		46	21		CODES S3-PENDING STUDYFOCUS				none found		Screen 3 pending: no paper harvest yet (record added at Screen 2 on 2026-12-30; Kaggle round 5).
+GSE114043	SMK-EN	serum	UNC		237	20		REPEAT S3-PENDING STUDYFOCUS				none found		Screen 3 pending: no paper harvest yet (record added at Screen 2 on 2026-12-30; Kaggle round 5).
+GSE329249	SMK-CF	whole blood (miRNA)	UNC				continuing smokers v quitters	M1 REPEAT S3-PENDING TOBACCO				none found		Screen 3 pending: no paper harvest yet (record added at Screen 2 on 2026-12-30; Kaggle round 5).
+GSE328687	SMK-CF	whole blood	UNC				continuing smokers v quitters	REPEAT S3-PENDING TOBACCO				none found		Screen 3 pending: no paper harvest yet (record added at Screen 2 on 2026-12-30; Kaggle round 5).
+GSE189139	S1	dlpfc	UNC					S3-PENDING				none found		Screen 3 pending: no paper harvest yet (record added at Screen 2 on 2026-12-30; Kaggle round 5).
+GSE182321	S1	dlpfc (BA9)	UNC					S3-PENDING				none found		Screen 3 pending: no paper harvest yet (record added at Screen 2 on 2026-12-30; Kaggle round 5).
+GSE336954	S1	amygdala (single nucleus)	UNC					S3-PENDING SC				none found		Screen 3 pending: no paper harvest yet (record added at Screen 2 on 2026-12-30; Kaggle round 5).
+GSE277313	S1	caudate (single nucleus)	UNC					S3-PENDING SC				none found		Screen 3 pending: no paper harvest yet (record added at Screen 2 on 2026-12-30; Kaggle round 5).
+GSE240457	S1	ventral midbrain (single nucleus)	UNC					S3-PENDING SC				none found		Screen 3 pending: no paper harvest yet (record added at Screen 2 on 2026-12-30; Kaggle round 5).
+GSE67281	S1	ventral midbrain	UNC		11	11	cocaine v controls	NO-DONOR-ID S3-PENDING				none found		Screen 3 pending: no paper harvest yet (record added at Screen 2 on 2026-12-30; Kaggle round 5).
+PRJNA492904	S1	midbrain	UNC		30	20	controls	S3-PENDING				none found		Screen 3 pending: no paper harvest yet (record added at Screen 2 on 2026-12-30; Kaggle round 5).
+PRJNA949611	SMK-CNC	whole blood	UNC		39	99		NO-PAPER S3-PENDING STUDYFOCUS YESNO				none found		Screen 3 pending: no paper harvest yet (record added at Screen 2 on 2026-12-30; Kaggle round 5).
 GSE62699	SMK-CN	nucleus accumbens	UNC		42	18	20 v 7	BANK STUDYFOCUS SUPP-LABELS	not stated (NSW Brain Tissue Resource Centre records)	supplementary Table S10: Smoke Yes 42 / No 18 / Ex-smoker 7 / Unknown 15, by alcohol status, with age, sex, PMI, pH and RIN		26381263 (2015; open)		Screen 3 (new smoking record): per-donor smoking is only in the supplementary table; to be linked to the 72 GEO samples by age, sex, PMI, pH and RIN in P3. Same bank and lab as GSE161986 (NAc): probable donor overlap, one independence group.

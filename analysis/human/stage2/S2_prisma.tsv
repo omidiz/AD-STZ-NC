@@ -24,25 +24,23 @@ Identification	records found by route: rodent screen hand-over	5	a record can be
 Identification	records found, sum over routes	44503	
 Identification	duplicates removed (same accession found by several routes)	8275	
 Identification	unique dataset records screened	36228	
-Screen 1 (title, summary, record metadata)	excluded	34944	HX01 15141; HX02 13842; HX05 2376; HX09 2373; HX07 476; HX11 346; HX06 332; HX03 57; HX04 1
-Screen 1 (title, summary, record metadata)	linked to another record (LINK)	1	
-Screen 1 (title, summary, record metadata)	controlled access: sought, not retrieved (PEND)	476	dbGaP 233; EGA 176; Synapse 67
-Screen 1 (title, summary, record metadata)	passed to Screen 2 (INCL + UNC)	807	INCL 306, UNC 501
-Screen 2 (sample metadata)	awaiting hand screening: S2a record outside GEO	390	
+Screen 1 (title, summary, record metadata)	excluded	35212	HX01 15192; HX02 13878; HX09 2442; HX05 2397; HX07 478; HX11 359; HX06 351; HX03 98; HX08 16; HX04 1
+Screen 1 (title, summary, record metadata)	linked to another record (LINK)	181	
+Screen 1 (title, summary, record metadata)	controlled access: sought, not retrieved (PEND)	482	dbGaP 233; EGA 176; Synapse 67; BioProject (NGDC) 3; CNGBdb 2; BioProject 1
+Screen 1 (title, summary, record metadata)	passed to Screen 2 (INCL + UNC)	353	INCL 302, UNC 51
+Screen 2 (sample metadata)	hand review: UNC	117	
 Screen 2 (sample metadata)	evidence map only: cohorts of 2 to 9 donors per arm (not hand-reviewed)	109	
-Screen 2 (sample metadata)	hand review: UNC	99	
-Screen 2 (sample metadata)	awaiting hand screening: GEO record flagged at Screen 1	94	
 Screen 2 (sample metadata)	hand review: INCL	82	
 Screen 2 (sample metadata)	hand review: LINK	25	
-Screen 2 (sample metadata)	awaiting hand screening: no sample table read (SRA)	4	
+Screen 2 (sample metadata)	hand review: MAP	16	
 Screen 2 (sample metadata)	hand review: EXCL	2	HX04 1; HX02 1
 Screen 2 (sample metadata)	duplicate (ArrayExpress copy of a GEO series)	1	
 Screen 2 (sample metadata)	added by hand at Screen 3	1	
-Screen 3 (papers and files)	records assessed	182	
+Screen 3 (papers and files)	records assessed	200	
 Screen 3 (papers and files)	records INCL	81	
-Screen 3 (papers and files)	records UNC	101	
+Screen 3 (papers and files)	records UNC	119	
 Screen 3 (papers and files)	records EXCL	0	
 Included	records included (INCL)	81	
 Included	independence groups with an INCL smoking cell	22	
 Included	independence groups with an INCL AD cell	47	
-Included	records still uncertain (UNC, to resolve in P3)	101	
+Included	records still uncertain (UNC, to resolve in P3)	119	

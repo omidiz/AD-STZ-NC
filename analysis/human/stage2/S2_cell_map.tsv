@@ -273,3 +273,14 @@ GSE87656	SMK-CNC	UNC	whole blood	bulk	11	119	hand (YESNO record, Screen 3 pendin
 GSE45330	SMK-CNC	UNC	PBMC	bulk	11	66	hand (YESNO record, Screen 3 pending)
 GSE182183	SMK-CNC	UNC	serum	miRNA / small RNA	11	17	hand (YESNO record, Screen 3 pending)
 GSE75511	SMK-CNC	UNC	whole blood	bulk	12	152	hand (YESNO record, Screen 3 pending)
+GSE104704	AD-C	UNC	temporal cortex	bulk	12	10	hand (lateral temporal lobe); Screen 3 pending
+GSE80696	AD-PATH	UNC	nucleus accumbens	bulk	26		hand (NIA-Reagan scores); Screen 3 pending
+GSE90828	AD-MCI	UNC	plasma	miRNA / small RNA	23	30	hand; Screen 3 pending
+GSE13850	SMK-CNC	UNC	B cells	bulk	20	20	hand; Screen 3 pending
+GSE45596	AD-C	UNC	cortex, region not stated	sorted fraction (microvessels)			hand (two-colour arrays; donors in P3); Screen 3 pending
+GSE63087	SMK-CNC	UNC	whole blood	miRNA / small RNA	138	94	hand (samples; two visits); Screen 3 pending
+GSE50011	SMK-CNC	UNC	monocytes	bulk	46	21	hand (codes without a legend); Screen 3 pending
+GSE114043	SMK-EN	UNC	serum	extracellular RNA	237	20	hand (samples; repeated visits); Screen 3 pending
+GSE329249	SMK-CF	UNC	whole blood	miRNA / small RNA			hand (switching study; donors in P3); Screen 3 pending
+GSE328687	SMK-CF	UNC	whole blood	bulk			hand (switching study; donors in P3); Screen 3 pending
+PRJNA949611	SMK-CNC	UNC	whole blood	bulk	39	99	hand (BioSamples); Screen 3 pending

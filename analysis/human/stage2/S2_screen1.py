@@ -100,7 +100,12 @@ def main():
         if i in done:
             continue
         done.add(i)
-        if coh[i]:
+        if i in hand:  # hand decisions apply to SRA projects too (fixed 2026-12-30)
+            h = hand[i]; put(i, "SRA", "SRA BioSample", h["decision"], h["code"], h["reason"], r["example_title"], cells_of(i), "hand"); continue
+        if coh[i] and not any(c["kind"].startswith(USABLE) for c in coh[i]):  # same data-kind check as GEO (fixed 2026-12-30)
+            put(i, "SRA", "SRA BioSample", "EXCL", "HX09", "only unusable data kinds: " + "; ".join(sorted({c["kind"] for c in coh[i]})),
+                r["example_title"], cells_of(i))
+        elif coh[i]:
             put(i, "SRA", "SRA BioSample", "INCL", "", "cohort(s) in the gate tables", r["example_title"], cells_of(i))
         else:
             put(i, "SRA", "SRA BioSample", "EXCL", "HX07", "SRA BioSamples without GEO: fewer than 2 per arm or no expression library", r["example_title"])

@@ -1,20 +1,13 @@
 id	decision	code	reason
 GSE69683	UNC		U-BIOPRED blood: smoking in the 'cohort' value (severe asthma smoking v non-smoking; healthy non-smoking); asthma study (STUDYFOCUS); read again by H0 after the value-text fix
-GSE56768	UNC		COPD study (whole blood / isolated cells / stimulated blood): 'diagnosis: Smoker' v 'Never Smoker' (only 5-12 never smokers); read again by H0 after the value-text fix
 GSE56767	UNC		COPD study (whole blood / isolated cells / stimulated blood): 'diagnosis: Smoker' v 'Never Smoker' (only 5-12 never smokers); read again by H0 after the value-text fix
 GSE56766	UNC		COPD study (whole blood / isolated cells / stimulated blood): 'diagnosis: Smoker' v 'Never Smoker' (only 5-12 never smokers); read again by H0 after the value-text fix
 GSE54837	UNC		COPD exacerbation study: 'Smoker Controls' (84) v 'Non-smoker Controls' (6) in blood and sputum; read again by H0
 GSE220113	UNC		B cells: 'variable-condition: smoking' (18) v 'nonsmoking' (17); smoking study; read again by H0
 GSE13850	UNC		B lymphocytes of postmenopausal smokers and non-smokers (osteoporosis); 20 v 20; read again by H0
 GSE223736	UNC		blood and sputum of cigarette smokers v e-cigarette users v non-users (46); read again by H0
-GSE12585	UNC		light v heavy smokers only (no non-smokers): SMK-INT stratum at most; HX06 for current v never
-GSE12587	UNC		light v heavy smokers only (no non-smokers): SMK-INT stratum at most; HX06 for current v never
 GSE328687	UNC		switch from cigarettes to heated tobacco products (Japan Tobacco Inc.: TOBACCO flag); continuing smokers v switchers; check for a never-smoker arm
 GSE329249	UNC		switch from cigarettes to heated tobacco products (Japan Tobacco Inc.: TOBACCO flag); continuing smokers v switchers; check for a never-smoker arm
-GSE240656	UNC		COPD or air-pollution cohort; smoking status may be in the paper only
-GSE76705	UNC		COPD or air-pollution cohort; smoking status may be in the paper only
-GSE83864	UNC		COPD or air-pollution cohort; smoking status may be in the paper only
-GSE133513	UNC		COPD or air-pollution cohort; smoking status may be in the paper only
 GSE23919	EXCL	HX06	all participants are non-smokers (sample description)
 GSE53232	EXCL	HX11	smoking named only as an inclusion criterion or covariate in the protocol text; no sample-level label
 GSE124534	EXCL	HX11	smoking named only as an inclusion criterion or covariate in the protocol text; no sample-level label
@@ -32,54 +25,16 @@ GSE263814	EXCL	HX03	cigarette-smoke, e-cigarette vapour or nicotine exposure in 
 GSE12586	EXCL	HX03	cigarette-smoke, e-cigarette vapour or nicotine exposure in vitro
 GSE56398	EXCL	HX03	cigarette-smoke, e-cigarette vapour or nicotine exposure in vitro
 GSE114837	EXCL	HX07	2 samples
-GSE127711	UNC		Niculescu memory biomarker blood cohort (734): psychiatric patients with memory scores; check for AD / MCI labels or diagnosis groups
-GSE150693	UNC		blood AD / MCI / dementia series without a parsed label; read the sample fields and paper
-GSE167559	UNC		blood AD / MCI / dementia series without a parsed label; read the sample fields and paper
-GSE87005	UNC		blood AD / MCI / dementia series without a parsed label; read the sample fields and paper
-GSE155700	UNC		blood AD / MCI / dementia series without a parsed label; read the sample fields and paper
 GSE291605	UNC		AD labels in the 'pre-manifest Alzheimer's disease' field or in the sample title; read again by H0 after the title fix
 GSE243292	UNC		AD labels in the 'pre-manifest Alzheimer's disease' field or in the sample title; read again by H0 after the title fix
-GSE249315	UNC		human brain (or CSF/blood) series on AD without a parsed AD/control label; labels may be in titles, other fields or the paper
-GSE104705	UNC		human brain (or CSF/blood) series on AD without a parsed AD/control label; labels may be in titles, other fields or the paper
 GSE104704	UNC		human brain (or CSF/blood) series on AD without a parsed AD/control label; labels may be in titles, other fields or the paper
-GSE268599	UNC		human brain (or CSF/blood) series on AD without a parsed AD/control label; labels may be in titles, other fields or the paper
-GSE288856	UNC		human brain (or CSF/blood) series on AD without a parsed AD/control label; labels may be in titles, other fields or the paper
-GSE144254	UNC		human brain (or CSF/blood) series on AD without a parsed AD/control label; labels may be in titles, other fields or the paper
-GSE110298	UNC		human brain (or CSF/blood) series on AD without a parsed AD/control label; labels may be in titles, other fields or the paper
-GSE263079	UNC		human brain (or CSF/blood) series on AD without a parsed AD/control label; labels may be in titles, other fields or the paper
-GSE263038	UNC		human brain (or CSF/blood) series on AD without a parsed AD/control label; labels may be in titles, other fields or the paper
-GSE308007	UNC		human brain (or CSF/blood) series on AD without a parsed AD/control label; labels may be in titles, other fields or the paper
-GSE327021	UNC		human brain (or CSF/blood) series on AD without a parsed AD/control label; labels may be in titles, other fields or the paper
-GSE287651	UNC		human brain (or CSF/blood) series on AD without a parsed AD/control label; labels may be in titles, other fields or the paper
-GSE287652	UNC		human brain (or CSF/blood) series on AD without a parsed AD/control label; labels may be in titles, other fields or the paper
 GSE184942	UNC		human brain (or CSF/blood) series on AD without a parsed AD/control label; labels may be in titles, other fields or the paper
-GSE318818	UNC		human brain (or CSF/blood) series on AD without a parsed AD/control label; labels may be in titles, other fields or the paper
-GSE233387	UNC		human brain (or CSF/blood) series on AD without a parsed AD/control label; labels may be in titles, other fields or the paper
-GSE293791	UNC		human brain (or CSF/blood) series on AD without a parsed AD/control label; labels may be in titles, other fields or the paper
-GSE226624	UNC		human brain (or CSF/blood) series on AD without a parsed AD/control label; labels may be in titles, other fields or the paper
-GSE153807	UNC		human brain (or CSF/blood) series on AD without a parsed AD/control label; labels may be in titles, other fields or the paper
-GSE66333	UNC		human brain (or CSF/blood) series on AD without a parsed AD/control label; labels may be in titles, other fields or the paper
-GSE214417	UNC		human brain (or CSF/blood) series on AD without a parsed AD/control label; labels may be in titles, other fields or the paper
 GSE63501	UNC		human brain (or CSF/blood) series on AD without a parsed AD/control label; labels may be in titles, other fields or the paper
-GSE292141	UNC		human brain (or CSF/blood) series on AD without a parsed AD/control label; labels may be in titles, other fields or the paper
 GSE189139	UNC		other substance use (alcohol, opioids, methamphetamine) without a parsed label: possible S1 records
 GSE182321	UNC		other substance use (alcohol, opioids, methamphetamine) without a parsed label: possible S1 records
 GSE336954	UNC		other substance use (alcohol, opioids, methamphetamine) without a parsed label: possible S1 records
 GSE277313	UNC		other substance use (alcohol, opioids, methamphetamine) without a parsed label: possible S1 records
 GSE240457	UNC		other substance use (alcohol, opioids, methamphetamine) without a parsed label: possible S1 records
-GSE127871	UNC		other substance use (alcohol, opioids, methamphetamine) without a parsed label: possible S1 records
-GSE273630	UNC		other substance use (alcohol, opioids, methamphetamine) without a parsed label: possible S1 records
-GSE59206	UNC		other substance use (alcohol, opioids, methamphetamine) without a parsed label: possible S1 records
-GSE269335	UNC		blood series found by the smoking stream (smoking named in the series text); check sample fields and paper
-GSE269478	UNC		blood series found by the smoking stream (smoking named in the series text); check sample fields and paper
-GSE180082	UNC		blood series found by the smoking stream (smoking named in the series text); check sample fields and paper
-GSE350329	UNC		blood series found by the smoking stream (smoking named in the series text); check sample fields and paper
-GSE350676	UNC		blood series found by the smoking stream (smoking named in the series text); check sample fields and paper
-GSE114620	UNC		blood series found by the smoking stream (smoking named in the series text); check sample fields and paper
-GSE309247	UNC		blood series found by the smoking stream (smoking named in the series text); check sample fields and paper
-GSE250254	UNC		blood series found by the smoking stream (smoking named in the series text); check sample fields and paper
-GSE13985	UNC		blood series found by the smoking stream (smoking named in the series text); check sample fields and paper
-GSE268499	UNC		blood series found by the smoking stream (smoking named in the series text); check sample fields and paper
 GSE60491	EXCL	HX02	off topic: no AD and no smoking contrast in the study design (personality, love, rest, swimming, diet, mindfulness, HIV/HCV, asthma in children, lung-cancer miRNA, vasospasm)
 GSE102689	EXCL	HX02	off topic: no AD and no smoking contrast in the study design (personality, love, rest, swimming, diet, mindfulness, HIV/HCV, asthma in children, lung-cancer miRNA, vasospasm)
 GSE7883	EXCL	HX02	off topic: no AD and no smoking contrast in the study design (personality, love, rest, swimming, diet, mindfulness, HIV/HCV, asthma in children, lung-cancer miRNA, vasospasm)
@@ -207,7 +162,6 @@ GSE264648	INCL		Braak-staged cohort without clinical diagnosis: AD-PATH cell (se
 GSE273787	EXCL	HX06	Braak 0-3 only: no late-stage AD arm
 GSE136243	UNC		plasma ex-RNA: donor groups AD, C and N; meaning of C and N to read from the paper
 GSE114043	UNC		smoking codes without a legend (CODES): read the paper
-GSE253782	UNC		smoking codes without a legend (CODES): read the paper
 GSE50011	UNC		smoking codes without a legend (CODES): read the paper
 GSE63087	UNC		smoking codes without a legend (CODES): read the paper
 GSE165604	UNC		lymphocytes, schizophrenia study: smoking only as cigarettes per week (SMK-INT, or 0 v >0 as SMK-EN)
@@ -220,18 +174,13 @@ GSE147528	UNC		pathology-only or ambiguous diagnosis values: map by hand at Scre
 GSE222007	UNC		pathology-only or ambiguous diagnosis values: map by hand at Screen 2
 GSE29652	UNC		pathology-only or ambiguous diagnosis values: map by hand at Screen 2
 GSE45596	UNC		pathology-only or ambiguous diagnosis values: map by hand at Screen 2
-GSE6774	UNC		pathology-only or ambiguous diagnosis values: map by hand at Screen 2
-GSE6778	UNC		pathology-only or ambiguous diagnosis values: map by hand at Screen 2
 GSE9770	UNC		pathology-only or ambiguous diagnosis values: map by hand at Screen 2
 GSE128401	EXCL	HX09	DNA methylation (alcohol use disorder)
 GSE97475	LINK	HX10	RA-MAP SuperSeries; the cohorts are read through GSE97476 / GSE97810 / GSE97948
 GSE25528	EXCL	HX09	copy-number variation (DNA)
 GSE138214	EXCL	HX07	pooled brain RNA, one pool per platform
 GSE175814	UNC		small or mixed series with AD and control arms; check at Screen 2
-GSE221365	UNC		small or mixed series with AD and control arms; check at Screen 2
 GSE26972	UNC		small or mixed series with AD and control arms; check at Screen 2
-GSE30945	UNC		small or mixed series with AD and control arms; check at Screen 2
-GSE317746	UNC		small or mixed series with AD and control arms; check at Screen 2
 GSE300844	EXCL	HX03	iPSC-derived cells and plasmids; monocytes without an AD contrast
 GSE331288	UNC		Purkinje-cell study with AD, ambiguous and mixed diagnoses; map by hand at Screen 2
 GSE17312	EXCL	HX09	reference epigenome (ChIP / methylation)
@@ -248,5 +197,463 @@ GSE213478	EXCL	HX05	kidney cortex
 GSE314342	EXCL	HX03	perturb-seq of CD4 T cells
 E-MTAB-11106	EXCL	HX01	mouse N2A cell-line exosomes
 GSE90871	EXCL	HX04	fetal brain; maternal smoking exposure in utero
-GSE253603	UNC		plasma exosomal miRNA of exclusive e-cigarette users v non-users (vaping = exposure_other); check for a cigarette-smoker arm
 GSE62699	UNC		Screen 3 (2026-12-30): NAc of alcohol cases and controls; per-donor smoking only in supplementary Table S10 (Yes 42 / No 18 / Ex 7 / Unknown 15), to be linked to the GEO samples; also S1 (alcohol). Its AD rows were a false call (alcohol dependence)
+GSE133513	EXCL	HX06	Hand screening 2026-12-30: COPD drug trial (CHF6001): all COPD patients; no smoking field and no non-smoker group
+GSE76705	EXCL	HX11	Hand screening 2026-12-30: ECLIPSE COPD blood: no smoking status per sample
+GSE240656	EXCL	HX11	Hand screening 2026-12-30: Korean COPD cohort, all patients: no smoking status per sample
+GSE83864	EXCL	HX11	Hand screening 2026-12-30: air pollution in truck workers: no smoking status per sample
+GSE127711	EXCL	HX02	Hand screening 2026-12-30: psychiatric patients with memory scores; AD / MCI labels in 8 samples only
+GSE167559	EXCL	HX02	Hand screening 2026-12-30: this series holds serum of normal-pressure hydrocephalus only (no AD arm)
+GSE155700	EXCL	HX11	Hand screening 2026-12-30: plasma EV of neurodegenerative diseases: no diagnosis per sample
+GSE87005	EXCL	HX02	Hand screening 2026-12-30: insulin resistance (HOMA groups), not AD or smoking
+GSE150693	EXCL	HX06	Hand screening 2026-12-30: MCI converters v non-converters: no control group (prognostic contrast, outside the cells)
+GSE114620	EXCL	HX11	Hand screening 2026-12-30: family whole-blood study: no smoking status per sample
+GSE13985	EXCL	HX02	Hand screening 2026-12-30: familial hypercholesterolaemia, 5 v 5, no smoking field
+GSE269478	EXCL	HX11	Hand screening 2026-12-30: single-cell monocytes, cardiovascular disease: no smoking status per sample
+GSE269335	EXCL	HX11	Hand screening 2026-12-30: single-cell monocytes, cardiovascular disease: no smoking status per sample
+GSE180082	EXCL	HX11	Hand screening 2026-12-30: coronary artery disease blood: no smoking status per sample
+GSE309247	EXCL	HX02	Hand screening 2026-12-30: benzene exposure, single-cell PBMC
+GSE350676	EXCL	HX02	Hand screening 2026-12-30: senescent CD8 T cells (2 donors)
+GSE350329	EXCL	HX02	Hand screening 2026-12-30: senescent CD8 T cells, stimulated in culture
+GSE250254	EXCL	HX02	Hand screening 2026-12-30: CD4 memory T-cell subsets, 8 samples, no smoking groups
+GSE268499	EXCL	HX06	Hand screening 2026-12-30: male smokers with and without COPD (5 v 5): no non-smoker group
+GSE287652	EXCL	HX06	Hand screening 2026-12-30: entorhinal cortex, all donors without AD symptoms (pathology stages not in the record)
+GSE287651	EXCL	HX06	Hand screening 2026-12-30: entorhinal cortex, all donors without AD symptoms (pathology stages not in the record)
+GSE318818	EXCL	HX03	Hand screening 2026-12-30: iPSC-derived neurons
+GSE66333	EXCL	HX06	Hand screening 2026-12-30: pyramidal neurons with high v low DNA damage: no AD v control groups
+GSE308007	EXCL	HX11	Hand screening 2026-12-30: entorhinal cortex spatial data: no diagnosis per sample
+GSE214417	EXCL	HX03	Hand screening 2026-12-30: HMC3 microglia cell line
+GSE153807	EXCL	HX06	Hand screening 2026-12-30: 4 non-AD donors (method study)
+GSE263038	EXCL	HX06	Hand screening 2026-12-30: 3 samples of immunized AD patients: no control group
+GSE263079	EXCL	HX06	Hand screening 2026-12-30: lecanemab-immunized v non-immunized AD: no control group
+GSE293791	EXCL	HX06	Hand screening 2026-12-30: sorted cells by tau-multimer state: no AD v control groups
+GSE110298	EXCL	HX06	Hand screening 2026-12-30: hippocampus by physical-activity tier: no AD v control groups
+GSE144254	EXCL	HX06	Hand screening 2026-12-30: AD brains by APOE genotype: no control group
+GSE327021	EXCL	HX11	Hand screening 2026-12-30: brain, 24 samples: no diagnosis per sample
+GSE268599	EXCL	HX11	Hand screening 2026-12-30: astrocyte single-cell data from 5 regions: no diagnosis or stage per sample
+GSE288856	EXCL	HX11	Hand screening 2026-12-30: leptomeningeal immune cells: no diagnosis per sample
+GSE249315	EXCL	HX03	Hand screening 2026-12-30: microglia stimulated in culture
+GSE233387	EXCL	HX02	Hand screening 2026-12-30: Huntington's disease v controls
+GSE292141	EXCL	HX02	Hand screening 2026-12-30: normal-pressure hydrocephalus CSF and PBMC
+GSE226624	EXCL	HX03	Hand screening 2026-12-30: iPSC-derived neurons
+GSE12587	EXCL	HX06	Hand screening 2026-12-30: PBMC of smokers only (cultured with cigarette smoke condensate): no non-smoker group
+GSE12585	EXCL	HX06	Hand screening 2026-12-30: PBMC of smokers only: no non-smoker group
+GSE72962	EXCL	HX02	Hand screening 2026-12-30: Parkinson's disease prefrontal miRNA
+GSE97644	EXCL	HX06	Hand screening 2026-12-30: plasma exosomal miRNA by cognitive score: no diagnosis groups
+GSE201482	EXCL	HX02	Hand screening 2026-12-30: subcortical vascular cognitive impairment v subjective decline
+GSE163296	EXCL	HX02	Hand screening 2026-12-30: temporal lobe epilepsy hippocampus
+GSE244985	EXCL	HX03	Hand screening 2026-12-30: iPSC-derived NGN2 neurons
+GSE298758	EXCL	HX03	Hand screening 2026-12-30: iPSC-derived neurons
+GSE116833	EXCL	HX06	Hand screening 2026-12-30: cocaine use disorder with low v high anhedonia: no control group
+GSE230127	EXCL	HX03	Hand screening 2026-12-30: iPSC-derived neurons
+GSE131279	EXCL	HX02	Hand screening 2026-12-30: multiple sclerosis grey matter
+GSE295758	EXCL	HX02	Hand screening 2026-12-30: chronic low back pain and prescribed opioids
+GSE3489	EXCL	HX02	Hand screening 2026-12-30: HIV encephalitis
+GSE127871	EXCL	HX02	Hand screening 2026-12-30: temporal lobe epilepsy
+GSE59206	EXCL	HX06	Hand screening 2026-12-30: heavy v moderate drinkers in a laboratory imagery task: no control group
+GSE273630	EXCL	HX11	Hand screening 2026-12-30: HIV and methamphetamine use: no group labels per sample
+GSE6774	EXCL	HX06	Hand screening 2026-12-30: temporal cortex of controls only (the AD arm is in another series)
+GSE6778	EXCL	HX06	Hand screening 2026-12-30: cerebellum of controls only (the AD arm is in another series)
+GSE253603	EXCL	HX02	Hand screening 2026-12-30: exclusive e-cigarette users v non-users (vaping is not cigarette smoking)
+GSE221365	EXCL	HX07	Hand screening 2026-12-30: 3 donors (familial AD 2, control 1), single nucleus
+GSE30945	EXCL	HX02	Hand screening 2026-12-30: method study (cell-line mixtures, pooled RNA)
+GSE317746	EXCL	HX09	Hand screening 2026-12-30: mass spectrometry proteomics
+GSE47443	EXCL	HX09	Hand screening 2026-12-30: copy-number arrays (head and neck cancer)
+GSE299043	EXCL	HX05	Hand screening 2026-12-30: immune cells of organ-donor tissues; blood only in pooled samples
+GSE253782	EXCL	HX02	Hand screening 2026-12-30: cardiopulmonary bypass time course (21 patients); smoking only as an unreadable code
+GSE56768	LINK	HX10	Hand screening 2026-12-30: SuperSeries of GSE56766 and GSE56767
+GSE104705	LINK	HX10	Hand screening 2026-12-30: SuperSeries of GSE104704 (RNA-seq) and the ChIP-seq series
+CNP0001572	EXCL	HX09	Hand screening 2026-12-30 (S2a): oral microbiome (metagenome)
+CNP0005077	PEND		Hand screening 2026-12-30 (S2a): CNGBdb: single-cell and spatial transcriptomes of human AD brain; sample table and access to check in a browser
+CNP0005113	EXCL	HX01	Hand screening 2026-12-30 (S2a): the citing paper is on a plant (Clausena lansium)
+CNP0006908	PEND		Hand screening 2026-12-30 (S2a): CNGBdb: blood of age-related AD (diagnostic model); sample table and access to check in a browser
+CNP0007117	EXCL	HX01	Hand screening 2026-12-30 (S2a): tobacco plant soil bacteria
+CNP0007573	EXCL	HX01	Hand screening 2026-12-30 (S2a): tobacco plant leaves
+CNP0008067	EXCL	HX09	Hand screening 2026-12-30 (S2a): hippocampus epigenomics (no RNA)
+CNP0008177	EXCL	HX01	Hand screening 2026-12-30 (S2a): tobacco plant
+CNP0008653	EXCL	HX01	Hand screening 2026-12-30 (S2a): tobacco plant
+CNP0009167	EXCL	HX01	Hand screening 2026-12-30 (S2a): rice and tobacco plants
+E-ATMX-24	EXCL	HX01	Hand screening 2026-12-30 (S2a): not human (Arabidopsis thaliana)
+E-ATMX-25	EXCL	HX01	Hand screening 2026-12-30 (S2a): not human (Arabidopsis thaliana)
+E-ATMX-26	EXCL	HX01	Hand screening 2026-12-30 (S2a): not human (Arabidopsis thaliana)
+E-ATMX-27	EXCL	HX01	Hand screening 2026-12-30 (S2a): not human (Arabidopsis thaliana)
+E-ATMX-28	EXCL	HX01	Hand screening 2026-12-30 (S2a): not human (Arabidopsis thaliana)
+E-ATMX-3	EXCL	HX01	Hand screening 2026-12-30 (S2a): not human (Arabidopsis thaliana)
+E-BASE-4	EXCL	HX01	Hand screening 2026-12-30 (S2a): not human (Rattus norvegicus)
+E-BUGS-144	EXCL	HX01	Hand screening 2026-12-30 (S2a): not human (Streptococcus pneumoniae)
+E-BUGS-58	EXCL	HX01	Hand screening 2026-12-30 (S2a): not human (Mycobacterium tuberculosis)
+E-BUGS-83	EXCL	HX01	Hand screening 2026-12-30 (S2a): not human (Mycobacterium bovis)
+E-CURD-25	EXCL	HX01	Hand screening 2026-12-30 (S2a): record not resolvable at BioStudies; the citing paper is on sorghum
+E-GEOD-10072	LINK	HX10	Hand screening 2026-12-30 (S2a): ArrayExpress copy of GSE10072 (Screen 1: EXCL HX05)
+E-GEOD-10255	LINK	HX10	Hand screening 2026-12-30 (S2a): ArrayExpress copy of GSE10255 (Screen 1: EXCL HX02)
+E-GEOD-10270	EXCL	HX03	Hand screening 2026-12-30 (S2a): bisphenol A treatment of breast epithelial cells
+E-GEOD-10524	EXCL	HX02	Hand screening 2026-12-30 (S2a): diffuse large B-cell lymphoma
+E-GEOD-10700	LINK	HX10	Hand screening 2026-12-30 (S2a): ArrayExpress copy of GSE10700 (Screen 1: EXCL HX05)
+E-GEOD-10718	LINK	HX10	Hand screening 2026-12-30 (S2a): ArrayExpress copy of GSE10718 (Screen 1: EXCL HX05)
+E-GEOD-10780	LINK	HX10	Hand screening 2026-12-30 (S2a): ArrayExpress copy of GSE10780 (Screen 1: EXCL HX02)
+E-GEOD-10927	LINK	HX10	Hand screening 2026-12-30 (S2a): ArrayExpress copy of GSE10927 (Screen 1: EXCL HX02)
+E-GEOD-10964	LINK	HX10	Hand screening 2026-12-30 (S2a): ArrayExpress copy of GSE10964 (Screen 1: EXCL HX01)
+E-GEOD-11038	EXCL	HX02	Hand screening 2026-12-30 (S2a): chronic lymphocytic leukaemia
+E-GEOD-11097	EXCL	HX01	Hand screening 2026-12-30 (S2a): not human (Rattus norvegicus)
+E-GEOD-11121	LINK	HX10	Hand screening 2026-12-30 (S2a): ArrayExpress copy of GSE11121 (Screen 1: EXCL HX02)
+E-GEOD-11484	EXCL	HX01	Hand screening 2026-12-30 (S2a): not human (Mus musculus)
+E-GEOD-1159	LINK	HX10	Hand screening 2026-12-30 (S2a): ArrayExpress copy of GSE1159 (Screen 1: EXCL HX02)
+E-GEOD-11882	LINK	HX10	Hand screening 2026-12-30 (S2a): ArrayExpress copy of GSE11882 (Screen 1: EXCL HX02)
+E-GEOD-12195	LINK	HX10	Hand screening 2026-12-30 (S2a): ArrayExpress copy of GSE12195 (Screen 1: EXCL HX02)
+E-GEOD-12452	LINK	HX10	Hand screening 2026-12-30 (S2a): ArrayExpress copy of GSE12452 (Screen 1: EXCL HX02)
+E-GEOD-12649	LINK	HX10	Hand screening 2026-12-30 (S2a): ArrayExpress copy of GSE12649 (Screen 1: EXCL HX02)
+E-GEOD-12995	EXCL	HX02	Hand screening 2026-12-30 (S2a): acute lymphoblastic leukaemia
+E-GEOD-13035	EXCL	HX01	Hand screening 2026-12-30 (S2a): not human (Mus musculus)
+E-GEOD-13070	EXCL	HX05	Hand screening 2026-12-30 (S2a): skeletal muscle and adipose tissue (insulin resistance)
+E-GEOD-13309	LINK	HX10	Hand screening 2026-12-30 (S2a): ArrayExpress copy of GSE13309 (Screen 1: EXCL HX05)
+E-GEOD-13355	LINK	HX10	Hand screening 2026-12-30 (S2a): ArrayExpress copy of GSE13355 (Screen 1: EXCL HX02)
+E-GEOD-13471	LINK	HX10	Hand screening 2026-12-30 (S2a): ArrayExpress copy of GSE13471 (Screen 1: EXCL HX02)
+E-GEOD-13879	LINK	HX10	Hand screening 2026-12-30 (S2a): ArrayExpress copy of GSE13879 (Screen 1: EXCL HX02)
+E-GEOD-13907	EXCL	HX01	Hand screening 2026-12-30 (S2a): not human (Ensifer meliloti; Medicago sativa; Medicago truncatula)
+E-GEOD-13921	EXCL	HX01	Hand screening 2026-12-30 (S2a): not human (Medicago truncatula; Ensifer meliloti; Medicago sativa)
+E-GEOD-139324	LINK	HX10	Hand screening 2026-12-30 (S2a): ArrayExpress copy of GSE139324 (Screen 1: EXCL HX02)
+E-GEOD-1420	LINK	HX10	Hand screening 2026-12-30 (S2a): ArrayExpress copy of GSE1420 (Screen 1: EXCL HX02)
+E-GEOD-14275	LINK	HX10	Hand screening 2026-12-30 (S2a): ArrayExpress copy of GSE14275 (Screen 1: EXCL HX01)
+E-GEOD-14383	LINK	HX10	Hand screening 2026-12-30 (S2a): ArrayExpress copy of GSE14383 (Screen 1: EXCL HX05)
+E-GEOD-14543	EXCL	HX03	Hand screening 2026-12-30 (S2a): Ewing sarcoma cell lines
+E-GEOD-1456	LINK	HX10	Hand screening 2026-12-30 (S2a): ArrayExpress copy of GSE1456 (Screen 1: EXCL HX02)
+E-GEOD-147507	LINK	HX10	Hand screening 2026-12-30 (S2a): ArrayExpress copy of GSE147507 (Screen 1: EXCL HX02)
+E-GEOD-1479	EXCL	HX01	Hand screening 2026-12-30 (S2a): not human (Mus musculus)
+E-GEOD-14882	LINK	HX10	Hand screening 2026-12-30 (S2a): ArrayExpress copy of GSE14882 (Screen 1: EXCL HX02)
+E-GEOD-15471	LINK	HX10	Hand screening 2026-12-30 (S2a): ArrayExpress copy of GSE15471 (Screen 1: EXCL HX02)
+E-GEOD-1561	LINK	HX10	Hand screening 2026-12-30 (S2a): ArrayExpress copy of GSE1561 (Screen 1: EXCL HX02)
+E-GEOD-1563	LINK	HX10	Hand screening 2026-12-30 (S2a): ArrayExpress copy of GSE1563 (Screen 1: EXCL HX02)
+E-GEOD-15641	LINK	HX10	Hand screening 2026-12-30 (S2a): ArrayExpress copy of GSE15641 (Screen 1: EXCL HX02)
+E-GEOD-15757	EXCL	HX03	Hand screening 2026-12-30 (S2a): Ewing tumour cell lines and tumours
+E-GEOD-15852	LINK	HX10	Hand screening 2026-12-30 (S2a): ArrayExpress copy of GSE15852 (Screen 1: EXCL HX02)
+E-GEOD-16011	LINK	HX10	Hand screening 2026-12-30 (S2a): ArrayExpress copy of GSE16011 (Screen 1: EXCL HX02)
+E-GEOD-16361	EXCL	HX01	Hand screening 2026-12-30 (S2a): not human (Mus musculus)
+E-GEOD-16797	EXCL	HX02	Hand screening 2026-12-30 (S2a): Kawasaki disease
+E-GEOD-17400	LINK	HX10	Hand screening 2026-12-30 (S2a): ArrayExpress copy of GSE17400 (Screen 1: EXCL HX02)
+E-GEOD-17612	LINK	HX10	Hand screening 2026-12-30 (S2a): ArrayExpress copy of GSE17612 (Screen 1: EXCL HX02)
+E-GEOD-17624	LINK	HX10	Hand screening 2026-12-30 (S2a): ArrayExpress copy of GSE17624 (Screen 1: EXCL HX02)
+E-GEOD-1766	EXCL	HX01	Hand screening 2026-12-30 (S2a): not human (Arabidopsis thaliana)
+E-GEOD-18517	EXCL	HX01	Hand screening 2026-12-30 (S2a): not human (Glycine max)
+E-GEOD-18670	LINK	HX10	Hand screening 2026-12-30 (S2a): ArrayExpress copy of GSE18670 (Screen 1: EXCL HX02)
+E-GEOD-18842	LINK	HX10	Hand screening 2026-12-30 (S2a): ArrayExpress copy of GSE18842 (Screen 1: EXCL HX02)
+E-GEOD-19188	LINK	HX10	Hand screening 2026-12-30 (S2a): ArrayExpress copy of GSE19188 (Screen 1: EXCL HX02)
+E-GEOD-19249	LINK	HX10	Hand screening 2026-12-30 (S2a): ArrayExpress copy of GSE19249 (Screen 1: EXCL HX02)
+E-GEOD-19253	LINK	HX10	Hand screening 2026-12-30 (S2a): ArrayExpress copy of GSE19253 (Screen 1: EXCL HX01)
+E-GEOD-19419	EXCL	HX02	Hand screening 2026-12-30 (S2a): DYT1 dystonia
+E-GEOD-19804	LINK	HX10	Hand screening 2026-12-30 (S2a): ArrayExpress copy of GSE19804 (Screen 1: EXCL HX05)
+E-GEOD-19826	LINK	HX10	Hand screening 2026-12-30 (S2a): ArrayExpress copy of GSE19826 (Screen 1: EXCL HX02)
+E-GEOD-20168	LINK	HX10	Hand screening 2026-12-30 (S2a): ArrayExpress copy of GSE20168 (Screen 1: EXCL HX02)
+E-GEOD-20231	EXCL	HX01	Hand screening 2026-12-30 (S2a): not human (Arabidopsis thaliana)
+E-GEOD-20232	EXCL	HX01	Hand screening 2026-12-30 (S2a): not human (Arabidopsis thaliana)
+E-GEOD-20291	LINK	HX10	Hand screening 2026-12-30 (S2a): ArrayExpress copy of GSE20291 (Screen 1: EXCL HX02)
+E-GEOD-20292	LINK	HX10	Hand screening 2026-12-30 (S2a): ArrayExpress copy of GSE20292 (Screen 1: EXCL HX02)
+E-GEOD-2034	LINK	HX10	Hand screening 2026-12-30 (S2a): ArrayExpress copy of GSE2034 (Screen 1: EXCL HX02)
+E-GEOD-20758	EXCL	HX05	Hand screening 2026-12-30 (S2a): laser-captured prostate cancer cells
+E-GEOD-2110	EXCL	HX03	Hand screening 2026-12-30 (S2a): mesenchymal stem cells in culture
+E-GEOD-21137	LINK	HX10	Hand screening 2026-12-30 (S2a): ArrayExpress copy of GSE21137 (Screen 1: EXCL HX01)
+E-GEOD-21138	LINK	HX10	Hand screening 2026-12-30 (S2a): ArrayExpress copy of GSE21138 (Screen 1: EXCL HX02)
+E-GEOD-21545	LINK	HX10	Hand screening 2026-12-30 (S2a): ArrayExpress copy of GSE21545 (Screen 1: EXCL HX02)
+E-GEOD-21668	EXCL	HX03	Hand screening 2026-12-30 (S2a): embryonic stem cells
+E-GEOD-21935	LINK	HX10	Hand screening 2026-12-30 (S2a): ArrayExpress copy of GSE21935 (Screen 1: EXCL HX02)
+E-GEOD-21942	LINK	HX10	Hand screening 2026-12-30 (S2a): ArrayExpress copy of GSE21942 (Screen 1: EXCL HX02)
+E-GEOD-2240	LINK	HX10	Hand screening 2026-12-30 (S2a): ArrayExpress copy of GSE2240 (Screen 1: EXCL HX02)
+E-GEOD-22529	LINK	HX10	Hand screening 2026-12-30 (S2a): ArrayExpress copy of GSE22529 (Screen 1: EXCL HX02)
+E-GEOD-2280	LINK	HX10	Hand screening 2026-12-30 (S2a): ArrayExpress copy of GSE2280 (Screen 1: EXCL HX02)
+E-GEOD-23558	LINK	HX10	Hand screening 2026-12-30 (S2a): ArrayExpress copy of GSE23558 (Screen 1: EXCL HX02)
+E-GEOD-2361	LINK	HX10	Hand screening 2026-12-30 (S2a): ArrayExpress copy of GSE2361 (Screen 1: EXCL HX02)
+E-GEOD-23878	LINK	HX10	Hand screening 2026-12-30 (S2a): ArrayExpress copy of GSE23878 (Screen 1: EXCL HX02)
+E-GEOD-2443	LINK	HX10	Hand screening 2026-12-30 (S2a): ArrayExpress copy of GSE2443 (Screen 1: EXCL HX02)
+E-GEOD-2457	LINK	HX10	Hand screening 2026-12-30 (S2a): ArrayExpress copy of GSE2457 (Screen 1: EXCL HX01)
+E-GEOD-24940	EXCL	HX01	Hand screening 2026-12-30 (S2a): not human (Mus musculus)
+E-GEOD-2508	LINK	HX10	Hand screening 2026-12-30 (S2a): ArrayExpress copy of GSE2508 (Screen 1: EXCL HX02)
+E-GEOD-25136	LINK	HX10	Hand screening 2026-12-30 (S2a): ArrayExpress copy of GSE25136 (Screen 1: EXCL HX02)
+E-GEOD-26284	EXCL	HX03	Hand screening 2026-12-30 (S2a): ENCODE cell lines
+E-GEOD-2685	LINK	HX10	Hand screening 2026-12-30 (S2a): ArrayExpress copy of GSE2685 (Screen 1: EXCL HX02)
+E-GEOD-2742	LINK	HX10	Hand screening 2026-12-30 (S2a): ArrayExpress copy of GSE2742 (Screen 1: EXCL HX02)
+E-GEOD-28146	LINK	HX10	Hand screening 2026-12-30 (S2a): ArrayExpress copy of GSE28146 (Screen 1: EXCL HX06)
+E-GEOD-2848	EXCL	HX01	Hand screening 2026-12-30 (S2a): not human (Arabidopsis thaliana)
+E-GEOD-28735	LINK	HX10	Hand screening 2026-12-30 (S2a): ArrayExpress copy of GSE28735 (Screen 1: EXCL HX02)
+E-GEOD-30219	LINK	HX10	Hand screening 2026-12-30 (S2a): ArrayExpress copy of GSE30219 (Screen 1: EXCL HX02)
+E-GEOD-30249	LINK	HX10	Hand screening 2026-12-30 (S2a): ArrayExpress copy of GSE30249 (Screen 1: EXCL HX01)
+E-GEOD-30282	EXCL	HX05	Hand screening 2026-12-30 (S2a): kidney transplant biopsies
+E-GEOD-30352	LINK	HX10	Hand screening 2026-12-30 (S2a): ArrayExpress copy of GSE30352 (Screen 1: EXCL HX02)
+E-GEOD-32072	EXCL	HX05	Hand screening 2026-12-30 (S2a): breast cancer
+E-GEOD-32158	LINK	HX10	Hand screening 2026-12-30 (S2a): ArrayExpress copy of GSE32158 (Screen 1: EXCL HX02)
+E-GEOD-32160	EXCL	HX03	Hand screening 2026-12-30 (S2a): breast epithelial cell line treated with bisphenol A
+E-GEOD-32671	LINK	HX10	Hand screening 2026-12-30 (S2a): ArrayExpress copy of GSE32671 (Screen 1: EXCL HX01)
+E-GEOD-32868	EXCL	HX05	Hand screening 2026-12-30 (S2a): skin squamous cell carcinoma
+E-GEOD-3305	LINK	HX10	Hand screening 2026-12-30 (S2a): ArrayExpress copy of GSE3305 (Screen 1: EXCL HX01)
+E-GEOD-3307	LINK	HX10	Hand screening 2026-12-30 (S2a): ArrayExpress copy of GSE3307 (Screen 1: EXCL HX02)
+E-GEOD-3309	EXCL	HX01	Hand screening 2026-12-30 (S2a): not human (Rattus norvegicus)
+E-GEOD-33245	EXCL	HX01	Hand screening 2026-12-30 (S2a): not human (Pseudomonas aeruginosa; Pseudomonas aeruginosa PAO1)
+E-GEOD-3325	LINK	HX10	Hand screening 2026-12-30 (S2a): ArrayExpress copy of GSE3325 (Screen 1: EXCL HX02)
+E-GEOD-33266	EXCL	HX01	Hand screening 2026-12-30 (S2a): not human (Mus musculus)
+E-GEOD-33294	LINK	HX10	Hand screening 2026-12-30 (S2a): ArrayExpress copy of GSE33294 (Screen 1: EXCL HX02)
+E-GEOD-34248	LINK	HX10	Hand screening 2026-12-30 (S2a): ArrayExpress copy of GSE34248 (Screen 1: EXCL HX02)
+E-GEOD-34309	EXCL	HX03	Hand screening 2026-12-30 (S2a): fibroblasts and iPSC
+E-GEOD-34536	EXCL	HX05	Hand screening 2026-12-30 (S2a): cutaneous squamous cell carcinoma
+E-GEOD-34879	LINK	HX10	Hand screening 2026-12-30 (S2a): ArrayExpress copy of GSE34879 (Screen 1: EXCL HX03)
+E-GEOD-3494	LINK	HX10	Hand screening 2026-12-30 (S2a): ArrayExpress copy of GSE3494 (Screen 1: EXCL HX02)
+E-GEOD-3526	LINK	HX10	Hand screening 2026-12-30 (S2a): ArrayExpress copy of GSE3526 (Screen 1: EXCL HX02)
+E-GEOD-3594	LINK	HX10	Hand screening 2026-12-30 (S2a): ArrayExpress copy of GSE3594 (Screen 1: EXCL HX01)
+E-GEOD-35978	LINK	HX10	Hand screening 2026-12-30 (S2a): ArrayExpress copy of GSE35978 (Screen 1: EXCL HX02)
+E-GEOD-36398	EXCL	HX05	Hand screening 2026-12-30 (S2a): skeletal muscle (FSHD)
+E-GEOD-36456	EXCL	HX01	Hand screening 2026-12-30 (S2a): not human (Mus musculus)
+E-GEOD-36701	LINK	HX10	Hand screening 2026-12-30 (S2a): ArrayExpress copy of GSE36701 (Screen 1: EXCL HX02)
+E-GEOD-3790	LINK	HX10	Hand screening 2026-12-30 (S2a): ArrayExpress copy of GSE3790 (Screen 1: EXCL HX02)
+E-GEOD-38836	EXCL	HX03	Hand screening 2026-12-30 (S2a): T cells activated in vitro under microgravity
+E-GEOD-3910	LINK	HX10	Hand screening 2026-12-30 (S2a): ArrayExpress copy of GSE3910 (Screen 1: EXCL HX02)
+E-GEOD-3911	LINK	HX10	Hand screening 2026-12-30 (S2a): ArrayExpress copy of GSE3911 (Screen 1: EXCL HX02)
+E-GEOD-3912	EXCL	HX02	Hand screening 2026-12-30 (S2a): acute lymphoblastic leukaemia relapse
+E-GEOD-39981	LINK	HX10	Hand screening 2026-12-30 (S2a): ArrayExpress copy of GSE39981 (Screen 1: EXCL HX09)
+E-GEOD-40070	EXCL	HX01	Hand screening 2026-12-30 (S2a): not human (Zea mays)
+E-GEOD-40231	LINK	HX10	Hand screening 2026-12-30 (S2a): ArrayExpress copy of GSE40231 (Screen 1: EXCL HX02)
+E-GEOD-40275	LINK	HX10	Hand screening 2026-12-30 (S2a): ArrayExpress copy of GSE40275 (Screen 1: EXCL HX02)
+E-GEOD-4032	LINK	HX10	Hand screening 2026-12-30 (S2a): ArrayExpress copy of GSE4032 (Screen 1: EXCL HX01)
+E-GEOD-40710	EXCL	HX02	Hand screening 2026-12-30 (S2a): Parkinson's disease cortex (no AD arm)
+E-GEOD-40824	EXCL	HX01	Hand screening 2026-12-30 (S2a): not human (Mus musculus)
+E-GEOD-41038	LINK	HX10	Hand screening 2026-12-30 (S2a): ArrayExpress copy of GSE41038 (Screen 1: EXCL HX02)
+E-GEOD-41194	EXCL	HX05	Hand screening 2026-12-30 (S2a): breast cancer
+E-GEOD-41368	LINK	HX10	Hand screening 2026-12-30 (S2a): ArrayExpress copy of GSE41368 (Screen 1: EXCL HX02)
+E-GEOD-41414	LINK	HX10	Hand screening 2026-12-30 (S2a): ArrayExpress copy of GSE41414 (Screen 1: EXCL HX02)
+E-GEOD-41664	LINK	HX10	Hand screening 2026-12-30 (S2a): ArrayExpress copy of GSE41664 (Screen 1: EXCL HX02)
+E-GEOD-41745	LINK	HX10	Hand screening 2026-12-30 (S2a): ArrayExpress copy of GSE41745 (Screen 1: EXCL HX02)
+E-GEOD-4183	LINK	HX10	Hand screening 2026-12-30 (S2a): ArrayExpress copy of GSE4183 (Screen 1: EXCL HX02)
+E-GEOD-42677	LINK	HX10	Hand screening 2026-12-30 (S2a): ArrayExpress copy of GSE42677 (Screen 1: EXCL HX02)
+E-GEOD-43458	LINK	HX10	Hand screening 2026-12-30 (S2a): ArrayExpress copy of GSE43458 (Screen 1: EXCL HX02)
+E-GEOD-43582	EXCL	HX03	Hand screening 2026-12-30 (S2a): endothelial cells (HUVEC) in spaceflight
+E-GEOD-44672	LINK	HX10	Hand screening 2026-12-30 (S2a): ArrayExpress copy of GSE44672 (Screen 1: EXCL HX02)
+E-GEOD-4475	LINK	HX10	Hand screening 2026-12-30 (S2a): ArrayExpress copy of GSE4475 (Screen 1: EXCL HX02)
+E-GEOD-45547	LINK	HX10	Hand screening 2026-12-30 (S2a): ArrayExpress copy of GSE45547 (Screen 1: EXCL HX02)
+E-GEOD-4698	EXCL	HX02	Hand screening 2026-12-30 (S2a): acute lymphoblastic leukaemia
+E-GEOD-47948	LINK	HX10	Hand screening 2026-12-30 (S2a): ArrayExpress copy of GSE47948 (Screen 1: EXCL HX01)
+E-GEOD-48911	LINK	HX10	Hand screening 2026-12-30 (S2a): ArrayExpress copy of GSE48911 (Screen 1: EXCL HX01)
+E-GEOD-49050	LINK	HX10	Hand screening 2026-12-30 (S2a): ArrayExpress copy of GSE49050 (Screen 1: EXCL HX01)
+E-GEOD-4922	LINK	HX10	Hand screening 2026-12-30 (S2a): ArrayExpress copy of GSE4922 (Screen 1: EXCL HX02)
+E-GEOD-49262	EXCL	HX01	Hand screening 2026-12-30 (S2a): not human (Mus musculus)
+E-GEOD-49263	EXCL	HX01	Hand screening 2026-12-30 (S2a): not human (Mus musculus)
+E-GEOD-50081	LINK	HX10	Hand screening 2026-12-30 (S2a): ArrayExpress copy of GSE50081 (Screen 1: EXCL HX02)
+E-GEOD-50191	LINK	HX10	Hand screening 2026-12-30 (S2a): ArrayExpress copy of GSE50191 (Screen 1: EXCL HX01)
+E-GEOD-50760	LINK	HX10	Hand screening 2026-12-30 (S2a): ArrayExpress copy of GSE50760 (Screen 1: EXCL HX02)
+E-GEOD-50790	LINK	HX10	Hand screening 2026-12-30 (S2a): ArrayExpress copy of GSE50790 (Screen 1: EXCL HX02)
+E-GEOD-50878	EXCL	HX01	Hand screening 2026-12-30 (S2a): not human (Mus musculus)
+E-GEOD-51386	LINK	HX10	Hand screening 2026-12-30 (S2a): ArrayExpress copy of GSE51386 (Screen 1: EXCL HX01)
+E-GEOD-51387	EXCL	HX01	Hand screening 2026-12-30 (S2a): not human (Mus musculus)
+E-GEOD-52405	EXCL	HX01	Hand screening 2026-12-30 (S2a): not human (Mus musculus)
+E-GEOD-53197	EXCL	HX01	Hand screening 2026-12-30 (S2a): not human (Arabidopsis thaliana)
+E-GEOD-53325	LINK	HX10	Hand screening 2026-12-30 (S2a): ArrayExpress copy of GSE53325 (Screen 1: EXCL HX05)
+E-GEOD-53820	EXCL	HX05	Hand screening 2026-12-30 (S2a): follicular lymphoma biopsies
+E-GEOD-53845	LINK	HX10	Hand screening 2026-12-30 (S2a): ArrayExpress copy of GSE53845 (Screen 1: EXCL HX02)
+E-GEOD-5388	LINK	HX10	Hand screening 2026-12-30 (S2a): ArrayExpress copy of GSE5388 (Screen 1: EXCL HX06)
+E-GEOD-53960	LINK	HX10	Hand screening 2026-12-30 (S2a): ArrayExpress copy of GSE53960 (Screen 1: EXCL HX01)
+E-GEOD-53987	LINK	HX10	Hand screening 2026-12-30 (S2a): ArrayExpress copy of GSE53987 (Screen 1: EXCL HX02)
+E-GEOD-53995	LINK	HX10	Hand screening 2026-12-30 (S2a): ArrayExpress copy of GSE53995 (Screen 1: EXCL HX01)
+E-GEOD-54213	EXCL	HX03	Hand screening 2026-12-30 (S2a): endothelial cell line with LPS
+E-GEOD-54853	LINK	HX10	Hand screening 2026-12-30 (S2a): ArrayExpress copy of GSE54853 (Screen 1: EXCL HX01)
+E-GEOD-55048	EXCL	HX05	Hand screening 2026-12-30 (S2a): hepatocellular carcinoma
+E-GEOD-55267	EXCL	HX05	Hand screening 2026-12-30 (S2a): follicular lymphoma
+E-GEOD-56677	LINK	HX10	Hand screening 2026-12-30 (S2a): ArrayExpress copy of GSE56677 (Screen 1: EXCL HX02)
+E-GEOD-56785	LINK	HX10	Hand screening 2026-12-30 (S2a): ArrayExpress copy of GSE56785 (Screen 1: EXCL HX02)
+E-GEOD-56899	LINK	HX10	Hand screening 2026-12-30 (S2a): ArrayExpress copy of GSE56899 (Screen 1: EXCL HX06)
+E-GEOD-5698	EXCL	HX01	Hand screening 2026-12-30 (S2a): not human (Arabidopsis thaliana)
+E-GEOD-5720	LINK	HX10	Hand screening 2026-12-30 (S2a): ArrayExpress copy of GSE5720 (Screen 1: EXCL HX02)
+E-GEOD-59185	LINK	HX10	Hand screening 2026-12-30 (S2a): ArrayExpress copy of GSE59185 (Screen 1: EXCL HX01)
+E-GEOD-60052	LINK	HX10	Hand screening 2026-12-30 (S2a): ArrayExpress copy of GSE60052 (Screen 1: EXCL HX02)
+E-GEOD-6044	LINK	HX10	Hand screening 2026-12-30 (S2a): ArrayExpress copy of GSE6044 (Screen 1: EXCL HX02)
+E-GEOD-61086	EXCL	HX01	Hand screening 2026-12-30 (S2a): not human (Mus musculus)
+E-GEOD-61146	EXCL	HX01	Hand screening 2026-12-30 (S2a): not human (Mus musculus)
+E-GEOD-61279	LINK	HX10	Hand screening 2026-12-30 (S2a): ArrayExpress copy of GSE61279 (Screen 1: EXCL HX02)
+E-GEOD-62452	LINK	HX10	Hand screening 2026-12-30 (S2a): ArrayExpress copy of GSE62452 (Screen 1: EXCL HX02)
+E-GEOD-635	EXCL	HX02	Hand screening 2026-12-30 (S2a): acute lymphoblastic leukaemia
+E-GEOD-64417	LINK	HX10	Hand screening 2026-12-30 (S2a): ArrayExpress copy of GSE64417 (Screen 1: EXCL HX02)
+E-GEOD-65022	EXCL	HX01	Hand screening 2026-12-30 (S2a): not human (Oryza sativa Japonica Group)
+E-GEOD-65135	LINK	HX10	Hand screening 2026-12-30 (S2a): ArrayExpress copy of GSE65135 (Screen 1: EXCL HX02)
+E-GEOD-6532	LINK	HX10	Hand screening 2026-12-30 (S2a): ArrayExpress copy of GSE6532 (Screen 1: EXCL HX02)
+E-GEOD-6570	EXCL	HX01	Hand screening 2026-12-30 (S2a): not human (Mus musculus)
+E-GEOD-66384	EXCL	HX05	Hand screening 2026-12-30 (S2a): follicular helper T cells from lymph nodes and tonsils
+E-GEOD-6764	LINK	HX10	Hand screening 2026-12-30 (S2a): ArrayExpress copy of GSE6764 (Screen 1: EXCL HX02)
+E-GEOD-67785	LINK	HX10	Hand screening 2026-12-30 (S2a): ArrayExpress copy of GSE67785 (Screen 1: EXCL HX02)
+E-GEOD-6832	LINK	HX10	Hand screening 2026-12-30 (S2a): ArrayExpress copy of GSE6832 (Screen 1: EXCL HX01)
+E-GEOD-68820	LINK	HX10	Hand screening 2026-12-30 (S2a): ArrayExpress copy of GSE68820 (Screen 1: EXCL HX01)
+E-GEOD-6956	LINK	HX10	Hand screening 2026-12-30 (S2a): ArrayExpress copy of GSE6956 (Screen 1: EXCL HX02)
+E-GEOD-69901	EXCL	HX02	Hand screening 2026-12-30 (S2a): intractable neuropathic pain
+E-GEOD-7127	LINK	HX10	Hand screening 2026-12-30 (S2a): ArrayExpress copy of GSE7127 (Screen 1: EXCL HX02)
+E-GEOD-7307	LINK	HX10	Hand screening 2026-12-30 (S2a): ArrayExpress copy of GSE7307 (Screen 1: EXCL HX02)
+E-GEOD-7390	LINK	HX10	Hand screening 2026-12-30 (S2a): ArrayExpress copy of GSE7390 (Screen 1: EXCL HX02)
+E-GEOD-75343	LINK	HX10	Hand screening 2026-12-30 (S2a): ArrayExpress copy of GSE75343 (Screen 1: EXCL HX02)
+E-GEOD-7621	LINK	HX10	Hand screening 2026-12-30 (S2a): ArrayExpress copy of GSE7621 (Screen 1: EXCL HX02)
+E-GEOD-76775	EXCL	HX02	Hand screening 2026-12-30 (S2a): myelodysplastic syndromes
+E-GEOD-775	LINK	HX10	Hand screening 2026-12-30 (S2a): ArrayExpress copy of GSE775 (Screen 1: EXCL HX01)
+E-GEOD-8096	EXCL	HX03	Hand screening 2026-12-30 (S2a): mammary epithelial cell lines
+E-GEOD-8397	LINK	HX10	Hand screening 2026-12-30 (S2a): ArrayExpress copy of GSE8397 (Screen 1: EXCL HX02)
+E-GEOD-85804	LINK	HX10	Hand screening 2026-12-30 (S2a): ArrayExpress copy of GSE85804 (Screen 1: EXCL HX02)
+E-GEOD-8977	EXCL	HX03	Hand screening 2026-12-30 (S2a): mesenchymal stem cells and breast cancer cells
+E-GEOD-9217	EXCL	HX01	Hand screening 2026-12-30 (S2a): not human (Saccharomyces cerevisiae; Schizosaccharomyces pombe)
+E-GEOD-9624	LINK	HX10	Hand screening 2026-12-30 (S2a): ArrayExpress copy of GSE9624 (Screen 1: EXCL HX02)
+E-GEOD-9716	EXCL	HX05	Hand screening 2026-12-30 (S2a): radioresistant tumours and cell lines
+E-GEOD-9844	LINK	HX10	Hand screening 2026-12-30 (S2a): ArrayExpress copy of GSE9844 (Screen 1: EXCL HX02)
+E-GEOD-98817	LINK	HX10	Hand screening 2026-12-30 (S2a): ArrayExpress copy of GSE98817 (Screen 1: EXCL HX01)
+E-GEUV-1	EXCL	HX03	Hand screening 2026-12-30 (S2a): lymphoblastoid cell lines (1000 Genomes)
+E-GEUV-2	EXCL	HX03	Hand screening 2026-12-30 (S2a): lymphoblastoid cell lines (1000 Genomes)
+E-GEUV-3	EXCL	HX03	Hand screening 2026-12-30 (S2a): lymphoblastoid cell lines (1000 Genomes)
+E-HCAD-14	EXCL	HX02	Hand screening 2026-12-30 (S2a): record not resolvable at BioStudies; the citing paper is on COVID-19
+E-HCAD-35	EXCL	HX02	Hand screening 2026-12-30 (S2a): record not resolvable at BioStudies; the citing paper is a review of multiple sclerosis
+E-MARS-3	EXCL	HX03	Hand screening 2026-12-30 (S2a): mesenchymal stem cells in culture
+E-MARS-4	EXCL	HX03	Hand screening 2026-12-30 (S2a): osteoblasts from mesenchymal stem cells
+E-MARS-5	EXCL	HX03	Hand screening 2026-12-30 (S2a): mesenchymal stem cells in culture
+E-MARS-6	EXCL	HX03	Hand screening 2026-12-30 (S2a): mesenchymal stem cells in culture
+E-MAXD-32	EXCL	HX01	Hand screening 2026-12-30 (S2a): not human (Platichthys flesus)
+E-MAXD-38	EXCL	HX01	Hand screening 2026-12-30 (S2a): not human (Platichthys flesus)
+E-PROT-100	EXCL	HX09	Hand screening 2026-12-30 (S2a): PRIDE proteomics record (no RNA)
+E-PROT-101	EXCL	HX09	Hand screening 2026-12-30 (S2a): PRIDE proteomics record (no RNA)
+E-PROT-102	EXCL	HX09	Hand screening 2026-12-30 (S2a): PRIDE proteomics record (no RNA)
+E-PROT-103	EXCL	HX09	Hand screening 2026-12-30 (S2a): PRIDE proteomics record (no RNA)
+E-PROT-104	EXCL	HX09	Hand screening 2026-12-30 (S2a): PRIDE proteomics record (no RNA)
+E-PROT-105	EXCL	HX09	Hand screening 2026-12-30 (S2a): PRIDE proteomics record (no RNA)
+E-PROT-106	EXCL	HX09	Hand screening 2026-12-30 (S2a): PRIDE proteomics record (no RNA)
+E-PROT-107	EXCL	HX09	Hand screening 2026-12-30 (S2a): PRIDE proteomics record (no RNA)
+E-PROT-108	EXCL	HX09	Hand screening 2026-12-30 (S2a): PRIDE proteomics record (no RNA)
+E-PROT-109	EXCL	HX09	Hand screening 2026-12-30 (S2a): PRIDE proteomics record (no RNA)
+E-PROT-110	EXCL	HX09	Hand screening 2026-12-30 (S2a): PRIDE proteomics record (no RNA)
+E-PROT-13	EXCL	HX09	Hand screening 2026-12-30 (S2a): PRIDE proteomics record (no RNA)
+E-PROT-137	EXCL	HX09	Hand screening 2026-12-30 (S2a): PRIDE proteomics record (no RNA)
+E-PROT-147	EXCL	HX09	Hand screening 2026-12-30 (S2a): PRIDE proteomics record (no RNA)
+E-PROT-148	EXCL	HX09	Hand screening 2026-12-30 (S2a): PRIDE proteomics record (no RNA)
+E-PROT-23	EXCL	HX09	Hand screening 2026-12-30 (S2a): PRIDE proteomics record (no RNA)
+E-PROT-29	EXCL	HX09	Hand screening 2026-12-30 (S2a): PRIDE proteomics record (no RNA)
+E-PROT-31	EXCL	HX09	Hand screening 2026-12-30 (S2a): PRIDE proteomics record (no RNA)
+E-PROT-32	EXCL	HX09	Hand screening 2026-12-30 (S2a): PRIDE proteomics record (no RNA)
+E-PROT-33	EXCL	HX09	Hand screening 2026-12-30 (S2a): PRIDE proteomics record (no RNA)
+E-PROT-34	EXCL	HX09	Hand screening 2026-12-30 (S2a): PRIDE proteomics record (no RNA)
+E-PROT-35	EXCL	HX09	Hand screening 2026-12-30 (S2a): PRIDE proteomics record (no RNA)
+E-PROT-36	EXCL	HX09	Hand screening 2026-12-30 (S2a): PRIDE proteomics record (no RNA)
+E-PROT-39	EXCL	HX09	Hand screening 2026-12-30 (S2a): PRIDE proteomics record (no RNA)
+E-PROT-40	EXCL	HX09	Hand screening 2026-12-30 (S2a): PRIDE proteomics record (no RNA)
+E-PROT-41	EXCL	HX09	Hand screening 2026-12-30 (S2a): PRIDE proteomics record (no RNA)
+E-PROT-42	EXCL	HX09	Hand screening 2026-12-30 (S2a): PRIDE proteomics record (no RNA)
+E-PROT-43	EXCL	HX09	Hand screening 2026-12-30 (S2a): PRIDE proteomics record (no RNA)
+E-PROT-44	EXCL	HX09	Hand screening 2026-12-30 (S2a): PRIDE proteomics record (no RNA)
+E-PROT-45	EXCL	HX09	Hand screening 2026-12-30 (S2a): PRIDE proteomics record (no RNA)
+E-PROT-51	EXCL	HX09	Hand screening 2026-12-30 (S2a): PRIDE proteomics record (no RNA)
+E-PROT-52	EXCL	HX09	Hand screening 2026-12-30 (S2a): PRIDE proteomics record (no RNA)
+E-PROT-53	EXCL	HX09	Hand screening 2026-12-30 (S2a): PRIDE proteomics record (no RNA)
+E-PROT-54	EXCL	HX09	Hand screening 2026-12-30 (S2a): PRIDE proteomics record (no RNA)
+E-PROT-55	EXCL	HX09	Hand screening 2026-12-30 (S2a): PRIDE proteomics record (no RNA)
+E-PROT-56	EXCL	HX09	Hand screening 2026-12-30 (S2a): PRIDE proteomics record (no RNA)
+E-PROT-57	EXCL	HX09	Hand screening 2026-12-30 (S2a): PRIDE proteomics record (no RNA)
+E-PROT-58	EXCL	HX09	Hand screening 2026-12-30 (S2a): PRIDE proteomics record (no RNA)
+E-PROT-61	EXCL	HX09	Hand screening 2026-12-30 (S2a): PRIDE proteomics record (no RNA)
+E-PROT-63	EXCL	HX09	Hand screening 2026-12-30 (S2a): PRIDE proteomics record (no RNA)
+E-PROT-65	EXCL	HX09	Hand screening 2026-12-30 (S2a): PRIDE proteomics record (no RNA)
+E-TOXM-18	EXCL	HX01	Hand screening 2026-12-30 (S2a): not human (Mus musculus)
+PRJCA004843	EXCL	HX05	Hand screening 2026-12-30 (S2a): bronchial brushings (lung cancer classifier)
+PRJCA005481	EXCL	HX09	Hand screening 2026-12-30 (S2a): sperm DNA methylation
+PRJCA005742	EXCL	HX05	Hand screening 2026-12-30 (S2a): perivascular adipose tissue
+PRJCA005825	EXCL	HX09	Hand screening 2026-12-30 (S2a): genome sequencing (COPD)
+PRJCA006858	EXCL	HX09	Hand screening 2026-12-30 (S2a): germline exome (lung cancer)
+PRJCA007809	EXCL	HX03	Hand screening 2026-12-30 (S2a): endothelial cells (HUVEC) treated with nicotine
+PRJCA008805	EXCL	HX09	Hand screening 2026-12-30 (S2a): tumour exome and genome
+PRJCA011144	EXCL	HX05	Hand screening 2026-12-30 (S2a): lung adenocarcinoma
+PRJCA011700	EXCL	HX09	Hand screening 2026-12-30 (S2a): exome (frontotemporal dementia)
+PRJCA011716	EXCL	HX05	Hand screening 2026-12-30 (S2a): lung adenocarcinoma
+PRJCA012174	UNC		Hand screening 2026-12-30 (S2a): blood of AD, vascular dementia and controls: 9 samples in all: evidence map
+PRJCA013498	EXCL	HX09	Hand screening 2026-12-30 (S2a): whole genome (lung cancer)
+PRJCA014095	UNC		Hand screening 2026-12-30 (S2a): plasma miRNA, AD 6 v healthy 6 (and stroke groups): evidence map
+PRJCA014623	EXCL	HX02	Hand screening 2026-12-30 (S2a): cerebral small vessel disease
+PRJCA014917	EXCL	HX09	Hand screening 2026-12-30 (S2a): targeted gene sequencing (lung cancer)
+PRJCA016566	EXCL	HX09	Hand screening 2026-12-30 (S2a): promoter methylation
+PRJCA016717	PEND		Hand screening 2026-12-30 (S2a): GSA-Human controlled access (CRA011029): RNA of smokers v non-smokers, Zhejiang University (Ming D. Li), tissue to confirm
+PRJCA017594	EXCL	HX09	Hand screening 2026-12-30 (S2a): gut metagenome
+PRJCA019544	EXCL	HX09	Hand screening 2026-12-30 (S2a): targeted loci (ALDH2)
+PRJCA020885	EXCL	HX09	Hand screening 2026-12-30 (S2a): whole genome sequencing
+PRJCA020909	EXCL	HX09	Hand screening 2026-12-30 (S2a): exome
+PRJCA021775	EXCL	HX03	Hand screening 2026-12-30 (S2a): ICA1 knock-down in a cell line
+PRJCA022241	EXCL	HX09	Hand screening 2026-12-30 (S2a): epigenomics and genome sequencing
+PRJCA023681	EXCL	HX09	Hand screening 2026-12-30 (S2a): targeted loci in cultured cells (ALDH2)
+PRJCA024176	EXCL	HX09	Hand screening 2026-12-30 (S2a): whole genome sequencing (smoking genetics)
+PRJCA025417	EXCL	HX09	Hand screening 2026-12-30 (S2a): DNA methylation (smoking)
+PRJCA026458	EXCL	HX02	Hand screening 2026-12-30 (S2a): bile acids after stroke
+PRJCA029522	EXCL	HX03	Hand screening 2026-12-30 (S2a): iPSC-derived neurons
+PRJCA029523	EXCL	HX02	Hand screening 2026-12-30 (S2a): hidradenitis suppurativa
+PRJCA030307	EXCL	HX09	Hand screening 2026-12-30 (S2a): whole genome sequencing (nicotine dependence GWAS)
+PRJCA034388	EXCL	HX09	Hand screening 2026-12-30 (S2a): genetic variants (AFF4)
+PRJCA044962	PEND		Hand screening 2026-12-30 (S2a): GSA-Human controlled access: single-nucleus RNA and ATAC of hippocampus with and without AD
+PRJCA068672	PEND		Hand screening 2026-12-30 (S2a): GSA-Human controlled access: CD14 monocytes of cognitively normal 40 v amyloid-PET-confirmed AD 37 (Chongqing Aging and Dementia Study)
+PRJCA082299	EXCL	HX03	Hand screening 2026-12-30 (S2a): airway epithelium cultures exposed to smoke
+PRJEB45628	EXCL	HX09	Hand screening 2026-12-30 (S2a): cell-free DNA (lung cancer)
+PRJNA1043048	EXCL	HX08	Hand screening 2026-12-30 (S2a): BioProject cited in a paper but not public at NCBI
+PRJNA1071307	EXCL	HX08	Hand screening 2026-12-30 (S2a): BioProject cited in a paper but not public at NCBI
+PRJNA1079210	EXCL	HX08	Hand screening 2026-12-30 (S2a): BioProject cited in a paper but not public at NCBI
+PRJNA1109554	EXCL	HX08	Hand screening 2026-12-30 (S2a): BioProject cited in a paper but not public at NCBI
+PRJNA1115968	EXCL	HX08	Hand screening 2026-12-30 (S2a): BioProject cited in a paper but not public at NCBI
+PRJNA1120209	EXCL	HX08	Hand screening 2026-12-30 (S2a): BioProject cited in a paper but not public at NCBI
+PRJNA1151128	LINK	HX10	Hand screening 2026-12-30 (S2a): BioProject of GSE275503 (Screen 1: EXCL HX05)
+PRJNA1157903	EXCL	HX03	Hand screening 2026-12-30 (S2a): induced neurons
+PRJNA1195836	EXCL	HX08	Hand screening 2026-12-30 (S2a): BioProject cited in a paper but not public at NCBI
+PRJNA1222332	EXCL	HX08	Hand screening 2026-12-30 (S2a): BioProject cited in a paper but not public at NCBI
+PRJNA1273942	LINK	HX10	Hand screening 2026-12-30 (S2a): BioProject of GSE299341 (Screen 1: EXCL HX03)
+PRJNA1283233	EXCL	HX03	Hand screening 2026-12-30 (S2a): iPSC CRISPR screen
+PRJNA139561	LINK	HX10	Hand screening 2026-12-30 (S2a): BioProject of GSE28146 (Screen 1: EXCL HX06)
+PRJNA140105	LINK	HX10	Hand screening 2026-12-30 (S2a): BioProject of GSE29378 (Screen 1: INCL )
+PRJNA157435	LINK	HX10	Hand screening 2026-12-30 (S2a): BioProject of GSE36980 (Screen 1: INCL )
+PRJNA190012	LINK	HX10	Hand screening 2026-12-30 (S2a): BioProject of GSE44456 (Screen 1: INCL )
+PRJNA209800	LINK	HX10	Hand screening 2026-12-30 (S2a): BioProject of GSE48350 (Screen 1: INCL )
+PRJNA217892	EXCL	HX09	Hand screening 2026-12-30 (S2a): DNA sequencing of circulating tumour cells
+PRJNA232669	LINK	HX10	Hand screening 2026-12-30 (S2a): BioProject of GSE53697 (Screen 1: INCL )
+PRJNA279526	LINK	HX10	Hand screening 2026-12-30 (S2a): BioProject of GSE67333 (Screen 1: INCL )
+PRJNA295431	LINK	HX10	Hand screening 2026-12-30 (S2a): BioProject of GSE72962 (Screen 1: EXCL HX02)
+PRJNA338435	LINK	HX10	Hand screening 2026-12-30 (S2a): BioProject of GSE85426 (Screen 1: INCL )
+PRJNA350562	LINK	HX10	Hand screening 2026-12-30 (S2a): BioProject of GSE89189 (Screen 1: EXCL HX06)
+PRJNA356697	EXCL	HX03	Hand screening 2026-12-30 (S2a): airway tissue cultures (MucilAir) exposed to cigarette smoke and e-cigarette aerosol
+PRJNA377568	LINK	HX10	Hand screening 2026-12-30 (S2a): BioProject of GSE95587 (Screen 1: INCL )
+PRJNA382346	EXCL	HX05	Hand screening 2026-12-30 (S2a): primary skin fibroblasts of PSEN1 carriers and controls
+PRJNA388174	LINK	HX10	Hand screening 2026-12-30 (S2a): BioProject of GSE99349 (Screen 1: EXCL HX06)
+PRJNA413568	LINK	HX10	Hand screening 2026-12-30 (S2a): BioProject of GSE104704 (Screen 1: UNC )
+PRJNA422489	EXCL	HX09	Hand screening 2026-12-30 (S2a): whole genome (nasopharyngeal carcinoma)
+PRJNA434883	LINK	HX10	Hand screening 2026-12-30 (S2a): BioProject of GSE110907 (Screen 1: EXCL HX05)
+PRJNA435266	LINK	HX10	Hand screening 2026-12-30 (S2a): BioProject of GSE110952 (Screen 1: EXCL HX05)
+PRJNA453457	EXCL	HX03	Hand screening 2026-12-30 (S2a): head and neck cancer cell lines
+PRJNA492904	UNC		Hand screening 2026-12-30 (S2a): opioid users 30 v controls 20, post-mortem midbrain (Wayne State); labels in the BioSamples: S1
+PRJNA493258	EXCL	HX09	Hand screening 2026-12-30 (S2a): genomic DNA (somatic APP recombination)
+PRJNA503396	LINK	HX10	Hand screening 2026-12-30 (S2a): BioProject of GSE122069 (Screen 1: EXCL HX05)
+PRJNA510951	LINK	HX10	Hand screening 2026-12-30 (S2a): BioProject of GSE124180 (Screen 1: INCL )
+PRJNA516386	EXCL	HX03	Hand screening 2026-12-30 (S2a): hepatoma cell line treated with tobacco diterpenes
+PRJNA516390	EXCL	HX03	Hand screening 2026-12-30 (S2a): hepatoma cell line treated with tobacco diterpenes
+PRJNA516391	EXCL	HX03	Hand screening 2026-12-30 (S2a): hepatoma cell line treated with tobacco diterpenes
+PRJNA516392	EXCL	HX03	Hand screening 2026-12-30 (S2a): hepatoma cell line treated with tobacco diterpenes
+PRJNA516393	EXCL	HX03	Hand screening 2026-12-30 (S2a): hepatoma cell line treated with tobacco diterpenes
+PRJNA516394	EXCL	HX03	Hand screening 2026-12-30 (S2a): hepatoma cell line treated with tobacco diterpenes
+PRJNA516886	LINK	HX10	Hand screening 2026-12-30 (S2a): BioProject of GSE125583 (Screen 1: INCL )
+PRJNA603192	LINK	HX10	Hand screening 2026-12-30 (S2a): BioProject of GSE144254 (Screen 1: EXCL HX06)
+PRJNA607070	EXCL	HX08	Hand screening 2026-12-30 (S2a): BioProject cited in a paper but not public at NCBI
+PRJNA613670	EXCL	HX05	Hand screening 2026-12-30 (S2a): lung
+PRJNA636606	EXCL	HX09	Hand screening 2026-12-30 (S2a): genomic DNA (somatic recombination)
+PRJNA644383	LINK	HX10	Hand screening 2026-12-30 (S2a): BioProject of GSE153873 (Screen 1: EXCL HX06)
+PRJNA644618	LINK	HX10	Hand screening 2026-12-30 (S2a): BioProject of GSE153960 (Screen 1: EXCL HX06)
+PRJNA655240	LINK	HX10	Hand screening 2026-12-30 (S2a): BioProject of GSE155700 (Screen 1: EXCL HX11)
+PRJNA659373	EXCL	HX08	Hand screening 2026-12-30 (S2a): BioProject cited in a paper but not public at NCBI
+PRJNA667515	EXCL	HX08	Hand screening 2026-12-30 (S2a): BioProject cited in a paper but not public at NCBI
+PRJNA675355	LINK	HX10	Hand screening 2026-12-30 (S2a): BioProject of GSE161045 (Screen 1: INCL )
+PRJNA683625	LINK	HX10	Hand screening 2026-12-30 (S2a): BioProject of GSE162873 (Screen 1: EXCL HX05)
+PRJNA721133	EXCL	HX08	Hand screening 2026-12-30 (S2a): BioProject cited in a paper but not public at NCBI
+PRJNA726043	UNC		Hand screening 2026-12-30 (S2a): PBMC, AD 10 v healthy 8 (BioSamples): evidence map
+PRJNA729761	LINK	HX10	Hand screening 2026-12-30 (S2a): BioProject of GSE174409 (Screen 1: INCL )
+PRJNA755746	LINK	HX10	Hand screening 2026-12-30 (S2a): BioProject of GSE182321 (Screen 1: UNC )
+PRJNA756274	LINK	HX10	Hand screening 2026-12-30 (S2a): BioProject of GSE182440 (Screen 1: INCL )
+PRJNA767074	LINK	HX10	Hand screening 2026-12-30 (S2a): BioProject of GSE184942 (Screen 1: UNC )
+PRJNA773987	EXCL	HX05	Hand screening 2026-12-30 (S2a): lung adenocarcinoma
+PRJNA796229	LINK	HX10	Hand screening 2026-12-30 (S2a): BioProject of GSE193438 (Screen 1: INCL )
+PRJNA79871	EXCL	HX07	Hand screening 2026-12-30 (S2a): one pooled AD and one control sample per region (Twine 2011)
+PRJNA800378	LINK	HX10	Hand screening 2026-12-30 (S2a): BioProject of GSE194368 (Screen 1: EXCL HX06)
+PRJNA839035	LINK	HX10	Hand screening 2026-12-30 (S2a): BioProject of GSE203206 (Screen 1: INCL )
+PRJNA90219	LINK	HX10	Hand screening 2026-12-30 (S2a): BioProject of GSE1297 (Screen 1: UNC )
+PRJNA907949	LINK	HX10	Hand screening 2026-12-30 (S2a): BioProject of GSE219280 (Screen 1: EXCL HX06)
+PRJNA907951	LINK	HX10	Hand screening 2026-12-30 (S2a): BioProject of GSE219278 (Screen 1: EXCL HX06)
+PRJNA929903	EXCL	HX08	Hand screening 2026-12-30 (S2a): BioProject cited in a paper but not public at NCBI
+PRJNA933348	EXCL	HX08	Hand screening 2026-12-30 (S2a): BioProject cited in a paper but not public at NCBI
+PRJNA938946	EXCL	HX09	Hand screening 2026-12-30 (S2a): colon mucosal microbiota (metagenome)
+PRJNA944639	EXCL	HX08	Hand screening 2026-12-30 (S2a): BioProject cited in a paper but not public at NCBI
+PRJNA949611	UNC		Hand screening 2026-12-30 (S2a): whole blood of adults with chronic diseases (Case Western): smoking yes 39 / no 99 in the BioSamples: SMK-CNC
+PRJNA962508	EXCL	HX08	Hand screening 2026-12-30 (S2a): BioProject cited in a paper but not public at NCBI
+PRJNA972172	PEND		Hand screening 2026-12-30 (S2a): dbGaP phs003300 (NHLBI EVs and cognitive decline): plasma EV small RNA of normal 72, AD 33, MCI 38 (and PD groups); diagnosis is in dbGaP only
+PRJNA976705	LINK	HX10	Hand screening 2026-12-30 (S2a): BioProject of GSE233588 (Screen 1: EXCL HX05)

@@ -161,6 +161,20 @@ def geo_header(gse):
             "contributors": d.get("contributor", []), "supp": d.get("supplementary_file", []), "relations": d.get("relation", [])}
 
 
+def bioproject(acc):
+    """NCBI BioProject: title, description, submitter and linked PubMed IDs (added 2026-12-30 for records found outside GEO)."""
+    eu = "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/"
+    ids = get_json(eu + "esearch.fcgi", {"db": "bioproject", "term": acc, "retmode": "json"})["esearchresult"]["idlist"]
+    if not ids:
+        raise ValueError("BioProject not found at NCBI")
+    x = get_json(eu + "esummary.fcgi", {"db": "bioproject", "id": ids[0], "retmode": "json"})["result"][ids[0]]
+    ln = get_json(eu + "elink.fcgi", {"dbfrom": "bioproject", "db": "pubmed", "id": ids[0], "retmode": "json"})
+    pmids = [str(i) for s in ln.get("linksets", []) for d in s.get("linksetdbs", []) for i in d.get("links", [])]
+    org = norm(x.get("submitter_organization") or x.get("organization") or "")
+    return {"title": norm(x.get("project_title")), "text": norm(x.get("project_description")), "pmids": pmids[:4], "dois": [],
+            "institutes": [org] if org else [], "contributors": [], "supp": [], "relations": []}
+
+
 def biostudies(acc):
     j = get_json(f"https://www.ebi.ac.uk/biostudies/api/v1/studies/{acc}")
     pubs, orgs, text = [], [], []
@@ -541,7 +555,7 @@ def paper(pid_query, rec, link, rank):
 def one(rec):
     out = {"record": rec, "status": "ok", "papers": [], "record_snippets": [], "geo_supp": [], "tobacco": []}
     try:
-        meta = geo_header(rec) if rec.startswith("GSE") else biostudies(rec)
+        meta = geo_header(rec) if rec.startswith("GSE") else bioproject(rec) if rec.startswith("PRJ") else biostudies(rec)
     except Exception as e:  # noqa: BLE001
         meta = {"title": "", "text": "", "pmids": [], "dois": [], "institutes": [], "contributors": [], "supp": [], "relations": []}
         out["status"] = f"record error: {str(e)[:100]}"

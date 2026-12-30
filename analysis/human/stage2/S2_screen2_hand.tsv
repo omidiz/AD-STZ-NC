@@ -212,3 +212,37 @@ GSE87656	SMK-CNC	whole blood	UNC		11	119	healthy	REPEAT YESNO	Screen 2 (added 20
 GSE45330	SMK-CNC	PBMC	UNC		11	66	healthy	NO-DONOR-ID YESNO	Screen 2 (added 2026-12-30, YESNO fix): Psychological well-being (Cole); 'smoke: 0 / 1'.
 GSE182183	SMK-CNC	serum (miRNA)	UNC		11	17	none (all COVID-19 ARDS patients)	STUDYFOCUS NO-DONOR-ID YESNO	Screen 2 (added 2026-12-30, YESNO fix): Serum small RNA in SARS-CoV-2 ARDS; 'tobacco: 0 / 1'. All patients.
 GSE75511	SMK-CNC	whole blood	UNC		12	152	healthy	NO-DONOR-ID AGE-GAP YESNO	Screen 2 (added 2026-12-30, YESNO fix): Parallel PAXgene and PBMC samples of 83 donors: counts are samples (about 6 v 76 donors per compartment); too few smokers.
+GSE104704	AD-C	temporal cortex	UNC		12	10	aged controls		Hand screening 2026-12-30: Nativio 2018: lateral temporal lobe, AD ('aged, diseased') 12 v old controls 10 (young 8 not used). Candidate INCL after Screen 3.
+GSE80696	AD-PATH	nucleus accumbens	UNC		26		NIA-Reagan 1 / 2 / 3: 3 / 14 / 9	STUDYFOCUS BANK	Hand screening 2026-12-30: Loneliness study of nucleus accumbens (Rush) with NIA-Reagan AD scores per donor: the only AD pathology data found in the NAc besides MSBB.
+GSE90828	AD-MCI	plasma (miRNA)	UNC		23	30	normal controls	M1	Hand screening 2026-12-30: Plasma miRNA, MCI 23 v normal 30.
+GSE13850	SMK-CNC	B cells	UNC		20	20	healthy postmenopausal women	TEXT	Hand screening 2026-12-30: Circulating B cells of postmenopausal smokers v non-smokers (the non-smokers are the high- and low-BMD groups); 'non-smoker' not defined.
+GSE45596	AD-C	brain microvessels	UNC				two-colour arrays	NO-DONOR-ID	Hand screening 2026-12-30: Brain microvessels, AD v normal on 20 two-colour arrays (each array holds one AD and one normal sample): about 20 v 20 samples; donors to read in the paper.
+GSE63087	SMK-CNC	whole blood (miRNA)	UNC		138	94		CODES REPEAT STUDYFOCUS M1	Hand screening 2026-12-30: Beijing Truck Driver Air Pollution Study: 'smoker: 1 / 2 / 3' (138 / 8 / 94 samples) and cigarettes per day; the legend is in the paper. Two visits per person.
+GSE50011	SMK-CNC	monocytes	UNC		46	21		CODES STUDYFOCUS	Hand screening 2026-12-30: HIV-positive adults: 'smoke: 1 / 2 / 3' (21 / 46 / 18) without a legend; all HIV-positive.
+GSE114043	SMK-EN	serum	UNC		237	20		STUDYFOCUS REPEAT	Hand screening 2026-12-30: First-degree relatives in an arthritis-risk study: pack-year categories 0 / 1 / 2 (20 / 67 / 170 samples), repeated visits.
+GSE329249	SMK-CF	whole blood (miRNA)	UNC				continuing smokers v quitters	TOBACCO REPEAT M1	Hand screening 2026-12-30: Japan Tobacco switching study: continuing cigarettes (CC) v stopping (SS) v two heated-tobacco arms, about 15 per arm in each of two sites, several days. Short-term cessation, no never smokers. Same donors as GSE328687.
+GSE328687	SMK-CF	whole blood	UNC				continuing smokers v quitters	TOBACCO REPEAT	Hand screening 2026-12-30: mRNA of the GSE329249 donors (Japan Tobacco switching study).
+GSE189139	S1	dlpfc	UNC						Hand screening 2026-12-30: Alcohol use disorder, DLPFC, 83 samples: the AUD / control labels are not in the record (paper). S1 control for the DLPFC cell.
+GSE182321	S1	dlpfc (BA9)	UNC						Hand screening 2026-12-30: UTHealth Houston brain collection, BA9 RNA-seq of 41 donors: diagnoses (psychiatric, substance use) and smoking not in the record; cell to set from the paper.
+GSE336954	S1	amygdala (single nucleus)	UNC					SC	Hand screening 2026-12-30: Central amygdala multiome, AUD v controls (labels in the sample titles).
+GSE277313	S1	caudate (single nucleus)	UNC					SC	Hand screening 2026-12-30: Caudate multiome, alcohol use disorder: labels not in the record.
+GSE240457	S1	ventral midbrain (single nucleus)	UNC					SC	Hand screening 2026-12-30: Ventral midbrain of opioid overdose cases v controls: labels not in the record.
+GSE67281	S1	ventral midbrain	UNC		11	11	cocaine v controls	NO-DONOR-ID	Hand screening 2026-12-30: Cocaine abusers v controls, two-colour lncRNA arrays with dye swaps (about 11 v 11 donors).
+GSE291605	AD-C	prefrontal cortex (single nucleus)	MAP		2	29		SC	Hand screening 2026-12-30: Ageing-clock study; 'pre-manifest AD' positive 2 v negative 29: evidence map only.
+GSE243292	AD-C	dlpfc (single nucleus)	MAP		8	2		SC	Hand screening 2026-12-30: AD 8 v controls 2 (pathological ageing 5): evidence map only.
+GSE331288	AD-C	cerebellum (single nucleus)	MAP				mixed diagnoses	SC	Hand screening 2026-12-30: Purkinje and granule neurons; few controls among AD, FTD, PSP and mixed cases: evidence map only.
+GSE184942	AD-C	hippocampus	MAP		5	5			Hand screening 2026-12-30: AD 5 v healthy 5: evidence map only.
+GSE63501	AD-C	brain (miRNA)	MAP		6	7		M1	Hand screening 2026-12-30: AD 6 v controls 7 (miRNA): evidence map only.
+GSE26972	AD-C	entorhinal cortex	MAP		3	3			Hand screening 2026-12-30: AD 3 v controls 3: evidence map only.
+GSE175814	AD-C	brain (single cell)	MAP		2	2		SC	Hand screening 2026-12-30: 2 v 2: evidence map only.
+GSE9770	AD-PATH	6 regions (laser-captured neurons)	MAP		about 6 per region			BRAAK	Hand screening 2026-12-30: Non-demented donors with intermediate AD pathology; controls are in GSE5281: evidence map only.
+GSE54837	SMK-CNC	whole blood	MAP		84	6		STUDYFOCUS	Hand screening 2026-12-30: COPD exacerbation study: smoker controls 84 v non-smoker controls 6: evidence map only.
+GSE56766	SMK-CN	whole blood	MAP		62	5		STUDYFOCUS REPEAT	Hand screening 2026-12-30: COPD study: smokers 62 v never smokers 5 samples (stimulated and unstimulated): evidence map only.
+GSE56767	SMK-CN	CD4, CD8 and CD14 cells	MAP		about 24	about 2		STUDYFOCUS	Hand screening 2026-12-30: COPD study, sorted cells: about 2 never smokers per cell type: evidence map only.
+GSE223736	SMK-CN	whole blood	MAP		about 8	about 4		TEXT	Hand screening 2026-12-30: Cigarette smokers v e-cigarette users v non-users, blood about 8 / 11 / 4: evidence map only.
+GSE165604	SMK-CNC	lymphocytes	MAP		19	18	4 v 14 (controls)	CONFOUNDED STUDYFOCUS	Hand screening 2026-12-30: Schizophrenia study: cigarettes per week 0 v > 0; 15 of 19 smokers have schizophrenia (CONFOUNDED); within controls 4 v 14: evidence map only.
+PRJNA492904	S1	midbrain	UNC		30	20	controls		Hand screening 2026-12-30: Opioid users 30 v controls 20, post-mortem midbrain (Wayne State, Bannon); labels in the BioSamples; no GEO record. S1 specificity control.
+PRJNA949611	SMK-CNC	whole blood	UNC		39	99		YESNO STUDYFOCUS NO-PAPER	Hand screening 2026-12-30: Whole blood RNA-seq of adults with chronic diseases (hypertension, diabetes and others; Case Western), with white-cell counts: BioSample 'smoking: yes / no' 39 / 99; 11 donors have dementia or cognitive disorders. No GEO record.
+PRJNA726043	AD-C	PBMC	MAP		10	8			Hand screening 2026-12-30: PBMC RNA-seq, AD 10 v healthy 8 (BioSamples): evidence map only.
+PRJCA012174	AD-C	whole blood	MAP					NOT-OPEN	Hand screening 2026-12-30: Blood RNA-seq of AD, vascular dementia and controls, 9 samples in all (GSA-Human): evidence map only.
+PRJCA014095	AD-C	plasma (miRNA)	MAP		6	6		M1 NOT-OPEN	Hand screening 2026-12-30: Plasma miRNA, AD 6 v healthy 6 (with post-stroke groups; GSA-Human): evidence map only.

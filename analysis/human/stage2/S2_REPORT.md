@@ -3,22 +3,20 @@
 Protocol: `protocol_ND-AD` v1.6 (sections 5.3, 5.4, 6, 7 and 14). Criteria: `S2_criteria.md` v1.1. Date: 2026-12-30.
 Metadata only: no expression values were opened at any step of stage 2.
 
-**Status: draft.** Screens 1 to 3 are done for every record with a usable cohort row. The inventory is not final yet, for two
-reasons (section 9):
+**Status: draft.** Screens 1 and 2 are done for every record, including the hand screening of the 488 records that passed Screen 1
+as "uncertain" (section 10). The inventory is not final yet: 34 records sent on to Screen 3 (flag S3-PENDING) wait for their paper
+harvest (Kaggle round 5), then their Screen 3 hand decisions (section 11).
 
-- 488 records that passed Screen 1 as "uncertain" still need hand screening;
-- 16 records added today need their Screen 3 paper harvest (Kaggle round 5).
-
-The gate result below is not expected to change much. But the hand screening can add cohorts, mainly AD brain series with unparsed
-labels and alcohol / opioid brain series with smoking data.
+The hand screening did not change the gate (section 5). It added candidates, the most useful being GSE80696: nucleus accumbens with
+NIA-Reagan AD scores for 26 donors.
 
 ## 1. Summary
 
 - **Records:**
   - 36228 unique dataset records were screened, from 22 search routes.
-  - 81 records are included (INCL) and 101 are uncertain (UNC).
+  - 81 records are included (INCL) and 119 are uncertain (UNC; 34 of them wait for Screen 3).
   - The included records form 22 independent smoking groups and 47 independent AD groups.
-  - 476 controlled-access records (dbGaP, EGA, Synapse) are listed for access requests.
+  - 482 controlled-access records (dbGaP, EGA, Synapse, GSA-Human, CNGBdb) are listed for access requests.
 - **Gate (protocol 5.3), bulk mRNA, counted in independence groups:**
   - **Whole blood: Level 2.** 12 independent smoking groups (current v never or non-current) and 5 AD groups. Level 2 holds for
     current v never alone too.
@@ -28,7 +26,8 @@ labels and alcohol / opioid brain series with smoking data.
   - **PBMC: Level 1.** One INCL smoking group (GSE55962) and 3 AD groups.
   - **CD4 and CD8 T cells: Level 1.** AD has only one cohort (GSE153104, memory T cells).
   - **Below Level 1:** every other brain region, including the nucleus accumbens. There the smoking side is strong (LIBD, 50 v 171), but
-    AD has only MSBB with 13 controls.
+    AD has only MSBB with 13 controls. A second AD candidate was found by the hand screening: GSE80696 (Rush, 26 donors with NIA-Reagan
+    scores 1 / 2 / 3 in 3 / 14 / 9, AD-PATH, UNC; a loneliness study, STUDYFOCUS).
 - **No AD cohort has smoking per donor** in open data: not in GEO / ArrayExpress fields, not in open papers, not in supplementary tables.
   So the joint smoking and AD analysis is cross-cohort in the same tissue (F1 and F2 overlap of two signatures). The alternative is
   controlled-access cohorts with smoking per donor.
@@ -42,7 +41,7 @@ labels and alcohol / opioid brain series with smoking data.
 |---|---|---|---|
 | S2a | Search completion: Europe PMC accession mining (smoking and AD queries), OmicsDI, CNCB-NGDC, CNGBdb, Expression Atlas, GEO and BioProject prefilters, SuperSeries links | Kaggle, round 1 | `S2a_search_log.tsv`, `S2a_records.tsv` |
 | H0 / H0e / H0f | GEO series and sample searches (Appendix A), ArrayExpress / BioStudies sample tables, SRA BioSample | Kaggle, rounds 1, 2 and 4 | `../H0_*`, `../H0e_*`, `../H0f_*` |
-| Screen 1 | Title, summary and record metadata, by rule plus 251 hand decisions | Kaggle (rule) + session (hand) | `S2_screen1.tsv`, `S2_screen1_hand.tsv` |
+| Screen 1 | Title, summary and record metadata, by rule plus 658 hand decisions (264 GEO and other records, 394 S2a and SRA records) | Kaggle (rule) + session (hand) | `S2_screen1.tsv`, `S2_screen1_hand.tsv` |
 | Screen 2 | Sample-level audit (`S2b_sample_audit.py`: 114477 samples, cohort rows, donor overlap), then hand review of every cohort with at least 10 donors per arm and of every brain smoking record | Kaggle + session | `S2b_*`, `S2_screen2_hand.tsv` |
 | Screen 3 | Papers, full text and supplementary tables (`S3_paper_audit.py`: 313 records, 291 with a paper), then hand decisions | Kaggle, round 3 + session | `S3_*`, `S2_screen3_hand.tsv` |
 | Build | Cell map, independence groups, cells and provisional roles, gate, PRISMA, workbook (`S2_build.py`) | session (about 1 s) | `S2_cell_map.tsv`, `S2_groups.tsv`, `S2_cells.tsv`, `S2_gate.tsv`, `S2_prisma.tsv`, `S2_prisma.svg`, `ND-AD_human_stage2_workbook.xlsx` |
@@ -58,17 +57,16 @@ Diagram: `S2_prisma.svg`. Counts: `S2_prisma.tsv` (sheet PRISMA of the workbook)
 | Found, summed over 22 routes (a record can come from several) | 44503 |
 | Duplicates removed | 8275 |
 | **Screened at Screen 1** | **36228** |
-| Excluded at Screen 1 | 34944 (HX01 15141, HX02 13842, HX05 2376, HX09 2373, HX07 476, HX11 346, HX06 332, HX03 57, HX04 1) |
-| Linked to another record | 1 |
-| Controlled access, sought but not retrieved (PEND) | 476 (dbGaP 233, EGA 176, Synapse 67) |
-| **Passed to Screen 2** | **807** (INCL 306, UNC 501) |
-| Awaiting hand screening | 488 (S2a records outside GEO 390; GEO records flagged at Screen 1 94; SRA 4) |
-| Evidence map only (cohorts of 2 to 9 donors per arm, not hand-reviewed) | 109 |
+| Excluded at Screen 1 | 35212 (HX01 15192, HX02 13878, HX09 2442, HX05 2397, HX07 478, HX11 359, HX06 351, HX03 98, HX08 16, HX04 1) |
+| Linked to another record (LINK; mostly copies and BioProjects of GEO series) | 181 |
+| Controlled access, sought but not retrieved (PEND) | 482 (dbGaP 233, EGA 176, Synapse 67, GSA-Human 3, CNGBdb 2, dbGaP through a BioProject 1) |
+| **Passed to Screen 2** | **353** (INCL 302, UNC 51) |
+| Evidence map only: cohorts of 2 to 9 donors per arm, not hand-reviewed / hand-reviewed (MAP) | 109 / 16 |
 | Screen 2 hand review: LINK / EXCL / duplicate | 25 / 2 / 1 |
-| **Assessed at Screen 3** | **182** (Screen 2 INCL 82, UNC 99; added by hand 1) |
+| **Assessed at Screen 3** | **200** (Screen 2 INCL 82, UNC 117; added by hand 1) |
 | Excluded at Screen 3 | 0 |
 | **Included (INCL)** | **81** records |
-| Uncertain (UNC, to resolve in P3) | 101 records |
+| Uncertain (UNC, to resolve in P3; 34 wait for the Screen 3 harvest) | 119 records |
 
 ## 4. Inventory (records, then independence groups)
 
@@ -77,15 +75,16 @@ Bulk mRNA unless stated. INCL / UNC.
 | Contrast | Brain | Blood | miRNA (M1) |
 |---|---|---|---|
 | SMK-CN (current v never) | 1 (1) / 11 (2) | 9 (9) / 7 (6) | blood 1 / 2; brain 0 / 1 |
-| SMK-CNC (current v non-current) | 2 (1) / 5 (5) | 8 (7) / 24 (24) | blood 1 / 4 |
-| SMK-CF (current v former) | — | 3 (2) / 1 (1) | — |
-| SMK-EN (ever v never) | — | 1 (1) / 8 (8) | blood 0 / 4 |
-| AD-C (AD v controls) | 24 (22) / 5 (5) | 8 (8) / 4 (4) | blood 8 / 2; brain 2 / 2 |
-| AD-MCI | — | 1 (1) / 0 | blood 1 / 0 |
-| AD-PATH (pathology stage) | 5 (5) / 1 (1) | — | — |
+| SMK-CNC (current v non-current) | 2 (1) / 5 (5) | 8 (7) / 27 (27) | blood 1 / 5 |
+| SMK-CF (current v former) | — | 3 (2) / 2 (2) | blood 0 / 1 |
+| SMK-EN (ever v never) | — | 1 (1) / 8 (8); serum (extracellular RNA) 0 / 1 | blood 0 / 4 |
+| AD-C (AD v controls) | 24 (22) / 6 (6) | 8 (8) / 4 (4) | blood 8 / 2; brain 2 / 2 |
+| AD-MCI | — | 1 (1) / 0 | blood 1 / 1 |
+| AD-PATH (pathology stage) | 5 (5) / 2 (2) | — | — |
 
-Single-cell AD brain records (7 UNC, 2 AD-PATH) are a cell-type reference (protocol 6.2). Sorted or micro-dissected brain fractions are
-kept apart from bulk tissue.
+Single-cell AD brain records (7 UNC, 2 AD-PATH) are a cell-type reference (protocol 6.2). Sorted or micro-dissected brain fractions
+(5 AD-C UNC, with the brain microvessels of GSE45596) are kept apart from bulk tissue. The 7 other-substance-use records of the hand
+screening (cell S1: alcohol, cocaine, opioids) are specificity controls and are not counted here.
 
 ## 5. Gate (protocol 5.3)
 
@@ -95,7 +94,7 @@ Full table: `S2_gate.tsv`.
 
 | Tissue | Smoking groups: INCL / clean ≥ 20 / with UNC | AD-C groups: INCL / clean ≥ 20 | Level | SMK-CN only |
 |---|---|---|---|---|
-| Whole blood | 12 / 7 / 32 | 5 / 4 | **Level 2** | Level 2 |
+| Whole blood | 12 / 7 / 33 | 5 / 4 | **Level 2** | Level 2 |
 | DLPFC (BA9/46) | 2 / 1 / 5 | 3 / 2 | **Level 2** | Level 1 |
 | PBMC | 1 / 1 / 9 | 3 / 2 | **Level 1** | below Level 1 |
 | CD4 T cells | 3 / 2 / 4 | 1 / 1 | **Level 1** | Level 1 |
@@ -156,7 +155,7 @@ Full table: `S2_gate.tsv`.
 
 ## 7. Independence groups
 
-155 groups for 188 records (`S2_groups.tsv`). Two accessions are not two cohorts (protocol 5.4).
+165 groups for 199 records (`S2_groups.tsv`). Two accessions are not two cohorts (protocol 5.4).
 
 **Hand groups with a reason**
 
@@ -168,6 +167,7 @@ Full table: `S2_gate.tsv`.
 - the 8-region alcohol study GSE181982 (11 records);
 - COPDGene; CEDAR; the PMI cohorts; NIEHS-CRU; the Wistar lung-nodule study;
 - CHASRS (Cole; one cohort measured in 5 years);
+- the Japan Tobacco switching study (GSE329249 miRNA and GSE328687 mRNA, the same donors);
 - the SuperSeries GSE97474, GSE248423 and GSE243750.
 
 **Possible overlaps to check in P3** (flag BANK)
@@ -180,7 +180,10 @@ Full table: `S2_gate.tsv`.
 1. **Joint smoking and AD data do not exist in open data.** The integration is cross-cohort within a tissue.
    - The only known route to a within-cohort test is ROSMAP (Rush): DLPFC RNA-seq with baseline smoking (`smoking_bl`), through the AD
      Knowledge Portal and a RADC data request (`../H0_REPORT.md`, section on controlled access). This is a decision for the supervisor.
-   - The 476 PEND records (sheet Controlled_access) are listed by accession. Most Synapse entries have no title in the search output.
+   - The 482 PEND records (sheet Controlled_access) are listed by accession. Most Synapse entries have no title in the search output.
+   - The hand screening added three controlled-access candidates worth a request: PRJCA068672 (GSA-Human; CD14 monocytes, AD 37 v
+     cognitively normal 40, amyloid PET), PRJNA972172 (dbGaP phs003300; plasma EV small RNA, AD 33, MCI 38, normal 72) and PRJCA016717
+     (GSA-Human; RNA of smokers v non-smokers, tissue to confirm).
 2. **Brain smoking cohorts are few and mostly come from other studies.**
    - The two INCL groups are BrainCloud and LIBD. The others come from alcohol, opioid or depression studies with small within-control
      contrasts.
@@ -207,26 +210,61 @@ Full table: `S2_gate.tsv`.
   series GSE36980 and GSE48350. They are ignored now: −3 false pairs. The CEDAR IDs are kept.
 - **`S2b_files.tsv`** kept 31 old error rows next to their retried rows; they are removed.
 - **The Screen 2 disposition is computed per record** (`S2_screen2_disposition.tsv`). This showed that 488 Screen 1 UNC records have no
-  hand decision. They are counted as "awaiting hand screening", not as excluded.
+  hand decision. They were then hand-screened (section 10).
+- **SRA projects ignored hand decisions** in `S2_screen1.py`, and passed any project with a cohort row, even one with DNA data only.
+  Both are fixed: hand decisions now apply to SRA projects, and the SRA rule has the same data-kind check as GEO. Three DNA projects
+  (PRJNA217892, PRJNA422489, PRJEB45628) had been INCL; they are EXCL HX09 now.
+- **`S2_screen1_hand.tsv` had two rows for 52 records**: an early UNC row and a later decision. The later row was the one applied; the
+  early rows are removed.
 
-## 10. Still open before stage 2 closes
+## 10. Hand screening of the records that passed Screen 1 as uncertain (2026-12-30)
 
-1. **Hand screening of the 488 records waiting for it.** Priority order:
-   - the 94 GEO records flagged at Screen 1: AD series with unparsed labels 23; no smoking or AD labels 14; smoking-stream blood 10;
-     other substance use 8; COPD or air pollution 4; codes without a legend 4; and others;
-   - then the 390 S2a records (ArrayExpress 273, BioProject 107, CNGBdb 10);
-   - then the 4 SRA records.
-2. **Kaggle round 5** (`ROUND` = 5): the Screen 3 harvest of the records without Screen 3 rows (`S3_MODE=append`). This covers the 16
-   YESNO records and any records the hand screening sends on, then their Screen 3 hand decisions.
-3. **The 109 evidence-map records** (2 to 9 donors per arm): a short hand check before the SAP lock. They are eligible (protocol 6.1)
+One reviewer. Each decision and its reason is in `S2_screen1_hand.tsv` (reason starts "Hand screening 2026-12-30") and, for records
+sent on, in `S2_screen2_hand.tsv`. The record, its sample fields (S2b) and, where needed, NCBI / ENA / BioSamples / NGDC pages were read.
+
+| Records | EXCL | LINK | PEND | Sent to Screen 2 |
+|---|---|---|---|---|
+| 94 GEO records flagged at Screen 1 | 63 | 2 | 0 | 29: UNC 10, S1 6, MAP 13 |
+| 390 S2a records (ArrayExpress 273, BioProject 107, CNGBdb 10) and 4 SRA records | 205 | 178 | 6 | 5: UNC 1, S1 1, MAP 3 |
+
+- **EXCL codes, S2a and SRA:** HX09 67 (41 PRIDE proteomics records, DNA, metagenomes), HX01 51, HX03 34, HX05 20, HX02 16, HX08 16
+  (BioProjects cited in papers but not public at NCBI), HX07 1.
+- **LINK:** 141 ArrayExpress copies (E-GEOD) of GEO series excluded at Screen 1, and 37 BioProjects of GEO series that are already
+  screened (for example PRJNA413568 = GSE104704).
+- **New decision MAP** (criteria section 4): eligible, but fewer than 10 donors in an arm or a CONFOUNDED contrast. The record stays in
+  the evidence map and does not go to Screen 3.
+- **New cell S1** at Screen 2: other substance use v controls (protocol S1), used as specificity controls: GSE189139 (DLPFC, alcohol),
+  GSE182321 (BA9, UTHealth), GSE67281 (cocaine, ventral midbrain), GSE336954 (amygdala, alcohol), GSE277313 (caudate, alcohol),
+  GSE240457 (ventral midbrain, opioids) and PRJNA492904 (midbrain, opioid users 30 v controls 20).
+- **Candidates sent to Screen 3** (UNC, S3-PENDING):
+
+| Record | Cell | Tissue | Donors | Note |
+|---|---|---|---|---|
+| GSE104704 | AD-C | lateral temporal lobe | 12 v 10 | aged controls; candidate INCL |
+| GSE80696 | AD-PATH | nucleus accumbens | 26 | NIA-Reagan scores; STUDYFOCUS (loneliness) |
+| GSE90828 | AD-MCI | plasma miRNA | 23 v 30 | |
+| GSE45596 | AD-C | brain microvessels | about 20 v 20 samples | two-colour arrays; donors in the paper |
+| GSE13850 | SMK-CNC | B cells | 20 v 20 | postmenopausal women |
+| GSE63087 | SMK-CNC | whole-blood miRNA | 138 v 94 samples | codes 1 / 2 / 3 without a legend; two visits |
+| GSE50011 | SMK-CNC | monocytes | 46 v 21 | HIV-positive; codes without a legend |
+| GSE114043 | SMK-EN | serum | pack-year groups | arthritis-risk relatives; repeated visits |
+| GSE329249, GSE328687 | SMK-CF | whole blood (miRNA, mRNA) | about 15 per arm | Japan Tobacco switching study (TOBACCO) |
+| PRJNA949611 | SMK-CNC | whole blood | 39 v 99 | YESNO; chronic-disease cohort; no GEO record |
+
+## 11. Still open before stage 2 closes
+
+1. **Kaggle round 5** (`ROUND` = 5): the Screen 3 harvest of the 34 records without Screen 3 rows (`S3_MODE=append`): the 16 YESNO
+   records, the 11 candidates above and the 7 S1 records. Then their Screen 3 hand decisions and a rebuild.
+2. **The 109 evidence-map records** (2 to 9 donors per arm): a short hand check before the SAP lock. They are eligible (protocol 6.1)
    but low priority.
-4. **Access requests:** a decision on ROSMAP, and a title check of the PEND list for other cohorts with smoking per donor.
-5. **In P3:**
-   - resolve the 101 UNC records;
+3. **Access requests:** a decision on ROSMAP and on the three new candidates (section 8), and a title check of the PEND list for other
+   cohorts with smoking per donor. Two CNGBdb records (CNP0005077, CNP0006908) need a browser check of their sample tables and access.
+4. **In P3:**
+   - resolve the 119 UNC records;
    - check the BANK overlaps with donor tuples and, after download, with expression-based duplicate checks;
    - fix the roles in the SAP.
 
-## 11. Files
+## 12. Files
 
 | File | Content |
 |---|---|

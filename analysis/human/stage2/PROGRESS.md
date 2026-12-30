@@ -325,11 +325,22 @@ Decisions are in `S2_screen2_hand.tsv` (one row per record and cell; regions and
 - **Round 5 prepared, not started:** `S3_MODE=append` in `S3_paper_audit.py`, `round5_queue` in `run_stage2.sh`. `ROUND` stays 4 until
   the hand screening is done, so that one round 5 covers all new records.
 
+## 2026-12-30: hand screening of the 488 records that passed Screen 1 as uncertain
+
+- **94 GEO records:** EXCL 63, LINK 2; sent to Screen 2: UNC 10, S1 6, MAP 13.
+- **390 S2a records and 4 SRA records:** EXCL 205, LINK 178 (141 ArrayExpress copies of excluded GEO series, 37 BioProjects of screened
+  GEO series), PEND 6 (GSA-Human 3, CNGBdb 2, dbGaP 1); sent to Screen 2: UNC 1, S1 1, MAP 3.
+- **New conventions:** Screen 2 decision MAP (evidence map only) and cell S1 (other substance use), in `S2_criteria.md`.
+- **Fixes:** hand decisions now apply to SRA projects, and the SRA rule checks the data kind (3 DNA projects were INCL); 52 duplicate
+  rows removed from `S2_screen1_hand.tsv`; `S3_paper_audit.py` reads NCBI BioProjects (title, description, linked PubMed IDs).
+- **Gate unchanged.** New candidates include GSE80696 (NAc, NIA-Reagan scores, 26 donors), GSE104704 (temporal lobe, 12 v 10) and
+  PRJNA949611 (whole blood, smoking yes / no 39 v 99). New controlled-access candidates: PRJCA068672, PRJNA972172, PRJCA016717.
+- **`ROUND` set to 5:** the Screen 3 harvest of 37 records (34 with flag S3-PENDING).
+
 ## Next
 
 1. Kaggle rounds 1 to 4 are done (`hs2_slot0..9.ipynb`).
-2. Screens 1 to 3 are done for every record with a cohort row; the draft report is `S2_REPORT.md`.
-3. Next in the session: hand screening of the 488 records that wait for it (the 94 GEO records first, then the 390 S2a records and the
-   4 SRA records).
-4. Then Kaggle round 5 (`ROUND` = 5): the Screen 3 harvest of the added records; then their Screen 3 decisions, a rebuild with
+2. Screens 1 and 2 are done for every record; the draft report is `S2_REPORT.md`.
+3. Next: Kaggle round 5 (one notebook is enough), then the Screen 3 decisions of the 34 S3-PENDING records, a rebuild with
    `S2_build.py`, and the final `S2_REPORT.md`.
+4. Later: a short check of the 109 evidence-map records; access decisions (ROSMAP and the new candidates); then P3.
