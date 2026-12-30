@@ -116,3 +116,12 @@ CHECK 6, PROCESSED 3, FPKM-ONLY 1, TARGETED 1.
 - Review items for P3.6 (no automatic removal, protocol 8.2): GSE63060 53 of 326 sex mismatches with values identical to GEO
   (r = 1), so the labels or the arrays themselves; GSE124326 55 of 480 correlation outliers; GSE63061 25; GSE69683 14; GSE19738 9 of
   132 sex mismatches; GSE33000 10 of 624.
+- 2026-12-30, Tier A batch 1, run 3: 5 of 7 done (GSE158699 as PROCESSED-LOG, GSE20686, GSE249477, GSE34198, GSE85426). Slot 0
+  pushed record by record this time. GSE140829: the chip barcode is a comma-separated part of the GEO title; matching on unique
+  tokens (at least 6 characters) added; run 4 redoes it (slot 1 only). GSE221911 moves to batch 2 (count columns IN### have no link
+  in GEO). Status table: `P3_tierA1_status.tsv` (`P3_status.py`). Batch 1: 36 done, 1 to redo, 2 to batch 2 (plus GSE39400).
+- **Decision for the supervisor (data integrity), GSE85426** (INCL, AD-C whole blood, 90 v 90): with the corrected values, XIST
+  and the Y genes split the samples cleanly (XIST v RPS4Y1 r = -0.87), but 58 of 180 GEO sex labels disagree. GEO has no per-sample
+  data tables, so the only link from arrays to labels is the file name in each GEO record; if the sex labels are wrong, the
+  diagnosis labels may be wrong too. Proposal: no D role; sensitivity analysis only, unless the authors confirm the mapping.
+  GSE63060 (53 of 326, AddNeuroMed batch 1) is a milder case of the same question.

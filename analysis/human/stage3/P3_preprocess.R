@@ -77,6 +77,13 @@ match_cols <- function(cols) {  # map matrix columns (sample names in an author 
     nk <- norm(kv); nk[nk == "" | duplicated(nk) | duplicated(nk, fromLast = TRUE)] <- NA
     m <- match(norm(cs), nk); new <- is.na(g) & !is.na(m) & !pheno$geo_accession[m] %in% g; g[new] <- pheno$geo_accession[m[new]]
   }
+  if (any(is.na(g))) for (k in fields) {  # tokens of a field (e.g. a chip barcode inside the title), at least 6 characters, unique
+    tk <- lapply(strsplit(as.character(pheno[[k]]), "[][,;[:space:]()]+"), function(x) unique(norm(x[nchar(x) >= 6])))
+    tab <- table(unlist(tk)); tk <- lapply(tk, function(x) x[x %in% names(tab)[tab == 1]])
+    own <- rep(seq_along(tk), lengths(tk)); key <- unlist(tk); m <- own[match(norm(cs), key)]
+    new <- is.na(g) & !is.na(m); new[new] <- !pheno$geo_accession[m[new]] %in% g; g[new] <- pheno$geo_accession[m[new]]
+    if (any(new)) say("  matched by a token of '", k, "': ", sum(new))
+  }
   for (j in which(is.na(g))) {  # fallback: the column name is a title followed by a suffix (e.g. R15183_merged)
     t <- which(startsWith(norm(cn[j]), norm(pheno$title)) & nchar(norm(pheno$title)) >= 4)
     if (length(t) == 1 && !pheno$geo_accession[t] %in% g) { g[j] <- pheno$geo_accession[t]; say("  matched by prefix: ", cols[j], " -> ", pheno$title[t]) }
@@ -278,7 +285,7 @@ q[, processed_cor := proc_cor[gsm]]
 q[, cor_outlier := median_cor < quantile(median_cor, 0.25) - 3 * IQR(median_cor)]
 if (!is.null(meta)) q <- merge(q, meta, by = "gsm", all.x = TRUE, sort = FALSE)
 ch <- grep("^characteristics", names(pheno), value = TRUE)  # sex as given in the GEO characteristics (fallback for stage-2 gaps)
-gs <- apply(pheno[, ..ch], 1, function(v) { v <- v[grepl("^\\s*(sex|gender)\\s*:", v, ignore.case = TRUE)]; if (length(v)) sub("^[^:]*:\\s*", "", v[1]) else NA })
+gs <- if (!length(ch)) rep(NA_character_, nrow(pheno)) else apply(pheno[, ..ch], 1, function(v) { v <- v[grepl("^\\s*(sex|gender)\\s*:", v, ignore.case = TRUE)]; if (length(v)) sub("^[^:]*:\\s*", "", v[1]) else NA })
 geo_sex <- setNames(toupper(substr(trimws(gs), 1, 1)), pheno$geo_accession)
 if (!"sex" %in% names(q)) q[, sex := NA_character_]
 {  # sex from metadata, then the sex check
