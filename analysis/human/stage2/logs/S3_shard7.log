@@ -1,0 +1,38 @@
+S3 paper audit: 313 records, mode shard
+  1/31 GSE102915: 2 papers, status ok
+/usr/local/lib/python3.13/dist-packages/openpyxl/worksheet/_reader.py:329: UserWarning: Unknown extension is not supported and will be removed
+  warn(msg)
+  2/31 E-MTAB-5423: 1 papers, status ok
+  3/31 GSE122438: 1 papers, status ok
+  4/31 GSE133298: 1 papers, status ok
+  5/31 E-MTAB-13006: 1 papers, status ok
+       31 s  ok                                       https://pmc-oa-opendata.s3.amazonaws.com/PMC7644053.2/mmc3.xlsx
+  6/31 GSE148822: 1 papers, status ok
+  7/31 GSE158699: 2 papers, status ok
+  8/31 GSE164332: 1 papers, status ok
+       48 s  ok                                       .nlm.nih.gov/geo/series/GSE173nnn/GSE173955/suppl/GSE173955_Table_2_known_transcripts.xlsx
+  9/31 GSE173955: 1 papers, status ok
+  10/31 GSE181741: 1 papers, status ok
+  11/31 E-GEOD-63060: 1 papers, status ok
+  12/31 GSE19738: 1 papers, status ok
+  13/31 GSE18312: 2 papers, status ok
+  14/31 GSE207821: 1 papers, status ok
+       37 s  ok                                       https://pmc-oa-opendata.s3.amazonaws.com/PMC7644053.2/mmc8.pdf
+  15/31 GSE221911: 2 papers, status ok
+  16/31 GSE231922: 1 papers, status ok
+  17/31 GSE138974: 1 papers, status ok
+  18/31 GSE255952: 1 papers, status ok
+  19/31 GSE278723: 1 papers, status ok
+  20/31 GSE26972: 1 papers, status ok
+  21/31 GSE243292: 2 papers, status ok
+  22/31 GSE30945: 2 papers, status ok
+  23/31 GSE350859: 0 papers, status ok
+  24/31 GSE44456: 1 papers, status ok
+  25/31 GSE32645: 2 papers, status ok
+  26/31 GSE52319: 1 papers, status ok
+  27/31 GSE297551: 1 papers, status ok
+  28/31 GSE95587: 1 papers, status ok
+  29/31 GSE113524: 1 papers, status ok
+  30/31 GSE57152: 1 papers, status ok
+  31/31 GSE68559: 2 papers, status ok
+shard 7 of 10: 31 records written
