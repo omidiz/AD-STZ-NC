@@ -1,0 +1,134 @@
+gsm	title	platform_id	source_name_ch1	matrix_file
+GSM4188623	RD-1	GPL18573	Entorhinal cortex	GSE140841_series_matrix.txt.gz
+GSM4188624	RD-2	GPL18573	Entorhinal cortex	GSE140841_series_matrix.txt.gz
+GSM4188625	RD-3	GPL18573	BA9	GSE140841_series_matrix.txt.gz
+GSM4188626	RD-4	GPL18573	Entorhinal cortex	GSE140841_series_matrix.txt.gz
+GSM4188627	RD-5	GPL18573	Entorhinal cortex	GSE140841_series_matrix.txt.gz
+GSM4188628	RD-6	GPL18573	Entorhinal cortex	GSE140841_series_matrix.txt.gz
+GSM4188629	RD-7	GPL18573	Entorhinal cortex	GSE140841_series_matrix.txt.gz
+GSM4188630	RD-8	GPL18573	Entorhinal cortex	GSE140841_series_matrix.txt.gz
+GSM4188631	RD-9	GPL18573	Entorhinal cortex	GSE140841_series_matrix.txt.gz
+GSM4188632	RD-10	GPL18573	Entorhinal cortex	GSE140841_series_matrix.txt.gz
+GSM4188633	RD-11	GPL18573	BA9	GSE140841_series_matrix.txt.gz
+GSM4188634	RD-12	GPL18573	BA9	GSE140841_series_matrix.txt.gz
+GSM4188635	RD-13	GPL18573	BA9	GSE140841_series_matrix.txt.gz
+GSM4188636	RD-14	GPL18573	Entorhinal cortex	GSE140841_series_matrix.txt.gz
+GSM4188637	RD-15	GPL18573	Entorhinal cortex	GSE140841_series_matrix.txt.gz
+GSM4188638	RD-16	GPL18573	BA9	GSE140841_series_matrix.txt.gz
+GSM4188639	RD-17	GPL18573	BA9	GSE140841_series_matrix.txt.gz
+GSM4188640	RD-18	GPL18573	Entorhinal cortex	GSE140841_series_matrix.txt.gz
+GSM4188641	RD-19	GPL18573	Entorhinal cortex	GSE140841_series_matrix.txt.gz
+GSM4188642	RD-20	GPL18573	BA9	GSE140841_series_matrix.txt.gz
+GSM4188643	RD-21	GPL18573	Entorhinal cortex	GSE140841_series_matrix.txt.gz
+GSM4188644	RD-22	GPL18573	BA9	GSE140841_series_matrix.txt.gz
+GSM4188645	RD-23	GPL18573	BA9	GSE140841_series_matrix.txt.gz
+GSM4188646	RD-24	GPL18573	BA9	GSE140841_series_matrix.txt.gz
+GSM4188647	RD-25	GPL18573	BA9	GSE140841_series_matrix.txt.gz
+GSM4188648	RD-26	GPL18573	BA9	GSE140841_series_matrix.txt.gz
+GSM4188649	RD-27	GPL18573	Entorhinal cortex	GSE140841_series_matrix.txt.gz
+GSM4188650	RD-28	GPL18573	Entorhinal cortex	GSE140841_series_matrix.txt.gz
+GSM4188651	RD-29	GPL18573	Entorhinal cortex	GSE140841_series_matrix.txt.gz
+GSM4188652	RD-30	GPL18573	Entorhinal cortex	GSE140841_series_matrix.txt.gz
+GSM4188653	RD-31	GPL18573	Entorhinal cortex	GSE140841_series_matrix.txt.gz
+GSM4188654	RD-32	GPL18573	BA9	GSE140841_series_matrix.txt.gz
+GSM4188655	RD-33	GPL18573	Entorhinal cortex	GSE140841_series_matrix.txt.gz
+GSM4188656	RD-34	GPL18573	BA9	GSE140841_series_matrix.txt.gz
+GSM4188657	RD-35	GPL18573	BA9	GSE140841_series_matrix.txt.gz
+GSM4188658	RD-36	GPL18573	BA9	GSE140841_series_matrix.txt.gz
+GSM4188659	RD-37	GPL18573	BA9	GSE140841_series_matrix.txt.gz
+GSM4188660	RD-38	GPL18573	Entorhinal cortex	GSE140841_series_matrix.txt.gz
+GSM4188661	RD-39	GPL18573	BA9	GSE140841_series_matrix.txt.gz
+GSM4188662	RD-40	GPL18573	Entorhinal cortex	GSE140841_series_matrix.txt.gz
+GSM4188663	RD-41	GPL18573	BA9	GSE140841_series_matrix.txt.gz
+GSM4188664	RD-42	GPL18573	BA9	GSE140841_series_matrix.txt.gz
+GSM4188665	RD-43	GPL18573	BA9	GSE140841_series_matrix.txt.gz
+GSM4188666	RD-44	GPL18573	Entorhinal cortex	GSE140841_series_matrix.txt.gz
+GSM4188667	RD-45	GPL18573	Entorhinal cortex	GSE140841_series_matrix.txt.gz
+GSM4188668	RD-46	GPL18573	Entorhinal cortex	GSE140841_series_matrix.txt.gz
+GSM4188669	RD-47	GPL18573	Entorhinal cortex	GSE140841_series_matrix.txt.gz
+GSM4188670	RD-48	GPL18573	Entorhinal cortex	GSE140841_series_matrix.txt.gz
+GSM4188671	RD-49	GPL18573	Entorhinal cortex	GSE140841_series_matrix.txt.gz
+GSM4188672	RD-50	GPL18573	BA9	GSE140841_series_matrix.txt.gz
+GSM4188673	RD-51	GPL18573	BA9	GSE140841_series_matrix.txt.gz
+GSM4188674	RD-52	GPL18573	BA9	GSE140841_series_matrix.txt.gz
+GSM4188675	RD-53	GPL18573	Entorhinal cortex	GSE140841_series_matrix.txt.gz
+GSM4188676	RD-54	GPL18573	Entorhinal cortex	GSE140841_series_matrix.txt.gz
+GSM4188677	RD-55	GPL18573	BA9	GSE140841_series_matrix.txt.gz
+GSM4188678	RD-56	GPL18573	Entorhinal cortex	GSE140841_series_matrix.txt.gz
+GSM4188679	RD-57	GPL18573	BA9	GSE140841_series_matrix.txt.gz
+GSM4188680	RD-58	GPL18573	Entorhinal cortex	GSE140841_series_matrix.txt.gz
+GSM4188681	RD-59	GPL18573	BA9	GSE140841_series_matrix.txt.gz
+GSM4188682	RD-60	GPL18573	BA9	GSE140841_series_matrix.txt.gz
+GSM4188683	RD-61	GPL18573	BA9	GSE140841_series_matrix.txt.gz
+GSM4188684	RD-62	GPL18573	Entorhinal cortex	GSE140841_series_matrix.txt.gz
+GSM4188685	RD-63	GPL18573	Entorhinal cortex	GSE140841_series_matrix.txt.gz
+GSM4188686	RD-64	GPL18573	BA9	GSE140841_series_matrix.txt.gz
+GSM4188687	RD-65	GPL18573	BA9	GSE140841_series_matrix.txt.gz
+GSM4188688	RD-66	GPL18573	BA9	GSE140841_series_matrix.txt.gz
+GSM4188689	RD-67	GPL18573	Entorhinal cortex	GSE140841_series_matrix.txt.gz
+GSM4188690	RD-68	GPL18573	BA9	GSE140841_series_matrix.txt.gz
+GSM4188691	RD-69	GPL18573	Entorhinal cortex	GSE140841_series_matrix.txt.gz
+GSM4188692	RD-70	GPL18573	Entorhinal cortex	GSE140841_series_matrix.txt.gz
+GSM4188693	RD-71	GPL18573	BA9	GSE140841_series_matrix.txt.gz
+GSM4188694	RD-72	GPL18573	BA9	GSE140841_series_matrix.txt.gz
+GSM4188695	RD-73	GPL18573	BA9	GSE140841_series_matrix.txt.gz
+GSM4188696	RD-74	GPL18573	Entorhinal cortex	GSE140841_series_matrix.txt.gz
+GSM4188697	RD-75	GPL18573	BA9	GSE140841_series_matrix.txt.gz
+GSM4188698	RD-76	GPL18573	Entorhinal cortex	GSE140841_series_matrix.txt.gz
+GSM4188699	RD-77	GPL18573	BA9	GSE140841_series_matrix.txt.gz
+GSM4188700	RD-78	GPL18573	Entorhinal cortex	GSE140841_series_matrix.txt.gz
+GSM4188701	RD-79	GPL18573	BA9	GSE140841_series_matrix.txt.gz
+GSM4188702	RD-80	GPL18573	Entorhinal cortex	GSE140841_series_matrix.txt.gz
+GSM4188703	RD-81	GPL18573	BA9	GSE140841_series_matrix.txt.gz
+GSM4188704	RD-82	GPL18573	Entorhinal cortex	GSE140841_series_matrix.txt.gz
+GSM4188705	RD-83	GPL18573	BA9	GSE140841_series_matrix.txt.gz
+GSM4188706	RD-84	GPL18573	Entorhinal cortex	GSE140841_series_matrix.txt.gz
+GSM4188707	RD-85	GPL18573	Entorhinal cortex	GSE140841_series_matrix.txt.gz
+GSM4188708	RD-86	GPL18573	BA9	GSE140841_series_matrix.txt.gz
+GSM4188709	RD-87	GPL18573	BA9	GSE140841_series_matrix.txt.gz
+GSM4188710	RD-88	GPL18573	Entorhinal cortex	GSE140841_series_matrix.txt.gz
+GSM4188711	RD-89	GPL18573	BA9	GSE140841_series_matrix.txt.gz
+GSM4188712	RD-90	GPL18573	BA9	GSE140841_series_matrix.txt.gz
+GSM4188713	RD-91	GPL18573	Entorhinal cortex	GSE140841_series_matrix.txt.gz
+GSM4188714	RD-92	GPL18573	Entorhinal cortex	GSE140841_series_matrix.txt.gz
+GSM4188715	RD-93	GPL18573	Entorhinal cortex	GSE140841_series_matrix.txt.gz
+GSM4188716	RD-94	GPL18573	BA9	GSE140841_series_matrix.txt.gz
+GSM4188717	RD-95	GPL18573	BA9	GSE140841_series_matrix.txt.gz
+GSM4188718	RD-96	GPL18573	BA9	GSE140841_series_matrix.txt.gz
+GSM4188719	RD-97	GPL18573	BA9	GSE140841_series_matrix.txt.gz
+GSM4188720	RD-98	GPL18573	BA9	GSE140841_series_matrix.txt.gz
+GSM4188721	RD-99	GPL18573	BA9	GSE140841_series_matrix.txt.gz
+GSM4188722	RD-100	GPL18573	Entorhinal cortex	GSE140841_series_matrix.txt.gz
+GSM4188723	RD-101	GPL18573	Entorhinal cortex	GSE140841_series_matrix.txt.gz
+GSM4188724	RD-102	GPL18573	BA9	GSE140841_series_matrix.txt.gz
+GSM4188725	RD-103	GPL18573	BA9	GSE140841_series_matrix.txt.gz
+GSM4188726	RD-104	GPL18573	Entorhinal cortex	GSE140841_series_matrix.txt.gz
+GSM4188727	RD-105	GPL18573	BA9	GSE140841_series_matrix.txt.gz
+GSM4188728	RD-106	GPL18573	Entorhinal cortex	GSE140841_series_matrix.txt.gz
+GSM4188729	RD-107	GPL18573	BA9	GSE140841_series_matrix.txt.gz
+GSM4188730	RD-108	GPL18573	BA9	GSE140841_series_matrix.txt.gz
+GSM4188731	RD-109	GPL18573	Entorhinal cortex	GSE140841_series_matrix.txt.gz
+GSM4188732	RD-110	GPL18573	BA9	GSE140841_series_matrix.txt.gz
+GSM4188733	RD-111	GPL18573	Entorhinal cortex	GSE140841_series_matrix.txt.gz
+GSM4188734	RD-112	GPL18573	BA9	GSE140841_series_matrix.txt.gz
+GSM4188735	RD-113	GPL18573	Entorhinal cortex	GSE140841_series_matrix.txt.gz
+GSM4188736	RD-114	GPL18573	BA9	GSE140841_series_matrix.txt.gz
+GSM4188737	RD-115	GPL18573	Entorhinal cortex	GSE140841_series_matrix.txt.gz
+GSM4188738	RD-116	GPL18573	BA9	GSE140841_series_matrix.txt.gz
+GSM4188739	RD-117	GPL18573	BA9	GSE140841_series_matrix.txt.gz
+GSM4188740	RD-118	GPL18573	Entorhinal cortex	GSE140841_series_matrix.txt.gz
+GSM4188741	RD-119	GPL18573	Entorhinal cortex	GSE140841_series_matrix.txt.gz
+GSM4188742	RD-120	GPL18573	Entorhinal cortex	GSE140841_series_matrix.txt.gz
+GSM4188743	RD-121	GPL18573	BA9	GSE140841_series_matrix.txt.gz
+GSM4188744	RD-122	GPL18573	Entorhinal cortex	GSE140841_series_matrix.txt.gz
+GSM4188745	RD-123	GPL18573	BA9	GSE140841_series_matrix.txt.gz
+GSM4188746	RD-124	GPL18573	BA9	GSE140841_series_matrix.txt.gz
+GSM4188747	RD-125	GPL18573	Entorhinal cortex	GSE140841_series_matrix.txt.gz
+GSM4188748	RD-126	GPL18573	Entorhinal cortex	GSE140841_series_matrix.txt.gz
+GSM4188749	RD-127	GPL18573	BA9	GSE140841_series_matrix.txt.gz
+GSM4188750	RD-128	GPL18573	Entorhinal cortex	GSE140841_series_matrix.txt.gz
+GSM4188751	RD-129	GPL18573	superior frontal gyrus	GSE140841_series_matrix.txt.gz
+GSM4188752	RD-130	GPL18573	medial frontal gyrus	GSE140841_series_matrix.txt.gz
+GSM4188753	RD-131	GPL18573	medial frontal gyrus	GSE140841_series_matrix.txt.gz
+GSM4188754	RD-132	GPL18573	hippocampus	GSE140841_series_matrix.txt.gz
+GSM4188755	RD-133	GPL18573	superior frontal gyrus	GSE140841_series_matrix.txt.gz

@@ -1,0 +1,16 @@
+GSE140841 method kallisto (2026-12-30 17:13:26 UTC) 
+series matrix: 1 file(s), 133 samples; platforms GPL18573 
+RAW.tar: 133 files; types tsv.gz 
+kallisto files: 133 
+kallisto est_counts summed to genes (tximport, Ensembl 112 map; non-integer counts expected): 35175 genes x 133 samples 
+series matrix holds no value table (or not used) 
+features with a symbol: 25518 of 35175 
+no XIST probe: sex from the Y genes alone (2 clusters); separation 10.4 pooled SD 
+sex check: metadata sex for 133 samples; mismatches 0 
+PCA on the 2000 most variable features (label-free): variance explained PC1-5 24.5 9 5.2 3.7 2.8 % 
+correlation outliers (flag only, no removal): 4 
+panel blood: genes found 6; median score -0.01 
+panel brain: genes found 6; median score 0.12 
+panel choroid_plexus: genes found 8; median score -0.11 
+panel ieg: genes found 11; median score 0.03 
+written: 35175 features x 133 samples (counts) 
