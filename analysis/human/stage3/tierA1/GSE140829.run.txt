@@ -1,7 +1,7 @@
   get GSE140829_raw_data.txt.gz
   get GSE140829_series_matrix.txt.gz
 GSE140829: 2 files
-GSE140829 method illumina_neqc (2026-12-30 16:09:00 UTC) 
+GSE140829 method illumina_neqc (2026-12-30 16:40:12 UTC) 
 series matrix: 1 file(s), 587 samples; platforms GPL15988 
 --- GSE140829_raw_data.txt.gz (326.9 MB): first lines 
   PROBE_ID	SYMBOL	SEARCH_KEY	ILMN_GENE	CHROMOSOME	DEFINITION	SYNONYMS	TRANSCRIPT	SOURCE_REFERENCE_ID	REFSEQ_ID	UNIGENE_ID	ACCESSION	SOURCE	5872617031_A.AVG_SIGNAL	5872617031_A.DETECTION PVAL	5872617031_A.BEAD_STDERR	5872617031_A.AVG_NBEADS	5872617031_C.AVG_SIGNAL	5872617031_C.DETECTION PVAL	5872617031_C.BEAD_STDERR	5872617031_C.AVG_NBEADS	5872617031_E.AVG_SIGNAL	5872617031_E.DETECTION PVAL	587261703 
@@ -11,7 +11,18 @@ file columns: 2361; id column 'PROBE_ID'; numeric 2348 (detection 587, values 58
 rows with missing values dropped: 222 of 47231 
 Note: inferring mean and variance of negative control probe intensities from the detection p-values.
 neqc (normexp with detection p-values, quantile, log2) 
-columns matched to GSM: 0 of 587; unmatched e.g. 5872617031_A.AVG_SIGNAL, 5872617031_C.AVG_SIGNAL, 5872617031_E.AVG_SIGNAL, 5872641011_B.AVG_SIGNAL, 5872641011_D.AVG_SIGNAL 
-Error in match_cols(colnames(E)) : 
-  no column matched a GSM: read the sample names by hand
-Execution halted
+  matched by a token of 'title': 587 
+columns matched to GSM: 587 of 587 
+series-matrix values: no shared features or samples (0, 587) 
+GPL15988: symbols from column 'GENE SYMBOL' (33135 of 47322 rows) 
+Illumina probe ids, but the platform table is not by probe: symbols from GPL10558 (HumanHT-12 v4, ILMN ids) 
+GPL10558: symbols from column 'ILMN_Gene' (47323 of 48107 rows) 
+features with a symbol: 47009 of 47009 
+sex check: metadata sex for 587 samples; mismatches 3 
+PCA on the 2000 most variable features (label-free): variance explained PC1-5 26.5 11 8.6 5.1 3.2 % 
+correlation outliers (flag only, no removal): 6 
+panel blood: genes found 11; median score 0.01 
+panel brain: genes found 12; median score -0.02 
+panel choroid_plexus: genes found 16; median score -0.02 
+panel ieg: genes found 13; median score -0.01 
+written: 47009 features x 587 samples (log2) 
