@@ -1,0 +1,44 @@
+S3 paper audit: 313 records, mode shard
+  1/32 E-GEOD-1297: 1 papers, status ok
+  2/32 E-MTAB-14179: 0 papers, status ok
+  3/32 GSE106241: 1 papers, status ok
+  4/32 GSE118553: 1 papers, status ok
+  5/32 E-MTAB-11103: 1 papers, status ok
+  6/32 E-MTAB-6555: 1 papers, status ok
+  7/32 GSE135304: 1 papers, status ok
+  8/32 GSE140831: 2 papers, status ok
+  9/32 GSE15289: 1 papers, status ok
+  10/32 GSE167494: 1 papers, status ok
+  11/32 GSE177034: 1 papers, status ok
+  12/32 GSE18723: 1 papers, status ok
+/usr/local/lib/python3.13/dist-packages/openpyxl/styles/stylesheet.py:237: UserWarning: Workbook contains no default style, apply openpyxl's default
+  warn("Workbook contains no default style, apply openpyxl's default")
+  13/32 GSE181981: 1 papers, status ok
+  14/32 GSE20189: 1 papers, status ok
+  15/32 GSE222495: 1 papers, status ok
+  16/32 GSE125583: 1 papers, status ok
+  17/32 GSE233279: 1 papers, status ok
+  18/32 GSE160936: 1 papers, status ok
+  19/32 GSE27272: 1 papers, status ok
+  20/32 GSE248417: 1 papers, status ok
+  21/32 GSE303823: 1 papers, status ok
+/usr/local/lib/python3.13/dist-packages/openpyxl/reader/workbook.py:84: UserWarning: File contains an invalid specification for 0. This will be removed
+  warn(msg)
+  22/32 GSE284141: 2 papers, status ok
+  23/32 GSE313307: 1 papers, status ok
+  24/32 GSE33000: 1 papers, status ok
+  25/32 GSE352464: 1 papers, status ok
+  26/32 GSE44771: 1 papers, status ok
+/usr/local/lib/python3.13/dist-packages/openpyxl/worksheet/_reader.py:329: UserWarning: Unknown extension is not supported and will be removed
+  warn(msg)
+  27/32 GSE63060: 1 papers, status ok
+  28/32 GSE71220: 2 papers, status ok
+/usr/local/lib/python3.13/dist-packages/openpyxl/worksheet/_reader.py:329: UserWarning: Unknown extension is not supported and will be removed
+  warn(msg)
+  29/32 GSE97760: 1 papers, status ok
+  30/32 GSE261775: 1 papers, status ok
+/usr/local/lib/python3.13/dist-packages/openpyxl/worksheet/_reader.py:329: UserWarning: Unknown extension is not supported and will be removed
+  warn(msg)
+  31/32 GSE214979: 2 papers, status ok
+  32/32 GSE53697: 1 papers, status ok
+shard 0 of 10: 32 records written
