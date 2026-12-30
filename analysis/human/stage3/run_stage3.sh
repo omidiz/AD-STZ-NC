@@ -31,7 +31,9 @@ upload() {  # upload <file>: replace the asset of the same name
 }
 
 step "environment"
-P3_ENV_LOG=$T/env/p3_env_explicit.txt source $T/p3_env.sh || exit 1
+P3_ENV_LOG=$T/env/p3_env_explicit.txt source $T/p3_env.sh > $T/env/p3_env_log.txt 2>&1; st=$?; cat $T/env/p3_env_log.txt
+cp /kaggle/temp/mm/preprocessCore_build_*.log $T/env/ 2>/dev/null
+[ $st -ne 0 ] && { push "Human stage 3 (Kaggle): $ROLE environment failed (logs)" $T/env; echo "STAGE 3 $ROLE STOPPED: environment"; exit 1; }
 one() {  # one <id> <method> <files>
   local id=$1 m=$2 f=$3 d=$RAW/$1
   rm -f "$OUT/$id".* "$OUT/${id}"_*  # a re-run replaces the outputs of the record
