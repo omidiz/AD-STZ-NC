@@ -337,10 +337,19 @@ Decisions are in `S2_screen2_hand.tsv` (one row per record and cell; regions and
   PRJNA949611 (whole blood, smoking yes / no 39 v 99). New controlled-access candidates: PRJCA068672, PRJNA972172, PRJCA016717.
 - **`ROUND` set to 5:** the Screen 3 harvest of 37 records (34 with flag S3-PENDING).
 
+## 2026-12-30: round 5 done and Screen 3 of the added records
+
+- Round 5 (one notebook, about 3 minutes) harvested papers for 37 records; 13 records with HTTP 500 errors were retried in the session.
+- Screen 3 decisions in `S3_hand_build.py` (cell map synced): INCL GSE104704, GSE80696, GSE90828, GSE63087 (SMK-CN miRNA 47 v 69, codes
+  resolved from the paper), GSE50011 (SMK-CN 18 v 21, HIV), GSE68526 (SMK-EN), GSE329249 / GSE328687 (SMK-INT, Japan Tobacco),
+  PRJNA949611 (SMK-CNC 39 v 99) and 3 S1 controls; CHASRS, GSE79092 and GSE87656 moved to SMK-EN; GSE94138 and GSE75511 to MAP.
+- Totals: 93 INCL and 105 UNC records; 27 smoking and 50 AD independence groups. Gate: whole-blood miRNA rises to Level 2; the rest is
+  unchanged.
+- GSE63087's TOBACCO match was false (a cited author named Gallaher).
+
 ## Next
 
-1. Kaggle rounds 1 to 4 are done (`hs2_slot0..9.ipynb`).
-2. Screens 1 and 2 are done for every record; the draft report is `S2_REPORT.md`.
-3. Next: Kaggle round 5 (one notebook is enough), then the Screen 3 decisions of the 34 S3-PENDING records, a rebuild with
-   `S2_build.py`, and the final `S2_REPORT.md`.
-4. Later: a short check of the 109 evidence-map records; access decisions (ROSMAP and the new candidates); then P3.
+1. Screens 1 to 3 are complete; `S2_REPORT.md` is up to date (draft).
+2. Before stage 2 closes: a short check of the 109 evidence-map records, and the access decisions (ROSMAP; PRJCA068672, PRJNA972172,
+   PRJCA016717; the two CNGBdb records).
+3. Then P3: resolve the 105 UNC records, check the BANK overlaps, and fix the roles in the SAP.

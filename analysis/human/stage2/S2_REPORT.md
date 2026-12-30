@@ -3,22 +3,22 @@
 Protocol: `protocol_ND-AD` v1.6 (sections 5.3, 5.4, 6, 7 and 14). Criteria: `S2_criteria.md` v1.1. Date: 2026-12-30.
 Metadata only: no expression values were opened at any step of stage 2.
 
-**Status: draft.** Screens 1 and 2 are done for every record, including the hand screening of the 488 records that passed Screen 1
-as "uncertain" (section 10). The inventory is not final yet: 34 records sent on to Screen 3 (flag S3-PENDING) wait for their paper
-harvest (Kaggle round 5), then their Screen 3 hand decisions (section 11).
+**Status: draft, screens complete.** Screens 1 to 3 are done for every record, including the hand screening of the 488 records that
+passed Screen 1 as "uncertain" (section 10) and the Screen 3 of the 34 records added on 2026-12-30 (Kaggle round 5). What is left
+before stage 2 closes is listed in section 11.
 
-The hand screening did not change the gate (section 5). It added candidates, the most useful being GSE80696: nucleus accumbens with
-NIA-Reagan AD scores for 26 donors.
+The hand screening and its Screen 3 changed the gate in one place: whole-blood miRNA is now Level 2 (GSE63087). They also added
+GSE80696, an AD pathology cohort in the nucleus accumbens (NIA-Reagan scores for 26 donors).
 
 ## 1. Summary
 
 - **Records:**
   - 36228 unique dataset records were screened, from 22 search routes.
-  - 81 records are included (INCL) and 119 are uncertain (UNC; 34 of them wait for Screen 3).
-  - The included records form 22 independent smoking groups and 47 independent AD groups.
+  - 93 records are included (INCL) and 105 are uncertain (UNC).
+  - The included records form 27 independent smoking groups and 50 independent AD groups.
   - 482 controlled-access records (dbGaP, EGA, Synapse, GSA-Human, CNGBdb) are listed for access requests.
 - **Gate (protocol 5.3), bulk mRNA, counted in independence groups:**
-  - **Whole blood: Level 2.** 12 independent smoking groups (current v never or non-current) and 5 AD groups. Level 2 holds for
+  - **Whole blood: Level 2.** 13 independent smoking groups (current v never or non-current) and 5 AD groups. Level 2 holds for
     current v never alone too.
   - **DLPFC (BA9/46): Level 2.** Smoking: GSE30272 (BrainCloud) and GSE253155 (LIBD). AD: HBTRC, GSE140841 and MSBB. With current v
     never alone it is Level 1, because GSE253155 is current v non-current. A possible donor overlap between BrainCloud and LIBD must be
@@ -27,7 +27,7 @@ NIA-Reagan AD scores for 26 donors.
   - **CD4 and CD8 T cells: Level 1.** AD has only one cohort (GSE153104, memory T cells).
   - **Below Level 1:** every other brain region, including the nucleus accumbens. There the smoking side is strong (LIBD, 50 v 171), but
     AD has only MSBB with 13 controls. A second AD candidate was found by the hand screening: GSE80696 (Rush, 26 donors with NIA-Reagan
-    scores 1 / 2 / 3 in 3 / 14 / 9, AD-PATH, UNC; a loneliness study, STUDYFOCUS).
+    scores 1 / 2 / 3 in 3 / 14 / 9, AD-PATH, INCL; a loneliness study, STUDYFOCUS). AD-PATH does not count for the AD-C gate.
 - **No AD cohort has smoking per donor** in open data: not in GEO / ArrayExpress fields, not in open papers, not in supplementary tables.
   So the joint smoking and AD analysis is cross-cohort in the same tissue (F1 and F2 overlap of two signatures). The alternative is
   controlled-access cohorts with smoking per donor.
@@ -61,12 +61,12 @@ Diagram: `S2_prisma.svg`. Counts: `S2_prisma.tsv` (sheet PRISMA of the workbook)
 | Linked to another record (LINK; mostly copies and BioProjects of GEO series) | 181 |
 | Controlled access, sought but not retrieved (PEND) | 482 (dbGaP 233, EGA 176, Synapse 67, GSA-Human 3, CNGBdb 2, dbGaP through a BioProject 1) |
 | **Passed to Screen 2** | **353** (INCL 302, UNC 51) |
-| Evidence map only: cohorts of 2 to 9 donors per arm, not hand-reviewed / hand-reviewed (MAP) | 109 / 16 |
+| Evidence map only: cohorts of 2 to 9 donors per arm, not hand-reviewed / hand-reviewed (MAP) | 109 / 18 |
 | Screen 2 hand review: LINK / EXCL / duplicate | 25 / 2 / 1 |
-| **Assessed at Screen 3** | **200** (Screen 2 INCL 82, UNC 117; added by hand 1) |
+| **Assessed at Screen 3** | **198** (Screen 2 INCL 82, UNC 115; added by hand 1) |
 | Excluded at Screen 3 | 0 |
-| **Included (INCL)** | **81** records |
-| Uncertain (UNC, to resolve in P3; 34 wait for the Screen 3 harvest) | 119 records |
+| **Included (INCL)** | **93** records (3 of them S1 controls) |
+| Uncertain (UNC, to resolve in P3) | 105 records |
 
 ## 4. Inventory (records, then independence groups)
 
@@ -74,17 +74,18 @@ Bulk mRNA unless stated. INCL / UNC.
 
 | Contrast | Brain | Blood | miRNA (M1) |
 |---|---|---|---|
-| SMK-CN (current v never) | 1 (1) / 11 (2) | 9 (9) / 7 (6) | blood 1 / 2; brain 0 / 1 |
-| SMK-CNC (current v non-current) | 2 (1) / 5 (5) | 8 (7) / 27 (27) | blood 1 / 5 |
-| SMK-CF (current v former) | — | 3 (2) / 2 (2) | blood 0 / 1 |
-| SMK-EN (ever v never) | — | 1 (1) / 8 (8); serum (extracellular RNA) 0 / 1 | blood 0 / 4 |
-| AD-C (AD v controls) | 24 (22) / 6 (6) | 8 (8) / 4 (4) | blood 8 / 2; brain 2 / 2 |
-| AD-MCI | — | 1 (1) / 0 | blood 1 / 1 |
-| AD-PATH (pathology stage) | 5 (5) / 2 (2) | — | — |
+| SMK-CN (current v never) | 1 (1) / 11 (2) | 10 (10) / 7 (6) | blood 2 / 2; brain 0 / 1 |
+| SMK-CNC (current v non-current) | 2 (1) / 5 (5) | 9 (8) / 18 (18) | blood 1 / 4 |
+| SMK-CF (current v former) | — | 3 (2) / 1 (1) | — |
+| SMK-EN (ever v never) | — | 2 (2) / 12 (12); serum (extracellular RNA) 0 / 1 | blood 0 / 4 |
+| SMK-INT (cessation trial) | — | 1 (1) / 0 | blood 1 / 0 |
+| AD-C (AD v controls) | 25 (23) / 5 (5) | 8 (8) / 4 (4) | blood 8 / 2; brain 2 / 2 |
+| AD-MCI | — | 1 (1) / 0 | blood 2 / 0 |
+| AD-PATH (pathology stage) | 6 (6) / 1 (1) | — | — |
 
 Single-cell AD brain records (7 UNC, 2 AD-PATH) are a cell-type reference (protocol 6.2). Sorted or micro-dissected brain fractions
 (5 AD-C UNC, with the brain microvessels of GSE45596) are kept apart from bulk tissue. The 7 other-substance-use records of the hand
-screening (cell S1: alcohol, cocaine, opioids) are specificity controls and are not counted here.
+screening (cell S1: alcohol, cocaine, opioids; 3 INCL, 4 UNC) are specificity controls and are not counted here.
 
 ## 5. Gate (protocol 5.3)
 
@@ -94,22 +95,23 @@ Full table: `S2_gate.tsv`.
 
 | Tissue | Smoking groups: INCL / clean ≥ 20 / with UNC | AD-C groups: INCL / clean ≥ 20 | Level | SMK-CN only |
 |---|---|---|---|---|
-| Whole blood | 12 / 7 / 33 | 5 / 4 | **Level 2** | Level 2 |
+| Whole blood | 13 / 7 / 28 | 5 / 4 | **Level 2** | Level 2 |
 | DLPFC (BA9/46) | 2 / 1 / 5 | 3 / 2 | **Level 2** | Level 1 |
-| PBMC | 1 / 1 / 9 | 3 / 2 | **Level 1** | below Level 1 |
+| PBMC | 1 / 1 / 8 | 3 / 2 | **Level 1** | below Level 1 |
 | CD4 T cells | 3 / 2 / 4 | 1 / 1 | **Level 1** | Level 1 |
 | CD8 T cells | 3 / 2 / 4 | 1 / 1 | **Level 1** | Level 1 |
 | Nucleus accumbens | 1 / 1 / 6 | 1 / 0 | below Level 1 | below Level 1 |
 | Frontal cortex, other or unstated subregion | 0 / 0 / 2 | 7 / 3 | below Level 1 | below Level 1 |
 | Hippocampus | 0 / 0 / 4 | 5 / 0 | below Level 1 | below Level 1 |
-| Temporal cortex | 0 / 0 / 1 | 10 / 5 | below Level 1 | below Level 1 |
+| Temporal cortex | 0 / 0 / 1 | 11 / 5 | below Level 1 | below Level 1 |
 | Cerebellum | 0 / 0 / 2 | 3 / 2 | below Level 1 | below Level 1 |
 
 **miRNA (M1):**
 
-- whole blood: Level 1 (GSE223043 v GSE248422 and GSE46579);
+- whole blood: **Level 2** (smoking: GSE223043 and GSE63087, the Beijing truck-driver study with 47 current v 69 never smokers;
+  AD: GSE248422 and GSE46579). With current v never alone it is Level 1;
 - plasma and serum: below Level 1 until the UNC records are resolved;
-- the largest candidate is GSE117064: serum, 288 v 1324, YESNO, Screen 3 pending.
+- the largest candidate is GSE117064: serum, 288 v 1324, YESNO; its paper is not open, so current v ever smoking is not known.
 
 **Notes.**
 
@@ -137,12 +139,15 @@ Full table: `S2_gate.tsv`.
 | Cell | D | T | R |
 |---|---|---|---|
 | SMK-CN whole blood | PMI cohorts (E-MTAB-5278/5279, TOBACCO), GSE47415, GSE20686\*, GSE87650\* | E-MTAB-12751, GSE20189\* | GSE68549 |
-| SMK-CNC whole blood | GSE15289, GSE23323 | CEDAR (E-MTAB-6666), GSE27272 | GSE305086 |
+| SMK-CNC whole blood | GSE15289, GSE23323, GSE305086 | CEDAR (E-MTAB-6666), PRJNA949611\* | GSE27272 |
 | AD-C whole blood | GSE140829, GSE85426 | AddNeuroMed (GSE63061), GSE249477 | GSE352256 |
 | SMK-CN DLPFC | GSE30272 | — | — |
 | SMK-CNC DLPFC | GSE253155\* | — | — |
 | AD-C DLPFC | HBTRC (GSE33000), MSBB (GSE84422) | GSE140841 | — |
 | SMK-CNC PBMC | GSE55962 | — | — |
+| SMK-CN whole-blood miRNA | GSE63087\* | — | — |
+| SMK-CNC whole-blood miRNA | GSE223043 | — | — |
+| AD-C whole-blood miRNA | GSE248422 | GSE46579 | — |
 | AD-C PBMC | GSE226602, E-MTAB-6094 | GSE153104 | — |
 
 \* STUDYFOCUS: used only through the within-control or adjusted contrast.
@@ -155,7 +160,7 @@ Full table: `S2_gate.tsv`.
 
 ## 7. Independence groups
 
-165 groups for 199 records (`S2_groups.tsv`). Two accessions are not two cohorts (protocol 5.4).
+162 groups for 197 records (`S2_groups.tsv`). Two accessions are not two cohorts (protocol 5.4).
 
 **Hand groups with a reason**
 
@@ -168,6 +173,7 @@ Full table: `S2_gate.tsv`.
 - COPDGene; CEDAR; the PMI cohorts; NIEHS-CRU; the Wistar lung-nodule study;
 - CHASRS (Cole; one cohort measured in 5 years);
 - the Japan Tobacco switching study (GSE329249 miRNA and GSE328687 mRNA, the same donors);
+- MACS Los Angeles (GSE50011 and GSE104640, HIV monocytes, the same cohort and lab);
 - the SuperSeries GSE97474, GSE248423 and GSE243750.
 
 **Possible overlaps to check in P3** (flag BANK)
@@ -190,12 +196,13 @@ Full table: `S2_gate.tsv`.
    - Cause of death, agonal state and the main disease of each study need care (protocol 8.4).
 3. **Smoking definitions.**
    - Many blood records code smoking as yes / no or 0 / 1 without a definition (flag YESNO; cell SMK-CNC until the paper is read).
-   - Five records still lack a definition (CHECK-DEF).
-4. **Tobacco industry (D-25).** Three records are flagged TOBACCO (E-MTAB-5278, E-MTAB-5279 and E-MTAB-12751, PMI). They are recorded
+   - 19 records still lack a definition (CHECK-DEF), mostly blood records whose paper is not open.
+4. **Tobacco industry (D-25).** Five records are flagged TOBACCO: E-MTAB-5278, E-MTAB-5279 and E-MTAB-12751 (PMI), and GSE329249 /
+   GSE328687 (Japan Tobacco; cell SMK-INT). A sixth match (GSE63087) was false: a cited author named Gallaher. They are recorded
    and reported, with no separate sensitivity analysis.
 5. **Data access.**
-   - 24 records have closed papers (NOT-OPEN).
-   - 15 have no primary paper (NO-PAPER); their definitions rest on the record only.
+   - 35 records have closed papers (NOT-OPEN).
+   - 17 have no primary paper (NO-PAPER); their definitions rest on the record only.
 6. **One reviewer** for all screens; no second reviewer is available (protocol 7).
 
 ## 9. Corrections made while building this report (2026-12-30)
@@ -236,31 +243,37 @@ sent on, in `S2_screen2_hand.tsv`. The record, its sample fields (S2b) and, wher
 - **New cell S1** at Screen 2: other substance use v controls (protocol S1), used as specificity controls: GSE189139 (DLPFC, alcohol),
   GSE182321 (BA9, UTHealth), GSE67281 (cocaine, ventral midbrain), GSE336954 (amygdala, alcohol), GSE277313 (caudate, alcohol),
   GSE240457 (ventral midbrain, opioids) and PRJNA492904 (midbrain, opioid users 30 v controls 20).
-- **Candidates sent to Screen 3** (UNC, S3-PENDING):
+- **Candidates sent to Screen 3** and their Screen 3 decisions (2026-12-30, after Kaggle round 5; 13 records with paper errors were
+  retried in the session):
 
-| Record | Cell | Tissue | Donors | Note |
-|---|---|---|---|---|
-| GSE104704 | AD-C | lateral temporal lobe | 12 v 10 | aged controls; candidate INCL |
-| GSE80696 | AD-PATH | nucleus accumbens | 26 | NIA-Reagan scores; STUDYFOCUS (loneliness) |
-| GSE90828 | AD-MCI | plasma miRNA | 23 v 30 | |
-| GSE45596 | AD-C | brain microvessels | about 20 v 20 samples | two-colour arrays; donors in the paper |
-| GSE13850 | SMK-CNC | B cells | 20 v 20 | postmenopausal women |
-| GSE63087 | SMK-CNC | whole-blood miRNA | 138 v 94 samples | codes 1 / 2 / 3 without a legend; two visits |
-| GSE50011 | SMK-CNC | monocytes | 46 v 21 | HIV-positive; codes without a legend |
-| GSE114043 | SMK-EN | serum | pack-year groups | arthritis-risk relatives; repeated visits |
-| GSE329249, GSE328687 | SMK-CF | whole blood (miRNA, mRNA) | about 15 per arm | Japan Tobacco switching study (TOBACCO) |
-| PRJNA949611 | SMK-CNC | whole blood | 39 v 99 | YESNO; chronic-disease cohort; no GEO record |
+| Record | Screen 3 | Cell | Tissue | Donors | Note |
+|---|---|---|---|---|---|
+| GSE104704 | INCL | AD-C | lateral temporal lobe | 12 v 10 | Braak V-VI and CERAD C v CERAD 0 |
+| GSE80696 | INCL | AD-PATH | nucleus accumbens | 26 | NIA-Reagan; STUDYFOCUS (loneliness); Rush donors (BANK with ROSMAP) |
+| GSE90828 | INCL | AD-MCI | plasma miRNA | 23 v 30 | amnestic MCI (Petersen) |
+| GSE45596 | UNC | AD-C | brain microvessels | about 20 v 20 samples | paper not open |
+| GSE63087 | INCL | SMK-CN | whole-blood miRNA | 47 v 69 | codes 1 / 2 / 3 = never / former / current from the paper's counts; two visits |
+| GSE50011 | INCL | SMK-CN | monocytes | 18 v 21 | codes resolved from the paper; all HIV-positive (MACS) |
+| GSE104640 | UNC | SMK-EN | monocytes | 150 v 52 samples | 'smoke 1' = former + current; MACS, one group with GSE50011 |
+| GSE13850 | UNC | SMK-CNC | B cells | 20 smokers | the 20 non-smokers are unlabelled, probably from GSE7429 |
+| GSE114043 | UNC | SMK-EN | serum | pack-year groups | legend does not match the paper (CODES) |
+| GSE329249, GSE328687 | INCL | SMK-INT | whole blood (miRNA, mRNA) | 15 v 15 | 5-day cessation trial (continue v stop); TOBACCO (Japan Tobacco) |
+| PRJNA949611 | INCL | SMK-CNC | whole blood | 39 v 99 | 'smoke v do not smoke' (papers found); chronic-disease cohort |
+| S1 controls | INCL 3, UNC 4 | S1 | brain | | INCL: PRJNA492904 (opioids 30 v 20), GSE67281 (cocaine 11 v 11), GSE336954 (alcohol, single-nucleus) |
+
+- **The 16 YESNO records:** GSE68526 is INCL as SMK-EN (smoking history = at least 100 cigarettes, 76 v 45). The CHASRS series, GSE79092
+  and GSE87656 move to SMK-EN ('smoking history'; CHECK-DEF). GSE94138 and GSE75511 have fewer than 10 smoker donors and move to MAP.
+  The other YESNO records stay UNC because their papers are not open (CHECK-DEF).
 
 ## 11. Still open before stage 2 closes
 
-1. **Kaggle round 5** (`ROUND` = 5): the Screen 3 harvest of the 34 records without Screen 3 rows (`S3_MODE=append`): the 16 YESNO
-   records, the 11 candidates above and the 7 S1 records. Then their Screen 3 hand decisions and a rebuild.
+1. **Done on 2026-12-30:** the hand screening, Kaggle round 5 and the Screen 3 decisions of the added records.
 2. **The 109 evidence-map records** (2 to 9 donors per arm): a short hand check before the SAP lock. They are eligible (protocol 6.1)
    but low priority.
 3. **Access requests:** a decision on ROSMAP and on the three new candidates (section 8), and a title check of the PEND list for other
    cohorts with smoking per donor. Two CNGBdb records (CNP0005077, CNP0006908) need a browser check of their sample tables and access.
 4. **In P3:**
-   - resolve the 119 UNC records;
+   - resolve the 105 UNC records (19 lack a smoking definition: CHECK-DEF);
    - check the BANK overlaps with donor tuples and, after download, with expression-based duplicate checks;
    - fix the roles in the SAP.
 

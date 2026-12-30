@@ -3,7 +3,7 @@ AUD 8 regions (GSE181982)	11	GSE180700 GSE180722 GSE181520 GSE181741 GSE181804 G
 AddNeuroMed	2	GSE63060 GSE63061	AD-C whole blood	H0c: GSE63060+GSE63061+GSE63063 | S2b: ArrayExpress copy with E-GEOD-63060 | S2b: shared GSM with GSE63063 | hand: SuperSeries GSE63063
 Banner Sun Health	3	GSE125050 GSE125583 GSE95587	AD-C frontal cortex (other or unstated subregion); AD-C temporal cortex	S2b: age-sex-PMI with GSE125050 | S2b: age-sex-PMI with GSE95587 | S2b: donor IDs with GSE125583 | S2b: donor IDs with GSE95587 | hand: shared donor IDs and age-sex-PMI tuples (Screen 2)
 CEDAR	2	E-MTAB-6666 E-MTAB-6667	SMK-CNC B cells; SMK-CNC CD4 T cells; SMK-CNC CD8 T cells; SMK-CNC monocytes; SMK-CNC neutrophils; SMK-CNC platelets; SMK-CNC whole blood	S2b: donor IDs with E-MTAB-6666 | S2b: donor IDs with E-MTAB-6667 | hand: 223 shared donor IDs (Screen 2)
-CHASRS (Cole)	5	GSE65213 GSE65298 GSE65317 GSE65341 GSE65403	SMK-CNC PBMC	hand: one cohort measured in years 5, 7, 8, 9 and 10 (Screen 2)
+CHASRS (Cole)	5	GSE65213 GSE65298 GSE65317 GSE65341 GSE65403	SMK-EN PBMC	hand: one cohort measured in years 5, 7, 8, 9 and 10 (Screen 2)
 COPDGene	3	GSE158699 GSE324136 GSE42057	SMK-CF PBMC; SMK-CF whole blood	H0c: GSE158699+GSE171730 | hand: same cohort (Screen 3)
 E-MTAB-10600	1	E-MTAB-10600	AD-C whole blood	
 E-MTAB-11103	1	E-MTAB-11103	AD-MCI plasma	
@@ -18,7 +18,6 @@ E-MTAB-6094	1	E-MTAB-6094	AD-C PBMC
 E-TABM-305	1	E-TABM-305	SMK-CNC lymphocytes	
 GSE102556	1	GSE102556	SMK-CNC DLPFC (BA9/46); SMK-CNC cingulate cortex; SMK-CNC hippocampus; SMK-CNC insula; SMK-CNC nucleus accumbens; SMK-CNC orbitofrontal cortex	
 GSE103393	1	GSE103393	SMK-EN plasma	
-GSE104640	1	GSE104640	SMK-CNC monocytes	
 GSE104704	1	GSE104704	AD-C temporal cortex	S2b: shared GSM with GSE104705
 GSE105449	1	GSE105449	SMK-CNC monocytes	
 GSE106241	1	GSE106241	AD-PATH temporal cortex	
@@ -134,31 +133,29 @@ GSE45847	1	GSE45847	SMK-EN PBMC
 GSE46579	1	GSE46579	AD-C whole blood	
 GSE47415	1	GSE47415	SMK-CN whole blood	
 GSE48350	1	GSE48350	AD-C entorhinal cortex; AD-C frontal cortex (other or unstated subregion); AD-C hippocampus; AD-C parietal cortex	S2b: ArrayExpress copy with E-GEOD-48350
-GSE50011	1	GSE50011	SMK-CNC monocytes	
 GSE5281	1	GSE5281	AD-C entorhinal cortex; AD-C frontal cortex (other or unstated subregion); AD-C hippocampus; AD-C occipital / visual cortex; AD-C temporal cortex	S2b: ArrayExpress copy with E-GEOD-5281
 GSE55962	1	GSE55962	SMK-CNC PBMC	
-GSE63087	1	GSE63087	SMK-CNC whole blood	
+GSE63087	1	GSE63087	SMK-CN whole blood	
 GSE64591	1	GSE64591	SMK-EN plasma	
-GSE68526	1	GSE68526	SMK-CNC whole blood	
+GSE68526	1	GSE68526	SMK-EN whole blood	
 GSE68549	1	GSE68549	SMK-CN whole blood	
 GSE68559	1	GSE68559	SMK-CNC DLPFC (BA9/46); SMK-CNC amygdala; SMK-CNC cerebellum; SMK-CNC cingulate cortex; SMK-CNC hippocampus; SMK-CNC insula; SMK-CNC putamen; SMK-CNC temporal cortex	
 GSE69683	1	GSE69683	SMK-CNC whole blood	
 GSE69960	1	GSE69960	SMK-CN plasma	
 GSE71220	1	GSE71220	SMK-CF whole blood	
 GSE73408	1	GSE73408	SMK-CNC whole blood	
-GSE75511	1	GSE75511	SMK-CNC whole blood	
-GSE79092	1	GSE79092	SMK-CNC whole blood	
+GSE79092	1	GSE79092	SMK-EN whole blood	
 GSE80696	1	GSE80696	AD-PATH nucleus accumbens	
 GSE84422	1	GSE84422	AD-C DLPFC (BA9/46); AD-C amygdala; AD-C caudate; AD-C cingulate cortex; AD-C hippocampus; AD-C nucleus accumbens; AD-C precentral gyrus; AD-C putamen; AD-C temporal cortex	S2b: age-sex-PMI with GSE332610
 GSE85426	1	GSE85426	AD-C whole blood	
 GSE87650	1	GSE87650	SMK-CN whole blood	H0c: GSE86434+GSE87650 | H0c: GSE87648+GSE87650 | S2b: shared GSM with GSE86434
-GSE87656	1	GSE87656	SMK-CNC whole blood	
+GSE87656	1	GSE87656	SMK-EN whole blood	
 GSE90828	1	GSE90828	AD-MCI plasma	
-GSE94138	1	GSE94138	SMK-CNC whole blood	
 GSE97474 SuperSeries	2	GSE97474 GSE97810	SMK-CN CD4 T cells; SMK-CN CD8 T cells; SMK-CN PBMC; SMK-CN monocytes; SMK-CN whole blood	H0c: GSE97474+GSE97476+GSE97810+GSE97948 | H0c: GSE97476+GSE97810+GSE97948 | S2b: donor IDs with GSE97474 | S2b: donor IDs with GSE97810 | S2b: donor IDs with GSE97948 | S2b: shared GSM; donor IDs with GSE97476 | hand: SuperSeries GSE97476 / GSE97948
 HBTRC	4	GSE33000 GSE44768 GSE44770 GSE44771	AD-C DLPFC (BA9/46); AD-C cerebellum; AD-C occipital / visual cortex	H0c: GSE33000+GSE44770 | S2b: ArrayExpress copy with E-GEOD-44770 | S2b: age-sex-PMI with GSE44768 | S2b: age-sex-PMI with GSE44770 | S2b: age-sex-PMI with GSE44771 | hand: same bank and region (GSE33000, GSE44770); one donor set for 3 regions (Zhang 2013)
-Japan Tobacco switching study	2	GSE328687 GSE329249	SMK-CF whole blood	hand: same donors (miRNA and mRNA; hand screening)
+Japan Tobacco switching study	2	GSE328687 GSE329249	SMK-INT whole blood	hand: same donors (miRNA and mRNA; hand screening)
 LIBD NAc / DLPFC	2	GSE171936 GSE253155	SMK-CNC DLPFC (BA9/46); SMK-CNC nucleus accumbens	hand: about 16 donors share age at death (0.01 y) and sex (Screen 2)
+MACS Los Angeles (HIV monocytes)	2	GSE104640 GSE50011	SMK-CN monocytes; SMK-EN monocytes	hand: same cohort and lab (Multicenter AIDS Cohort Study; Screen 3)
 NIEHS-CRU	2	GSE138974 GSE220113	SMK-CN B cells; SMK-CNC B cells; SMK-CNC CD4 T cells; SMK-CNC CD8 T cells; SMK-CNC NK cells; SMK-CNC monocytes	hand: same clinical protocol 10-E-0063 (Screen 3)
 NSW TRC (AUD series)	3	GSE161986 GSE44456 GSE62699	SMK-CN frontal cortex (other or unstated subregion); SMK-CN hippocampus; SMK-CN nucleus accumbens	H0c: GSE161986+GSE161997+GSE161999 | S2b: age-sex-PMI with GSE161986 | S2b: age-sex-PMI with GSE161997 | S2b: age-sex-PMI with GSE161999 | S2b: age-sex-PMI with GSE44456 | S2b: shared GSM; age-sex-PMI with GSE161999 | hand: same bank and lab; shared GSM, age-sex-PMI tuples (S2b); GSE62699 by hand (Screen 3)
 PMI cohorts	2	E-MTAB-5278 E-MTAB-5279	SMK-CN whole blood	hand: same project; 39 matching age-sex-status tuples (Screen 2)

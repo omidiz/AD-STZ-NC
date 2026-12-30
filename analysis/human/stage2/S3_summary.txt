@@ -8,3 +8,4 @@ records with a smoking column in a supplementary table: 35
 record errors: 0
 S3 paper audit: 4 records with BioStudies errors and 23 records with Europe PMC paper errors (connection resets) were retried in the session on 2026-12-30; all succeeded. Paper errors left: 0.
 Appended 2026-12-30 11:22 UTC (S3_MODE=append), 37 records: S3 paper audit, 2026-12-30 11:22 UTC; records: 37 (199 INCL/UNC in the Screen 2 hand review); records with a paper: 29 (found only by accession mining: 2); papers with open full text read: 28; retracted papers: 0; records with a tobacco-industry match (to check by hand): 3; records with a smoking column in a supplementary table: 4; record errors: 0; paper errors (retry these records): 7
+Round 5 (2026-12-30): 7 records with Europe PMC errors (HTTP 500) and 6 records whose full text failed (HTTP 500) were retried in the session (S3_MODE=append, S3_ONLY); all 13 succeeded. Paper errors left: 0.

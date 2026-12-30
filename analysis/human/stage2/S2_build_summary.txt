@@ -1,8 +1,8 @@
-S2 build: 285 map rows, 199 records, 165 independence groups, 262 cell rows, 46 gate rows
+S2 build: 283 map rows, 197 records, 162 independence groups, 260 cell rows, 46 gate rows
 Gate (bulk):
-  whole blood: Level 2 (SMK-CN only: Level 2; if UNC confirmed: Level 2); smoking INCL 12 / clean>=20 7 / with UNC 33; AD INCL 5 / clean>=20 4
+  whole blood: Level 2 (SMK-CN only: Level 2; if UNC confirmed: Level 2); smoking INCL 13 / clean>=20 7 / with UNC 28; AD INCL 5 / clean>=20 4
   DLPFC (BA9/46): Level 2 (SMK-CN only: Level 1; if UNC confirmed: Level 2); smoking INCL 2 / clean>=20 1 / with UNC 5; AD INCL 3 / clean>=20 2
-  PBMC: Level 1 (SMK-CN only: below Level 1; if UNC confirmed: Level 2); smoking INCL 1 / clean>=20 1 / with UNC 9; AD INCL 3 / clean>=20 2
+  PBMC: Level 1 (SMK-CN only: below Level 1; if UNC confirmed: Level 2); smoking INCL 1 / clean>=20 1 / with UNC 8; AD INCL 3 / clean>=20 2
   CD4 T cells: Level 1 (SMK-CN only: Level 1; if UNC confirmed: Level 1); smoking INCL 3 / clean>=20 2 / with UNC 4; AD INCL 1 / clean>=20 1
   CD8 T cells: Level 1 (SMK-CN only: Level 1; if UNC confirmed: Level 1); smoking INCL 3 / clean>=20 2 / with UNC 4; AD INCL 1 / clean>=20 1
   cerebellum: below Level 1 (SMK-CN only: below Level 1; if UNC confirmed: Level 2); smoking INCL 0 / clean>=20 0 / with UNC 2; AD INCL 3 / clean>=20 2
@@ -15,5 +15,5 @@ Gate (bulk):
   nucleus accumbens: below Level 1 (SMK-CN only: below Level 1; if UNC confirmed: below Level 1); smoking INCL 1 / clean>=20 1 / with UNC 6; AD INCL 1 / clean>=20 0
   occipital / visual cortex: below Level 1 (SMK-CN only: below Level 1; if UNC confirmed: below Level 1); smoking INCL 0 / clean>=20 0 / with UNC 1; AD INCL 3 / clean>=20 2
   putamen: below Level 1 (SMK-CN only: below Level 1; if UNC confirmed: below Level 1); smoking INCL 0 / clean>=20 0 / with UNC 2; AD INCL 1 / clean>=20 0
-  temporal cortex: below Level 1 (SMK-CN only: below Level 1; if UNC confirmed: below Level 1); smoking INCL 0 / clean>=20 0 / with UNC 1; AD INCL 10 / clean>=20 5
-Screen 2 disposition: hand review: UNC 117; evidence map only: cohorts of 2 to 9 donors per arm (not hand-reviewed) 109; hand review: INCL 82; hand review: LINK 25; hand review: MAP 16; hand review: EXCL 2; duplicate (ArrayExpress copy of a GEO series) 1; added by hand at Screen 3 1
+  temporal cortex: below Level 1 (SMK-CN only: below Level 1; if UNC confirmed: below Level 1); smoking INCL 0 / clean>=20 0 / with UNC 1; AD INCL 11 / clean>=20 5
+Screen 2 disposition: hand review: UNC 115; evidence map only: cohorts of 2 to 9 donors per arm (not hand-reviewed) 109; hand review: INCL 82; hand review: LINK 25; hand review: MAP 18; hand review: EXCL 2; duplicate (ArrayExpress copy of a GEO series) 1; added by hand at Screen 3 1

@@ -72,6 +72,7 @@ HAND_GROUPS = [
     ("GSE276756 / GSE276898", "GSE276756 GSE276898", "same donors (mRNA and miRNA)"),
     ("GSE243750 SuperSeries", "GSE243743 GSE260461", "SuperSeries of blood neutrophils and parietal cortex; the donors probably differ, kept "
      "together to be safe (different cells)"),
+    ("MACS Los Angeles (HIV monocytes)", "GSE50011 GSE104640", "same cohort and lab (Multicenter AIDS Cohort Study; Screen 3)"),
     ("Japan Tobacco switching study", "GSE329249 GSE328687", "same donors (miRNA and mRNA; hand screening)"),
     ("CHASRS (Cole)", "GSE65213 GSE65298 GSE65317 GSE65341 GSE65403", "one cohort measured in years 5, 7, 8, 9 and 10 (Screen 2)"),
 ]

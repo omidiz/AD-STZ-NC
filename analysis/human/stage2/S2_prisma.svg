@@ -37,24 +37,24 @@
 <text x="528" y="383" font-size="12">109: evidence map only: cohorts of 2 to 9 donors per arm (not</text>
 <text x="528" y="398" font-size="12">    hand-reviewed)</text>
 <text x="528" y="413" font-size="12">25: hand review: LINK</text>
-<text x="528" y="428" font-size="12">16: hand review: MAP</text>
+<text x="528" y="428" font-size="12">18: hand review: MAP</text>
 <text x="528" y="443" font-size="12">2: hand review: EXCL</text>
 <text x="528" y="458" font-size="12">1: duplicate (ArrayExpress copy of a GEO series)</text>
 <line x1="460" y1="295" x2="520" y2="370" stroke="#333" stroke-width="1.2" marker-end="url(#a)"/>
 <rect x="20" y="520" width="440" height="65" rx="3" fill="#eef3fb" stroke="#333" stroke-width="1"/>
 <text x="28" y="538" font-size="12" font-weight="bold">Screen 3: papers and files</text>
-<text x="28" y="553" font-size="12">200 records (Screen 2 INCL 82, UNC 117,</text>
+<text x="28" y="553" font-size="12">198 records (Screen 2 INCL 82, UNC 115,</text>
 <text x="28" y="568" font-size="12">added by hand 1)</text>
 <line x1="240.0" y1="320" x2="240.0" y2="520" stroke="#333" stroke-width="1.2" marker-end="url(#a)"/>
 <rect x="520" y="520" width="440" height="50" rx="3" fill="#ffffff" stroke="#333" stroke-width="1"/>
 <text x="528" y="538" font-size="12" font-weight="bold">Screen 3 outcome</text>
-<text x="528" y="553" font-size="12">Excluded: 0; uncertain (UNC, to resolve in P3): 119</text>
+<text x="528" y="553" font-size="12">Excluded: 0; uncertain (UNC, to resolve in P3): 105</text>
 <line x1="460" y1="550" x2="520" y2="545" stroke="#333" stroke-width="1.2" marker-end="url(#a)"/>
 <rect x="20" y="630" width="440" height="95" rx="3" fill="#e8f5e9" stroke="#333" stroke-width="1"/>
 <text x="28" y="648" font-size="12" font-weight="bold">Included</text>
-<text x="28" y="663" font-size="12">81 records (INCL)</text>
-<text x="28" y="678" font-size="12">22 independence groups with a smoking cell</text>
-<text x="28" y="693" font-size="12">47 independence groups with an AD cell</text>
+<text x="28" y="663" font-size="12">93 records (INCL)</text>
+<text x="28" y="678" font-size="12">27 independence groups with a smoking cell</text>
+<text x="28" y="693" font-size="12">50 independence groups with an AD cell</text>
 <text x="28" y="708" font-size="12">Units: donors; cells: contrast x tissue x data kind</text>
 <line x1="240.0" y1="585" x2="240.0" y2="630" stroke="#333" stroke-width="1.2" marker-end="url(#a)"/>
 <text x="20" y="770" font-size="11" fill="#555">Built by S2_build.py from S2_screen1.tsv, S2_screen2_hand.tsv, S2_screen3_hand.tsv and the S2b sample audit (metadata only).</text>

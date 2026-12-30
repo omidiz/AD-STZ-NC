@@ -4,7 +4,7 @@ SMK-CN	B cells	blood	bulk	NIEHS-CRU	GSE220113	INCL	18	17	healthy	17	no	RELATED T
 SMK-CN	B cells	blood	bulk	GSE18723	GSE18723	INCL	39	39	healthy	39	yes		T		bulk	hand
 SMK-CNC	B cells	blood	bulk	CEDAR	E-MTAB-6667	INCL	70	255	healthy	70	yes	BANK	D		bulk	S2b (CD19)
 SMK-CNC	B cells	blood	bulk	NIEHS-CRU	GSE138974	INCL	9	10	healthy	9	no	CODES RELATED	T		bulk	S2b
-SMK-CNC	B cells	blood	bulk	GSE13850	GSE13850	UNC	20	20	healthy postmenopausal women	20	no	S3-PENDING TEXT	U		bulk	hand; Screen 3 pending
+SMK-CNC	B cells	blood	bulk	GSE13850	GSE13850	UNC	20	20	healthy postmenopausal women	20	no	BANK CHECK-DEF NO-PAPER TEXT	U		bulk	hand; Screen 3 2026-12-30
 AD-C	CD4 T cells	blood	bulk	GSE153104	GSE153104	INCL	27	28		27	yes		D		bulk	S2b
 SMK-CN	CD4 T cells	blood	bulk	E-MTAB-12751	E-MTAB-12751	INCL	64	48	healthy	48	yes	REPEAT TOBACCO	D		bulk	S2b
 SMK-CN	CD4 T cells	blood	bulk	GSE97474 SuperSeries	GSE97810	UNC	56	68			no	STUDYFOCUS	U	D or T only through the within-control or adjusted contrast (within-control counts not given)	bulk	S2b
@@ -25,27 +25,27 @@ SMK-CN	PBMC	blood	bulk	GSE13255	GSE13255	UNC	35	26			no	REPEAT STUDYFOCUS	U	D or
 SMK-CN	PBMC	blood	bulk	GSE97474 SuperSeries	GSE97810	UNC	63	82			no	STUDYFOCUS	U	D or T only through the within-control or adjusted contrast (within-control counts not given)	bulk	S2b
 SMK-CNC	PBMC	blood	bulk	GSE55962	GSE55962	INCL	42	40	42 v 40 (healthy)	40	yes	REPEAT STUDYFOCUS	D	D or T only through the within-control or adjusted contrast (42 v 40 (healthy))	bulk	hand
 SMK-CNC	PBMC	blood	bulk	GSE119533	GSE119533	UNC	18	78			no	PANEL STUDYFOCUS	U	D or T only through the within-control or adjusted contrast (within-control counts not given)	bulk	hand
-SMK-CNC	PBMC	blood	bulk	GSE132607	GSE132607	UNC	182	91	none (all IPF patients)		no	NO-DONOR-ID REPEAT S3-PENDING STUDYFOCUS YESNO	U	D or T only through the within-control or adjusted contrast (none (all IPF patients))	bulk	hand (YESNO record, Screen 3 pending)
+SMK-CNC	PBMC	blood	bulk	GSE132607	GSE132607	UNC	182	91	none (all IPF patients)		no	CHECK-DEF NO-DONOR-ID NOT-OPEN REPEAT STUDYFOCUS YESNO	U	D or T only through the within-control or adjusted contrast (none (all IPF patients))	bulk	hand (YESNO record; Screen 3 2026-12-30)
 SMK-CNC	PBMC	blood	bulk	GSE18312	GSE18312	UNC	15	15	controls 8 in all		no	STUDYFOCUS	U	D or T only through the within-control or adjusted contrast (controls 8 in all)	bulk	hand
 SMK-CNC	PBMC	blood	bulk	GSE21862	GSE21862	UNC	26	99	unexposed workers: Screen 3		no	REPEAT STUDYFOCUS	U	D or T only through the within-control or adjusted contrast (unexposed workers: Screen 3)	bulk	hand
-SMK-CNC	PBMC	blood	bulk	GSE45330	GSE45330	UNC	11	66	healthy	11	no	NO-DONOR-ID S3-PENDING YESNO	U		bulk	hand (YESNO record, Screen 3 pending)
-SMK-CNC	PBMC	blood	bulk	CHASRS (Cole)	GSE65403	UNC	59	36	healthy older adults	36	no	NO-DONOR-ID S3-PENDING YESNO	U	same donor set, not counted again: GSE65317, GSE65341, GSE65213, GSE65298	bulk	hand (YESNO record, Screen 3 pending)
+SMK-CNC	PBMC	blood	bulk	GSE45330	GSE45330	UNC	11	66	healthy	11	no	CHECK-DEF NO-DONOR-ID NOT-OPEN YESNO	U		bulk	hand (YESNO record; Screen 3 2026-12-30)
 SMK-EN	PBMC	blood	bulk	GSE133298	GSE133298	UNC	14	13	none (all patients)		no	NOT-OPEN REPEAT STUDYFOCUS	U	D or T only through the within-control or adjusted contrast (none (all patients))	bulk	hand
 SMK-EN	PBMC	blood	bulk	GSE155644	GSE155644	UNC	17	11	9 v 5 (controls)	5	no	STUDYFOCUS	U	D or T only through the within-control or adjusted contrast (9 v 5 (controls))	bulk	hand
 SMK-EN	PBMC	blood	bulk	GSE185101	GSE185101	UNC	16	30			no	M1 STUDYFOCUS	U	D or T only through the within-control or adjusted contrast (within-control counts not given)	bulk	hand
 SMK-EN	PBMC	blood	bulk	GSE45847	GSE45847	UNC	13	29	none (all patients)		no	NOT-OPEN STUDYFOCUS	U	D or T only through the within-control or adjusted contrast (none (all patients))	bulk	hand
+SMK-EN	PBMC	blood	bulk	CHASRS (Cole)	GSE65403	UNC	59	36	healthy older adults	36	no	CHECK-DEF NO-DONOR-ID NOT-OPEN YESNO	U	same donor set, not counted again: GSE65317, GSE65341, GSE65213, GSE65298	bulk	hand (YESNO record; Screen 3 2026-12-30)
 SMK-EN	PBMC	blood	single-cell (reference)	GSE233844	GSE233844	UNC	27	11			no	NOT-OPEN SC STUDYFOCUS	U	D or T only through the within-control or adjusted contrast (within-control counts not given)	single-cell	hand
 SMK-EN	PBMC	blood	single-cell (reference)	GSE271789	GSE271789	UNC	22	15			no	SC STUDYFOCUS	U	D or T only through the within-control or adjusted contrast (within-control counts not given)	single-cell	hand
 AD-C	leukocytes	blood	bulk	GSE239454	GSE239454	UNC	11	15		11	no	CHECK-DEF NOT-OPEN	U		bulk	S2b (blood leukocytes)
 SMK-CNC	lymphocytes	blood	bulk	E-TABM-305	E-TABM-305	UNC	297	922	all healthy (population sample)	297	no	RELATED TEXT	U		bulk	hand
 SMK-CN	monocytes	blood	bulk	E-MTAB-12751	E-MTAB-12751	INCL	60	47	healthy	47	yes	REPEAT TOBACCO	D		bulk	S2b
+SMK-CN	monocytes	blood	bulk	MACS Los Angeles (HIV monocytes)	GSE50011	INCL	18	21			no	BANK STUDYFOCUS	T	D or T only through the within-control or adjusted contrast (within-control counts not given)	bulk	hand (codes without a legend); Screen 3 2026-12-30
 SMK-CN	monocytes	blood	bulk	GSE97474 SuperSeries	GSE97810	UNC	55	72			no	STUDYFOCUS	U	D or T only through the within-control or adjusted contrast (within-control counts not given)	bulk	S2b
 SMK-CNC	monocytes	blood	bulk	CEDAR	E-MTAB-6667	INCL	73	257	healthy	73	yes	BANK	D		bulk	S2b (CD14)
 SMK-CNC	monocytes	blood	bulk	NIEHS-CRU	GSE138974	INCL	9	10	healthy	9	no	CODES RELATED	T		bulk	S2b
-SMK-CNC	monocytes	blood	bulk	GSE104640	GSE104640	UNC	150	52	HIV-negative stratum to count		no	REPEAT S3-PENDING STUDYFOCUS YESNO	U	D or T only through the within-control or adjusted contrast (HIV-negative stratum to count)	bulk	hand (YESNO record, Screen 3 pending)
 SMK-CNC	monocytes	blood	bulk	GSE274848	GSE274848	UNC	66	99			no	REPEAT STUDYFOCUS TEXT	U	D or T only through the within-control or adjusted contrast (within-control counts not given)	bulk	hand
-SMK-CNC	monocytes	blood	bulk	GSE50011	GSE50011	UNC	46	21			no	CODES S3-PENDING STUDYFOCUS	U	D or T only through the within-control or adjusted contrast (within-control counts not given)	bulk	hand (codes without a legend); Screen 3 pending
 SMK-EN	monocytes	blood	bulk	E-MTAB-5621	E-MTAB-5621	UNC	14	20	healthy	14	no	NO-PAPER REPEAT	U		bulk	hand
+SMK-EN	monocytes	blood	bulk	MACS Los Angeles (HIV monocytes)	GSE104640	UNC	150	52	HIV-negative stratum to count		no	BANK REPEAT STUDYFOCUS YESNO	U	D or T only through the within-control or adjusted contrast (HIV-negative stratum to count)	bulk	hand (YESNO record; Screen 3 2026-12-30)
 SMK-CNC	monocytes	blood	miRNA (M1)	GSE105449	GSE105449	UNC	14	49	5 v 31 (controls)	5	no	M1 REPEAT STUDYFOCUS	U	D or T only through the within-control or adjusted contrast (5 v 31 (controls))	miRNA / small RNA	hand
 AD-MCI	neutrophils	blood	bulk	GSE243750 SuperSeries	GSE243743	INCL	38	47		38	yes		D		bulk	hand
 SMK-CN	neutrophils	blood	bulk	E-MTAB-12751	E-MTAB-12751	INCL	59	48	healthy	48	yes	REPEAT TOBACCO	D		bulk	S2b
@@ -57,8 +57,8 @@ AD-C	plasma	blood	miRNA (M1)	GSE338073	GSE338073	INCL	87	82		82	yes	M1	D		miRNA 
 AD-C	plasma	blood	miRNA (M1)	GSE279624	GSE279624	INCL	10	10		10	no	M1 NO-PAPER	T		miRNA / small RNA	hand
 AD-C	plasma	blood	miRNA (M1)	GSE305625	GSE305625	INCL	77	83		77	yes	M1	T		miRNA / small RNA	hand
 AD-C	plasma	blood	miRNA (M1)	GSE215789	GSE215789	UNC	28	21		21	no	M1 REPEAT	U		miRNA / small RNA	hand (multi)
-AD-MCI	plasma	blood	miRNA (M1)	E-MTAB-11103	E-MTAB-11103	INCL	20	20		20	yes	M1	D		miRNA / small RNA	hand
-AD-MCI	plasma	blood	miRNA (M1)	GSE90828	GSE90828	UNC	23	30	normal controls	23	no	M1 S3-PENDING	U		miRNA / small RNA	hand; Screen 3 pending
+AD-MCI	plasma	blood	miRNA (M1)	GSE90828	GSE90828	INCL	23	30	normal controls	23	yes	M1	D		miRNA / small RNA	hand; Screen 3 2026-12-30
+AD-MCI	plasma	blood	miRNA (M1)	E-MTAB-11103	E-MTAB-11103	INCL	20	20		20	yes	M1	T		miRNA / small RNA	hand
 SMK-CN	plasma	blood	miRNA (M1)	GSE69960	GSE69960	INCL	28	12	healthy	12	no	M1	D		miRNA / small RNA	hand
 SMK-CN	plasma	blood	miRNA (M1)	GSE188232	GSE188232	UNC	68	17			no	M1 STUDYFOCUS	U	D or T only through the within-control or adjusted contrast (within-control counts not given)	miRNA / small RNA	hand
 SMK-CNC	plasma	blood	miRNA (M1)	GSE231922	GSE231922	UNC	10	10	none (all aneurysm patients)		no	M1 STUDYFOCUS	U	D or T only through the within-control or adjusted contrast (none (all aneurysm patients))	miRNA / small RNA	hand
@@ -68,13 +68,13 @@ SMK-EN	plasma	blood	miRNA (M1)	GSE64591	GSE64591	UNC	149	51	non-cancer stratum t
 SMK-CN	platelets	blood	bulk	E-MTAB-12751	E-MTAB-12751	INCL	64	48	healthy	48	yes	REPEAT TOBACCO	D		bulk	S2b
 SMK-CNC	platelets	blood	bulk	CEDAR	E-MTAB-6667	INCL	59	221	healthy	59	yes	BANK	D		bulk	S2b
 SMK-CNC	serum	blood	extracellular RNA	GSE273435	GSE273435	UNC	12	83	9 v 41 (controls)	9	no	STUDYFOCUS	U	D or T only through the within-control or adjusted contrast (9 v 41 (controls))	extracellular RNA	hand
-SMK-EN	serum	blood	extracellular RNA	GSE114043	GSE114043	UNC	237	20			no	REPEAT S3-PENDING STUDYFOCUS	U	D or T only through the within-control or adjusted contrast (within-control counts not given)	extracellular RNA	hand (samples; repeated visits); Screen 3 pending
+SMK-EN	serum	blood	extracellular RNA	GSE114043	GSE114043	UNC	237	20			no	CODES REPEAT STUDYFOCUS	U	D or T only through the within-control or adjusted contrast (within-control counts not given)	extracellular RNA	hand (samples; repeated visits); Screen 3 2026-12-30
 AD-C	serum	blood	miRNA (M1)	GSE120584	GSE120584	INCL	1021	288		288	yes	M1	D		miRNA / small RNA	hand
 AD-C	serum	blood	miRNA (M1)	GSE354056	GSE354056	INCL	27	18		18	no	M1	T		miRNA / small RNA	S2b
 AD-C	serum	blood	miRNA (M1)	GSE215789	GSE215789	UNC	28	21		21	no	M1 REPEAT	U		miRNA / small RNA	hand (multi)
 AD-C	serum	blood	miRNA (M1)	GSE242923	GSE242923	UNC	17	12		12	no	M1	U		miRNA / small RNA	hand
-SMK-CNC	serum	blood	miRNA (M1)	GSE117064	GSE117064	UNC	288	1324	288 v 1324 (controls)	288	no	BANK NO-DONOR-ID S3-PENDING YESNO	U		miRNA / small RNA	hand (YESNO record, Screen 3 pending)
-SMK-CNC	serum	blood	miRNA (M1)	GSE182183	GSE182183	UNC	11	17	none (all COVID-19 ARDS patients)		no	NO-DONOR-ID S3-PENDING STUDYFOCUS YESNO	U	D or T only through the within-control or adjusted contrast (none (all COVID-19 ARDS patients))	miRNA / small RNA	hand (YESNO record, Screen 3 pending)
+SMK-CNC	serum	blood	miRNA (M1)	GSE117064	GSE117064	UNC	288	1324	288 v 1324 (controls)	288	no	BANK CHECK-DEF NO-DONOR-ID NOT-OPEN YESNO	U		miRNA / small RNA	hand (YESNO record; Screen 3 2026-12-30)
+SMK-CNC	serum	blood	miRNA (M1)	GSE182183	GSE182183	UNC	11	17	none (all COVID-19 ARDS patients)		no	CHECK-DEF NO-DONOR-ID STUDYFOCUS YESNO	U	D or T only through the within-control or adjusted contrast (none (all COVID-19 ARDS patients))	miRNA / small RNA	hand (YESNO record; Screen 3 2026-12-30)
 AD-C	whole blood	blood	bulk	GSE140829	GSE140829	INCL	204	249		204	yes	NO-PAPER	D		bulk	hand
 AD-C	whole blood	blood	bulk	GSE85426	GSE85426	INCL	90	90		90	yes	NO-PAPER	D		bulk	hand
 AD-C	whole blood	blood	bulk	GSE249477	GSE249477	INCL	21	21		21	yes		T		bulk	hand
@@ -85,7 +85,6 @@ AD-C	whole blood	blood	bulk	GSE248423 SuperSeries	GSE248417	UNC	49	49		49	no	CHE
 SMK-CF	whole blood	blood	bulk	COPDGene	GSE158699	INCL	941	1702	COPD-free smokers: Screen 3		no	COPDGENE STUDYFOCUS	D	D or T only through the within-control or adjusted contrast (COPD-free smokers: Screen 3); same donor set, not counted again: GSE324136	bulk	hand (COPDGene)
 SMK-CF	whole blood	blood	bulk	GSE71220	GSE71220	INCL	131	459	controls: 57 (split at Screen 3)		no	STUDYFOCUS	T	D or T only through the within-control or adjusted contrast (controls: 57 (split at Screen 3))	bulk	hand
 SMK-CF	whole blood	blood	bulk	Wistar lung nodules	GSE135304	UNC	188	392	benign nodules: Screen 3		no	REPEAT STUDYFOCUS	U	D or T only through the within-control or adjusted contrast (benign nodules: Screen 3); same donor set, not counted again: GSE108375	bulk	hand
-SMK-CF	whole blood	blood	bulk	Japan Tobacco switching study	GSE328687	UNC			continuing smokers v quitters		no	REPEAT S3-PENDING TOBACCO	U		bulk	hand (switching study; donors in P3); Screen 3 pending
 SMK-CN	whole blood	blood	bulk	PMI cohorts	E-MTAB-5278	INCL	114	59	59 v 59 (no COPD)	59	yes	TOBACCO	D	same donor set, not counted again: E-MTAB-5279	bulk	hand
 SMK-CN	whole blood	blood	bulk	GSE20686	GSE20686	INCL	39	95	14 v 48 (controls)	14	no	STUDYFOCUS	D	D or T only through the within-control or adjusted contrast (14 v 48 (controls))	bulk	hand
 SMK-CN	whole blood	blood	bulk	GSE47415	GSE47415	INCL	24	24	healthy	24	yes	TEXT	D		bulk	hand
@@ -100,36 +99,35 @@ SMK-CN	whole blood	blood	bulk	GSE241957	GSE241957	UNC	22	36	none (all patients)	
 SMK-CN	whole blood	blood	bulk	GSE97474 SuperSeries	GSE97474	UNC	51	66			no	REPEAT STUDYFOCUS	U	D or T only through the within-control or adjusted contrast (within-control counts not given)	bulk	hand
 SMK-CNC	whole blood	blood	bulk	GSE15289	GSE15289	INCL	74	211	population sample	74	yes		D		bulk	hand
 SMK-CNC	whole blood	blood	bulk	GSE23323	GSE23323	INCL	22	22	healthy	22	yes		D		bulk	hand
+SMK-CNC	whole blood	blood	bulk	GSE305086	GSE305086	INCL	11	10	11 v 10 (control group)	10	no	NO-PAPER TEXT	D		bulk	hand
 SMK-CNC	whole blood	blood	bulk	CEDAR	E-MTAB-6666	INCL	72	270	healthy	72	yes	BANK	T		bulk	hand
-SMK-CNC	whole blood	blood	bulk	GSE27272	GSE27272	INCL	19	46	healthy pregnant women	19	no	NOT-OPEN PREGNANCY	T		bulk	hand
-SMK-CNC	whole blood	blood	bulk	GSE305086	GSE305086	INCL	11	10	11 v 10 (control group)	10	no	NO-PAPER TEXT	R		bulk	hand
+SMK-CNC	whole blood	blood	bulk	PRJNA949611	PRJNA949611	INCL	39	99			no	NO-PAPER STUDYFOCUS YESNO	T	D or T only through the within-control or adjusted contrast (within-control counts not given)	bulk	hand (BioSamples); Screen 3 2026-12-30
+SMK-CNC	whole blood	blood	bulk	GSE27272	GSE27272	INCL	19	46	healthy pregnant women	19	no	NOT-OPEN PREGNANCY	R		bulk	hand
 SMK-CNC	whole blood	blood	bulk	E-MTAB-11279	E-MTAB-11279	UNC	19	11			no	AGE-GAP STUDYFOCUS TEXT	U	D or T only through the within-control or adjusted contrast (within-control counts not given)	bulk	hand
 SMK-CNC	whole blood	blood	bulk	GSE120906	GSE120906	UNC	20	20	healthy		no	REPEAT STUDYFOCUS	U	D or T only through the within-control or adjusted contrast (healthy)	bulk	hand
-SMK-CNC	whole blood	blood	bulk	GSE124326	GSE124326	UNC	113	335	39 v 170 (controls)	39	no	NO-DONOR-ID S3-PENDING STUDYFOCUS YESNO	U	D or T only through the within-control or adjusted contrast (39 v 170 (controls))	bulk	hand (YESNO record, Screen 3 pending)
+SMK-CNC	whole blood	blood	bulk	GSE124326	GSE124326	UNC	113	335	39 v 170 (controls)	39	no	CHECK-DEF NO-DONOR-ID NOT-OPEN STUDYFOCUS YESNO	U	D or T only through the within-control or adjusted contrast (39 v 170 (controls))	bulk	hand (YESNO record; Screen 3 2026-12-30)
 SMK-CNC	whole blood	blood	bulk	GSE177034	GSE177034	UNC	33	65	none (all patients)		no	REPEAT STUDYFOCUS	U	D or T only through the within-control or adjusted contrast (none (all patients))	bulk	hand
 SMK-CNC	whole blood	blood	bulk	GSE180081	GSE180081	UNC	11	85	none (all CAD-risk patients)		no	STUDYFOCUS	U	D or T only through the within-control or adjusted contrast (none (all CAD-risk patients))	bulk	hand
 SMK-CNC	whole blood	blood	bulk	GSE23515	GSE23515	UNC	12	12	healthy	12	no	REPEAT	U		bulk	hand
 SMK-CNC	whole blood	blood	bulk	GSE34198	GSE34198	UNC	22	75	10 v 35 (controls)	10	no	NO-PAPER STUDYFOCUS	U	D or T only through the within-control or adjusted contrast (10 v 35 (controls))	bulk	hand
 SMK-CNC	whole blood	blood	bulk	GSE39400	GSE39400	UNC	22	16			no	NOT-OPEN STUDYFOCUS	U	D or T only through the within-control or adjusted contrast (within-control counts not given)	bulk	hand
-SMK-CNC	whole blood	blood	bulk	GSE68526	GSE68526	UNC	76	45	population sample	45	no	NO-DONOR-ID S3-PENDING YESNO	U		bulk	hand (YESNO record, Screen 3 pending)
 SMK-CNC	whole blood	blood	bulk	GSE69683	GSE69683	UNC	88	246	none (all healthy donors are non-smokers)		no	NOT-OPEN STUDYFOCUS TEXT	U	D or T only through the within-control or adjusted contrast (none (all healthy donors are non-smokers))	bulk	hand
 SMK-CNC	whole blood	blood	bulk	GSE73408	GSE73408	UNC	34	75	none (all patients)		no	NOT-OPEN STUDYFOCUS	U	D or T only through the within-control or adjusted contrast (none (all patients))	bulk	hand
-SMK-CNC	whole blood	blood	bulk	GSE75511	GSE75511	UNC	12	152	healthy	12	no	AGE-GAP NO-DONOR-ID S3-PENDING YESNO	U		bulk	hand (YESNO record, Screen 3 pending)
-SMK-CNC	whole blood	blood	bulk	GSE79092	GSE79092	UNC	53	53	healthy workers	53	no	NO-DONOR-ID S3-PENDING YESNO	U		bulk	hand (YESNO record, Screen 3 pending)
-SMK-CNC	whole blood	blood	bulk	GSE87656	GSE87656	UNC	11	119	healthy	11	no	REPEAT S3-PENDING YESNO	U		bulk	hand (YESNO record, Screen 3 pending)
-SMK-CNC	whole blood	blood	bulk	GSE94138	GSE94138	UNC	14	79	healthy	14	no	NO-DONOR-ID REPEAT S3-PENDING YESNO	U		bulk	hand (YESNO record, Screen 3 pending)
-SMK-CNC	whole blood	blood	bulk	PRJNA949611	PRJNA949611	UNC	39	99			no	NO-PAPER S3-PENDING STUDYFOCUS YESNO	U	D or T only through the within-control or adjusted contrast (within-control counts not given)	bulk	hand (BioSamples); Screen 3 pending
-SMK-EN	whole blood	blood	bulk	GSE252168	GSE252168	INCL	264	39	145 v 35 (controls)	35	yes	NO-PAPER STUDYFOCUS	D	D or T only through the within-control or adjusted contrast (145 v 35 (controls))	bulk	hand
+SMK-EN	whole blood	blood	bulk	GSE68526	GSE68526	INCL	76	45	population sample	45	yes	NO-DONOR-ID YESNO	D		bulk	hand (YESNO record; Screen 3 2026-12-30)
+SMK-EN	whole blood	blood	bulk	GSE252168	GSE252168	INCL	264	39	145 v 35 (controls)	35	yes	NO-PAPER STUDYFOCUS	T	D or T only through the within-control or adjusted contrast (145 v 35 (controls))	bulk	hand
 SMK-EN	whole blood	blood	bulk	GSE198048	GSE198048	UNC	173	17			no	STUDYFOCUS	U	D or T only through the within-control or adjusted contrast (within-control counts not given)	bulk	hand
 SMK-EN	whole blood	blood	bulk	GSE307931	GSE307931	UNC	116	43	none (all patients)		no	NOT-OPEN STUDYFOCUS	U	D or T only through the within-control or adjusted contrast (none (all patients))	bulk	hand
 SMK-EN	whole blood	blood	bulk	GSE318816	GSE318816	UNC	56	70	none (all patients)		no	NO-PAPER STUDYFOCUS	U	D or T only through the within-control or adjusted contrast (none (all patients))	bulk	hand
+SMK-EN	whole blood	blood	bulk	GSE79092	GSE79092	UNC	53	53	healthy workers	53	no	CHECK-DEF NO-DONOR-ID NOT-OPEN YESNO	U		bulk	hand (YESNO record; Screen 3 2026-12-30)
+SMK-EN	whole blood	blood	bulk	GSE87656	GSE87656	UNC	11	119	healthy	11	no	CHECK-DEF REPEAT YESNO	U		bulk	hand (YESNO record; Screen 3 2026-12-30)
+SMK-INT	whole blood	blood	bulk	Japan Tobacco switching study	GSE328687	INCL	15	15	continuing smokers v quitters	15	no	REPEAT TOBACCO	D		bulk	hand (switching study; donors in P3); Screen 3 2026-12-30
 AD-C	whole blood	blood	miRNA (M1)	GSE248423 SuperSeries	GSE248422	INCL	49	49		49	yes	M1	D		miRNA / small RNA	hand
 AD-C	whole blood	blood	miRNA (M1)	GSE46579	GSE46579	INCL	48	22		22	yes	M1	T		miRNA / small RNA	hand
-SMK-CF	whole blood	blood	miRNA (M1)	Japan Tobacco switching study	GSE329249	UNC			continuing smokers v quitters		no	M1 REPEAT S3-PENDING TOBACCO	U		miRNA / small RNA	hand (switching study; donors in P3); Screen 3 pending
+SMK-CN	whole blood	blood	miRNA (M1)	GSE63087	GSE63087	INCL	47	69	47 v 69 (all healthy workers)	47	yes	M1 REPEAT STUDYFOCUS	D	D or T only through the within-control or adjusted contrast (47 v 69 (all healthy workers))	miRNA / small RNA	hand (samples; two visits); Screen 3 2026-12-30
 SMK-CN	whole blood	blood	miRNA (M1)	GSE207715	GSE207715	UNC	84	15	none (all patients)		no	M1 STUDYFOCUS	U	D or T only through the within-control or adjusted contrast (none (all patients))	miRNA / small RNA	hand
 SMK-CNC	whole blood	blood	miRNA (M1)	GSE223043	GSE223043	INCL	54	83	21 v 49 (controls)	21	yes	M1 STUDYFOCUS	D	D or T only through the within-control or adjusted contrast (21 v 49 (controls))	miRNA / small RNA	hand
-SMK-CNC	whole blood	blood	miRNA (M1)	GSE63087	GSE63087	UNC	138	94			no	CODES M1 REPEAT S3-PENDING STUDYFOCUS	U	D or T only through the within-control or adjusted contrast (within-control counts not given)	miRNA / small RNA	hand (samples; two visits); Screen 3 pending
 SMK-EN	whole blood	blood	miRNA (M1)	GSE29707	GSE29707	UNC	21	18			no	M1 STUDYFOCUS	U	D or T only through the within-control or adjusted contrast (within-control counts not given)	miRNA / small RNA	hand
+SMK-INT	whole blood	blood	miRNA (M1)	Japan Tobacco switching study	GSE329249	INCL	15	15	continuing smokers v quitters	15	no	M1 REPEAT TOBACCO	D		miRNA / small RNA	hand (switching study; donors in P3); Screen 3 2026-12-30
 AD-C	DLPFC (BA9/46)	brain	bulk	HBTRC	GSE33000	INCL	310	157		157	yes	AGE-GAP BANK	D	same donor set, not counted again: GSE44770	bulk	paper: DLPFC (BA9), HBTRC
 AD-C	DLPFC (BA9/46)	brain	bulk	GSE84422	GSE84422	INCL	66	18		18	no		D		bulk	S2b row pools frontal pole, IFG, DLPFC (BM46) and PFC; per-region donors in P3
 AD-C	DLPFC (BA9/46)	brain	bulk	GSE140841	GSE140841	INCL	37	27		27	yes	NO-PAPER	T		bulk	S2b
@@ -168,7 +166,7 @@ AD-C	cortex, region not stated	brain	bulk	GSE266459	GSE266459	UNC	12	12		12	no	R
 AD-C	cortex, region not stated	brain	miRNA (M1)	GSE276756 / GSE276898	GSE276898	INCL	27	14		14	no	M1	D		miRNA / small RNA	hand
 AD-C	cortex, region not stated	brain	miRNA (M1)	E-MTAB-11983	E-MTAB-11983	UNC	10	10		10	no	M1	U		miRNA / small RNA	hand (synaptosomes)
 AD-C	cortex, region not stated	brain	sorted or micro-dissected	GSE276756 / GSE276898	GSE276756	INCL	27	14		14	no		D		sorted fraction (synaptic)	hand
-AD-C	cortex, region not stated	brain	sorted or micro-dissected	GSE45596	GSE45596	UNC			two-colour arrays		no	NO-DONOR-ID S3-PENDING	U		sorted fraction (microvessels)	hand (two-colour arrays; donors in P3); Screen 3 pending
+AD-C	cortex, region not stated	brain	sorted or micro-dissected	GSE45596	GSE45596	UNC			two-colour arrays		no	CHECK-DEF NO-DONOR-ID NOT-OPEN	U		sorted fraction (microvessels)	hand (two-colour arrays; donors in P3); Screen 3 2026-12-30
 AD-C	entorhinal and somatosensory cortex	brain	sorted or micro-dissected	GSE160936	GSE160936	UNC	12	12		12	no	SC	U		sorted fraction (astrocytes, microglia)	S2b (ec, ssc)
 AD-C	entorhinal cortex	brain	bulk	GSE140841	GSE140841	INCL	38	24		24	yes	NO-PAPER	D		bulk	S2b
 AD-C	entorhinal cortex	brain	bulk	GSE48350	GSE48350	INCL	15	39		15	no	AGE-GAP	D		bulk	S2b
@@ -215,7 +213,7 @@ AD-C	insula	brain	bulk	GSE261050	GSE261050	INCL	42	14		14	no	CHECK-DEF	D		bulk	S
 SMK-CNC	insula	brain	bulk	GSE102556	GSE102556	UNC	19	14	about 7 v 8 per region (controls)	7	no	NO-DONOR-ID SMK-INT STUDYFOCUS	U	D or T only through the within-control or adjusted contrast (about 7 v 8 per region (controls))	bulk	S2b
 SMK-CNC	insula	brain	bulk	GSE68559	GSE68559	UNC	4	3		3	no	NO-DONOR-ID	U		bulk	S2b
 AD-C	nucleus accumbens	brain	bulk	GSE84422	GSE84422	INCL	38	13		13	no		D		bulk	S2b row pools MSBB subregions; per-region donors in P3
-AD-PATH	nucleus accumbens	brain	bulk	GSE80696	GSE80696	UNC	26		NIA-Reagan 1 / 2 / 3: 3 / 14 / 9		no	BANK S3-PENDING STUDYFOCUS	U	D or T only through the within-control or adjusted contrast (NIA-Reagan 1 / 2 / 3: 3 / 14 / 9)	bulk	hand (NIA-Reagan scores); Screen 3 pending
+AD-PATH	nucleus accumbens	brain	bulk	GSE80696	GSE80696	INCL	26		NIA-Reagan 1 / 2 / 3: 3 / 14 / 9		no	BANK STUDYFOCUS	D	D or T only through the within-control or adjusted contrast (NIA-Reagan 1 / 2 / 3: 3 / 14 / 9)	bulk	hand (NIA-Reagan scores); Screen 3 2026-12-30
 SMK-CN	nucleus accumbens	brain	bulk	AUD 8 regions (GSE181982)	GSE182223	UNC	15	5	5 v 4 (controls)	4	no	STUDYFOCUS	U	D or T only through the within-control or adjusted contrast (5 v 4 (controls))	bulk	S2b; region SubSeries of GSE181982, decision of GSE181741 (Screen 2)
 SMK-CN	nucleus accumbens	brain	bulk	NSW TRC (AUD series)	GSE62699	UNC	42	18	20 v 7	7	no	BANK STUDYFOCUS SUPP-LABELS	U	D or T only through the within-control or adjusted contrast (20 v 7)	bulk	hand
 SMK-CNC	nucleus accumbens	brain	bulk	LIBD NAc / DLPFC	GSE171936	INCL	50	171	no diagnosis fields	50	yes	BANK CHECK-DEF NOT-OPEN	D	same donor set, not counted again: GSE253155	bulk	hand
@@ -240,6 +238,7 @@ SMK-CN	putamen	brain	bulk	AUD 8 regions (GSE181982)	GSE182440	UNC	15	5	5 v 4 (co
 SMK-CNC	putamen	brain	bulk	GSE68559	GSE68559	UNC	4	3		3	no	NO-DONOR-ID	U		bulk	S2b
 SMK-CN	putamen	brain	miRNA (M1)	AUD 8 regions (GSE181982)	GSE181520	UNC	15	5	5 v 4 (controls)	4	no	M1 STUDYFOCUS	U	D or T only through the within-control or adjusted contrast (5 v 4 (controls)); same donor set, not counted again: GSE180700	miRNA / small RNA	S2b
 SMK-CNC	putamen	brain	single-cell (reference)	GSE225158	GSE225158	UNC	7	3	2 v 2 (controls)	2	no	SC STUDYFOCUS	U	D or T only through the within-control or adjusted contrast (2 v 2 (controls))	single-cell	hand (multi)
+AD-C	temporal cortex	brain	bulk	GSE104704	GSE104704	INCL	12	10	aged controls	10	no		D		bulk	hand (lateral temporal lobe); Screen 3 2026-12-30
 AD-C	temporal cortex	brain	bulk	GSE122063	GSE122063	INCL	12	11		11	no	NOT-OPEN REPEAT	D		bulk	S2b
 AD-C	temporal cortex	brain	bulk	GSE132903	GSE132903	INCL	97	98		97	yes	NOT-OPEN	D		bulk	hand
 AD-C	temporal cortex	brain	bulk	GSE148822	GSE148822	INCL	28	19		19	no	CHECK-ASSAY	D		bulk	S2b (occipitotemporal cortex)
@@ -250,7 +249,6 @@ AD-C	temporal cortex	brain	bulk	GSE84422	GSE84422	INCL	70	17		17	no		D		bulk	S2b
 AD-C	temporal cortex	brain	bulk	GSE109887	GSE109887	INCL	46	32		32	yes		T		bulk	hand
 AD-C	temporal cortex	brain	bulk	Banner Sun Health	GSE125583	INCL	219	70		70	yes	BANK	T	same donor set, not counted again: GSE95587	bulk	hand
 AD-C	temporal cortex	brain	bulk	GSE118553	GSE118553	INCL	45	25		25	yes	NOT-OPEN	R		bulk	S2b
-AD-C	temporal cortex	brain	bulk	GSE104704	GSE104704	UNC	12	10	aged controls	10	no	S3-PENDING	U		bulk	hand (lateral temporal lobe); Screen 3 pending
 AD-C	temporal cortex	brain	bulk	GSE237718	GSE237718	UNC	29	27		27	no	CHECK-ASSAY	U		bulk	hand
 AD-C	temporal cortex	brain	bulk	GSE345053	GSE345053	UNC	46	15		15	no	CHECK-ASSAY	U		bulk	hand
 AD-PATH	temporal cortex	brain	bulk	GSE131617	GSE131617	INCL	71	0		71	yes	BRAAK	D		bulk	S2b
