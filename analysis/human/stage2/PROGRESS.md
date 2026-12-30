@@ -306,9 +306,30 @@ Decisions are in `S2_screen2_hand.tsv` (one row per record and cell; regions and
   - No new cohort with ≥ 10 donors per arm lacks a hand decision. `S2_screen3_hand.tsv` stays valid.
 - **Smoking curation:** the GSE161986 / GSE161997 codes are recorded in `H0c_curation.tsv` (counts_smoking 20;6), so later rounds count them.
 
+## 2026-12-30: stage-2 report (draft) and build
+
+- **Report:** `S2_REPORT.md` (draft).
+- **Build:** `S2_build.py` (session, about 1 s) gives:
+  - `S2_cell_map.tsv` (hand-reviewed), `S2_groups.tsv`, `S2_cells.tsv` (provisional roles), `S2_gate.tsv`;
+  - `S2_prisma.tsv` and `S2_prisma.svg`, `S2_screen2_disposition.tsv`;
+  - `ND-AD_human_stage2_workbook.xlsx`.
+- **Gate (bulk, independence groups):** whole blood Level 2; DLPFC Level 2 (Level 1 with current v never only); PBMC, CD4 and CD8 Level 1;
+  nucleus accumbens and the other brain regions below Level 1. NAc fails on the AD side: only MSBB, with 13 controls.
+- **Fixes:**
+  - YESNO: smoking coded yes / no or 0 / 1 had no S2b cell, so 19 Screen 1 INCL records dropped out unseen. S2b rebuilt: +24 rows.
+    16 records have Screen 2 rows (UNC, S3-PENDING).
+  - Generic donor labels removed from the overlap check (−3 false pairs).
+  - 31 duplicate error rows removed from `S2b_files.tsv`.
+- **Found by the per-record disposition:** 488 Screen 1 UNC records were never hand-screened (390 S2a, 94 GEO, 4 SRA). They are the
+  main open item of stage 2.
+- **Round 5 prepared, not started:** `S3_MODE=append` in `S3_paper_audit.py`, `round5_queue` in `run_stage2.sh`. `ROUND` stays 4 until
+  the hand screening is done, so that one round 5 covers all new records.
+
 ## Next
 
-1. Kaggle rounds 1 and 2 are done (`hs2_slot0..9.ipynb`).
-2. In the session: Screen 2 hand review done for smoking and AD (see above). Next: Screen 1 hand screening of the new S2a records (`S2_screen1.tsv`, decision UNC), then Screen 3 (papers: definitions, donor overlaps, smoking per donor in AD cohorts).
-3. Kaggle round 4 done (see above).
-4. Next in the session: roles D / R / T per cell, independence groups, the human workbook, PRISMA 2020 flow and `S2_REPORT.md`.
+1. Kaggle rounds 1 to 4 are done (`hs2_slot0..9.ipynb`).
+2. Screens 1 to 3 are done for every record with a cohort row; the draft report is `S2_REPORT.md`.
+3. Next in the session: hand screening of the 488 records that wait for it (the 94 GEO records first, then the 390 S2a records and the
+   4 SRA records).
+4. Then Kaggle round 5 (`ROUND` = 5): the Screen 3 harvest of the added records; then their Screen 3 decisions, a rebuild with
+   `S2_build.py`, and the final `S2_REPORT.md`.

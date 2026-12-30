@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="900" font-family="Arial, Helvetica, sans-serif">
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8 z" fill="#333"/></marker></defs>
+<rect width="980" height="900" fill="#fff"/>
+<text x="20" y="28" font-size="16" font-weight="bold">PRISMA 2020 flow: human datasets (ND-AD, stage 2)</text>
+<rect x="20" y="50" width="440" height="85" rx="3" fill="#eef3fb" stroke="#333" stroke-width="1"/>
+<text x="28" y="68" font-size="12" font-weight="bold">Identification</text>
+<text x="28" y="83" font-size="12">Records found by 22 routes: 44503</text>
+<text x="28" y="98" font-size="12">(GEO queries and sample searches, Europe PMC accession</text>
+<text x="28" y="113" font-size="12">mining, ArrayExpress / BioStudies, OmicsDI, SRA BioSample,</text>
+<text x="28" y="128" font-size="12">NGDC, CNGBdb, Expression Atlas, P0 key series)</text>
+<rect x="520" y="50" width="440" height="80" rx="3" fill="#ffffff" stroke="#333" stroke-width="1"/>
+<text x="528" y="68" font-size="12" font-weight="bold">Removed before screening</text>
+<text x="528" y="83" font-size="12">Duplicate accessions across routes: 8275</text>
+<line x1="460" y1="90" x2="520" y2="90" stroke="#333" stroke-width="1.2" marker-end="url(#a)"/>
+<rect x="20" y="160" width="440" height="50" rx="3" fill="#eef3fb" stroke="#333" stroke-width="1"/>
+<text x="28" y="178" font-size="12" font-weight="bold">Screen 1: records screened</text>
+<text x="28" y="193" font-size="12">36228 unique dataset records</text>
+<line x1="240.0" y1="135" x2="240.0" y2="160" stroke="#333" stroke-width="1.2" marker-end="url(#a)"/>
+<rect x="520" y="150" width="440" height="100" rx="3" fill="#ffffff" stroke="#333" stroke-width="1"/>
+<text x="528" y="168" font-size="12" font-weight="bold">Screen 1 outcome</text>
+<text x="528" y="183" font-size="12">Excluded: 34944</text>
+<text x="528" y="198" font-size="12">  HX01 15141, HX02 13842, HX05 2376, HX09 2373</text>
+<text x="528" y="213" font-size="12">  HX07 476, HX11 346, HX06 332, HX03 57</text>
+<text x="528" y="228" font-size="12">  HX04 1</text>
+<text x="528" y="243" font-size="12">Linked to another record: 1</text>
+<line x1="460" y1="185" x2="520" y2="185" stroke="#333" stroke-width="1.2" marker-end="url(#a)"/>
+<rect x="520" y="280" width="440" height="50" rx="3" fill="#ffffff" stroke="#333" stroke-width="1"/>
+<text x="528" y="298" font-size="12" font-weight="bold">Sought but not retrieved (controlled access)</text>
+<text x="528" y="313" font-size="12">476: dbGaP 233, EGA 176, Synapse 67</text>
+<rect x="20" y="270" width="440" height="50" rx="3" fill="#eef3fb" stroke="#333" stroke-width="1"/>
+<text x="28" y="288" font-size="12" font-weight="bold">Screen 2: sample metadata</text>
+<text x="28" y="303" font-size="12">807 records (INCL 306, UNC 501)</text>
+<line x1="240.0" y1="210" x2="240.0" y2="270" stroke="#333" stroke-width="1.2" marker-end="url(#a)"/>
+<line x1="300.0" y1="240" x2="520" y2="305" stroke="#333" stroke-width="1.2" marker-end="url(#a)"/>
+<rect x="520" y="350" width="440" height="150" rx="3" fill="#ffffff" stroke="#333" stroke-width="1"/>
+<text x="528" y="368" font-size="12" font-weight="bold">Screen 2 outcome (not passed on)</text>
+<text x="528" y="383" font-size="12">390: awaiting hand screening: S2a record outside GEO</text>
+<text x="528" y="398" font-size="12">109: evidence map only: cohorts of 2 to 9 donors per arm (not</text>
+<text x="528" y="413" font-size="12">    hand-reviewed)</text>
+<text x="528" y="428" font-size="12">94: awaiting hand screening: GEO record flagged at Screen 1</text>
+<text x="528" y="443" font-size="12">25: hand review: LINK</text>
+<text x="528" y="458" font-size="12">4: awaiting hand screening: no sample table read (SRA)</text>
+<text x="528" y="473" font-size="12">2: hand review: EXCL</text>
+<text x="528" y="488" font-size="12">1: duplicate (ArrayExpress copy of a GEO series)</text>
+<line x1="460" y1="295" x2="520" y2="370" stroke="#333" stroke-width="1.2" marker-end="url(#a)"/>
+<rect x="20" y="520" width="440" height="65" rx="3" fill="#eef3fb" stroke="#333" stroke-width="1"/>
+<text x="28" y="538" font-size="12" font-weight="bold">Screen 3: papers and files</text>
+<text x="28" y="553" font-size="12">182 records (Screen 2 INCL 82, UNC 99,</text>
+<text x="28" y="568" font-size="12">added by hand 1)</text>
+<line x1="240.0" y1="320" x2="240.0" y2="520" stroke="#333" stroke-width="1.2" marker-end="url(#a)"/>
+<rect x="520" y="520" width="440" height="50" rx="3" fill="#ffffff" stroke="#333" stroke-width="1"/>
+<text x="528" y="538" font-size="12" font-weight="bold">Screen 3 outcome</text>
+<text x="528" y="553" font-size="12">Excluded: 0; uncertain (UNC, to resolve in P3): 101</text>
+<line x1="460" y1="550" x2="520" y2="545" stroke="#333" stroke-width="1.2" marker-end="url(#a)"/>
+<rect x="20" y="630" width="440" height="95" rx="3" fill="#e8f5e9" stroke="#333" stroke-width="1"/>
+<text x="28" y="648" font-size="12" font-weight="bold">Included</text>
+<text x="28" y="663" font-size="12">81 records (INCL)</text>
+<text x="28" y="678" font-size="12">22 independence groups with a smoking cell</text>
+<text x="28" y="693" font-size="12">47 independence groups with an AD cell</text>
+<text x="28" y="708" font-size="12">Units: donors; cells: contrast x tissue x data kind</text>
+<line x1="240.0" y1="585" x2="240.0" y2="630" stroke="#333" stroke-width="1.2" marker-end="url(#a)"/>
+<text x="20" y="770" font-size="11" fill="#555">Built by S2_build.py from S2_screen1.tsv, S2_screen2_hand.tsv, S2_screen3_hand.tsv and the S2b sample audit (metadata only).</text>
+<text x="20" y="785" font-size="11" fill="#555">Codes: HX01 not human; HX02 off topic; HX03 in vitro; HX04 prenatal or passive exposure; HX05 tissue out of scope;</text>
+<text x="20" y="800" font-size="11" fill="#555">HX06 no comparison group; HX07 fewer than 2 donors per group; HX09 assay out of scope; HX11 no labels.</text>
+<text x="20" y="815" font-size="11" fill="#555">One reviewer for Screens 1 to 3 (protocol 7; reported as a limitation).</text>
+</svg>

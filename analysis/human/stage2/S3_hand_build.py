@@ -131,7 +131,9 @@ def paper_text(rec):
         out.append(f'{p["pmid_or_id"]} ({p["year"]}{tag}; {"open" if p["full_text"] == "yes" else "not open"})')
     shared = {m["id"] for m in mc.get(rec, []) if m.get("shares_geo_contributor") == "yes"}
     primary = [p for p in L if p["link"] == "linked" or p["deposited"] == "yes" or p["pmid_or_id"] in shared]
-    if not primary:
+    if rec not in pap:
+        flags.add("S3-PENDING")  # no Screen 3 harvest yet (records added after round 3)
+    elif not primary:
         flags.add("NO-PAPER")
     elif all(p["full_text"] != "yes" for p in primary):
         flags.add("NOT-OPEN")
@@ -157,6 +159,8 @@ for r in s2:
     else:
         cell = r["cell"]
     note = o.get("note", "Screen 3: no finding that changes the Screen 2 decision.")
+    if "S3-PENDING" in pf:
+        note = "Screen 3 pending: no paper harvest yet (record added at Screen 2 on 2026-12-30; Kaggle round 5)."
     if "NO-PAPER" in pf:
         note += " No primary paper found (GEO / BioStudies link or accession mining): the definitions rest on the record only."
     rows.append({"id": r["id"], "cell": cell, "region": r["region"], "decision": o.get("decision", r["decision"]), "code": r["code"],
@@ -178,4 +182,4 @@ w.writeheader(); w.writerows(rows)
 c = collections.Counter((r["cell"].split("-")[0], r["decision"]) for r in rows)
 print(len(rows), "rows;", dict(c))
 fc = collections.Counter(f for r in rows for f in r["flags"].split())
-print({k: fc[k] for k in ("NO-PAPER", "NOT-OPEN", "TOBACCO", "RETRACTED", "CHECK-DEF", "POSSIBLE-AD", "COPDGENE")})
+print({k: fc[k] for k in ("S3-PENDING", "NO-PAPER", "NOT-OPEN", "TOBACCO", "RETRACTED", "CHECK-DEF", "POSSIBLE-AD", "COPDGENE")})

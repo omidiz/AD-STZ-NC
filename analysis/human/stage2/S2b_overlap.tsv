@@ -1,10 +1,9 @@
 record_1	record_2	tissue_class	basis	shared_gsm	gsm_1	gsm_2	shared_donor_ids	donor_ids_1	donor_ids_2	shared_age_sex_pmi_race	tuples_1	tuples_2	examples
 E-GEOD-1297	GSE1297	brain	ArrayExpress copy	0	0	31	0	0	0	0	0	29	
 E-GEOD-29378	GSE29378	brain	ArrayExpress copy; age-sex-PMI	0	0	63	0	0	0	30	32	32	
-E-GEOD-36980	E-GEOD-48350	brain	donor IDs	0	0	0	7	34	85	0	0	0	patient11; patient13; patient15; patient5; patient6
-E-GEOD-36980	GSE36980	brain	ArrayExpress copy	0	0	80	0	34	0	0	0	0	
+E-GEOD-36980	GSE36980	brain	ArrayExpress copy	0	0	80	0	0	0	0	0	0	
 E-GEOD-44770	GSE44770	brain	ArrayExpress copy	0	0	230	0	0	0	0	0	228	
-E-GEOD-48350	GSE48350	brain	ArrayExpress copy	0	0	253	0	85	16	0	0	0	
+E-GEOD-48350	GSE48350	brain	ArrayExpress copy	0	0	253	0	57	16	0	0	0	
 E-GEOD-5281	GSE5281	brain	ArrayExpress copy	0	0	161	0	161	0	0	0	0	
 E-GEOD-63060	GSE63060	blood	ArrayExpress copy	0	0	329	0	0	0	0	0	0	
 E-MTAB-6666	E-MTAB-6667	blood	donor IDs	0	0	0	342	342	359	0	0	0	ipc001; ipc002; ipc003; ipc005; ipc006
@@ -17,7 +16,6 @@ GSE125050	GSE95587	brain	age-sex-PMI	0	61	117	1	1	3	8	31	109	11105
 GSE125583	GSE95587	brain	donor IDs	0	289	117	3	4	3	0	0	109	11102; 11105; 11108
 GSE12585	GSE12587	blood	shared GSM	23	23	39	0	0	0	0	0	0	
 GSE134576	GSE134578	blood	shared GSM	13	13	13	0	0	0	0	0	0	
-GSE136243	GSE215789	blood	donor IDs	0	164	217	6	6	103	0	0	0	ad10; ad11; ad12; ad13; ad14
 GSE138260	GSE138261	brain	shared GSM	36	36	64	0	0	0	0	0	0	
 GSE140829	GSE140831	blood	shared GSM	587	587	1129	0	0	0	0	0	0	
 GSE161986	GSE161997	brain	age-sex-PMI	0	35	35	0	0	0	35	35	35	
@@ -41,9 +39,8 @@ GSE181982	GSE182440	brain	shared GSM	24	384	24	0	0	0	0	0	0
 GSE181982	GSE182649	brain	shared GSM	24	384	24	0	0	0	0	0	0	
 GSE20681	GSE20686	blood	shared GSM	198	198	393	0	0	0	0	0	0	
 GSE214637	GSE214979	brain	shared GSM	40	48	40	0	0	0	0	0	0	
-GSE221365	GSE222494	brain	donor IDs	0	8	27	3	3	23	0	0	0	c140; c363; c364
-GSE221365	GSE222495	brain	shared GSM; donor IDs	8	8	35	3	3	23	0	0	0	c140; c363; c364
-GSE222494	GSE222495	brain	shared GSM; donor IDs	27	27	35	23	23	23	0	0	0	c114; c135; c140; c142; c181
+GSE221365	GSE222495	brain	shared GSM	8	8	35	0	0	0	0	0	0	
+GSE222494	GSE222495	brain	shared GSM	27	27	35	0	0	0	0	0	0	
 GSE225158	GSE233279	brain	shared GSM; donor IDs; age-sex-PMI	24	24	24	4	4	4	12	12	12	13114; 13151; 13281; 13291
 GSE243750	GSE260461	brain	shared GSM	39	190	39	0	0	0	0	0	0	
 GSE248417	GSE248423	blood	shared GSM	98	98	196	0	0	0	0	0	0	

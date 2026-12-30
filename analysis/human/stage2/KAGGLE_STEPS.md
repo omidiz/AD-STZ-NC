@@ -93,6 +93,14 @@ round in the repository, and the notebooks are run again without changes.
 
   Markers and claims are in `parts/r4/`. Each log ends with `STAGE 2 KAGGLE WORK COMPLETE (round 4)`. Expected time with 10 notebooks: about 20 to 40 minutes.
 
+- **Round 5** (prepared 2026-12-30; to be started by setting `ROUND` to 5 after the hand screening of the records still awaiting it):
+  - a Screen 3 harvest (`S3_MODE=append`) of only the records that have no row in `S3_papers.tsv` yet: the 16 records added by the
+    YESNO fix (smoking coded 0 / 1 or yes / no) and any records that the hand screening sends on;
+  - one notebook claims the task (`parts/r5/S3add/CLAIM`) and the others exit at once, so one notebook is enough;
+  - the new rows are added to the S3 tables; rows of other records are kept as they are.
+
+  The log ends with `STAGE 2 KAGGLE WORK COMPLETE (round 5)`. Expected time: about 1 minute per record.
+
 ## If something stops
 
 - Run the same notebook again. Steps already on GitHub are skipped.

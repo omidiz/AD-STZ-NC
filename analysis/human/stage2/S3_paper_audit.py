@@ -18,7 +18,9 @@ For every record this script collects, without opening any expression value:
 
 The hand decisions of Screen 3 are made in the session from the outputs (S2_screen3_hand.tsv).
 
-Modes (S3_MODE): all (default), shard (NSHARDS, SHARD; writes S3_PARTS/part_<k>of<N>.json.gz), merge (reads all the parts).
+Modes (S3_MODE): all (default), shard (NSHARDS, SHARD; writes S3_PARTS/part_<k>of<N>.json.gz), merge (reads all the parts),
+append (round 5: harvests only the records in scope that have no row in S3_papers.tsv yet, or the S3_ONLY list, and adds their rows to
+the existing outputs; rows of the same records are replaced).
 Outputs (stage2/): S3_papers.tsv, S3_snippets.tsv.gz, S3_tables.tsv.gz, S3_tobacco.tsv, S3_supp_tables.tsv, S3_statements.tsv,
 S3_summary.txt.
 Run with python3 -I. Downloaded files are read in memory only (zip members included); nothing is extracted to disk.
@@ -683,6 +685,46 @@ def write(res, prio):
     print(s)
 
 
+S3_FILES = ["S3_papers.tsv", "S3_snippets.tsv.gz", "S3_tables.tsv.gz", "S3_tobacco.tsv", "S3_supp_tables.tsv", "S3_statements.tsv",
+            "S3_mined_candidates.tsv"]
+
+
+def append(recs, prio):
+    """Harvest the new records into a scratch folder with write(), then add their rows (column 'record') to the outputs in OUT."""
+    global OUT
+    final = OUT
+    with open(final + "S3_papers.tsv", newline="") as h:
+        have = {r["record"] for r in csv.DictReader(h, delimiter="\t")}
+    only = [x for x in os.environ.get("S3_ONLY", "").split(",") if x] or [x for x in recs if x not in have]
+    print(f"S3 append: {len(only)} records without Screen 3 rows: {' '.join(only)}", flush=True)
+    if not only:
+        return
+    res = run(only)
+    tmp = tempfile.mkdtemp(prefix="s3add_")
+    OUT = tmp + "/"
+    try:
+        write(res, prio)
+    finally:
+        OUT = final
+    new = set(only)
+    for name in S3_FILES:
+        op = gzip.open if name.endswith(".gz") else open
+        with op(final + name, "rt", newline="") as h:
+            old_rows = list(csv.reader(h, delimiter="\t"))
+        with op(tmp + "/" + name, "rt", newline="") as h:
+            add_rows = list(csv.reader(h, delimiter="\t"))
+        head, body = old_rows[0], [r for r in old_rows[1:] if r and r[0] not in new]
+        assert add_rows[0] == head, f"{name}: columns differ"
+        with op(final + name, "wt", newline="") as h:
+            w = csv.writer(h, delimiter="\t", lineterminator="\n")
+            w.writerow(head); w.writerows(body + add_rows[1:])
+        print(f"  {name}: {len(body)} kept + {len(add_rows) - 1} added", flush=True)
+    note = open(tmp + "/S3_summary.txt").read().strip().replace("\n", "; ")
+    with open(final + "S3_summary.txt", "a") as h:
+        h.write(f"Appended {datetime.datetime.now(datetime.timezone.utc):%Y-%m-%d %H:%M} UTC (S3_MODE=append), {len(only)} records: {note}\n")
+    shutil.rmtree(tmp, ignore_errors=True)
+
+
 def main():
     mode = os.environ.get("S3_MODE", "all")
     pdir = os.environ.get("S3_PARTS", HERE + "parts/S3/")
@@ -700,6 +742,8 @@ def main():
         with gzip.open(f"{pdir}/part_{k}of{N}.json.gz", "wt") as f:
             json.dump(res, f)
         print(f"shard {k} of {N}: {len(res)} records written")
+    elif mode == "append":
+        append(recs, prio)
     else:
         lim = int(os.environ.get("S3_LIMIT", "0"))
         only = [x for x in os.environ.get("S3_ONLY", "").split(",") if x]

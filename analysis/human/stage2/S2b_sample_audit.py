@@ -396,6 +396,9 @@ def cohort_table(samples, cur):
                 **{f"has_{k}": sum(1 for s in L if s[k]) for k in ("age", "sex", "pmi", "rin", "ph", "cause_of_death", "alcohol", "psychiatric", "race", "time_point")},
                 "smoking_from_text": sum(1 for s in L if s["smoking_source"] in ("text", "value")), "study_focus": focus}
         for cell, (col, A, B) in ARMS.items():
+            yesno = cell == "SMK-CNC" and not any(s["smoking"] == "current" for s in L) and any(s["smoking"] == "ever" for s in L)
+            if yesno:
+                A = {"ever"}  # stage-2 fix (2026-12-30): 'smoker: yes / no' or 0/1 codes ('ever' v 'non') are SMK-CNC until Screen 3
             a = [s for s in L if s[col] in A]; b = [s for s in L if s[col] in B]
             if len(a) < 2 or (B and len(b) < 2):
                 continue
@@ -410,6 +413,7 @@ def cohort_table(samples, cur):
             if not has_donor: flags.append("NO-DONOR-ID")
             if aa and ab and (min(aa) > max(ab) or min(ab) > max(aa) or abs(statistics.median(aa) - statistics.median(ab)) > 15): flags.append("AGE-GAP")
             if any(s["smoking_source"] in ("text", "value") for s in a + b): flags.append("TEXT")
+            if yesno: flags.append("YESNO")
             within = ""
             if col == "smoking":
                 wa = {donor(s) for s in a if s["diagnosis"] == "control"}; wb = {donor(s) for s in b if s["diagnosis"] == "control"}
@@ -423,6 +427,8 @@ def cohort_table(samples, cur):
 
 def norm_id(v):
     x = re.sub(r"[^a-z0-9]", "", (v or "").lower())
+    if re.fullmatch(r"(patient|pat|pt|subject|subj|sample|donor|case|control|ctrl|cont|ad|hc|nc|ci|mci|id|ind|individual|person|[a-z])\d{1,3}", x):
+        return ""  # stage-2 fix (2026-12-30): generic labels such as 'patient11' or 'ad10' recur in unrelated series (false overlaps)
     return x if len(x) >= 4 and re.search(r"\d", x) and not re.fullmatch(r"\d{1,4}", x) else ""
 
 

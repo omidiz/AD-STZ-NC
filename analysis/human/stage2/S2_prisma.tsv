@@ -1,0 +1,48 @@
+stage	item	n	note
+Identification	records found by route: Europe PMC articles (smoking query) -> accessions	19193	a record can be found by several routes
+Identification	records found by route: Europe PMC articles (AD query) -> accessions	18248	a record can be found by several routes
+Identification	records found by route: ArrayExpress / BioStudies keyword search (H0e)	3030	a record can be found by several routes
+Identification	records found by route: S2a search completion (prefilters)	1458	a record can be found by several routes
+Identification	records found by route: GEO query A (AD brain)	669	a record can be found by several routes
+Identification	records found by route: GEO query C2 (smoking blood)	406	a record can be found by several routes
+Identification	records found by route: GEO sample search (smoking, blood)	346	a record can be found by several routes
+Identification	records found by route: GEO query H1 (miRNA)	208	a record can be found by several routes
+Identification	records found by route: GEO query C1 (AD blood)	201	a record can be found by several routes
+Identification	records found by route: GEO SuperSeries / SubSeries links	170	a record can be found by several routes
+Identification	records found by route: GEO sample search (AD, brain)	109	a record can be found by several routes
+Identification	records found by route: GEO query B (smoking brain)	86	a record can be found by several routes
+Identification	records found by route: GEO sample search (smoking, brain)	77	a record can be found by several routes
+Identification	records found by route: OmicsDI	77	a record can be found by several routes
+Identification	records found by route: GEO query D (other substance use, brain)	68	a record can be found by several routes
+Identification	records found by route: GEO sample search (AD, blood)	59	a record can be found by several routes
+Identification	records found by route: SRA BioSample	36	a record can be found by several routes
+Identification	records found by route: CNCB-NGDC BioProject	34	a record can be found by several routes
+Identification	records found by route: Expression Atlas	11	a record can be found by several routes
+Identification	records found by route: known key series (P0)	6	a record can be found by several routes
+Identification	records found by route: CNGBdb	6	a record can be found by several routes
+Identification	records found by route: rodent screen hand-over	5	a record can be found by several routes
+Identification	records found, sum over routes	44503	
+Identification	duplicates removed (same accession found by several routes)	8275	
+Identification	unique dataset records screened	36228	
+Screen 1 (title, summary, record metadata)	excluded	34944	HX01 15141; HX02 13842; HX05 2376; HX09 2373; HX07 476; HX11 346; HX06 332; HX03 57; HX04 1
+Screen 1 (title, summary, record metadata)	linked to another record (LINK)	1	
+Screen 1 (title, summary, record metadata)	controlled access: sought, not retrieved (PEND)	476	dbGaP 233; EGA 176; Synapse 67
+Screen 1 (title, summary, record metadata)	passed to Screen 2 (INCL + UNC)	807	INCL 306, UNC 501
+Screen 2 (sample metadata)	awaiting hand screening: S2a record outside GEO	390	
+Screen 2 (sample metadata)	evidence map only: cohorts of 2 to 9 donors per arm (not hand-reviewed)	109	
+Screen 2 (sample metadata)	hand review: UNC	99	
+Screen 2 (sample metadata)	awaiting hand screening: GEO record flagged at Screen 1	94	
+Screen 2 (sample metadata)	hand review: INCL	82	
+Screen 2 (sample metadata)	hand review: LINK	25	
+Screen 2 (sample metadata)	awaiting hand screening: no sample table read (SRA)	4	
+Screen 2 (sample metadata)	hand review: EXCL	2	HX04 1; HX02 1
+Screen 2 (sample metadata)	duplicate (ArrayExpress copy of a GEO series)	1	
+Screen 2 (sample metadata)	added by hand at Screen 3	1	
+Screen 3 (papers and files)	records assessed	182	
+Screen 3 (papers and files)	records INCL	81	
+Screen 3 (papers and files)	records UNC	101	
+Screen 3 (papers and files)	records EXCL	0	
+Included	records included (INCL)	81	
+Included	independence groups with an INCL smoking cell	22	
+Included	independence groups with an INCL AD cell	47	
+Included	records still uncertain (UNC, to resolve in P3)	101	

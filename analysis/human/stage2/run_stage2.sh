@@ -299,12 +299,26 @@ round3_queue() {
   echo "STAGE 2 KAGGLE WORK COMPLETE (round $ROUND)"
 }
 
+# ---- Round 5: Screen 3 harvest of the records added after round 3 (S3_MODE=append); one notebook does it, the others exit
+round5_queue() {
+  pull; [ -e $P/S3add/DONE ] && { echo "STAGE 2 KAGGLE WORK COMPLETE (round $ROUND)"; return 0; }
+  claim $P/S3add || { echo "another notebook runs round $ROUND; nothing to do here"; return 0; }
+  step "S3 append: papers, full text and supplementary tables of the records without Screen 3 rows"
+  S3_MODE=append run S3_append python3 -I $S/S3_paper_audit.py
+  date -u > $P/S3add/DONE
+  push "Human stage 2 (Kaggle, round $ROUND): S3 Screen 3 paper audit of the added records (append)" $S/S3_papers.tsv $S/S3_snippets.tsv.gz \
+    $S/S3_tables.tsv.gz $S/S3_tobacco.tsv $S/S3_supp_tables.tsv $S/S3_statements.tsv $S/S3_mined_candidates.tsv $S/S3_summary.txt \
+    $S/logs/S3_append.log $P/S3add
+  echo "STAGE 2 KAGGLE WORK COMPLETE (round $ROUND)"
+}
+
 echo "round $ROUND (parts in $P)"
 case "${ROLE:-slot}" in
   slot)
     if [ "$ROUND" -gt 1 ]; then  # round 2+: S2a and the H0 downloads are kept; a task queue for any number of notebooks
       : "${SLOT:?set SLOT=0..9}"
-      if [ "$ROUND" -eq 3 ]; then round3_queue; else round_queue; fi  # rounds 2 and 4: H0, H0e, H0c, Screen 1, S2b
+      if [ "$ROUND" -eq 3 ]; then round3_queue; elif [ "$ROUND" -eq 5 ]; then round5_queue
+      else round_queue; fi  # rounds 2 and 4: H0, H0e, H0c, Screen 1, S2b
       rm -rf $H/__pycache__ $S/__pycache__; exit 0
     fi
     : "${SLOT:?set SLOT=0..4}"

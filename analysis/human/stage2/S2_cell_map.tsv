@@ -1,0 +1,275 @@
+id	cell	decision	tissue	kind	donors_A	donors_B	basis
+GSE30272	SMK-CN	INCL	DLPFC (BA9/46)	bulk	42	116	hand
+GSE171936	SMK-CNC	INCL	nucleus accumbens	bulk	50	171	hand
+GSE253155	SMK-CNC	INCL	nucleus accumbens	bulk	54	44	S2b
+GSE253155	SMK-CNC	INCL	DLPFC (BA9/46)	bulk	50	46	S2b
+GSE102556	SMK-CNC	UNC	hippocampus	bulk	18	12	S2b (subiculum)
+GSE102556	SMK-CNC	UNC	nucleus accumbens	bulk	19	14	S2b
+GSE102556	SMK-CNC	UNC	cingulate cortex	bulk	13	11	S2b (subgenual cingulate, Cg25)
+GSE102556	SMK-CNC	UNC	insula	bulk	19	14	S2b
+GSE102556	SMK-CNC	UNC	DLPFC (BA9/46)	bulk	19	14	S2b
+GSE102556	SMK-CNC	UNC	orbitofrontal cortex	bulk	19	14	S2b
+GSE181741	SMK-CN	UNC	caudate	bulk	15	5	hand
+GSE182649	SMK-CN	UNC	VTA / midbrain	bulk	15	5	hand
+GSE181520	SMK-CN	UNC	VTA / midbrain	miRNA / small RNA	15	5	S2b
+GSE181520	SMK-CN	UNC	amygdala	miRNA / small RNA	15	5	S2b
+GSE181520	SMK-CN	UNC	cerebellum	miRNA / small RNA	15	5	S2b
+GSE181520	SMK-CN	UNC	hippocampus	miRNA / small RNA	15	5	S2b
+GSE181520	SMK-CN	UNC	nucleus accumbens	miRNA / small RNA	15	5	S2b
+GSE181520	SMK-CN	UNC	frontal cortex (other or unstated subregion)	miRNA / small RNA	15	5	S2b
+GSE181520	SMK-CN	UNC	caudate	miRNA / small RNA	15	5	S2b
+GSE181520	SMK-CN	UNC	putamen	miRNA / small RNA	15	5	S2b
+GSE180722	SMK-CN	UNC	amygdala	bulk	8	4	S2b
+GSE180722	SMK-CN	UNC	cerebellum	bulk	8	4	S2b
+GSE180722	SMK-CN	UNC	hippocampus	bulk	8	4	S2b
+GSE180722	SMK-CN	UNC	frontal cortex (other or unstated subregion)	bulk	8	4	S2b
+GSE180722	SMK-CN	UNC	caudate	bulk	8	4	S2b
+GSE180722	SMK-CN	UNC	putamen	bulk	8	4	S2b
+GSE180700	SMK-CN	UNC	amygdala	miRNA / small RNA	8	4	S2b
+GSE180700	SMK-CN	UNC	cerebellum	miRNA / small RNA	8	4	S2b
+GSE180700	SMK-CN	UNC	hippocampus	miRNA / small RNA	8	4	S2b
+GSE180700	SMK-CN	UNC	frontal cortex (other or unstated subregion)	miRNA / small RNA	8	4	S2b
+GSE180700	SMK-CN	UNC	caudate	miRNA / small RNA	8	4	S2b
+GSE180700	SMK-CN	UNC	putamen	miRNA / small RNA	8	4	S2b
+GSE44456	SMK-CN	UNC	hippocampus	bulk	18	12	hand
+GSE174409	SMK-CNC	UNC	nucleus accumbens	bulk	20	17	S2b
+GSE174409	SMK-CNC	UNC	DLPFC (BA9/46)	bulk	20	17	S2b
+GSE20568	SMK-CNC	UNC	nucleus accumbens	bulk	10	10	hand
+GSE225158	SMK-CNC	UNC	caudate	single-cell	7	3	hand (multi)
+GSE225158	SMK-CNC	UNC	putamen	single-cell	7	3	hand (multi)
+E-MTAB-2325	SMK-CNC	UNC	occipital / visual cortex	bulk	8	10	hand
+GSE158699	SMK-CF	INCL	whole blood	bulk	941	1702	hand (COPDGene)
+GSE97474	SMK-CN	UNC	whole blood	bulk	51	66	hand
+E-TABM-305	SMK-CNC	UNC	lymphocytes	bulk	297	922	hand
+GSE324136	SMK-CF	UNC	whole blood	bulk	156	472	hand
+GSE87650	SMK-CN	INCL	whole blood	bulk	99	168	S2b
+GSE69683	SMK-CNC	UNC	whole blood	bulk	88	246	hand
+GSE120906	SMK-CNC	UNC	whole blood	bulk	20	20	hand
+GSE15289	SMK-CNC	INCL	whole blood	bulk	74	211	hand
+E-MTAB-6666	SMK-CNC	INCL	whole blood	bulk	72	270	hand
+GSE274848	SMK-CNC	UNC	monocytes	bulk	66	99	hand
+E-MTAB-5278	SMK-CN	INCL	whole blood	bulk	114	59	hand
+E-MTAB-5279	SMK-CN	INCL	whole blood	bulk	30	29	hand
+E-MTAB-12751	SMK-CN	INCL	B cells	bulk	59	47	S2b
+E-MTAB-12751	SMK-CN	INCL	CD4 T cells	bulk	64	48	S2b
+E-MTAB-12751	SMK-CN	INCL	CD8 T cells	bulk	64	47	S2b
+E-MTAB-12751	SMK-CN	INCL	monocytes	bulk	60	47	S2b
+E-MTAB-12751	SMK-CN	INCL	neutrophils	bulk	59	48	S2b
+E-MTAB-12751	SMK-CN	INCL	platelets	bulk	64	48	S2b
+E-MTAB-12751	SMK-CN	INCL	whole blood	bulk	66	50	S2b
+GSE318816	SMK-EN	UNC	whole blood	bulk	56	70	hand
+GSE223043	SMK-CNC	INCL	whole blood	miRNA / small RNA	54	83	hand
+GSE64591	SMK-EN	UNC	plasma	miRNA / small RNA	149	51	hand
+E-MTAB-13006	SMK-CN	UNC	whole blood	bulk	53	50	hand
+GSE20189	SMK-CN	INCL	whole blood	bulk	55	43	hand
+GSE307931	SMK-EN	UNC	whole blood	bulk	116	43	hand
+GSE55962	SMK-CNC	INCL	PBMC	bulk	42	40	hand
+GSE18723	SMK-CN	INCL	B cells	bulk	39	39	hand
+GSE19738	SMK-CN	UNC	whole blood	bulk	28	20	hand
+GSE20686	SMK-CN	INCL	whole blood	bulk	39	95	hand
+GSE252168	SMK-EN	INCL	whole blood	bulk	264	39	hand
+GSE42057	SMK-CF	INCL	PBMC	bulk	35	100	hand
+GSE103393	SMK-EN	UNC	plasma	miRNA / small RNA	34	72	hand
+GSE73408	SMK-CNC	UNC	whole blood	bulk	34	75	hand
+GSE177034	SMK-CNC	UNC	whole blood	bulk	33	65	hand
+GSE71220	SMK-CF	INCL	whole blood	bulk	131	459	hand
+GSE13255	SMK-CN	UNC	PBMC	bulk	35	26	hand
+GSE135304	SMK-CF	UNC	whole blood	bulk	188	392	hand
+GSE108375	SMK-CF	UNC	whole blood	bulk	94	204	hand
+GSE21862	SMK-CNC	UNC	PBMC	bulk	26	99	hand
+GSE47415	SMK-CN	INCL	whole blood	bulk	24	24	hand
+GSE23323	SMK-CNC	INCL	whole blood	bulk	22	22	hand
+GSE241957	SMK-CN	UNC	whole blood	bulk	22	36	hand
+GSE34198	SMK-CNC	UNC	whole blood	bulk	22	75	hand
+GSE27272	SMK-CNC	INCL	whole blood	bulk	19	46	hand
+GSE119533	SMK-CNC	UNC	PBMC	bulk	18	78	hand
+GSE29707	SMK-EN	UNC	whole blood	miRNA / small RNA	21	18	hand
+GSE188232	SMK-CN	UNC	plasma	miRNA / small RNA	68	17	hand
+GSE198048	SMK-EN	UNC	whole blood	bulk	173	17	hand
+GSE220113	SMK-CN	INCL	B cells	bulk	18	17	hand
+GSE185101	SMK-EN	UNC	PBMC	bulk	16	30	hand
+GSE39400	SMK-CNC	UNC	whole blood	bulk	22	16	hand
+GSE68549	SMK-CN	INCL	whole blood	bulk	16	24	hand
+GSE18312	SMK-CNC	UNC	PBMC	bulk	15	15	hand
+GSE207715	SMK-CN	UNC	whole blood	miRNA / small RNA	84	15	hand
+GSE271789	SMK-EN	UNC	PBMC	single-cell	22	15	hand
+E-MTAB-5621	SMK-EN	UNC	monocytes	bulk	14	20	hand
+GSE105449	SMK-CNC	UNC	monocytes	miRNA / small RNA	14	49	hand
+GSE133298	SMK-EN	UNC	PBMC	bulk	14	13	hand
+GSE221911	SMK-CN	UNC	whole blood	bulk	13	102	hand
+GSE45847	SMK-EN	UNC	PBMC	bulk	13	29	hand
+GSE23515	SMK-CNC	UNC	whole blood	bulk	12	12	hand
+GSE273435	SMK-CNC	UNC	serum	extracellular RNA	12	83	hand
+GSE352464	SMK-EN	UNC	plasma	miRNA / small RNA	22	12	hand
+GSE69960	SMK-CN	INCL	plasma	miRNA / small RNA	28	12	hand
+E-MTAB-11279	SMK-CNC	UNC	whole blood	bulk	19	11	hand
+GSE138974	SMK-CNC	INCL	B cells	bulk	9	10	S2b
+GSE138974	SMK-CNC	INCL	CD4 T cells	bulk	9	10	S2b
+GSE138974	SMK-CNC	INCL	CD8 T cells	bulk	9	10	S2b
+GSE138974	SMK-CNC	INCL	monocytes	bulk	9	10	S2b
+GSE138974	SMK-CNC	INCL	NK cells	bulk	12	11	S2b (CD56)
+GSE155644	SMK-EN	UNC	PBMC	bulk	17	11	hand
+GSE180081	SMK-CNC	UNC	whole blood	bulk	11	85	hand
+GSE233844	SMK-EN	UNC	PBMC	single-cell	27	11	hand
+GSE231922	SMK-CNC	UNC	plasma	miRNA / small RNA	10	10	hand
+GSE305086	SMK-CNC	INCL	whole blood	bulk	11	10	hand
+GSE161986	SMK-CN	UNC	frontal cortex (other or unstated subregion)	bulk	20	6	hand; paper: PFC (subregion not stated), NSW TRC
+GSE44768	AD-C	INCL	cerebellum	bulk	129	101	hand
+GSE44771	AD-C	INCL	occipital / visual cortex	bulk	129	101	hand
+GSE132903	AD-C	INCL	temporal cortex	bulk	97	98	hand
+GSE313307	AD-C	INCL	frontal cortex (other or unstated subregion)	bulk	113	89	hand
+GSE5281	AD-C	INCL	entorhinal cortex	bulk	10	13	S2b
+GSE5281	AD-C	INCL	hippocampus	bulk	10	13	S2b
+GSE5281	AD-C	INCL	occipital / visual cortex	bulk	19	12	S2b
+GSE5281	AD-C	INCL	frontal cortex (other or unstated subregion)	bulk	23	11	S2b (superior frontal gyrus)
+GSE5281	AD-C	INCL	temporal cortex	bulk	16	12	S2b
+GSE125583	AD-C	INCL	temporal cortex	bulk	219	70	hand
+GSE95587	AD-C	INCL	temporal cortex	bulk	84	33	hand
+GSE278723	AD-C	INCL	hippocampus	bulk	74	64	hand
+GSE261775	AD-C	INCL	temporal cortex	bulk	44	50	hand
+GSE109887	AD-C	INCL	temporal cortex	bulk	46	32	hand
+GSE140841	AD-C	INCL	entorhinal cortex	bulk	38	24	S2b
+GSE140841	AD-C	INCL	DLPFC (BA9/46)	bulk	37	27	S2b
+GSE118553	AD-C	INCL	cerebellum	bulk	36	18	S2b
+GSE118553	AD-C	INCL	entorhinal cortex	bulk	35	15	S2b
+GSE118553	AD-C	INCL	frontal cortex (other or unstated subregion)	bulk	40	22	S2b
+GSE118553	AD-C	INCL	temporal cortex	bulk	45	25	S2b
+GSE48350	AD-C	INCL	entorhinal cortex	bulk	15	39	S2b
+GSE48350	AD-C	INCL	hippocampus	bulk	19	43	S2b
+GSE48350	AD-C	INCL	parietal cortex	bulk	25	43	S2b
+GSE48350	AD-C	INCL	frontal cortex (other or unstated subregion)	bulk	21	48	S2b (superior frontal gyrus)
+GSE84422	AD-C	INCL	amygdala	bulk	36	15	S2b row pools MSBB subregions; per-region donors in P3
+GSE84422	AD-C	INCL	nucleus accumbens	bulk	38	13	S2b row pools MSBB subregions; per-region donors in P3
+GSE84422	AD-C	INCL	hippocampus	bulk	59	17	S2b row pools MSBB subregions; per-region donors in P3
+GSE84422	AD-C	INCL	precentral gyrus	bulk	44	5	S2b row pools MSBB subregions; per-region donors in P3
+GSE84422	AD-C	INCL	cingulate cortex	bulk	65	19	S2b row pools MSBB subregions; per-region donors in P3
+GSE84422	AD-C	INCL	DLPFC (BA9/46)	bulk	66	18	S2b row pools frontal pole, IFG, DLPFC (BM46) and PFC; per-region donors in P3
+GSE84422	AD-C	INCL	caudate	bulk	54	13	S2b row pools MSBB subregions; per-region donors in P3
+GSE84422	AD-C	INCL	putamen	bulk	54	13	S2b row pools MSBB subregions; per-region donors in P3
+GSE84422	AD-C	INCL	temporal cortex	bulk	70	17	S2b row pools MSBB subregions; per-region donors in P3
+E-MTAB-14167	AD-C	INCL	cerebellum	bulk	23	28	S2b
+E-MTAB-14167	AD-C	INCL	frontal cortex (other or unstated subregion)	bulk	20	21	S2b
+GSE148822	AD-C	INCL	occipital / visual cortex	bulk	28	20	S2b
+GSE148822	AD-C	INCL	temporal cortex	bulk	28	19	S2b (occipitotemporal cortex)
+GSE113524	AD-C	INCL	olfactory bulb	bulk	19	20	hand
+GSE354056	AD-C	INCL	serum	miRNA / small RNA	27	18	S2b
+GSE354056	AD-C	INCL	temporal cortex	miRNA / small RNA	27	18	S2b
+GSE138261	AD-C	INCL	cortex, region not stated	bulk	31	33	hand
+GSE29378	AD-C	INCL	hippocampus	bulk	17	16	hand
+GSE36980	AD-C	INCL	hippocampus	bulk	8	10	S2b
+GSE36980	AD-C	INCL	frontal cortex (other or unstated subregion)	bulk	15	18	S2b
+GSE36980	AD-C	INCL	temporal cortex	bulk	10	19	S2b
+GSE260461	AD-C	INCL	parietal cortex	bulk	14	14	hand
+GSE243743	AD-MCI	INCL	neutrophils	bulk	38	47	hand
+GSE276756	AD-C	INCL	cortex, region not stated	sorted fraction (synaptic)	27	14	hand
+GSE276898	AD-C	INCL	cortex, region not stated	miRNA / small RNA	27	14	hand
+GSE261050	AD-C	INCL	cingulate cortex	bulk	34	11	S2b
+GSE261050	AD-C	INCL	insula	bulk	42	14	S2b
+GSE261817	AD-C	INCL	frontal cortex (other or unstated subregion)	bulk	12	12	hand (superior frontal gyrus)
+GSE122063	AD-C	INCL	frontal cortex (other or unstated subregion)	bulk	12	11	S2b
+GSE122063	AD-C	INCL	temporal cortex	bulk	12	11	S2b
+GSE174367	AD-C	UNC	cerebellum	single-cell	48	48	S2b
+GSE174367	AD-C	UNC	frontal cortex (other or unstated subregion)	single-cell	70	64	S2b
+GSE218203	AD-C	UNC	cortex, region not stated	bulk	43	118	hand
+GSE297551	AD-C	UNC	DLPFC (BA9/46)	bulk	30	30	hand
+GSE237718	AD-C	UNC	temporal cortex	bulk	29	27	hand
+GSE254205	AD-C	UNC	frontal cortex (other or unstated subregion)	sorted fraction (microglia)	54	23	hand; paper: superior frontal and fusiform gyrus
+GSE125050	AD-C	UNC	frontal cortex (other or unstated subregion)	sorted fraction (cell types)	21	21	hand (superior frontal gyrus)
+GSE342635	AD-C	UNC	hypothalamus	single-cell	21	21	hand
+GSE159541	AD-C	UNC	temporal cortex	miRNA / small RNA (brain EV)	69	21	hand (multi)
+GSE159541	AD-C	UNC	parietal cortex	miRNA / small RNA (brain EV)	69	21	hand (multi)
+GSE310554	AD-C	UNC	frontal cortex (other or unstated subregion)	single-cell	19	20	hand
+GSE214979	AD-C	UNC	DLPFC (BA9/46)	single-cell	18	19	hand
+GSE226901	AD-C	UNC	temporal cortex	laser-capture (plaque-near and plaque-far)	40	18	paper: superior temporal gyrus (BA22)
+GSE345053	AD-C	UNC	temporal cortex	bulk	46	15	hand
+GSE266459	AD-C	UNC	cortex, region not stated	bulk	12	12	hand
+GSE233208	AD-C	UNC	frontal cortex (other or unstated subregion)	single-cell	12	12	hand
+GSE160936	AD-C	UNC	entorhinal and somatosensory cortex	sorted fraction (astrocytes, microglia)	12	12	S2b (ec, ssc)
+GSE327289	AD-C	UNC	temporal cortex	single-cell	16	12	hand
+GSE167494	AD-C	UNC	frontal cortex (other or unstated subregion)	single-cell	13	11	hand
+E-MTAB-11983	AD-C	UNC	cortex, region not stated	miRNA / small RNA	10	10	hand (synaptosomes)
+GSE120584	AD-C	INCL	serum	miRNA / small RNA	1021	288	hand
+GSE140829	AD-C	INCL	whole blood	bulk	204	249	hand
+GSE63060	AD-C	INCL	whole blood	bulk	145	104	hand
+GSE63061	AD-C	INCL	whole blood	bulk	139	134	hand
+GSE248417	AD-C	UNC	whole blood	bulk	49	49	hand
+GSE248422	AD-C	INCL	whole blood	miRNA / small RNA	49	49	hand
+GSE85426	AD-C	INCL	whole blood	bulk	90	90	hand
+GSE338073	AD-C	INCL	plasma	miRNA / small RNA	87	82	hand
+GSE305625	AD-C	INCL	plasma	miRNA / small RNA	77	83	hand
+GSE226602	AD-C	INCL	PBMC	bulk	56	44	hand
+GSE153104	AD-C	INCL	CD4 T cells	bulk	27	28	S2b
+GSE153104	AD-C	INCL	CD8 T cells	bulk	26	30	S2b
+GSE153104	AD-C	INCL	PBMC	bulk	27	28	S2b
+GSE46579	AD-C	INCL	whole blood	miRNA / small RNA	48	22	hand
+GSE249477	AD-C	INCL	whole blood	bulk	21	21	hand
+E-MTAB-11103	AD-MCI	INCL	plasma	miRNA / small RNA	20	20	hand
+GSE311885	AD-C	INCL	plasma	miRNA / small RNA	20	21	hand
+E-MTAB-6094	AD-C	INCL	PBMC	bulk	22	13	hand
+GSE352256	AD-C	INCL	whole blood	bulk	10	10	hand
+GSE279624	AD-C	INCL	plasma	miRNA / small RNA	10	10	hand
+GSE122438	AD-C	UNC	PBMC	bulk	40	29	hand
+GSE350859	AD-C	UNC	plasma	extracellular RNA	29	26	hand (method study)
+GSE215789	AD-C	UNC	plasma	miRNA / small RNA	28	21	hand (multi)
+GSE215789	AD-C	UNC	serum	miRNA / small RNA	28	21	hand (multi)
+E-MTAB-10600	AD-C	UNC	whole blood	bulk	17	17	hand
+GSE242923	AD-C	UNC	serum	miRNA / small RNA	17	12	hand
+GSE239454	AD-C	UNC	leukocytes	bulk	11	15	S2b (blood leukocytes)
+GSE106241	AD-PATH	INCL	temporal cortex	bulk	60		hand
+GSE110732	AD-PATH	INCL	frontal cortex (other or unstated subregion)	sorted fraction (neurons)	129	0	paper: prefrontal cortex neurons
+GSE1297	AD-PATH	INCL	hippocampus	bulk	31		hand
+GSE131617	AD-PATH	INCL	entorhinal cortex	bulk	71	0	S2b
+GSE131617	AD-PATH	INCL	frontal cortex (other or unstated subregion)	bulk	71	0	S2b
+GSE131617	AD-PATH	INCL	temporal cortex	bulk	71	0	S2b
+GSE264648	AD-PATH	INCL	entorhinal, temporal and visual cortex (pooled; split in P3)	bulk	49		paper: EC, MTG, secondary visual cortex
+GSE29652	AD-PATH	INCL	temporal cortex	bulk	18		hand
+GSE136243	AD-PATH	UNC	plasma	extracellular RNA	35		hand
+GSE222007	AD-PATH	UNC	frontal cortex (other or unstated subregion)	bulk	20		hand
+GSE147528	AD-PATH	UNC	entorhinal cortex	single-cell	10	0	S2b
+GSE147528	AD-PATH	UNC	frontal cortex (other or unstated subregion)	single-cell	10	0	S2b
+GSE62699	SMK-CN	UNC	nucleus accumbens	bulk	42	18	hand
+GSE33000	AD-C	INCL	DLPFC (BA9/46)	bulk	310	157	paper: DLPFC (BA9), HBTRC
+GSE44770	AD-C	INCL	DLPFC (BA9/46)	bulk	129	101	paper: dorsolateral PFC (BA9), HBTRC
+GSE68559	SMK-CNC	UNC	cingulate cortex	bulk	4	3	S2b (BA24)
+GSE68559	SMK-CNC	UNC	insula	bulk	4	3	S2b
+GSE68559	SMK-CNC	UNC	amygdala	bulk	4	3	S2b
+GSE68559	SMK-CNC	UNC	cerebellum	bulk	4	3	S2b
+GSE68559	SMK-CNC	UNC	hippocampus	bulk	4	3	S2b
+GSE68559	SMK-CNC	UNC	DLPFC (BA9/46)	bulk	5	5	S2b (BA46; BA10 also sampled)
+GSE68559	SMK-CNC	UNC	putamen	bulk	4	3	S2b
+GSE68559	SMK-CNC	UNC	temporal cortex	bulk	4	3	S2b (BA22)
+GSE97810	SMK-CN	UNC	PBMC	bulk	63	82	S2b
+GSE97810	SMK-CN	UNC	CD4 T cells	bulk	56	68	S2b
+GSE97810	SMK-CN	UNC	CD8 T cells	bulk	56	72	S2b
+GSE97810	SMK-CN	UNC	monocytes	bulk	55	72	S2b
+E-MTAB-6667	SMK-CNC	INCL	neutrophils	bulk	70	258	S2b (CD15)
+E-MTAB-6667	SMK-CNC	INCL	B cells	bulk	70	255	S2b (CD19)
+E-MTAB-6667	SMK-CNC	INCL	monocytes	bulk	73	257	S2b (CD14)
+E-MTAB-6667	SMK-CNC	INCL	platelets	bulk	59	221	S2b
+E-MTAB-6667	SMK-CNC	INCL	CD4 T cells	bulk	69	265	S2b (label 't cell'; CD4 or CD8 to confirm in P3)
+E-MTAB-6667	SMK-CNC	INCL	CD8 T cells	bulk	71	248	S2b (label 'thymocyte'; CD4 or CD8 to confirm in P3)
+GSE263468	AD-PATH	INCL	DLPFC (BA9/46)	single-cell	46		paper: BA9
+GSE263468	AD-PATH	INCL	parietal cortex	single-cell	46		paper: precuneus (BA7)
+GSE263468	AD-PATH	INCL	occipital / visual cortex	single-cell	46		paper: BA17
+GSE181804	SMK-CN	UNC	hippocampus	bulk	15	5	S2b; region SubSeries of GSE181982, decision of GSE181741 (Screen 2)
+GSE181813	SMK-CN	UNC	cerebellum	bulk	15	5	S2b; region SubSeries of GSE181982, decision of GSE181741 (Screen 2)
+GSE181981	SMK-CN	UNC	amygdala	bulk	15	5	S2b; region SubSeries of GSE181982, decision of GSE181741 (Screen 2)
+GSE182173	SMK-CN	UNC	frontal cortex (other or unstated subregion)	bulk	15	5	S2b; region SubSeries of GSE181982, decision of GSE181741 (Screen 2)
+GSE182223	SMK-CN	UNC	nucleus accumbens	bulk	15	5	S2b; region SubSeries of GSE181982, decision of GSE181741 (Screen 2)
+GSE182440	SMK-CN	UNC	putamen	bulk	15	5	S2b; region SubSeries of GSE181982, decision of GSE181741 (Screen 2)
+GSE117064	SMK-CNC	UNC	serum	miRNA / small RNA	288	1324	hand (YESNO record, Screen 3 pending)
+GSE124326	SMK-CNC	UNC	whole blood	bulk	113	335	hand (YESNO record, Screen 3 pending)
+GSE132607	SMK-CNC	UNC	PBMC	bulk	182	91	hand (YESNO record, Screen 3 pending)
+GSE104640	SMK-CNC	UNC	monocytes	bulk	150	52	hand (YESNO record, Screen 3 pending)
+GSE65403	SMK-CNC	UNC	PBMC	bulk	59	36	hand (YESNO record, Screen 3 pending)
+GSE65213	SMK-CNC	UNC	PBMC	bulk	55	34	hand (YESNO record, Screen 3 pending)
+GSE65341	SMK-CNC	UNC	PBMC	bulk	55	35	hand (YESNO record, Screen 3 pending)
+GSE65317	SMK-CNC	UNC	PBMC	bulk	51	36	hand (YESNO record, Screen 3 pending)
+GSE65298	SMK-CNC	UNC	PBMC	bulk	32	24	hand (YESNO record, Screen 3 pending)
+GSE68526	SMK-CNC	UNC	whole blood	bulk	76	45	hand (YESNO record, Screen 3 pending)
+GSE79092	SMK-CNC	UNC	whole blood	bulk	53	53	hand (YESNO record, Screen 3 pending)
+GSE94138	SMK-CNC	UNC	whole blood	bulk	14	79	hand (YESNO record, Screen 3 pending)
+GSE87656	SMK-CNC	UNC	whole blood	bulk	11	119	hand (YESNO record, Screen 3 pending)
+GSE45330	SMK-CNC	UNC	PBMC	bulk	11	66	hand (YESNO record, Screen 3 pending)
+GSE182183	SMK-CNC	UNC	serum	miRNA / small RNA	11	17	hand (YESNO record, Screen 3 pending)
+GSE75511	SMK-CNC	UNC	whole blood	bulk	12	152	hand (YESNO record, Screen 3 pending)

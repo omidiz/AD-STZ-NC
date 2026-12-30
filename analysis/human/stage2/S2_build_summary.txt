@@ -1,0 +1,19 @@
+S2 build: 274 map rows, 188 records, 155 independence groups, 251 cell rows, 46 gate rows
+Gate (bulk):
+  whole blood: Level 2 (SMK-CN only: Level 2; if UNC confirmed: Level 2); smoking INCL 12 / clean>=20 7 / with UNC 32; AD INCL 5 / clean>=20 4
+  DLPFC (BA9/46): Level 2 (SMK-CN only: Level 1; if UNC confirmed: Level 2); smoking INCL 2 / clean>=20 1 / with UNC 5; AD INCL 3 / clean>=20 2
+  PBMC: Level 1 (SMK-CN only: below Level 1; if UNC confirmed: Level 2); smoking INCL 1 / clean>=20 1 / with UNC 9; AD INCL 3 / clean>=20 2
+  CD4 T cells: Level 1 (SMK-CN only: Level 1; if UNC confirmed: Level 1); smoking INCL 3 / clean>=20 2 / with UNC 4; AD INCL 1 / clean>=20 1
+  CD8 T cells: Level 1 (SMK-CN only: Level 1; if UNC confirmed: Level 1); smoking INCL 3 / clean>=20 2 / with UNC 4; AD INCL 1 / clean>=20 1
+  cerebellum: below Level 1 (SMK-CN only: below Level 1; if UNC confirmed: Level 2); smoking INCL 0 / clean>=20 0 / with UNC 2; AD INCL 3 / clean>=20 2
+  cingulate cortex: below Level 1 (SMK-CN only: below Level 1; if UNC confirmed: Level 2); smoking INCL 0 / clean>=20 0 / with UNC 2; AD INCL 2 / clean>=20 0
+  frontal cortex (other or unstated subregion): below Level 1 (SMK-CN only: below Level 1; if UNC confirmed: Level 2); smoking INCL 0 / clean>=20 0 / with UNC 2; AD INCL 8 / clean>=20 3
+  hippocampus: below Level 1 (SMK-CN only: below Level 1; if UNC confirmed: Level 2); smoking INCL 0 / clean>=20 0 / with UNC 4; AD INCL 6 / clean>=20 0
+  amygdala: below Level 1 (SMK-CN only: below Level 1; if UNC confirmed: below Level 1); smoking INCL 0 / clean>=20 0 / with UNC 2; AD INCL 1 / clean>=20 0
+  caudate: below Level 1 (SMK-CN only: below Level 1; if UNC confirmed: below Level 1); smoking INCL 0 / clean>=20 0 / with UNC 1; AD INCL 1 / clean>=20 0
+  insula: below Level 1 (SMK-CN only: below Level 1; if UNC confirmed: below Level 1); smoking INCL 0 / clean>=20 0 / with UNC 2; AD INCL 1 / clean>=20 0
+  nucleus accumbens: below Level 1 (SMK-CN only: below Level 1; if UNC confirmed: below Level 1); smoking INCL 1 / clean>=20 1 / with UNC 6; AD INCL 1 / clean>=20 0
+  occipital / visual cortex: below Level 1 (SMK-CN only: below Level 1; if UNC confirmed: below Level 1); smoking INCL 0 / clean>=20 0 / with UNC 1; AD INCL 3 / clean>=20 2
+  putamen: below Level 1 (SMK-CN only: below Level 1; if UNC confirmed: below Level 1); smoking INCL 0 / clean>=20 0 / with UNC 2; AD INCL 1 / clean>=20 0
+  temporal cortex: below Level 1 (SMK-CN only: below Level 1; if UNC confirmed: below Level 1); smoking INCL 0 / clean>=20 0 / with UNC 1; AD INCL 10 / clean>=20 5
+Screen 2 disposition: awaiting hand screening: S2a record outside GEO 390; evidence map only: cohorts of 2 to 9 donors per arm (not hand-reviewed) 109; hand review: UNC 99; awaiting hand screening: GEO record flagged at Screen 1 94; hand review: INCL 82; hand review: LINK 25; awaiting hand screening: no sample table read (SRA) 4; hand review: EXCL 2; duplicate (ArrayExpress copy of a GEO series) 1; added by hand at Screen 3 1

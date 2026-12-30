@@ -107,6 +107,8 @@ used.
   - donor-ID matches;
   - matches of donor demographic tuples (age, sex, PMI, race, and RIN or pH where given) between series from the same bank or group;
   - hand group labels with a reason.
+- Donor IDs made of a generic word and up to 3 digits ("patient11", "ad10", "c140") are not used for the donor-ID signal: they recur
+  in unrelated series (added 2026-12-30).
 - **Two GSE accessions are not two cohorts** (protocol 5.4). The gate is counted in independence groups.
 - **No expression-based duplicate check in stage 2.** It needs expression values and is left to P3.
 
@@ -156,6 +158,8 @@ Each item below is recorded for each arm.
 | SC | single-cell data |
 | LANE | group = lane (D-27) |
 | TOBACCO | tobacco-industry link (D-25) |
+| YESNO | smoking is a yes / no or 0 / 1 field: "smoker" may be current or ever (cell SMK-CNC until Screen 3; added 2026-12-30) |
+| S3-PENDING | added after the round-3 harvest: no Screen 3 paper audit yet (added 2026-12-30) |
 
 ## 7. Roles (protocol 5.4)
 

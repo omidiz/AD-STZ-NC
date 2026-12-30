@@ -1,3 +1,4 @@
 Screen 2 sample audit, 2026-12-30 10:30 UTC
 records 686; read errors 0; samples 114477; cohort rows 673; overlap pairs 69
 Retries in the session (2026-12-30): the 31 records with EBI read errors in round 4 (connection resets from Kaggle) were read again in the session, all without error; GSE62699 was added (Screen 1 hand decision UNC); E-MTAB-16535 (atopic dermatitis, curation exclusion now applied to ArrayExpress records in Screen 1) was removed. Merged with the 10 round-4 parts.
+rebuilt 2026-12-30 10:52 UTC without network (S2B_MODE=rebuild): smoking coded 0 / 1 or yes / no ('ever' v 'non', no 'current') now gives an SMK-CNC row with flag YESNO (+24 cohort rows, 21 records); generic donor labels (patient11, ad10, c140) are no longer donor-ID overlaps (-3 false pairs). Cohort rows 697; overlap pairs 66.

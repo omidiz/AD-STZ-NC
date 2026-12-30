@@ -136,37 +136,6 @@ GSE67281	88	0	other(44)	GSE67281_041411_252523810011_S01_GE2_107_Sep09_1_1.txt.g
 GSE71220	617	0	archive(1); other(1)	GSE71220_RAW.tar; filelist.txt	CEL(617)	GSE71220_series_matrix.txt.gz: 617 samples x 12381 lines	ok
 GSE86434	251	0	archive(1); normalized(1); other(1)	GSE86434_RAW.tar; GSE86434_non-normalized_data.txt.gz; filelist.txt	IDAT(251)	GSE86434_series_matrix.txt.gz: 251 samples x 46835 lines	ok
 GSE97644	97	97	other(1); counts(1)	GSE97644_ActiveBrainStudy-Age_Gender_MOCA-Score.csv.gz; GSE97644_Normalized-Counts-microRNA-Final-10-5-17.csv.gz		GSE97644_series_matrix.txt.gz: 97 samples x 0 lines	ok
-E-ATMX-26	0	0					ERROR <urlopen error [Errno 104] Connection reset by peer>: https://www.ebi.ac.uk/biostudies/files/E-ATMX-
-E-GEOD-10255	0	0					ERROR <urlopen error [Errno 104] Connection reset by peer>: https://www.ebi.ac.uk/biostudies/files/E-GEOD-
-E-GEOD-11121	0	0					ERROR <urlopen error [Errno 104] Connection reset by peer>: https://www.ebi.ac.uk/biostudies/files/E-GEOD-
-E-GEOD-13070	0	0					ERROR <urlopen error [Errno 104] Connection reset by peer>: https://www.ebi.ac.uk/biostudies/files/E-GEOD-
-E-GEOD-14383	0	0					ERROR <urlopen error [Errno 104] Connection reset by peer>: https://www.ebi.ac.uk/biostudies/files/E-GEOD-
-E-GEOD-15757	0	0					ERROR <urlopen error [Errno 104] Connection reset by peer>: https://www.ebi.ac.uk/biostudies/files/E-GEOD-
-E-GEOD-18670	0	0					ERROR <urlopen error [Errno 104] Connection reset by peer>: https://www.ebi.ac.uk/biostudies/files/E-GEOD-
-E-GEOD-20232	0	0					ERROR <urlopen error [Errno 104] Connection reset by peer>: https://www.ebi.ac.uk/biostudies/files/E-GEOD-
-E-GEOD-21935	0	0					ERROR <urlopen error [Errno 104] Connection reset by peer>: https://www.ebi.ac.uk/biostudies/files/E-GEOD-
-E-GEOD-24940	0	0					ERROR <urlopen error [Errno 104] Connection reset by peer>: https://www.ebi.ac.uk/biostudies/files/E-GEOD-
-E-GEOD-30219	0	0					ERROR <urlopen error [Errno 104] Connection reset by peer>: https://www.ebi.ac.uk/biostudies/files/E-GEOD-
-E-GEOD-3307	0	0					ERROR <urlopen error [Errno 104] Connection reset by peer>: https://www.ebi.ac.uk/biostudies/files/E-GEOD-
-E-GEOD-3494	0	0					ERROR <urlopen error [Errno 104] Connection reset by peer>: https://www.ebi.ac.uk/biostudies/files/E-GEOD-
-E-GEOD-3910	0	0					ERROR <urlopen error [Errno 104] Connection reset by peer>: https://www.ebi.ac.uk/biostudies/files/E-GEOD-
-E-GEOD-41038	0	0					ERROR <urlopen error [Errno 104] Connection reset by peer>: https://www.ebi.ac.uk/biostudies/files/E-GEOD-
-E-GEOD-44672	0	0					ERROR <urlopen error [Errno 104] Connection reset by peer>: https://www.ebi.ac.uk/biostudies/files/E-GEOD-
-E-GEOD-49262	0	0					ERROR <urlopen error [Errno 104] Connection reset by peer>: https://www.ebi.ac.uk/biostudies/files/E-GEOD-
-E-GEOD-5281	0	0					ERROR <urlopen error [Errno 104] Connection reset by peer>: https://www.ebi.ac.uk/biostudies/files/E-GEOD-
-E-GEOD-54853	0	0					ERROR <urlopen error [Errno 104] Connection reset by peer>: https://www.ebi.ac.uk/biostudies/files/E-GEOD-
-E-GEOD-6044	0	0					ERROR <urlopen error [Errno 104] Connection reset by peer>: https://www.ebi.ac.uk/biostudies/files/E-GEOD-
-E-GEOD-6532	0	0					ERROR <urlopen error [Errno 104] Connection reset by peer>: https://www.ebi.ac.uk/biostudies/files/E-GEOD-
-E-GEOD-7307	0	0					ERROR <urlopen error [Errno 104] Connection reset by peer>: https://www.ebi.ac.uk/biostudies/files/E-GEOD-
-E-GEOD-9217	0	0					ERROR <urlopen error [Errno 104] Connection reset by peer>: https://www.ebi.ac.uk/biostudies/files/E-GEOD-
-E-MARS-3	0	0					ERROR <urlopen error [Errno 104] Connection reset by peer>: https://www.ebi.ac.uk/biostudies/files/E-MARS-
-E-MTAB-11279	0	0					ERROR <urlopen error [Errno 104] Connection reset by peer>: https://www.ebi.ac.uk/biostudies/files/E-MTAB-
-E-MTAB-2325	0	0					ERROR <urlopen error [Errno 104] Connection reset by peer>: https://www.ebi.ac.uk/biostudies/files/E-MTAB-
-E-MTAB-8283	0	0					ERROR <urlopen error [Errno 104] Connection reset by peer>: https://www.ebi.ac.uk/biostudies/files/E-MTAB-
-E-PROT-109	0	0					ERROR <urlopen error [Errno 104] Connection reset by peer>: https://www.ebi.ac.uk/biostudies/files/E-PROT-
-E-PROT-33	0	0					ERROR <urlopen error [Errno 104] Connection reset by peer>: https://www.ebi.ac.uk/biostudies/files/E-PROT-
-E-PROT-45	0	0					ERROR <urlopen error [Errno 104] Connection reset by peer>: https://www.ebi.ac.uk/biostudies/files/E-PROT-
-E-PROT-63	0	0					ERROR <urlopen error [Errno 104] Connection reset by peer>: https://www.ebi.ac.uk/biostudies/files/E-PROT-
 GSE105449	105	0	archive(1); other(1)	GSE105449_RAW.tar; filelist.txt	other(105)	GSE105449_series_matrix.txt.gz: 105 samples x 461 lines	ok
 GSE113740	1817	0	archive(1); other(1)	GSE113740_RAW.tar; filelist.txt	other(1817)	GSE113740_series_matrix.txt.gz: 1817 samples x 2565 lines	ok
 GSE120906	153	0	archive(1); other(1)	GSE120906_RAW.tar; filelist.txt	CEL(153)	GSE120906_series_matrix.txt.gz: 153 samples x 70523 lines	ok
