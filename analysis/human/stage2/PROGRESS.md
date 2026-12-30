@@ -275,9 +275,26 @@ Decisions are in `S2_screen2_hand.tsv` (one row per record and cell; regions and
   | AD-MCI, blood | 2 | 0 |
   | AD-PATH, brain | 7 | 2 |
 
+## 2026-12-30: round 4 set up
+
+- **Purpose:** re-run the automatic tables with the rules fixed during Screens 2 and 3:
+  - LIBD region codes;
+  - false AD calls;
+  - 'former cigarette smoker'.
+
+  The PRISMA counts and the S2b cohort table depend on these tables.
+- **New task `h0erebuild`:** re-classifies the ArrayExpress sample tables saved in round 2 (commit 2b31d29^), so round 4 downloads nothing for H0 or H0e.
+- **S2b retries:** a failed read is now retried after 30, 60 and 120 s.
+- **Session test of the H0e rebuild** (2077 studies), with the outputs restored afterwards:
+  - E-MTAB-12751: 257 former samples (were current);
+  - E-MTAB-5200 / 5423: AD 103 → 0;
+  - one unrelated blood-development study changed its control count.
+  - E-MTAB-16535 still has AD calls at sample level (the 'atopic dermatitis' words are only in the study title). It is excluded through `H0c_curation.tsv`.
+- **After the round:** compare the new S2b cohort table with the hand decisions of Screens 2 and 3, and carry over any count changes.
+
 ## Next
 
 1. Kaggle rounds 1 and 2 are done (`hs2_slot0..9.ipynb`).
 2. In the session: Screen 2 hand review done for smoking and AD (see above). Next: Screen 1 hand screening of the new S2a records (`S2_screen1.tsv`, decision UNC), then Screen 3 (papers: definitions, donor overlaps, smoking per donor in AD cohorts).
-3. Kaggle round 3 done. A later round: re-run H0 and S2b with the fixed region, AD and 'former cigarette smoker' rules, and retry the 10 E-GEOD read errors.
+3. Kaggle round 4 (set up): re-run H0, H0e, H0c, Screen 1 and S2b with the fixed rules; retry the 10 E-GEOD read errors.
 4. Next in the session: roles D / R / T per cell, independence groups, the human workbook, PRISMA 2020 flow and `S2_REPORT.md`.

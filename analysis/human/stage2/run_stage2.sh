@@ -3,6 +3,7 @@
 #
 # Round 2 and later (file stage2/ROUND): ROLE=slot SLOT=0..9, any number of notebooks; a shared task queue (see round_queue).
 # Round 2: H0 rebuild, H0e, H0c, Screen 1 and S2b. Round 3: the Screen 3 paper audit (S3_paper_audit.py).
+# Round 4: as round 2, but H0e is also re-classified from saved records (no ArrayExpress downloads); S2b is read again.
 # Round 1: 5 notebooks at the same time, ROLE=slot SLOT=0..4. Each slot runs all its steps one after the other:
 #   1. S2a search completion, one part per slot (0 epmc_smoking, 1 epmc_ad, 2 epmc_sud, 3 other, 4 georel)
 #   2. waits for the S2a merge, then H0 re-run shard SLOT of 4 (slots 0-3) or H0e, the ArrayExpress re-run (slot 4)
@@ -179,6 +180,19 @@ t_h0rebuild() {  # re-classify the H0 samples from the raw records of round 1 (k
     $H/H0_summary.txt $S/logs/H0_rebuild.log $P/H0 $TQ/h0rebuild
 }
 
+t_h0erebuild() {  # round 4: re-classify the ArrayExpress sample tables saved in round 2 (git history); no network
+  step "H0e rebuild: classification of the round-2 ArrayExpress sample tables with the current rules"
+  git fetch -q --deepen=500 origin "$BRANCH" 2>/dev/null
+  local rev; rev=$(git log --format=%H -1 --diff-filter=D -- "$S/parts/r2/H0e/part_0of${H0E_SHARDS}.json.gz")
+  [ -n "$rev" ] || { echo "H0e rebuild: round-2 parts not found in git history"; exit 1; }
+  local tmp=/kaggle/temp/h0eparts; rm -rf $tmp; mkdir -p $tmp
+  for f in $(shard_names $H0E_SHARDS); do git show "$rev^:$S/parts/r2/H0e/$f" > $tmp/$f || exit 1; done
+  H0E_PARTS=$tmp/ H0E_MODE=merge NSHARDS=$H0E_SHARDS run H0e_rebuild python3 -I $H/H0e_arrayexpress.py
+  mkdir -p $P/H0e; date -u > $P/H0e/DONE
+  push "Human stage 2 (Kaggle, round $ROUND): H0e re-classified with the current rules" $H/H0e_studies.tsv $H/H0e_gate_smoking.tsv \
+    $H/H0e_gate_AD.tsv $S/logs/H0e_rebuild.log $P/H0e $TQ/h0erebuild
+}
+
 t_h0e() {  # t_h0e <shard>: read the ArrayExpress sample tables of one shard (the part keeps them for later rounds)
   local k=$1 N=$H0E_SHARDS
   step "H0e shard $k of $N (ArrayExpress sample tables)"
@@ -197,13 +211,14 @@ task() {  # task <name>: run the task once across all notebooks (skipped if its 
   local name=$1 out
   case $name in
     h0rebuild) out=$P/H0/DONE ;;
+    h0erebuild) out=$P/H0e/DONE ;;
     h0e_*) out=$P/H0e/part_${name#h0e_}of${H0E_SHARDS}.json.gz; [ -e $P/H0e/DONE ] && return 0 ;;
     s2b_*) out=$P/S2b/part_${name#s2b_}of${Q_S2B}.json.gz; [ -e $P/S2b/DONE ] && return 0 ;;
     s3_*) out=$P/S3/part_${name#s3_}of${Q_S3}.json.gz; [ -e $P/S3/DONE ] && return 0 ;;
   esac
   [ -e "$out" ] && return 0
   claim $TQ/$name || return 0
-  case $name in h0rebuild) t_h0rebuild ;; h0e_*) t_h0e "${name#h0e_}" ;; s2b_*) t_s2b "${name#s2b_}" ;; s3_*) t_s3 "${name#s3_}" ;; esac
+  case $name in h0rebuild) t_h0rebuild ;; h0erebuild) t_h0erebuild ;; h0e_*) t_h0e "${name#h0e_}" ;; s2b_*) t_s2b "${name#s2b_}" ;; s3_*) t_s3 "${name#s3_}" ;; esac
 }
 
 merge_h0e() {
@@ -234,7 +249,8 @@ queue() {  # queue <tasks...>: go through the tasks, starting at this notebook's
 round_queue() {
   local n=0 max=$(( ${WAIT_HOURS:-11} * 3600 / ${POLL:-120} ))
   until pull && [ -e $P/final/DONE ]; do  # part A: H0 rebuild and the H0e shards, then the H0e merge, then H0c and Screen 1
-    queue h0rebuild $(for k in $(seq 0 $((H0E_SHARDS - 1))); do echo h0e_$k; done)
+    if [ "$ROUND" -eq 2 ]; then queue h0rebuild $(for k in $(seq 0 $((H0E_SHARDS - 1))); do echo h0e_$k; done)
+    else queue h0rebuild h0erebuild; fi  # round 4: both from the raw records in git history
     merge_h0e; final
     pull; [ -e $P/final/DONE ] && break
     [ $n -eq 0 ] && echo "waiting for the other notebooks (part A; checked every ${POLL:-120} s)"
@@ -288,7 +304,7 @@ case "${ROLE:-slot}" in
   slot)
     if [ "$ROUND" -gt 1 ]; then  # round 2+: S2a and the H0 downloads are kept; a task queue for any number of notebooks
       : "${SLOT:?set SLOT=0..9}"
-      if [ "$ROUND" -eq 2 ]; then round_queue; else round3_queue; fi
+      if [ "$ROUND" -eq 3 ]; then round3_queue; else round_queue; fi  # rounds 2 and 4: H0, H0e, H0c, Screen 1, S2b
       rm -rf $H/__pycache__ $S/__pycache__; exit 0
     fi
     : "${SLOT:?set SLOT=0..4}"

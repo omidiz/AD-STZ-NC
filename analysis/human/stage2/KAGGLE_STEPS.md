@@ -80,7 +80,18 @@ round in the repository, and the notebooks are run again without changes.
     - searches the supplementary tables (of the paper, and phenotype-like files of the GEO series) for smoking columns.
   - Notebooks and queue as in round 2: 10 S3 shards, then the S3 merge. Markers and claims are in `parts/r3/`.
   - Each log ends with `STAGE 2 KAGGLE WORK COMPLETE (round 3)`.
-  - Expected time with 10 notebooks: about 20 to 60 minutes; the supplementary zips are the slow part.
+  - Expected time with 10 notebooks: about 20 to 60 minutes. Done on 2026-12-30 (about 8 minutes).
+- **Round 4: re-run with the rules fixed during Screens 2 and 3.** The fixes:
+  - LIBD region codes (nac, erc, crb);
+  - false AD calls: alcohol dependence, atopic dermatitis, UUID sample titles;
+  - 'former cigarette smoker' read as current.
+
+  What the round does:
+  - H0 and H0e are re-classified from the raw records kept in git history (no GEO or ArrayExpress downloads);
+  - then H0c and Screen 1;
+  - then 10 S2b shards (the sample sheets are read again; a failed read is now retried 3 times, for the 10 EBI read errors of round 2) and the S2b merge.
+
+  Markers and claims are in `parts/r4/`. Each log ends with `STAGE 2 KAGGLE WORK COMPLETE (round 4)`. Expected time with 10 notebooks: about 20 to 40 minutes.
 
 ## If something stops
 

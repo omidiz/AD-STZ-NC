@@ -192,7 +192,16 @@ def scope():
     return sorted(i for i in ids if re.match(r"GSE\d|E-[A-Z]{4}-", i))
 
 
-def one(acc):
+def one(acc, tries=4):
+    """One record; a failed read (e.g. EBI refusing the connection, round 2) is tried again after 30, 60 and 120 seconds."""
+    for i in range(tries):
+        r = _one(acc)
+        if not r[3] or i == tries - 1:
+            return r
+        time.sleep(30 * 2 ** i)
+
+
+def _one(acc):
     try:
         if acc.startswith("GSE"):
             S = geo_samples(acc)
