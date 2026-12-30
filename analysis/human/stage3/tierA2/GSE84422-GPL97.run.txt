@@ -16,3 +16,165 @@ GSE84422: 113 per-sample files on GPL97 with titles matching 'region (Dorsolater
   get GSM2235215_45459hg133b11.CEL.gz
   get GSM2235216_41879hg133b11.CEL.gz
   get GSM2235217_37340hg133b11.CEL.gz
+GSE84422-GPL97 method affy_rma (2026-12-30 17:18:05 UTC) 
+series matrix: 3 file(s), 2004 samples; platforms GPL570 GPL96 GPL97 
+CEL array types: HG-U133B 113 
+Bioconductor version 3.20 (BiocManager 1.30.27), R 4.4.3 (2025-02-28)
+Installing package(s) 'pd.hg.u133b'
+trying URL 'https://bioconductor.org/packages/3.20/data/annotation/src/contrib/pd.hg.u133b_3.12.0.tar.gz'
+Content type 'application/gzip' length 9922037 bytes (9.5 MB)
+==================================================
+downloaded 9.5 MB
+
+* installing *source* package ‘pd.hg.u133b’ ...
+** using staged installation
+** R
+** data
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* DONE (pd.hg.u133b)
+
+The downloaded source packages are in
+	‘/tmp/RtmpKV3I3q/downloaded_packages’
+Updating HTML index of packages in '.Library'
+Making 'packages.html' ... done
+Loading required package: pd.hg.u133b
+Loading required package: RSQLite
+Loading required package: DBI
+Platform design info loaded.
+Reading in : /kaggle/temp/p3_raw/GSE84422-GPL97/GSM2235201_50437hg133b11.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE84422-GPL97/GSM2235202_50445hg133b11.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE84422-GPL97/GSM2235203_50330hg133b11.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE84422-GPL97/GSM2235204_50453hg133b11.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE84422-GPL97/GSM2235205_50335hg133b11.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE84422-GPL97/GSM2235206_59048hg133b11.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE84422-GPL97/GSM2235207_32100hg133b21.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE84422-GPL97/GSM2235208_32104hg133b21.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE84422-GPL97/GSM2235209_32469hg133b11.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE84422-GPL97/GSM2235210_32107hg133b11.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE84422-GPL97/GSM2235211_45466hg133b11.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE84422-GPL97/GSM2235212_59068hg133b21.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE84422-GPL97/GSM2235213_32112hg133b31.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE84422-GPL97/GSM2235214_59078hg133b11.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE84422-GPL97/GSM2235215_45459hg133b11.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE84422-GPL97/GSM2235216_41879hg133b11.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE84422-GPL97/GSM2235217_37340hg133b11.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE84422-GPL97/GSM2235218_32275hg133b11.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE84422-GPL97/GSM2235219_41881hg133b21.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE84422-GPL97/GSM2235220_32144hg133b11.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE84422-GPL97/GSM2235221_32146hg133b11.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE84422-GPL97/GSM2235222_32151hg133b11.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE84422-GPL97/GSM2235223_32156hg133b11.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE84422-GPL97/GSM2235224_32159hg133b11.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE84422-GPL97/GSM2235225_26005hg133b11.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE84422-GPL97/GSM2235226_32167hg133b11.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE84422-GPL97/GSM2235227_32172hg133b31.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE84422-GPL97/GSM2235228_32182hg133b11.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE84422-GPL97/GSM2235229_102970hg133b11.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE84422-GPL97/GSM2235230_26009hg133b11.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE84422-GPL97/GSM2235231_32270hg133b21.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE84422-GPL97/GSM2235232_50342hg133b11.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE84422-GPL97/GSM2235233_46259hg133b21.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE84422-GPL97/GSM2235234_32475hg133b11.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE84422-GPL97/GSM2235235_32477hg133b11.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE84422-GPL97/GSM2235236_32481hg133b11.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE84422-GPL97/GSM2235237_32485hg133b21.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE84422-GPL97/GSM2235238_51953hg133b11.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE84422-GPL97/GSM2235239_104705hg133b21.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE84422-GPL97/GSM2235240_32198hg133b21.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE84422-GPL97/GSM2235241_32201hg133b21.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE84422-GPL97/GSM2235242_32493hg133b11.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE84422-GPL97/GSM2235243_45420hg133b11.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE84422-GPL97/GSM2235244_50355hg133b11.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE84422-GPL97/GSM2235245_32507hg133b21.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE84422-GPL97/GSM2235246_32509hg133b11.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE84422-GPL97/GSM2235247_37214hg133b11.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE84422-GPL97/GSM2235248_104773hg133b11.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE84422-GPL97/GSM2235249_50364hg133b11.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE84422-GPL97/GSM2235250_32525hg133b11.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE84422-GPL97/GSM2235251_50377hg133b11.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE84422-GPL97/GSM2235252_50385hg133b11.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE84422-GPL97/GSM2235253_50393hg133b11.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE84422-GPL97/GSM2235254_51954hg133b11.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE84422-GPL97/GSM2235255_50413hg133b11.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE84422-GPL97/GSM2235256_50421hg133b11.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE84422-GPL97/GSM2235257_50325hg133b11.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE84422-GPL97/GSM2235308_51255hg133b11.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE84422-GPL97/GSM2235309_51260hg133b11.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE84422-GPL97/GSM2235310_51278hg133b21.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE84422-GPL97/GSM2235311_59044hg133b11.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE84422-GPL97/GSM2235312_45470hg133b11.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE84422-GPL97/GSM2235313_19507hg133b11.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE84422-GPL97/GSM2235314_33470hg133b11.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE84422-GPL97/GSM2235315_25513hg133b21.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE84422-GPL97/GSM2235316_25514hg133b11.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE84422-GPL97/GSM2235317_19527hg133b11.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE84422-GPL97/GSM2235318_19531hg133b11.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE84422-GPL97/GSM2235319_59074hg133b11.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE84422-GPL97/GSM2235320_19566hg133b11.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE84422-GPL97/GSM2235321_19574hg133b11.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE84422-GPL97/GSM2235322_101406hg133b11.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE84422-GPL97/GSM2235323_19586hg133b11.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE84422-GPL97/GSM2235324_19594hg133b11.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE84422-GPL97/GSM2235325_19602hg133b11.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE84422-GPL97/GSM2235326_19606hg133b11.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE84422-GPL97/GSM2235327_19610hg133b11.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE84422-GPL97/GSM2235328_19622hg133b11.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE84422-GPL97/GSM2235329_19646hg133b11.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE84422-GPL97/GSM2235330_19650hg133b11.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE84422-GPL97/GSM2235331_59084hg133b11.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE84422-GPL97/GSM2235332_19666hg133b11.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE84422-GPL97/GSM2235333_19670hg133b11.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE84422-GPL97/GSM2235334_41890hg133b11.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE84422-GPL97/GSM2235335_19690hg133b11.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE84422-GPL97/GSM2235336_45447hg133b11.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE84422-GPL97/GSM2235337_19706hg133b11.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE84422-GPL97/GSM2235338_19746hg133b11.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE84422-GPL97/GSM2235339_19762hg133b11.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE84422-GPL97/GSM2235340_33450hg133b11.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE84422-GPL97/GSM2235341_102783hg133b11.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE84422-GPL97/GSM2235342_102792hg133b11.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE84422-GPL97/GSM2235343_19778hg133b11.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE84422-GPL97/GSM2235344_45441hg133b11.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE84422-GPL97/GSM2235345_33478hg133b11.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE84422-GPL97/GSM2235346_33482hg133b11.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE84422-GPL97/GSM2235347_45421hg133b11.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE84422-GPL97/GSM2235348_33489hg133b11.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE84422-GPL97/GSM2235349_19814hg133b11.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE84422-GPL97/GSM2235350_45440hg133b11.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE84422-GPL97/GSM2235351_33494hg133b11.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE84422-GPL97/GSM2235352_34790hg133b11.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE84422-GPL97/GSM2235353_34793hg133b11.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE84422-GPL97/GSM2235354_34796hg133b11.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE84422-GPL97/GSM2235355_33509hg133b11.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE84422-GPL97/GSM2235356_34799hg133b11.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE84422-GPL97/GSM2235357_34805hg133b11.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE84422-GPL97/GSM2235358_51213hg133b11.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE84422-GPL97/GSM2235359_26562hg133b11.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE84422-GPL97/GSM2235360_104779hg133b11.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE84422-GPL97/GSM2235361_33521hg133b11.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE84422-GPL97/GSM2235362_51232hg133b21.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE84422-GPL97/GSM2235363_51250hg133b11.CEL.gz
+Background correcting
+Normalizing
+Calculating Expression
+HG-U133B: RMA 22645 probe sets x 113 arrays 
+v the series-matrix values: 113 samples, 22645 features; Spearman r median 0.572, min 0.38; samples with r < 0.5: 9 
+GPL570: symbols from column 'Gene Symbol' (45782 of 54675 rows) 
+GPL96: symbols from column 'Gene Symbol' (21225 of 22283 rows) 
+GPL97: symbols from column 'Gene Symbol' (17023 of 22645 rows) 
+features with a symbol: 17023 of 22645 
+sex check: metadata sex for 113 samples; mismatches 4 
+PCA on the 2000 most variable features (label-free): variance explained PC1-5 38.8 16.6 9.9 4.1 2.9 % 
+correlation outliers (flag only, no removal): 2 
+panel blood: genes found 0; median score NA 
+panel brain: genes found 6; median score 0.01 
+panel choroid_plexus: genes found 7; median score -0.05 
+panel ieg: genes found 3; median score -0.02 
+written: 22645 features x 113 samples (log2) 
