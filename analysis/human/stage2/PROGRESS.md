@@ -353,8 +353,14 @@ Decisions are in `S2_screen2_hand.tsv` (one row per record and cell; regions and
   at 176 v 6 because its AD samples have no region; a check of all records found no other case. New flag REGION-MIX.
 - Every record that passed Screen 1 now has a hand decision at Screen 2. Totals: 93 INCL, 106 UNC; gate unchanged.
 
+## 2026-12-30: start of stage 3 (P3) and corrections to the stage-2 inventory
+
+- Stage 3 plan and data manifest in `../stage3/` (`P3_PLAN.md`, `P3_manifest.py`).
+- Data-type check: 5 records were not expression data (3 methylation arrays, CEDAR genotyping E-MTAB-6666, a protein array GSE114043):
+  EXCL HX09. GSE241957 flagged TARGETED. Totals now 92 INCL, 102 UNC; gate unchanged.
+- Role rule fixed to protocol 5.4 (1-2 cohorts: all D).
+- Controlled access: protocol 12 (open data only) settles the access questions; ROSMAP and the PEND records are listed, not used.
+
 ## Next
 
-1. Screens 1 to 3 and the evidence-map check are complete; `S2_REPORT.md` is up to date (draft).
-2. Before stage 2 closes: the access decisions (ROSMAP; PRJCA068672, PRJNA972172, PRJCA016717; the two CNGBdb records).
-3. Then P3: resolve the 106 UNC records, check the BANK overlaps, and fix the roles in the SAP.
+1. Stage 3 (P3): see `../stage3/P3_PLAN.md`.

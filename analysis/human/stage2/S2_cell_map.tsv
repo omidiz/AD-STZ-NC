@@ -46,7 +46,6 @@ GSE87650	SMK-CN	INCL	whole blood	bulk	99	168	S2b
 GSE69683	SMK-CNC	UNC	whole blood	bulk	88	246	hand
 GSE120906	SMK-CNC	UNC	whole blood	bulk	20	20	hand
 GSE15289	SMK-CNC	INCL	whole blood	bulk	74	211	hand
-E-MTAB-6666	SMK-CNC	INCL	whole blood	bulk	72	270	hand
 GSE274848	SMK-CNC	UNC	monocytes	bulk	66	99	hand
 E-MTAB-5278	SMK-CN	INCL	whole blood	bulk	114	59	hand
 E-MTAB-5279	SMK-CN	INCL	whole blood	bulk	30	29	hand
@@ -60,7 +59,6 @@ E-MTAB-12751	SMK-CN	INCL	whole blood	bulk	66	50	S2b
 GSE318816	SMK-EN	UNC	whole blood	bulk	56	70	hand
 GSE223043	SMK-CNC	INCL	whole blood	miRNA / small RNA	54	83	hand
 GSE64591	SMK-EN	UNC	plasma	miRNA / small RNA	149	51	hand
-E-MTAB-13006	SMK-CN	UNC	whole blood	bulk	53	50	hand
 GSE20189	SMK-CN	INCL	whole blood	bulk	55	43	hand
 GSE307931	SMK-EN	UNC	whole blood	bulk	116	43	hand
 GSE55962	SMK-CNC	INCL	PBMC	bulk	42	40	hand
@@ -102,7 +100,6 @@ GSE23515	SMK-CNC	UNC	whole blood	bulk	12	12	hand
 GSE273435	SMK-CNC	UNC	serum	extracellular RNA	12	83	hand
 GSE352464	SMK-EN	UNC	plasma	miRNA / small RNA	22	12	hand
 GSE69960	SMK-CN	INCL	plasma	miRNA / small RNA	28	12	hand
-E-MTAB-11279	SMK-CNC	UNC	whole blood	bulk	19	11	hand
 GSE138974	SMK-CNC	INCL	B cells	bulk	9	10	S2b
 GSE138974	SMK-CNC	INCL	CD4 T cells	bulk	9	10	S2b
 GSE138974	SMK-CNC	INCL	CD8 T cells	bulk	9	10	S2b
@@ -212,7 +209,6 @@ GSE122438	AD-C	UNC	PBMC	bulk	40	29	hand
 GSE350859	AD-C	UNC	plasma	extracellular RNA	29	26	hand (method study)
 GSE215789	AD-C	UNC	plasma	miRNA / small RNA	28	21	hand (multi)
 GSE215789	AD-C	UNC	serum	miRNA / small RNA	28	21	hand (multi)
-E-MTAB-10600	AD-C	UNC	whole blood	bulk	17	17	hand
 GSE242923	AD-C	UNC	serum	miRNA / small RNA	17	12	hand
 GSE239454	AD-C	UNC	leukocytes	bulk	11	15	S2b (blood leukocytes)
 GSE106241	AD-PATH	INCL	temporal cortex	bulk	60		hand
@@ -278,7 +274,6 @@ GSE13850	SMK-CNC	UNC	B cells	bulk	20	20	hand; Screen 3 2026-12-30
 GSE45596	AD-C	UNC	cortex, region not stated	sorted fraction (microvessels)			hand (two-colour arrays; donors in P3); Screen 3 2026-12-30
 GSE63087	SMK-CN	INCL	whole blood	miRNA / small RNA	47	69	hand (samples; two visits); Screen 3 2026-12-30
 GSE50011	SMK-CN	INCL	monocytes	bulk	18	21	hand (codes without a legend); Screen 3 2026-12-30
-GSE114043	SMK-EN	UNC	serum	extracellular RNA	237	20	hand (samples; repeated visits); Screen 3 2026-12-30
 GSE329249	SMK-INT	INCL	whole blood	miRNA / small RNA	15	15	hand (switching study; donors in P3); Screen 3 2026-12-30
 GSE328687	SMK-INT	INCL	whole blood	bulk	15	15	hand (switching study; donors in P3); Screen 3 2026-12-30
 PRJNA949611	SMK-CNC	INCL	whole blood	bulk	39	99	hand (BioSamples); Screen 3 2026-12-30

@@ -7,15 +7,15 @@ E-GEOD-48350	ArrayExpress	UNC	hand review: LINK
 E-GEOD-5281	ArrayExpress	UNC	hand review: LINK
 E-GEOD-63060	ArrayExpress	UNC	hand review: LINK
 E-MEXP-2280	ArrayExpress	INCL	hand review: MAP
-E-MTAB-10600	ArrayExpress	INCL	hand review: UNC
+E-MTAB-10600	ArrayExpress	INCL	hand review: EXCL
 E-MTAB-11103	ArrayExpress	INCL	hand review: INCL
 E-MTAB-11222	ArrayExpress	INCL	hand review: MAP
-E-MTAB-11279	ArrayExpress	INCL	hand review: UNC
+E-MTAB-11279	ArrayExpress	INCL	hand review: EXCL
 E-MTAB-11921	ArrayExpress	INCL	hand review: MAP
 E-MTAB-11975	ArrayExpress	INCL	hand review: MAP
 E-MTAB-11983	ArrayExpress	INCL	hand review: UNC
 E-MTAB-12751	ArrayExpress	INCL	hand review: INCL
-E-MTAB-13006	ArrayExpress	INCL	hand review: UNC
+E-MTAB-13006	ArrayExpress	INCL	hand review: EXCL
 E-MTAB-13809	ArrayExpress	INCL	hand review: MAP
 E-MTAB-14167	ArrayExpress	INCL	hand review: INCL
 E-MTAB-14179	ArrayExpress	INCL	hand review: MAP
@@ -26,7 +26,7 @@ E-MTAB-5279	ArrayExpress	INCL	hand review: INCL
 E-MTAB-5621	ArrayExpress	INCL	hand review: UNC
 E-MTAB-6094	ArrayExpress	INCL	hand review: INCL
 E-MTAB-6555	ArrayExpress	INCL	hand review: MAP
-E-MTAB-6666	ArrayExpress	INCL	hand review: INCL
+E-MTAB-6666	ArrayExpress	INCL	hand review: EXCL
 E-MTAB-6667	ArrayExpress	INCL	hand review: INCL
 E-MTAB-8065	ArrayExpress	INCL	hand review: MAP
 E-MTAB-8283	ArrayExpress	INCL	hand review: MAP
@@ -46,7 +46,7 @@ GSE110731	GEO	UNC	hand review: LINK
 GSE110732	GEO	UNC	hand review: INCL
 GSE113524	GEO	INCL	hand review: INCL
 GSE113740	GEO	INCL	hand review: MAP
-GSE114043	GEO	UNC	hand review: UNC
+GSE114043	GEO	UNC	hand review: EXCL
 GSE117064	GEO	INCL	hand review: UNC
 GSE117585	GEO	INCL	hand review: EXCL
 GSE117589	GEO	INCL	hand review: EXCL

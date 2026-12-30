@@ -161,6 +161,7 @@ Each item below is recorded for each arm.
 | YESNO | smoking is a yes / no or 0 / 1 field: "smoker" may be current or ever (cell SMK-CNC until Screen 3; added 2026-12-30) |
 | (decision) MAP | Screen 2 only: eligible, but fewer than 10 donors in an arm or a CONFOUNDED contrast: kept in the evidence map, not passed to Screen 3 (added 2026-12-30) |
 | (cell) S1 | other substance use v controls (protocol S1), recorded at Screen 2 when the labels are not in the record (added 2026-12-30) |
+| TARGETED | targeted gene panel (e.g. NanoString): supporting role only, not a D cohort (protocol 6.1, item 5; added 2026-12-30) |
 | REGION-MIX | the two arms come from different or unstated brain regions (for example AD 'cortical tissue' v controls mostly temporal cortex): region is a possible confounder (added 2026-12-30) |
 | S3-PENDING | added after the round-3 harvest: no Screen 3 paper audit yet (added 2026-12-30) |
 

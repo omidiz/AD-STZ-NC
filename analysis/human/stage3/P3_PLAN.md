@@ -1,0 +1,67 @@
+# Human arm, stage 3 (P3): data and SAP — plan
+
+Protocol: `protocol_ND-AD` v1.6, section 14 (P3 = download, FASTQ processing, QC, D/R/T allocation; write and lock the SAP), with
+sections 5.2–5.4, 6, 8, 9, 11 and 12. Input: the stage-2 inventory (`../stage2/S2_REPORT.md`). Started 2026-12-30.
+
+## Rules that hold for all of P3
+
+- **No differential expression before the SAP is locked.** P3 opens expression values only for pre-processing and the sample checks of
+  protocol 8.2 and 8.3 (sex, tissue identity, PCA and correlations, composition panels). Group labels are used only where the protocol
+  needs them before DE: the collinearity check of the choroid-plexus score with group (8.3) and the arm sizes.
+- **No gene selection by group difference**, no sample removal without an independent technical reason (8.2), and no tissue chosen by
+  results (5.3).
+- **Open data only** (protocol 12). Controlled-access records stay listed, not used.
+- **Heavy work runs on Kaggle** (repository rule): downloads, FASTQ processing, normalisation and QC. The session writes the scripts,
+  the step list and the decisions.
+- Every change after a step is logged with its date (protocol 11): minor changes in `P3_change_log.md`, major ones as an amendment.
+
+## Primary compartments (protocol 5.2; from the gate, metadata only)
+
+| Compartment | Gate | Role in the analysis |
+|---|---|---|
+| Whole blood (bulk mRNA) | Level 2 (also with current v never only) | primary (blood) |
+| DLPFC, BA9/46 (bulk mRNA) | Level 2 (Level 1 with current v never only) | primary (brain 1) |
+| Nucleus accumbens | below Level 1 (AD side: MSBB with 13 controls; GSE80696 is AD pathology only) | secondary, exploratory |
+| Hippocampus, temporal cortex, other regions; PBMC and blood cell types | below Level 1 or Level 1 | secondary |
+| miRNA (M1) | whole blood Level 2 | secondary / exploratory (protocol 9.12) |
+
+The protocol expected the nucleus accumbens as a primary brain region. It fails the gate on the AD side, so only one brain region is
+primary. This is recorded in the SAP as a dated decision (flexible element, protocol 11), not changed after seeing any result.
+
+## Steps
+
+| Step | What | Where | Output |
+|---|---|---|---|
+| P3.1 | Data manifest: tier, cells, platform and source per record (protocol 8.1) | session | `P3_manifest.py`, `P3_manifest.tsv`, `P3_manifest_hand.tsv` |
+| P3.2 | Pilot: one record per technology (Affymetrix CEL, Illumina non-normalized, Agilent raw, author counts), to test the pipeline | Kaggle | normalised matrices, sample tables, logs |
+| P3.3 | Tier A acquisition and pre-processing (whole blood and DLPFC): arrays and author counts | Kaggle | per-study gene-level matrices and sample tables |
+| P3.4 | Tier A FASTQ records: salmon (Ensembl 112) + tximport | Kaggle | per-study count matrices |
+| P3.5 | Sample checks and composition panels (8.2, 8.3) for Tier A | Kaggle | per-study QC report; no DE |
+| P3.6 | Resolve the UNC records of Tier A (definitions, donors, overlaps: BrainCloud v LIBD; GSE117064 v GSE113740) | session | Screen 3 updates |
+| P3.7 | Tier B (secondary cells, miRNA, S1) and Tier C (single-cell reference), as P3.3–P3.5 | Kaggle | as above |
+| P3.8 | Covariates per study (from metadata, by confounding reasoning; 9.1), final D/R/T roles (5.4), parameters | session | SAP draft |
+| P3.9 | Search update before SAP lock (protocol 7) | Kaggle + session | search log update |
+| P3.10 | SAP lock: software versions, seeds, input hashes, commit (protocol 12) | session | locked SAP |
+
+## Storage
+
+- The repository keeps scripts, manifests, sample tables, QC summaries, logs and the SHA-256 hash and size of every data file.
+- Large files (raw downloads and normalised expression matrices) do not go into git. Normalised matrices are uploaded as assets of a
+  GitHub release of this repository (`p3-data`), one asset per study, with the hash recorded in the repository. Raw downloads stay in
+  the Kaggle working folder only and can be fetched again from GEO / ArrayExpress / ENA.
+
+## Pre-processing (protocol 8.1)
+
+- RNA-seq: author gene counts when deposited; otherwise FASTQ -> salmon with Ensembl 112 -> tximport. TPM / FPKM are never used as
+  counts (records with TPM / FPKM only are flagged FPKM-ONLY).
+- Affymetrix: CEL -> RMA (oligo or affy by array type). Illumina beadarray: non-normalized intensities with detection p-values ->
+  neqc. Agilent single colour: normexp background correction and quantile normalisation. Two-colour arrays (GSE30272, Rosetta
+  GSE33000 / GSE44770): channel reading or ratio model in limma; a reference pool is not a biological sample.
+- Processed matrices (flag PROCESSED) only when no raw data exist, with the authors' methods recorded.
+- Identifiers: versioned Ensembl / NCBI Gene; probes sharing a symbol are not summed automatically. Gene filtering independent of
+  group labels.
+
+## Tier A in numbers (from `P3_manifest.tsv`, 2026-12-30)
+
+56 records: RNA-seq 21, Illumina beadarray 12, Affymetrix 11, Agilent 7, two-colour 3, ABI 1, NanoString 1. Source flags: FASTQ 4,
+CHECK 6, PROCESSED 3, FPKM-ONLY 1, TARGETED 1.

@@ -14,11 +14,11 @@ GSE80696, an AD pathology cohort in the nucleus accumbens (NIA-Reagan scores for
 
 - **Records:**
   - 36228 unique dataset records were screened, from 22 search routes.
-  - 93 records are included (INCL) and 106 are uncertain (UNC).
+  - 92 records are included (INCL) and 102 are uncertain (UNC).
   - The included records form 27 independent smoking groups and 50 independent AD groups.
-  - 482 controlled-access records (dbGaP, EGA, Synapse, GSA-Human, CNGBdb) are listed for access requests.
+  - 482 controlled-access records (dbGaP, EGA, Synapse, GSA-Human, CNGBdb) are listed. They are not used (protocol 12: open data only).
 - **Gate (protocol 5.3), bulk mRNA, counted in independence groups:**
-  - **Whole blood: Level 2.** 13 independent smoking groups (current v never or non-current) and 5 AD groups. Level 2 holds for
+  - **Whole blood: Level 2.** 12 independent smoking groups (current v never or non-current) and 5 AD groups. Level 2 holds for
     current v never alone too.
   - **DLPFC (BA9/46): Level 2.** Smoking: GSE30272 (BrainCloud) and GSE253155 (LIBD). AD: HBTRC, GSE140841 and MSBB. With current v
     never alone it is Level 1, because GSE253155 is current v non-current. A possible donor overlap between BrainCloud and LIBD must be
@@ -29,8 +29,8 @@ GSE80696, an AD pathology cohort in the nucleus accumbens (NIA-Reagan scores for
     AD has only MSBB with 13 controls. A second AD candidate was found by the hand screening: GSE80696 (Rush, 26 donors with NIA-Reagan
     scores 1 / 2 / 3 in 3 / 14 / 9, AD-PATH, INCL; a loneliness study, STUDYFOCUS). AD-PATH does not count for the AD-C gate.
 - **No AD cohort has smoking per donor** in open data: not in GEO / ArrayExpress fields, not in open papers, not in supplementary tables.
-  So the joint smoking and AD analysis is cross-cohort in the same tissue (F1 and F2 overlap of two signatures). The alternative is
-  controlled-access cohorts with smoking per donor.
+  So the joint smoking and AD analysis is cross-cohort in the same tissue (F1 and F2 overlap of two signatures). Controlled-access
+  cohorts with smoking per donor (ROSMAP) are outside the protocol (section 12).
 - **Brain smoking data are scarce:**
   - three INCL records (GSE30272, GSE171936, GSE253155), in two independence groups;
   - every other brain smoking series is small or comes from an alcohol, opioid or depression study (STUDYFOCUS).
@@ -62,11 +62,11 @@ Diagram: `S2_prisma.svg`. Counts: `S2_prisma.tsv` (sheet PRISMA of the workbook)
 | Controlled access, sought but not retrieved (PEND) | 482 (dbGaP 233, EGA 176, Synapse 67, GSA-Human 3, CNGBdb 2, dbGaP through a BioProject 1) |
 | **Passed to Screen 2** | **353** (INCL 302, UNC 51) |
 | Evidence map only (MAP: eligible, fewer than 10 donors in an arm; all hand-checked) | 120 |
-| Screen 2 hand review: LINK / EXCL / duplicate | 25 / 8 (HX03 4, HX09 2, HX02 1, HX04 1) / 1 |
-| **Assessed at Screen 3** | **199** (Screen 2 INCL 82, UNC 116; added by hand 1) |
+| Screen 2 hand review: LINK / EXCL / duplicate | 25 / 13 (HX09 7, HX03 4, HX02 1, HX04 1) / 1 |
+| **Assessed at Screen 3** | **194** (Screen 2 INCL 81, UNC 112; added by hand 1) |
 | Excluded at Screen 3 | 0 |
-| **Included (INCL)** | **93** records (3 of them S1 controls) |
-| Uncertain (UNC, to resolve in P3) | 106 records |
+| **Included (INCL)** | **92** records (3 of them S1 controls) |
+| Uncertain (UNC, to resolve in P3) | 102 records |
 
 ## 4. Inventory (records, then independence groups)
 
@@ -74,12 +74,12 @@ Bulk mRNA unless stated. INCL / UNC.
 
 | Contrast | Brain | Blood | miRNA (M1) |
 |---|---|---|---|
-| SMK-CN (current v never) | 1 (1) / 11 (2) | 10 (10) / 7 (6) | blood 2 / 2; brain 0 / 1 |
-| SMK-CNC (current v non-current) | 2 (1) / 5 (5) | 9 (8) / 18 (18) | blood 1 / 4 |
+| SMK-CN (current v never) | 1 (1) / 11 (2) | 10 (10) / 6 (5) | blood 2 / 2; brain 0 / 1 |
+| SMK-CNC (current v non-current) | 2 (1) / 5 (5) | 8 (8) / 17 (17) | blood 1 / 4 |
 | SMK-CF (current v former) | — | 3 (2) / 1 (1) | — |
-| SMK-EN (ever v never) | — | 2 (2) / 12 (12); serum (extracellular RNA) 0 / 1 | blood 0 / 4 |
+| SMK-EN (ever v never) | — | 2 (2) / 12 (12) | blood 0 / 4 |
 | SMK-INT (cessation trial) | — | 1 (1) / 0 | blood 1 / 0 |
-| AD-C (AD v controls) | 25 (23) / 6 (6) | 8 (8) / 4 (4) | blood 8 / 2; brain 2 / 2 |
+| AD-C (AD v controls) | 25 (23) / 6 (6) | 8 (8) / 3 (3) | blood 8 / 2; brain 2 / 2 |
 | AD-MCI | — | 1 (1) / 0 | blood 2 / 0 |
 | AD-PATH (pathology stage) | 6 (6) / 1 (1) | — | — |
 
@@ -95,7 +95,7 @@ Full table: `S2_gate.tsv`.
 
 | Tissue | Smoking groups: INCL / clean ≥ 20 / with UNC | AD-C groups: INCL / clean ≥ 20 | Level | SMK-CN only |
 |---|---|---|---|---|
-| Whole blood | 13 / 7 / 28 | 5 / 4 | **Level 2** | Level 2 |
+| Whole blood | 12 / 6 / 25 | 5 / 4 | **Level 2** | Level 2 |
 | DLPFC (BA9/46) | 2 / 1 / 5 | 3 / 2 | **Level 2** | Level 1 |
 | PBMC | 1 / 1 / 8 | 3 / 2 | **Level 1** | below Level 1 |
 | CD4 T cells | 3 / 2 / 4 | 1 / 1 | **Level 1** | Level 1 |
@@ -139,7 +139,7 @@ Full table: `S2_gate.tsv`.
 | Cell | D | T | R |
 |---|---|---|---|
 | SMK-CN whole blood | PMI cohorts (E-MTAB-5278/5279, TOBACCO), GSE47415, GSE20686\*, GSE87650\* | E-MTAB-12751, GSE20189\* | GSE68549 |
-| SMK-CNC whole blood | GSE15289, GSE23323, GSE305086 | CEDAR (E-MTAB-6666), PRJNA949611\* | GSE27272 |
+| SMK-CNC whole blood | GSE15289, PRJNA949611\* | GSE23323, GSE27272 | GSE305086 |
 | AD-C whole blood | GSE140829, GSE85426 | AddNeuroMed (GSE63061), GSE249477 | GSE352256 |
 | SMK-CN DLPFC | GSE30272 | — | — |
 | SMK-CNC DLPFC | GSE253155\* | — | — |
@@ -147,7 +147,7 @@ Full table: `S2_gate.tsv`.
 | SMK-CNC PBMC | GSE55962 | — | — |
 | SMK-CN whole-blood miRNA | GSE63087\* | — | — |
 | SMK-CNC whole-blood miRNA | GSE223043 | — | — |
-| AD-C whole-blood miRNA | GSE248422 | GSE46579 | — |
+| AD-C whole-blood miRNA | GSE248422, GSE46579 | — | — |
 | AD-C PBMC | GSE226602, E-MTAB-6094 | GSE153104 | — |
 
 \* STUDYFOCUS: used only through the within-control or adjusted contrast.
@@ -160,7 +160,7 @@ Full table: `S2_gate.tsv`.
 
 ## 7. Independence groups
 
-163 groups for 198 records (`S2_groups.tsv`). Two accessions are not two cohorts (protocol 5.4).
+159 groups for 193 records (`S2_groups.tsv`). Two accessions are not two cohorts (protocol 5.4).
 
 **Hand groups with a reason**
 
@@ -185,9 +185,10 @@ Full table: `S2_gate.tsv`.
 
 1. **Joint smoking and AD data do not exist in open data.** The integration is cross-cohort within a tissue.
    - The only known route to a within-cohort test is ROSMAP (Rush): DLPFC RNA-seq with baseline smoking (`smoking_bl`), through the AD
-     Knowledge Portal and a RADC data request (`../H0_REPORT.md`, section on controlled access). This is a decision for the supervisor.
-   - The 482 PEND records (sheet Controlled_access) are listed by accession. Most Synapse entries have no title in the search output.
-   - The hand screening added three controlled-access candidates worth a request: PRJCA068672 (GSA-Human; CD14 monocytes, AD 37 v
+     Knowledge Portal and a RADC data request (`../H0_REPORT.md`). Protocol section 12 rules it out: since April 2025 NIH blocks its
+     controlled-access repositories for institutions in Iran, so controlled-access data are not used. This is reported as a limitation.
+   - The 482 PEND records (sheet Controlled_access) are listed by accession for the same report. Most Synapse entries have no title.
+   - The hand screening found three more controlled-access cohorts, also not used: PRJCA068672 (GSA-Human; CD14 monocytes, AD 37 v
      cognitively normal 40, amyloid PET), PRJNA972172 (dbGaP phs003300; plasma EV small RNA, AD 33, MCI 38, normal 72) and PRJCA016717
      (GSA-Human; RNA of smokers v non-smokers, tissue to confirm).
 2. **Brain smoking cohorts are few and mostly come from other studies.**
@@ -226,6 +227,12 @@ Full table: `S2_gate.tsv`.
   other 9), so the split left 176 AD v 6 controls and the record fell into the evidence map. It is now a Screen 2 UNC record
   (176 v 188, flag REGION-MIX). A check of every record found no other case: the other split rows are the same donors in several
   regions or cell types, as intended.
+- **Data-type check (start of P3).** Five records were not expression data: E-MTAB-10600, E-MTAB-11279 and E-MTAB-13006 are DNA
+  methylation arrays, E-MTAB-6666 is CEDAR genotyping (CEDAR expression is E-MTAB-6667: six cell types, no whole blood), and GSE114043
+  is a serum protein array. All are EXCL HX09 now. CEDAR had held a T role in SMK-CNC whole blood; whole blood stays Level 2.
+  GSE241957 is a targeted NanoString panel (flag TARGETED: supporting role only, protocol 6.1).
+- **Role rule.** `S2_build.py` gave the second of two cohorts the role T. Protocol 5.4 says that with 1 or 2 cohorts all are D; fixed
+  (affects small cells only, e.g. AD-C whole-blood miRNA, SMK-CN monocytes).
 - **`S2_screen1_hand.tsv` had two rows for 52 records**: an early UNC row and a later decision. The later row was the one applied; the
   early rows are removed.
 
@@ -275,10 +282,10 @@ sent on, in `S2_screen2_hand.tsv`. The record, its sample fields (S2b) and, wher
 1. **Done on 2026-12-30:** the hand screening, Kaggle round 5 and the Screen 3 decisions of the added records.
 2. **Done on 2026-12-30: the hand check of the 109 evidence-map records.** 102 stay in the evidence map (MAP), 6 are excluded (iPSC or
    cell models, an in-vitro treatment, a methylation array, HITS-CLIP) and 1 goes on: GSE15222 (see section 9).
-3. **Access requests:** a decision on ROSMAP and on the three new candidates (section 8), and a title check of the PEND list for other
-   cohorts with smoking per donor. Two CNGBdb records (CNP0005077, CNP0006908) need a browser check of their sample tables and access.
+3. **Controlled access:** settled by protocol section 12 (open data only): ROSMAP and the PEND records are listed, not used. Only the
+   two CNGBdb records (CNP0005077, CNP0006908) need a browser check, in case their data are open.
 4. **In P3:**
-   - resolve the 106 UNC records (19 lack a smoking definition: CHECK-DEF; GSE15222 needs the regions of its AD samples);
+   - resolve the 102 UNC records (19 lack a smoking definition: CHECK-DEF; GSE15222 needs the regions of its AD samples);
    - check the BANK overlaps with donor tuples and, after download, with expression-based duplicate checks;
    - fix the roles in the SAP.
 

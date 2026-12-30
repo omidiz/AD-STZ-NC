@@ -1,6 +1,6 @@
-S2 build: 284 map rows, 198 records, 163 independence groups, 261 cell rows, 46 gate rows
+S2 build: 279 map rows, 193 records, 159 independence groups, 256 cell rows, 46 gate rows
 Gate (bulk):
-  whole blood: Level 2 (SMK-CN only: Level 2; if UNC confirmed: Level 2); smoking INCL 13 / clean>=20 7 / with UNC 28; AD INCL 5 / clean>=20 4
+  whole blood: Level 2 (SMK-CN only: Level 2; if UNC confirmed: Level 2); smoking INCL 12 / clean>=20 6 / with UNC 25; AD INCL 5 / clean>=20 4
   DLPFC (BA9/46): Level 2 (SMK-CN only: Level 1; if UNC confirmed: Level 2); smoking INCL 2 / clean>=20 1 / with UNC 5; AD INCL 3 / clean>=20 2
   PBMC: Level 1 (SMK-CN only: below Level 1; if UNC confirmed: Level 2); smoking INCL 1 / clean>=20 1 / with UNC 8; AD INCL 3 / clean>=20 2
   CD4 T cells: Level 1 (SMK-CN only: Level 1; if UNC confirmed: Level 1); smoking INCL 3 / clean>=20 2 / with UNC 4; AD INCL 1 / clean>=20 1
@@ -16,4 +16,4 @@ Gate (bulk):
   occipital / visual cortex: below Level 1 (SMK-CN only: below Level 1; if UNC confirmed: below Level 1); smoking INCL 0 / clean>=20 0 / with UNC 1; AD INCL 3 / clean>=20 2
   putamen: below Level 1 (SMK-CN only: below Level 1; if UNC confirmed: below Level 1); smoking INCL 0 / clean>=20 0 / with UNC 2; AD INCL 1 / clean>=20 0
   temporal cortex: below Level 1 (SMK-CN only: below Level 1; if UNC confirmed: below Level 1); smoking INCL 0 / clean>=20 0 / with UNC 1; AD INCL 11 / clean>=20 5
-Screen 2 disposition: hand review: MAP 120; hand review: UNC 116; hand review: INCL 82; hand review: LINK 25; hand review: EXCL 8; duplicate (ArrayExpress copy of a GEO series) 1; added by hand at Screen 3 1
+Screen 2 disposition: hand review: MAP 120; hand review: UNC 112; hand review: INCL 81; hand review: LINK 25; hand review: EXCL 13; duplicate (ArrayExpress copy of a GEO series) 1; added by hand at Screen 3 1

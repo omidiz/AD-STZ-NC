@@ -233,7 +233,8 @@ for n in NEW:
                  "donors_B": n["donors_B"], "within_controls": n["within_controls"], "flags": " ".join(sorted(set(n["flags"].split()) | pf)),
                  "smoking_source": n["ss"], "smoking_definition": n["sd"], "diagnosis_criteria": n["dc"], "papers": pt, "tobacco": "", "note": n["note"]})
 used = {k[0] for k in O}
-missing = used - {r["id"] for r in rows}
+excluded = {r["id"] for r in s2 if r["decision"] not in ("INCL", "UNC")}  # overrides of records excluded later at Screen 2 are kept, unused
+missing = used - {r["id"] for r in rows} - excluded
 assert not missing, missing
 w = csv.DictWriter(open(D + "S2_screen3_hand.tsv", "w", newline=""), fieldnames=cols, delimiter="\t", lineterminator="\n", extrasaction="ignore")
 w.writeheader(); w.writerows(rows)

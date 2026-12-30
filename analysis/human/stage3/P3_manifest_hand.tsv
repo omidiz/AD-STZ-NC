@@ -1,0 +1,10 @@
+id	technology	source	source_flag	note
+GSE30272	two-colour (HEEBO)	RAW.tar: per-array channel files -> limma (read the sample channel; the reference pool is not a sample; background correction, within-array loess)		protocol 8.1: the age-cleaned matrix (ExprsMtxCleaned) is not used for smoking
+GSE33000	two-colour (Rosetta/Merck 44k)	GSE33000_raw_data.txt.gz: per-array intensities or log ratios v a pooled reference -> limma; else the series-matrix log ratios	CHECK	read the file header first: ratio arrays need a ratio model
+GSE44770	two-colour (Rosetta/Merck 44k)	GSE44770_originalDataFile_PFC.txt.gz (log ratios v pool)	PROCESSED	HBTRC DLPFC: same donors as GSE33000 (one group); ratio data
+GSE15289	ABI 1700 (single channel)	GSE15289_raw.txt -> log2, quantile normalisation (limma)		ABI Human Genome Survey v2
+GSE87650	Illumina beadarray	GPL10558 part of the series matrix (processed expression); the IDAT and processedMeth files are methylation, not used	PROCESSED	SuperSeries with methylation and expression
+GSE241957	NanoString (targeted)	RCC counts in RAW.tar -> NanoString normalisation	TARGETED	PanCancer Immune panel: supporting role only (protocol 6.1)
+GSE97474	RNA-seq	per-sample files in RAW.tar (2714; check type and the whole-blood subset), else FASTQ	CHECK	SuperSeries: only the whole-blood smoking subset is in scope; do not download everything
+GSE180081	RNA-seq (Helicos DGE)	RPKM tables only, no FASTQ: log RPKM with limma-trend	FPKM-ONLY	coronary artery disease cohort
+GSE84422	Affymetrix	per-sample CEL of the DLPFC (BA9/46) arrays only (GPL96/GPL97/GPL570 by sample) -> RMA per platform		MSBB: 19 regions; download only the regions in scope (Tier A: BA9 and BA46)

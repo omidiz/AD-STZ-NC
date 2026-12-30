@@ -199,8 +199,8 @@ for (cell, tissue, kc), es in sorted(ent.items()):
         units.append(dict(rep, others=[e["id"] for e in ge[1:]]))
     incl = sorted([u for u in units if u["decision"] == "INCL" and "CONFOUNDED" not in u["flags"]],
                   key=lambda u: (-(u["eff"] if u["eff"] is not None else (u["size"] or 0) / 2), u["id"]))
-    for k, u in enumerate(incl):
-        u["role"] = ROLE_ORDER[k] if k < len(ROLE_ORDER) else "D"
+    for k, u in enumerate(incl):  # protocol 5.4: with 1-2 cohorts all are D (fixed 2026-12-30); 3: D, T, D; 4: D, T, D, T; 5+: one R
+        u["role"] = "D" if len(incl) <= 2 else (ROLE_ORDER[k] if k < len(ROLE_ORDER) else "D")
     for u in units:
         if "role" not in u:
             u["role"] = "U" if u["decision"] == "UNC" else "S"
