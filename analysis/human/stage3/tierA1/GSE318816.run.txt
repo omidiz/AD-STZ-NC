@@ -1,7 +1,7 @@
   get GSE318816_counts.csv.gz
   get GSE318816_series_matrix.txt.gz
 GSE318816: 2 files
-GSE318816 method counts (2026-12-30 15:06:40 UTC) 
+GSE318816 method counts (2026-12-30 15:43:41 UTC) 
 series matrix: 1 file(s), 126 samples; platforms GPL24676 
 --- GSE318816_counts.csv.gz (3.5 MB): first lines 
   ENSid,Chromosome,Start,End,Strand,ENSid0,GeneType,gene_name,79011151,79011750,79013750,79026150,79026450,79026550,79026651,79028750,79029450,79029550,79030750,79030950,79031750,79032150,79032550,79033150,79036050,79036350,79036650,79037150,79037250,79037550,79037650,79038650,79039050,79039150,79039750,79040150,79040350,79040950,79042350,79042550,79043650,79044950,79045050,79048550,79048850,7904895 
@@ -9,11 +9,15 @@ series matrix: 1 file(s), 126 samples; platforms GPL24676
   ENSG00000187634,chr1,924880,944581,+,ENSG00000187634.10,protein_coding,SAMD11,0,0,0,0,0,0,0,0,0,0,1,0,1,0,0,0,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1,0,1,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0 
 file columns: 134; id column 'ENSid'; numeric 128 (detection 0, values 128) 
 author counts kept as counts 
-columns matched to GSM: 0 of 128; unmatched e.g. Start, End, 79011151, 79011750, 79013750 
+columns matched to GSM: 126 of 128; unmatched e.g. Start, End 
 series matrix holds no value table (or not used) 
 features with a symbol: 18985 of 19324 
-Warning message:
-In min(y) : no non-missing arguments to min; returning Inf
-Error in eval(jsub, SDenv, parent.frame()) : object 'ygenes' not found
-Calls: [ -> [.data.table -> eval -> eval -> ifelse
-Execution halted
+no XIST probe: sex from the Y genes alone (2 clusters); separation 18.7 pooled SD 
+sex check: metadata sex for 126 samples; mismatches 0 
+PCA on the 2000 most variable features (label-free): variance explained PC1-5 26 7.5 5.4 3.5 3.3 % 
+correlation outliers (flag only, no removal): 3 
+panel blood: genes found 6; median score 0.03 
+panel brain: genes found 6; median score 0.03 
+panel choroid_plexus: genes found 8; median score -0.03 
+panel ieg: genes found 11; median score -0.03 
+written: 19324 features x 126 samples (counts) 

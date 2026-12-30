@@ -1,7 +1,7 @@
   get GSE352256_gene_count.txt.gz
   get GSE352256_series_matrix.txt.gz
 GSE352256: 2 files
-GSE352256 method counts (2026-12-30 14:52:24 UTC) 
+GSE352256 method counts (2026-12-30 15:43:56 UTC) 
 series matrix: 1 file(s), 20 samples; platforms GPL34284 
 --- GSE352256_gene_count.txt.gz (3.6 MB): first lines 
   gene_id	AD01	AD02	AD03	AD04	AD05	AD06	AD07	AD08	AD09	AD10	NC01	NC02	NC03	NC04	NC05	NC06	NC07	NC08	NC09	NC10	gene_name	gene_chr	gene_start	gene_end	gene_strand	gene_length	gene_biotype	gene_description	Family 
@@ -9,11 +9,14 @@ series matrix: 1 file(s), 20 samples; platforms GPL34284
   ENSG00000188536	485117	226676	352988	512432	445084	580702	322063	294136	399690	411749	661356	300453	534035	504820	156938	225921	444099	331216	383339	353515	HBA2	16	172876	173710	+	827	protein_coding	- && sp|P69905|HBA_HUMAN Hemoglobin subunit alpha OS=Homo sapiens OX=9606 GN=HBA1 PE=1 SV=2 && PF00042:Globin	- 
 file columns: 30; id column 'gene_id'; numeric 23 (detection 0, values 23) 
 author counts kept as counts 
-columns matched to GSM: 0 of 23; unmatched e.g. AD01, AD02, AD03, AD04, AD05 
+columns matched to GSM: 20 of 23; unmatched e.g. gene_start, gene_end, gene_length 
 series matrix holds no value table (or not used) 
 features with a symbol: 36871 of 62867 
-Warning message:
-In min(y) : no non-missing arguments to min; returning Inf
-Error in eval(jsub, SDenv, parent.frame()) : object 'ygenes' not found
-Calls: [ -> [.data.table -> eval -> eval -> ifelse
-Execution halted
+sex check: metadata sex for 0 samples; mismatches 0 
+PCA on the 2000 most variable features (label-free): variance explained PC1-5 36.9 16.3 7.3 5.7 4.4 % 
+correlation outliers (flag only, no removal): 0 
+panel blood: genes found 6; median score 0.06 
+panel brain: genes found 6; median score 0.09 
+panel choroid_plexus: genes found 8; median score 0.09 
+panel ieg: genes found 11; median score 0.2 
+written: 62867 features x 20 samples (counts) 

@@ -1,0 +1,21 @@
+gsm	title	platform_id	source_name_ch1	description	matrix_file
+GSM10152703	AD01, whole blood (Alzheimer's disease group)	GPL34284	whole blood	Library name: AD01	GSE352256_series_matrix.txt.gz
+GSM10152704	AD02, whole blood (Alzheimer's disease group)	GPL34284	whole blood	Library name: AD02	GSE352256_series_matrix.txt.gz
+GSM10152705	AD03, whole blood (Alzheimer's disease group)	GPL34284	whole blood	Library name: AD03	GSE352256_series_matrix.txt.gz
+GSM10152706	AD04, whole blood (Alzheimer's disease group)	GPL34284	whole blood	Library name: AD04	GSE352256_series_matrix.txt.gz
+GSM10152707	AD05, whole blood (Alzheimer's disease group)	GPL34284	whole blood	Library name: AD05	GSE352256_series_matrix.txt.gz
+GSM10152708	AD06, whole blood (Alzheimer's disease group)	GPL34284	whole blood	Library name: AD06	GSE352256_series_matrix.txt.gz
+GSM10152709	AD07, whole blood (Alzheimer's disease group)	GPL34284	whole blood	Library name: AD07	GSE352256_series_matrix.txt.gz
+GSM10152710	AD08, whole blood (Alzheimer's disease group)	GPL34284	whole blood	Library name: AD08	GSE352256_series_matrix.txt.gz
+GSM10152711	AD09, whole blood (Alzheimer's disease group)	GPL34284	whole blood	Library name: AD09	GSE352256_series_matrix.txt.gz
+GSM10152712	AD10, whole blood (Alzheimer's disease group)	GPL34284	whole blood	Library name: AD10	GSE352256_series_matrix.txt.gz
+GSM10152713	NC01, whole blood (non-AD control group)	GPL34284	whole blood	Library name: NC01	GSE352256_series_matrix.txt.gz
+GSM10152714	NC02, whole blood (non-AD control group)	GPL34284	whole blood	Library name: NC02	GSE352256_series_matrix.txt.gz
+GSM10152715	NC03, whole blood (non-AD control group)	GPL34284	whole blood	Library name: NC03	GSE352256_series_matrix.txt.gz
+GSM10152716	NC04, whole blood (non-AD control group)	GPL34284	whole blood	Library name: NC04	GSE352256_series_matrix.txt.gz
+GSM10152717	NC05, whole blood (non-AD control group)	GPL34284	whole blood	Library name: NC05	GSE352256_series_matrix.txt.gz
+GSM10152718	NC06, whole blood (non-AD control group)	GPL34284	whole blood	Library name: NC06	GSE352256_series_matrix.txt.gz
+GSM10152719	NC07, whole blood (non-AD control group)	GPL34284	whole blood	Library name: NC07	GSE352256_series_matrix.txt.gz
+GSM10152720	NC08, whole blood (non-AD control group)	GPL34284	whole blood	Library name: NC08	GSE352256_series_matrix.txt.gz
+GSM10152721	NC09, whole blood (non-AD control group)	GPL34284	whole blood	Library name: NC09	GSE352256_series_matrix.txt.gz
+GSM10152722	NC10, whole blood (non-AD control group)	GPL34284	whole blood	Library name: NC10	GSE352256_series_matrix.txt.gz

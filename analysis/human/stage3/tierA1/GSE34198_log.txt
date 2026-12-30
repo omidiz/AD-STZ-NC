@@ -1,7 +1,10 @@
-GSE34198 method illumina_neqc (2026-12-30 15:06:56 UTC) 
+GSE34198 method illumina_neqc (2026-12-30 15:43:43 UTC) 
 series matrix: 1 file(s), 97 samples; platforms GPL6102 
 --- GSE34198_non-normalized.txt.gz (59.4 MB): first lines 
   # GEOarchive matrix file. 
   ID_REF	C198.AVG_Signal	C198.Avg_NBEADS	C198.BEAD_STDERR	C198.Detection Pval	C204.AVG_Signal	C204.Avg_NBEADS	C204.BEAD_STDERR	C204.Detection Pval	C209.AVG_Signal	C209.Avg_NBEADS	C209.BEAD_STDERR	C209.Detection Pval	C124dup.AVG_Signal	C124dup.Avg_NBEADS	C124dup.BEAD_STDERR	C124dup.Detection Pval	C110.AVG_Signal	C110.Avg_NBEADS	C110.BEAD_STDERR	C110.Detection Pval	C150.AVG_Signal	C150.Avg_NBEADS	C150 
   ILMN_1762337	67.41872	40	3.236818	0.8595342	57.60234	36	2.208067	0.992722	71.7908	54	2.164421	0.8144105	75.0201	40	3.470203	0.6237264	71.65575	43	2.832434	0.7532751	65.96895	51	2.402447	0.8733624	83.71587	43	4.083075	0.5858806	81.76331	42	3.23401	0.4439592	75.49294	44	2.826813	0.3646288	61.04408	60	2.154125	0.6877729	49.2543	41	2.111852	0.8078603	46.78418	50	1.634021	0.7176128	41.29893	54	1.599063 
-file columns: 1; id column '# GEOarchive matrix file.'; numeric 0 (detection 0, values 0) 
+skipped 1 comment line(s) 
+file columns: 389; id column 'ID_REF'; numeric 388 (detection 97, values 97) 
+neqc (normexp with detection p-values, quantile, log2) 
+columns matched to GSM: 0 of 97; unmatched e.g. C198.AVG_Signal, C204.AVG_Signal, C209.AVG_Signal, C124dup.AVG_Signal, C110.AVG_Signal 
