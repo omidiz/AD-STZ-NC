@@ -174,7 +174,7 @@ GSE12585	C2;GSM_smoking_blood	23	0	23	no smoking field and no AD/control labels	
 GSE12586	C2;GSM_smoking_blood	16	0	16	no smoking field and no AD/control labels				Alterations of gene expression in human peripheral lymphocytes after exposure to cigarette smoke condensate in vitro
 GSE125869	A;C1	15	0	0	no brain or blood samples (other tissue 15)				Reconstruction of the Human Blood-Brain Barrier in vitro reveals a Pathogenic Mechanism of APOE4 in Pericytes
 GSE12587	C2;GSM_smoking_blood	39	0	39	no smoking field and no AD/control labels				Alterations of global gene expression by cigarette smoke
-GSE125895	GSM_AD_brain	269	133	0	in gate table: AD:not usable: DNA methylation				Integrated DNA methylation and gene expression profiling  across multiple brain regions implicate novel genes in Alzheimer’s  disease
+GSE125895	GSM_AD_brain	269	269	0	in gate table: AD:not usable: DNA methylation				Integrated DNA methylation and gene expression profiling  across multiple brain regions implicate novel genes in Alzheimer’s  disease
 GSE126329	D	80	0	0	no brain or blood samples (other tissue 80)				ETHANOL ACTIVATES IMMUNE RESPONSE IN LYMPHOBLASTOID CELLS
 GSE12651	H1	0	0	0	no brain or blood samples (other tissue 0)				The microRNAs hsa-miR-342 and -494 are upregulated in the brain of BSE-infected macaques
 GSE12667	S2a	75	0	0	no brain or blood samples (other tissue 75)				Discovery of somatic mutations in lung adenocarcinomas
@@ -426,9 +426,9 @@ GSE16149	C2	18	0	0	no brain or blood samples (other tissue 18)				Examining smok
 GSE161533	B;GSM_smoking_brain	84	0	0	no brain or blood samples (other tissue 84)				Expression data from esophageal squamous cell carcinoma patients
 GSE161785	C2	10	0	10	AD 0 v control 5 (MCI 0, other disease 0)				Gene-expression profiling on a HPV-related head and neck cancer patient with idiopathic CD4 lymphocytopenia and complete remission to checkpoint inhibitors
 GSE161860	S2a	12	0	0	no brain or blood samples (other tissue 12)				Oxidative Stress Impact on the Transcriptome of Differentiating Neuroblastoma Cells
-GSE161986	B;D;GSM_smoking_brain	35	35	0	in gate table: AD:bulk expression, smoking:bulk expression			SubSeries of: GSE161999	Network preservation reveals shared and unique biological processes associated with chronic alcohol abuse in the NAc and PFC [mRNA]
-GSE161997	GSM_smoking_brain;H1	35	35	0	in gate table: AD:small RNA (miRNA), smoking:small RNA (miRNA)			SubSeries of: GSE161999	Network preservation reveals shared and unique biological processes associated with chronic alcohol abuse in the NAc and PFC [miRNA]
-GSE161999	B;D;GSM_smoking_brain	70	70	0	in gate table: AD:bulk expression, AD:small RNA (miRNA), smoking:bulk expression, smoking:small RNA (miRNA)			SuperSeries of: GSE161986; SuperSeries of: GSE161997	Network preservation reveals shared and unique biological processes associated with chronic alcohol abuse in the NAc and PFC
+GSE161986	B;D;GSM_smoking_brain	35	35	0	in gate table: smoking:bulk expression			SubSeries of: GSE161999	Network preservation reveals shared and unique biological processes associated with chronic alcohol abuse in the NAc and PFC [mRNA]
+GSE161997	GSM_smoking_brain;H1	35	35	0	in gate table: smoking:small RNA (miRNA)			SubSeries of: GSE161999	Network preservation reveals shared and unique biological processes associated with chronic alcohol abuse in the NAc and PFC [miRNA]
+GSE161999	B;D;GSM_smoking_brain	70	70	0	in gate table: smoking:bulk expression, smoking:small RNA (miRNA)			SuperSeries of: GSE161986; SuperSeries of: GSE161997	Network preservation reveals shared and unique biological processes associated with chronic alcohol abuse in the NAc and PFC
 GSE162154	S2a	6	0	0	no brain or blood samples (other tissue 6)				RNA-seq of human small airawy epithelial cells in patients with COPD and Never-smoker
 GSE162349	A	28	0	0	no brain or blood samples (other tissue 28)				mRNA Sequencing of control and huntington's disease iPSC-derived medium spiny neuron-like cells and Q175 HET or WT mice. Plus and minus knockdown of PIAS1.
 GSE162386	S2a	30	0	0	no brain or blood samples (other tissue 30)				Characterizing hookah smoking-induced transcriptional regulations in the human bronchial epithelial cell
@@ -505,7 +505,7 @@ GSE173983	C2;GSM_smoking_blood	4	0	4	AD 0 v control 2 (MCI 0, other disease 0)		
 GSE174332	A	66	66	0	no smoking field and no AD/control labels				Single-cell dissection of the primary motor cortex in ALS and FTLD patients.
 GSE174367	A	230	230	0	in gate table: AD:single-cell / single-nucleus				Single-nucleus chromatin accessibility and transcriptomic characterization of Alzheimer’s Disease
 GSE17440	S2a	8	8	0	no smoking field and no AD/control labels			SubSeries of: GSE17491	Gene Expression in Frontal Cortex in Major Depression and HIV
-GSE174409	D	80	40	0	in gate table: smoking:bulk expression		study_focus: opioid use disorder		Transcriptional alterations in dorsolateral prefrontal cortex and nucleus accumbens implicate neuroinflammation and synaptic remodeling in opioid use disorder
+GSE174409	D	80	80	0	in gate table: smoking:bulk expression		study_focus: opioid use disorder		Transcriptional alterations in dorsolateral prefrontal cortex and nucleus accumbens implicate neuroinflammation and synaptic remodeling in opioid use disorder
 GSE174478	S2a	94	0	0	no brain or blood samples (other tissue 94)				Whole transcriptome profiling of Japanese  nonalcoholic fatty liver disease cohort.
 GSE174650	S2a	74	0	0	no brain or blood samples (other tissue 74)				Single-cell deconvolution of colon organoids exposed to carcinogens reveals novel insights into the early molecular events defining the role of smoking in colorectal cancer
 GSE174666	GSM_smoking_blood	57	0	57	in gate table: smoking:not usable: DNA methylation				Comparative analysis of the DNA methylation landscape in CD4, CD8, and B memory lineages
@@ -1043,7 +1043,7 @@ GSE244369	A	15	0	0	no brain or blood samples (other tissue 15)				All-defined NG
 GSE244370	A	7	0	0	no brain or blood samples (other tissue 7)				All-defined NGN2 neuron protocol reveals multifaceted signatures of neuronal maturation [scRNA-seq]
 GSE244653	A	2	0	0	no brain or blood samples (other tissue 2)				An integrated toolkit for human microglia functional genomics
 GSE244985	S2a	138	138	0	no smoking field and no AD/control labels				Synergistic effects of intermittent ethanol exposure and increased GIRK2 expression in NGN2 neurons
-GSE24565	GSM_smoking_blood;H1	87	3	1	no smoking field and no AD/control labels				Small RNA-seq from ENCODE/Cold Spring Harbor Lab
+GSE24565	GSM_smoking_blood;H1	87	4	1	no smoking field and no AD/control labels				Small RNA-seq from ENCODE/Cold Spring Harbor Lab
 GSE245661	A	25	0	0	no brain or blood samples (other tissue 25)				Deep phenotyping of Post-infectious Myalgic Encephalomyelitis/Chronic Fatigue Syndrome [RNA-Seq]
 GSE245699	S2a	22	0	0	no brain or blood samples (other tissue 22)				High-throughput characterization of functional variants highlights heterogeneity and polygenicity underlying lung cancer susceptibility
 GSE245823	A	120	120	0	excluded by hand: iPSC-derived (isogenic) astrocytes and neurons in culture		exclude: iPSC-derived (isogenic) astrocytes and neurons in culture		Restoring hippocampal glucose metabolism rescues cognition across Alzheimer disease pathologies
@@ -1156,7 +1156,7 @@ GSE266459	A	28	24	0	in gate table: AD:bulk expression				Rewired m6A methylation
 GSE266943	A	48	0	0	no brain or blood samples (other tissue 48)				A humanized neuronal model system reveals key roles for the trace element manganese in neuronal endocytosis, calcium flux and mitochondrial bioenergetics
 GSE267349	S2a	36	0	0	no brain or blood samples (other tissue 36)				U2AF1 S34F enhances tumorigenic potential by exhibiting synergy with KRAS mutation and altering response to environmental perturbations
 GSE267554	A	16	16	0	AD 0 v control 3 (MCI 0, other disease 0)				Astrocytic autophagy plasticity modulates Aβ clearance and cognitive function in Alzheimer’s disease
-GSE268073	GSM_AD_blood	34	0	34	in gate table: AD:bulk expression				Creation and Validation of the First Infinium DNA Methylation Array for the Human Imprintome [blood_imprintome]
+GSE268073	GSM_AD_blood	34	0	34	excluded by hand: DNA methylation array (Infinium imprintome, genomic DNA)		exclude: DNA methylation array (Infinium imprintome, genomic DNA)		Creation and Validation of the First Infinium DNA Methylation Array for the Human Imprintome [blood_imprintome]
 GSE268075	GSM_AD_brain	16	16	0	in gate table: AD:bulk expression				Creation and Validation of the First Infinium DNA Methylation Array for the Human Imprintome [brain]
 GSE268273	S2a	109	0	0	no brain or blood samples (other tissue 109)				Clinical and molecular characterization of steatotic liver disease in the setting of immune-mediated inflammatory diseases
 GSE268499	C2;H1	10	0	10	no smoking field and no AD/control labels				Construction of a ceRNA network and screening of potential biomarkers and molecular targets in male smokers with chronic obstructive pulmonary disease
@@ -1512,7 +1512,7 @@ GSE327243	C1	25	0	0	no brain or blood samples (other tissue 25)				A CSF Disease
 GSE32726	H1	4	0	0	no brain or blood samples (other tissue 4)				Identification of miR-4423 as a Primate-Specific microRNA Highly Expressed in Ciliated Airway Epithelium and Associated with Lung Cancer [high throughput sequencing]
 GSE327289	A;GSM_AD_brain	76	76	0	in gate table: AD:single-cell / single-nucleus				Cerebrovascular Single-Nucleus RNA-Seq Reveals Heat Shock Activation and Vascular Remodeling in Alzheimer’s Disease and Primary Tauopathies
 GSE327442	A	4	4	0	no smoking field and no AD/control labels				Cellular Signatures of Melanocortin Pathway Genes Across the Locus Coeruleus [snRNA-seq]
-GSE327450	A	36	23	0	no smoking field and no AD/control labels				Single cell RNA-sequencing across striatal subregions and cell types in early-grade Huntington’s disease and controls [snRNA-Seq]
+GSE327450	A	36	36	0	no smoking field and no AD/control labels				Single cell RNA-sequencing across striatal subregions and cell types in early-grade Huntington’s disease and controls [snRNA-Seq]
 GSE327711	A	60	0	0	no brain or blood samples (other tissue 60)				GPR34 regulation of disease-associated microglial states in iMGL
 GSE327911	S2a	18	0	0	no brain or blood samples (other tissue 18)				Pilot NanoString targeted mRNA profiling of neonatal saliva following prenatal opioid exposure
 GSE328264	C1	6	0	0	no brain or blood samples (other tissue 6)				A CSF Disease-Associated Macrophage Signature defines Progressive Multiple Sclerosis [Fresh]
@@ -1813,7 +1813,7 @@ GSE62232	S2a	91	0	0	no brain or blood samples (other tissue 91)				Large-scale g
 GSE62283	GSM_AD_blood	398	0	398	in gate table: AD:not usable: protein / peptide				Diagnosis of Early-Stage Parkinson's Disease Using Autoantibodies as Blood-based Biomarkers
 GSE62311	C2	28	0	0	no brain or blood samples (other tissue 28)				Lactobacillus rhamnosus CNCMI-4317 modulates Fiaf/Angptl4 in intestinal epithelial cells and impacts host metabolism
 GSE6264	S2a	15	0	0	no brain or blood samples (other tissue 15)				Transcriptional Profiling of Subjects from the Iowa Adoption Studies
-GSE62699	A;B;C2;D;H1	72	72	0	in gate table: AD:bulk expression, AD:small RNA (miRNA)				Integrating mRNA and miRNA Co-Expression Networks with eQTLs in the Nucleus Accumbens of Human Chronic Alcoholics
+GSE62699	A;B;C2;D;H1	72	72	0	AD 0 v control 36 (MCI 0, other disease 0)				Integrating mRNA and miRNA Co-Expression Networks with eQTLs in the Nucleus Accumbens of Human Chronic Alcoholics
 GSE62924	GSM_smoking_blood	38	0	0	no brain or blood samples (other tissue 38)				Prenatal arsenic exposure and the epigenome: Identifying sites of 5-methyl cytosine alterations that predict functional changes in gene expression in newborn cord blood and subsequent birth outcomes
 GSE62935	A	28	12	0	AD 0 v control 10 (MCI 0, other disease 10)				Identification of early neurodegenerative changes in an induced pluripotent stem cell model of frontotemporal dementia linked to mutant tau protein
 GSE62949	S2a	56	0	0	no brain or blood samples (other tissue 56)			SubSeries of: GSE62950	DNA Methylation and RNA Expression Profiles in Lung Adenocarcinomas [RNA Expression]
