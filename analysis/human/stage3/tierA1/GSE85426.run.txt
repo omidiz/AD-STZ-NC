@@ -1,7 +1,7 @@
   get GSE85426_raw_data.txt.gz
   get GSE85426_series_matrix.txt.gz
 GSE85426: 2 files
-GSE85426 method table_quantile (2026-12-30 14:45:04 UTC) 
+GSE85426 method table_quantile (2026-12-30 15:47:40 UTC) 
 series matrix: 1 file(s), 180 samples; platforms GPL14550 
 --- GSE85426_raw_data.txt.gz (36 MB): first lines 
   ProbeName	US81403231_252800417012_S01_GE1_107_Sep09_1_1.txt:gProcessedSignal	US81403231_252800417012_S01_GE1_107_Sep09_1_2.txt:gProcessedSignal	US81403231_252800417012_S01_GE1_107_Sep09_1_4.txt:gProcessedSignal	US81403231_252800417012_S01_GE1_107_Sep09_2_3.txt:gProcessedSignal	US81403231_252800417012_S01_GE1_107_Sep09_2_4.txt:gProcessedSignal	US81403231_252800417022_S01_GE1_107_Sep09_1_1.txt:gProc 
@@ -9,10 +9,15 @@ series matrix: 1 file(s), 180 samples; platforms GPL14550
   (+)E1A_r60_3	-1.0310884	-1.6612091	-0.25848484	-2.677219	-1.7299681	0.27610397	-0.62338924	-0.27782393	-0.4568329	-1.0101919	4.154095	-0.5146084	-1.1335177	-2.2327805	0.52930164	0.48081684	0.9070215	-0.44691133	-1.2433186	-0.31991863	-0.48270893	-0.76999617	-1.8291554	-0.84823465	-0.47765303	-0.4003029	-0.63671064	-0.5469303	-1.3669353	0.008289814	-0.17811728	-0.8170371	-1.396411	-0.95587635	-0.70 
 file columns: 181; id column 'ProbeName'; numeric 180 (detection 0, values 180) 
 log2 + quantile 
-columns matched to GSM: 0 of 180; unmatched e.g. US81403231_252800417012_S01_GE1_107_Sep09_1_1.txt:gProcessedSignal, US81403231_252800417012_S01_GE1_107_Sep09_1_2.txt:gProcessedSignal, US81403231_252800417012_S01_GE1_107_Sep09_1_4.txt:gProcessedSignal, US81403231_252800417012_S01_GE1_107_Sep09_2_3.txt:gProcessedSignal, US81403231_252800417012_S01_GE1_107_Sep09_2_4.txt:gProcessedSignal 
+columns matched to GSM: 180 of 180 
 series matrix holds no value table (or not used) 
 GPL14550: symbols from column 'GENE_SYMBOL' (30436 of 42545 rows) 
 features with a symbol: 30436 of 42545 
-Error in eval(jsub, SDenv, parent.frame()) : object 'ygenes' not found
-Calls: [ -> [.data.table -> eval -> eval -> ifelse
-Execution halted
+sex check: metadata sex for 180 samples; mismatches 62 
+PCA on the 2000 most variable features (label-free): variance explained PC1-5 34.5 12.8 7.9 3.2 3 % 
+correlation outliers (flag only, no removal): 0 
+panel blood: genes found 12; median score -0.31 
+panel brain: genes found 12; median score -0.12 
+panel choroid_plexus: genes found 13; median score -0.14 
+panel ieg: genes found 11; median score -0.12 
+written: 42545 features x 180 samples (log2) 

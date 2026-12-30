@@ -1,8 +1,19 @@
-  get Rosetta 44k v a common pool
-  retry 1 https://ftp.ncbi.nlm.nih.gov/geo/series/GSE44nnn/GSE44770/suppl/Rosetta 44k v a common pool: URL can't contain control characters. '/geo/series/GSE44nnn/GSE44770/suppl/Roset
-  retry 2 https://ftp.ncbi.nlm.nih.gov/geo/series/GSE44nnn/GSE44770/suppl/Rosetta 44k v a common pool: URL can't contain control characters. '/geo/series/GSE44nnn/GSE44770/suppl/Roset
-  retry 3 https://ftp.ncbi.nlm.nih.gov/geo/series/GSE44nnn/GSE44770/suppl/Rosetta 44k v a common pool: URL can't contain control characters. '/geo/series/GSE44nnn/GSE44770/suppl/Roset
-  retry 4 https://ftp.ncbi.nlm.nih.gov/geo/series/GSE44nnn/GSE44770/suppl/Rosetta 44k v a common pool: URL can't contain control characters. '/geo/series/GSE44nnn/GSE44770/suppl/Roset
-  retry 5 https://ftp.ncbi.nlm.nih.gov/geo/series/GSE44nnn/GSE44770/suppl/Rosetta 44k v a common pool: URL can't contain control characters. '/geo/series/GSE44nnn/GSE44770/suppl/Roset
-  retry 6 https://ftp.ncbi.nlm.nih.gov/geo/series/GSE44nnn/GSE44770/suppl/Rosetta 44k v a common pool: URL can't contain control characters. '/geo/series/GSE44nnn/GSE44770/suppl/Roset
-DOWNLOAD FAILED https://ftp.ncbi.nlm.nih.gov/geo/series/GSE44nnn/GSE44770/suppl/Rosetta 44k v a common pool
+  get GSE44770_series_matrix.txt.gz
+GSE44770: 1 files
+GSE44770 method series_ratio_log10 (2026-12-30 15:44:25 UTC) 
+series matrix: 1 file(s), 230 samples; platforms GPL4372 
+FLAG PROCESSED: series-matrix log10 ratios v the common pool, multiplied by log2(10); 39280 features x 230 samples 
+Warning message:
+In melt.data.table(d, id.vars = 1, variable.factor = FALSE) :
+  'measure.vars' [GSM1090501, GSM1090502, GSM1090503, GSM1090504, ...] are not all of the same type. By order of hierarchy, the molten data value column will be of type 'character'. All measure variables not of type 'character' will be coerced too. Check DETAILS in ?melt.data.table for more on coercion.
+series matrix holds no value table (or not used) 
+GPL4372: symbols from column 'ORF' (21420 of 39302 rows) 
+features with a symbol: 21418 of 39280 
+sex check: metadata sex for 230 samples; mismatches 2 
+PCA on the 2000 most variable features (label-free): variance explained PC1-5 38.2 8 5.1 4.1 3.3 % 
+correlation outliers (flag only, no removal): 0 
+panel blood: genes found 9; median score -0.13 
+panel brain: genes found 11; median score 0.04 
+panel choroid_plexus: genes found 15; median score -0.05 
+panel ieg: genes found 12; median score -0.08 
+written: 39280 features x 230 samples (log2) 
