@@ -55,11 +55,21 @@ h, rows = [x.strip() for x in rows[0]], [r for r in rows[1:] if any(r)]
 col = lambda name: next((i for i, x in enumerate(h) if x == name), None)
 ch = [(i, re.sub(r"^Characteristics\s*\[(.*)\]$", r"\1", x)) for i, x in enumerate(h) if x.startswith("Characteristics")]
 samples = {}
+adf = col("Array Data File")
+narr = {}  # distinct array files per source: more than one = technical replicate arrays of one donor (E-MTAB-5278: DD3056)
+for r in rows:
+    if adf is not None and r[adf]:
+        narr.setdefault(r[col("Source Name")], set()).add(r[adf])
+rep = sorted(k for k, v in narr.items() if len(v) > 1)
+if rep:
+    print(f"{acc}: sources with more than one array (technical replicates, each array kept as a sample; de-duplication in P3.6): {rep}", flush=True)
 for r in rows:
     sid = r[col("Source Name")]
+    if sid in rep:
+        sid = sid + "_" + re.sub(r"\.[A-Za-z]+$", "", r[adf])
     s = samples.setdefault(sid, {"files": [], "assay": r[col("Assay Name")] if col("Assay Name") is not None else "",
                                  "platform": r[col("Array Design REF")] if col("Array Design REF") is not None else "",
-                                 "char": [f"{n}: {r[i]}" for i, n in ch]})
+                                 "char": [f"{n}: {r[i]}" for i, n in ch] + [f"donor: {r[col('Source Name')]}"]})
     for c in ("Array Data File", "Derived Array Data File"):
         if col(c) is not None and r[col(c)]:
             s["files"].append(r[col(c)])
@@ -73,7 +83,7 @@ q = lambda k, v: "!Sample_" + k + "\t" + "\t".join('"' + x.replace('"', "'") + '
 lines += [q("title", ids), q("geo_accession", ids), q("platform_id", [gpl(samples[i]["platform"]) for i in ids]),
           q("description", [samples[i]["assay"] for i in ids]), q("source_name_ch1", [src(samples[i]["char"]) for i in ids]),
           q("supplementary_file", [" ".join(samples[i]["files"]) for i in ids])]
-for k in range(len(ch)):
+for k in range(len(ch) + 1):
     lines.append(q("characteristics_ch1", [samples[i]["char"][k] for i in ids]))
 with gzip.open(os.path.join(out, f"{acc}_series_matrix.txt.gz"), "wt") as g:
     g.write("\n".join(lines) + "\n")

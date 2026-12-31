@@ -153,3 +153,8 @@ CHECK 6, PROCESSED 3, FPKM-ONLY 1, TARGETED 1.
   (FASTQ -> salmon). E-MTAB-12751: the processed matrix names its columns 1..1393; column k is matched to SDRF "Sample k"
   (an assumption that the sex check tests). E-MTAB-5278: EBI refused the connections again (all retries): longer back-off.
   Redo: E-MTAB-5278, E-MTAB-12751.
+- 2026-12-31, Tier A batch 2, run 3: E-MTAB-12751 done: whole blood 175 of 1393 samples; the numbered-column assumption holds
+  (sex mismatches 2 of 174); 3 correlation outliers (flag only). E-MTAB-5278: the CEL files came through after many EBI
+  refusals (80 retries), RMA ran on 234 arrays, then the run stopped because donor DD3056 has two arrays (A1994-008, A1994-013).
+  Fix: an ArrayExpress source with more than one array gives one pseudo sample per array ("<source>_<array>") and every sample
+  carries a "donor: <source>" field; the replicate is kept for now and de-duplicated in P3.6. Redo: E-MTAB-5278 (slot 2).

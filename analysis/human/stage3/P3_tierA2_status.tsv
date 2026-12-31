@@ -6,5 +6,5 @@ GSE140841	kallisto	done	35175 features x 133 samples (counts)				133	0	4
 GSE307931	kallisto	batch 3								per-sample files hold TPM, not counts: FASTQ -> salmon (batch 3)
 E-MTAB-5278	affy_rma	failed								
 E-MTAB-5279	affy_rma	done	54675 features x 89 samples (log2)				89	4	9	
-E-MTAB-12751	processed	failed		PROCESSED PROCESSED-LOG	0 of 1393					
+E-MTAB-12751	processed	done	18604 features x 175 samples (log2)	PROCESSED PROCESSED-LOG	1393 of 1393		174	2	3	
 GSE328687	counts	done	61587 features x 120 samples (counts)	NOT-INTEGER	120 of 120		0	0	1	
