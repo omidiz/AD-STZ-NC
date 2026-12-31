@@ -1,354 +1,67 @@
+  retry 1 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/278/E-MTAB-5278/Files/: <urlopen error [Errno 111] Connection refused>
+  retry 2 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/278/E-MTAB-5278/Files/: <urlopen error [Errno 111] Connection refused>
 E-MTAB-5278: 237 files listed, 234 match '\.CEL$', SDRF ['E-MTAB-5278.sdrf.txt']
-  retry 1 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/278/E-MTAB-5278/Files/E-MTAB-5278.sdrf.txt: <urlopen error [Errno 111] Connection refused>
+  retry 1 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/278/E-MTAB-5278/Files/A1994-002.CEL: <urlopen error [Errno 111] Connection refused>
   retry 1 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/278/E-MTAB-5278/Files/A1994-003.CEL: <urlopen error [Errno 111] Connection refused>
   retry 1 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/278/E-MTAB-5278/Files/A1994-005.CEL: <urlopen error [Errno 111] Connection refused>
+  retry 2 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/278/E-MTAB-5278/Files/A1994-005.CEL: <urlopen error [Errno 111] Connection refused>
+  retry 1 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/278/E-MTAB-5278/Files/A1994-006rh.CEL: <urlopen error [Errno 111] Connection refused>
+  retry 1 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/278/E-MTAB-5278/Files/A1994-008.CEL: <urlopen error [Errno 111] Connection refused>
   retry 1 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/278/E-MTAB-5278/Files/A1994-009.CEL: <urlopen error [Errno 111] Connection refused>
-  retry 2 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/278/E-MTAB-5278/Files/A1994-009.CEL: <urlopen error [Errno 111] Connection refused>
-  retry 3 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/278/E-MTAB-5278/Files/A1994-009.CEL: <urlopen error [Errno 111] Connection refused>
   retry 1 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/278/E-MTAB-5278/Files/A1994-010rh.CEL: <urlopen error [Errno 111] Connection refused>
+  retry 2 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/278/E-MTAB-5278/Files/A1994-010rh.CEL: <urlopen error [Errno 111] Connection refused>
+  retry 3 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/278/E-MTAB-5278/Files/A1994-010rh.CEL: <urlopen error [Errno 111] Connection refused>
+  retry 4 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/278/E-MTAB-5278/Files/A1994-010rh.CEL: <urlopen error [Errno 111] Connection refused>
   retry 1 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/278/E-MTAB-5278/Files/A1994-012.CEL: <urlopen error [Errno 111] Connection refused>
-  retry 1 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/278/E-MTAB-5278/Files/A1994-013.CEL: <urlopen error [Errno 111] Connection refused>
   retry 1 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/278/E-MTAB-5278/Files/A1994-014.CEL: <urlopen error [Errno 111] Connection refused>
-  retry 2 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/278/E-MTAB-5278/Files/A1994-014.CEL: <urlopen error [Errno 111] Connection refused>
-  retry 1 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/278/E-MTAB-5278/Files/A1994-020.CEL: <urlopen error [Errno 111] Connection refused>
   retry 1 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/278/E-MTAB-5278/Files/A1994-021.CEL: <urlopen error [Errno 111] Connection refused>
-  retry 1 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/278/E-MTAB-5278/Files/A1994-024.CEL: <urlopen error [Errno 111] Connection refused>
-  retry 2 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/278/E-MTAB-5278/Files/A1994-024.CEL: <urlopen error [Errno 111] Connection refused>
+  retry 2 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/278/E-MTAB-5278/Files/A1994-021.CEL: <urlopen error [Errno 111] Connection refused>
+  retry 3 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/278/E-MTAB-5278/Files/A1994-021.CEL: <urlopen error [Errno 111] Connection refused>
+  retry 4 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/278/E-MTAB-5278/Files/A1994-021.CEL: <urlopen error [Errno 111] Connection refused>
   retry 1 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/278/E-MTAB-5278/Files/A1994-026.CEL: <urlopen error [Errno 111] Connection refused>
   retry 2 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/278/E-MTAB-5278/Files/A1994-026.CEL: <urlopen error [Errno 111] Connection refused>
-  retry 1 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/278/E-MTAB-5278/Files/A1994-028.CEL: <urlopen error [Errno 111] Connection refused>
+  retry 3 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/278/E-MTAB-5278/Files/A1994-026.CEL: <urlopen error [Errno 111] Connection refused>
+  retry 1 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/278/E-MTAB-5278/Files/A1994-027.CEL: <urlopen error [Errno 111] Connection refused>
+  retry 2 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/278/E-MTAB-5278/Files/A1994-027.CEL: <urlopen error [Errno 111] Connection refused>
+  retry 1 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/278/E-MTAB-5278/Files/A1994-029.CEL: <urlopen error [Errno 111] Connection refused>
   retry 1 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/278/E-MTAB-5278/Files/A1994-031rh.CEL: <urlopen error [Errno 111] Connection refused>
   retry 2 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/278/E-MTAB-5278/Files/A1994-031rh.CEL: <urlopen error [Errno 111] Connection refused>
   retry 3 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/278/E-MTAB-5278/Files/A1994-031rh.CEL: <urlopen error [Errno 111] Connection refused>
   retry 4 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/278/E-MTAB-5278/Files/A1994-031rh.CEL: <urlopen error [Errno 111] Connection refused>
+  retry 5 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/278/E-MTAB-5278/Files/A1994-031rh.CEL: <urlopen error [Errno 111] Connection refused>
+  retry 6 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/278/E-MTAB-5278/Files/A1994-031rh.CEL: <urlopen error [Errno 111] Connection refused>
   retry 1 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/278/E-MTAB-5278/Files/A1994-032.CEL: <urlopen error [Errno 111] Connection refused>
   retry 2 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/278/E-MTAB-5278/Files/A1994-032.CEL: <urlopen error [Errno 111] Connection refused>
   retry 1 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/278/E-MTAB-5278/Files/A1994-033.CEL: <urlopen error [Errno 111] Connection refused>
+  retry 2 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/278/E-MTAB-5278/Files/A1994-033.CEL: <urlopen error [Errno 111] Connection refused>
+  retry 3 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/278/E-MTAB-5278/Files/A1994-033.CEL: <urlopen error [Errno 111] Connection refused>
   retry 1 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/278/E-MTAB-5278/Files/A1994-034.CEL: <urlopen error [Errno 111] Connection refused>
   retry 1 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/278/E-MTAB-5278/Files/A1994-036.CEL: <urlopen error [Errno 111] Connection refused>
-  retry 2 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/278/E-MTAB-5278/Files/A1994-036.CEL: <urlopen error [Errno 111] Connection refused>
-  retry 3 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/278/E-MTAB-5278/Files/A1994-036.CEL: <urlopen error [Errno 111] Connection refused>
+  retry 1 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/278/E-MTAB-5278/Files/A1994-042.CEL: <urlopen error [Errno 111] Connection refused>
+  retry 2 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/278/E-MTAB-5278/Files/A1994-042.CEL: <urlopen error [Errno 111] Connection refused>
+  retry 3 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/278/E-MTAB-5278/Files/A1994-042.CEL: <urlopen error [Errno 111] Connection refused>
+  retry 1 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/278/E-MTAB-5278/Files/A1994-043.CEL: <urlopen error [Errno 111] Connection refused>
+  retry 1 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/278/E-MTAB-5278/Files/A1994-045.CEL: <urlopen error [Errno 111] Connection refused>
+  retry 2 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/278/E-MTAB-5278/Files/A1994-045.CEL: <urlopen error [Errno 111] Connection refused>
+  retry 3 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/278/E-MTAB-5278/Files/A1994-045.CEL: <urlopen error [Errno 111] Connection refused>
+  retry 4 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/278/E-MTAB-5278/Files/A1994-045.CEL: <urlopen error [Errno 111] Connection refused>
   retry 1 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/278/E-MTAB-5278/Files/A1994-046.CEL: <urlopen error [Errno 111] Connection refused>
-  retry 1 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/278/E-MTAB-5278/Files/A1994-051rh.CEL: <urlopen error [Errno 111] Connection refused>
-  retry 2 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/278/E-MTAB-5278/Files/A1994-051rh.CEL: <urlopen error [Errno 111] Connection refused>
-  retry 1 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/278/E-MTAB-5278/Files/A1994-052.CEL: <urlopen error [Errno 111] Connection refused>
-  retry 1 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/278/E-MTAB-5278/Files/A1994-057.CEL: <urlopen error [Errno 111] Connection refused>
-  retry 2 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/278/E-MTAB-5278/Files/A1994-057.CEL: <urlopen error [Errno 111] Connection refused>
-  retry 3 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/278/E-MTAB-5278/Files/A1994-057.CEL: <urlopen error [Errno 111] Connection refused>
-  retry 1 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/278/E-MTAB-5278/Files/A1994-058.CEL: <urlopen error [Errno 111] Connection refused>
-  retry 2 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/278/E-MTAB-5278/Files/A1994-058.CEL: <urlopen error [Errno 111] Connection refused>
-  retry 1 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/278/E-MTAB-5278/Files/A1994-064.CEL: <urlopen error [Errno 111] Connection refused>
-  retry 1 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/278/E-MTAB-5278/Files/A1994-072.CEL: <urlopen error [Errno 111] Connection refused>
-  retry 2 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/278/E-MTAB-5278/Files/A1994-072.CEL: <urlopen error [Errno 111] Connection refused>
-  retry 1 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/278/E-MTAB-5278/Files/A1994-079.CEL: <urlopen error [Errno 111] Connection refused>
-  retry 2 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/278/E-MTAB-5278/Files/A1994-079.CEL: <urlopen error [Errno 111] Connection refused>
-  retry 1 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/278/E-MTAB-5278/Files/A1994-080.CEL: <urlopen error [Errno 111] Connection refused>
-  retry 2 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/278/E-MTAB-5278/Files/A1994-080.CEL: <urlopen error [Errno 111] Connection refused>
-  retry 1 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/278/E-MTAB-5278/Files/A1994-081.CEL: <urlopen error [Errno 111] Connection refused>
-  retry 2 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/278/E-MTAB-5278/Files/A1994-081.CEL: <urlopen error [Errno 111] Connection refused>
-  retry 1 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/278/E-MTAB-5278/Files/A1994-084.CEL: <urlopen error [Errno 111] Connection refused>
-  retry 1 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/278/E-MTAB-5278/Files/A1994-086.CEL: <urlopen error [Errno 111] Connection refused>
-  retry 1 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/278/E-MTAB-5278/Files/A1994-090.CEL: <urlopen error [Errno 111] Connection refused>
-  retry 2 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/278/E-MTAB-5278/Files/A1994-090.CEL: <urlopen error [Errno 111] Connection refused>
-  retry 3 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/278/E-MTAB-5278/Files/A1994-090.CEL: <urlopen error [Errno 111] Connection refused>
-  retry 4 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/278/E-MTAB-5278/Files/A1994-090.CEL: <urlopen error [Errno 111] Connection refused>
-  retry 1 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/278/E-MTAB-5278/Files/A1994-103.CEL: <urlopen error [Errno 111] Connection refused>
-  retry 2 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/278/E-MTAB-5278/Files/A1994-103.CEL: <urlopen error [Errno 111] Connection refused>
-  retry 3 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/278/E-MTAB-5278/Files/A1994-103.CEL: <urlopen error [Errno 111] Connection refused>
-  retry 1 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/278/E-MTAB-5278/Files/A1994-109.CEL: <urlopen error [Errno 111] Connection refused>
-  retry 2 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/278/E-MTAB-5278/Files/A1994-109.CEL: <urlopen error [Errno 111] Connection refused>
-  retry 3 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/278/E-MTAB-5278/Files/A1994-109.CEL: <urlopen error [Errno 111] Connection refused>
-  retry 4 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/278/E-MTAB-5278/Files/A1994-109.CEL: <urlopen error [Errno 111] Connection refused>
-  retry 5 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/278/E-MTAB-5278/Files/A1994-109.CEL: <urlopen error [Errno 111] Connection refused>
-  retry 1 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/278/E-MTAB-5278/Files/A1994-114.CEL: <urlopen error [Errno 111] Connection refused>
-  retry 1 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/278/E-MTAB-5278/Files/A1994-115.CEL: <urlopen error [Errno 111] Connection refused>
-  retry 1 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/278/E-MTAB-5278/Files/A1994-128.CEL: <urlopen error [Errno 111] Connection refused>
-  retry 2 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/278/E-MTAB-5278/Files/A1994-128.CEL: <urlopen error [Errno 111] Connection refused>
-  retry 1 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/278/E-MTAB-5278/Files/A1994-132.CEL: <urlopen error [Errno 111] Connection refused>
-  retry 1 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/278/E-MTAB-5278/Files/A1994-153.CEL: <urlopen error [Errno 111] Connection refused>
-  retry 1 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/278/E-MTAB-5278/Files/A1994-158.CEL: <urlopen error [Errno 111] Connection refused>
-  retry 2 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/278/E-MTAB-5278/Files/A1994-158.CEL: <urlopen error [Errno 111] Connection refused>
-  retry 1 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/278/E-MTAB-5278/Files/A1994-197.CEL: <urlopen error [Errno 111] Connection refused>
-  retry 1 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/278/E-MTAB-5278/Files/A1994-198.CEL: <urlopen error [Errno 111] Connection refused>
-  retry 2 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/278/E-MTAB-5278/Files/A1994-198.CEL: <urlopen error [Errno 111] Connection refused>
-  retry 1 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/278/E-MTAB-5278/Files/A1994-209.CEL: <urlopen error [Errno 111] Connection refused>
-  retry 1 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/278/E-MTAB-5278/Files/A1994-219.CEL: <urlopen error [Errno 111] Connection refused>
-  retry 1 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/278/E-MTAB-5278/Files/A1994-223.CEL: <urlopen error [Errno 111] Connection refused>
-  retry 1 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/278/E-MTAB-5278/Files/A1994-227.CEL: <urlopen error [Errno 111] Connection refused>
-  retry 2 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/278/E-MTAB-5278/Files/A1994-227.CEL: <urlopen error [Errno 111] Connection refused>
-  retry 1 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/278/E-MTAB-5278/Files/A1994-230.CEL: <urlopen error [Errno 111] Connection refused>
-  retry 1 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/278/E-MTAB-5278/Files/A1994-237.CEL: <urlopen error [Errno 111] Connection refused>
-  retry 2 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/278/E-MTAB-5278/Files/A1994-237.CEL: <urlopen error [Errno 111] Connection refused>
-E-MTAB-5278: pseudo series matrix with 233 samples (platforms ['GPL570'])
-E-MTAB-5278 method affy_rma (2026-12-30 21:04:43 UTC) 
-series matrix: 1 file(s), 233 samples; platforms GPL570 
-CEL array types: HG-U133_Plus_2 234 
-Bioconductor version 3.20 (BiocManager 1.30.27), R 4.4.3 (2025-02-28)
-Installing package(s) 'pd.hg.u133.plus.2'
-trying URL 'https://bioconductor.org/packages/3.20/data/annotation/src/contrib/pd.hg.u133.plus.2_3.12.0.tar.gz'
-Content type 'application/gzip' length 24799467 bytes (23.7 MB)
-==================================================
-downloaded 23.7 MB
-
-* installing *source* package ‘pd.hg.u133.plus.2’ ...
-** using staged installation
-** R
-** data
-** inst
-** byte-compile and prepare package for lazy loading
-** help
-*** installing help indices
-** building package indices
-** testing if installed package can be loaded from temporary location
-** testing if installed package can be loaded from final location
-** testing if installed package keeps a record of temporary installation path
-* DONE (pd.hg.u133.plus.2)
-
-The downloaded source packages are in
-	‘/tmp/RtmpBpMdOs/downloaded_packages’
-Updating HTML index of packages in '.Library'
-Making 'packages.html' ... done
-Loading required package: pd.hg.u133.plus.2
-Loading required package: RSQLite
-Loading required package: DBI
-Platform design info loaded.
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-001.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-002.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-003.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-004.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-005.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-006rh.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-007.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-008.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-009.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-010rh.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-011.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-012.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-013.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-014.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-015.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-016.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-017.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-018.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-019.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-020.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-021.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-022.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-023.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-024.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-025.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-026.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-027.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-028.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-029.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-030.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-031rh.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-032.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-033.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-034.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-035.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-036.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-037.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-038.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-039.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-040.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-041.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-042.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-043.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-044.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-045.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-046.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-047.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-048.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-049.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-050.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-051rh.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-052.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-053.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-054.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-055.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-056.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-057.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-058.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-059.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-060.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-061.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-062rh.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-063.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-064.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-065.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-066.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-067.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-068.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-069.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-070.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-071.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-072.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-073.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-074.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-075rh.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-076.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-077.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-078.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-079.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-080.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-081.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-082.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-083.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-084.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-085.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-086.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-087.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-088.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-089.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-090.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-091.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-092.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-093.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-095.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-096.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-097rh.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-098.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-099.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-100.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-101.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-102.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-103.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-104.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-105.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-106.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-107.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-108.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-109.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-110.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-111.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-112.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-113rh.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-114.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-115.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-116.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-117.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-118.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-119.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-120.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-121.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-122.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-123.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-124.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-125.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-126.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-127.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-128.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-129.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-130.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-132.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-133.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-134.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-135.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-136.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-137.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-138.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-139.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-140.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-141.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-142.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-143.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-144.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-145.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-146.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-147rh.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-148.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-149.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-150.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-151.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-152.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-153.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-154.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-155.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-156.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-157.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-158.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-160.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-161.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-162rh.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-163.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-164.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-165.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-166.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-167.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-168.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-169.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-170.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-171.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-172.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-173.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-174.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-175.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-176.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-177.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-178.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-179rh.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-180.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-181.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-182.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-183.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-184.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-185.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-186rh.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-187.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-188.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-189.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-190rh.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-191.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-192.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-193.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-194.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-195.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-196.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-197.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-198.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-199.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-200.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-202.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-203.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-204.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-206.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-207.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-208.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-209.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-210.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-211.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-212.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-213.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-215.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-216.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-217.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-218.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-219.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-220.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-221.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-222.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-223.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-224.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-225.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-226.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-227.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-228.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-229.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-230.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-231.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-232.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-233.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-234.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-235.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-236.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-237.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-238.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-239.CEL
-Reading in : /kaggle/temp/p3_raw/E-MTAB-5278/A1994-240.CEL
-Background correcting
-Normalizing
-Calculating Expression
-HG-U133_Plus_2: RMA 54675 probe sets x 234 arrays 
-Error: two columns matched the same GSM: DD3056
-Execution halted
+  retry 2 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/278/E-MTAB-5278/Files/A1994-046.CEL: <urlopen error [Errno 111] Connection refused>
+  retry 1 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/278/E-MTAB-5278/Files/A1994-047.CEL: Remote end closed connection without response
+  retry 1 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/278/E-MTAB-5278/Files/A1994-049.CEL: <urlopen error [Errno 111] Connection refused>
+  retry 2 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/278/E-MTAB-5278/Files/A1994-049.CEL: <urlopen error [Errno 111] Connection refused>
+  retry 3 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/278/E-MTAB-5278/Files/A1994-049.CEL: <urlopen error [Errno 111] Connection refused>
+  retry 4 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/278/E-MTAB-5278/Files/A1994-049.CEL: <urlopen error [Errno 111] Connection refused>
+  retry 1 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/278/E-MTAB-5278/Files/A1994-050.CEL: <urlopen error [Errno 111] Connection refused>
+  retry 2 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/278/E-MTAB-5278/Files/A1994-050.CEL: <urlopen error [Errno 111] Connection refused>
+  retry 3 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/278/E-MTAB-5278/Files/A1994-050.CEL: <urlopen error [Errno 111] Connection refused>
+  retry 4 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/278/E-MTAB-5278/Files/A1994-050.CEL: <urlopen error [Errno 111] Connection refused>
+  retry 5 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/278/E-MTAB-5278/Files/A1994-050.CEL: <urlopen error [Errno 111] Connection refused>
+  retry 6 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/278/E-MTAB-5278/Files/A1994-050.CEL: <urlopen error [Errno 111] Connection refused>
+  retry 7 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/278/E-MTAB-5278/Files/A1994-050.CEL: <urlopen error [Errno 111] Connection refused>
+  retry 8 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/278/E-MTAB-5278/Files/A1994-050.CEL: <urlopen error [Errno 111] Connection refused>
+  retry 9 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/278/E-MTAB-5278/Files/A1994-050.CEL: <urlopen error [Errno 111] Connection refused>
+  retry 10 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/278/E-MTAB-5278/Files/A1994-050.CEL: <urlopen error [Errno 111] Connection refused>
+  retry 11 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/278/E-MTAB-5278/Files/A1994-050.CEL: <urlopen error [Errno 111] Connection refused>
+  retry 12 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/278/E-MTAB-5278/Files/A1994-050.CEL: <urlopen error [Errno 111] Connection refused>
+DOWNLOAD FAILED https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/278/E-MTAB-5278/Files/A1994-050.CEL
