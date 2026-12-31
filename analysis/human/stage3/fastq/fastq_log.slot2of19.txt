@@ -1,0 +1,12 @@
+
+=== 2026-12-31 11:02 UTC environment (salmon 1.10, sra-tools, pigz; 4 CPUs)
+/kaggle/temp/AD-STZ-NC/analysis/human/stage3/run_fastq.sh: line 47:   661 Segmentation fault      (core dumped) salmon --version
+
+=== 2026-12-31 11:03 UTC salmon index (Ensembl 112 cDNA + ncRNA, k 31, no decoys), built while the first sample downloads
+disk for the FASTQ files: 2.5T free
+slot slot2of19: 24 samples, 84 GB
+
+=== 2026-12-31 11:03 UTC samples: download of the next one while salmon quantifies the current one
+to do: 24 samples
+/kaggle/temp/AD-STZ-NC/analysis/human/stage3/run_fastq.sh: line 52:   788 Segmentation fault      (core dumped) salmon index -t "$TMP/tx.fa.gz" -i "$IDX" -k 31 -p "$NCPU" > "$TMP/index.log" 2>&1
+STOPPED: index
