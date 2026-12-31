@@ -10,3 +10,23 @@ slot slot3of19: 24 samples, 84 GB
 to do: 24 samples
 /kaggle/temp/AD-STZ-NC/analysis/human/stage3/run_fastq.sh: line 52:   811 Segmentation fault      (core dumped) salmon index -t "$TMP/tx.fa.gz" -i "$IDX" -k 31 -p "$NCPU" > "$TMP/index.log" 2>&1
 STOPPED: index
+
+=== 2026-12-31 11:29 UTC environment (salmon 1.10, sra-tools, pigz; 4 CPUs)
+stack limit: 8192
+/kaggle/temp/AD-STZ-NC/analysis/human/stage3/run_fastq.sh: line 53:   661 Segmentation fault      (core dumped) "$x" --version > /dev/null 2>&1
+conda salmon fails here: 
+salmon: /kaggle/temp/fq/salmon-latest_linux_x86_64/bin/salmon (salmon 1.10.0)
+
+=== 2026-12-31 11:30 UTC salmon index (Ensembl 112 cDNA + ncRNA, k 31, no decoys), built while the first sample downloads
+disk for the FASTQ files: 2.5T free
+slot slot3of19: 24 samples, 84 GB
+
+=== 2026-12-31 11:30 UTC samples: download of the next one while salmon quantifies the current one
+to do: 24 samples
+index ready: 876M
+GSM2740679 (GSE102556): done, source ena, reads 85790499, mapped 63.86%
+GSM7913176 (GSE248417): done, source ena, reads 42349971, mapped 44.68%
+GSM7913247 (GSE248417): done, source ena, reads 40439608, mapped 42.91%
+GSM2740675 (GSE102556): done, source ena, reads 56862741, mapped 56.53%
+GSM7913213 (GSE248417): done, source ena, reads 38158470, mapped 52.03%
+upload salmon_fastq_slot3of19.tar (17418240 bytes): HTTP 201
