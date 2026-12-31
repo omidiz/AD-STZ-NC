@@ -213,17 +213,23 @@ if (method == "inspect") {
           "; of log10(sample/pool) ", round(median(r2, na.rm = TRUE), 2), " (if near 1, the file holds both channels: channel reading possible)")
     }
   }
-} else if (method == "kallisto") {  # per-sample kallisto abundance files -> gene counts with tximport (Ensembl 112 transcript-gene map)
-  f <- raw_files(); fa <- f[grepl("abundance\\.(tsv|h5)(\\.gz)?$", f)]
-  if (!length(fa)) fa <- f[sapply(f, function(x) { con <- gzfile(x); h <- readLines(con, n = 1); close(con); grepl("target_id", h) && grepl("est_counts", h) })]
-  f <- fa; say("kallisto files: ", length(f))
+} else if (method %in% c("kallisto", "salmon")) {  # per-sample kallisto / salmon (batch 3) files -> gene counts with tximport (Ensembl 112 map)
+  if (method == "salmon") {
+    f <- list.files(raw, "\\.quant\\.sf\\.gz$", full.names = TRUE); say("salmon files: ", length(f))
+  } else {
+    f <- raw_files(); fa <- f[grepl("abundance\\.(tsv|h5)(\\.gz)?$", f)]
+    if (!length(fa)) fa <- f[sapply(f, function(x) { con <- gzfile(x); h <- readLines(con, n = 1); close(con); grepl("target_id", h) && grepl("est_counts", h) })]
+    f <- fa; say("kallisto files: ", length(f))
+  }
   gtf <- Sys.getenv("P3_GTF", "/kaggle/temp/Homo_sapiens.GRCh38.112.gtf.gz")
   if (!file.exists(gtf)) download.file("https://ftp.ensembl.org/pub/release-112/gtf/homo_sapiens/Homo_sapiens.GRCh38.112.gtf.gz", gtf, quiet = TRUE)
   tl <- fread(cmd = paste("zcat", shQuote(gtf), "| awk -F'\\t' '$3==\"transcript\"' | cut -f9"), sep = "\n", header = FALSE)[[1]]
   t2g <- data.table(tx = sub('.*transcript_id "([^"]+)".*', "\\1", tl), gene = sub('.*gene_id "([^"]+)".*', "\\1", tl))
-  txi <- tximport::tximport(f, type = "kallisto", tx2gene = t2g, ignoreTxVersion = TRUE, ignoreAfterBar = TRUE, countsFromAbundance = "no")
-  E <- txi$counts; colnames(E) <- file_gsm(f); counts <- TRUE
-  say("kallisto est_counts summed to genes (tximport, Ensembl 112 map; non-integer counts expected): ", nrow(E), " genes x ", ncol(E), " samples")
+  t2g <- unique(t2g)
+  txi <- tximport::tximport(f, type = method, tx2gene = t2g, ignoreTxVersion = TRUE, ignoreAfterBar = TRUE, countsFromAbundance = "no")
+  E <- txi$counts; counts <- TRUE
+  colnames(E) <- if (method == "salmon") sub("\\.quant\\.sf\\.gz$", "", basename(f)) else file_gsm(f)  # salmon files: <GSM or BioSample>.quant.sf.gz
+  say(method, " estimated counts summed to genes (tximport, Ensembl 112 map; non-integer counts expected): ", nrow(E), " genes x ", ncol(E), " samples")
 } else if (method %in% c("illumina_neqc", "abi_quantile", "table_quantile", "counts", "fpkm_log", "processed")) {
   f <- file.path(raw, strsplit(a[6], ";", fixed = TRUE)[[1]][1])
   if (!file.exists(f)) { f2 <- grep(a[6], list.files(raw, full.names = TRUE), value = TRUE); if (length(f2)) f <- f2[1] }  # ArrayExpress: a regex

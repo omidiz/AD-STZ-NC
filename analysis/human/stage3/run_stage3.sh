@@ -6,7 +6,7 @@
 set -u
 REPO="$(cd "$(dirname "$0")/../../.." && pwd)"; cd "$REPO"
 T=analysis/human/stage3; BRANCH=${BRANCH:-claude/optimistic-wright-0ydy29}; ROLE=${ROLE:-pilot}
-RAW=${RAW:-/kaggle/temp/p3_raw}; OUT=$T/$ROLE; WORK=/kaggle/working/p3; JOBS=${JOBS:-3}
+RAW=${RAW:-/kaggle/temp/p3_raw}; OUT=$T/$ROLE; WORK=/kaggle/working/p3; JOBS=${JOBS:-$(nproc)}  # records at a time: R is single-threaded, so one record per CPU
 NSLOTS=${NSLOTS:-1}; SLOT=${SLOT:-0}; SFX=""; [ "$NSLOTS" -gt 1 ] && SFX=".slot$SLOT"  # record k of the table goes to slot k mod NSLOTS
 KEEP_RAW=${KEEP_RAW:-0}  # 0: the downloaded files of a record are deleted after it is processed (their hashes are kept)
 mkdir -p "$RAW" "$OUT" "$WORK" $T/env
@@ -52,6 +52,7 @@ finish() {  # finish <id>: matrix to the notebook output and the release, then p
 one() {  # one <id> <method> <files> [<sample filter>]
   local id=$1 m=$2 f=$3 sf=${4:--} d=$RAW/$1 fetch=P3_fetch.py
   [[ $id == E-* ]] && fetch=P3_fetch_ae.py
+  [ "$m" = salmon ] && fetch=P3_fetch_salmon.py  # batch 3: the salmon files of run_fastq.sh
   rm -f "$OUT/$id".* "$OUT/${id}"_*  # a re-run replaces the outputs of the record
   python3 -I $T/$fetch "$id" "$f" "$d" "$OUT/$id.hashes.tsv" > "$OUT/$id.run.txt" 2>&1 || { echo "$id: download failed"; finish "$id"; return; }
   "$P3_R" $T/P3_preprocess.R "$id" "$m" "$d" "$OUT" analysis/human/stage2/S2b_samples.tsv.gz "$f" "$sf" >> "$OUT/$id.run.txt" 2>&1 \
@@ -60,6 +61,15 @@ one() {  # one <id> <method> <files> [<sample filter>]
   finish "$id"
 }
 RID=$(release_id); echo "release id: ${RID:-none}"; touch "$OUT/matrices.hashes$SFX.tsv"
+export P3_SALMON_TARS=/kaggle/temp/salmon_tars
+if cut -f2 $T/P3_$ROLE.tsv | grep -qx salmon; then  # batch 3 gather: the slot tars of run_fastq.sh, once for all records
+  step "salmon slot tars from the release"; mkdir -p "$P3_SALMON_TARS"
+  for p in 1 2 3 4 5 6 7 8 9 10; do
+    curl -s -H "Authorization: Bearer $TOKEN" "$API/releases/$RID/assets?per_page=100&page=$p" | python3 -I -c "import json,sys; d=json.load(sys.stdin); d=d if isinstance(d,list) else []; [print(a['id'], a['name']) for a in d if a['name'].startswith('salmon_fastq_')]"
+  done | while read -r aid an; do
+    curl -sL -H "Authorization: Bearer $TOKEN" -H "Accept: application/octet-stream" -o "$P3_SALMON_TARS/$an" "$API/releases/assets/$aid" && echo "$an: $(stat -c %s "$P3_SALMON_TARS/$an") bytes"
+  done
+fi
 step "records ($ROLE, $JOBS at a time; each record is pushed when it is done)"
 REDO=$OUT/REDO  # optional: only the records listed there are run again; the others keep their outputs
 k=-1

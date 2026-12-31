@@ -13,10 +13,13 @@ AFFY = {"A-AFFY-44": "GPL570", "A-AFFY-37": "GPL571", "A-AFFY-33": "GPL96", "A-A
         "A-AFFY-168": "GPL13158", "A-MEXP-1171": "GPL6104"}
 
 
-def get(url, dest=None):
-    for k in range(12):  # EBI refuses connections at times (P3 batch 2): longer back-off
+def get(url, dest=None, tries=12, fatal=True):
+    """EBI refuses connections at times from Kaggle (P3 batch 2): https and ftp:// of the same path in turn, longer back-off."""
+    alt = [url] + ([url.replace("https://ftp.ebi.ac.uk/", "ftp://ftp.ebi.ac.uk/", 1)] if url.startswith("https://ftp.ebi.ac.uk/") else [])
+    for k in range(tries):
+        u = alt[k % len(alt)]
         try:
-            with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=300) as h:
+            with urllib.request.urlopen(urllib.request.Request(u, headers=UA) if u.startswith("http") else u, timeout=300) as h:
                 if dest is None:
                     return h.read()
                 with open(dest + ".part", "wb") as f:
@@ -27,8 +30,10 @@ def get(url, dest=None):
                         f.write(b)
                 os.replace(dest + ".part", dest); return dest
         except Exception as e:
-            print(f"  retry {k + 1} {url}: {str(e)[:80]}", flush=True); time.sleep(min(30 * (k + 1), 300))
-    raise SystemExit(f"DOWNLOAD FAILED {url}")
+            print(f"  retry {k + 1} {u}: {str(e)[:80]}", flush=True); time.sleep(min(20 * (k + 1), 180))
+    if fatal:
+        raise SystemExit(f"DOWNLOAD FAILED {url}")
+    print(f"  not downloaded yet: {url}", flush=True); return None
 
 
 info = json.loads(get(f"https://www.ebi.ac.uk/biostudies/api/v1/studies/{acc}/info"))
@@ -39,11 +44,22 @@ want = [n for n in names if re.search(rx, n)]
 print(f"{acc}: {len(names)} files listed, {len(want)} match '{rx}', SDRF {sdrf}", flush=True)
 if not sdrf:
     raise SystemExit("NO SDRF")
+late = []  # a file that fails is tried again at the end (a second pass), so one refused file does not stop the record
+for n in sdrf + want:
+    dest = os.path.join(out, n)
+    if not os.path.exists(dest) and get(base + n, dest, tries=4, fatal=n in sdrf) is None:
+        late.append(n)
+    time.sleep(0.3)
+for n in late:
+    time.sleep(60); get(base + n, os.path.join(out, n), tries=16, fatal=False)
+miss = [n for n in want if not os.path.exists(os.path.join(out, n))]
+if miss:
+    print(f"FLAG MISSING-FILES: {len(miss)} of {len(want)} files could not be downloaded (left out): {miss[:10]}", flush=True)
+if len(miss) > 0.05 * len(want):
+    raise SystemExit("DOWNLOAD FAILED: more than 5% of the files missing")
 with open(htsv, "a") as hf:
-    for n in sdrf + want:
+    for n in sdrf + [n for n in want if n not in miss]:
         dest = os.path.join(out, n)
-        if not os.path.exists(dest):
-            get(base + n, dest); time.sleep(0.5)
         h = hashlib.sha256()
         with open(dest, "rb") as f:
             for b in iter(lambda: f.read(1 << 20), b""):

@@ -34,3 +34,18 @@
    GSE86434 (expression part of GSE87650), kallisto files (GSE140841, GSE307931), ArrayExpress (E-MTAB-5278, E-MTAB-5279 CEL;
    E-MTAB-12751 processed matrix, whole-blood samples only), GSE328687 (Excel). Each record is pushed when it is done.
 4. When all 3 logs end with `STAGE 3 tierA2.slotK COMPLETE`, tell the session.
+
+## P3 round 4: batch 3, FASTQ -> salmon (19 notebooks) + E-MTAB-5278 (1 notebook), all 20 at the same time
+
+1. Import the 19 notebooks `analysis/human/stage3/kaggle/hs3_fastq_slot00.ipynb` … `hs3_fastq_slot18.ipynb`. Keep
+   `hs3_tierA2_slot2.ipynb` (it re-runs E-MTAB-5278, the only record in `tierA2/REDO`).
+2. Same settings (Accelerator None, Internet On, secret GITHUB_AD); Save & Run All (Commit) for all 20.
+3. What a FASTQ slot does (`run_fastq.sh`): a small environment (salmon 1.10, sra-tools, pigz; about 2 minutes); the salmon
+   index of Ensembl 112 cDNA + ncRNA (about 15 minutes, built while the first sample downloads); then its 23–24 samples of
+   `P3_fastq_samples.tsv` (about 83 GB, 0.7–0.8 G read pairs per slot; the split is by size, so the slots end together).
+   salmon uses all 4 CPUs while the next sample downloads in the background; FASTQ files are deleted after use. Expected
+   time: several hours per slot (the 12-hour limit is enough; a stopped slot resumes from its uploaded tar when run again).
+4. Output: `stage3/fastq/` (one log and one stats table per slot: reads, mapping rate, library type, source); the salmon files as
+   one tar per slot in the draft release `p3-data`.
+5. When all 19 logs end with `FASTQ slotKof19 COMPLETE`, tell the session; then import and run `hs3_tierA3_gather.ipynb`
+   (one notebook, under 1 hour): gene counts with tximport and the sample checks of the 4 FASTQ records.

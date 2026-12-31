@@ -1,0 +1,5 @@
+id	method	files	note	samples
+PRJNA949611	salmon	-	batch 3: FASTQ -> salmon (run_fastq.sh); whole blood, BioSample metadata (meta/)	-
+GSE102556	salmon	-	batch 3: DLPFC (BA8/9) samples only	-
+GSE248417	salmon	-	batch 3: whole blood, AD and controls	-
+GSE307931	salmon	-	batch 3: whole blood (the GEO files are TPM only)	-

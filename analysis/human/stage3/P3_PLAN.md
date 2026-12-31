@@ -158,3 +158,15 @@ CHECK 6, PROCESSED 3, FPKM-ONLY 1, TARGETED 1.
   refusals (80 retries), RMA ran on 234 arrays, then the run stopped because donor DD3056 has two arrays (A1994-008, A1994-013).
   Fix: an ArrayExpress source with more than one array gives one pseudo sample per array ("<source>_<array>") and every sample
   carries a "donor: <source>" field; the replicate is kept for now and de-duplicated in P3.6. Redo: E-MTAB-5278 (slot 2).
+- 2026-12-31, Tier A batch 2, run 4: E-MTAB-5278 stopped again: one CEL file (A1994-050) refused by EBI after all retries.
+  Fix: files that fail go to a second pass at the end, https and ftp:// in turn; up to 5% missing files are allowed with FLAG
+  MISSING-FILES (the arrays are left out, not replaced). Redo: E-MTAB-5278.
+- 2026-12-31, batch 3 set up (FASTQ -> salmon). Work table `P3_fastq_samples.tsv` (`P3_fastq_build.py`, ENA file reports):
+  PRJNA949611 138 samples (327 GB; metadata from its BioSamples in `meta/PRJNA949611_series_matrix.txt.gz`), GSE102556 DLPFC
+  (BA8/9) 48 samples (268 GB; the NAc samples are secondary and wait for Tier B; the other regions are not used), GSE248417 98
+  (520 GB), GSE307931 164 (470 GB); 448 samples, 1.59 TB, 14.9 G read pairs, all paired-end. Fixed choices (protocol 11, logged
+  here): salmon 1.10 selective alignment, index of Ensembl 112 cDNA + ncRNA, k 31, no decoy sequences, library type detected
+  (-l A); all runs of a sample quantified together; FASTQ md5 checked against ENA; SRA open-data bucket + fasterq-dump if ENA
+  fails; gene counts with tximport (Ensembl 112 GTF, countsFromAbundance "no"), as for the kallisto records.
+  Kaggle: `run_fastq.sh` on 19 notebooks (split by size: 82–85 GB per slot), then one gather notebook (`P3_tierA3.tsv`, method
+  salmon). Array and table roles now run one record per CPU (JOBS = nproc).
