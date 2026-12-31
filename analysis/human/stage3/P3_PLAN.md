@@ -170,3 +170,7 @@ CHECK 6, PROCESSED 3, FPKM-ONLY 1, TARGETED 1.
   fails; gene counts with tximport (Ensembl 112 GTF, countsFromAbundance "no"), as for the kallisto records.
   Kaggle: `run_fastq.sh` on 19 notebooks (split by size: 82–85 GB per slot), then one gather notebook (`P3_tierA3.tsv`, method
   salmon). Array and table roles now run one record per CPU (JOBS = nproc).
+- 2026-12-31, batch 3, start: the conda salmon (1.10) crashed on Kaggle with a segmentation fault already at "salmon --version",
+  so every slot stopped at the index step (no sample processed). Fix in `run_fastq.sh`: a finite stack limit if it is
+  "unlimited", a smoke test (version, small index and quant with 4 threads), and if the conda salmon still fails, the official
+  salmon 1.10.0 Linux binary from the COMBINE-lab GitHub release (hash kept). The salmon used is written to each slot log.

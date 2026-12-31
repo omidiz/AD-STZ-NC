@@ -44,8 +44,30 @@ if [ ! -x "$FQ/bin/salmon" ]; then
   mkdir -p "$MM"; [ -x "$MM/bin/micromamba" ] || curl -sL https://micro.mamba.pm/api/micromamba/linux-64/latest | tar -xj -C "$MM" bin/micromamba
   "$MM/bin/micromamba" create -y -q -n fq -c conda-forge -c bioconda salmon=1.10 sra-tools pigz >/dev/null || { echo "ENV FAILED"; push "Human stage 3 (Kaggle): fastq $TAG environment failed" "$OUT"; exit 1; }
 fi
-export PATH="$FQ/bin:$PATH"; salmon --version; fasterq-dump --version 2>/dev/null | grep -m1 version
+export PATH="$FQ/bin:$PATH"
 "$MM/bin/micromamba" env export -n fq --explicit > $T/env/fq_env_explicit.$TAG.txt 2>/dev/null
+echo "stack limit: $(ulimit -s)"
+# The conda salmon crashed on Kaggle (segmentation fault at "salmon --version", 2026-12-31), like the threaded preprocessCore
+# before: threads get the "unlimited" stack size. A finite stack first; then the official salmon 1.10.0 binary (GitHub release).
+[ "$(ulimit -s)" = unlimited ] && ulimit -s 8192 && echo "stack limit set to 8192 KB"
+ok_salmon() {  # a version call and a small index + quant with 4 threads
+  local x=$1 d=$TMP/smoke; rm -rf "$d"; mkdir -p "$d"
+  python3 -I -c "
+import random; random.seed(3); t=[''.join(random.choice('ACGT') for _ in range(800)) for _ in range(4)]
+open('$d/t.fa','w').write(''.join(f'>t{i}\n{s}\n' for i,s in enumerate(t)))
+open('$d/r.fq','w').write(''.join(f'@r{i}\n{t[i%4][i%500:i%500+100]}\n+\n'+'I'*100+'\n' for i in range(2000)))"
+  "$x" --version > /dev/null 2>&1 && "$x" index -t "$d/t.fa" -i "$d/i" -k 31 -p "$NCPU" > "$d/log" 2>&1 \
+    && "$x" quant -i "$d/i" -l A -r "$d/r.fq" -p "$NCPU" -o "$d/q" >> "$d/log" 2>&1 && [ -s "$d/q/quant.sf" ]
+}
+SALMON=$FQ/bin/salmon
+if ! ok_salmon "$SALMON"; then
+  echo "conda salmon fails here: $(tail -2 "$TMP/smoke/log" 2>/dev/null | tr '\n' ' ')"
+  curl -sfL --retry 5 -o "$TMP/salmon.tgz" https://github.com/COMBINE-lab/salmon/releases/download/v1.10.0/salmon-1.10.0_linux_x86_64.tar.gz \
+    && tar -xzf "$TMP/salmon.tgz" -C "$TMP" && SALMON=$(ls "$TMP"/salmon-*/bin/salmon | head -1)
+  sha256sum "$TMP/salmon.tgz" 2>/dev/null | sed 's#  .*# salmon-1.10.0_linux_x86_64.tar.gz#' > "$OUT/salmon_binary.sha256.$TAG.txt"
+  ok_salmon "$SALMON" || { echo "SALMON FAILED: $(tail -3 "$TMP/smoke/log" | tr '\n' ' ')"; push "Human stage 3 (Kaggle): fastq $TAG salmon failed" "$OUT" $T/env; exit 1; }
+fi
+echo "salmon: $SALMON ($("$SALMON" --version 2>&1))"; fasterq-dump --version 2>/dev/null | grep -m1 version
 
 step "salmon index (Ensembl 112 cDNA + ncRNA, k 31, no decoys), built while the first sample downloads"
 E=https://ftp.ensembl.org/pub/release-112/fasta/homo_sapiens
@@ -56,7 +78,7 @@ build_index() {
   done
   ( cd "$TMP" && sha256sum Homo_sapiens.GRCh38.cdna.all.fa.gz Homo_sapiens.GRCh38.ncrna.fa.gz ) > "$OUT/ensembl112_fasta.sha256.$TAG.txt"
   cat "$TMP/Homo_sapiens.GRCh38.cdna.all.fa.gz" "$TMP/Homo_sapiens.GRCh38.ncrna.fa.gz" > "$TMP/tx.fa.gz"
-  salmon index -t "$TMP/tx.fa.gz" -i "$IDX" -k 31 -p "$NCPU" > "$TMP/index.log" 2>&1 || { tail -5 "$TMP/index.log"; return 1; }
+  "$SALMON" index -t "$TMP/tx.fa.gz" -i "$IDX" -k 31 -p "$NCPU" > "$TMP/index.log" 2>&1 || { tail -5 "$TMP/index.log"; return 1; }
   rm -f "$TMP"/*.fa.gz; echo "index ready: $(du -sh "$IDX" | cut -f1)"
 }
 
@@ -115,9 +137,9 @@ quant() {  # quant <record> <sample> <runs> <layout>
   else
     local r1 r2; r1=$(ls "$d"/*_1.fastq* 2>/dev/null | tr '\n' ' '); r2=$(ls "$d"/*_2.fastq* 2>/dev/null | tr '\n' ' ')
     if [ "$4" = PAIRED ] && [ -n "$r1" ] && [ -n "$r2" ]; then
-      salmon quant -i "$IDX" -l A -1 $r1 -2 $r2 -p "$NCPU" --validateMappings -o "$TMP/q_$s" > "$TMP/q_$s.log" 2>&1 || st=salmon_failed
+      "$SALMON" quant -i "$IDX" -l A -1 $r1 -2 $r2 -p "$NCPU" --validateMappings -o "$TMP/q_$s" > "$TMP/q_$s.log" 2>&1 || st=salmon_failed
     else
-      salmon quant -i "$IDX" -l A -r $(ls "$d"/*.fastq* | tr '\n' ' ') -p "$NCPU" --validateMappings -o "$TMP/q_$s" > "$TMP/q_$s.log" 2>&1 || st=salmon_failed
+      "$SALMON" quant -i "$IDX" -l A -r $(ls "$d"/*.fastq* | tr '\n' ' ') -p "$NCPU" --validateMappings -o "$TMP/q_$s" > "$TMP/q_$s.log" 2>&1 || st=salmon_failed
     fi
   fi
   local np=NA nm=NA pm=NA lt=NA
@@ -137,7 +159,7 @@ mapfile -t L < <(awk -F'\t' -v q="$Q" '{ if (system("test -s " q "/" $2 "/quant.
 echo "to do: ${#L[@]} samples"
 build_index & IP=$!
 [ ${#L[@]} -gt 0 ] && { IFS=$'\t' read -r rec s runs lay f1 f2 m1 m2 b <<< "${L[0]}"; fetch "$s" "$runs" "$lay" "$f1" "$f2" "$m1" "$m2" & FP=$!; }
-wait $IP || { echo "STOPPED: index"; push "Human stage 3 (Kaggle): fastq $TAG index failed" "$OUT"; exit 1; }
+wait $IP || { echo "STOPPED: index"; tail -5 "$TMP/index.log"; push "Human stage 3 (Kaggle): fastq $TAG index failed" "$OUT" $T/env; exit 1; }
 n=0
 for i in "${!L[@]}"; do
   IFS=$'\t' read -r rec s runs lay f1 f2 m1 m2 b <<< "${L[$i]}"
