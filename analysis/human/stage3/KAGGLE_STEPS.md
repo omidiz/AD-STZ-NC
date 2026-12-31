@@ -49,3 +49,9 @@
    one tar per slot in the draft release `p3-data`.
 5. When all 19 logs end with `FASTQ slotKof19 COMPLETE`, tell the session; then import and run `hs3_tierA3_gather.ipynb`
    (one notebook, under 1 hour): gene counts with tximport and the sample checks of the 4 FASTQ records.
+
+### P3 round 4b: FASTQ round 2
+
+1. Stop the 19 FASTQ notebooks that are still running (round 1). Their uploaded samples are kept.
+2. Run the same 19 notebooks again (Save & Run All); they read `fastq/ROUND` (2) and split the 293 unfinished samples.
+3. Each slot uploads after every sample and stops cleanly at 11.3 hours (`STOPPED AT THE TIME LIMIT`: run it again to resume).

@@ -174,3 +174,11 @@ CHECK 6, PROCESSED 3, FPKM-ONLY 1, TARGETED 1.
   so every slot stopped at the index step (no sample processed). Fix in `run_fastq.sh`: a finite stack limit if it is
   "unlimited", a smoke test (version, small index and quant with 4 threads), and if the conda salmon still fails, the official
   salmon 1.10.0 Linux binary from the COMBINE-lab GitHub release (hash kept). The salmon used is written to each slot log.
+- 2026-12-31, batch 3, round 1 (19 slots, about 9.5 hours): 155 of 448 samples finished and uploaded. Too slow: in slot 0 salmon
+  ran only about half of the time and waited for downloads the rest (about 1 hour per sample from ENA, or SRA + fasterq-dump).
+  salmon itself: 1–2.5 M read pairs per minute on the 4 Kaggle CPUs (slower while fasterq-dump ran). The conda salmon crashed
+  again; the official 1.10.0 binary worked. Mapping rates in the first samples 45–60% (stranded total RNA, library ISF): to be
+  read in P3.6. Changes for round 2 (`run_fastq.sh`): downloads with aria2c (8 connections per file), 3 samples downloading
+  ahead, fasterq-dump with 2 threads, upload after every sample, a clean stop at 11.3 hours, no bare "wait" at the end (it
+  waited for the log's tee); round 2 (`fastq/ROUND`) splits only the 293 samples that round 1 did not finish (8.0 G read
+  pairs, 801 GB) over the same 19 slots, in new tars (salmon_fastq_r2_*); the gather reads the tars of both rounds.

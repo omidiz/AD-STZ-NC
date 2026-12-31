@@ -13,8 +13,14 @@ set -u
 REPO="$(cd "$(dirname "$0")/../../.." && pwd)"; cd "$REPO"
 T=analysis/human/stage3; BRANCH=${BRANCH:-claude/optimistic-wright-0ydy29}; NSLOTS=${NSLOTS:-1}; SLOT=${SLOT:-0}
 NCPU=$(nproc); OUT=$T/fastq; TMP=${TMP_FQ:-/kaggle/temp/fq}; Q=$TMP/quant; RAW=$TMP/raw; IDX=$TMP/salmon_ens112
-TAG=slot${SLOT}of${NSLOTS}; TAR=$TMP/salmon_fastq_$TAG.tar; STATS=$OUT/fastq_stats.$TAG.tsv; LOG=$OUT/fastq_log.$TAG.txt
-EVERY=${EVERY:-5}; read -ra PROTO <<< "${FQ_PROTOS:-https ftp}"; DRYRUN=${DRYRUN:-0}  # DRYRUN=1: no push, no upload (tests)  # upload the tar and push the stats after this many samples
+ROUND=${ROUND:-$(cat $T/fastq/ROUND 2>/dev/null || echo 1)}  # round 2+: only the samples that no earlier round finished, split again
+TAG=slot${SLOT}of${NSLOTS}; [ "$ROUND" -gt 1 ] && TAG=r${ROUND}_$TAG
+TAR=$TMP/salmon_fastq_$TAG.tar; STATS=$OUT/fastq_stats.$TAG.tsv; LOG=$OUT/fastq_log.$TAG.txt
+EVERY=${EVERY:-1}  # upload the tar and push the stats after this many samples
+PREFETCH=${PREFETCH:-3}  # samples downloading ahead of salmon (round 1: downloads were the bottleneck, salmon idle half the time)
+STOP_H=${STOP_H:-11.3}  # hours: no new sample after this (Kaggle stops a session at 12 hours); a re-run resumes
+read -ra PROTO <<< "${FQ_PROTOS:-https ftp}"; DRYRUN=${DRYRUN:-0}  # DRYRUN=1: no push, no upload (tests)
+T0=$(date +%s)
 mkdir -p "$OUT" "$Q" "$RAW" $T/env
 exec > >(tee -a "$LOG") 2>&1
 git config user.name "Hossein Omidi"; git config user.email "343078013+omidiz@users.noreply.github.com"
@@ -40,9 +46,9 @@ upload() {
 
 step "environment (salmon 1.10, sra-tools, pigz; $NCPU CPUs)"
 MM=${MM:-/kaggle/temp/mm}; export MAMBA_ROOT_PREFIX=$MM/root; FQ=$MAMBA_ROOT_PREFIX/envs/fq
-if [ ! -x "$FQ/bin/salmon" ]; then
+if [ ! -x "$FQ/bin/aria2c" ]; then
   mkdir -p "$MM"; [ -x "$MM/bin/micromamba" ] || curl -sL https://micro.mamba.pm/api/micromamba/linux-64/latest | tar -xj -C "$MM" bin/micromamba
-  "$MM/bin/micromamba" create -y -q -n fq -c conda-forge -c bioconda salmon=1.10 sra-tools pigz >/dev/null || { echo "ENV FAILED"; push "Human stage 3 (Kaggle): fastq $TAG environment failed" "$OUT"; exit 1; }
+  "$MM/bin/micromamba" create -y -q -n fq -c conda-forge -c bioconda salmon=1.10 sra-tools pigz aria2 >/dev/null || { echo "ENV FAILED"; push "Human stage 3 (Kaggle): fastq $TAG environment failed" "$OUT"; exit 1; }
 fi
 export PATH="$FQ/bin:$PATH"
 "$MM/bin/micromamba" env export -n fq --explicit > $T/env/fq_env_explicit.$TAG.txt 2>/dev/null
@@ -82,10 +88,29 @@ build_index() {
   rm -f "$TMP"/*.fa.gz; echo "index ready: $(du -sh "$IDX" | cut -f1)"
 }
 
+# samples finished in earlier rounds (their slot tars in the release): not done again
+: > "$TMP/done_before.txt"
+if [ "$ROUND" -gt 1 ] && [ -n "$RID" ]; then
+  mkdir -p "$TMP/prev"
+  for p in 1 2 3 4 5 6 7 8 9 10; do
+    gh "$API/releases/$RID/assets?per_page=100&page=$p" | python3 -I -c "
+import json, re, sys
+d = json.load(sys.stdin); d = d if isinstance(d, list) else []
+for a in d:
+    m = re.match(r'salmon_fastq_(?:r([0-9]+)_)?slot', a['name'])
+    if m and int(m.group(1) or 1) < $ROUND: print(a['id'], a['name'])" 2>/dev/null
+  done | while read -r aid an; do
+    curl -sL -H "Authorization: Bearer $TOKEN" -H "Accept: application/octet-stream" -o "$TMP/prev/$an" "$API/releases/assets/$aid"
+    tar -tf "$TMP/prev/$an" | sed -nE 's#^(\./)?([^/]+)/quant\.sf\.gz$#\2#p' >> "$TMP/done_before.txt"
+  done
+  sort -u -o "$TMP/done_before.txt" "$TMP/done_before.txt"; rm -rf "$TMP/prev"
+  echo "round $ROUND: $(wc -l < "$TMP/done_before.txt") samples finished in earlier rounds"
+fi
 # this slot's samples: largest first, each to the slot with the fewest bytes so far
-python3 -I - "$T/P3_fastq_samples.tsv" "$NSLOTS" "$SLOT" > "$TMP/mine.tsv" <<'EOF'
+python3 -I - "$T/P3_fastq_samples.tsv" "$NSLOTS" "$SLOT" "$TMP/done_before.txt" > "$TMP/mine.tsv" <<'EOF'
 import csv, sys
-rows = list(csv.DictReader(open(sys.argv[1]), delimiter="\t")); n, me = int(sys.argv[2]), int(sys.argv[3])
+done = set(open(sys.argv[4]).read().split())
+rows = [r for r in csv.DictReader(open(sys.argv[1]), delimiter="\t") if r["sample"] not in done]; n, me = int(sys.argv[2]), int(sys.argv[3])
 load = [0] * n; out = []
 for r in sorted(rows, key=lambda r: (-int(r["bytes"]), r["sample"])):
     k = min(range(n), key=lambda i: (load[i], i)); load[k] += int(r["bytes"])
@@ -112,7 +137,8 @@ fetch() {  # fetch <sample> <runs> <layout> <fq1> <fq2> <md5_1> <md5_2>: FASTQ f
     u=${U[$i]}; m=${M[$i]:-}; [ -z "$u" ] && continue
     ( for k in 1 2 3 4 5 6; do
         p=${PROTO[$(( (k - 1) % ${#PROTO[@]} ))]}
-        curl -sf --retry 3 --retry-delay 15 --connect-timeout 60 -o "$d/$(basename "$u")" "$p://$u" \
+        aria2c -q -x 8 -s 8 -k 4M --max-tries=3 --retry-wait=15 --connect-timeout=60 --allow-overwrite=true --auto-file-renaming=false \
+          -d "$d" -o "$(basename "$u")" "$p://$u" \
           && { [ -z "$m" ] || [ "$(md5sum < "$d/$(basename "$u")" | cut -d' ' -f1)" = "$m" ]; } && exit 0
         sleep $((20 * k))
       done; exit 1 ) & pids+=($!)
@@ -122,8 +148,9 @@ fetch() {  # fetch <sample> <runs> <layout> <fq1> <fq2> <md5_1> <md5_2>: FASTQ f
   if [ $ok -eq 0 ]; then  # NCBI SRA open-data bucket (AWS), then fasterq-dump
     rm -rf "$d"; mkdir -p "$d"; src=sra; ok=1
     for r in ${runs//;/ }; do
-      curl -sfL --retry 6 --retry-delay 20 -o "$d/$r.sra" "https://sra-pub-run-odp.s3.amazonaws.com/sra/$r/$r" \
-        && fasterq-dump --split-3 -e "$NCPU" -t "$d/tmp" -O "$d" "$d/$r.sra" > /dev/null 2>&1 || ok=0
+      aria2c -q -x 8 -s 8 -k 4M --max-tries=6 --retry-wait=20 --allow-overwrite=true --auto-file-renaming=false -d "$d" -o "$r.sra" \
+          "https://sra-pub-run-odp.s3.amazonaws.com/sra/$r/$r" \
+        && fasterq-dump --split-3 -e 2 -t "$d/tmp" -O "$d" "$d/$r.sra" > /dev/null 2>&1 || ok=0  # 2 threads: salmon keeps the CPUs
       rm -rf "$d/$r.sra" "$d/tmp"
     done
     [ $ok -eq 1 ] || src=failed
@@ -154,24 +181,31 @@ quant() {  # quant <record> <sample> <runs> <layout>
 }
 save() { ( cd "$Q" && tar -cf "$TAR" . ); [ -n "$RID" ] && [ "$DRYRUN" != 1 ] && upload "$TAR"; push "Human stage 3 (Kaggle): fastq $TAG ($1)" "$OUT" $T/env; }
 
-step "samples: download of the next one while salmon quantifies the current one"
+step "samples: $PREFETCH downloading ahead while salmon quantifies the current one"
 mapfile -t L < <(awk -F'\t' -v q="$Q" '{ if (system("test -s " q "/" $2 "/quant.sf.gz") != 0) print }' "$TMP/mine.tsv")
 echo "to do: ${#L[@]} samples"
+declare -A FP
+start_fetch() {  # start_fetch <index>
+  local rec s runs lay f1 f2 m1 m2 b; [ "$1" -lt ${#L[@]} ] || return 0
+  IFS=$'\t' read -r rec s runs lay f1 f2 m1 m2 b <<< "${L[$1]}"
+  fetch "$s" "$runs" "$lay" "$f1" "$f2" "$m1" "$m2" & FP[$1]=$!
+}
 build_index & IP=$!
-[ ${#L[@]} -gt 0 ] && { IFS=$'\t' read -r rec s runs lay f1 f2 m1 m2 b <<< "${L[0]}"; fetch "$s" "$runs" "$lay" "$f1" "$f2" "$m1" "$m2" & FP=$!; }
+for ((j = 0; j < PREFETCH; j++)); do start_fetch $j; done
 wait $IP || { echo "STOPPED: index"; tail -5 "$TMP/index.log"; push "Human stage 3 (Kaggle): fastq $TAG index failed" "$OUT" $T/env; exit 1; }
 n=0
 for i in "${!L[@]}"; do
-  IFS=$'\t' read -r rec s runs lay f1 f2 m1 m2 b <<< "${L[$i]}"
-  wait $FP
-  if [ $((i + 1)) -lt ${#L[@]} ]; then
-    IFS=$'\t' read -r rec2 s2 runs2 lay2 g1 g2 n1 n2 b2 <<< "${L[$((i + 1))]}"
-    fetch "$s2" "$runs2" "$lay2" "$g1" "$g2" "$n1" "$n2" & FP=$!
+  if awk -v t=$(( $(date +%s) - T0 )) -v h="$STOP_H" 'BEGIN { exit !(t > h * 3600) }'; then
+    echo "time limit ($STOP_H h): stopping before sample $((i + 1)) of ${#L[@]}; run the notebook again to resume"; break
   fi
+  IFS=$'\t' read -r rec s runs lay f1 f2 m1 m2 b <<< "${L[$i]}"
+  wait "${FP[$i]}"
+  start_fetch $((i + PREFETCH))
   quant "$rec" "$s" "$runs" "$lay"
   n=$((n + 1)); [ $((n % EVERY)) -eq 0 ] && save "$n of ${#L[@]}"
 done
-wait
-save "all ${#L[@]}"
+for p in "${FP[@]}"; do kill "$p" 2>/dev/null; wait "$p" 2>/dev/null; done  # no bare "wait": it would also wait for the tee of the log
+save "$n of ${#L[@]}"
 step "summary $TAG: $(awk -F'\t' 'NR > 1 {c[$9]++} END {for (k in c) printf "%s %d  ", k, c[k]}' "$STATS")"
-step "FASTQ $TAG COMPLETE"
+if [ "$n" -lt ${#L[@]} ]; then step "FASTQ $TAG STOPPED AT THE TIME LIMIT: $n of ${#L[@]} done; run this notebook again"
+else step "FASTQ $TAG COMPLETE"; fi
