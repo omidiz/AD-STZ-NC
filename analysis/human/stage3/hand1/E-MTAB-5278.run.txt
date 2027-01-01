@@ -1,1 +1,7 @@
   retry 1 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/278/E-MTAB-5278/Files/: <urlopen error [Errno 111] Connection refused>
+E-MTAB-5278 method affy_rma (2027-01-01 17:55:50 UTC) 
+series matrix: 1 file(s), 234 samples; platforms GPL570 
+Error in affyio::read.celfile.header(x) : 
+  End of file reached unexpectedly. Perhaps this file is truncated.
+Calls: sapply -> sapply -> lapply -> FUN -> <Anonymous>
+Execution halted
