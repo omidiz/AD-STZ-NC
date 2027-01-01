@@ -1,0 +1,6 @@
+GSE180722__CB method affy_rma (2027-01-01 16:04:07 UTC) 
+series matrix: 1 file(s), 96 samples; platforms GPL23126 
+sample filter 'gsmfile=analysis/human/stage3/tierB1/cells/GSE180722__CB.txt': 16 of 96 samples of the series 
+RAW.tar: 96 files; types CEL.gz 
+sample filter before normalisation: 16 of 96 kept 
+CEL array types: Clariom_D_Human 16 

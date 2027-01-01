@@ -1,1 +1,50 @@
   get GSE180722_RAW.tar
+  get GSE180722_series_matrix.txt.gz
+GSE180722: 2 files
+GSE180722__CB method affy_rma (2027-01-01 16:04:07 UTC) 
+series matrix: 1 file(s), 96 samples; platforms GPL23126 
+sample filter 'gsmfile=analysis/human/stage3/tierB1/cells/GSE180722__CB.txt': 16 of 96 samples of the series 
+RAW.tar: 96 files; types CEL.gz 
+sample filter before normalisation: 16 of 96 kept 
+CEL array types: Clariom_D_Human 16 
+Bioconductor version 3.20 (BiocManager 1.30.27), R 4.4.3 (2025-02-28)
+Installing package(s) 'pd.clariom.d.human'
+trying URL 'https://bioconductor.org/packages/3.20/data/annotation/src/contrib/pd.clariom.d.human_3.14.1.tar.gz'
+Content type 'application/gzip' length 415158722 bytes (395.9 MB)
+==================================================
+downloaded 395.9 MB
+
+* installing *source* package ‘pd.clariom.d.human’ ...
+** using staged installation
+** R
+** data
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* DONE (pd.clariom.d.human)
+
+The downloaded source packages are in
+	‘/tmp/RtmpgrUJXB/downloaded_packages’
+Updating HTML index of packages in '.Library'
+Making 'packages.html' ... done
+Loading required package: pd.clariom.d.human
+Loading required package: RSQLite
+Loading required package: DBI
+Platform design info loaded.
+Reading in : /kaggle/temp/p3_raw/GSE180722__CB/untar/GSM5469028_CER_33_Clariom_D_Human.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE180722__CB/untar/GSM5469029_CER_34_Clariom_D_Human.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE180722__CB/untar/GSM5469030_CER_35_Clariom_D_Human.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE180722__CB/untar/GSM5469031_CER_36_Clariom_D_Human.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE180722__CB/untar/GSM5469032_CER_37_Clariom_D_Human.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE180722__CB/untar/GSM5469033_CER_38_Clariom_D_Human.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE180722__CB/untar/GSM5469034_CER_39_Clariom_D_Human.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE180722__CB/untar/GSM5469035_CER_40_Clariom_D_Human.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE180722__CB/untar/GSM5469036_CER_41_Clariom_D_Human.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE180722__CB/untar/GSM5469037_CER_42_Clariom_D_Human.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE180722__CB/untar/GSM5469038_CER_43_Clariom_D_Human.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE180722__CB/untar/GSM5469039_CER_44_Clariom_D_Human.CEL.gz

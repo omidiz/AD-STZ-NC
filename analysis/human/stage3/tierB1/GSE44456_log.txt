@@ -1,2 +1,18 @@
 GSE44456 method affy_rma (2027-01-01 16:03:54 UTC) 
 series matrix: 1 file(s), 39 samples; platforms GPL6244 
+RAW.tar: 39 files; types CEL.gz 
+CEL array types: HuGene-1_0-st-v1 39 
+HuGene-1_0-st-v1: RMA 33297 probe sets x 39 arrays 
+v the series-matrix values: 39 samples, 28869 features; Spearman r median 1, min 1; samples with r < 0.5: 0 
+GPL6244: symbols from column 'gene_assignment' (25293 of 33297 rows) 
+features with a symbol: 25293 of 33297 
+features finite in every sample: 33297 of 33297 
+no XIST probe: sex from the Y genes alone (2 clusters); separation 17.7 pooled SD 
+sex check: metadata sex for 39 samples; mismatches 0 
+PCA on the 2000 most variable features (label-free): variance explained PC1-5 30.3 9.8 7.2 5.7 3.5 % 
+correlation outliers (flag only, no removal): 2 
+panel blood: genes found 6; median score -0.01 
+panel brain: genes found 6; median score 0.16 
+panel choroid_plexus: genes found 8; median score -0.27 
+panel ieg: genes found 11; median score -0.27 
+written: 33297 features x 39 samples (log2) 
