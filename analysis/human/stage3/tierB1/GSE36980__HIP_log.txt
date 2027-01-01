@@ -1,2 +1,3 @@
 GSE36980__HIP method affy_rma (2027-01-01 16:21:49 UTC) 
 series matrix: 1 file(s), 80 samples; platforms GPL6244 
+sample filter 'gsmfile=analysis/human/stage3/tierB1/cells/GSE36980__HIP.txt': 18 of 80 samples of the series 
