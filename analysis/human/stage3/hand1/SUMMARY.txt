@@ -1,0 +1,89 @@
+E-MTAB-5278 method affy_rma (2027-01-01 17:55:50 UTC) 
+series matrix: 1 file(s), 234 samples; platforms GPL570 
+GSE180081 method counts (2027-01-01 16:13:44 UTC) 
+series matrix: 1 file(s), 96 samples; platforms GPL14761 
+--- GSE180081_CathDx_HG38_realign_RPKMs.xlsx (159.9 MB): Excel file 
+Excel: 4 row(s) above the header skipped 
+file columns: 102; id column 'UCSC ID'; numeric 98 (detection 0, values 96) 
+FLAG NOT-INTEGER: the count file holds non-integer values (normalised?) 
+author counts kept as counts 
+columns matched to GSM: 96 of 96 
+series matrix holds no value table (or not used) 
+no symbols from org.Hs.eg.db (SYMBOL) 
+features with a symbol: 0 of 182435 
+features finite in every sample: 182435 of 182435 
+sex check: metadata sex for 96 samples; mismatches 0 
+PCA on the 2000 most variable features (label-free): variance explained PC1-5 20.4 16.6 11.9 5.9 4.4 % 
+correlation outliers (flag only, no removal): 4 
+panel blood: genes found 0; median score NA 
+panel brain: genes found 0; median score NA 
+panel choroid_plexus: genes found 0; median score NA 
+panel ieg: genes found 0; median score NA 
+written: 182435 features x 96 samples (counts) 
+GSE198048 method processed (2027-01-01 16:14:31 UTC) 
+series matrix: 1 file(s), 190 samples; platforms GPL20301 
+--- GSE198048_Normalized_mRNA_matrix.txt.gz (21.1 MB): first lines 
+  "100"	"101"	"102"	"103"	"104"	"105"	"106"	"107"	"109"	"10"	"110"	"111"	"113"	"114"	"115"	"117"	"119"	"11"	"120"	"121"	"122"	"123"	"124"	"125"	"126"	"127"	"129"	"12"	"130"	"131"	"132"	"133"	"134"	"135"	"136"	"138"	"139"	"13"	"140"	"141"	"142"	"143"	"144"	"145"	"146"	"147"	"148"	"149"	"14"	"150"	"152"	"154"	"155"	"156"	"157"	"158"	"159"	"15"	"160"	"161"	"162"	"163"	"164"	"165"	"166"	"167"	"168"	"169 
+  "ENSG00000241860"	2.10085827594796	2.04190359121579	0.808073226347925	3.08331336054575	1.33560875066945	1.51584419199976	0.931864820243042	1.72239426045547	1.46764889878647	-0.131963067349492	1.13339895198685	1.87034488419123	3.52510616489483	2.25112339528414	1.2215264403993	0.77687150485604	0.489094637571443	-0.450046800614685	0.592628327852948	1.80325155257745	1.0476542226271	1.30198906049729	1. 
+  "ENSG00000237094"	2.42684458740967	1.95574694746607	1.54503882051413	3.25199519513743	1.45846549845498	1.68330093785133	1.24872192558298	1.51957737745579	0.949181809852225	0.967572606201422	1.19351994442442	1.11698485177435	4.08564519167677	2.87515546068389	1.43833782947245	0.941930751126537	-0.281423516305789	0.443037995468803	0.303121710657963	1.76317411320212	0.977832773129526	1.56992226574393	 
+header has one field fewer than the data rows: first column taken as feature ids 
+file columns: 191; id column 'feature_id'; numeric 190 (detection 0, values 190) 
+FLAG PROCESSED-LOG: values are on a log scale already (min -6.03, max 17.33): not logged again 
+FLAG PROCESSED: the authors' processed matrix, kept as it is (log scale) 
+  numbered columns matched to titles 'Sample_<n>': 190 
+columns matched to GSM: 190 of 190 
+series matrix holds no value table (or not used) 
+features with a symbol: 12477 of 14063 
+features finite in every sample: 14063 of 14063 
+sex check: metadata sex for 190 samples; mismatches 1 
+PCA on the 2000 most variable features (label-free): variance explained PC1-5 29.5 11.7 6.8 4.5 3.6 % 
+correlation outliers (flag only, no removal): 7 
+panel blood: genes found 6; median score 0.01 
+panel brain: genes found 1; median score 0.21 
+panel choroid_plexus: genes found 2; median score -0.01 
+panel ieg: genes found 5; median score 0.1 
+written: 14063 features x 190 samples (log2) 
+GSE221911 method counts (2027-01-01 16:13:41 UTC) 
+series matrix: 1 file(s), 177 samples; platforms GPL18573 
+--- GSE221911_Illumina_raw_read_count_177_pt.xlsx (22 MB): Excel file 
+file columns: 179; id column '...1'; numeric 177 (detection 0, values 177) 
+author counts kept as counts 
+  matched by the number in the name (titles are numbers): 177 
+columns matched to GSM: 177 of 177 
+series matrix holds no value table (or not used) 
+features with a symbol: 28279 of 28279 
+features finite in every sample: 28279 of 28279 
+sex check: metadata sex for 177 samples; mismatches 4 
+PCA on the 2000 most variable features (label-free): variance explained PC1-5 14.3 10 3.8 3.5 3 % 
+correlation outliers (flag only, no removal): 7 
+panel blood: genes found 6; median score 0.05 
+panel brain: genes found 6; median score 0.01 
+panel choroid_plexus: genes found 8; median score 0 
+panel ieg: genes found 11; median score -0.01 
+written: 28279 features x 177 samples (counts) 
+GSE39400 method series (2027-01-01 16:13:41 UTC) 
+series matrix: 1 file(s), 39 samples; platforms GPL4133 
+rows with missing values dropped: 465 of 41000 
+FLAG PROCESSED: the series-matrix values (log scale, kept as they are); normalisation as deposited by the authors 
+series matrix holds no value table (or not used) 
+GPL4133: symbols from column 'GENE_SYMBOL' (32696 of 45220 rows) 
+features with a symbol: 30020 of 40535 
+features finite in every sample: 40535 of 40535 
+sex check: metadata sex for 0 samples; mismatches 0 
+PCA on the 2000 most variable features (label-free): variance explained PC1-5 49 8.3 4.9 3.8 3.1 % 
+correlation outliers (flag only, no removal): 0 
+panel blood: genes found 9; median score -0.03 
+panel brain: genes found 13; median score 0 
+panel choroid_plexus: genes found 9; median score 0.01 
+panel ieg: genes found 12; median score -0.09 
+written: 40535 features x 39 samples (log2) 
+GSE68559 method counts_persample (2027-01-01 16:15:07 UTC) 
+series matrix: 2 file(s), 98 samples; platforms GPL16558 GPL20148 
+RAW.tar: 196 files; types het.vcf.gz txt.gz 
+--- GSM1675504_MB011_10_isoforms_expr.txt.gz (7.7 MB): first lines 
+  tracking_id	class_code	nearest_ref_id	gene_id	gene_short_name	tss_id	locus	length	coverage	FPKM	FPKM_conf_lo	FPKM_conf_hi	FPKM_status 
+  ENSG00000237613.2	-	-	ENSG00000237613.2	FAM138A	-	chr1:34553-36081	1528	0	0	0	0	OK 
+  ENST00000417324.1	-	-	ENSG00000237613.2	FAM138A	-	chr1:34553-36081	1187	0	0	0	0	OK 
+  ENST00000461467.1	-	-	ENSG00000237613.2	FAM138A	-	chr1:35244-36073	590	0	0	0	0	OK 
+  ENST00000492842.1	-	-	ENSG00000240361.1	OR4G11P	-	chr1:62947-63887	940	0	0	0	0	OK 
+per-sample count files read: 196 of 196; shared features 0 
