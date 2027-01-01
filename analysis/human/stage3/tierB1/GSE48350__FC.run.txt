@@ -82,3 +82,4 @@ Reading in : /kaggle/temp/p3_raw/GSE48350__FC/untar/GSM318840.CEL.gz
 Reading in : /kaggle/temp/p3_raw/GSE48350__FC/untar/GSM350078.CEL.gz
 Background correcting
 Normalizing
+Calculating Expression
