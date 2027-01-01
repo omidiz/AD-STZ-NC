@@ -1,0 +1,21 @@
+GSE182223 method counts (2027-01-01 15:40:02 UTC) 
+series matrix: 1 file(s), 24 samples; platforms GPL16791 
+--- GSE182223_Raw_gene_counts_matrix.txt.gz (1.2 MB): first lines 
+  Genes	Sample_97	Sample_98	Sample_99	Sample_100	Sample_101	Sample_102	Sample_103	Sample_104	Sample_105	Sample_106	Sample_107	Sample_108	Sample_109	Sample_110	Sample_111	Sample_112	Sample_113	Sample_114	Sample_115	Sample_116	Sample_117	Sample_118	Sample_119	Sample_120 
+  ENSG00000000003	80	55	141	53	57	326	96	93	69	76	367	1493	48	128	39	234	30	80	46	189	38	72	122	156 
+  ENSG00000000005	0	0	0	0	0	1	1	0	0	0	0	3	0	0	0	1	0	0	0	0	0	0	5	0 
+file columns: 25; id column 'Genes'; numeric 24 (detection 0, values 24) 
+FLAG NOT-INTEGER: the count file holds non-integer values (normalised?) 
+author counts kept as counts 
+columns matched to GSM: 24 of 24 
+series matrix holds no value table (or not used) 
+features with a symbol: 33861 of 57736 
+features finite in every sample: 57736 of 57736 
+sex check: metadata sex for 24 samples; mismatches 1 
+PCA on the 2000 most variable features (label-free): variance explained PC1-5 24.3 16.2 8.7 7.3 5.9 % 
+correlation outliers (flag only, no removal): 0 
+panel blood: genes found 6; median score -0.1 
+panel brain: genes found 6; median score -0.03 
+panel choroid_plexus: genes found 8; median score -0.04 
+panel ieg: genes found 11; median score -0.14 
+written: 57736 features x 24 samples (counts) 
