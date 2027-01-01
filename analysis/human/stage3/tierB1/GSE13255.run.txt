@@ -1,0 +1,28 @@
+  get GSE13255_RAW.tar
+  get GSE13255_series_matrix.txt.gz
+GSE13255: 2 files
+GSE13255 method inspect (2027-01-01 12:57:40 UTC) 
+series matrix: 1 file(s), 291 samples; platforms GPL6102 
+RAW.tar: 292 files; types bgx.gz txt.gz 
+--- GPL6102_Illumina_HumanWG-6_V2_0_R1_11223189_A.bgx.gz (6.1 MB): first lines 
+  ? Illumina, Inc. 
+  [Heading] 
+  Date	21/5/2007 
+  ContentVersion	2.0 
+  FormatVersion	1.0.0 
+  Number of Probes	48702 
+--- GSM334354.txt.gz (0.5 MB): first lines 
+  ID_REF	Array_Address_Id	4090082045_A 
+  ILMN_1725528	10008	466.621 
+  ILMN_1683555	10010	57.8008 
+  ILMN_1818771	10014	68.1635 
+  ILMN_1773680	10017	67.0931 
+  ILMN_1731647	10019	59.2963 
+--- GSM334355.txt.gz (0.5 MB): first lines 
+  ID_REF	Array_Address_Id	4090082051_B 
+  ILMN_1725528	10008	366.382 
+  ILMN_1683555	10010	64.5552 
+  ILMN_1818771	10014	66.4452 
+  ILMN_1773680	10017	67.8037 
+  ILMN_1731647	10019	67.8076 
+no matrix (inspect) 
