@@ -1,0 +1,2 @@
+E-MTAB-2325 method table_quantile (2027-01-01 16:23:33 UTC) 
+series matrix: 1 file(s), 41 samples; platforms A-AGIL-28 

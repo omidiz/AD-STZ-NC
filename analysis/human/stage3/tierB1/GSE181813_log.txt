@@ -1,0 +1,13 @@
+GSE181813 method counts (2027-01-01 16:23:24 UTC) 
+series matrix: 1 file(s), 24 samples; platforms GPL16791 
+--- GSE181813_Raw_gene_counts_matrix.txt.gz (1.1 MB): first lines 
+  Genes	Sample_49	Sample_50	Sample_51	Sample_52	Sample_53	Sample_54	Sample_55	Sample_56	Sample_57	Sample_58	Sample_59	Sample_60	Sample_61	Sample_62	Sample_63	Sample_64	Sample_65	Sample_66	Sample_67	Sample_68	Sample_69	Sample_70	Sample_71	Sample_72 
+  ENSG00000000003	16	15	7	7	25	36	17	19	8	14	7	27	11	21	28	19	14	12	13	7	24	7	12	12 
+  ENSG00000000005	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0 
+file columns: 25; id column 'Genes'; numeric 24 (detection 0, values 24) 
+FLAG NOT-INTEGER: the count file holds non-integer values (normalised?) 
+author counts kept as counts 
+columns matched to GSM: 24 of 24 
+series matrix holds no value table (or not used) 
+features with a symbol: 33861 of 57736 
+features finite in every sample: 57736 of 57736 

@@ -1,3 +1,13 @@
   retry 1 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/325/E-MTAB-2325/Files/: <urlopen error [Errno 111] Connection refused>
 E-MTAB-2325: 3 files listed, 1 match '^raw_data\.txt$', SDRF ['E-MTAB-2325.sdrf.txt']
   retry 1 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/325/E-MTAB-2325/Files/E-MTAB-2325.sdrf.txt: <urlopen error [Errno 111] Connection refused>
+E-MTAB-2325: pseudo series matrix with 41 samples (platforms ['A-AGIL-28'])
+E-MTAB-2325 method table_quantile (2027-01-01 16:23:33 UTC) 
+series matrix: 1 file(s), 41 samples; platforms A-AGIL-28 
+Error in readLines(con, n = 40, warn = FALSE) : 
+  cannot open the connection
+Calls: peek -> readLines
+In addition: Warning message:
+In readLines(con, n = 40, warn = FALSE) :
+  cannot open file '/kaggle/temp/p3_raw/E-MTAB-2325/^raw_data\.txt$': No such file or directory
+Execution halted
