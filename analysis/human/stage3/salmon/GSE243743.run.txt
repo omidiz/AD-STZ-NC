@@ -6,4 +6,4 @@ GSE243743 method salmon (2027-01-01 16:19:49 UTC)
 series matrix: 1 file(s), 94 samples; platforms GPL18573 
 salmon files: 93 
 reading in files with read_tsv
-1 2 3 4 5 
+1 2 3 4 5 6 

@@ -1,3 +1,15 @@
 GSE113524 method salmon (2027-01-01 16:19:23 UTC) 
 series matrix: 1 file(s), 39 samples; platforms GPL16791 
 salmon files: 39 
+salmon estimated counts summed to genes (tximport, Ensembl 112 map; non-integer counts expected): 59621 genes x 39 samples 
+series matrix holds no value table (or not used) 
+features with a symbol: 35608 of 59621 
+features finite in every sample: 59621 of 59621 
+sex check: metadata sex for 0 samples; mismatches 0 
+PCA on the 2000 most variable features (label-free): variance explained PC1-5 10.2 7.7 5.6 5.2 4.6 % 
+correlation outliers (flag only, no removal): 1 
+panel blood: genes found 6; median score -0.04 
+panel brain: genes found 6; median score 0.06 
+panel choroid_plexus: genes found 8; median score 0.02 
+panel ieg: genes found 11; median score -0.07 
+written: 59621 features x 39 samples (counts) 

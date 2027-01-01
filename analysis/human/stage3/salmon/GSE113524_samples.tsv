@@ -1,0 +1,40 @@
+gsm	title	platform_id	source_name_ch1	description	matrix_file
+GSM3108353	Healthy1 RNA-Seq	GPL16791	Brain	Sample 1	GSE113524_series_matrix.txt.gz
+GSM3108354	Healthy2 RNA-Seq	GPL16791	Brain	Sample 2	GSE113524_series_matrix.txt.gz
+GSM3108355	Healthy3 RNA-Seq	GPL16791	Brain	Sample 3	GSE113524_series_matrix.txt.gz
+GSM3108356	Healthy4 RNA-Seq	GPL16791	Brain	Sample 4	GSE113524_series_matrix.txt.gz
+GSM3108357	Healthy5 RNA-Seq	GPL16791	Brain	Sample 5	GSE113524_series_matrix.txt.gz
+GSM3108358	Healthy6 RNA-Seq	GPL16791	Brain	Sample 6	GSE113524_series_matrix.txt.gz
+GSM3108359	Healthy7 RNA-Seq	GPL16791	Brain	Sample 7	GSE113524_series_matrix.txt.gz
+GSM3108360	Healthy8 RNA-Seq	GPL16791	Brain	Sample 8	GSE113524_series_matrix.txt.gz
+GSM3108361	Healthy9 RNA-Seq	GPL16791	Brain	Sample 9	GSE113524_series_matrix.txt.gz
+GSM3108362	Healthy10 RNA-Seq	GPL16791	Brain	Sample 10	GSE113524_series_matrix.txt.gz
+GSM3108363	Patient1 RNA-Seq	GPL16791	Brain	Sample 11	GSE113524_series_matrix.txt.gz
+GSM3108364	Patient2 RNA-Seq	GPL16791	Brain	Sample 12	GSE113524_series_matrix.txt.gz
+GSM3108365	Patient3 RNA-Seq	GPL16791	Brain	Sample 13	GSE113524_series_matrix.txt.gz
+GSM3108366	Patient4 RNA-Seq	GPL16791	Brain	Sample 14	GSE113524_series_matrix.txt.gz
+GSM3108367	Patient5 RNA-Seq	GPL16791	Brain	Sample 15	GSE113524_series_matrix.txt.gz
+GSM3108368	Patient6 RNA-Seq	GPL16791	Brain	Sample 16	GSE113524_series_matrix.txt.gz
+GSM3108369	Patient7 RNA-Seq	GPL16791	Brain	Sample 17	GSE113524_series_matrix.txt.gz
+GSM3108370	Patient8 RNA-Seq	GPL16791	Brain	Sample 18	GSE113524_series_matrix.txt.gz
+GSM3108371	Patient9 RNA-Seq	GPL16791	Brain	Sample 19	GSE113524_series_matrix.txt.gz
+GSM3108372	Patient10 RNA-Seq	GPL16791	Brain	Sample 20	GSE113524_series_matrix.txt.gz
+GSM3732959	Patient21 RNA-Seq	GPL16791	Brain	""	GSE113524_series_matrix.txt.gz
+GSM3732960	Healthy22 RNA-Seq	GPL16791	Brain	""	GSE113524_series_matrix.txt.gz
+GSM3732961	Healthy24 RNA-Seq	GPL16791	Brain	""	GSE113524_series_matrix.txt.gz
+GSM3732962	Patient25 RNA-Seq	GPL16791	Brain	""	GSE113524_series_matrix.txt.gz
+GSM3732963	Healthy26 RNA-Seq	GPL16791	Brain	""	GSE113524_series_matrix.txt.gz
+GSM3732964	Healthy27 RNA-Seq	GPL16791	Brain	""	GSE113524_series_matrix.txt.gz
+GSM3732965	Healthy28 RNA-Seq	GPL16791	Brain	""	GSE113524_series_matrix.txt.gz
+GSM3732966	Patient29 RNA-Seq	GPL16791	Brain	""	GSE113524_series_matrix.txt.gz
+GSM3732967	Healthy30 RNA-Seq	GPL16791	Brain	""	GSE113524_series_matrix.txt.gz
+GSM3732968	Patient31 RNA-Seq	GPL16791	Brain	""	GSE113524_series_matrix.txt.gz
+GSM3732969	Patient32 RNA-Seq	GPL16791	Brain	""	GSE113524_series_matrix.txt.gz
+GSM3732970	Patient33 RNA-Seq	GPL16791	Brain	""	GSE113524_series_matrix.txt.gz
+GSM3732971	Patient34 RNA-Seq	GPL16791	Brain	""	GSE113524_series_matrix.txt.gz
+GSM3732972	Patient35 RNA-Seq	GPL16791	Brain	""	GSE113524_series_matrix.txt.gz
+GSM3732973	Healthy36 RNA-Seq	GPL16791	Brain	""	GSE113524_series_matrix.txt.gz
+GSM3732974	Patient37 RNA-Seq	GPL16791	Brain	""	GSE113524_series_matrix.txt.gz
+GSM3732975	Healthy38 RNA-Seq	GPL16791	Brain	""	GSE113524_series_matrix.txt.gz
+GSM3732976	Healthy39 RNA-Seq	GPL16791	Brain	""	GSE113524_series_matrix.txt.gz
+GSM3732977	Healthy40 RNA-Seq	GPL16791	Brain	""	GSE113524_series_matrix.txt.gz
