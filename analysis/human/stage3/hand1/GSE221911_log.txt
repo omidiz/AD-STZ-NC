@@ -6,3 +6,13 @@ author counts kept as counts
   matched by the number in the name (titles are numbers): 177 
 columns matched to GSM: 177 of 177 
 series matrix holds no value table (or not used) 
+features with a symbol: 28279 of 28279 
+features finite in every sample: 28279 of 28279 
+sex check: metadata sex for 177 samples; mismatches 4 
+PCA on the 2000 most variable features (label-free): variance explained PC1-5 14.3 10 3.8 3.5 3 % 
+correlation outliers (flag only, no removal): 7 
+panel blood: genes found 6; median score 0.05 
+panel brain: genes found 6; median score 0.01 
+panel choroid_plexus: genes found 8; median score 0 
+panel ieg: genes found 11; median score -0.01 
+written: 28279 features x 177 samples (counts) 

@@ -9,3 +9,5 @@ author counts kept as counts
   matched by the number in the name (titles are numbers): 177 
 columns matched to GSM: 177 of 177 
 series matrix holds no value table (or not used) 
+features with a symbol: 28279 of 28279 
+features finite in every sample: 28279 of 28279 
