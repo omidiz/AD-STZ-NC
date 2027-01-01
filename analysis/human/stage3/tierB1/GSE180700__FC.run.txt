@@ -25,3 +25,36 @@ downloaded 10.0 MB
 ** building package indices
 ** testing if installed package can be loaded from temporary location
 ** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* DONE (pd.mirna.4.0)
+
+The downloaded source packages are in
+	‘/tmp/RtmpbBvBLz/downloaded_packages’
+Updating HTML index of packages in '.Library'
+Making 'packages.html' ... done
+Loading required package: pd.mirna.4.0
+Loading required package: RSQLite
+Loading required package: DBI
+Platform design info loaded.
+Reading in : /kaggle/temp/p3_raw/GSE180700__FC/untar/GSM5468388_HZHANG_miRNA-4_82_080515_miRNA-4_0_.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE180700__FC/untar/GSM5468389_HZHANG_miRNA-4_83_080515_miRNA-4_0_.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE180700__FC/untar/GSM5468390_HZHANG_miRNA-4_94_080515_miRNA-4_0_.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE180700__FC/untar/GSM5468391_HZHANG_miRNA-4_87_080515_miRNA-4_0_.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE180700__FC/untar/GSM5468392_HZHANG_miRNA-4_90_080515_miRNA-4_0_.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE180700__FC/untar/GSM5468393_HZHANG_miRNA-4_89_080515_miRNA-4_0_.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE180700__FC/untar/GSM5468394_HZHANG_miRNA-4_95_080515_miRNA-4_0_.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE180700__FC/untar/GSM5468395_HZHANG_miRNA-4_96_080515_miRNA-4_0_.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE180700__FC/untar/GSM5468396_HZHANG_miRNA-4_91_080515_miRNA-4_0_.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE180700__FC/untar/GSM5468397_HZHANG_miRNA-4_85_080515_miRNA-4_0_.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE180700__FC/untar/GSM5468398_HZHANG_miRNA-4_84_080515_miRNA-4_0_.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE180700__FC/untar/GSM5468399_HZHANG_miRNA-4_92_080515_miRNA-4_0_.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE180700__FC/untar/GSM5468400_HZHANG_miRNA-4_86_080515_miRNA-4_0_.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE180700__FC/untar/GSM5468401_HZHANG_miRNA-4_88_080515_miRNA-4_0_.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE180700__FC/untar/GSM5468402_HZHANG_miRNA-4_93_080515_miRNA-4_0_.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE180700__FC/untar/GSM5468403_HZHANG_miRNA-4_81_080515_miRNA-4_0_.CEL.gz
+Background correcting
+Normalizing
+Calculating Expression
+miRNA-4_0: RMA 36353 probe sets x 16 arrays 
+sample filter: 16 of 16 samples kept 
+series-matrix values: no shared features or samples (0, 16) 

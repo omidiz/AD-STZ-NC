@@ -4,3 +4,6 @@ sample filter 'gsmfile=analysis/human/stage3/tierB1/cells/GSE5281__FC.txt': 34 o
 RAW.tar: 248 files; types CEL.gz CHP.gz 
 sample filter before normalisation: 34 of 161 kept 
 CEL array types: HG-U133_Plus_2 34 
+HG-U133_Plus_2: RMA 54675 probe sets x 34 arrays 
+sample filter: 34 of 34 samples kept 
+v the series-matrix values: 34 samples, 54675 features; Spearman r median 0.826, min 0.386; samples with r < 0.5: 1 

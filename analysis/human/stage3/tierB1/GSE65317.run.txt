@@ -1,0 +1,27 @@
+  get GSE65317_CHASRSY8_Matrix_Raw.txt.gz
+  get GSE65317_series_matrix.txt.gz
+GSE65317: 2 files
+GSE65317 method illumina_neqc (2027-01-01 16:18:53 UTC) 
+series matrix: 1 file(s), 93 samples; platforms GPL10399 
+--- GSE65317_CHASRSY8_Matrix_Raw.txt.gz (9.2 MB): first lines 
+  PROBE_ID	5262667043_A.AVG_Signal	5262667043_B.AVG_Signal	5262667043_C.AVG_Signal	5262667043_D.AVG_Signal	5262667043_E.AVG_Signal	5262667043_F.AVG_Signal	5262667043_G.AVG_Signal	5262667043_H.AVG_Signal	5392306004_A.AVG_Signal	5392306004_B.AVG_Signal	5392306004_C.AVG_Signal	5392306004_D.AVG_Signal	5392306004_E.AVG_Signal	5392306004_F.AVG_Signal	5392306004_G.AVG_Signal	5392306004_H.AVG_Signal	5392306 
+  ILMN_1809034	212.2384	153.6157	186.9727	187.8112	195.1456	235.8168	258.0646	264.0766	246.847	242.8416	303.0463	375.1242	321.4569	302.1635	356.0647	290.7981	311.3496	209.8915	217.505	215.1782	229.7838	247.1223	259.4035	207.5828	215.7871	250.216	222.5491	196.3037	251.1977	239.01	217.317	199.2101	243.6541	245.2715	181.9945	245.1433	285.0658	193.5545	211.2928	228.6953	224.4346	166.7379	281.3065	260.58 
+  ILMN_1660305	655.817	255.3597	879.3434	622.2316	736.8733	982.23	914.3463	831.0527	977.4432	800.845	965.6002	1081.427	1091.349	1199.52	1227.748	1113.035	1010.46	743.792	772.2036	812.1772	1254.819	885.9265	931.8856	668.069	807.1584	794.5913	978.8739	754.3701	777.0117	956.3658	623.0593	750.6389	1002.21	812.2698	774.7267	739.3741	873.3666	733.2885	638.4614	828.4532	950.2178	414.5417	979.7884	806.4077	 
+file columns: 94; id column 'PROBE_ID'; numeric 93 (detection 0, values 93) 
+FLAG NO-DETECTION: no detection p-values and no control probes in the file: neqc is not possible; log2 + quantile (no background correction) 
+columns matched to GSM: 93 of 93 
+series-matrix values: no shared features or samples (0, 93) 
+GPL10399: symbols from column 'ORF' (18630 of 18630 rows) 
+Illumina probe ids, but the platform table is not by probe: symbols from GPL10558 (HumanHT-12 v4, ILMN ids) 
+GPL10558: symbols from column 'ILMN_Gene' (47323 of 48107 rows) 
+features with a symbol: 24525 of 24526 
+features finite in every sample: 24526 of 24526 
+no XIST probe: sex from the Y genes alone (2 clusters); separation 7.6 pooled SD 
+sex check: metadata sex for 0 samples; mismatches 0 
+PCA on the 2000 most variable features (label-free): variance explained PC1-5 14.8 12.3 6.4 5.5 4.7 % 
+correlation outliers (flag only, no removal): 4 
+panel blood: genes found 9; median score 0.04 
+panel brain: genes found 12; median score -0.01 
+panel choroid_plexus: genes found 15; median score 0 
+panel ieg: genes found 13; median score -0.04 
+written: 24526 features x 93 samples (log2) 
