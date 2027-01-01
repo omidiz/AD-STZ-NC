@@ -1,0 +1,21 @@
+gsm	title	platform_id	source_name_ch1	description	matrix_file
+Sample 1	Sample 1	A-MTAB-537	brain	ADC1	E-MTAB-11983_series_matrix.txt.gz
+Sample 10	Sample 10	A-MTAB-537	brain	ADS5	E-MTAB-11983_series_matrix.txt.gz
+Sample 11	Sample 11	A-MTAB-537	brain	HCC1	E-MTAB-11983_series_matrix.txt.gz
+Sample 12	Sample 12	A-MTAB-537	brain	HCC2	E-MTAB-11983_series_matrix.txt.gz
+Sample 13	Sample 13	A-MTAB-537	brain	HCC3	E-MTAB-11983_series_matrix.txt.gz
+Sample 14	Sample 14	A-MTAB-537	brain	HCC4	E-MTAB-11983_series_matrix.txt.gz
+Sample 15	Sample 15	A-MTAB-537	brain	HCC5	E-MTAB-11983_series_matrix.txt.gz
+Sample 16	Sample 16	A-MTAB-537	brain	HCS1	E-MTAB-11983_series_matrix.txt.gz
+Sample 17	Sample 17	A-MTAB-537	brain	HCS2	E-MTAB-11983_series_matrix.txt.gz
+Sample 18	Sample 18	A-MTAB-537	brain	HCS3	E-MTAB-11983_series_matrix.txt.gz
+Sample 19	Sample 19	A-MTAB-537	brain	HCS4	E-MTAB-11983_series_matrix.txt.gz
+Sample 2	Sample 2	A-MTAB-537	brain	ADC2	E-MTAB-11983_series_matrix.txt.gz
+Sample 20	Sample 20	A-MTAB-537	brain	HCS5	E-MTAB-11983_series_matrix.txt.gz
+Sample 3	Sample 3	A-MTAB-537	brain	ADC3	E-MTAB-11983_series_matrix.txt.gz
+Sample 4	Sample 4	A-MTAB-537	brain	ADC4	E-MTAB-11983_series_matrix.txt.gz
+Sample 5	Sample 5	A-MTAB-537	brain	ADC5	E-MTAB-11983_series_matrix.txt.gz
+Sample 6	Sample 6	A-MTAB-537	brain	ADS1	E-MTAB-11983_series_matrix.txt.gz
+Sample 7	Sample 7	A-MTAB-537	brain	ADS2	E-MTAB-11983_series_matrix.txt.gz
+Sample 8	Sample 8	A-MTAB-537	brain	ADS3	E-MTAB-11983_series_matrix.txt.gz
+Sample 9	Sample 9	A-MTAB-537	brain	ADS4	E-MTAB-11983_series_matrix.txt.gz
