@@ -4,3 +4,19 @@ sample filter 'gsmfile=analysis/human/stage3/tierB1/cells/GSE131617__TC.txt': 14
 RAW.tar: 852 files; types CEL.gz rma-exon-core-dabg.chp.gz rma-gene-core.chp.gz 
 sample filter before normalisation: 142 of 426 kept 
 CEL array types: HuEx-1_0-st-v2 142 
+HuEx-1_0-st-v2: RMA 22011 probe sets x 142 arrays 
+sample filter: 142 of 142 samples kept 
+v the series-matrix values: 142 samples, 22011 features; Spearman r median 1, min 0.998; samples with r < 0.5: 0 
+GPL5175: symbols from column 'gene_assignment' (33475 of 316919 rows) 
+GPL5188: symbols from column 'gene_assignment' (414706 of 1432155 rows) 
+features with a symbol: 17634 of 22011 
+features finite in every sample: 22011 of 22011 
+no XIST probe: sex from the Y genes alone (2 clusters); separation 11.3 pooled SD 
+sex check: metadata sex for 142 samples; mismatches 0 
+PCA on the 2000 most variable features (label-free): variance explained PC1-5 26.3 11.4 5.3 4.3 3.2 % 
+correlation outliers (flag only, no removal): 8 
+panel blood: genes found 4; median score -0.08 
+panel brain: genes found 7; median score 0.06 
+panel choroid_plexus: genes found 8; median score -0.17 
+panel ieg: genes found 10; median score -0.13 
+written: 22011 features x 142 samples (log2) 
