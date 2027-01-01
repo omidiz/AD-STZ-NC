@@ -1,0 +1,20 @@
+gsm	title	platform_id	source_name_ch1	description	matrix_file
+GSM4125522	F001_CD19_Rep_1	GPL17586	Human CD19+ blood cells from a smoking adult	Gene expression from human CD19+ blood cells from a smoking adult	GSE138974_series_matrix.txt.gz
+GSM4125523	F002_CD19_Rep_2	GPL17586	Human CD19+ blood cells from a nonsmoking adult	Gene expression from human CD19+ blood cells from a nonsmoking adult	GSE138974_series_matrix.txt.gz
+GSM4125524	F003_CD19_Rep_3	GPL17586	Human CD19+ blood cells from a nonsmoking adult	Gene expression from human CD19+ blood cells from a nonsmoking adult	GSE138974_series_matrix.txt.gz
+GSM4125525	F005_CD19_Rep_4	GPL17586	Human CD19+ blood cells from a smoking adult	Gene expression from human CD19+ blood cells from a smoking adult	GSE138974_series_matrix.txt.gz
+GSM4125526	F007_CD19_Rep_5	GPL17586	Human CD19+ blood cells from a smoking adult	Gene expression from human CD19+ blood cells from a smoking adult	GSE138974_series_matrix.txt.gz
+GSM4125527	F014_CD19_Rep_6	GPL17586	Human CD19+ blood cells from a nonsmoking adult	Gene expression from human CD19+ blood cells from a nonsmoking adult	GSE138974_series_matrix.txt.gz
+GSM4125528	F015_CD19_Rep_7	GPL17586	Human CD19+ blood cells from a nonsmoking adult	Gene expression from human CD19+ blood cells from a nonsmoking adult	GSE138974_series_matrix.txt.gz
+GSM4125529	F016_CD19_Rep_8	GPL17586	Human CD19+ blood cells from a smoking adult	Gene expression from human CD19+ blood cells from a smoking adult	GSE138974_series_matrix.txt.gz
+GSM4125530	F017_CD19_Rep_9	GPL17586	Human CD19+ blood cells from a nonsmoking adult	Gene expression from human CD19+ blood cells from a nonsmoking adult	GSE138974_series_matrix.txt.gz
+GSM4125531	F018_CD19_Rep_10	GPL17586	Human CD19+ blood cells from a smoking adult	Gene expression from human CD19+ blood cells from a smoking adult	GSE138974_series_matrix.txt.gz
+GSM4125532	F025_1_CD19_Rep_1	GPL17586	Human CD19+ blood cells from a nonsmoking adult	Gene expression from human CD19+ blood cells from a nonsmoking adult	GSE138974_series_matrix.txt.gz
+GSM4125533	F026_1_CD19_Rep_2	GPL17586	Human CD19+ blood cells from a nonsmoking adult	Gene expression from human CD19+ blood cells from a nonsmoking adult	GSE138974_series_matrix.txt.gz
+GSM4125534	F031_1_CD19_Rep_4	GPL17586	Human CD19+ blood cells from a smoking adult	Gene expression from human CD19+ blood cells from a smoking adult	GSE138974_series_matrix.txt.gz
+GSM4125535	F033_1_CD19_Rep_5	GPL17586	Human CD19+ blood cells from a nonsmoking adult	Gene expression from human CD19+ blood cells from a nonsmoking adult	GSE138974_series_matrix.txt.gz
+GSM4125536	F037_1_CD19_Rep_6	GPL17586	Human CD19+ blood cells from a smoking adult	Gene expression from human CD19+ blood cells from a smoking adult	GSE138974_series_matrix.txt.gz
+GSM4125537	F040_1_CD19_Rep_7	GPL17586	Human CD19+ blood cells from a smoking adult	Gene expression from human CD19+ blood cells from a smoking adult	GSE138974_series_matrix.txt.gz
+GSM4125538	F043_1_CD19_Rep_8	GPL17586	Human CD19+ blood cells from a nonsmoking adult	Gene expression from human CD19+ blood cells from a nonsmoking adult	GSE138974_series_matrix.txt.gz
+GSM4125539	F047_1_CD19_Rep_9	GPL17586	Human CD19+ blood cells from a nonsmoking adult	Gene expression from human CD19+ blood cells from a nonsmoking adult	GSE138974_series_matrix.txt.gz
+GSM4125540	F048_1_CD19_Rep_10	GPL17586	Human CD19+ blood cells from a smoking adult	Gene expression from human CD19+ blood cells from a smoking adult	GSE138974_series_matrix.txt.gz
