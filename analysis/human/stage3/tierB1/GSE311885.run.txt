@@ -1,0 +1,20 @@
+  get GSE311885_RAW.tar
+  get GSE311885_series_matrix.txt.gz
+GSE311885: 2 files
+GSE311885 method counts_persample (2027-01-01 16:03:42 UTC) 
+series matrix: 1 file(s), 53 samples; platforms GPL18573 
+RAW.tar: 53 files; types counts.txt.gz 
+--- GSM9333900_AD1_SEV_S9_all.counts.txt.gz (0 MB): first lines 
+  "miRNA"	"AD1_SEV_S9_R1"	"AD1_SEV_S9_R2" 
+  "hsa-let-7a-2-3p"	0	0 
+  "hsa-let-7a-3p"	0	0 
+  "hsa-let-7a-5p"	2045	0 
+  "hsa-let-7b-3p"	0	0 
+per-sample count files read: 53 of 53; shared features 2588 
+series matrix holds no value table (or not used) 
+no symbols from org.Hs.eg.db (SYMBOL) 
+features with a symbol: 0 of 2588 
+Error in cpm.default(E, log = TRUE, prior.count = 2) : 
+  library sizes should be greater than zero
+Calls: cpm -> cpm.default
+Execution halted

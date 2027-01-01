@@ -1,0 +1,70 @@
+gsm	title	platform_id	source_name_ch1	matrix_file
+GSM3466533	AD Sample1 treated with AB	GPL15520	blood	GSE122438_series_matrix.txt.gz
+GSM3466534	AD Sample1 treated with compound1	GPL15520	blood	GSE122438_series_matrix.txt.gz
+GSM3466535	AD Sample1 treated with AB and compound1	GPL15520	blood	GSE122438_series_matrix.txt.gz
+GSM3466536	AD Sample1	GPL15520	blood	GSE122438_series_matrix.txt.gz
+GSM3466537	AD Sample2 treated with AB	GPL15520	blood	GSE122438_series_matrix.txt.gz
+GSM3466538	AD Sample2 treated with AB and compound1	GPL15520	blood	GSE122438_series_matrix.txt.gz
+GSM3466539	AD Sample2	GPL15520	blood	GSE122438_series_matrix.txt.gz
+GSM3466540	AD Sample3 treated with AB	GPL15520	blood	GSE122438_series_matrix.txt.gz
+GSM3466541	AD Sample3 treated with compound1	GPL15520	blood	GSE122438_series_matrix.txt.gz
+GSM3466542	AD Sample3 treated with AB and compound1	GPL15520	blood	GSE122438_series_matrix.txt.gz
+GSM3466543	AD Sample3	GPL15520	blood	GSE122438_series_matrix.txt.gz
+GSM3466544	AD Sample4 treated with AB	GPL15520	blood	GSE122438_series_matrix.txt.gz
+GSM3466545	AD Sample4 treated with compound2	GPL15520	blood	GSE122438_series_matrix.txt.gz
+GSM3466546	AD Sample4 treated with AB and compound2	GPL15520	blood	GSE122438_series_matrix.txt.gz
+GSM3466547	AD Sample4	GPL15520	blood	GSE122438_series_matrix.txt.gz
+GSM3466548	AD Sample5 treated with AB	GPL15520	blood	GSE122438_series_matrix.txt.gz
+GSM3466549	AD Sample5 treated with compound2	GPL15520	blood	GSE122438_series_matrix.txt.gz
+GSM3466550	AD Sample5 treated with AB and compound2	GPL15520	blood	GSE122438_series_matrix.txt.gz
+GSM3466551	AD Sample5	GPL15520	blood	GSE122438_series_matrix.txt.gz
+GSM3466552	AD Sample6 treated with AB	GPL15520	blood	GSE122438_series_matrix.txt.gz
+GSM3466553	AD Sample6 treated with compound3	GPL15520	blood	GSE122438_series_matrix.txt.gz
+GSM3466554	AD Sample6 treated with AB and compound3	GPL15520	blood	GSE122438_series_matrix.txt.gz
+GSM3466555	AD Sample6	GPL15520	blood	GSE122438_series_matrix.txt.gz
+GSM3466556	AD Sample7 treated with AB	GPL15520	blood	GSE122438_series_matrix.txt.gz
+GSM3466557	AD Sample7 treated with compound3	GPL15520	blood	GSE122438_series_matrix.txt.gz
+GSM3466558	AD Sample7 treated with AB and compound3	GPL15520	blood	GSE122438_series_matrix.txt.gz
+GSM3466559	AD Sample7	GPL15520	blood	GSE122438_series_matrix.txt.gz
+GSM3466560	AD Sample8 treated with AB	GPL15520	blood	GSE122438_series_matrix.txt.gz
+GSM3466561	AD Sample8 treated with compound3	GPL15520	blood	GSE122438_series_matrix.txt.gz
+GSM3466562	AD Sample8	GPL15520	blood	GSE122438_series_matrix.txt.gz
+GSM3466563	AD Sample9 treated with AB	GPL15520	blood	GSE122438_series_matrix.txt.gz
+GSM3466564	AD Sample9	GPL15520	blood	GSE122438_series_matrix.txt.gz
+GSM3466565	AD Sample9 treated with compound2	GPL15520	blood	GSE122438_series_matrix.txt.gz
+GSM3466566	AD Sample10 treated with AB	GPL15520	blood	GSE122438_series_matrix.txt.gz
+GSM3466567	AD Sample10 treated with compound2	GPL15520	blood	GSE122438_series_matrix.txt.gz
+GSM3466568	AD Sample10 treated with AB and compound2	GPL15520	blood	GSE122438_series_matrix.txt.gz
+GSM3466569	AD Sample10 treated with compound3	GPL15520	blood	GSE122438_series_matrix.txt.gz
+GSM3466570	AD Sample10 treated with AB and compound3	GPL15520	blood	GSE122438_series_matrix.txt.gz
+GSM3466571	AD Sample10	GPL15520	blood	GSE122438_series_matrix.txt.gz
+GSM3466572	AD Sample11 treated with AB	GPL15520	blood	GSE122438_series_matrix.txt.gz
+GSM3466573	CTR Sample1	GPL15520	blood	GSE122438_series_matrix.txt.gz
+GSM3466574	CTR Sample2	GPL15520	blood	GSE122438_series_matrix.txt.gz
+GSM3466575	CTR Sample3	GPL15520	blood	GSE122438_series_matrix.txt.gz
+GSM3466576	CTR Sample4 treated with AB	GPL15520	blood	GSE122438_series_matrix.txt.gz
+GSM3466577	CTR Sample4 treated with compound2	GPL15520	blood	GSE122438_series_matrix.txt.gz
+GSM3466578	CTR Sample4 treated with AB and compound2	GPL15520	blood	GSE122438_series_matrix.txt.gz
+GSM3466579	CTR Sample5 treated with AB	GPL15520	blood	GSE122438_series_matrix.txt.gz
+GSM3466580	CTR Sample5 treated with AB and compound1	GPL15520	blood	GSE122438_series_matrix.txt.gz
+GSM3466581	CTR Sample5 treated with compound1	GPL15520	blood	GSE122438_series_matrix.txt.gz
+GSM3466582	CTR Sample5	GPL15520	blood	GSE122438_series_matrix.txt.gz
+GSM3466583	CTR Sample6 treated with AB	GPL15520	blood	GSE122438_series_matrix.txt.gz
+GSM3466584	CTR Sample6 treated with AB and compound1	GPL15520	blood	GSE122438_series_matrix.txt.gz
+GSM3466585	CTR Sample6 treated with compound1	GPL15520	blood	GSE122438_series_matrix.txt.gz
+GSM3466586	CTR Sample7	GPL15520	blood	GSE122438_series_matrix.txt.gz
+GSM3466587	CTR Sample8 treated with AB	GPL15520	blood	GSE122438_series_matrix.txt.gz
+GSM3466588	CTR Sample8 treated with AB and compound3	GPL15520	blood	GSE122438_series_matrix.txt.gz
+GSM3466589	CTR Sample8	GPL15520	blood	GSE122438_series_matrix.txt.gz
+GSM3466590	CTR Sample9 treated with AB	GPL15520	blood	GSE122438_series_matrix.txt.gz
+GSM3466591	CTR Sample9 treated with AB and compound1	GPL15520	blood	GSE122438_series_matrix.txt.gz
+GSM3466592	CTR Sample9 treated with compound1	GPL15520	blood	GSE122438_series_matrix.txt.gz
+GSM3466593	CTR Sample9	GPL15520	blood	GSE122438_series_matrix.txt.gz
+GSM3466594	CTR Sample10 treated with AB	GPL15520	blood	GSE122438_series_matrix.txt.gz
+GSM3466595	CTR Sample10 treated with compound3	GPL15520	blood	GSE122438_series_matrix.txt.gz
+GSM3466596	CTR Sample10	GPL15520	blood	GSE122438_series_matrix.txt.gz
+GSM3466597	CTR Sample11 treated with AB and compound2	GPL15520	blood	GSE122438_series_matrix.txt.gz
+GSM3466598	CTR Sample11	GPL15520	blood	GSE122438_series_matrix.txt.gz
+GSM3466599	CTR Sample11 treated with compound2	GPL15520	blood	GSE122438_series_matrix.txt.gz
+GSM3466600	CTR Sample12	GPL15520	blood	GSE122438_series_matrix.txt.gz
+GSM3466601	CTR Sample13	GPL15520	blood	GSE122438_series_matrix.txt.gz

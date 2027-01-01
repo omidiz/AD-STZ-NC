@@ -1,0 +1,24 @@
+  get GSE122438_RAW.tar
+  get GSE122438_series_matrix.txt.gz
+GSE122438: 2 files
+GSE122438 method counts_persample (2027-01-01 16:03:42 UTC) 
+series matrix: 1 file(s), 69 samples; platforms GPL15520 
+RAW.tar: 69 files; types tsv.gz 
+--- GSM3466533_AD_s1_AB.tsv.gz (0 MB): first lines 
+  AKT1	AKT1.NM_001014432.4.3.6694989	7 
+  ATF1	ATF1.NM_005171.2.3.6832570	0 
+  BCL10	BCL10.NM_003921.1.0.6712588	1652 
+  BCL2L1	BCL2L1.NM_138578.1.0.6790061	2 
+  BCL3	BCL3.NM_005178.1.2.6793284	7 
+per-sample count files read: 69 of 69; shared features 111 
+series matrix holds no value table (or not used) 
+features with a symbol: 111 of 111 
+features finite in every sample: 111 of 111 
+sex check: metadata sex for 0 samples; mismatches 0 
+PCA on the 2000 most variable features (label-free): variance explained PC1-5 57.8 5.6 3.6 2.9 2.5 % 
+correlation outliers (flag only, no removal): 0 
+panel blood: genes found 0; median score NA 
+panel brain: genes found 0; median score NA 
+panel choroid_plexus: genes found 0; median score NA 
+panel ieg: genes found 2; median score 0.34 
+written: 111 features x 69 samples (counts) 
