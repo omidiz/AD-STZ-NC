@@ -1,1 +1,9 @@
   get GSE5281_RAW.tar
+  get GSE5281_series_matrix.txt.gz
+GSE5281: 2 files
+GSE5281__OCC method affy_rma (2027-01-01 15:36:32 UTC) 
+series matrix: 1 file(s), 161 samples; platforms GPL570 
+sample filter 'gsmfile=analysis/human/stage3/tierB1/cells/GSE5281__OCC.txt': 31 of 161 samples of the series 
+RAW.tar: 248 files; types CEL.gz CHP.gz 
+sample filter before normalisation: 31 of 161 kept 
+CEL array types: HG-U133_Plus_2 31 
