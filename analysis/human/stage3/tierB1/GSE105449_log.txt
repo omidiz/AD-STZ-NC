@@ -1,0 +1,23 @@
+GSE105449 method agilent_auto (2027-01-01 16:01:10 UTC) 
+series matrix: 1 file(s), 105 samples; platforms GPL22949 
+RAW.tar: 105 files; types txt.gz 
+Agilent format: Feature Extraction, channels 1 -> method agilent1 
+RAW.tar: 105 files; types txt.gz 
+--- GSM2826134_252182713386_5u20b_S01_miRNA_107_Sep09_2_2.txt.gz (0.9 MB): first lines 
+  TYPE	text	text	text	integer	text	float	float	text	integer	text	text	integer	integer	integer	integer	float	float	float	float	float	float	text	text	text	text	text	text	text	text	text	text	text	integer	integer	integer 
+  FEPARAMS	Protocol_Name	Protocol_date	Scan_ScannerName	Scan_NumChannels	Scan_Date	Scan_MicronsPerPixelX	Scan_MicronsPerPixelY	Scan_OriginalGUID	Scan_NumScanPass	Grid_Name	Grid_Date	Grid_NumSubGridRows	Grid_NumSubGridCols	Grid_NumRows	Grid_NumCols	Grid_RowSpacing	Grid_ColSpacing	Grid_OffsetX	Grid_OffsetY	Grid_NomSpotWidth	Grid_NomSpotHeight	Grid_GenomicBuild	FeatureExtractor_Barcode	FeatureExtractor 
+  DATA	miRNA_107_Sep09 (Read Only)	29-Sep-2009 12:14	Agilent Technologies Scanner G2505C US22502421	1	09-25-2012 14:08:49	5	5	31fca092-fdab-49f4-9316-0af24e845422	1	021827_D_F_20111226	26-Dec-2011 00:00	1	1	192	82	73.3235	63.5	0	36.6617	65	65	hg19:GRCh37:Feb2009	252182713386_2_2		D:\Agilent\MAD1076-001-006\252182713386_5u20b_S01.tif	252182713386_5u20b_S01	b9e3383e-4e16-4d18-9d0a-a61aba63858d	021827_ 
+Agilent single colour: normexp + quantile; 2689 probes x 105 arrays 
+series-matrix values: no shared features or samples (0, 105) 
+GPL22949: no symbol column (ID, miRNA_ID, Accessions, ControlType, SPOT_ID) 
+no symbols from org.Hs.eg.db (SYMBOL) 
+features with a symbol: 0 of 2689 
+features finite in every sample: 2689 of 2689 
+sex check: metadata sex for 105 samples; mismatches 0 
+PCA on the 2000 most variable features (label-free): variance explained PC1-5 27.5 20 10.2 5.8 4.6 % 
+correlation outliers (flag only, no removal): 3 
+panel blood: genes found 0; median score NA 
+panel brain: genes found 0; median score NA 
+panel choroid_plexus: genes found 0; median score NA 
+panel ieg: genes found 0; median score NA 
+written: 2689 features x 105 samples (log2) 

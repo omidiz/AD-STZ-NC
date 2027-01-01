@@ -1,0 +1,234 @@
+  get GSE105449_RAW.tar
+GSE105449 method agilent_auto (2027-01-01 16:01:10 UTC) 
+series matrix: 1 file(s), 105 samples; platforms GPL22949 
+RAW.tar: 105 files; types txt.gz 
+Agilent format: Feature Extraction, channels 1 -> method agilent1 
+RAW.tar: 105 files; types txt.gz 
+--- GSM2826134_252182713386_5u20b_S01_miRNA_107_Sep09_2_2.txt.gz (0.9 MB): first lines 
+  TYPE	text	text	text	integer	text	float	float	text	integer	text	text	integer	integer	integer	integer	float	float	float	float	float	float	text	text	text	text	text	text	text	text	text	text	text	integer	integer	integer 
+  FEPARAMS	Protocol_Name	Protocol_date	Scan_ScannerName	Scan_NumChannels	Scan_Date	Scan_MicronsPerPixelX	Scan_MicronsPerPixelY	Scan_OriginalGUID	Scan_NumScanPass	Grid_Name	Grid_Date	Grid_NumSubGridRows	Grid_NumSubGridCols	Grid_NumRows	Grid_NumCols	Grid_RowSpacing	Grid_ColSpacing	Grid_OffsetX	Grid_OffsetY	Grid_NomSpotWidth	Grid_NomSpotHeight	Grid_GenomicBuild	FeatureExtractor_Barcode	FeatureExtractor 
+  DATA	miRNA_107_Sep09 (Read Only)	29-Sep-2009 12:14	Agilent Technologies Scanner G2505C US22502421	1	09-25-2012 14:08:49	5	5	31fca092-fdab-49f4-9316-0af24e845422	1	021827_D_F_20111226	26-Dec-2011 00:00	1	1	192	82	73.3235	63.5	0	36.6617	65	65	hg19:GRCh37:Feb2009	252182713386_2_2		D:\Agilent\MAD1076-001-006\252182713386_5u20b_S01.tif	252182713386_5u20b_S01	b9e3383e-4e16-4d18-9d0a-a61aba63858d	021827_ 
+Read /kaggle/temp/p3_raw/GSE105449/untar/GSM2826134_252182713386_5u20b_S01_miRNA_107_Sep09_2_2.txt.gz 
+Read /kaggle/temp/p3_raw/GSE105449/untar/GSM2826135_252182713332_5u20b_S01_miRNA_107_Sep09_1_3.txt.gz 
+Read /kaggle/temp/p3_raw/GSE105449/untar/GSM2826136_252182713432_5u20b_S01_miRNA_107_Sep09_2_1.txt.gz 
+Read /kaggle/temp/p3_raw/GSE105449/untar/GSM2826137_252182713574_5u20b_S01_miRNA_107_Sep09_1_2.txt.gz 
+Read /kaggle/temp/p3_raw/GSE105449/untar/GSM2826138_252182713574_5u20b_S01_miRNA_107_Sep09_1_3.txt.gz 
+Read /kaggle/temp/p3_raw/GSE105449/untar/GSM2826139_252182713333_5u20b_S01_miRNA_107_Sep09_2_3.txt.gz 
+Read /kaggle/temp/p3_raw/GSE105449/untar/GSM2826140_252182713569_5u20b_S01_miRNA_107_Sep09_1_3.txt.gz 
+Read /kaggle/temp/p3_raw/GSE105449/untar/GSM2826141_252182713569_5u20b_S01_miRNA_107_Sep09_1_4.txt.gz 
+Read /kaggle/temp/p3_raw/GSE105449/untar/GSM2826142_252182713568_5u20b_S01_miRNA_107_Sep09_1_4.txt.gz 
+Read /kaggle/temp/p3_raw/GSE105449/untar/GSM2826143_252182713568_5u20b_S01_miRNA_107_Sep09_1_2.txt.gz 
+Read /kaggle/temp/p3_raw/GSE105449/untar/GSM2826144_252182713570_5u20b_S01_miRNA_107_Sep09_2_4.txt.gz 
+Read /kaggle/temp/p3_raw/GSE105449/untar/GSM2826145_252182713570_5u20b_S01_miRNA_107_Sep09_2_3.txt.gz 
+Read /kaggle/temp/p3_raw/GSE105449/untar/GSM2826146_252182713570_5u20b_S01_miRNA_107_Sep09_2_2.txt.gz 
+Read /kaggle/temp/p3_raw/GSE105449/untar/GSM2826147_252182713575_5u20b_S01_miRNA_107_Sep09_1_2.txt.gz 
+Read /kaggle/temp/p3_raw/GSE105449/untar/GSM2826148_252182713333_5u20b_S01_miRNA_107_Sep09_2_2.txt.gz 
+Read /kaggle/temp/p3_raw/GSE105449/untar/GSM2826149_252182713333_5u20b_S01_miRNA_107_Sep09_2_4.txt.gz 
+Read /kaggle/temp/p3_raw/GSE105449/untar/GSM2826150_252182713569_5u20b_S01_miRNA_107_Sep09_1_2.txt.gz 
+Read /kaggle/temp/p3_raw/GSE105449/untar/GSM2826151_252182713576_5u20b_S01_miRNA_107_Sep09_1_2.txt.gz 
+Read /kaggle/temp/p3_raw/GSE105449/untar/GSM2826152_252182713387_5u20b_S01_miRNA_107_Sep09_1_2.txt.gz 
+Read /kaggle/temp/p3_raw/GSE105449/untar/GSM2826153_252182713575_5u20b_S01_miRNA_107_Sep09_2_4.txt.gz 
+Read /kaggle/temp/p3_raw/GSE105449/untar/GSM2826154_252182713575_5u20b_S01_miRNA_107_Sep09_2_3.txt.gz 
+Read /kaggle/temp/p3_raw/GSE105449/untar/GSM2826155_252182713432_5u20b_S01_miRNA_107_Sep09_1_2.txt.gz 
+Read /kaggle/temp/p3_raw/GSE105449/untar/GSM2826156_252182713432_5u20b_S01_miRNA_107_Sep09_1_4.txt.gz 
+Read /kaggle/temp/p3_raw/GSE105449/untar/GSM2826157_252182713379_5u20b_S01_miRNA_107_Sep09_2_3.txt.gz 
+Read /kaggle/temp/p3_raw/GSE105449/untar/GSM2826158_252182713332_5u20b_S01_miRNA_107_Sep09_1_4.txt.gz 
+Read /kaggle/temp/p3_raw/GSE105449/untar/GSM2826159_252182713332_5u20b_S01_miRNA_107_Sep09_1_2.txt.gz 
+Read /kaggle/temp/p3_raw/GSE105449/untar/GSM2826160_252182713386_5u20b_S01_miRNA_107_Sep09_1_2.txt.gz 
+Read /kaggle/temp/p3_raw/GSE105449/untar/GSM2826161_252182713386_5u20b_S01_miRNA_107_Sep09_1_4.txt.gz 
+Read /kaggle/temp/p3_raw/GSE105449/untar/GSM2826162_252182713569_5u20b_S01_miRNA_107_Sep09_2_4.txt.gz 
+Read /kaggle/temp/p3_raw/GSE105449/untar/GSM2826163_252182713569_5u20b_S01_miRNA_107_Sep09_2_2.txt.gz 
+Read /kaggle/temp/p3_raw/GSE105449/untar/GSM2826164_252182713379_5u20b_S01_miRNA_107_Sep09_1_2.txt.gz 
+Read /kaggle/temp/p3_raw/GSE105449/untar/GSM2826165_252182713379_5u20b_S01_miRNA_107_Sep09_1_4.txt.gz 
+Read /kaggle/temp/p3_raw/GSE105449/untar/GSM2826166_252182713432_5u20b_S01_miRNA_107_Sep09_2_3.txt.gz 
+Read /kaggle/temp/p3_raw/GSE105449/untar/GSM2826167_252182713432_5u20b_S01_miRNA_107_Sep09_2_4.txt.gz 
+Read /kaggle/temp/p3_raw/GSE105449/untar/GSM2826168_252182713576_5u20b_S01_miRNA_107_Sep09_2_1.txt.gz 
+Read /kaggle/temp/p3_raw/GSE105449/untar/GSM2826169_252182713344_5u20b_S01_miRNA_107_Sep09_1_3.txt.gz 
+Read /kaggle/temp/p3_raw/GSE105449/untar/GSM2826170_252182713344_5u20b_S01_miRNA_107_Sep09_1_4.txt.gz 
+Read /kaggle/temp/p3_raw/GSE105449/untar/GSM2826171_252182713379_5u20b_S01_miRNA_107_Sep09_2_1.txt.gz 
+Read /kaggle/temp/p3_raw/GSE105449/untar/GSM2826172_252182713344_5u20b_S01_miRNA_107_Sep09_2_2.txt.gz 
+Read /kaggle/temp/p3_raw/GSE105449/untar/GSM2826173_252182713344_5u20b_S01_miRNA_107_Sep09_2_4.txt.gz 
+Read /kaggle/temp/p3_raw/GSE105449/untar/GSM2826174_252182713386_5u20b_S01_miRNA_107_Sep09_2_4.txt.gz 
+Read /kaggle/temp/p3_raw/GSE105449/untar/GSM2826175_252182713386_5u20b_S01_miRNA_107_Sep09_2_3.txt.gz 
+Read /kaggle/temp/p3_raw/GSE105449/untar/GSM2826176_252182713344_5u20b_S01_miRNA_107_Sep09_1_2.txt.gz 
+Read /kaggle/temp/p3_raw/GSE105449/untar/GSM2826177_252182713387_5u20b_S01_miRNA_107_Sep09_1_4.txt.gz 
+Read /kaggle/temp/p3_raw/GSE105449/untar/GSM2826178_252182713387_5u20b_S01_miRNA_107_Sep09_1_3.txt.gz 
+Read /kaggle/temp/p3_raw/GSE105449/untar/GSM2826179_252182713568_5u20b_S01_miRNA_107_Sep09_1_1.txt.gz 
+Read /kaggle/temp/p3_raw/GSE105449/untar/GSM2826180_252182713333_5u20b_S01_miRNA_107_Sep09_1_1.txt.gz 
+Read /kaggle/temp/p3_raw/GSE105449/untar/GSM2826181_252182713431_5u20b_S01_miRNA_107_Sep09_1_2.txt.gz 
+Read /kaggle/temp/p3_raw/GSE105449/untar/GSM2826182_252182713574_5u20b_S01_miRNA_107_Sep09_2_1.txt.gz 
+Read /kaggle/temp/p3_raw/GSE105449/untar/GSM2826183_252182713576_5u20b_S01_miRNA_107_Sep09_2_2.txt.gz 
+Read /kaggle/temp/p3_raw/GSE105449/untar/GSM2826184_252182713576_5u20b_S01_miRNA_107_Sep09_2_4.txt.gz 
+Read /kaggle/temp/p3_raw/GSE105449/untar/GSM2826185_252182713570_5u20b_S01_miRNA_107_Sep09_1_2.txt.gz 
+Read /kaggle/temp/p3_raw/GSE105449/untar/GSM2826186_252182713570_5u20b_S01_miRNA_107_Sep09_1_4.txt.gz 
+Read /kaggle/temp/p3_raw/GSE105449/untar/GSM2826187_252182713570_5u20b_S01_miRNA_107_Sep09_2_1.txt.gz 
+Read /kaggle/temp/p3_raw/GSE105449/untar/GSM2826188_252182713431_5u20b_S01_miRNA_107_Sep09_2_1.txt.gz 
+Read /kaggle/temp/p3_raw/GSE105449/untar/GSM2826189_252182713387_5u20b_S01_miRNA_107_Sep09_2_2.txt.gz 
+Read /kaggle/temp/p3_raw/GSE105449/untar/GSM2826190_252182713387_5u20b_S01_miRNA_107_Sep09_2_4.txt.gz 
+Read /kaggle/temp/p3_raw/GSE105449/untar/GSM2826191_252182713576_5u20b_S01_miRNA_107_Sep09_1_4.txt.gz 
+Read /kaggle/temp/p3_raw/GSE105449/untar/GSM2826192_252182713576_5u20b_S01_miRNA_107_Sep09_1_3.txt.gz 
+Read /kaggle/temp/p3_raw/GSE105449/untar/GSM2826193_252182713431_5u20b_S01_miRNA_107_Sep09_2_4.txt.gz 
+Read /kaggle/temp/p3_raw/GSE105449/untar/GSM2826194_252182713431_5u20b_S01_miRNA_107_Sep09_2_3.txt.gz 
+Read /kaggle/temp/p3_raw/GSE105449/untar/GSM2826195_252182713431_5u20b_S01_miRNA_107_Sep09_1_1.txt.gz 
+Read /kaggle/temp/p3_raw/GSE105449/untar/GSM2826196_252182713332_5u20b_S01_miRNA_107_Sep09_1_1.txt.gz 
+Read /kaggle/temp/p3_raw/GSE105449/untar/GSM2826197_252182713332_5u20b_S01_miRNA_107_Sep09_2_2.txt.gz 
+Read /kaggle/temp/p3_raw/GSE105449/untar/GSM2826198_252182713332_5u20b_S01_miRNA_107_Sep09_2_3.txt.gz 
+Read /kaggle/temp/p3_raw/GSE105449/untar/GSM2826199_252182713432_5u20b_S01_miRNA_107_Sep09_1_3.txt.gz 
+Read /kaggle/temp/p3_raw/GSE105449/untar/GSM2826200_252182713431_5u20b_S01_miRNA_107_Sep09_2_2.txt.gz 
+Read /kaggle/temp/p3_raw/GSE105449/untar/GSM2826201_252182713574_5u20b_S01_miRNA_107_Sep09_2_2.txt.gz 
+Read /kaggle/temp/p3_raw/GSE105449/untar/GSM2826202_252182713574_5u20b_S01_miRNA_107_Sep09_2_4.txt.gz 
+Read /kaggle/temp/p3_raw/GSE105449/untar/GSM2826203_252182713569_5u20b_S01_miRNA_107_Sep09_1_1.txt.gz 
+Read /kaggle/temp/p3_raw/GSE105449/untar/GSM2826204_252182713386_5u20b_S01_miRNA_107_Sep09_1_1.txt.gz 
+Read /kaggle/temp/p3_raw/GSE105449/untar/GSM2826205_252182713344_5u20b_S01_miRNA_107_Sep09_2_1.txt.gz 
+Read /kaggle/temp/p3_raw/GSE105449/untar/GSM2826206_252182713575_5u20b_S01_miRNA_107_Sep09_2_2.txt.gz 
+Read /kaggle/temp/p3_raw/GSE105449/untar/GSM2826207_252182713575_5u20b_S01_miRNA_107_Sep09_2_1.txt.gz 
+Read /kaggle/temp/p3_raw/GSE105449/untar/GSM2826208_252182713333_5u20b_S01_miRNA_107_Sep09_2_1.txt.gz 
+Read /kaggle/temp/p3_raw/GSE105449/untar/GSM2826209_252182713570_5u20b_S01_miRNA_107_Sep09_1_3.txt.gz 
+Read /kaggle/temp/p3_raw/GSE105449/untar/GSM2826210_252182713431_5u20b_S01_miRNA_107_Sep09_1_3.txt.gz 
+Read /kaggle/temp/p3_raw/GSE105449/untar/GSM2826211_252182713379_5u20b_S01_miRNA_107_Sep09_1_3.txt.gz 
+Read /kaggle/temp/p3_raw/GSE105449/untar/GSM2826212_252182713568_5u20b_S01_miRNA_107_Sep09_2_4.txt.gz 
+Read /kaggle/temp/p3_raw/GSE105449/untar/GSM2826213_252182713568_5u20b_S01_miRNA_107_Sep09_2_3.txt.gz 
+Read /kaggle/temp/p3_raw/GSE105449/untar/GSM2826214_252182713576_5u20b_S01_miRNA_107_Sep09_1_1.txt.gz 
+Read /kaggle/temp/p3_raw/GSE105449/untar/GSM2826215_252182713569_5u20b_S01_miRNA_107_Sep09_2_3.txt.gz 
+Read /kaggle/temp/p3_raw/GSE105449/untar/GSM2826216_252182713574_5u20b_S01_miRNA_107_Sep09_2_3.txt.gz 
+Read /kaggle/temp/p3_raw/GSE105449/untar/GSM2826217_252182713570_5u20b_S01_miRNA_107_Sep09_1_1.txt.gz 
+Read /kaggle/temp/p3_raw/GSE105449/untar/GSM2826218_252182713379_5u20b_S01_miRNA_107_Sep09_2_2.txt.gz 
+Read /kaggle/temp/p3_raw/GSE105449/untar/GSM2826219_252182713432_5u20b_S01_miRNA_107_Sep09_1_1.txt.gz 
+Read /kaggle/temp/p3_raw/GSE105449/untar/GSM2826220_252182713568_5u20b_S01_miRNA_107_Sep09_1_3.txt.gz 
+Read /kaggle/temp/p3_raw/GSE105449/untar/GSM2826221_252182713575_5u20b_S01_miRNA_107_Sep09_1_3.txt.gz 
+Read /kaggle/temp/p3_raw/GSE105449/untar/GSM2826222_252182713574_5u20b_S01_miRNA_107_Sep09_1_1.txt.gz 
+Read /kaggle/temp/p3_raw/GSE105449/untar/GSM2826223_252182713574_5u20b_S01_miRNA_107_Sep09_1_4.txt.gz 
+Read /kaggle/temp/p3_raw/GSE105449/untar/GSM2826224_252182713568_5u20b_S01_miRNA_107_Sep09_2_2.txt.gz 
+Read /kaggle/temp/p3_raw/GSE105449/untar/GSM2826225_252182713344_5u20b_S01_miRNA_107_Sep09_2_3.txt.gz 
+Read /kaggle/temp/p3_raw/GSE105449/untar/GSM2826226_252182713386_5u20b_S01_miRNA_107_Sep09_2_1.txt.gz 
+Read /kaggle/temp/p3_raw/GSE105449/untar/GSM2826227_252182713379_5u20b_S01_miRNA_107_Sep09_1_1.txt.gz 
+Read /kaggle/temp/p3_raw/GSE105449/untar/GSM2826228_252182713386_5u20b_S01_miRNA_107_Sep09_1_3.txt.gz 
+Read /kaggle/temp/p3_raw/GSE105449/untar/GSM2826229_252182713333_5u20b_S01_miRNA_107_Sep09_1_3.txt.gz 
+Read /kaggle/temp/p3_raw/GSE105449/untar/GSM2826230_252182713333_5u20b_S01_miRNA_107_Sep09_1_4.txt.gz 
+Read /kaggle/temp/p3_raw/GSE105449/untar/GSM2826231_252182713344_5u20b_S01_miRNA_107_Sep09_1_1.txt.gz 
+Read /kaggle/temp/p3_raw/GSE105449/untar/GSM2826232_252182713333_5u20b_S01_miRNA_107_Sep09_1_2.txt.gz 
+Read /kaggle/temp/p3_raw/GSE105449/untar/GSM2826233_252182713576_5u20b_S01_miRNA_107_Sep09_2_3.txt.gz 
+Read /kaggle/temp/p3_raw/GSE105449/untar/GSM2826234_252182713387_5u20b_S01_miRNA_107_Sep09_2_1.txt.gz 
+Read /kaggle/temp/p3_raw/GSE105449/untar/GSM2826235_252182713387_5u20b_S01_miRNA_107_Sep09_2_3.txt.gz 
+Read /kaggle/temp/p3_raw/GSE105449/untar/GSM2826236_252182713432_5u20b_S01_miRNA_107_Sep09_2_2.txt.gz 
+Read /kaggle/temp/p3_raw/GSE105449/untar/GSM2826237_252182713568_5u20b_S01_miRNA_107_Sep09_2_1.txt.gz 
+Read /kaggle/temp/p3_raw/GSE105449/untar/GSM2826238_252182713569_5u20b_S01_miRNA_107_Sep09_2_1.txt.gz 
+Array 1 corrected
+Array 2 corrected
+Array 3 corrected
+Array 4 corrected
+Array 5 corrected
+Array 6 corrected
+Array 7 corrected
+Array 8 corrected
+Array 9 corrected
+Array 10 corrected
+Array 11 corrected
+Array 12 corrected
+Array 13 corrected
+Array 14 corrected
+Array 15 corrected
+Array 16 corrected
+Array 17 corrected
+Array 18 corrected
+Array 19 corrected
+Array 20 corrected
+Array 21 corrected
+Array 22 corrected
+Array 23 corrected
+Array 24 corrected
+Array 25 corrected
+Array 26 corrected
+Array 27 corrected
+Array 28 corrected
+Array 29 corrected
+Array 30 corrected
+Array 31 corrected
+Array 32 corrected
+Array 33 corrected
+Array 34 corrected
+Array 35 corrected
+Array 36 corrected
+Array 37 corrected
+Array 38 corrected
+Array 39 corrected
+Array 40 corrected
+Array 41 corrected
+Array 42 corrected
+Array 43 corrected
+Array 44 corrected
+Array 45 corrected
+Array 46 corrected
+Array 47 corrected
+Array 48 corrected
+Array 49 corrected
+Array 50 corrected
+Array 51 corrected
+Array 52 corrected
+Array 53 corrected
+Array 54 corrected
+Array 55 corrected
+Array 56 corrected
+Array 57 corrected
+Array 58 corrected
+Array 59 corrected
+Array 60 corrected
+Array 61 corrected
+Array 62 corrected
+Array 63 corrected
+Array 64 corrected
+Array 65 corrected
+Array 66 corrected
+Array 67 corrected
+Array 68 corrected
+Array 69 corrected
+Array 70 corrected
+Array 71 corrected
+Array 72 corrected
+Array 73 corrected
+Array 74 corrected
+Array 75 corrected
+Array 76 corrected
+Array 77 corrected
+Array 78 corrected
+Array 79 corrected
+Array 80 corrected
+Array 81 corrected
+Array 82 corrected
+Array 83 corrected
+Array 84 corrected
+Array 85 corrected
+Array 86 corrected
+Array 87 corrected
+Array 88 corrected
+Array 89 corrected
+Array 90 corrected
+Array 91 corrected
+Array 92 corrected
+Array 93 corrected
+Array 94 corrected
+Array 95 corrected
+Array 96 corrected
+Array 97 corrected
+Array 98 corrected
+Array 99 corrected
+Array 100 corrected
+Array 101 corrected
+Array 102 corrected
+Array 103 corrected
+Array 104 corrected
+Array 105 corrected
+Agilent single colour: normexp + quantile; 2689 probes x 105 arrays 
+series-matrix values: no shared features or samples (0, 105) 
+GPL22949: no symbol column (ID, miRNA_ID, Accessions, ControlType, SPOT_ID) 
+no symbols from org.Hs.eg.db (SYMBOL) 
+features with a symbol: 0 of 2689 
+features finite in every sample: 2689 of 2689 
+sex check: metadata sex for 105 samples; mismatches 0 
+PCA on the 2000 most variable features (label-free): variance explained PC1-5 27.5 20 10.2 5.8 4.6 % 
+correlation outliers (flag only, no removal): 3 
+panel blood: genes found 0; median score NA 
+panel brain: genes found 0; median score NA 
+panel choroid_plexus: genes found 0; median score NA 
+panel ieg: genes found 0; median score NA 
+written: 2689 features x 105 samples (log2) 
