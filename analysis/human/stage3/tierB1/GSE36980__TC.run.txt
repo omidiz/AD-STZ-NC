@@ -1,1 +1,6 @@
   get GSE36980_RAW.tar
+  get GSE36980_series_matrix.txt.gz
+GSE36980: 2 files
+GSE36980__TC method affy_rma (2027-01-01 16:19:54 UTC) 
+series matrix: 1 file(s), 80 samples; platforms GPL6244 
+sample filter 'gsmfile=analysis/human/stage3/tierB1/cells/GSE36980__TC.txt': 29 of 80 samples of the series 
