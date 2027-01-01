@@ -1,0 +1,2 @@
+record	sample	runs	source	num_processed	num_mapped	percent_mapped	library_type	status	utc
+GSE102556	GSM2740660	SRR5961847	ena	40396053	25760808	63.77	ISF	done	2027-01-01 05:56
