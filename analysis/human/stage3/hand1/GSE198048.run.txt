@@ -13,3 +13,4 @@ FLAG PROCESSED-LOG: values are on a log scale already (min -6.03, max 17.33): no
 FLAG PROCESSED: the authors' processed matrix, kept as it is (log scale) 
   numbered columns matched to titles 'Sample_<n>': 190 
 columns matched to GSM: 190 of 190 
+series matrix holds no value table (or not used) 

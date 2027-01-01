@@ -10,3 +10,14 @@ FLAG PROCESSED-LOG: values are on a log scale already (min -6.03, max 17.33): no
 FLAG PROCESSED: the authors' processed matrix, kept as it is (log scale) 
   numbered columns matched to titles 'Sample_<n>': 190 
 columns matched to GSM: 190 of 190 
+series matrix holds no value table (or not used) 
+features with a symbol: 12477 of 14063 
+features finite in every sample: 14063 of 14063 
+sex check: metadata sex for 190 samples; mismatches 1 
+PCA on the 2000 most variable features (label-free): variance explained PC1-5 29.5 11.7 6.8 4.5 3.6 % 
+correlation outliers (flag only, no removal): 7 
+panel blood: genes found 6; median score 0.01 
+panel brain: genes found 1; median score 0.21 
+panel choroid_plexus: genes found 2; median score -0.01 
+panel ieg: genes found 5; median score 0.1 
+written: 14063 features x 190 samples (log2) 

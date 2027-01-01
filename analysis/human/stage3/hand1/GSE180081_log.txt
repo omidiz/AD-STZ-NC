@@ -2,3 +2,11 @@ GSE180081 method counts (2027-01-01 16:13:44 UTC)
 series matrix: 1 file(s), 96 samples; platforms GPL14761 
 --- GSE180081_CathDx_HG38_realign_RPKMs.xlsx (159.9 MB): Excel file 
 Excel: 4 row(s) above the header skipped 
+file columns: 102; id column 'UCSC ID'; numeric 98 (detection 0, values 96) 
+FLAG NOT-INTEGER: the count file holds non-integer values (normalised?) 
+author counts kept as counts 
+columns matched to GSM: 96 of 96 
+series matrix holds no value table (or not used) 
+no symbols from org.Hs.eg.db (SYMBOL) 
+features with a symbol: 0 of 182435 
+features finite in every sample: 182435 of 182435 
