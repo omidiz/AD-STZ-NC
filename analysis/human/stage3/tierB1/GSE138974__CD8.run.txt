@@ -14,3 +14,29 @@ Content type 'application/gzip' length 373269686 bytes (356.0 MB)
 ==================================================
 downloaded 356.0 MB
 
+* installing *source* package ‘pd.hta.2.0’ ...
+** using staged installation
+** R
+** data
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* DONE (pd.hta.2.0)
+
+The downloaded source packages are in
+	‘/tmp/RtmpeiDssI/downloaded_packages’
+Updating HTML index of packages in '.Library'
+Making 'packages.html' ... done
+Loading required package: pd.hta.2.0
+Loading required package: RSQLite
+Loading required package: DBI
+Platform design info loaded.
+Reading in : /kaggle/temp/p3_raw/GSE138974__CD8/untar/GSM4125484_15177_720_F001CD8_Rep_1_HTA-2_0_.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE138974__CD8/untar/GSM4125485_15178_720_F002CD8_Rep_2_HTA-2_0_.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE138974__CD8/untar/GSM4125486_15179_720_F003CD8_Rep_3_HTA-2_0_.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE138974__CD8/untar/GSM4125487_15180_720_F005CD8_Rep_4_HTA-2_0_.CEL.gz

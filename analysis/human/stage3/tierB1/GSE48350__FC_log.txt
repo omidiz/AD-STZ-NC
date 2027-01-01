@@ -4,3 +4,17 @@ sample filter 'gsmfile=analysis/human/stage3/tierB1/cells/GSE48350__FC.txt': 69 
 RAW.tar: 253 files; types CEL.gz 
 sample filter before normalisation: 69 of 253 kept 
 CEL array types: HG-U133_Plus_2 69 
+HG-U133_Plus_2: RMA 54675 probe sets x 69 arrays 
+sample filter: 69 of 69 samples kept 
+v the series-matrix values: 69 samples, 54675 features; Spearman r median 0.438, min 0.147; samples with r < 0.5: 52 
+GPL570: symbols from column 'Gene Symbol' (45782 of 54675 rows) 
+features with a symbol: 45782 of 54675 
+features finite in every sample: 54675 of 54675 
+sex check: metadata sex for 69 samples; mismatches 5 
+PCA on the 2000 most variable features (label-free): variance explained PC1-5 45.3 12.4 6.8 5.8 4.9 % 
+correlation outliers (flag only, no removal): 0 
+panel blood: genes found 17; median score -0.02 
+panel brain: genes found 23; median score -0.02 
+panel choroid_plexus: genes found 19; median score -0.03 
+panel ieg: genes found 21; median score -0.13 
+written: 54675 features x 69 samples (log2) 
