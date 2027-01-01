@@ -1,0 +1,3 @@
+GSE138974__MONO method affy_rma (2027-01-01 16:02:08 UTC) 
+series matrix: 1 file(s), 99 samples; platforms GPL17586 
+sample filter 'gsmfile=analysis/human/stage3/tierB1/cells/GSE138974__MONO.txt': 19 of 99 samples of the series 

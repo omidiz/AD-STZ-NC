@@ -1,0 +1,6 @@
+GSE159541 method counts (2027-01-01 16:02:05 UTC) 
+series matrix: 1 file(s), 90 samples; platforms GPL23934 
+--- GSE159541_Human_combined_raw_counts-AD.xlsx (59.9 MB): Excel file 
+file columns: 25; id column 'gene_symbol'; numeric 23 (detection 0, values 23) 
+author counts kept as counts 
+columns matched to GSM: 0 of 23; unmatched e.g. A1_BH, A2_BH, A3_BH, A4_BH, A5_BH 

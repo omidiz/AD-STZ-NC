@@ -1,0 +1,22 @@
+  get GSE159541_Human_combined_raw_counts-AD.xlsx
+  get GSE159541_series_matrix.txt.gz
+GSE159541: 2 files
+GSE159541 method counts (2027-01-01 16:02:05 UTC) 
+series matrix: 1 file(s), 90 samples; platforms GPL23934 
+--- GSE159541_Human_combined_raw_counts-AD.xlsx (59.9 MB): Excel file 
+file columns: 25; id column 'gene_symbol'; numeric 23 (detection 0, values 23) 
+author counts kept as counts 
+columns matched to GSM: 0 of 23; unmatched e.g. A1_BH, A2_BH, A3_BH, A4_BH, A5_BH 
+Error in match_cols(colnames(E)) : 
+  no column matched a GSM: read the sample names by hand
+In addition: Warning messages:
+1: Expecting numeric in B244465 / R244465C2: got 'NA' 
+2: Expecting numeric in B244466 / R244466C2: got 'NA' 
+3: Expecting numeric in B244467 / R244467C2: got 'NA' 
+4: Expecting numeric in B244468 / R244468C2: got 'NA' 
+5: Expecting numeric in B244469 / R244469C2: got 'NA' 
+6: Expecting numeric in B244470 / R244470C2: got 'NA' 
+7: Expecting numeric in B244471 / R244471C2: got 'NA' 
+8: Expecting numeric in B244472 / R244472C2: got 'NA' 
+9: Expecting numeric in B244473 / R244473C2: got 'NA' 
+Execution halted
