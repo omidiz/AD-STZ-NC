@@ -14,3 +14,11 @@ sample filter: 55 of 55 samples kept
 series matrix holds no value table (or not used) 
 features with a symbol: 25901 of 39284 
 features finite in every sample: 39284 of 39284 
+sex check: metadata sex for 55 samples; mismatches 0 
+PCA on the 2000 most variable features (label-free): variance explained PC1-5 30.4 12.7 3.5 2.9 2.4 % 
+correlation outliers (flag only, no removal): 0 
+panel blood: genes found 6; median score 0.01 
+panel brain: genes found 5; median score -0.16 
+panel choroid_plexus: genes found 6; median score -0.06 
+panel ieg: genes found 10; median score -0.08 
+written: 39284 features x 55 samples (counts) 
