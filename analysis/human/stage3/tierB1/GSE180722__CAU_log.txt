@@ -4,3 +4,6 @@ sample filter 'gsmfile=analysis/human/stage3/tierB1/cells/GSE180722__CAU.txt': 1
 RAW.tar: 96 files; types CEL.gz 
 sample filter before normalisation: 16 of 96 kept 
 CEL array types: Clariom_D_Human 16 
+Clariom_D_Human: RMA 138745 probe sets x 16 arrays 
+sample filter: 16 of 16 samples kept 
+v the series-matrix values: 16 samples, 135574 features; Spearman r median 0.974, min 0.973; samples with r < 0.5: 0 

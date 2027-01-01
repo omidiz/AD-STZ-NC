@@ -1,0 +1,25 @@
+gsm	title	platform_id	source_name_ch1	description	matrix_file
+GSM5534159	Subject_1_Control	GPL16791	Human postmortem ventral tegmental area	Sample_169	GSE182649_series_matrix.txt.gz
+GSM5534160	Subject_2_Control	GPL16791	Human postmortem ventral tegmental area	Sample_170	GSE182649_series_matrix.txt.gz
+GSM5534161	Subject_3_Control	GPL16791	Human postmortem ventral tegmental area	Sample_171	GSE182649_series_matrix.txt.gz
+GSM5534162	Subject_4_AlcoholUseDisorder	GPL16791	Human postmortem ventral tegmental area	Sample_172	GSE182649_series_matrix.txt.gz
+GSM5534163	Subject_5_AlcoholUseDisorder	GPL16791	Human postmortem ventral tegmental area	Sample_173	GSE182649_series_matrix.txt.gz
+GSM5534164	Subject_6_AlcoholUseDisorder	GPL16791	Human postmortem ventral tegmental area	Sample_174	GSE182649_series_matrix.txt.gz
+GSM5534165	Subject_7_AlcoholUseDisorder	GPL16791	Human postmortem ventral tegmental area	Sample_175	GSE182649_series_matrix.txt.gz
+GSM5534166	Subject_8_Control	GPL16791	Human postmortem ventral tegmental area	Sample_176	GSE182649_series_matrix.txt.gz
+GSM5534167	Subject_9_AlcoholUseDisorder	GPL16791	Human postmortem ventral tegmental area	Sample_177	GSE182649_series_matrix.txt.gz
+GSM5534168	Subject_10_Control	GPL16791	Human postmortem ventral tegmental area	Sample_178	GSE182649_series_matrix.txt.gz
+GSM5534169	Subject_11_Control	GPL16791	Human postmortem ventral tegmental area	Sample_179	GSE182649_series_matrix.txt.gz
+GSM5534170	Subject_12_AlcoholUseDisorder	GPL16791	Human postmortem ventral tegmental area	Sample_180	GSE182649_series_matrix.txt.gz
+GSM5534171	Subject_13_Control	GPL16791	Human postmortem ventral tegmental area	Sample_181	GSE182649_series_matrix.txt.gz
+GSM5534172	Subject_14_AlcoholUseDisorder	GPL16791	Human postmortem ventral tegmental area	Sample_182	GSE182649_series_matrix.txt.gz
+GSM5534173	Subject_15_Control	GPL16791	Human postmortem ventral tegmental area	Sample_183	GSE182649_series_matrix.txt.gz
+GSM5534174	Subject_16_AlcoholUseDisorder	GPL16791	Human postmortem ventral tegmental area	Sample_184	GSE182649_series_matrix.txt.gz
+GSM5534175	Subject_17_Control	GPL16791	Human postmortem ventral tegmental area	Sample_185	GSE182649_series_matrix.txt.gz
+GSM5534176	Subject_18_AlcoholUseDisorder	GPL16791	Human postmortem ventral tegmental area	Sample_186	GSE182649_series_matrix.txt.gz
+GSM5534177	Subject_19_Control	GPL16791	Human postmortem ventral tegmental area	Sample_187	GSE182649_series_matrix.txt.gz
+GSM5534178	Subject_20_Control	GPL16791	Human postmortem ventral tegmental area	Sample_188	GSE182649_series_matrix.txt.gz
+GSM5534179	Subject_21_AlcoholUseDisorder	GPL16791	Human postmortem ventral tegmental area	Sample_189	GSE182649_series_matrix.txt.gz
+GSM5534180	Subject_22_Control	GPL16791	Human postmortem ventral tegmental area	Sample_190	GSE182649_series_matrix.txt.gz
+GSM5534181	Subject_23_AlcoholUseDisorder	GPL16791	Human postmortem ventral tegmental area	Sample_191	GSE182649_series_matrix.txt.gz
+GSM5534182	Subject_24_AlcoholUseDisorder	GPL16791	Human postmortem ventral tegmental area	Sample_192	GSE182649_series_matrix.txt.gz
