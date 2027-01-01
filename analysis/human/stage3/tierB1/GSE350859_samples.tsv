@@ -1,0 +1,76 @@
+gsm	title	platform_id	source_name_ch1	description	matrix_file
+GSM10123565	S1, blood serum, Small EP, fraction 16, Control	GPL24676	blood serum	Library name: S1_BloodEV_f16	GSE350859_series_matrix.txt.gz
+GSM10123566	S1, blood serum, Small EP, fraction 20, Control	GPL24676	blood serum	Library name: S1_BloodEV_f20	GSE350859_series_matrix.txt.gz
+GSM10123567	S1, blood serum, Small EV, fraction 6, Control	GPL24676	blood serum	Library name: S1_BloodEV_f6	GSE350859_series_matrix.txt.gz
+GSM10123568	S1, blood serum, Small EV, fraction 7, Control	GPL24676	blood serum	Library name: S1_BloodEV_f7	GSE350859_series_matrix.txt.gz
+GSM10123569	S1, blood serum, Large EV, fraction N2, Control	GPL24676	blood serum	Library name: S1_BloodEV_fN2	GSE350859_series_matrix.txt.gz
+GSM10123571	S2, blood serum, Small EP, fraction 16, Alzheimer's disease	GPL24676	blood serum	Library name: S2_BloodEV_f16	GSE350859_series_matrix.txt.gz
+GSM10123572	S2, blood serum, Small EP, fraction 20, Alzheimer's disease	GPL24676	blood serum	Library name: S2_BloodEV_f20	GSE350859_series_matrix.txt.gz
+GSM10123573	S2, blood serum, Small EV, fraction 6, Alzheimer's disease	GPL24676	blood serum	Library name: S2_BloodEV_f6	GSE350859_series_matrix.txt.gz
+GSM10123574	S2, blood serum, Small EV, fraction 7, Alzheimer's disease	GPL24676	blood serum	Library name: S2_BloodEV_f7	GSE350859_series_matrix.txt.gz
+GSM10123575	S2, blood serum, Large EV, fraction N2, Alzheimer's disease	GPL24676	blood serum	Library name: S2_BloodEV_fN2	GSE350859_series_matrix.txt.gz
+GSM10123583	S4, blood serum, Small EP, fraction 16, Alzheimer's disease	GPL24676	blood serum	Library name: S4_BloodEV_f16	GSE350859_series_matrix.txt.gz
+GSM10123584	S4, blood serum, Small EP, fraction 19, Alzheimer's disease	GPL24676	blood serum	Library name: S4_BloodEV_f19	GSE350859_series_matrix.txt.gz
+GSM10123585	S4, blood serum, Small EV, fraction 6, Alzheimer's disease	GPL24676	blood serum	Library name: S4_BloodEV_f6	GSE350859_series_matrix.txt.gz
+GSM10123586	S4, blood serum, Small EV, fraction 7, Alzheimer's disease	GPL24676	blood serum	Library name: S4_BloodEV_f7	GSE350859_series_matrix.txt.gz
+GSM10123587	S4, blood serum, Large EV, fraction N2, Alzheimer's disease	GPL24676	blood serum	Library name: S4_BloodEV_fN2	GSE350859_series_matrix.txt.gz
+GSM10123594	S5, blood serum, Small EP, fraction 16, Alzheimer's disease	GPL24676	blood serum	Library name: S5_BloodEV_f16	GSE350859_series_matrix.txt.gz
+GSM10123595	S5, blood serum, Small EP, fraction 20, Alzheimer's disease	GPL24676	blood serum	Library name: S5_BloodEV_f20	GSE350859_series_matrix.txt.gz
+GSM10123596	S5, blood serum, Small EV, fraction 5, Alzheimer's disease	GPL24676	blood serum	Library name: S5_BloodEV_f5	GSE350859_series_matrix.txt.gz
+GSM10123597	S5, blood serum, Small EV, fraction 7, Alzheimer's disease	GPL24676	blood serum	Library name: S5_BloodEV_f7	GSE350859_series_matrix.txt.gz
+GSM10123598	S5, blood serum, Large EV, fraction N3, Alzheimer's disease	GPL24676	blood serum	Library name: S5_BloodEV_fN3	GSE350859_series_matrix.txt.gz
+GSM10123605	S6, blood serum, Small EP, fraction 16, Control	GPL24676	blood serum	Library name: S6_BloodEV_f16	GSE350859_series_matrix.txt.gz
+GSM10123606	S6, blood serum, Small EP, fraction 20, Control	GPL24676	blood serum	Library name: S6_BloodEV_f20	GSE350859_series_matrix.txt.gz
+GSM10123607	S6, blood serum, Small EV, fraction 6, Control	GPL24676	blood serum	Library name: S6_BloodEV_f6	GSE350859_series_matrix.txt.gz
+GSM10123608	S6, blood serum, Small EV, fraction 7, Control	GPL24676	blood serum	Library name: S6_BloodEV_f7	GSE350859_series_matrix.txt.gz
+GSM10123609	S6, blood serum, Large EV, fraction N2, Control	GPL24676	blood serum	Library name: S6_BloodEV_fN2	GSE350859_series_matrix.txt.gz
+GSM10123616	S8, blood serum, Small EP, fraction 16, Other (non-AD)	GPL24676	blood serum	Library name: S8_BloodEV_f16	GSE350859_series_matrix.txt.gz
+GSM10123617	S8, blood serum, Small EP, fraction 20, Other (non-AD)	GPL24676	blood serum	Library name: S8_BloodEV_f20	GSE350859_series_matrix.txt.gz
+GSM10123618	S8, blood serum, Small EV, fraction 6, Other (non-AD)	GPL24676	blood serum	Library name: S8_BloodEV_f6	GSE350859_series_matrix.txt.gz
+GSM10123619	S8, blood serum, Small EV, fraction 7, Other (non-AD)	GPL24676	blood serum	Library name: S8_BloodEV_f7	GSE350859_series_matrix.txt.gz
+GSM10123620	S8, blood serum, Large EV, fraction N2, Other (non-AD)	GPL24676	blood serum	Library name: S8_BloodEV_fN2	GSE350859_series_matrix.txt.gz
+GSM10123627	S9, blood serum, Small EP, fraction 16, Other (non-AD)	GPL24676	blood serum	Library name: S9_BloodEV_f16	GSE350859_series_matrix.txt.gz
+GSM10123628	S9, blood serum, Small EP, fraction 20, Other (non-AD)	GPL24676	blood serum	Library name: S9_BloodEV_f20	GSE350859_series_matrix.txt.gz
+GSM10123629	S9, blood serum, Small EV, fraction 6, Other (non-AD)	GPL24676	blood serum	Library name: S9_BloodEV_f6	GSE350859_series_matrix.txt.gz
+GSM10123630	S9, blood serum, Small EV, fraction 7, Other (non-AD)	GPL24676	blood serum	Library name: S9_BloodEV_f7	GSE350859_series_matrix.txt.gz
+GSM10123631	S9, blood serum, Large EV, fraction N2, Other (non-AD)	GPL24676	blood serum	Library name: S9_BloodEV_fN2	GSE350859_series_matrix.txt.gz
+GSM10123638	S10, blood serum, Small EP, fraction 16, Alzheimer's disease	GPL24676	blood serum	Library name: S10_BloodEV_f16	GSE350859_series_matrix.txt.gz
+GSM10123639	S10, blood serum, Small EP, fraction 20, Alzheimer's disease	GPL24676	blood serum	Library name: S10_BloodEV_f20	GSE350859_series_matrix.txt.gz
+GSM10123640	S10, blood serum, Small EV, fraction 6, Alzheimer's disease	GPL24676	blood serum	Library name: S10_BloodEV_f6	GSE350859_series_matrix.txt.gz
+GSM10123641	S10, blood serum, Small EV, fraction 7, Alzheimer's disease	GPL24676	blood serum	Library name: S10_BloodEV_f7	GSE350859_series_matrix.txt.gz
+GSM10123642	S10, blood serum, Large EV, fraction N3, Alzheimer's disease	GPL24676	blood serum	Library name: S10_BloodEV_fN3	GSE350859_series_matrix.txt.gz
+GSM10123649	S11, blood serum, Small EP, fraction 16, Control	GPL24676	blood serum	Library name: S11_BloodEV_f16	GSE350859_series_matrix.txt.gz
+GSM10123650	S11, blood serum, Small EP, fraction 20, Control	GPL24676	blood serum	Library name: S11_BloodEV_f20	GSE350859_series_matrix.txt.gz
+GSM10123651	S11, blood serum, Small EV, fraction 6, Control	GPL24676	blood serum	Library name: S11_BloodEV_f6	GSE350859_series_matrix.txt.gz
+GSM10123652	S11, blood serum, Small EV, fraction 7, Control	GPL24676	blood serum	Library name: S11_BloodEV_f7	GSE350859_series_matrix.txt.gz
+GSM10123653	S11, blood serum, Large EV, fraction N2, Control	GPL24676	blood serum	Library name: S11_BloodEV_fN2	GSE350859_series_matrix.txt.gz
+GSM10123660	S12, blood serum, Small EP, fraction 16, Other (non-AD)	GPL24676	blood serum	Library name: S12_BloodEV_f16	GSE350859_series_matrix.txt.gz
+GSM10123661	S12, blood serum, Small EP, fraction 20, Other (non-AD)	GPL24676	blood serum	Library name: S12_BloodEV_f20	GSE350859_series_matrix.txt.gz
+GSM10123662	S12, blood serum, Small EV, fraction 6, Other (non-AD)	GPL24676	blood serum	Library name: S12_BloodEV_f6	GSE350859_series_matrix.txt.gz
+GSM10123663	S12, blood serum, Small EV, fraction 7, Other (non-AD)	GPL24676	blood serum	Library name: S12_BloodEV_f7	GSE350859_series_matrix.txt.gz
+GSM10123664	S12, blood serum, Large EV, fraction N2, Other (non-AD)	GPL24676	blood serum	Library name: S12_BloodEV_fN2	GSE350859_series_matrix.txt.gz
+GSM10123665	S13, blood serum, Small EP, fraction 16, Control	GPL24676	blood serum	Library name: S13_BloodEV_f16	GSE350859_series_matrix.txt.gz
+GSM10123666	S13, blood serum, Small EP, fraction 20, Control	GPL24676	blood serum	Library name: S13_BloodEV_f20	GSE350859_series_matrix.txt.gz
+GSM10123667	S13, blood serum, Small EV, fraction 6, Control	GPL24676	blood serum	Library name: S13_BloodEV_f6	GSE350859_series_matrix.txt.gz
+GSM10123668	S13, blood serum, Small EV, fraction 7, Control	GPL24676	blood serum	Library name: S13_BloodEV_f7	GSE350859_series_matrix.txt.gz
+GSM10123669	S13, blood serum, Large EV, fraction N2, Control	GPL24676	blood serum	Library name: S13_BloodEV_fN2	GSE350859_series_matrix.txt.gz
+GSM10123670	S14, blood serum, Small EP, fraction 16, Control	GPL24676	blood serum	Library name: S14_BloodEV_f16	GSE350859_series_matrix.txt.gz
+GSM10123671	S14, blood serum, Small EP, fraction 20, Control	GPL24676	blood serum	Library name: S14_BloodEV_f20	GSE350859_series_matrix.txt.gz
+GSM10123672	S14, blood serum, Small EV, fraction 6, Control	GPL24676	blood serum	Library name: S14_BloodEV_f6	GSE350859_series_matrix.txt.gz
+GSM10123673	S14, blood serum, Small EV, fraction 7, Control	GPL24676	blood serum	Library name: S14_BloodEV_f7	GSE350859_series_matrix.txt.gz
+GSM10123674	S14, blood serum, Large EV, fraction N2, Control	GPL24676	blood serum	Library name: S14_BloodEV_fN2	GSE350859_series_matrix.txt.gz
+GSM10123675	S15, blood serum, Small EP, fraction 16, Control	GPL24676	blood serum	Library name: S15_BloodEV_f16	GSE350859_series_matrix.txt.gz
+GSM10123676	S15, blood serum, Small EP, fraction 20, Control	GPL24676	blood serum	Library name: S15_BloodEV_f20	GSE350859_series_matrix.txt.gz
+GSM10123677	S15, blood serum, Small EV, fraction 6, Control	GPL24676	blood serum	Library name: S15_BloodEV_f6	GSE350859_series_matrix.txt.gz
+GSM10123678	S15, blood serum, Small EV, fraction 7, Control	GPL24676	blood serum	Library name: S15_BloodEV_f7	GSE350859_series_matrix.txt.gz
+GSM10123679	S15, blood serum, Large EV, fraction N2, Control	GPL24676	blood serum	Library name: S15_BloodEV_fN2	GSE350859_series_matrix.txt.gz
+GSM10123685	S17, blood serum, Small EP, fraction 16, Alzheimer's disease	GPL24676	blood serum	Library name: S17_BloodEV_f16	GSE350859_series_matrix.txt.gz
+GSM10123686	S17, blood serum, Small EP, fraction 20, Alzheimer's disease	GPL24676	blood serum	Library name: S17_BloodEV_f20	GSE350859_series_matrix.txt.gz
+GSM10123687	S17, blood serum, Small EV, fraction 6, Alzheimer's disease	GPL24676	blood serum	Library name: S17_BloodEV_f6	GSE350859_series_matrix.txt.gz
+GSM10123688	S17, blood serum, Small EV, fraction 7, Alzheimer's disease	GPL24676	blood serum	Library name: S17_BloodEV_f7	GSE350859_series_matrix.txt.gz
+GSM10123689	S17, blood serum, Large EV, fraction N2, Alzheimer's disease	GPL24676	blood serum	Library name: S17_BloodEV_fN2	GSE350859_series_matrix.txt.gz
+GSM10123695	S18, blood serum, Small EP, fraction 16, Other (non-AD)	GPL24676	blood serum	Library name: S18_BloodEV_f16	GSE350859_series_matrix.txt.gz
+GSM10123696	S18, blood serum, Small EP, fraction 20, Other (non-AD)	GPL24676	blood serum	Library name: S18_BloodEV_f20	GSE350859_series_matrix.txt.gz
+GSM10123697	S18, blood serum, Small EV, fraction 6, Other (non-AD)	GPL24676	blood serum	Library name: S18_BloodEV_f6	GSE350859_series_matrix.txt.gz
+GSM10123698	S18, blood serum, Small EV, fraction 7, Other (non-AD)	GPL24676	blood serum	Library name: S18_BloodEV_f7	GSE350859_series_matrix.txt.gz
+GSM10123699	S18, blood serum, Large EV, fraction N2, Other (non-AD)	GPL24676	blood serum	Library name: S18_BloodEV_fN2	GSE350859_series_matrix.txt.gz
