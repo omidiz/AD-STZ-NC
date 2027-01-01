@@ -1,1 +1,12 @@
   get GSE237718_RAW.tar
+  get GSE237718_series_matrix.txt.gz
+GSE237718: 2 files
+GSE237718 method counts_persample (2027-01-01 15:42:32 UTC) 
+series matrix: 1 file(s), 56 samples; platforms GPL20301 
+RAW.tar: 56 files; types tar.gz 
+--- GSM7646113_GEX_1R.tar.gz (96.1 MB): first lines 
+  GEX_1R/ 
+Error in substr(x, 1, 400) : invalid multibyte string at '<91><d0>4<c2><cc><d4><f4><79><55>�n<fa><f3>R<ff><e4><eb><d5>z<bf>Y<<ae>]<b6>Z<e6><e5><97><f3><e2><fc><cf><ff><f8><e7><bf><d5><ff><f3><ff><fe><eb><9f><ff><fd><df><ff><fe><9f><ff><f1><ea>7<ed>j<b7><cd>V<8b>S<f1><c8>V<fb>b<9a>.<db>o<97><87>|<f1><ec>֧<cd>4U<be><da>/<97><87>Eq<df><e6><bb><d5><f2><f0><8f>̑<eb><cd><e9>ʓ.<b7>?<a4><b9>!]g<9b>ÿ|<c0>ڐ<ae><b6><db>eƪ<bb>U<be><da><e5><f6>[<f7><eb><dd>j<9b><cf>n<c5>M<b6><e6>;<cb>,[<af><fb><99><b7><db>t<9c><d9>֬<98><cb>8<a4><ed>a<bf><ca><fe><e1>v<be>ڭ<da><ce>Hjn)<db><ed>v<9b><9d><ee>|<bf>;<ba><df><ec><f7><cb><c5><fd>ڔ<cb>e<96><99><f3><d5>r<b5><dd>k<c1>uV<9a>wp<e6>^<9f><b8><de>l<97><fb><ec><e9>j<b9>M<f7><98>Hw<ac><b3><8c><cf>|<af>꾓<8b>ޮH'
+Calls: peek -> say -> paste0 -> substr
+In addition: There were 43 warnings (use warnings() to see them)
+Execution halted

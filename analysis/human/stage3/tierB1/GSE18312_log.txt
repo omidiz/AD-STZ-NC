@@ -2,3 +2,17 @@ GSE18312 method affy_rma (2027-01-01 15:40:06 UTC)
 series matrix: 1 file(s), 30 samples; platforms GPL5175 
 RAW.tar: 30 files; types CEL.gz 
 CEL array types: HuEx-1_0-st-v2 30 
+HuEx-1_0-st-v2: RMA 22011 probe sets x 30 arrays 
+v the series-matrix values: 30 samples, 21980 features; Spearman r median 0.988, min 0.941; samples with r < 0.5: 0 
+GPL5175: symbols from column 'gene_assignment' (33475 of 316919 rows) 
+features with a symbol: 17634 of 22011 
+features finite in every sample: 22011 of 22011 
+no XIST probe: sex from the Y genes alone (2 clusters); separation 21.7 pooled SD 
+sex check: metadata sex for 30 samples; mismatches 0 
+PCA on the 2000 most variable features (label-free): variance explained PC1-5 27.8 8.4 6.1 4.7 4.5 % 
+correlation outliers (flag only, no removal): 1 
+panel blood: genes found 4; median score -0.01 
+panel brain: genes found 7; median score 0.02 
+panel choroid_plexus: genes found 8; median score -0.15 
+panel ieg: genes found 10; median score -0.13 
+written: 22011 features x 30 samples (log2) 
