@@ -40,3 +40,7 @@ Reading in : /kaggle/temp/p3_raw/GSE138974__CD8/untar/GSM4125484_15177_720_F001C
 Reading in : /kaggle/temp/p3_raw/GSE138974__CD8/untar/GSM4125485_15178_720_F002CD8_Rep_2_HTA-2_0_.CEL.gz
 Reading in : /kaggle/temp/p3_raw/GSE138974__CD8/untar/GSM4125486_15179_720_F003CD8_Rep_3_HTA-2_0_.CEL.gz
 Reading in : /kaggle/temp/p3_raw/GSE138974__CD8/untar/GSM4125487_15180_720_F005CD8_Rep_4_HTA-2_0_.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE138974__CD8/untar/GSM4125488_15181_720_F007CD8_Rep_5_HTA-2_0_.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE138974__CD8/untar/GSM4125489_15182_720_F014CD8_Rep_6_HTA-2_0_.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE138974__CD8/untar/GSM4125490_15183_720_F015CD8_Rep_7_HTA-2_0_.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE138974__CD8/untar/GSM4125491_15184_720_F016CD8_Rep_8_HTA-2_0_.CEL.gz
