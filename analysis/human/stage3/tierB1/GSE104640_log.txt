@@ -8,3 +8,4 @@ file columns: 497; id column 'ID_REF'; numeric 496 (detection 248, values 248)
 rows with missing values dropped: 131 of 47323 
 neqc (normexp with detection p-values, quantile, log2) 
 columns matched to GSM: 248 of 248 
+v the series-matrix values: 248 samples, 47192 features; Spearman r median 0.832, min 0.751; samples with r < 0.5: 0 
