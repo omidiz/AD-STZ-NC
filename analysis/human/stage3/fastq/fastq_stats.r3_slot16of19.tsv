@@ -1,2 +1,3 @@
 record	sample	runs	source	num_processed	num_mapped	percent_mapped	library_type	status	utc
 GSE104704	GSM2806235	SRR6145436	sra	38019285	20667383	54.36	SR	done	2027-01-01 13:35
+GSE104704	GSM2806221	SRR6145422	sra	36817470	17795882	48.34	SR	done	2027-01-01 14:05
