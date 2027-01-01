@@ -1,0 +1,5 @@
+  get GSE171936_nac_rnaseq_salmon_dge_gene_data_counts_filters.csv.gz
+  get GSE171936_series_matrix.txt.gz
+GSE171936: 2 files
+GSE171936 method counts (2027-01-01 16:16:52 UTC) 
+series matrix: 1 file(s), 223 samples; platforms GPL21290 
