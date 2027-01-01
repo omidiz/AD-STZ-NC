@@ -15,3 +15,14 @@ FLAG NO-DETECTION: no detection p-values and no control probes in the file: neqc
 columns matched to GSM: 45 of 45 
 sample filter: 45 of 45 samples kept 
 series matrix holds no value table (or not used) 
+no symbols from org.Hs.eg.db (SYMBOL) 
+features with a symbol: 0 of 2576 
+features finite in every sample: 2576 of 2576 
+sex check: metadata sex for 45 samples; mismatches 0 
+PCA on the 2000 most variable features (label-free): variance explained PC1-5 12.7 8.3 5.9 4.4 4.1 % 
+correlation outliers (flag only, no removal): 2 
+panel blood: genes found 0; median score NA 
+panel brain: genes found 0; median score NA 
+panel choroid_plexus: genes found 0; median score NA 
+panel ieg: genes found 0; median score NA 
+written: 2576 features x 45 samples (log2) 
