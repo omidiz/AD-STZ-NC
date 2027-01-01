@@ -1,0 +1,16 @@
+GSE39400 method series (2027-01-01 16:13:41 UTC) 
+series matrix: 1 file(s), 39 samples; platforms GPL4133 
+rows with missing values dropped: 465 of 41000 
+FLAG PROCESSED: the series-matrix values (log scale, kept as they are); normalisation as deposited by the authors 
+series matrix holds no value table (or not used) 
+GPL4133: symbols from column 'GENE_SYMBOL' (32696 of 45220 rows) 
+features with a symbol: 30020 of 40535 
+features finite in every sample: 40535 of 40535 
+sex check: metadata sex for 0 samples; mismatches 0 
+PCA on the 2000 most variable features (label-free): variance explained PC1-5 49 8.3 4.9 3.8 3.1 % 
+correlation outliers (flag only, no removal): 0 
+panel blood: genes found 9; median score -0.03 
+panel brain: genes found 13; median score 0 
+panel choroid_plexus: genes found 9; median score 0.01 
+panel ieg: genes found 12; median score -0.09 
+written: 40535 features x 39 samples (log2) 
