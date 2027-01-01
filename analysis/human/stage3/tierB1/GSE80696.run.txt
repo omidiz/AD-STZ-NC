@@ -5,3 +5,14 @@ series matrix: 1 file(s), 26 samples; platforms GPL15314
 FLAG PROCESSED: the series-matrix values (log scale, kept as they are); normalisation as deposited by the authors 
 series matrix holds no value table (or not used) 
 GPL15314: no symbol column (ID, SPOT_ID, CONTROL_TYPE, ENSEMBL_ID, ACCESSION_STRING, CHROMOSOMAL_LOCATION, SPOT_ID, SEQUENCE) 
+no symbols from org.Hs.eg.db (SYMBOL) 
+features with a symbol: 0 of 16112 
+features finite in every sample: 16112 of 16112 
+sex check: metadata sex for 26 samples; mismatches 0 
+PCA on the 2000 most variable features (label-free): variance explained PC1-5 57.7 16.3 7.8 4.2 3.1 % 
+correlation outliers (flag only, no removal): 0 
+panel blood: genes found 0; median score NA 
+panel brain: genes found 0; median score NA 
+panel choroid_plexus: genes found 0; median score NA 
+panel ieg: genes found 0; median score NA 
+written: 16112 features x 26 samples (log2) 

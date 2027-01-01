@@ -1,1 +1,3 @@
 GSE180722__FC method affy_rma (2027-01-01 16:13:35 UTC) 
+series matrix: 1 file(s), 96 samples; platforms GPL23126 
+sample filter 'gsmfile=analysis/human/stage3/tierB1/cells/GSE180722__FC.txt': 16 of 96 samples of the series 

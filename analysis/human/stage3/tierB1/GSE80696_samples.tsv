@@ -1,0 +1,27 @@
+gsm	title	platform_id	source_name_ch1	description	matrix_file
+GSM2133638	nuc_acc_fem_low_loneliness 1	GPL15314	nucleus accumbens	mRNA expression	GSE80696_series_matrix.txt.gz
+GSM2133639	nuc_acc_fem_low_loneliness 2	GPL15314	nucleus accumbens	mRNA expression	GSE80696_series_matrix.txt.gz
+GSM2133640	nuc_acc_fem_high_loneliness 3	GPL15314	nucleus accumbens	mRNA expression	GSE80696_series_matrix.txt.gz
+GSM2133641	nuc_acc_fem_high_loneliness 4	GPL15314	nucleus accumbens	mRNA expression	GSE80696_series_matrix.txt.gz
+GSM2133642	nuc_acc_fem_high_loneliness 5	GPL15314	nucleus accumbens	mRNA expression	GSE80696_series_matrix.txt.gz
+GSM2133643	nuc_acc_fem_low_loneliness 6	GPL15314	nucleus accumbens	mRNA expression	GSE80696_series_matrix.txt.gz
+GSM2133644	nuc_acc_fem_high_loneliness 7	GPL15314	nucleus accumbens	mRNA expression	GSE80696_series_matrix.txt.gz
+GSM2133645	nuc_acc_fem_low_loneliness 8	GPL15314	nucleus accumbens	mRNA expression	GSE80696_series_matrix.txt.gz
+GSM2133646	nuc_acc_fem_low_loneliness 9	GPL15314	nucleus accumbens	mRNA expression	GSE80696_series_matrix.txt.gz
+GSM2133647	nuc_acc_fem_low_loneliness 10	GPL15314	nucleus accumbens	mRNA expression	GSE80696_series_matrix.txt.gz
+GSM2133648	nuc_acc_fem_high_loneliness 11	GPL15314	nucleus accumbens	mRNA expression	GSE80696_series_matrix.txt.gz
+GSM2133649	nuc_acc_fem_high_loneliness 12	GPL15314	nucleus accumbens	mRNA expression	GSE80696_series_matrix.txt.gz
+GSM2133650	nuc_acc_fem_low_loneliness 13	GPL15314	nucleus accumbens	mRNA expression	GSE80696_series_matrix.txt.gz
+GSM2133651	nuc_acc_male_low_loneliness 14	GPL15314	nucleus accumbens	mRNA expression	GSE80696_series_matrix.txt.gz
+GSM2133652	nuc_acc_male_low_loneliness 15	GPL15314	nucleus accumbens	mRNA expression	GSE80696_series_matrix.txt.gz
+GSM2133653	nuc_acc_male_high_loneliness 16	GPL15314	nucleus accumbens	mRNA expression	GSE80696_series_matrix.txt.gz
+GSM2133654	nuc_acc_male_high_loneliness 17	GPL15314	nucleus accumbens	mRNA expression	GSE80696_series_matrix.txt.gz
+GSM2133655	nuc_acc_male_high_loneliness 18	GPL15314	nucleus accumbens	mRNA expression	GSE80696_series_matrix.txt.gz
+GSM2133656	nuc_acc_male_high_loneliness 19	GPL15314	nucleus accumbens	mRNA expression	GSE80696_series_matrix.txt.gz
+GSM2133657	nuc_acc_male_low_loneliness 20	GPL15314	nucleus accumbens	mRNA expression	GSE80696_series_matrix.txt.gz
+GSM2133658	nuc_acc_male_low_loneliness 21	GPL15314	nucleus accumbens	mRNA expression	GSE80696_series_matrix.txt.gz
+GSM2133659	nuc_acc_male_high_loneliness 22	GPL15314	nucleus accumbens	mRNA expression	GSE80696_series_matrix.txt.gz
+GSM2133660	nuc_acc_male_low_loneliness 23	GPL15314	nucleus accumbens	mRNA expression	GSE80696_series_matrix.txt.gz
+GSM2133661	nuc_acc_male_low_loneliness 24	GPL15314	nucleus accumbens	mRNA expression	GSE80696_series_matrix.txt.gz
+GSM2133662	nuc_acc_male_high_loneliness 25	GPL15314	nucleus accumbens	mRNA expression	GSE80696_series_matrix.txt.gz
+GSM2133663	nuc_acc_male_high_loneliness 26	GPL15314	nucleus accumbens	mRNA expression	GSE80696_series_matrix.txt.gz
