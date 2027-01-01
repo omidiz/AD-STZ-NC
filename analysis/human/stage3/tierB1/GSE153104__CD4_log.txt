@@ -12,3 +12,5 @@ author counts kept as counts
 columns matched to GSM: 55 of 55 
 sample filter: 55 of 55 samples kept 
 series matrix holds no value table (or not used) 
+features with a symbol: 25901 of 39284 
+features finite in every sample: 39284 of 39284 

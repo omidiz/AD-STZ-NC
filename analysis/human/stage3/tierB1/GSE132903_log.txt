@@ -6,3 +6,5 @@ series matrix: 1 file(s), 195 samples; platforms GPL10558
   "# Values that should be disregarded may either be left blank or labeled as ""null""."																																																																																																																																																																																																			 
 skipped 2 comment or blank line(s) 
 file columns: 196; id column '# Values that should be disregarded may either be left blank or labeled as ""null"".'; numeric 194 (detection 0, values 194) 
+rows with missing values dropped: 1 of 42180 
+FLAG PROCESSED-LOG: values are on a log scale already (min -33.5, max 23354.6): not logged again 
