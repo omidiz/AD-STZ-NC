@@ -9,3 +9,13 @@ rows with missing values dropped: 131 of 47323
 neqc (normexp with detection p-values, quantile, log2) 
 columns matched to GSM: 248 of 248 
 v the series-matrix values: 248 samples, 47192 features; Spearman r median 0.832, min 0.751; samples with r < 0.5: 0 
+GPL10558: symbols from column 'ILMN_Gene' (47323 of 48107 rows) 
+features with a symbol: 47192 of 47192 
+features finite in every sample: 47192 of 47192 
+sex check: metadata sex for 248 samples; mismatches 135 
+PCA on the 2000 most variable features (label-free): variance explained PC1-5 35.6 16.1 6.3 4.5 3.5 % 
+correlation outliers (flag only, no removal): 0 
+panel blood: genes found 11; median score 0.03 
+panel brain: genes found 12; median score -0.03 
+panel choroid_plexus: genes found 16; median score -0.03 
+panel ieg: genes found 13; median score 0.04 
