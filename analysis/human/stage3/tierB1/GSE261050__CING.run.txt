@@ -15,3 +15,4 @@ author counts kept as counts
 columns matched to GSM: 45 of 45 
 sample filter: 45 of 45 samples kept 
 series matrix holds no value table (or not used) 
+features with a symbol: 29440 of 47826 

@@ -1,0 +1,7 @@
+  get GSE119533_McHale_Nanostring_Raw_Data.xlsx
+  get GSE119533_series_matrix.txt.gz
+GSE119533: 2 files
+GSE119533 method inspect (2027-01-01 16:12:39 UTC) 
+series matrix: 1 file(s), 96 samples; platforms GPL25533 
+--- GSE119533_McHale_Nanostring_Raw_Data.xlsx (0 MB): Excel file 
+no matrix (inspect) 
