@@ -1,1 +1,77 @@
   get GSE132607_RAW.tar
+GSE132607 method affy_rma (2027-01-01 16:17:49 UTC) 
+series matrix: 1 file(s), 276 samples; platforms GPL15207 
+RAW.tar: 276 files; types 1.COMET.22.PrimeView.NL.100113.CEL.gz 10.25.FU1.PrimeView.NL.100113.CEL.gz 10.COMET.3.FU2.PrimeView.011713.CEL.gz 100.COMET.79b.PrimeView.0928.12.CEL.gz 101.COMET.79.FU1.PrimeView.0928.12.CEL.gz 102.COMET.79.FU2.PrimeView.0928.12.CEL.gz 103.COMET.79.FU3.PrimeView.0928.12.CEL.gz 104.COMET.81b.PrimeView.100212.CEL.gz 105.COMET.81.FU1.PrimeView.100212.CEL.gz 106.COMET.81.FU2.PrimeView.100212.CEL.gz 107.COMET.81.FU3.PrimeView.100212.CEL.gz 108.COMET.84.PrimeView.100512.CEL.gz 109.COMET.84.FU1.PrimeView.100512.CEL.gz 11.25.FU2.PrimeView.NL.100113.CEL.gz 110.COMET.84.FU2.PrimeView.100512.CEL.gz 111.COMET.84.FU3.PrimeView.100512.CEL.gz 112.COMET.89.PrimeView.100912.CEL.gz 113.COMET.89.FU1.PrimeView.100912.CEL.gz 114.COMET.89.FU2.PrimeView.100912.CEL.gz 115.COMET.89.FU3.PrimeView.100912.CEL.gz 116.COMET.91.PrimeView.100912.CEL.gz 117.COMET.91.FU1.PrimeView.100912.CEL.gz 118.COMET.91.FU2.PrimeView.100912.CEL.gz 119.COMET.91.FU3.PrimeView.100912.CEL.gz 12.25.FU3.PrimeView.NL.100113.CEL.gz 12.COMET.4.PrimeView.011713.CEL.gz 121.COMET.95.PrimeView.101212.CEL.gz 122.COMET.95.FU1.PrimeView.101612.CEL.gz 123.COMET.95.FU2.PrimeView.101612.CEL.gz 124.COMET.95.FU3.PrimeView.101612.CEL.gz 125.COMET.97.PrimeView.101212.CEL.gz 126.COMET.97.FU1.PrimeView.101212.CEL.gz 127.COMET.97.FU2.PrimeView.101212.CEL.gz 128.COMET.97.FU3.PrimeView.101212.CEL.gz 129.COMET.98.PrimeView.101212.CEL.gz 13.COMET.4.FU1.PrimeView.011713.CEL.gz 13.COMET.51.PrimeView.NL.100113.CEL.gz 130.COMET.98.FU1.PrimeView.101212.CEL.gz 131.COMET.98.FU2.PrimeView.101212.CEL.gz 132.COMET.98.FU3.PrimeView.101212.CEL.gz 133.COMET.99.PrimeView.102612.CEL.gz 134.COMET.99.FU1.PrimeView.102612.CEL.gz 135.COMET.99.FU2.PrimeView.102612.CEL.gz 136.COMET.99.FU3.PrimeView.102612.CEL.gz 137.COMET.100.PrimeView.101612.CEL.gz 138.COMET.100.FU1.PrimeView.101612.CEL.gz 139.COMET.100.FU2.PrimeView.101612.CEL.gz 14.51.FU1.PrimeView.NL.100113.CEL.gz 14.COMET.4.FU2.PrimeView.011713.CEL.gz 140.COMET.100.FU3.PrimeView.101612.CEL.gz 141.COMET.101.PrimeView.101612.CEL.gz 142.COMET.101.FU1.PrimeView.101812.CEL.gz 143.COMET.101.FU2.PrimeView.101812.CEL.gz 144.COMET.102.PrimeView.101812.CEL.gz 145.COMET.102.FU1.PrimeView.101812.CEL.gz 146.COMET.102.FU2.PrimeView.101812.CEL.gz 147.COMET.102.FU3.PrimeView.101812.CEL.gz 148.COMET.105.PrimeView.101812.CEL.gz 149.COMET.105.FU1.PrimeView.101812.CEL.gz 15.51.FU2.PrimeView.NL.100113.CEL.gz 15.COMET.4.FU3.PrimeView.011713.CEL.gz 150.COMET.105.FU2.PrimeView.101812.CEL.gz 16.51.FU3.PrimeView.NL.100113.CEL.gz 16.COMET.5.PrimeView.091912.CEL.gz 17.COMET.5.FU1.PrimeView.091912.CEL.gz 17.COMET.53.PrimeView.NL.100113.CEL.gz 18.53.FU1.PrimeView.NL.100113.CEL.gz 18.COMET.5.FU2.PrimeView.091912.CEL.gz 19.53.FU2.PrimeView.NL.100113.CEL.gz 19.COMET.9.PrimeView.091912.CEL.gz 2.22b.FU1.PrimeView.NL.100113.CEL.gz 20.53.FU3.PrimeView.NL.100113.CEL.gz 20.COMET.9.FU1.PrimeView.091912.CEL.gz 21.COMET.57b.PrimeView.NL.100113.CEL.gz 21.COMET.9.FU2.PrimeView.091912.CEL.gz 22.57.FU1.PrimeView.NL.100113.CEL.gz 22.COMET.11.PrimeView.092112.CEL.gz 23.57.FU3.PrimeView.NL.100113.CEL.gz 23.COMET.11.FU1.PrimeView.092112.CEL.gz 24.COMET.11.FU2.PrimeView.092112.CEL.gz 25.COMET.11.FU3.PrimeView.092112.CEL.gz 26.COMET.13.PrimeView.092112.CEL.gz 27.COMET.13.FU1.PrimeView.092112.CEL.gz 28.COMET.13.FU2.PrimeView.092112.CEL.gz 29.COMET.13.FU3.PrimeView.092112.CEL.gz 3.22.FU2.PrimeView.NL.100113.CEL.gz 30.COMET.16b.PrimeView.0928.12.CEL.gz 31.COMET.16.FU1.PrimeView.0928.12.CEL.gz 32.COMET.16.FU2.PrimeView.0928.12.CEL.gz 33.COMET.16.FU3.PrimeView.0928.12.CEL.gz 34.COMET.18.PrimeView.100212.CEL.gz 35.COMET.18.FU1.PrimeView.100212.CEL.gz 36.COMET.18.FU2.PrimeView.100212.CEL.gz 37.COMET.18.FU3.PrimeView.100212.CEL.gz 4.22.FU3.PrimeView.NL.100113.CEL.gz 43.COMET.40.PrimeView.100512.CEL.gz 44.COMET.40.FU1.PrimeView.100512.CEL.gz 45.COMET.40.FU3.PrimeView.100512.CEL.gz 49.COMET.54.PrimeView.020113.CEL.gz 5.COMET.23.PrimeView.NL.100113.CEL.gz 50.COMET.54.FU1.PrimeView.020113.CEL.gz 51.COMET.54.FU2.PrimeView.020113.CEL.gz 52.COMET.54.FU3.PrimeView.020113.CEL.gz 53.COMET.55.PrimeView.101212.CEL.gz 54.COMET.55.FU1.PrimeView.101212.CEL.gz 55.COMET.55.FU2.PrimeView.101212.CEL.gz 56.COMET.55.FU3.PrimeView.101212.CEL.gz 57.COMET.58b.PrimeView.100912.CEL.gz 58.COMET.58.FU1.PrimeView.100912.CEL.gz 59.COMET.58.FU2.PrimeView.100912.CEL.gz 6.23.FU1.PrimeView.NL.100113.CEL.gz 60.COMET.58.FU3.PrimeView.100912.CEL.gz 61.COMET.59.PrimeView.100912.CEL.gz 62.COMET.59.FU1.PrimeView.101212.CEL.gz 63.COMET.59.FU2.PrimeView.100912.CEL.gz 64.COMET.59.FU3.PrimeView.101212.CEL.gz 65.COMET.61b.PrimeView.101612.CEL.gz 66.COMET.61.FU1.PrimeView.101612.CEL.gz 67.COMET.61.FU2.PrimeView.101612.CEL.gz 68.COMET.61.FU3.PrimeView.101612.CEL.gz 69.COMET.62.PrimeView.020113.CEL.gz 7.23.FU2.PrimeView.NL.100113.CEL.gz 70.COMET.62.FU1.PrimeView.020113.CEL.gz 71.62.FU2.PrimeView.NL.093013.CEL.gz 72.COMET.64b.PrimeView.101612.CEL.gz 73.COMET.64.FU1.PrimeView.101612.CEL.gz 74.COMET.64.FU2.PrimeView.101612.CEL.gz 75.COMET.64.FU3.PrimeView.101612.CEL.gz 76.COMET.67b.PrimeView.091312.CEL.gz 77.COMET.67.Fu1.PrimeView.091312.CEL.gz 78.COMET.67.FU2.PrimeView.091312.CEL.gz 79.COMET.67.FU3.PrimeView.091312.CEL.gz 8.23.FU3.PrimeView.NL.100113.CEL.gz 8.COMET.3.PrimeView.011713.CEL.gz 80.COMET.71.PrimeView.091312.CEL.gz 81.COMET.71.FU1.PrimeView.091312.CEL.gz 82.COMET.71.FU2.PrimeView.091312.CEL.gz 83.COMET.71.FU3.PrimeView.091312.CEL.gz 84.COMET.72.PrimeView.011713.CEL.gz 85.COMET.72.FU1.PrimeView.011713.CEL.gz 86.COMET.72.FU2.PrimeView.011713.CEL.gz 87.COMET.72.FU3.PrimeView.011713.CEL.gz 9.COMET.25.PrimeView.NL.100113.CEL.gz 9.COMET.3.FU1.PrimeView.011713.CEL.gz 92.COMET.74.PrimeView.092112.CEL.gz 93.COMET.74.FU1.PrimeView.092112.CEL.gz 94.COMET.74.FU2.PrimeView.092112.CEL.gz 95.COMET.74.FU3.PrimeView.092112.CEL.gz 96.COMET.75.PrimeView.0928.12.CEL.gz 97.COMET.75.FU1.PrimeView.0928.12.CEL.gz 98.COMET.75.FU2.PrimeView.0928.12.CEL.gz 99.COMET.75.FU3.PrimeView.0928.12.CEL.gz B1.COMET.19.PrimeView.071913.CEL.gz B10.F1.48.PrimeView.071913.CEL.gz B11.F1.49.PrimeView.071913.CEL.gz B12.F1.50.PrimeView.071913.CEL.gz B13.F2.19.PrimeView.071913.CEL.gz B14.F2.21.PrimeView.071913.CEL.gz B15.F2.48.PrimeView.071913.CEL.gz B16.F2.49.PrimeView.071913.CEL.gz B17.F2.50.PrimeView.071913.CEL.gz B18.F3.19.PrimeView.071913.CEL.gz B19.F3.20.PrimeView.071913.CEL.gz B2.20B.PrimeView.071913.CEL.gz B20.F3.21.PrimeView.071913.CEL.gz B21.F3.48.PrimeView.071913.CEL.gz B22.F3.49.PrimeView.071913.CEL.gz B23.FU3.50.PrimeView.071913.CEL.gz B3.COMET.21C.PrimeView.071913.CEL.gz B4.48.PrimeView.071913.CEL.gz B5.49.PrimeView.071913.CEL.gz B6.50B.PrimeView.071913.CEL.gz B7.F1.19.PrimeView.071913.CEL.gz B8.F1.20.PrimeView.071913.CEL.gz B9.F1.21.PrimeView.071913.CEL.gz C1.COMET.30.PrimeView.080213.CEL.gz C10b.F1.69.PrimeView.080213.CEL.gz C11b.F1.82.PrimeView.080213.CEL.gz C12b.F1.83.PrimeView.080213.CEL.gz C13.F2.30.PrimeView.080213.CEL.gz C14.F2.32.PrimeView.080213.CEL.gz C15.F2.35.PrimeView.080213.CEL.gz C16b.F2.69.PrimeView.080213.CEL.gz C17b.F2.83b.PrimeView.080213.CEL.gz C18.F3.30.PrimeView.080213.CEL.gz C19.F3.32.PrimeView.080213.CEL.gz C2.COMET.32.PrimeView.080213.CEL.gz C20.F3.35.PrimeView.080213.CEL.gz C21b.F3.69.PrimeView.080213.CEL.gz C22b.F3.82.PrimeView.080213.CEL.gz C3.COMET.35.PrimeView.080213.CEL.gz C4b.COMET.69.PrimeView.080213.CEL.gz C5b.COMET.82.PrimeView.080213.CEL.gz C6b.COMET.83B.PrimeView.080213.CEL.gz C7.F1.30.PrimeView.080213.CEL.gz C8.F1.32.PrimeView.080213.CEL.gz C9.F1.35.PrimeView.080213.CEL.gz catchup.86.FU1.PrimeView.NL.100113.CEL.gz Comet.12.FU2.PrimeView.022013.CEL.gz Comet.12.FU3.PrimeView.022013.CEL.gz Comet.12.PrimeView.021513.CEL.gz Comet.12b.FU1.PrimeView.021513.CEL.gz Comet.45.FU1.PrimeView.021513.CEL.gz Comet.45.FU2.PrimeView.022013.CEL.gz Comet.45.FU3.PrimeView.022013.CEL.gz Comet.45.PrimeView.021513.CEL.gz Comet.46.FU1.PrimeView.021513.CEL.gz Comet.46.FU2.PrimeView.022013.CEL.gz Comet.46.FU3.PrimeView.022013.CEL.gz Comet.46.PrimeView.021513.CEL.gz Comet.47.FU1.PrimeView.021513.CEL.gz Comet.47.FU2.PrimeView.022013.CEL.gz Comet.47.FU3.PrimeView.022013.CEL.gz Comet.47.PrimeView.021513.CEL.gz Comet.6.FU1.PrimeView.021513.CEL.gz Comet.6.FU2.PrimeView.022013.CEL.gz Comet.6.FU3.PrimeView.022013.CEL.gz Comet.6.PrimeView.021513.CEL.gz Comet.8.FU1.PrimeView.021513.CEL.gz Comet.8.FU3.PrimeView.022013.CEL.gz Comet.8.PrimeView.021513.CEL.gz D02.COMET.27.PrimeView.082013.CEL.gz D03.COMET.29.PrimeView.082013.CEL.gz D04.COMET.60.PrimeView.082013.CEL.gz D06.COMET.66.PrimeView.082013.CEL.gz D07.COMET.68b.PrimeView.082013.CEL.gz D09.F1.27.PrimeView.082013.CEL.gz D10.F1.29.PrimeView.082013.CEL.gz D11.F1.60.PrimeView.082013.CEL.gz D13.F1.65.PrimeView.082013.CEL.gz D14.F1.66.PrimeView.082013.CEL.gz D15.F1.68.PrimeView.082013.CEL.gz D16.F2.29.PrimeView.082013.CEL.gz D17.F2.60.PrimeView.082013.CEL.gz D18.F2.65.PrimeView.082013.CEL.gz D19.F2.66b.PrimeView.082013.CEL.gz D21.F3.27.PrimeView.082013.CEL.gz D22.F3.60.PrimeView.082013.CEL.gz D23.F3.65.PrimeView.082013.CEL.gz D24.F3.68.PrimeView.082013.CEL.gz E02.COMET.37.PrimeView.082213.CEL.gz E03.COMET.38.PrimeView.082213.CEL.gz E04.COMET.85.PrimeView.082213.CEL.gz E05.COMET.86c.PrimeView.082213.CEL.gz E06.COMET.88.CEL.gz E08.F1.37.PrimeView.082213.CEL.gz E09.F1.38.PrimeView.082213.CEL.gz E10.F1.88b.PrimeView.082213.CEL.gz E12.F2.37.PrimeView.082213.CEL.gz E13.F2.38.PrimeView.082213.CEL.gz E14.F2.85.PrimeView.082213.CEL.gz E15.F2.86.PrimeView.082213.CEL.gz E16.F2.88.PrimeView.082213.CEL.gz E18.F3.37.PrimeView.082213.CEL.gz E19.F3.38.PrimeView.082213.CEL.gz E20.F3.85.PrimeView.082213.CEL.gz F01.COMET.39.CEL.gz F02.COMET.43c.CEL.gz F03.COMET.44.CEL.gz F04.COMET.104.CEL.gz F05.COMET.106.CEL.gz F06.COMET.107.CEL.gz F07.F1.39.CEL.gz F08.F1.43.CEL.gz F09.F1.44.CEL.gz F10.F1.104.CEL.gz F11.F1.106.CEL.gz F12.F1.107.CEL.gz F13.F2.39.CEL.gz F14.F2.43.CEL.gz F15.F2.44.CEL.gz F16.F2.104.CEL.gz F17.F2.106b.CEL.gz F18.F2.107.CEL.gz F19.F3.104.CEL.gz F20.F3.106.CEL.gz 
+CEL array types: PrimeView 276 
+Bioconductor version 3.20 (BiocManager 1.30.27), R 4.4.3 (2025-02-28)
+Installing package(s) 'pd.primeview'
+Bioconductor version 3.20 (BiocManager 1.30.27), R 4.4.3 (2025-02-28)
+Installing package(s) 'affy'
+trying URL 'https://bioconductor.org/packages/3.20/bioc/src/contrib/affy_1.84.0.tar.gz'
+Content type 'application/gzip' length 1770606 bytes (1.7 MB)
+==================================================
+downloaded 1.7 MB
+
+* installing *source* package ‘affy’ ...
+** package ‘affy’ successfully unpacked and MD5 sums checked
+** using staged installation
+creating cache ./config.cache
+checking how to run the C preprocessor... /lib/cpp
+checking for main in -lz... no
+updating cache ./config.cache
+creating ./config.status
+creating src/Makevars
+** libs
+sh: 1: x86_64-conda-linux-gnu-cc: not found
+x86_64-conda-linux-gnu-cc -I"/kaggle/temp/mm/root/envs/p3/lib/R/include" -DNDEBUG  -I'/kaggle/temp/mm/root/envs/p3/lib/R/library/preprocessCore/include' -DNDEBUG -D_FORTIFY_SOURCE=2 -O2 -isystem /kaggle/temp/mm/root/envs/p3/include -I/kaggle/temp/mm/root/envs/p3/include -Wl,-rpath-link,/kaggle/temp/mm/root/envs/p3/lib   -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -isystem /kaggle/temp/mm/root/envs/p3/include -fdebug-prefix-map=/home/conda/feedstock_root/build_artifacts/r-base-split_1766426077784/work=/usr/local/src/conda/r-base-4.4.3 -fdebug-prefix-map=/kaggle/temp/mm/root/envs/p3=/usr/local/src/conda-prefix -fpic  -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -isystem /kaggle/temp/mm/root/envs/p3/include -fdebug-prefix-map=/home/conda/feedstock_root/build_artifacts/r-base-split_1766426077784/work=/usr/local/src/conda/r-base-4.4.3 -fdebug-prefix-map=/kaggle/temp/mm/root/envs/p3=/usr/local/src/conda-prefix  -c chipbackground.c -o chipbackground.o
+/bin/sh: 1: x86_64-conda-linux-gnu-cc: not found
+make: *** [/kaggle/temp/mm/root/envs/p3/lib/R/etc/Makeconf:197: chipbackground.o] Error 127
+ERROR: compilation failed for package ‘affy’
+* removing ‘/kaggle/temp/mm/root/envs/p3/lib/R/library/affy’
+
+The downloaded source packages are in
+	‘/tmp/Rtmp4mEfUC/downloaded_packages’
+Updating HTML index of packages in '.Library'
+Making 'packages.html' ... done
+Bioconductor version 3.20 (BiocManager 1.30.27), R 4.4.3 (2025-02-28)
+Installing package(s) 'primeviewcdf'
+trying URL 'https://bioconductor.org/packages/3.20/data/annotation/src/contrib/primeviewcdf_2.18.0.tar.gz'
+Content type 'application/gzip' length 2698045 bytes (2.6 MB)
+==================================================
+downloaded 2.6 MB
+
+* installing *source* package ‘primeviewcdf’ ...
+** using staged installation
+** R
+** data
+** byte-compile and prepare package for lazy loading
+Warning: replacing previous import ‘AnnotationDbi::tail’ by ‘utils::tail’ when loading ‘primeviewcdf’
+Warning: replacing previous import ‘AnnotationDbi::head’ by ‘utils::head’ when loading ‘primeviewcdf’
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+Warning: replacing previous import ‘AnnotationDbi::tail’ by ‘utils::tail’ when loading ‘primeviewcdf’
+Warning: replacing previous import ‘AnnotationDbi::head’ by ‘utils::head’ when loading ‘primeviewcdf’
+** testing if installed package can be loaded from final location
+Warning: replacing previous import ‘AnnotationDbi::tail’ by ‘utils::tail’ when loading ‘primeviewcdf’
+Warning: replacing previous import ‘AnnotationDbi::head’ by ‘utils::head’ when loading ‘primeviewcdf’
+** testing if installed package keeps a record of temporary installation path
+* DONE (primeviewcdf)
+
+The downloaded source packages are in
+	‘/tmp/Rtmp4mEfUC/downloaded_packages’
+Updating HTML index of packages in '.Library'
+Making 'packages.html' ... done
+Error in (function (cond)  : 
+  error in evaluating the argument 'object' in selecting a method for function 'exprs': there is no package called ‘affy’
+Calls: <Anonymous> ... loadNamespace -> withRestarts -> withOneRestart -> doWithOneRestart
+In addition: Warning messages:
+1: package ‘pd.primeview’ is not available for Bioconductor version '3.20'
+
+A version of this package for your version of R might be available elsewhere,
+see the ideas at
+https://cran.r-project.org/doc/manuals/r-patched/R-admin.html#Installing-packages 
+2: In install.packages(...) :
+  installation of package ‘affy’ had non-zero exit status
+Execution halted
