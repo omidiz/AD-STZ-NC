@@ -10,3 +10,5 @@ transcripts missing from tx2gene: 16315
 summarizing abundance
 summarizing counts
 summarizing length
+salmon estimated counts summed to genes (tximport, Ensembl 112 map; non-integer counts expected): 59621 genes x 98 samples 
+series matrix holds no value table (or not used) 

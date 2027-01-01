@@ -1,3 +1,5 @@
 PRJNA949611 method salmon (2027-01-01 16:16:55 UTC) 
 series matrix: 1 file(s), 138 samples; platforms RNA-seq 
 salmon files: 138 
+salmon estimated counts summed to genes (tximport, Ensembl 112 map; non-integer counts expected): 59621 genes x 138 samples 
+series matrix holds no value table (or not used) 

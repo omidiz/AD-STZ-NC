@@ -1,0 +1,3 @@
+GSE104704 method salmon (2027-01-01 16:19:08 UTC) 
+series matrix: 1 file(s), 30 samples; platforms GPL18573 
+salmon files: 30 
