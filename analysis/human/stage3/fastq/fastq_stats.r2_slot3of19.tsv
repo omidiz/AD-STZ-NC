@@ -1,2 +1,3 @@
 record	sample	runs	source	num_processed	num_mapped	percent_mapped	library_type	status	utc
 GSE248417	GSM7913185	SRR26907478	ena	33061090	16050799	48.55	ISR	done	2027-01-01 06:20
+GSE307931	GSM9234229	SRR35365730	ena	30283114	15116219	49.92	ISR	done	2027-01-01 06:57
