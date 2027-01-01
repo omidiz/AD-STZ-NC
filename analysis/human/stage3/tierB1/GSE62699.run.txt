@@ -1,0 +1,8 @@
+  get GSE62699-GPL16384_series_matrix.txt.gz
+  get GSE62699-GPL571_series_matrix.txt.gz
+GSE62699: 2 files
+GSE62699 method series (2027-01-01 16:02:31 UTC) 
+series matrix: 2 file(s), 72 samples; platforms GPL16384 GPL571 
+rows with missing values dropped: 47378 of 47387 
+Error: fewer than 50 complete rows in the series matrix: read the files by hand
+Execution halted
