@@ -1,0 +1,5 @@
+GSE80696 method series (2027-01-01 16:13:30 UTC) 
+series matrix: 1 file(s), 26 samples; platforms GPL15314 
+FLAG PROCESSED: the series-matrix values (log scale, kept as they are); normalisation as deposited by the authors 
+series matrix holds no value table (or not used) 
+GPL15314: no symbol column (ID, SPOT_ID, CONTROL_TYPE, ENSEMBL_ID, ACCESSION_STRING, CHROMOSOMAL_LOCATION, SPOT_ID, SEQUENCE) 

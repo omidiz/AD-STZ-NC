@@ -1,1 +1,2 @@
 E-MTAB-6094: 38 files listed, 35 match '^US.*\.txt$', SDRF ['E-MTAB-6094.sdrf.txt']
+  retry 1 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/094/E-MTAB-6094/Files/US09523754_252665222962_S01_GE1_107_Sep09_1_1_cda02.txt: <urlopen error [Errno 111] Connection refused>
