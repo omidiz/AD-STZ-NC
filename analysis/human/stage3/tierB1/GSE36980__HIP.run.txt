@@ -1,0 +1,5 @@
+  get GSE36980_RAW.tar
+  get GSE36980_series_matrix.txt.gz
+GSE36980: 2 files
+GSE36980__HIP method affy_rma (2027-01-01 16:21:49 UTC) 
+series matrix: 1 file(s), 80 samples; platforms GPL6244 

@@ -1,0 +1,17 @@
+gsm	title	platform_id	source_name_ch1	description	matrix_file
+GSM5468356	CER_33_Case	GPL21572	Human postmortem cerebellum	miRNA transcriptome data	GSE180700_series_matrix.txt.gz
+GSM5468357	CER_34_Control	GPL21572	Human postmortem cerebellum	miRNA transcriptome data	GSE180700_series_matrix.txt.gz
+GSM5468358	CER_35_Case	GPL21572	Human postmortem cerebellum	miRNA transcriptome data	GSE180700_series_matrix.txt.gz
+GSM5468359	CER_36_Control	GPL21572	Human postmortem cerebellum	miRNA transcriptome data	GSE180700_series_matrix.txt.gz
+GSM5468360	CER_37_Case	GPL21572	Human postmortem cerebellum	miRNA transcriptome data	GSE180700_series_matrix.txt.gz
+GSM5468361	CER_38_Control	GPL21572	Human postmortem cerebellum	miRNA transcriptome data	GSE180700_series_matrix.txt.gz
+GSM5468362	CER_39_Control	GPL21572	Human postmortem cerebellum	miRNA transcriptome data	GSE180700_series_matrix.txt.gz
+GSM5468363	CER_40_Case	GPL21572	Human postmortem cerebellum	miRNA transcriptome data	GSE180700_series_matrix.txt.gz
+GSM5468364	CER_41_Control	GPL21572	Human postmortem cerebellum	miRNA transcriptome data	GSE180700_series_matrix.txt.gz
+GSM5468365	CER_42_Control	GPL21572	Human postmortem cerebellum	miRNA transcriptome data	GSE180700_series_matrix.txt.gz
+GSM5468366	CER_43_Case	GPL21572	Human postmortem cerebellum	miRNA transcriptome data	GSE180700_series_matrix.txt.gz
+GSM5468367	CER_44_Case	GPL21572	Human postmortem cerebellum	miRNA transcriptome data	GSE180700_series_matrix.txt.gz
+GSM5468368	CER_45_Case	GPL21572	Human postmortem cerebellum	miRNA transcriptome data	GSE180700_series_matrix.txt.gz
+GSM5468369	CER_46_Case	GPL21572	Human postmortem cerebellum	miRNA transcriptome data	GSE180700_series_matrix.txt.gz
+GSM5468370	CER_47_Control	GPL21572	Human postmortem cerebellum	miRNA transcriptome data	GSE180700_series_matrix.txt.gz
+GSM5468371	CER_48_Control	GPL21572	Human postmortem cerebellum	miRNA transcriptome data	GSE180700_series_matrix.txt.gz

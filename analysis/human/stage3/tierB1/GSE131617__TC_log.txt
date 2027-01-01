@@ -1,0 +1,2 @@
+GSE131617__TC method affy_rma (2027-01-01 16:21:33 UTC) 
+series matrix: 2 file(s), 426 samples; platforms GPL5175 GPL5188 
