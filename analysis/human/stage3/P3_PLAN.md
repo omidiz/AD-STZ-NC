@@ -223,3 +223,10 @@ CHECK 6, PROCESSED 3, FPKM-ONLY 1, TARGETED 1.
   value table (18415 x 1068) by melt + dcast for the comparison check. Fix: the value table is read wide as deposited and only for
   the selected samples; the prefix fallback of the column matching no longer recomputes the titles per column and logs 3
   examples; a GSE97810 cell now takes under a minute in the session test. JOBS 4. `tierB1/REDO`: the other 147 rows.
+- 2027-01-01, hand items 1 (`P3_hand1.tsv`, notebook `hs3_hand1.ipynb`): GSE39400 (one GSM per channel, two people per array,
+  no link from the feature files to the GSMs: the deposited channel values, FLAG PROCESSED), GSE180081 (the Excel "RPKMs" file
+  also holds raw Helicos counts "<id>(raw)": counts used), GSE221911 (raw read counts; columns IN<n> = GEO title <n>), GSE198048
+  (normalised log matrix only; columns <n> = Sample_<n>), GSE68559 (per-sample FPKM: log2(x + 1), FLAG FPKM-ONLY), and the
+  E-MTAB-5278 redo. New in `P3_preprocess.R`: Excel title rows skipped, numbered columns matched to numbered titles, raw-count
+  columns "(raw)", per-sample FPKM files. GSE241957 (NanoString PanCancer Immune panel) is not pre-processed: a targeted panel
+  has a supporting role only (protocol 6.1). GSE222007: its files are single-cell (sample file type), so tier C, not bulk.

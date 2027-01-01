@@ -91,6 +91,7 @@ match_cols <- function(cols) {  # map matrix columns (sample names in an author 
   cn <- sub(":[^:]*$", "", cols); cn <- sub("\\.txt$", "", cn)  # e.g. "<FE file>.txt:gProcessedSignal" -> "<FE file>"
   cn <- sub("\\s*(\\(GE\\))?\\s*-\\s*(total counts|unique gene reads)$", "", cn, ignore.case = TRUE)  # CLC Genomics exports
   cn <- sub("[_ .](count|counts|read_count)$", "", cn, ignore.case = TRUE)  # GSE328687: "<title>_count"
+  cn <- sub("\\s*\\((raw|rpkm|fpkm|tpm)\\)$", "", cn, ignore.case = TRUE)  # GSE180081: "CDX003(raw)"
   g <- rep(NA_character_, length(cols)); hit <- grepl("^GSM[0-9]+$", cn); g[hit] <- cn[hit]
   fields <- c("title", grep("^(description|source_name|characteristics|supplementary_file)", names(pheno), value = TRUE))
   keys <- function(v) {  # candidate names in a field: the whole value, the value after ":", text in [ ], the part before the first ","
@@ -115,6 +116,14 @@ match_cols <- function(cols) {  # map matrix columns (sample names in an author 
   if (all(is.na(g)) && all(grepl("^[0-9]+$", cn)) && mean(grepl("^Sample [0-9]+$", pheno$title)) > 0.9) {  # E-MTAB-12751: column k = "Sample k"
     m <- match(paste("Sample", cn), pheno$title); g[!is.na(m)] <- pheno$geo_accession[m[!is.na(m)]]
     say("numbered columns matched to the samples 'Sample <n>' of the SDRF (assumption, checked by the sex check): ", sum(!is.na(m)))
+  }
+  if (any(is.na(g)) && mean(grepl("^[0-9]+$", pheno$title)) > 0.9) {  # titles are numbers (GSE221911: "390"; columns "390" or "IN390")
+    d0 <- sub("^[^0-9]*([0-9]+)[^0-9]*$", "\\1", cn); m <- match(d0, pheno$title); new <- is.na(g) & !is.na(m) & grepl("^[^0-9]*[0-9]+[^0-9]*$", cn)
+    new[new] <- !pheno$geo_accession[m[new]] %in% g; g[new] <- pheno$geo_accession[m[new]]; if (any(new)) say("  matched by the number in the name (titles are numbers): ", sum(new))
+  }
+  if (all(grepl("^[0-9]+$", cn)) && mean(grepl("^Sample[ _]?[0-9]+$", pheno$title)) > 0.9) {  # GSE198048: "100" = "Sample_100"; this
+    m <- match(cn, sub("^Sample[ _]?", "", pheno$title)); g <- pheno$geo_accession[m]  # replaces the key matches (a bare number is ambiguous)
+    say("  numbered columns matched to titles 'Sample_<n>': ", sum(!is.na(g)))
   }
   nt <- norm(pheno$title); np <- 0
   for (j in which(is.na(g))) {  # fallback: the column name is a title followed by a suffix (e.g. R15183_merged)
@@ -146,7 +155,13 @@ matrix_values <- function() {  # the processed VALUE table of the series matrix 
   if (length(L) == 1) L[[1]] else Reduce(function(x, y) merge(x, y, by = "feature", all = TRUE), L)
 }
 read_author <- function(f) {  # a header one field shorter than the data rows means the first column (feature ids) has no name
-  if (grepl("\\.xlsx?$", f)) return(as.data.table(readxl::read_excel(f)))
+  if (grepl("\\.xlsx?$", f)) {  # title rows above the header (GSE180081, GSE221911): the header is the row above the first numeric rows
+    x <- suppressMessages(readxl::read_excel(f, col_names = FALSE, n_max = 40, .name_repair = "minimal"))
+    isnum <- apply(as.matrix(x), 1, function(v) mean(!is.na(suppressWarnings(as.numeric(v[-1])))) > 0.5)
+    hr <- which(isnum)[1] - 1; if (is.na(hr) || hr < 1) hr <- 1
+    if (hr > 1) say("Excel: ", hr - 1, " row(s) above the header skipped")
+    return(as.data.table(suppressMessages(readxl::read_excel(f, skip = hr - 1, .name_repair = "unique"))))
+  }
   con <- if (grepl("\\.gz$", f)) gzfile(f) else file(f); h0 <- readLines(con, n = 50); close(con)
   nskip <- which(!grepl("^#|^\\s*$", h0))[1] - 1  # comment and blank lines before the header (GSE86434)
   h1 <- h0[nskip + 1:2]; if (nskip) say("skipped ", nskip, " comment or blank line(s)")
@@ -269,8 +284,10 @@ if (method == "inspect") {
     hdr <- !grepl("[\t ,][-0-9.eE+]+\\s*$", h[1])  # a first line ending in a number is data (htseq-count, STAR)
     d <- fread(cmd = paste(if (grepl("\\.gz$", x)) "zcat" else "cat", shQuote(x), "| grep -v '^#'"), header = hdr)
     nm <- names(d); idc <- nm[1]; num <- nm[sapply(d, is.numeric)]; num <- setdiff(num, idc)
-    if (any(grepl("^(tpm|fpkm|rpkm)$", num, ignore.case = TRUE)) && !any(grepl("count|numreads|reads", num, ignore.case = TRUE)))
-      stop("FLAG FPKM-ONLY: ", basename(x), " holds TPM / FPKM without counts")
+    if (any(grepl("^(tpm|fpkm|rpkm)$", num, ignore.case = TRUE)) && !any(grepl("count|numreads|reads", num, ignore.case = TRUE))) {
+      fp <- grep("^(fpkm|rpkm|tpm)$", num, ignore.case = TRUE, value = TRUE)[1]; assign("fpkm_only", TRUE, envir = .GlobalEnv)  # GSE68559
+      v <- setNames(d[[fp]], as.character(d[[idc]])); return(v[!grepl("^(__|N_)", names(v))])
+    }
     cc <- if (any(grepl("^expected_count$", num, ignore.case = TRUE))) grep("^expected_count$", num, ignore.case = TRUE, value = TRUE)[1]  # RSEM
       else if (any(grepl("^numreads$", num, ignore.case = TRUE))) stop("salmon transcript files: use method salmon (tximport)")
       else if (!hdr && length(num) == 3) {  # STAR ReadsPerGene: unstranded, forward, reverse
@@ -283,7 +300,8 @@ if (method == "inspect") {
   ok <- !sapply(L, is.null); if (!any(ok)) stop("no per-sample count file could be read")
   k <- Reduce(intersect, lapply(L[ok], names)); say("per-sample count files read: ", sum(ok), " of ", length(f), "; shared features ", length(k))
   E <- sapply(L[ok], function(v) v[k]); rownames(E) <- k; colnames(E) <- file_gsm(f[ok]); counts <- TRUE
-  if (any(abs(E - round(E)) > 1e-6, na.rm = TRUE)) say("FLAG NOT-INTEGER: the per-sample counts are not integers (expected counts?)")
+  if (exists("fpkm_only")) { E <- log2(E + 1); counts <- FALSE; say("FLAG FPKM-ONLY: the per-sample files hold FPKM / TPM only: log2(x + 1), not counts (limma-trend only)") }
+  if (counts && any(abs(E - round(E)) > 1e-6, na.rm = TRUE)) say("FLAG NOT-INTEGER: the per-sample counts are not integers (expected counts?)")
 } else if (method %in% c("illumina_neqc", "abi_quantile", "table_quantile", "counts", "fpkm_log", "processed")) {
   f <- file.path(raw, strsplit(a[6], ";", fixed = TRUE)[[1]][1])
   if (!file.exists(f)) { f2 <- grep(a[6], list.files(raw, full.names = TRUE), value = TRUE); if (length(f2)) f <- f2[1] }  # ArrayExpress: a regex
@@ -294,7 +312,7 @@ if (method == "inspect") {
   num <- names(d)[sapply(d, is.numeric)]; num <- setdiff(num, c(idc, grep("^(x|v1|feature_id|start|end|length|gene_start|gene_end|gene_length|chromosome|chr)$", names(d), ignore.case = TRUE, value = TRUE)))
   det <- grep("detection|pval|p[._ ]?value", num, ignore.case = TRUE, value = TRUE); val <- setdiff(num, det)
   if (any(grepl("avg_signal", val, ignore.case = TRUE))) val <- grep("avg_signal", val, ignore.case = TRUE, value = TRUE)  # not BEAD_STDERR, NBEADS
-  crx <- "total counts|read count|raw count|[_ .]counts?$"
+  crx <- "total counts|read count|raw count|[_ .]counts?$|\\(raw\\)$"
   if (method == "counts" && any(grepl(crx, val, ignore.case = TRUE)) && !all(grepl(crx, val, ignore.case = TRUE)))
     val <- grep(crx, val, ignore.case = TRUE, value = TRUE)  # the count columns of an export that also holds RPKM / TPM (GSE249477, GSE328687)
   say("file columns: ", ncol(d), "; id column '", idc, "'; numeric ", length(num), " (detection ", length(det), ", values ", length(val), ")")

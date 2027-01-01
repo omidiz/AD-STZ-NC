@@ -1,0 +1,7 @@
+id	method	files	note	samples
+E-MTAB-5278	affy_rma	\.CEL$	Tier A redo (run 7): unreadable-array guard	-
+GSE39400	series	-	Tier A hand: two people per two-colour array, one GSM per channel, no link from feature files to GSMs: the deposited channel values (FLAG PROCESSED)	-
+GSE180081	counts	GSE180081_CathDx_HG38_realign_RPKMs.xlsx	Tier A hand: Helicos DGE; the Excel holds raw columns "<id>(raw)" next to RPKM: the raw counts are used; title rows skipped	-
+GSE221911	counts	GSE221911_Illumina_raw_read_count_177_pt.xlsx	Tier A hand: raw read counts, columns IN<n> = title <n> (checked in the session: 177 of 177, 4 sex mismatches)	-
+GSE198048	processed	GSE198048_Normalized_mRNA_matrix.txt.gz	Tier A hand: normalised log matrix only, columns <n> = Sample_<n> (checked in the session: 190 of 190, 1 sex mismatch)	-
+GSE68559	counts_persample	GSE68559_RAW.tar	Tier A hand: per-sample FPKM files: log2(x + 1), FLAG FPKM-ONLY	-
