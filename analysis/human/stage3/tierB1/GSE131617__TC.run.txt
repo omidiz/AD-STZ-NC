@@ -1,1 +1,5 @@
   get GSE131617_RAW.tar
+  get GSE131617-GPL5175_series_matrix.txt.gz
+  get GSE131617-GPL5188_series_matrix.txt.gz
+GSE131617: 3 files
+GSE131617__TC method affy_rma (2027-01-01 12:59:08 UTC) 

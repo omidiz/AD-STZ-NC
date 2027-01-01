@@ -1,0 +1,11 @@
+GSE207715 method agilent_auto (2027-01-01 12:58:54 UTC) 
+series matrix: 2 file(s), 282 samples; platforms GPL21576 GPL25134 
+sample filter 'gsmfile=analysis/human/stage3/tierB1/cells/GSE207715.txt': 174 of 282 samples of the series 
+RAW.tar: 282 files; types txt.gz 
+Agilent format: Feature Extraction, channels 1 -> method agilent1 
+RAW.tar: 282 files; types txt.gz 
+sample filter before normalisation: 174 of 282 kept 
+--- GSM6310759_US45102911_257015615756_S01_miRNA_1100_Jul11_1_1.txt.gz (3.1 MB): first lines 
+  TYPE	text	text	text	integer	text	float	float	text	integer	text	text	integer	integer	integer	integer	float	float	float	float	float	float	text	text	text	text	text	text	text	text	text	text	text	integer	integer	integer	text	integer	boolean 
+  FEPARAMS	Protocol_Name	Protocol_date	Scan_ScannerName	Scan_NumChannels	Scan_Date	Scan_MicronsPerPixelX	Scan_MicronsPerPixelY	Scan_OriginalGUID	Scan_NumScanPass	Grid_Name	Grid_Date	Grid_NumSubGridRows	Grid_NumSubGridCols	Grid_NumRows	Grid_NumCols	Grid_RowSpacing	Grid_ColSpacing	Grid_OffsetX	Grid_OffsetY	Grid_NomSpotWidth	Grid_NomSpotHeight	Grid_GenomicBuild	FeatureExtractor_Barcode	FeatureExtractor 
+  DATA	miRNA_1100_Jul11 (Read Only)	1-Jul-2011 22:30	Agilent Technologies Scanner G2505C US45102911	1	10-17-2018 11:23:04	3	3	7b2487cd-4141-431c-b025-038e4c86e520	1	070156_D_F_20141006	06-Oct-2014 00:00	1	1	384	164	36.6617	31.745	0	18.3309	30	30	hg19:GRCh37:Feb2009	257015615756_1_1		D:\ScanData\miRNA_Nivolumab\20_17.10.2018\US45102911_257015615756_S01.tif	US45102911_257015615756_S01	7b519b1b-7add-47 

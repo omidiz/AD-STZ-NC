@@ -1,1 +1,24 @@
   get GSE125583_RAW.tar
+  get GSE125583_series_matrix.txt.gz
+GSE125583: 2 files
+GSE125583 method counts_persample (2027-01-01 12:58:12 UTC) 
+series matrix: 1 file(s), 289 samples; platforms GPL16791 
+RAW.tar: 289 files; types tsv.gz 
+--- GSM3577568_sample1.tsv.gz (0.3 MB): first lines 
+  #ID_REF=ID in platform 
+  #VALUE=Size-factor-adjusted RPKM (nRPKM) 
+  #count=Number of reads uniquely aligning to gene model 
+  ID_REF	VALUE	count 
+  1	6.62263910426979	138 
+per-sample count files read: 289 of 289; shared features 30727 
+series matrix holds no value table (or not used) 
+features with a symbol: 27847 of 30727 
+features finite in every sample: 30727 of 30727 
+sex check: metadata sex for 288 samples; mismatches 0 
+PCA on the 2000 most variable features (label-free): variance explained PC1-5 29.7 21.5 6.7 4.7 3.6 % 
+correlation outliers (flag only, no removal): 1 
+panel blood: genes found 6; median score 0.02 
+panel brain: genes found 6; median score 0.07 
+panel choroid_plexus: genes found 8; median score 0 
+panel ieg: genes found 11; median score -0.11 
+written: 30727 features x 289 samples (counts) 
