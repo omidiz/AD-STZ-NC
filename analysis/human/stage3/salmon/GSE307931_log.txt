@@ -5,3 +5,11 @@ salmon estimated counts summed to genes (tximport, Ensembl 112 map; non-integer 
 series matrix holds no value table (or not used) 
 features with a symbol: 35608 of 59621 
 features finite in every sample: 59621 of 59621 
+sex check: metadata sex for 164 samples; mismatches 22 
+PCA on the 2000 most variable features (label-free): variance explained PC1-5 26.7 6.1 4.5 3.1 1.9 % 
+correlation outliers (flag only, no removal): 6 
+panel blood: genes found 6; median score -0.03 
+panel brain: genes found 6; median score 0 
+panel choroid_plexus: genes found 8; median score -0.06 
+panel ieg: genes found 11; median score 0 
+written: 59621 features x 164 samples (counts) 
