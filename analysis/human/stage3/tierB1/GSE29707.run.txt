@@ -1,0 +1,18 @@
+  get GSE29707_series_matrix.txt.gz
+GSE29707: 1 files
+GSE29707 method series (2027-01-01 15:39:47 UTC) 
+series matrix: 1 file(s), 40 samples; platforms GPL13618 
+FLAG PROCESSED: the series-matrix values (log scale, kept as they are); normalisation as deposited by the authors 
+series matrix holds no value table (or not used) 
+GPL13618: no symbol column (ID, Human Mature Sanger Registry Name, Human Sanger Accession Number(s), Mouse Mature Sanger Registry Name, Mouse Sanger Accession Number(s), Rat Mature Sanger Registry Name, Rat Sanger Accession Number(s), Mature miRNA Sequence, miRNA_ID_LIST, SPOT_ID) 
+no symbols from org.Hs.eg.db (SYMBOL) 
+features with a symbol: 0 of 328 
+features finite in every sample: 328 of 328 
+sex check: metadata sex for 40 samples; mismatches 0 
+PCA on the 2000 most variable features (label-free): variance explained PC1-5 33.3 16.8 12 11.1 7.9 % 
+correlation outliers (flag only, no removal): 0 
+panel blood: genes found 0; median score NA 
+panel brain: genes found 0; median score NA 
+panel choroid_plexus: genes found 0; median score NA 
+panel ieg: genes found 0; median score NA 
+written: 328 features x 40 samples (log2) 
