@@ -1,2 +1,9 @@
   get GSE243743_series_matrix.txt.gz
 GSE243743: 1 files
+GSE243743: 57 slot tars; salmon files for 93 of 94 samples
+FLAG MISSING-SAMPLES: no salmon output for 1 samples (download or salmon failed; see fastq_stats): ['GSM7795102']
+GSE243743 method salmon (2027-01-01 16:19:49 UTC) 
+series matrix: 1 file(s), 94 samples; platforms GPL18573 
+salmon files: 93 
+reading in files with read_tsv
+1 2 3 4 5 
