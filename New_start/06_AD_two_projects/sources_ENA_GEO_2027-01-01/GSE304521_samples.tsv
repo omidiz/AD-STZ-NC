@@ -1,0 +1,83 @@
+title	geo_accession	description	tissue	cell type	genotype	treatment	batch	grp	sex
+Hippocampus, control vehicle female, rep1	GSM9151998	Library name: CtrlVeh_1F	Hippocampus	Bulk	WT	Vehicle	Batch1	control vehicle	female
+Hippocampus, control vehicle female, rep2	GSM9151999	Library name: CtrlVeh_2F	Hippocampus	Bulk	WT	Vehicle	Batch1	control vehicle	female
+Hippocampus, control vehicle female, rep3	GSM9152000	Library name: CtrlVeh_3F	Hippocampus	Bulk	WT	Vehicle	Batch1	control vehicle	female
+Hippocampus, control vehicle female, rep4	GSM9152001	Library name: CtrlVeh_4F	Hippocampus	Bulk	WT	Vehicle	Batch1	control vehicle	female
+Hippocampus, control vehicle male, rep1	GSM9152002	Library name: CtrlVeh_5M	Hippocampus	Bulk	WT	Vehicle	Batch1	control vehicle	male
+Hippocampus, control vehicle male, rep2	GSM9152003	Library name: CtrlVeh_6M	Hippocampus	Bulk	WT	Vehicle	Batch1	control vehicle	male
+Hippocampus, control vehicle male, rep3	GSM9152004	Library name: CtrlVeh_7M	Hippocampus	Bulk	WT	Vehicle	Batch1	control vehicle	male
+Hippocampus, control vehicle male, rep4	GSM9152005	Library name: CtrlVeh_8M	Hippocampus	Bulk	WT	Vehicle	Batch1	control vehicle	male
+Hippocampus, Alzheimer vehicle female, rep1	GSM9152006	Library name: ADVeh_1F	Hippocampus	Bulk	APP/PS1	Vehicle	Batch1	Alzheimer vehicle	female
+Hippocampus, Alzheimer vehicle female, rep2	GSM9152007	Library name: ADVeh_2F	Hippocampus	Bulk	APP/PS1	Vehicle	Batch1	Alzheimer vehicle	female
+Hippocampus, Alzheimer vehicle female, rep3	GSM9152008	Library name: ADVeh_3F	Hippocampus	Bulk	APP/PS1	Vehicle	Batch1	Alzheimer vehicle	female
+Hippocampus, Alzheimer vehicle female, rep4	GSM9152009	Library name: ADVeh_4F	Hippocampus	Bulk	APP/PS1	Vehicle	Batch1	Alzheimer vehicle	female
+Hippocampus, Alzheimer vehicle male, rep1	GSM9152010	Library name: ADVeh_5M	Hippocampus	Bulk	APP/PS1	Vehicle	Batch1	Alzheimer vehicle	male
+Hippocampus, Alzheimer vehicle male, rep2	GSM9152011	Library name: ADVeh_6M	Hippocampus	Bulk	APP/PS1	Vehicle	Batch1	Alzheimer vehicle	male
+Hippocampus, Alzheimer vehicle male, rep3	GSM9152012	Library name: ADVeh_7M	Hippocampus	Bulk	APP/PS1	Vehicle	Batch1	Alzheimer vehicle	male
+Hippocampus, Alzheimer vehicle male, rep4	GSM9152013	Library name: ADVeh_8M	Hippocampus	Bulk	APP/PS1	Vehicle	Batch1	Alzheimer vehicle	male
+Hippocampus, control C-176 female, rep1	GSM9152014	Library name: CtrlC176_1F	Hippocampus	Bulk	WT	C-176	Batch1	control C-176	female
+Hippocampus, control C-176 female, rep2	GSM9152015	Library name: CtrlC176_2F	Hippocampus	Bulk	WT	C-176	Batch1	control C-176	female
+Hippocampus, control C-176 female, rep3	GSM9152016	Library name: CtrlC176_3F	Hippocampus	Bulk	WT	C-176	Batch1	control C-176	female
+Hippocampus, control C-176 female, rep4	GSM9152017	Library name: CtrlC176_4F	Hippocampus	Bulk	WT	C-176	Batch1	control C-176	female
+Hippocampus, control C-176 male, rep1	GSM9152018	Library name: CtrlC176_5M	Hippocampus	Bulk	WT	C-176	Batch1	control C-176	male
+Hippocampus, control C-176 male, rep2	GSM9152019	Library name: CtrlC176_6M	Hippocampus	Bulk	WT	C-176	Batch1	control C-176	male
+Hippocampus, control C-176 male, rep3	GSM9152020	Library name: CtrlC176_7M	Hippocampus	Bulk	WT	C-176	Batch1	control C-176	male
+Hippocampus, control C-176 male, rep4	GSM9152021	Library name: CtrlC176_8M	Hippocampus	Bulk	WT	C-176	Batch1	control C-176	male
+Hippocampus, Alzheimer C-176 female, rep1	GSM9152022	Library name: ADC176_1F	Hippocampus	Bulk	APP/PS1	C-176	Batch1	Alzheimer C-176	female
+Hippocampus, Alzheimer C-176 female, rep2	GSM9152023	Library name: ADC176_2F	Hippocampus	Bulk	APP/PS1	C-176	Batch1	Alzheimer C-176	female
+Hippocampus, Alzheimer C-176 female, rep3	GSM9152024	Library name: ADC176_3F	Hippocampus	Bulk	APP/PS1	C-176	Batch1	Alzheimer C-176	female
+Hippocampus, Alzheimer C-176 female, rep4	GSM9152025	Library name: ADC176_4F	Hippocampus	Bulk	APP/PS1	C-176	Batch1	Alzheimer C-176	female
+Hippocampus, Alzheimer C-176 male, rep1	GSM9152026	Library name: ADC176_5M	Hippocampus	Bulk	APP/PS1	C-176	Batch1	Alzheimer C-176	male
+Hippocampus, Alzheimer C-176 male, rep2	GSM9152027	Library name: ADC176_6M	Hippocampus	Bulk	APP/PS1	C-176	Batch1	Alzheimer C-176	male
+Hippocampus, Alzheimer C-176 male, rep3	GSM9152028	Library name: ADC176_7M	Hippocampus	Bulk	APP/PS1	C-176	Batch1	Alzheimer C-176	male
+Hippocampus, Alzheimer C-176 male, rep4	GSM9152029	Library name: ADC176_8M	Hippocampus	Bulk	APP/PS1	C-176	Batch1	Alzheimer C-176	male
+Hippocampus, control female, rep1	GSM9152030	Library name: Ctrl_1F	Hippocampus	Bulk	WT	None	Batch2	control	female
+Hippocampus, control female, rep2	GSM9152031	Library name: Ctrl_2F	Hippocampus	Bulk	WT	None	Batch2	control	female
+Hippocampus, control female, rep3	GSM9152032	Library name: Ctrl_3F	Hippocampus	Bulk	WT	None	Batch2	control	female
+Hippocampus, control female, rep4	GSM9152033	Library name: Ctrl_4F	Hippocampus	Bulk	WT	None	Batch2	control	female
+Hippocampus, control male, rep1	GSM9152034	Library name: Ctrl_5M	Hippocampus	Bulk	WT	None	Batch2	control	male
+Hippocampus, control male, rep2	GSM9152035	Library name: Ctrl_6M	Hippocampus	Bulk	WT	None	Batch2	control	male
+Hippocampus, control male, rep3	GSM9152036	Library name: Ctrl_7M	Hippocampus	Bulk	WT	None	Batch2	control	male
+Hippocampus, control male, rep4	GSM9152037	Library name: Ctrl_8M	Hippocampus	Bulk	WT	None	Batch2	control	male
+Hippocampus, Rela cKO female, rep1	GSM9152038	Library name: Rela_1F	Hippocampus	Bulk	Rela-cKO	None	Batch2	Rela cKO	female
+Hippocampus, Rela cKO female, rep2	GSM9152039	Library name: Rela_2F	Hippocampus	Bulk	Rela-cKO	None	Batch2	Rela cKO	female
+Hippocampus, Rela cKO female, rep3	GSM9152040	Library name: Rela_3F	Hippocampus	Bulk	Rela-cKO	None	Batch2	Rela cKO	female
+Hippocampus, Rela cKO female, rep4	GSM9152041	Library name: Rela_4F	Hippocampus	Bulk	Rela-cKO	None	Batch2	Rela cKO	female
+Hippocampus, Rela cKO male, rep1	GSM9152042	Library name: Rela_5M	Hippocampus	Bulk	Rela-cKO	None	Batch2	Rela cKO	male
+Hippocampus, Rela cKO male, rep2	GSM9152043	Library name: Rela_6M	Hippocampus	Bulk	Rela-cKO	None	Batch2	Rela cKO	male
+Hippocampus, Rela cKO male, rep3	GSM9152044	Library name: Rela_7M	Hippocampus	Bulk	Rela-cKO	None	Batch2	Rela cKO	male
+Hippocampus, Rela cKO male, rep4	GSM9152045	Library name: Rela_8M	Hippocampus	Bulk	Rela-cKO	None	Batch2	Rela cKO	male
+Hippocampus, Alzheimer female, rep1	GSM9152046	Library name: AD_1F	Hippocampus	Bulk	APP/PS1	None	Batch2	Alzheimer	female
+Hippocampus, Alzheimer female, rep2	GSM9152047	Library name: AD_2F	Hippocampus	Bulk	APP/PS1	None	Batch2	Alzheimer	female
+Hippocampus, Alzheimer female, rep3	GSM9152048	Library name: AD_3F	Hippocampus	Bulk	APP/PS1	None	Batch2	Alzheimer	female
+Hippocampus, Alzheimer female, rep4	GSM9152049	Library name: AD_4F	Hippocampus	Bulk	APP/PS1	None	Batch2	Alzheimer	female
+Hippocampus, Alzheimer male, rep1	GSM9152050	Library name: AD_5M	Hippocampus	Bulk	APP/PS1	None	Batch2	Alzheimer	male
+Hippocampus, Alzheimer male, rep2	GSM9152051	Library name: AD_6M	Hippocampus	Bulk	APP/PS1	None	Batch2	Alzheimer	male
+Hippocampus, Alzheimer male, rep3	GSM9152052	Library name: AD_7M	Hippocampus	Bulk	APP/PS1	None	Batch2	Alzheimer	male
+Hippocampus, Alzheimer male, rep4	GSM9152053	Library name: AD_8M	Hippocampus	Bulk	APP/PS1	None	Batch2	Alzheimer	male
+Hippocampus, Alzheimer Rela cKO female, rep1	GSM9152054	Library name: ADRela_1F	Hippocampus	Bulk	APP/PS1 x Rela-cKO	None	Batch2	Alzheimer Rela cKO	female
+Hippocampus, Alzheimer Rela cKO female, rep2	GSM9152055	Library name: ADRela_2F	Hippocampus	Bulk	APP/PS1 x Rela-cKO	None	Batch2	Alzheimer Rela cKO	female
+Hippocampus, Alzheimer Rela cKO female, rep3	GSM9152056	Library name: ADRela_3F	Hippocampus	Bulk	APP/PS1 x Rela-cKO	None	Batch2	Alzheimer Rela cKO	female
+Hippocampus, Alzheimer Rela cKO female, rep4	GSM9152057	Library name: ADRela_4F	Hippocampus	Bulk	APP/PS1 x Rela-cKO	None	Batch2	Alzheimer Rela cKO	female
+Hippocampus, Alzheimer Rela cKO male, rep1	GSM9152058	Library name: ADRela_5M	Hippocampus	Bulk	APP/PS1 x Rela-cKO	None	Batch2	Alzheimer Rela cKO	male
+Hippocampus, Alzheimer Rela cKO male, rep2	GSM9152059	Library name: ADRela_6M	Hippocampus	Bulk	APP/PS1 x Rela-cKO	None	Batch2	Alzheimer Rela cKO	male
+Hippocampus, Alzheimer Rela cKO male, rep3	GSM9152060	Library name: ADRela_7M	Hippocampus	Bulk	APP/PS1 x Rela-cKO	None	Batch2	Alzheimer Rela cKO	male
+Hippocampus, Alzheimer Rela cKO male, rep4	GSM9152061	Library name: ADRela_8M	Hippocampus	Bulk	APP/PS1 x Rela-cKO	None	Batch2	Alzheimer Rela cKO	male
+Hippocampus, poly(I:C) vehicle male, rep1	GSM9453404	Library name: M_Veh_1	Hippocampus	Bulk	WT	Vehicle	Batch3	poly(I:C) vehicle	male
+Hippocampus, poly(I:C) vehicle male, rep2	GSM9453405	Library name: M_Veh_2	Hippocampus	Bulk	WT	Vehicle	Batch3	poly(I:C) vehicle	male
+Hippocampus, poly(I:C) vehicle male, rep3	GSM9453406	Library name: M_Veh_3	Hippocampus	Bulk	WT	Vehicle	Batch3	poly(I:C) vehicle	male
+Hippocampus, poly(I:C) vehicle male, rep4	GSM9453407	Library name: M_Veh_4	Hippocampus	Bulk	WT	Vehicle	Batch3	poly(I:C) vehicle	male
+Hippocampus, poly(I:C) vehicle male, rep5	GSM9453408	Library name: M_Veh_5	Hippocampus	Bulk	WT	Vehicle	Batch3	poly(I:C) vehicle	male
+Hippocampus, poly(I:C) vehicle female, rep1	GSM9453409	Library name: F_Veh_1	Hippocampus	Bulk	WT	Vehicle	Batch3	poly(I:C) vehicle	female
+Hippocampus, poly(I:C) vehicle female, rep2	GSM9453410	Library name: F_Veh_2	Hippocampus	Bulk	WT	Vehicle	Batch3	poly(I:C) vehicle	female
+Hippocampus, poly(I:C) vehicle female, rep3	GSM9453411	Library name: F_Veh_3	Hippocampus	Bulk	WT	Vehicle	Batch3	poly(I:C) vehicle	female
+Hippocampus, poly(I:C) vehicle female, rep4	GSM9453412	Library name: F_Veh_4	Hippocampus	Bulk	WT	Vehicle	Batch3	poly(I:C) vehicle	female
+Hippocampus, poly(I:C) treated male, rep1	GSM9453413	Library name: M_Poly_1	Hippocampus	Bulk	WT	Poly(I:C)	Batch3	poly(I:C) treated	male
+Hippocampus, poly(I:C) treated male, rep2	GSM9453414	Library name: M_Poly_2	Hippocampus	Bulk	WT	Poly(I:C)	Batch3	poly(I:C) treated	male
+Hippocampus, poly(I:C) treated male, rep3	GSM9453415	Library name: M_Poly_3	Hippocampus	Bulk	WT	Poly(I:C)	Batch3	poly(I:C) treated	male
+Hippocampus, poly(I:C) treated male, rep4	GSM9453416	Library name: M_Poly_4	Hippocampus	Bulk	WT	Poly(I:C)	Batch3	poly(I:C) treated	male
+Hippocampus, poly(I:C) treated female, rep1	GSM9453417	Library name: F_Poly_1	Hippocampus	Bulk	WT	Poly(I:C)	Batch3	poly(I:C) treated	female
+Hippocampus, poly(I:C) treated female, rep2	GSM9453418	Library name: F_Poly_2	Hippocampus	Bulk	WT	Poly(I:C)	Batch3	poly(I:C) treated	female
+Hippocampus, poly(I:C) treated female, rep3	GSM9453419	Library name: F_Poly_3	Hippocampus	Bulk	WT	Poly(I:C)	Batch3	poly(I:C) treated	female
+Hippocampus, poly(I:C) treated female, rep4	GSM9453420	Library name: F_Poly_4	Hippocampus	Bulk	WT	Poly(I:C)	Batch3	poly(I:C) treated	female
+Hippocampus, poly(I:C) treated female, rep5	GSM9453421	Library name: F_Poly_5	Hippocampus	Bulk	WT	Poly(I:C)	Batch3	poly(I:C) treated	female
