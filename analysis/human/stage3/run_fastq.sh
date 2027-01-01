@@ -142,7 +142,7 @@ fetch() {  # fetch <sample> <runs> <layout> <fq1> <fq2> <md5_1> <md5_2>: FASTQ f
           [ -z "$m" ] || [ "$(md5sum < "$d/$(basename "$u")" | cut -d' ' -f1)" = "$m" ] && exit 0
           echo "  $s $(basename "$u"): md5 differs from ENA ($p, try $k)"
         else
-          echo "  $s $(basename "$u"): aria2c exit $? ($p, try $k)"
+          rc=$?; echo "  $s $(basename "$u"): aria2c exit $rc ($p, try $k)"
         fi
         sleep $((20 * k))
       done; exit 1 ) & pids+=($!)

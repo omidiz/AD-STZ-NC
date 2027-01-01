@@ -13,6 +13,12 @@ RECORDS = [
     ("GSE102556", "PRJNA398031", r"dlPFC BA8/9", "DLPFC (BA8/9) only; the other five regions are not primary (NAc: secondary, later)"),
     ("GSE248417", "PRJNA1043721", "", "whole blood, AD and controls"),
     ("GSE307931", "PRJNA1327844", "", "whole blood; the GEO files are TPM only"),
+    # round 3 (Tier B, 2027-01-01): mRNA FASTQ records. Not here: GSE185101 (its BioProject holds colon-cell ncRNA-seq, not the
+    # PBMC of the stage-2 cell: metadata to re-check), GSE218203 (BRAINcode laser-captured neuron types: tier C), GSE222007
+    # (2.3 TB, 19 G read pairs for 40 samples: its deposited normalised matrix is used instead, FLAG FPKM-ONLY)
+    ("GSE104704", "PRJNA413568", "", "Tier B: temporal cortex"),
+    ("GSE113524", "PRJNA451437", "", "Tier B: olfactory bulb"),
+    ("GSE243743", "PRJNA1019745", "", "Tier B: neutrophils (4 runs per sample)"),
 ]
 FIELDS = "run_accession,sample_accession,sample_alias,sample_title,experiment_title,library_layout,read_count,fastq_bytes,fastq_ftp,fastq_md5,scientific_name"
 

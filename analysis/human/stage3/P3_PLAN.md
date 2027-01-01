@@ -205,3 +205,16 @@ CHECK 6, PROCESSED 3, FPKM-ONLY 1, TARGETED 1.
   pyramidal neurons (tier C rather than bulk?); GSE264648 "counts_all_celltype" (sorted cell types? regions to split);
   GSE159541 holds one pooled tissue ("temporal and inferior parietal cortex") for its two cells: one row.
   Checked in the session on a real record: GSE261050__CING (45 of 101 samples, 0 sex mismatches).
+- 2027-01-01, FASTQ round 2: 220 of 223 samples done (ENA 218, SRA 3; the first https try failed for some files and a later
+  try worked); GSE307931 GSM9234268 salmon failed, GSM9234134 and GSM9234193 not reported. In all 445 of 448 done.
+  Round 3 (`fastq/ROUND` = 3, the same 19 notebooks): the 3 left and three Tier B mRNA records added to `P3_fastq_samples.tsv`
+  (GSE104704 temporal cortex 30, GSE113524 olfactory bulb 39, GSE243743 neutrophils 94): 166 samples, 116 GB, 2.4 G reads.
+  Not added: GSE185101 (its BioProject PRJNA767654 holds colon-cell ncRNA-seq, CD66a+ and CD44+, not the PBMC of the stage-2
+  cell: metadata to re-check in P3.6), GSE218203 (BRAINcode titles MCPY / SNDA / TCPY: laser-captured neuron types, tier C),
+  GSE222007 (2.3 TB, 19 G read pairs for 40 samples, about 250 notebook-hours: its deposited normalised matrix will be used
+  with FLAG FPKM-ONLY; decision for the supervisor). The gather role is now `salmon` (`P3_salmon.tsv`: 4 Tier A and 3 Tier B
+  records; notebook `hs3_salmon_gather.ipynb`).
+- 2027-01-01, E-MTAB-5278 run 6: all 234 CEL files downloaded and RMA ran; the run stopped in the PCA because no feature was
+  finite in every sample. The mapping of arrays to samples is right (checked); most likely one unreadable array. Now an array
+  with > 50% non-finite values is left out with FLAG UNREADABLE-ARRAY (technical reason, protocol 8.2), and the log counts the
+  complete features. Redo: E-MTAB-5278.

@@ -47,7 +47,7 @@
    time: several hours per slot (the 12-hour limit is enough; a stopped slot resumes from its uploaded tar when run again).
 4. Output: `stage3/fastq/` (one log and one stats table per slot: reads, mapping rate, library type, source); the salmon files as
    one tar per slot in the draft release `p3-data`.
-5. When all 19 logs end with `FASTQ slotKof19 COMPLETE`, tell the session; then import and run `hs3_tierA3_gather.ipynb`
+5. When all 19 logs end with `FASTQ slotKof19 COMPLETE`, tell the session; then import and run `hs3_salmon_gather.ipynb`
    (one notebook, under 1 hour): gene counts with tximport and the sample checks of the 4 FASTQ records.
 
 ### P3 round 4b: FASTQ round 2
@@ -62,3 +62,8 @@
 2. Same settings (Accelerator None, Internet On, secret GITHUB_AD); Save & Run All (Commit).
 3. It runs the 148 rows of `P3_tierB1.tsv`, six at a time, large records first; each row is pushed when it is done.
    Expected time: 4–6 hours. Output: `stage3/tierB1/`; matrices in the draft release `p3-data`.
+
+### P3 round 4c: FASTQ round 3, then the salmon gather
+
+1. Run the same 19 FASTQ notebooks again (stop any that still run); they read `fastq/ROUND` (3): 166 samples, about 2 hours.
+2. When all 19 logs end with `COMPLETE`, import and run `hs3_salmon_gather.ipynb` (one notebook, under 1 hour).

@@ -366,7 +366,14 @@ feat <- feat[match(rownames(E), feature)]; say("features with a symbol: ", sum(!
 
 # ---- sample checks (protocol 8.2, 8.3); no group labels ----
 L <- if (counts) { suppressPackageStartupMessages(library(edgeR)); cpm(E, log = TRUE, prior.count = 2) } else E
-keep <- rowSums(is.finite(L)) == ncol(L); L <- L[keep, , drop = FALSE]; sym <- feat$symbol[keep]
+bad <- colMeans(!is.finite(L)) > 0.5  # an array with mostly missing / infinite values (E-MTAB-5278 run 6: no row was complete)
+if (any(bad)) {
+  say("FLAG UNREADABLE-ARRAY: ", sum(bad), " sample(s) with > 50% non-finite values left out (technical reason, protocol 8.2): ", paste(head(colnames(L)[bad], 10), collapse = ", "))
+  E <- E[, !bad, drop = FALSE]; L <- L[, !bad, drop = FALSE]
+}
+fin <- rowSums(is.finite(L)) == ncol(L); say("features finite in every sample: ", sum(fin), " of ", nrow(L))
+if (!any(fin)) stop("no feature is finite in every sample: read the matrix by hand")
+L <- L[fin, , drop = FALSE]; sym <- feat$symbol[fin]
 z <- t(scale(t(L))); z[!is.finite(z)] <- NA
 score <- function(g) { i <- which(sym %in% g); if (!length(i)) return(rep(NA, ncol(L))); colMeans(z[i, , drop = FALSE], na.rm = TRUE) }
 panels <- list(xist = "XIST", ygenes = c("RPS4Y1", "DDX3Y", "KDM5D", "UTY", "EIF1AY", "USP9Y", "ZFY"),
