@@ -4,3 +4,68 @@ GSE180722: 2 files
 GSE180722__FC method affy_rma (2027-01-01 16:13:35 UTC) 
 series matrix: 1 file(s), 96 samples; platforms GPL23126 
 sample filter 'gsmfile=analysis/human/stage3/tierB1/cells/GSE180722__FC.txt': 16 of 96 samples of the series 
+RAW.tar: 96 files; types CEL.gz 
+sample filter before normalisation: 16 of 96 kept 
+CEL array types: Clariom_D_Human 16 
+Bioconductor version 3.20 (BiocManager 1.30.27), R 4.4.3 (2025-02-28)
+Installing package(s) 'pd.clariom.d.human'
+trying URL 'https://bioconductor.org/packages/3.20/data/annotation/src/contrib/pd.clariom.d.human_3.14.1.tar.gz'
+Content type 'application/gzip' length 415158722 bytes (395.9 MB)
+==================================================
+downloaded 395.9 MB
+
+* installing *source* package ‘pd.clariom.d.human’ ...
+** using staged installation
+** R
+** data
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* DONE (pd.clariom.d.human)
+
+The downloaded source packages are in
+	‘/tmp/RtmpRcDCp0/downloaded_packages’
+Updating HTML index of packages in '.Library'
+Making 'packages.html' ... done
+Loading required package: pd.clariom.d.human
+Loading required package: RSQLite
+Loading required package: DBI
+Platform design info loaded.
+Reading in : /kaggle/temp/p3_raw/GSE180722__FC/untar/GSM5469060_PFC_65_Clariom_D_Human.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE180722__FC/untar/GSM5469061_PFC_66_Clariom_D_Human.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE180722__FC/untar/GSM5469062_PFC_67_Clariom_D_Human.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE180722__FC/untar/GSM5469063_PFC_68_Clariom_D_Human.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE180722__FC/untar/GSM5469064_PFC_69_Clariom_D_Human.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE180722__FC/untar/GSM5469065_PFC_70_Clariom_D_Human.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE180722__FC/untar/GSM5469066_PFC_71_Clariom_D_Human.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE180722__FC/untar/GSM5469067_PFC_72_Clariom_D_Human.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE180722__FC/untar/GSM5469068_PFC_73_Clariom_D_Human.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE180722__FC/untar/GSM5469069_PFC_74_Clariom_D_Human.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE180722__FC/untar/GSM5469070_PFC_75_Clariom_D_Human.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE180722__FC/untar/GSM5469071_PFC_76_Clariom_D_Human.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE180722__FC/untar/GSM5469072_PFC_77_Clariom_D_Human.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE180722__FC/untar/GSM5469073_PFC_78_Clariom_D_Human.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE180722__FC/untar/GSM5469074_PFC_79_Clariom_D_Human.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE180722__FC/untar/GSM5469075_PFC_80_Clariom_D_Human.CEL.gz
+Background correcting
+Normalizing
+Calculating Expression
+Clariom_D_Human: RMA 138745 probe sets x 16 arrays 
+sample filter: 16 of 16 samples kept 
+v the series-matrix values: 16 samples, 135574 features; Spearman r median 0.983, min 0.982; samples with r < 0.5: 0 
+GPL23126: symbols from column 'gene_assignment' (86161 of 138745 rows) 
+features with a symbol: 86161 of 138745 
+features finite in every sample: 138745 of 138745 
+sex check: metadata sex for 16 samples; mismatches 7 
+PCA on the 2000 most variable features (label-free): variance explained PC1-5 77.7 4.6 2.8 2.5 2.3 % 
+correlation outliers (flag only, no removal): 0 
+panel blood: genes found 6; median score -0.31 
+panel brain: genes found 6; median score -0.05 
+panel choroid_plexus: genes found 8; median score 0.04 
+panel ieg: genes found 11; median score -0.07 
+written: 138745 features x 16 samples (log2) 

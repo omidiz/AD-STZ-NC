@@ -1,0 +1,17 @@
+gsm	title	platform_id	source_name_ch1	description	matrix_file
+GSM5469060	PFC_65_Case	GPL23126	Human postmortem prefrontal cortex	mRNA & lncRNA transcriptome data	GSE180722_series_matrix.txt.gz
+GSM5469061	PFC_66_Control	GPL23126	Human postmortem prefrontal cortex	mRNA & lncRNA transcriptome data	GSE180722_series_matrix.txt.gz
+GSM5469062	PFC_67_Case	GPL23126	Human postmortem prefrontal cortex	mRNA & lncRNA transcriptome data	GSE180722_series_matrix.txt.gz
+GSM5469063	PFC_68_Control	GPL23126	Human postmortem prefrontal cortex	mRNA & lncRNA transcriptome data	GSE180722_series_matrix.txt.gz
+GSM5469064	PFC_69_Case	GPL23126	Human postmortem prefrontal cortex	mRNA & lncRNA transcriptome data	GSE180722_series_matrix.txt.gz
+GSM5469065	PFC_70_Control	GPL23126	Human postmortem prefrontal cortex	mRNA & lncRNA transcriptome data	GSE180722_series_matrix.txt.gz
+GSM5469066	PFC_71_Control	GPL23126	Human postmortem prefrontal cortex	mRNA & lncRNA transcriptome data	GSE180722_series_matrix.txt.gz
+GSM5469067	PFC_72_Case	GPL23126	Human postmortem prefrontal cortex	mRNA & lncRNA transcriptome data	GSE180722_series_matrix.txt.gz
+GSM5469068	PFC_73_Control	GPL23126	Human postmortem prefrontal cortex	mRNA & lncRNA transcriptome data	GSE180722_series_matrix.txt.gz
+GSM5469069	PFC_74_Control	GPL23126	Human postmortem prefrontal cortex	mRNA & lncRNA transcriptome data	GSE180722_series_matrix.txt.gz
+GSM5469070	PFC_75_Case	GPL23126	Human postmortem prefrontal cortex	mRNA & lncRNA transcriptome data	GSE180722_series_matrix.txt.gz
+GSM5469071	PFC_76_Case	GPL23126	Human postmortem prefrontal cortex	mRNA & lncRNA transcriptome data	GSE180722_series_matrix.txt.gz
+GSM5469072	PFC_77_Case	GPL23126	Human postmortem prefrontal cortex	mRNA & lncRNA transcriptome data	GSE180722_series_matrix.txt.gz
+GSM5469073	PFC_78_Case	GPL23126	Human postmortem prefrontal cortex	mRNA & lncRNA transcriptome data	GSE180722_series_matrix.txt.gz
+GSM5469074	PFC_79_Control	GPL23126	Human postmortem prefrontal cortex	mRNA & lncRNA transcriptome data	GSE180722_series_matrix.txt.gz
+GSM5469075	PFC_80_Control	GPL23126	Human postmortem prefrontal cortex	mRNA & lncRNA transcriptome data	GSE180722_series_matrix.txt.gz

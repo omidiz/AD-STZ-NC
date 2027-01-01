@@ -1,3 +1,20 @@
 GSE180722__FC method affy_rma (2027-01-01 16:13:35 UTC) 
 series matrix: 1 file(s), 96 samples; platforms GPL23126 
 sample filter 'gsmfile=analysis/human/stage3/tierB1/cells/GSE180722__FC.txt': 16 of 96 samples of the series 
+RAW.tar: 96 files; types CEL.gz 
+sample filter before normalisation: 16 of 96 kept 
+CEL array types: Clariom_D_Human 16 
+Clariom_D_Human: RMA 138745 probe sets x 16 arrays 
+sample filter: 16 of 16 samples kept 
+v the series-matrix values: 16 samples, 135574 features; Spearman r median 0.983, min 0.982; samples with r < 0.5: 0 
+GPL23126: symbols from column 'gene_assignment' (86161 of 138745 rows) 
+features with a symbol: 86161 of 138745 
+features finite in every sample: 138745 of 138745 
+sex check: metadata sex for 16 samples; mismatches 7 
+PCA on the 2000 most variable features (label-free): variance explained PC1-5 77.7 4.6 2.8 2.5 2.3 % 
+correlation outliers (flag only, no removal): 0 
+panel blood: genes found 6; median score -0.31 
+panel brain: genes found 6; median score -0.05 
+panel choroid_plexus: genes found 8; median score 0.04 
+panel ieg: genes found 11; median score -0.07 
+written: 138745 features x 16 samples (log2) 
