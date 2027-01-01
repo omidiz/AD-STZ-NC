@@ -1,0 +1,27 @@
+
+=== 2027-01-01 05:27 UTC environment (salmon 1.10, sra-tools, pigz; 4 CPUs)
+stack limit: 8192
+/kaggle/temp/AD-STZ-NC/analysis/human/stage3/run_fastq.sh: line 59:   659 Segmentation fault      (core dumped) "$x" --version > /dev/null 2>&1
+conda salmon fails here: 
+salmon: /kaggle/temp/fq/salmon-latest_linux_x86_64/bin/salmon (salmon 1.10.0)
+
+=== 2027-01-01 05:28 UTC salmon index (Ensembl 112 cDNA + ncRNA, k 31, no decoys), built while the first sample downloads
+round 2: 225 samples finished in earlier rounds
+disk for the FASTQ files: 2.5T free
+slot r2_slot1of19: 11 samples, 29 GB
+
+=== 2027-01-01 05:28 UTC samples: 3 downloading ahead while salmon quantifies the current one
+to do: 11 samples
+  GSM9234209 SRR35365806_2.fastq.gz: aria2c exit 0 (https, try 1)
+  GSM9234201 SRR35365734_2.fastq.gz: aria2c exit 0 (https, try 1)
+  GSM9234201 SRR35365734_1.fastq.gz: aria2c exit 0 (https, try 1)
+  GSM9234209 SRR35365806_1.fastq.gz: aria2c exit 0 (https, try 1)
+  GSM7913193 SRR26907494_2.fastq.gz: aria2c exit 0 (https, try 1)
+  GSM7913193 SRR26907494_2.fastq.gz: aria2c exit 0 (ftp, try 2)
+index ready: 876M
+  GSM9234201 SRR35365734_2.fastq.gz: aria2c exit 0 (ftp, try 2)
+  GSM9234201 SRR35365734_2.fastq.gz: aria2c exit 0 (https, try 3)
+  GSM7913193 SRR26907494_1.fastq.gz: aria2c exit 0 (https, try 1)
+  GSM7913193 SRR26907494_2.fastq.gz: aria2c exit 0 (https, try 3)
+GSM7913193 (GSE248417): done, source ena, reads 37702276, mapped 46.93%
+upload salmon_fastq_r2_slot1of19.tar (3266560 bytes): HTTP 201
