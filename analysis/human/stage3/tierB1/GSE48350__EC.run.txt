@@ -1,0 +1,6 @@
+  get GSE48350_RAW.tar
+  get GSE48350_series_matrix.txt.gz
+GSE48350: 2 files
+GSE48350__EC method affy_rma (2027-01-01 13:00:55 UTC) 
+series matrix: 1 file(s), 253 samples; platforms GPL570 
+sample filter 'gsmfile=analysis/human/stage3/tierB1/cells/GSE48350__EC.txt': 54 of 253 samples of the series 
