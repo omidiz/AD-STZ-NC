@@ -1,0 +1,15 @@
+  get GSE354056_Serum_smallRNA_raw_counts.txt.gz
+  get GSE354056_series_matrix.txt.gz
+GSE354056: 2 files
+GSE354056__TC method illumina_neqc (2027-01-01 16:12:49 UTC) 
+series matrix: 1 file(s), 90 samples; platforms GPL10999 
+sample filter 'gsmfile=analysis/human/stage3/tierB1/cells/GSE354056__TC.txt': 45 of 90 samples of the series 
+--- GSE354056_Serum_smallRNA_raw_counts.txt.gz (0 MB): first lines 
+  miRNA	SE01	SE02	SE03	SE04	SE05	SE06	SE07	SE08	SE09	SE10	SE11	SE12	SE13	SE14	SE15	SE16	SE17	SE18	SE19	SE20	SE21	SE22	SE23	SE24	SE25	SE26	SE27	SE28	SE29	SE30	SE31	SE32	SE33	SE34	SE35	SE36	SE37	SE38	SE39	SE40	SE41	SE42	SE43	SE44	SE45 
+  hsa-let-7a-2-3p	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0 
+  hsa-let-7a-3p	28	0	0	0	0	0	0	0	46	0	10	20	0	32	0	116	0	0	0	5434	0	0	48	0	0	0	0	0	0	28	0	0	0	112	0	46	0	28	0	0	32	19	16	30	0 
+file columns: 46; id column 'miRNA'; numeric 45 (detection 0, values 45) 
+columns matched to GSM: 45 of 45 
+sample filter before normalisation: 0 of 45 columns kept 
+Error: the sample filter kept no sample
+Execution halted
