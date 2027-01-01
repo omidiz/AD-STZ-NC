@@ -1,0 +1,5 @@
+  get GSE313307_raw_count.csv.gz
+  get GSE313307_series_matrix.txt.gz
+GSE313307: 2 files
+GSE313307 method counts (2027-01-01 15:59:08 UTC) 
+series matrix: 1 file(s), 202 samples; platforms GPL24676 
