@@ -1,1 +1,12 @@
   get GSE131617_RAW.tar
+GSE131617__EC method affy_rma (2027-01-01 12:51:10 UTC) 
+series matrix: 2 file(s), 426 samples; platforms GPL5175 GPL5188 
+sample filter 'gsmfile=analysis/human/stage3/tierB1/cells/GSE131617__EC.txt': 142 of 426 samples of the series 
+RAW.tar: 852 files; types CEL.gz rma-exon-core-dabg.chp.gz rma-gene-core.chp.gz 
+sample filter before normalisation: 142 of 426 kept 
+CEL array types: HuEx-1_0-st-v2 142 
+Bioconductor version 3.20 (BiocManager 1.30.27), R 4.4.3 (2025-02-28)
+Installing package(s) 'pd.huex.1.0.st.v2'
+trying URL 'https://bioconductor.org/packages/3.20/data/annotation/src/contrib/pd.huex.1.0.st.v2_3.14.1.tar.gz'
+Content type 'application/gzip' length 314073786 bytes (299.5 MB)
+=================================

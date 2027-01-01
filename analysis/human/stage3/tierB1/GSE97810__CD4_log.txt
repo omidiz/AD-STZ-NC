@@ -5,3 +5,31 @@ sample filter 'gsmfile=analysis/human/stage3/tierB1/cells/GSE97810__CD4.txt': 20
   PROBE_ID	SYMBOL	2006666496-AVG_Signal	2006666496-Detection-Pval	2008054203-AVG_Signal	2008054203-Detection-Pval	T-10424-1-AVG_Signal	T-10424-1-Detection-Pval	2006668061-AVG_Signal	2006668061-Detection-Pval	2006664966-AVG_Signal	2006664966-Detection-Pval	2008043392-AVG_Signal	2008043392-Detection-Pval	2006677446-AVG_Signal	2006677446-Detection-Pval	T-10404-1-AVG_Signal	T-10404-1-Detection-Pval	2008 
   ILMN_1762337	7A5	87.70399	0.9493507	89.29482	0.3363636	114.9747	0.2025974	104.831	0.6883117	110.4694	0.4025974	107.488	0.4714286	91.31265	0.8402597	95.1159	0.7454545	109.7142	0.3168831	109.8913	0.2818182	107.8356	0.2818182	108.5048	0.4493507	119.1515	0.287013	112.9872	0.5753247	118.656	0.3480519	105.4901	0.7467533	102.9924	0.864935	122.2969	0.3792208	114.6817	0.4142857	130.7462	0.1	108.9835	0.7636 
   ILMN_2055271	A1BG	128.4781	0.006493506	118.6759	0	124.0476	0.06363636	133.3368	0.02987013	133.2003	0.03116883	142.6407	0.007792208	131.6304	0.002597403	122.2182	0.01298701	127.2553	0.02727273	119.3581	0.07792208	142.8688	0.001298701	138.5894	0.01038961	153.8054	0.002597403	143.0265	0.01168831	143.3466	0.01428571	131.4398	0.03246753	126.7913	0.1051948	134.4752	0.1077922	151.6489	0.005194805	161.035 
+file columns: 2138; id column 'PROBE_ID'; numeric 2136 (detection 1068, values 1068) 
+  matched by prefix: 2006666496-AVG_Signal -> 2006666496 
+  matched by prefix: 2008054203-AVG_Signal -> 2008054203 
+  matched by prefix: T-10424-1-AVG_Signal -> T-10424-1 
+  matched by prefix: 1068 columns in all 
+columns matched to GSM: 1068 of 1068 
+sample filter before normalisation: 206 of 1068 columns kept 
+neqc (normexp with detection p-values, quantile, log2) 
+  matched by prefix: 2008043392-AVG_Signal -> 2008043392 
+  matched by prefix: 2008041646-AVG_Signal -> 2008041646 
+  matched by prefix: 2008044319-AVG_Signal -> 2008044319 
+  matched by prefix: 206 columns in all 
+columns matched to GSM: 206 of 206 
+sample filter: 206 of 206 samples kept 
+series-matrix values: no shared features or samples (0, 206) 
+GPL10904: symbols from column 'ORF' (34603 of 34695 rows) 
+Illumina probe ids, but the platform table is not by probe: symbols from GPL10558 (HumanHT-12 v4, ILMN ids) 
+GPL10558: symbols from column 'ILMN_Gene' (47323 of 48107 rows) 
+features with a symbol: 47136 of 47136 
+features finite in every sample: 47136 of 47136 
+sex check: metadata sex for 202 samples; mismatches 1 
+PCA on the 2000 most variable features (label-free): variance explained PC1-5 39.8 6.1 4.7 3.9 3.6 % 
+correlation outliers (flag only, no removal): 4 
+panel blood: genes found 11; median score -0.02 
+panel brain: genes found 12; median score 0 
+panel choroid_plexus: genes found 16; median score -0.01 
+panel ieg: genes found 13; median score -0.08 
+written: 47136 features x 206 samples (log2) 
