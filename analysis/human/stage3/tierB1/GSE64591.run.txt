@@ -1,0 +1,21 @@
+  get GSE64591_fold-change.txt.gz
+  get GSE64591_non-normalized.txt.gz
+  get GSE64591_series_matrix.txt.gz
+GSE64591: 3 files
+GSE64591 method inspect (2027-01-01 16:00:34 UTC) 
+series matrix: 1 file(s), 200 samples; platforms GPL18942 
+--- GSE64591_fold-change.txt.gz (0 MB): first lines 
+  # Fold change data = differential expression (limma test)									 
+  ID_REF	Position	t.test	p.value	adj.p.value	ddCt	FC	meanCT.Cases	meanCt.Control	CARD 
+  hsa-let-7a-000377	A1	-1.895	0.060	0.295	-0.982	1.975	28.485	29.467	CARD A 
+  hsa-miR-10b-002218	A10	-0.505	0.614	0.849	-0.246	1.186	35.181	35.427	CARD A 
+  hsa-miR-15a-000389	A13	-0.935	0.351	0.659	-0.535	1.449	33.060	33.595	CARD A 
+  hsa-miR-16-000391	A15	-0.759	0.449	0.753	-0.236	1.177	21.388	21.624	CARD A 
+--- GSE64591_non-normalized.txt.gz (0.2 MB): first lines 
+  # Matrix non-normalized table for RT-PCR submission.																																																																																																																																																																																																								 
+  # The ID_REF column must contain unique identifiers.																																																																																																																																																																																																								 
+  "# SAMPLE columns should report non-normalized data (e.g., raw Ct_Target)."																																																																																																																																																																																																								 
+  # SAMPLE column header names must match Sample name column in SAMPLES section of Metadata sheet.																																																																																																																																																																																																								 
+  ID_REF	CRTL 1	CRTL 2	CRTL 3	CRTL 4	CRTL 5	CRTL 6	CRTL 7	CRTL 8	CRTL 9	CRTL 10	CRTL 11	CRTL 12	CRTL 13	CRTL 14	CRTL 15	CRTL 16	CRTL 17	CRTL 18	CRTL 19	CRTL 20	CRTL 21	CRTL 22	CRTL 23	CRTL 24	CRTL 25	CRTL 26	CRTL 27	CRTL 28	CRTL 29	CRTL 30	CRTL 31	CRTL 32	CRTL 33	CRTL 34	CRTL 35	CRTL 36	CRTL 37	CRTL 38	CRTL 39	CRTL 40	CRTL 41	CRTL 42	CRTL 43	CRTL 44	CRTL 45	CRTL 46	CRTL 47	CRTL 48	CRTL 49	CRTL 50	CR 
+  hsa-let-7a-000377	26.422	28.967	29.565	23.395	40	29.741	21.012	29.173	27.07	27.291	8.817	31.527	34.665	28.454	22.91	28.915	27.883	26.86	24.543	24.831	27.679	28.041	29.821	32.977	24.942	22.587	27.246	24.541	17.944	27.084	26.529	30.063	32.275	29.672	40	40	26.8	27.414	25.26	18.283	31.377	26.725	30.45	34.853	31.95	22.875	28.39	31.425	27.417	28.66	32.454	28.922	25.007	28.124	26.018	27.869	25.318	30.684 
+no matrix (inspect) 
