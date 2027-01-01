@@ -3,3 +3,31 @@ E-MTAB-6094: 38 files listed, 35 match '^US.*\.txt$', SDRF ['E-MTAB-6094.sdrf.tx
   retry 1 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/094/E-MTAB-6094/Files/US09523754_252665222962_S01_GE1_107_Sep09_1_4_pda33.txt: Remote end closed connection without response
   retry 1 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/094/E-MTAB-6094/Files/US09523754_252665222963_S01_GE1_107_Sep09_1_1_pda43.txt: <urlopen error [Errno 111] Connection refused>
   retry 1 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/094/E-MTAB-6094/Files/US09523754_252665222963_S01_GE1_107_Sep09_1_3_pda46.txt: <urlopen error [Errno 111] Connection refused>
+  retry 1 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/094/E-MTAB-6094/Files/US09523754_252665222963_S01_GE1_107_Sep09_1_4_pda47.txt: <urlopen error [Errno 111] Connection refused>
+E-MTAB-6094 method agilent_auto (2027-01-01 16:32:02 UTC) 
+series matrix: 1 file(s), 35 samples; platforms A-MEXP-2183 
+Agilent format: Feature Extraction, channels  -> method agilent1 
+--- US09523754_252665222962_S01_GE1_107_Sep09_1_1_cda02.txt (25.7 MB): first lines 
+  TYPE	text	text	text	text	integer	float	float	text	text	text	integer	integer	integer	integer	float	float	float	float	float	float	text	text	text	text	text	text	text	text	text	text	text	text	integer	integer	text	integer	integer	integer	float	float	float	float	float	float	float	float	integer	integer	float	integer	float	float	float	float	integer	float	integer	float	integer	text	integer	integer	float	fl 
+  FEPARAMS	Protocol_Name	Protocol_date	Scan_Date	Scan_ScannerName	Scan_NumChannels	Scan_MicronsPerPixelX	Scan_MicronsPerPixelY	Scan_OriginalGUID	Grid_Name	Grid_Date	Grid_NumSubGridRows	Grid_NumSubGridCols	Grid_NumRows	Grid_NumCols	Grid_RowSpacing	Grid_ColSpacing	Grid_OffsetX	Grid_OffsetY	Grid_NomSpotWidth	Grid_NomSpotHeight	Grid_GenomicBuild	FeatureExtractor_Barcode	FeatureExtractor_Sample	FeatureEx 
+  DATA	GE1_107_Sep09 (Read Only)	29-Sep-2009 12:35	11-25-2014 14:47:14	Agilent Technologies Scanner G2505C US09523754	1	5	5	6e14fd0d-89ea-468a-a3ee-e0fa5cf221ae	026652_D_F_20110325	25-Mar-2011 00:00	1	1	532	85	73.3235	63.5	0	36.6617	65	65	hg19:GRCh37:Feb2009	252665222962_1_1		C:\Documents and Settings\Administrator\Desktop\Danilo\Gica\25-11-14 0.10\US09523754_252665222962_S01_H.tif	US09523754_252665 
+Read /kaggle/temp/p3_raw/E-MTAB-6094/US09523754_252665222962_S01_GE1_107_Sep09_1_1_cda02.txt 
+Read /kaggle/temp/p3_raw/E-MTAB-6094/US09523754_252665222962_S01_GE1_107_Sep09_1_2_pda26.txt 
+Read /kaggle/temp/p3_raw/E-MTAB-6094/US09523754_252665222962_S01_GE1_107_Sep09_1_3_pda30.txt 
+Read /kaggle/temp/p3_raw/E-MTAB-6094/US09523754_252665222962_S01_GE1_107_Sep09_1_4_pda33.txt 
+Read /kaggle/temp/p3_raw/E-MTAB-6094/US09523754_252665222963_S01_GE1_107_Sep09_1_1_pda43.txt 
+Read /kaggle/temp/p3_raw/E-MTAB-6094/US09523754_252665222963_S01_GE1_107_Sep09_1_3_pda46.txt 
+Read /kaggle/temp/p3_raw/E-MTAB-6094/US09523754_252665222963_S01_GE1_107_Sep09_1_4_pda47.txt 
+Read /kaggle/temp/p3_raw/E-MTAB-6094/US09523754_252665222964_S01_GE1_107_Sep09_1_2_cda07.txt 
+Read /kaggle/temp/p3_raw/E-MTAB-6094/US09523754_252665222964_S01_GE1_107_Sep09_1_3_pda06.txt 
+Read /kaggle/temp/p3_raw/E-MTAB-6094/US09523754_252665222964_S01_GE1_107_Sep09_1_4_cda08.txt 
+Read /kaggle/temp/p3_raw/E-MTAB-6094/US09523754_252665222965_S01_GE1_107_Sep09_1_1_cda10.txt 
+Read /kaggle/temp/p3_raw/E-MTAB-6094/US09523754_252665222965_S01_GE1_107_Sep09_1_2_pda09.txt 
+Read /kaggle/temp/p3_raw/E-MTAB-6094/US09523754_252665222965_S01_GE1_107_Sep09_1_4_pda12.txt 
+Read /kaggle/temp/p3_raw/E-MTAB-6094/US09523754_252665222966_S01_GE1_107_Sep09_1_1_pda13.txt 
+Read /kaggle/temp/p3_raw/E-MTAB-6094/US09523754_252665222966_S01_GE1_107_Sep09_1_2_cda21.txt 
+Read /kaggle/temp/p3_raw/E-MTAB-6094/US09523754_252665222966_S01_GE1_107_Sep09_1_3_pda39.txt 
+Read /kaggle/temp/p3_raw/E-MTAB-6094/US09523754_252665222966_S01_GE1_107_Sep09_1_4_cda22.txt 
+Error in read.maimages(f, source = "agilent", green.only = TRUE, other.columns = "gIsWellAboveBG") : 
+  File /kaggle/temp/p3_raw/E-MTAB-6094/US09523754_252665222984_S01_GE1_107_Sep09_1_1_cda23.txt has fewer rows than files previously read
+Execution halted
