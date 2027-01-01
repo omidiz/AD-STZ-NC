@@ -1,6 +1,0 @@
-GSE131617__EC method affy_rma (2027-01-01 12:51:10 UTC) 
-series matrix: 2 file(s), 426 samples; platforms GPL5175 GPL5188 
-sample filter 'gsmfile=analysis/human/stage3/tierB1/cells/GSE131617__EC.txt': 142 of 426 samples of the series 
-RAW.tar: 852 files; types CEL.gz rma-exon-core-dabg.chp.gz rma-gene-core.chp.gz 
-sample filter before normalisation: 142 of 426 kept 
-CEL array types: HuEx-1_0-st-v2 142 
