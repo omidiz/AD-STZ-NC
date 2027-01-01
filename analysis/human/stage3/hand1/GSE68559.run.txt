@@ -1,1 +1,13 @@
   get GSE68559_RAW.tar
+  get GSE68559-GPL16558_series_matrix.txt.gz
+  get GSE68559-GPL20148_series_matrix.txt.gz
+GSE68559: 3 files
+GSE68559 method counts_persample (2027-01-01 16:15:07 UTC) 
+series matrix: 2 file(s), 98 samples; platforms GPL16558 GPL20148 
+RAW.tar: 196 files; types het.vcf.gz txt.gz 
+--- GSM1675504_MB011_10_isoforms_expr.txt.gz (7.7 MB): first lines 
+  tracking_id	class_code	nearest_ref_id	gene_id	gene_short_name	tss_id	locus	length	coverage	FPKM	FPKM_conf_lo	FPKM_conf_hi	FPKM_status 
+  ENSG00000237613.2	-	-	ENSG00000237613.2	FAM138A	-	chr1:34553-36081	1528	0	0	0	0	OK 
+  ENST00000417324.1	-	-	ENSG00000237613.2	FAM138A	-	chr1:34553-36081	1187	0	0	0	0	OK 
+  ENST00000461467.1	-	-	ENSG00000237613.2	FAM138A	-	chr1:35244-36073	590	0	0	0	0	OK 
+  ENST00000492842.1	-	-	ENSG00000240361.1	OR4G11P	-	chr1:62947-63887	940	0	0	0	0	OK 
