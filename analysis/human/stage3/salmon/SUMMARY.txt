@@ -1,0 +1,105 @@
+GSE102556 method salmon (2027-01-01 16:16:53 UTC) 
+series matrix: 2 file(s), 341 samples; platforms GPL11154 GPL13112 
+salmon files: 48 
+salmon estimated counts summed to genes (tximport, Ensembl 112 map; non-integer counts expected): 59621 genes x 48 samples 
+series matrix holds no value table (or not used) 
+features with a symbol: 35608 of 59621 
+features finite in every sample: 59621 of 59621 
+sex check: metadata sex for 48 samples; mismatches 0 
+PCA on the 2000 most variable features (label-free): variance explained PC1-5 7.9 5.9 3.5 3.2 3 % 
+correlation outliers (flag only, no removal): 1 
+panel blood: genes found 6; median score -0.08 
+panel brain: genes found 6; median score 0.05 
+panel choroid_plexus: genes found 8; median score -0.04 
+panel ieg: genes found 11; median score -0.03 
+written: 59621 features x 48 samples (counts) 
+GSE104704 method salmon (2027-01-01 16:19:08 UTC) 
+series matrix: 1 file(s), 30 samples; platforms GPL18573 
+salmon files: 30 
+salmon estimated counts summed to genes (tximport, Ensembl 112 map; non-integer counts expected): 59621 genes x 30 samples 
+series matrix holds no value table (or not used) 
+features with a symbol: 35608 of 59621 
+features finite in every sample: 59621 of 59621 
+sex check: metadata sex for 0 samples; mismatches 0 
+PCA on the 2000 most variable features (label-free): variance explained PC1-5 25 7.9 5.4 4.8 4.2 % 
+correlation outliers (flag only, no removal): 2 
+panel blood: genes found 6; median score -0.05 
+panel brain: genes found 6; median score 0.02 
+panel choroid_plexus: genes found 8; median score 0 
+panel ieg: genes found 11; median score -0.18 
+written: 59621 features x 30 samples (counts) 
+GSE113524 method salmon (2027-01-01 16:19:23 UTC) 
+series matrix: 1 file(s), 39 samples; platforms GPL16791 
+salmon files: 39 
+salmon estimated counts summed to genes (tximport, Ensembl 112 map; non-integer counts expected): 59621 genes x 39 samples 
+series matrix holds no value table (or not used) 
+features with a symbol: 35608 of 59621 
+features finite in every sample: 59621 of 59621 
+sex check: metadata sex for 0 samples; mismatches 0 
+PCA on the 2000 most variable features (label-free): variance explained PC1-5 10.2 7.7 5.6 5.2 4.6 % 
+correlation outliers (flag only, no removal): 1 
+panel blood: genes found 6; median score -0.04 
+panel brain: genes found 6; median score 0.06 
+panel choroid_plexus: genes found 8; median score 0.02 
+panel ieg: genes found 11; median score -0.07 
+written: 59621 features x 39 samples (counts) 
+GSE243743 method salmon (2027-01-01 16:19:49 UTC) 
+series matrix: 1 file(s), 94 samples; platforms GPL18573 
+salmon files: 93 
+salmon estimated counts summed to genes (tximport, Ensembl 112 map; non-integer counts expected): 59621 genes x 93 samples 
+series matrix holds no value table (or not used) 
+features with a symbol: 35608 of 59621 
+features finite in every sample: 59621 of 59621 
+sex check: metadata sex for 93 samples; mismatches 13 
+PCA on the 2000 most variable features (label-free): variance explained PC1-5 4.2 2.6 2.3 1.8 1.7 % 
+correlation outliers (flag only, no removal): 0 
+panel blood: genes found 6; median score -0.05 
+panel brain: genes found 6; median score -0.03 
+panel choroid_plexus: genes found 8; median score -0.02 
+panel ieg: genes found 11; median score 0.01 
+written: 59621 features x 93 samples (counts) 
+GSE248417 method salmon (2027-01-01 16:16:54 UTC) 
+series matrix: 1 file(s), 98 samples; platforms GPL24676 
+salmon files: 98 
+salmon estimated counts summed to genes (tximport, Ensembl 112 map; non-integer counts expected): 59621 genes x 98 samples 
+series matrix holds no value table (or not used) 
+features with a symbol: 35608 of 59621 
+features finite in every sample: 59621 of 59621 
+sex check: metadata sex for 0 samples; mismatches 0 
+PCA on the 2000 most variable features (label-free): variance explained PC1-5 8.5 6.7 4 3 2.3 % 
+correlation outliers (flag only, no removal): 0 
+panel blood: genes found 6; median score -0.08 
+panel brain: genes found 6; median score -0.05 
+panel choroid_plexus: genes found 8; median score -0.03 
+panel ieg: genes found 11; median score -0.09 
+written: 59621 features x 98 samples (counts) 
+GSE307931 method salmon (2027-01-01 16:16:56 UTC) 
+series matrix: 1 file(s), 164 samples; platforms GPL30173 
+salmon files: 164 
+salmon estimated counts summed to genes (tximport, Ensembl 112 map; non-integer counts expected): 59621 genes x 164 samples 
+series matrix holds no value table (or not used) 
+features with a symbol: 35608 of 59621 
+features finite in every sample: 59621 of 59621 
+sex check: metadata sex for 164 samples; mismatches 22 
+PCA on the 2000 most variable features (label-free): variance explained PC1-5 26.7 6.1 4.5 3.1 1.9 % 
+correlation outliers (flag only, no removal): 6 
+panel blood: genes found 6; median score -0.03 
+panel brain: genes found 6; median score 0 
+panel choroid_plexus: genes found 8; median score -0.06 
+panel ieg: genes found 11; median score 0 
+written: 59621 features x 164 samples (counts) 
+PRJNA949611 method salmon (2027-01-01 16:16:55 UTC) 
+series matrix: 1 file(s), 138 samples; platforms RNA-seq 
+salmon files: 138 
+salmon estimated counts summed to genes (tximport, Ensembl 112 map; non-integer counts expected): 59621 genes x 138 samples 
+series matrix holds no value table (or not used) 
+features with a symbol: 35608 of 59621 
+features finite in every sample: 59621 of 59621 
+sex check: metadata sex for 138 samples; mismatches 1 
+PCA on the 2000 most variable features (label-free): variance explained PC1-5 8.2 5.3 3.4 3.2 2.6 % 
+correlation outliers (flag only, no removal): 5 
+panel blood: genes found 6; median score -0.02 
+panel brain: genes found 6; median score -0.02 
+panel choroid_plexus: genes found 8; median score -0.03 
+panel ieg: genes found 11; median score -0.04 
+written: 59621 features x 138 samples (counts) 
