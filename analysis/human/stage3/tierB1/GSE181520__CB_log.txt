@@ -1,0 +1,9 @@
+GSE181520__CB method counts (2027-01-01 16:15:05 UTC) 
+series matrix: 1 file(s), 192 samples; platforms GPL16791 
+sample filter 'gsmfile=analysis/human/stage3/tierB1/cells/GSE181520__CB.txt': 24 of 192 samples of the series 
+--- GSE181520_Raw_gene_counts_matrix.txt.gz (0.4 MB): first lines 
+  Mature_miRNA	Sample_1	Sample_2	Sample_3	Sample_4	Sample_5	Sample_6	Sample_7	Sample_8	Sample_9	Sample_10	Sample_11	Sample_12	Sample_13	Sample_14	Sample_15	Sample_16	Sample_17	Sample_18	Sample_19	Sample_20	Sample_21	Sample_22	Sample_23	Sample_24	Sample_25	Sample_26	Sample_27	Sample_28	Sample_29	Sample_30	Sample_31	Sample_32	Sample_33	Sample_34	Sample_35	Sample_36	Sample_37	Sample_38	Sample_39	Sample 
+  hsa-let-7a-2-3p	29	20	9	27	7	7	5	10	18	20	10	16	3	13	7	18	10	13	27	21	12	12	30	11	15	4	19	8	9	30	4	11	17	13	14	8	8	18	8	17	6	4	13	14	4	9	15	16	4	6	11	6	1	6	5	3	3	6	3	13	2	12	3	4	5	12	3	10	14	7	4	3	10	9	14	7	6	17	2	4	8	15	32	24	9	7	22	7	6	8	12	9	1	4	13	9	22	5	17	9	4	23	5	9	10	33	35	19	15	8	17	13	7	9	16	3	6	3	5	26	10	43	11	3	12	27	7	8	2	9	14	11	1	10	2	5	0	11	6	21	9	3	3	10	5	7	23	21	2	14	36	14	2	13	2 
+  hsa-let-7a-3p	1679	3468	2010	4464	2428	1349	531	1009	1014	3432	2012	3474	1094	1569	1588	2760	1080	4434	1921	3959	4860	1801	4619	4277	2811	2661	2616	4938	3379	5812	4925	5291	5716	3402	4834	4271	1641	5031	6036	3802	2286	1797	3558	2713	2693	2895	3748	4039	2689	4200	7059	5338	5647	4825	5491	6319	4990	3844	3948	5835	4494	6002	5095	3129	3485	4566	3012	8282	5590	3320	4024	4349	1632	1990	1228	1569	1183	41 
+file columns: 194; id column 'Mature_miRNA'; numeric 192 (detection 0, values 192) 
+columns matched to GSM: 0 of 192; unmatched e.g. Sample_1, Sample_2, Sample_3, Sample_4, Sample_5 
