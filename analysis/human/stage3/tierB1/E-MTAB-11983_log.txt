@@ -1,0 +1,2 @@
+E-MTAB-11983 method affy_rma (2027-01-01 16:08:45 UTC) 
+series matrix: 1 file(s), 20 samples; platforms A-MTAB-537 

@@ -1,3 +1,5 @@
   retry 1 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/983/E-MTAB-11983/Files/: <urlopen error [Errno 111] Connection refused>
 E-MTAB-11983: 22 files listed, 20 match '\.CEL$', SDRF ['E-MTAB-11983.sdrf.txt']
   retry 1 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/983/E-MTAB-11983/Files/ADC3.CEL: <urlopen error [Errno 111] Connection refused>
+E-MTAB-11983 method affy_rma (2027-01-01 16:08:45 UTC) 
+series matrix: 1 file(s), 20 samples; platforms A-MTAB-537 
