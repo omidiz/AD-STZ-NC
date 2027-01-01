@@ -1,7 +1,7 @@
   get GSE95587_RAW.tar
   get GSE95587_series_matrix.txt.gz
 GSE95587: 2 files
-GSE95587 method counts_persample (2027-01-01 15:36:22 UTC) 
+GSE95587 method counts_persample (2027-01-01 15:59:42 UTC) 
 series matrix: 1 file(s), 117 samples; platforms GPL16791 
 RAW.tar: 117 files; types tsv.gz 
 --- GSM2516806_sample1.tsv.gz (0.3 MB): first lines 
