@@ -18,3 +18,6 @@ neqc (normexp with detection p-values, quantile, log2)
 columns matched to GSM: 98 of 98 
 sample filter: 98 of 98 samples kept 
 v the series-matrix values: 98 samples, 47323 features; Spearman r median 0.957, min 0.93; samples with r < 0.5: 0 
+GPL10558: symbols from column 'ILMN_Gene' (47323 of 48107 rows) 
+features with a symbol: 47323 of 47323 
+features finite in every sample: 47323 of 47323 

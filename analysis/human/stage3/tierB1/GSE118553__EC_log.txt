@@ -14,3 +14,14 @@ neqc (normexp with detection p-values, quantile, log2)
 columns matched to GSM: 98 of 98 
 sample filter: 98 of 98 samples kept 
 v the series-matrix values: 98 samples, 47323 features; Spearman r median 0.957, min 0.93; samples with r < 0.5: 0 
+GPL10558: symbols from column 'ILMN_Gene' (47323 of 48107 rows) 
+features with a symbol: 47323 of 47323 
+features finite in every sample: 47323 of 47323 
+sex check: metadata sex for 98 samples; mismatches 6 
+PCA on the 2000 most variable features (label-free): variance explained PC1-5 51.6 11 5.4 3.8 2.9 % 
+correlation outliers (flag only, no removal): 0 
+panel blood: genes found 11; median score -0.01 
+panel brain: genes found 12; median score 0.08 
+panel choroid_plexus: genes found 16; median score -0.11 
+panel ieg: genes found 13; median score -0.18 
+written: 47323 features x 98 samples (log2) 
