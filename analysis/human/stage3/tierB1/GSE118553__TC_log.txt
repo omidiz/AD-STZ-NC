@@ -13,3 +13,4 @@ neqc (normexp with detection p-values, quantile, log2)
   matched by a token of 'title': 115 
 columns matched to GSM: 115 of 115 
 sample filter: 115 of 115 samples kept 
+v the series-matrix values: 115 samples, 47323 features; Spearman r median 0.963, min 0.874; samples with r < 0.5: 0 

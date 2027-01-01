@@ -1,0 +1,11 @@
+GSE338073 method inspect (2027-01-01 12:58:07 UTC) 
+series matrix: 1 file(s), 289 samples; platforms GPL37194 
+RAW.tar: 1 files; types txt.gz 
+--- GPL37194_custom_card.txt.gz (0 MB): first lines 
+  ID_REF	Replicate	Assay Name	Assay ID	Assay Target Sequence	mirBaseV21 ID	mirBase V21 Name	Assay Ports	Assay Well Position	Annotation Notes 
+  hsa-miR-2110-477971	1	hsa-miR-2110	477971_mir	UUGGGGAAACGGCCGCUGAGUG	MIMAT0010133	hsa-miR-2110	p1_4	A01	 
+  hsa-miR-2110-477971	2	hsa-miR-2110	477971_mir	UUGGGGAAACGGCCGCUGAGUG	MIMAT0010133	hsa-miR-2110	p1_4	A02	 
+  hsa-miR-2110-477971	3	hsa-miR-2110	477971_mir	UUGGGGAAACGGCCGCUGAGUG	MIMAT0010133	hsa-miR-2110	p1_4	A03	 
+  hsa-miR-885-5p-478207	1	hsa-miR-885-5p	478207_mir	UCCAUUACACUACCCUGCCUCU	MIMAT0004947	hsa-miR-885-5p	p1_4	A04	 
+  hsa-miR-885-5p-478207	2	hsa-miR-885-5p	478207_mir	UCCAUUACACUACCCUGCCUCU	MIMAT0004947	hsa-miR-885-5p	p1_4	A05	 
+no matrix (inspect) 
