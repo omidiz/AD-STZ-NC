@@ -1,0 +1,10 @@
+GSE215789__SERUM method counts (2027-01-01 15:36:12 UTC) 
+series matrix: 1 file(s), 217 samples; platforms GPL24676 
+sample filter 'gsmfile=analysis/human/stage3/tierB1/cells/GSE215789__SERUM.txt': 112 of 217 samples of the series 
+--- GSE215789_miR.Counts_plasma.csv.gz (0.1 MB): first lines 
+  miRNA,Memories_AZM06542_Plasma_S49_R1_001.fastq,Memories_AZM06569_Plasma_S97_R1_001.fastq,Memories_AZM06591_Plasma_S17_R1_001.fastq,Memories_AZM06639_Plasma_S42_R1_001.fastq,Memories_AZM06666_Plasma_S65_R1_001.fastq,Memories_AZM06669_Plasma_S144_R1_001.fastq,Memories_AZM06672_Plasma_S89_R1_001.fastq,Memories_AZM06673_Plasma_S95_R1_001.fastq,Memories_AZM06674_Plasma_S117_R1_001.fastq,Memories_AZM06 
+  hsa-let-7a-2-3p,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0 
+  hsa-let-7a-3p,16,0,0,0,0,178,8,0,0,3,18,17,30,18,13,15,0,0,124,60,28,0,6,7,0,11,8,0,29,0,0,11,0,18,0,0,0,5,0,0,0,14,0,10,23,62,13,13,5,3,47,104,16,22,0,13,0,0,0,0,0,24,30,210,46,266,16,40,5,71,40,0,0,0,0,39,0,14,17,49,34,29,0,0,219,0,16,10,0,0,13,0,0,0,0,105,52,0,28,58,57,63,0,0,2 
+file columns: 106; id column 'miRNA'; numeric 105 (detection 0, values 105) 
+columns matched to GSM: 105 of 105 
+sample filter before normalisation: 0 of 105 columns kept 
