@@ -1,1 +1,16 @@
 GSE44771 method series (2027-01-01 16:15:06 UTC) 
+series matrix: 1 file(s), 230 samples; platforms GPL4372 
+rows with missing values dropped: 2095 of 39280 
+FLAG PROCESSED: the series-matrix values (log scale, kept as they are); normalisation as deposited by the authors 
+series matrix holds no value table (or not used) 
+GPL4372: symbols from column 'ORF' (21420 of 39302 rows) 
+features with a symbol: 20669 of 37185 
+features finite in every sample: 37185 of 37185 
+sex check: metadata sex for 230 samples; mismatches 3 
+PCA on the 2000 most variable features (label-free): variance explained PC1-5 53.1 5.8 4.3 3.7 3.1 % 
+correlation outliers (flag only, no removal): 0 
+panel blood: genes found 8; median score -0.12 
+panel brain: genes found 11; median score 0.02 
+panel choroid_plexus: genes found 13; median score -0.1 
+panel ieg: genes found 11; median score -0.11 
+written: 37185 features x 230 samples (log2) 
