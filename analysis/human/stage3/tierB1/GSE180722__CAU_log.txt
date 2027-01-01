@@ -7,3 +7,14 @@ CEL array types: Clariom_D_Human 16
 Clariom_D_Human: RMA 138745 probe sets x 16 arrays 
 sample filter: 16 of 16 samples kept 
 v the series-matrix values: 16 samples, 135574 features; Spearman r median 0.974, min 0.973; samples with r < 0.5: 0 
+GPL23126: symbols from column 'gene_assignment' (86161 of 138745 rows) 
+features with a symbol: 86161 of 138745 
+features finite in every sample: 138745 of 138745 
+sex check: metadata sex for 16 samples; mismatches 8 
+PCA on the 2000 most variable features (label-free): variance explained PC1-5 92.7 2 1.1 0.8 0.5 % 
+correlation outliers (flag only, no removal): 0 
+panel blood: genes found 6; median score 0.1 
+panel brain: genes found 6; median score -0.08 
+panel choroid_plexus: genes found 8; median score -0.15 
+panel ieg: genes found 11; median score -0.16 
+written: 138745 features x 16 samples (log2) 

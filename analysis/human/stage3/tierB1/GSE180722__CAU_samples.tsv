@@ -1,0 +1,17 @@
+gsm	title	platform_id	source_name_ch1	description	matrix_file
+GSM5469012	CAU_17_Case	GPL23126	Human postmortem caudate	mRNA & lncRNA transcriptome data	GSE180722_series_matrix.txt.gz
+GSM5469013	CAU_18_Control	GPL23126	Human postmortem caudate	mRNA & lncRNA transcriptome data	GSE180722_series_matrix.txt.gz
+GSM5469014	CAU_19_Case	GPL23126	Human postmortem caudate	mRNA & lncRNA transcriptome data	GSE180722_series_matrix.txt.gz
+GSM5469015	CAU_20_Control	GPL23126	Human postmortem caudate	mRNA & lncRNA transcriptome data	GSE180722_series_matrix.txt.gz
+GSM5469016	CAU_21_Case	GPL23126	Human postmortem caudate	mRNA & lncRNA transcriptome data	GSE180722_series_matrix.txt.gz
+GSM5469017	CAU_22_Control	GPL23126	Human postmortem caudate	mRNA & lncRNA transcriptome data	GSE180722_series_matrix.txt.gz
+GSM5469018	CAU_23_Control	GPL23126	Human postmortem caudate	mRNA & lncRNA transcriptome data	GSE180722_series_matrix.txt.gz
+GSM5469019	CAU_24_Case	GPL23126	Human postmortem caudate	mRNA & lncRNA transcriptome data	GSE180722_series_matrix.txt.gz
+GSM5469020	CAU_25_Control	GPL23126	Human postmortem caudate	mRNA & lncRNA transcriptome data	GSE180722_series_matrix.txt.gz
+GSM5469021	CAU_26_Control	GPL23126	Human postmortem caudate	mRNA & lncRNA transcriptome data	GSE180722_series_matrix.txt.gz
+GSM5469022	CAU_27_Case	GPL23126	Human postmortem caudate	mRNA & lncRNA transcriptome data	GSE180722_series_matrix.txt.gz
+GSM5469023	CAU_28_Case	GPL23126	Human postmortem caudate	mRNA & lncRNA transcriptome data	GSE180722_series_matrix.txt.gz
+GSM5469024	CAU_29_Case	GPL23126	Human postmortem caudate	mRNA & lncRNA transcriptome data	GSE180722_series_matrix.txt.gz
+GSM5469025	CAU_30_Case	GPL23126	Human postmortem caudate	mRNA & lncRNA transcriptome data	GSE180722_series_matrix.txt.gz
+GSM5469026	CAU_31_Control	GPL23126	Human postmortem caudate	mRNA & lncRNA transcriptome data	GSE180722_series_matrix.txt.gz
+GSM5469027	CAU_32_Control	GPL23126	Human postmortem caudate	mRNA & lncRNA transcriptome data	GSE180722_series_matrix.txt.gz

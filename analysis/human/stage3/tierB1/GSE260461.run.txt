@@ -1,1 +1,19 @@
   get GSE260461_RAW.tar
+  get GSE260461_series_matrix.txt.gz
+GSE260461: 2 files
+GSE260461 method counts_persample (2027-01-01 16:07:03 UTC) 
+series matrix: 1 file(s), 39 samples; platforms GPL37309 
+sample filter 'gsmfile=analysis/human/stage3/tierB1/cells/GSE260461.txt': 37 of 39 samples of the series 
+RAW.tar: 117 files; types mtx.gz tsv.gz 
+sample filter before normalisation: 111 of 117 kept 
+--- GSM8117703_APOE3_barcodes.tsv.gz (0.1 MB): first lines 
+  AAACCCAAGAGGCCAT-1 
+  AAACCCACAGAGGTTG-1 
+  AAACCCACAGGTGTTT-1 
+  AAACCCAGTGACTATC-1 
+  AAACCCAGTTTGAAAG-1 
+file not read: GSM8117703_APOE3_barcodes.tsv.gz: attempt to select less than one element in get1index 
+file not read: GSM8117703_APOE3_features.tsv.gz: attempt to select less than one element in get1index 
+file not read: GSM8117703_APOE3_matrix.mtx.gz: attempt to select less than one element in get1index 
+file not read: GSM8117704_APOE4_barcodes.tsv.gz: attempt to select less than one element in get1index 
+file not read: GSM8117704_APOE4_features.tsv.gz: attempt to select less than one element in get1index 
