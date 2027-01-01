@@ -4,3 +4,5 @@ sample filter 'gsmfile=analysis/human/stage3/tierB1/cells/GSE138974__CD8.txt': 1
 RAW.tar: 198 files; types CEL.gz rma-gene-full.chp.gz sst-rma-gene-full.chp.gz 
 sample filter before normalisation: 19 of 99 kept 
 CEL array types: HTA-2_0 19 
+HTA-2_0: RMA 70523 probe sets x 19 arrays 
+sample filter: 19 of 19 samples kept 
