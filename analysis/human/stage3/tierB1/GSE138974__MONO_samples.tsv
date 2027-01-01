@@ -1,0 +1,20 @@
+gsm	title	platform_id	source_name_ch1	description	matrix_file
+GSM4125503	F001_CD14_Rep_1	GPL17586	Human CD14+ blood cells from a smoking adult	Gene expression from human CD14+ blood cells from a smoking adult	GSE138974_series_matrix.txt.gz
+GSM4125504	F002_CD14_Rep_2	GPL17586	Human CD14+ blood cells from a nonsmoking adult	Gene expression from human CD14+ blood cells from a nonsmoking adult	GSE138974_series_matrix.txt.gz
+GSM4125505	F003_CD14_Rep_3	GPL17586	Human CD14+ blood cells from a nonsmoking adult	Gene expression from human CD14+ blood cells from a nonsmoking adult	GSE138974_series_matrix.txt.gz
+GSM4125506	F005_CD14_Rep_4	GPL17586	Human CD14+ blood cells from a smoking adult	Gene expression from human CD14+ blood cells from a smoking adult	GSE138974_series_matrix.txt.gz
+GSM4125507	F007_CD14_Rep_5	GPL17586	Human CD14+ blood cells from a smoking adult	Gene expression from human CD14+ blood cells from a smoking adult	GSE138974_series_matrix.txt.gz
+GSM4125508	F014_CD14_Rep_6	GPL17586	Human CD14+ blood cells from a nonsmoking adult	Gene expression from human CD14+ blood cells from a nonsmoking adult	GSE138974_series_matrix.txt.gz
+GSM4125509	F015_CD14_Rep_7	GPL17586	Human CD14+ blood cells from a nonsmoking adult	Gene expression from human CD14+ blood cells from a nonsmoking adult	GSE138974_series_matrix.txt.gz
+GSM4125510	F016_CD14_Rep_8	GPL17586	Human CD14+ blood cells from a smoking adult	Gene expression from human CD14+ blood cells from a smoking adult	GSE138974_series_matrix.txt.gz
+GSM4125511	F017_CD14_Rep_9	GPL17586	Human CD14+ blood cells from a nonsmoking adult	Gene expression from human CD14+ blood cells from a nonsmoking adult	GSE138974_series_matrix.txt.gz
+GSM4125512	F018_CD14_Rep_10	GPL17586	Human CD14+ blood cells from a smoking adult	Gene expression from human CD14+ blood cells from a smoking adult	GSE138974_series_matrix.txt.gz
+GSM4125513	F025_1_CD14_Rep_1	GPL17586	Human CD14+ blood cells from a nonsmoking adult	Gene expression from human CD14+ blood cells from a nonsmoking adult	GSE138974_series_matrix.txt.gz
+GSM4125514	F026_1_CD14_Rep_2	GPL17586	Human CD14+ blood cells from a nonsmoking adult	Gene expression from human CD14+ blood cells from a nonsmoking adult	GSE138974_series_matrix.txt.gz
+GSM4125515	F031_1_CD14_Rep_4	GPL17586	Human CD14+ blood cells from a smoking adult	Gene expression from human CD14+ blood cells from a smoking adult	GSE138974_series_matrix.txt.gz
+GSM4125516	F033_1_CD14_Rep_5	GPL17586	Human CD14+ blood cells from a nonsmoking adult	Gene expression from human CD14+ blood cells from a nonsmoking adult	GSE138974_series_matrix.txt.gz
+GSM4125517	F037_1_CD14_Rep_6	GPL17586	Human CD14+ blood cells from a smoking adult	Gene expression from human CD14+ blood cells from a smoking adult	GSE138974_series_matrix.txt.gz
+GSM4125518	F040_1_CD14_Rep_7	GPL17586	Human CD14+ blood cells from a smoking adult	Gene expression from human CD14+ blood cells from a smoking adult	GSE138974_series_matrix.txt.gz
+GSM4125519	F043_1_CD14_Rep_8	GPL17586	Human CD14+ blood cells from a nonsmoking adult	Gene expression from human CD14+ blood cells from a nonsmoking adult	GSE138974_series_matrix.txt.gz
+GSM4125520	F047_1_CD14_Rep_9	GPL17586	Human CD14+ blood cells from a nonsmoking adult	Gene expression from human CD14+ blood cells from a nonsmoking adult	GSE138974_series_matrix.txt.gz
+GSM4125521	F048_1_CD14_Rep_10	GPL17586	Human CD14+ blood cells from a smoking adult	Gene expression from human CD14+ blood cells from a smoking adult	GSE138974_series_matrix.txt.gz
