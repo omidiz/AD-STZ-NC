@@ -230,3 +230,13 @@ CHECK 6, PROCESSED 3, FPKM-ONLY 1, TARGETED 1.
   E-MTAB-5278 redo. New in `P3_preprocess.R`: Excel title rows skipped, numbered columns matched to numbered titles, raw-count
   columns "(raw)", per-sample FPKM files. GSE241957 (NanoString PanCancer Immune panel) is not pre-processed: a targeted panel
   has a supporting role only (protocol 6.1). GSE222007: its files are single-cell (sample file type), so tier C, not bulk.
+- 2027-01-01, FASTQ round 3: 163 of 164 done; in all 610 of 611 samples quantified (GSE243743 GSM7795102: salmon failed).
+  Mapping rate (median, min): PRJNA949611 84.5, 79.5; GSE102556 56.7, 41.5; GSE307931 52.1, 29.4; GSE248417 50.9, 36.9;
+  GSE104704 54.7; GSE113524 41.1; GSE243743 15.8. GSE243743 is Smart-seq2 with 2 x 38 bp reads (NextSeq 500; the authors used
+  fastp and salmon 1.7): k 31 leaves few k-mers in 38 bp reads. Proposal: re-quantify GSE243743 with a k 19 index (salmon
+  guidance for short reads), logged as a fixed choice for reads < 50 bp; until then its gene counts carry the low mapping rate.
+  The other low rates (45–57%) are stranded total-RNA libraries (intronic reads): read in P3.6.
+- 2027-01-01, Tier B batch 1, run 2: 11 rows done and 4 inspected by 13:01, then nothing for 2 hours: the three GSE131617 rows
+  (Affymetrix Human Exon 1.0 ST, 142 arrays each) ran RMA at the same time. Fix: rows in `tierB1/HEAVY` run one at a time (flock
+  in `run_stage3.sh`). GSE132607 (PrimeView) stopped: no oligo annotation package; now RMA with affy and the CDF package (FLAG
+  AFFY-CDF). The remaining 133 rows (`tierB1/REDO`) are split over 10 notebooks (`hs3_tierB1_slot0..9`).

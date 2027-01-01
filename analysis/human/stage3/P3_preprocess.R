@@ -200,9 +200,15 @@ if (method == "inspect") {
   ty <- sapply(f, function(x) affyio::read.celfile.header(x)$cdfName); say("CEL array types: ", paste(names(table(ty)), table(ty), collapse = "; "))
   for (t in unique(ty)) {
     pd <- oligo:::cleanPlatformName(t)
-    if (!requireNamespace(pd, quietly = TRUE)) BiocManager::install(pd, update = FALSE, ask = FALSE)
-    r <- oligo::rma(oligo::read.celfiles(f[ty == t], pkgname = pd))
-    e <- exprs(r); colnames(e) <- fg[basename(f[ty == t])]; say(t, ": RMA ", nrow(e), " probe sets x ", ncol(e), " arrays")  # oligo keeps the file order
+    if (!requireNamespace(pd, quietly = TRUE)) tryCatch(BiocManager::install(pd, update = FALSE, ask = FALSE), error = function(e) NULL)
+    if (requireNamespace(pd, quietly = TRUE)) {
+      r <- oligo::rma(oligo::read.celfiles(f[ty == t], pkgname = pd)); e <- exprs(r)
+    } else {  # no oligo annotation package (GSE132607: PrimeView): affy RMA with the CDF package
+      cdf <- paste0(tolower(gsub("[^A-Za-z0-9]", "", t)), "cdf")
+      for (pk in c("affy", cdf)) if (!requireNamespace(pk, quietly = TRUE)) BiocManager::install(pk, update = FALSE, ask = FALSE)
+      e <- Biobase::exprs(affy::justRMA(filenames = f[ty == t])); say("FLAG AFFY-CDF: no oligo package for ", t, ": RMA with affy and the ", cdf, " package")
+    }
+    colnames(e) <- fg[basename(f[ty == t])]; say(t, ": RMA ", nrow(e), " probe sets x ", ncol(e), " arrays")  # both keep the file order
     E <- if (is.null(E)) e else { k <- intersect(rownames(E), rownames(e)); say("second array type: kept ", length(k), " shared probe sets"); cbind(E[k, ], e[k, ]) }
   }
 } else if (method == "agilent1") {
