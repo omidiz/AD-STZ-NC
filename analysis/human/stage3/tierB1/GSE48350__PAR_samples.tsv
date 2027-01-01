@@ -1,0 +1,69 @@
+gsm	title	platform_id	source_name_ch1	description	matrix_file
+GSM300166	PostcentralGyrus_female_91yrs_indiv10	GPL570	brain, postcentral gyrus, female, 91 years	Brain from cognitively intact individual.	GSE48350_series_matrix.txt.gz
+GSM300175	PostcentralGyrus_male_45yrs_indiv12	GPL570	brain, postcentral gyrus, male, 45 years	Brain from cognitively intact individual.	GSE48350_series_matrix.txt.gz
+GSM300179	PostcentralGyrus_male_95yrs_indiv14	GPL570	brain, postcentral gyrus, male, 95 years	Brain from cognitively intact individual.	GSE48350_series_matrix.txt.gz
+GSM300183	PostcentralGyrus_male_80yrs_indiv15	GPL570	brain, postcentral gyrus, male, 80 years	Brain from cognitively intact individual.	GSE48350_series_matrix.txt.gz
+GSM300194	PostcentralGyrus_female_99yrs_indiv2	GPL570	brain, postcentral gyrus, female, 99 years	Brain from cognitively intact individual.	GSE48350_series_matrix.txt.gz
+GSM300198	PostcentralGyrus_female_74yrs_indiv21	GPL570	brain, postcentral gyrus, female, 74 years	Brain from cognitively intact individual.	GSE48350_series_matrix.txt.gz
+GSM300200	PostcentralGyrus_female_92yrs_indiv26	GPL570	brain, postcentral gyrus, female, 92 years	Brain from cognitively intact individual.	GSE48350_series_matrix.txt.gz
+GSM300202	PostcentralGyrus_female_91yrs_indiv27	GPL570	brain, postcentral gyrus, female, 91 years	Brain from cognitively intact individual.	GSE48350_series_matrix.txt.gz
+GSM300206	PostcentralGyrus_male_83yrs_indiv28	GPL570	brain, postcentral gyrus, male, 83 years	Brain from cognitively intact individual.	GSE48350_series_matrix.txt.gz
+GSM300210	PostcentralGyrus_male_28yrs_indiv29	GPL570	brain, postcentral gyrus, male, 28 years	Brain from cognitively intact individual.	GSE48350_series_matrix.txt.gz
+GSM300212	PostcentralGyrus_female_74yrs_indiv30	GPL570	brain, postcentral gyrus, female, 74 years	Brain from cognitively intact individual.	GSE48350_series_matrix.txt.gz
+GSM300216	PostcentralGyrus_male_97yrs_indiv34	GPL570	brain, postcentral gyrus, male, 97 years	Brain from cognitively intact individual.	GSE48350_series_matrix.txt.gz
+GSM300220	PostcentralGyrus_female_34yrs_indiv35	GPL570	brain, postcentral gyrus, female, 34 years	Brain from cognitively intact individual.	GSE48350_series_matrix.txt.gz
+GSM300224	PostcentralGyrus_female_74yrs_indiv38	GPL570	brain, postcentral gyrus, female, 74 years	Brain from cognitively intact individual.	GSE48350_series_matrix.txt.gz
+GSM300226	PostcentralGyrus_female_90yrs_indiv40	GPL570	brain, postcentral gyrus, female, 90 years	Brain from cognitively intact individual.	GSE48350_series_matrix.txt.gz
+GSM300232	PostcentralGyrus_female_37yrs_indiv45	GPL570	brain, postcentral gyrus, female, 37 years	Brain from cognitively intact individual.	GSE48350_series_matrix.txt.gz
+GSM300236	PostcentralGyrus_male_85yrs_indiv46	GPL570	brain, postcentral gyrus, male, 85 years	Brain from cognitively intact individual.	GSE48350_series_matrix.txt.gz
+GSM300240	PostcentralGyrus_female_70yrs_indiv47	GPL570	brain, postcentral gyrus, female, 70 years	Brain from cognitively intact individual.	GSE48350_series_matrix.txt.gz
+GSM300244	PostcentralGyrus_female_64yrs_indiv52	GPL570	brain, postcentral gyrus, female, 64 years	Brain from cognitively intact individual.	GSE48350_series_matrix.txt.gz
+GSM300246	PostcentralGyrus_male_70yrs_indiv53	GPL570	brain, postcentral gyrus, male, 70 years	Brain from cognitively intact individual.	GSE48350_series_matrix.txt.gz
+GSM300249	PostcentralGyrus_female_85yrs_indiv54	GPL570	brain, postcentral gyrus, female, 85 years	Brain from cognitively intact individual.	GSE48350_series_matrix.txt.gz
+GSM300253	PostcentralGyrus_male_21yrs_indiv66	GPL570	brain, postcentral gyrus, male, 21 years	Brain from cognitively intact individual.	GSE48350_series_matrix.txt.gz
+GSM300256	PostcentralGyrus_male_69yrs_indiv67	GPL570	brain, postcentral gyrus, male, 69 years	Brain from cognitively intact individual.	GSE48350_series_matrix.txt.gz
+GSM300259	PostcentralGyrus_male_40yrs_indiv68	GPL570	brain, postcentral gyrus, male, 40 years	Brain from cognitively intact individual.	GSE48350_series_matrix.txt.gz
+GSM300263	PostcentralGyrus_male_52yrs_indiv71	GPL570	brain, postcentral gyrus, male, 52 years	Brain from cognitively intact individual.	GSE48350_series_matrix.txt.gz
+GSM300265	PostcentralGyrus_male_75yrs_indiv72	GPL570	brain, postcentral gyrus, male, 75 years	Brain from cognitively intact individual.	GSE48350_series_matrix.txt.gz
+GSM300269	PostcentralGyrus_male_86yrs_indiv73	GPL570	brain, postcentral gyrus, male, 86 years	Brain from cognitively intact individual.	GSE48350_series_matrix.txt.gz
+GSM300273	PostcentralGyrus_female_26yrs_indiv76	GPL570	brain, postcentral gyrus, female, 26 years	Brain from cognitively intact individual.	GSE48350_series_matrix.txt.gz
+GSM300277	PostcentralGyrus_male_20yrs_indiv77	GPL570	brain, postcentral gyrus, male, 20 years	Brain from cognitively intact individual.	GSE48350_series_matrix.txt.gz
+GSM300281	PostcentralGyrus_male_20yrs_indiv78	GPL570	brain, postcentral gyrus, male, 20 years	Brain from cognitively intact individual.	GSE48350_series_matrix.txt.gz
+GSM300283	PostcentralGyrus_female_36yrs_indiv79	GPL570	brain, postcentral gyrus, female, 36 years	Brain from cognitively intact individual.	GSE48350_series_matrix.txt.gz
+GSM300287	PostcentralGyrus_male_69yrs_indiv8	GPL570	brain, postcentral gyrus, male, 69 years	Brain from cognitively intact individual.	GSE48350_series_matrix.txt.gz
+GSM300291	PostcentralGyrus_female_44yrs_indiv80	GPL570	brain, postcentral gyrus, female, 44 years	Brain from cognitively intact individual.	GSE48350_series_matrix.txt.gz
+GSM300295	PostcentralGyrus_female_48yrs_indiv81	GPL570	brain, postcentral gyrus, female, 48 years	Brain from cognitively intact individual.	GSE48350_series_matrix.txt.gz
+GSM300302	PostcentralGyrus_male_20yrs_indiv83	GPL570	brain, postcentral gyrus, male, 20 years	Brain from cognitively intact individual.	GSE48350_series_matrix.txt.gz
+GSM300306	PostcentralGyrus_male_33yrs_indiv84	GPL570	brain, postcentral gyrus, male, 33 years	Brain from cognitively intact individual.	GSE48350_series_matrix.txt.gz
+GSM300310	PostcentralGyrus_male_22yrs_indiv85	GPL570	brain, postcentral gyrus, male, 22 years	Brain from cognitively intact individual.	GSE48350_series_matrix.txt.gz
+GSM300314	PostcentralGyrus_male_42yrs_indiv86	GPL570	brain, postcentral gyrus, male, 42 years	Brain from cognitively intact individual.	GSE48350_series_matrix.txt.gz
+GSM300318	PostcentralGyrus_male_45yrs_indiv87	GPL570	brain, postcentral gyrus, male, 45 years	Brain from cognitively intact individual.	GSE48350_series_matrix.txt.gz
+GSM300322	PostcentralGyrus_female_47yrs_indiv88	GPL570	brain, postcentral gyrus, female, 47 years	Brain from cognitively intact individual.	GSE48350_series_matrix.txt.gz
+GSM300326	PostcentralGyrus_male_69yrs_indiv93	GPL570	brain, postcentral gyrus, male, 69 years	Brain from cognitively intact individual.	GSE48350_series_matrix.txt.gz
+GSM300330	PostcentralGyrus_female_91yrs_indiv94	GPL570	brain, postcentral gyrus, female, 91 years	Brain from cognitively intact individual.	GSE48350_series_matrix.txt.gz
+GSM300340	PostcentralGyrus_female_82yrs_indiv98	GPL570	brain, postcentral gyrus, female, 82 years	Brain from cognitively intact individual.	GSE48350_series_matrix.txt.gz
+GSM1176230	post-central gyrus_female_60_AD_20	GPL570	post-central gyrus_female_AD	post-mortem tissue	GSE48350_series_matrix.txt.gz
+GSM1176231	post-central gyrus_female_74_AD_37	GPL570	post-central gyrus_female_AD	post-mortem tissue	GSE48350_series_matrix.txt.gz
+GSM1176232	post-central gyrus_female_76_AD_48	GPL570	post-central gyrus_female_AD	post-mortem tissue	GSE48350_series_matrix.txt.gz
+GSM1176233	post-central gyrus_female_86_AD_15	GPL570	post-central gyrus_female_AD	post-mortem tissue	GSE48350_series_matrix.txt.gz
+GSM1176234	post-central gyrus_female_82_AD_13	GPL570	post-central gyrus_female_AD	post-mortem tissue	GSE48350_series_matrix.txt.gz
+GSM1176235	post-central gyrus_female_82_AD_9	GPL570	post-central gyrus_female_AD	post-mortem tissue	GSE48350_series_matrix.txt.gz
+GSM1176236	post-central gyrus_female_85_AD_24	GPL570	post-central gyrus_female_AD	post-mortem tissue	GSE48350_series_matrix.txt.gz
+GSM1176237	post-central gyrus_female_85_AD_57	GPL570	post-central gyrus_female_AD	post-mortem tissue	GSE48350_series_matrix.txt.gz
+GSM1176238	post-central gyrus_female_90_AD_23	GPL570	post-central gyrus_female_AD	post-mortem tissue	GSE48350_series_matrix.txt.gz
+GSM1176239	post-central gyrus_female_90_AD_36	GPL570	post-central gyrus_female_AD	post-mortem tissue	GSE48350_series_matrix.txt.gz
+GSM1176240	post-central gyrus_female_90_AD_6	GPL570	post-central gyrus_female_AD	post-mortem tissue	GSE48350_series_matrix.txt.gz
+GSM1176241	post-central gyrus_female_90_AD_75	GPL570	post-central gyrus_female_AD	post-mortem tissue	GSE48350_series_matrix.txt.gz
+GSM1176242	post-central gyrus_female_91_AD_11	GPL570	post-central gyrus_female_AD	post-mortem tissue	GSE48350_series_matrix.txt.gz
+GSM1176243	post-central gyrus_female_94_AD_70	GPL570	post-central gyrus_female_AD	post-mortem tissue	GSE48350_series_matrix.txt.gz
+GSM1176244	post-central gyrus_female_95_AD_64	GPL570	post-central gyrus_female_AD	post-mortem tissue	GSE48350_series_matrix.txt.gz
+GSM1176245	post-central gyrus_male_76_AD_33	GPL570	post-central gyrus_male_AD	post-mortem tissue	GSE48350_series_matrix.txt.gz
+GSM1176246	post-central gyrus_male_76_AD_69	GPL570	post-central gyrus_male_AD	post-mortem tissue	GSE48350_series_matrix.txt.gz
+GSM1176247	post-central gyrus_male_79_AD_7	GPL570	post-central gyrus_male_AD	post-mortem tissue	GSE48350_series_matrix.txt.gz
+GSM1176248	post-central gyrus_male_85_AD_51	GPL570	post-central gyrus_male_AD	post-mortem tissue	GSE48350_series_matrix.txt.gz
+GSM1176249	post-central gyrus_male_85_AD_74	GPL570	post-central gyrus_male_AD	post-mortem tissue	GSE48350_series_matrix.txt.gz
+GSM1176250	post-central gyrus_male_86_AD_92	GPL570	post-central gyrus_male_AD	post-mortem tissue	GSE48350_series_matrix.txt.gz
+GSM1176251	post-central gyrus_male_87_AD_19	GPL570	post-central gyrus_male_AD	post-mortem tissue	GSE48350_series_matrix.txt.gz
+GSM1176252	post-central gyrus_male_94_AD_44	GPL570	post-central gyrus_male_AD	post-mortem tissue	GSE48350_series_matrix.txt.gz
+GSM1176253	post-central gyrus_male_94_AD_5	GPL570	post-central gyrus_male_AD	post-mortem tissue	GSE48350_series_matrix.txt.gz
+GSM1176254	post-central gyrus_male_94_AD_90	GPL570	post-central gyrus_male_AD	post-mortem tissue	GSE48350_series_matrix.txt.gz

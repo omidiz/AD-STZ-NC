@@ -1,0 +1,6 @@
+GSE242923 method affy_rma (2027-01-01 16:02:52 UTC) 
+series matrix: 1 file(s), 53 samples; platforms GPL19117 
+sample filter 'gsmfile=analysis/human/stage3/tierB1/cells/GSE242923.txt': 29 of 53 samples of the series 
+RAW.tar: 53 files; types CEL.gz 
+sample filter before normalisation: 29 of 53 kept 
+CEL array types: miRNA-4_0 29 
