@@ -9,3 +9,7 @@ file columns: 803; id column 'ID_REF'; numeric 802 (detection 401, values 401)
   matched by a token of 'title': 401 
 columns matched to GSM: 401 of 401 
 sample filter before normalisation: 96 of 401 columns kept 
+neqc (normexp with detection p-values, quantile, log2) 
+  matched by a token of 'title': 96 
+columns matched to GSM: 96 of 96 
+sample filter: 96 of 96 samples kept 

@@ -1,0 +1,5 @@
+  get GSE15222_series_matrix.txt.gz
+GSE15222: 1 files
+GSE15222 method inspect (2027-01-01 12:57:08 UTC) 
+series matrix: 1 file(s), 363 samples; platforms GPL2700 
+no matrix (inspect) 
