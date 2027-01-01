@@ -1,0 +1,6 @@
+GSE5281__EC method affy_rma (2027-01-01 16:19:48 UTC) 
+series matrix: 1 file(s), 161 samples; platforms GPL570 
+sample filter 'gsmfile=analysis/human/stage3/tierB1/cells/GSE5281__EC.txt': 23 of 161 samples of the series 
+RAW.tar: 248 files; types CEL.gz CHP.gz 
+sample filter before normalisation: 23 of 161 kept 
+CEL array types: HG-U133_Plus_2 23 

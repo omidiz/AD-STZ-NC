@@ -9,3 +9,18 @@ sample filter before normalisation: 174 of 282 kept
   TYPE	text	text	text	integer	text	float	float	text	integer	text	text	integer	integer	integer	integer	float	float	float	float	float	float	text	text	text	text	text	text	text	text	text	text	text	integer	integer	integer	text	integer	boolean 
   FEPARAMS	Protocol_Name	Protocol_date	Scan_ScannerName	Scan_NumChannels	Scan_Date	Scan_MicronsPerPixelX	Scan_MicronsPerPixelY	Scan_OriginalGUID	Scan_NumScanPass	Grid_Name	Grid_Date	Grid_NumSubGridRows	Grid_NumSubGridCols	Grid_NumRows	Grid_NumCols	Grid_RowSpacing	Grid_ColSpacing	Grid_OffsetX	Grid_OffsetY	Grid_NomSpotWidth	Grid_NomSpotHeight	Grid_GenomicBuild	FeatureExtractor_Barcode	FeatureExtractor 
   DATA	miRNA_1100_Jul11 (Read Only)	1-Jul-2011 22:30	Agilent Technologies Scanner G2505C US45102911	1	10-17-2018 11:23:04	3	3	7b2487cd-4141-431c-b025-038e4c86e520	1	070156_D_F_20141006	06-Oct-2014 00:00	1	1	384	164	36.6617	31.745	0	18.3309	30	30	hg19:GRCh37:Feb2009	257015615756_1_1		D:\ScanData\miRNA_Nivolumab\20_17.10.2018\US45102911_257015615756_S01.tif	US45102911_257015615756_S01	7b519b1b-7add-47 
+Agilent single colour: normexp + quantile; 5893 probes x 174 arrays 
+sample filter: 174 of 174 samples kept 
+v the series-matrix values: 174 samples, 5893 features; Spearman r median NA, min Inf; samples with r < 0.5: 0 
+GPL21576: symbols from column 'GENE_SYMBOL' (5893 of 5951 rows) 
+GPL25134: no symbol column (ID, miRNA_ID, SPOT_ID) 
+features with a symbol: 5893 of 5893 
+features finite in every sample: 5893 of 5893 
+sex check: metadata sex for 174 samples; mismatches 0 
+PCA on the 2000 most variable features (label-free): variance explained PC1-5 31.8 22 8.5 6.6 4.4 % 
+correlation outliers (flag only, no removal): 4 
+panel blood: genes found 0; median score NA 
+panel brain: genes found 0; median score NA 
+panel choroid_plexus: genes found 0; median score NA 
+panel ieg: genes found 0; median score NA 
+written: 5893 features x 174 samples (log2) 
