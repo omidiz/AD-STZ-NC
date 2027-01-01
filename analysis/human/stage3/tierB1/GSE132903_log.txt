@@ -1,1 +1,8 @@
 GSE132903 method illumina_neqc (2027-01-01 16:02:58 UTC) 
+series matrix: 1 file(s), 195 samples; platforms GPL10558 
+--- GSE132903_Non-normalized_data.txt.gz (14.6 MB): first lines 
+  # The identifiers in the ID_REF column must match the identifiers in the ID column of the referenced platform (GPLxxxx).																																																																																																																																																																																																			 
+  # The Matrix table should include non-normalized signal count data and detectip p-value																																																																																																																																																																																																			 
+  "# Values that should be disregarded may either be left blank or labeled as ""null""."																																																																																																																																																																																																			 
+skipped 2 comment or blank line(s) 
+file columns: 196; id column '# Values that should be disregarded may either be left blank or labeled as ""null"".'; numeric 194 (detection 0, values 194) 

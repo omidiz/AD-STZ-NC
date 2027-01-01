@@ -2,3 +2,15 @@ GSE63087 method series (2027-01-01 16:02:56 UTC)
 series matrix: 1 file(s), 252 samples; platforms GPL18410 
 FLAG PROCESSED: the series-matrix values (log scale, kept as they are); normalisation as deposited by the authors 
 series matrix holds no value table (or not used) 
+GPL18410: no symbol column (ID, miRNA_LIST, CodeClass, Accession, SPOT_ID) 
+no symbols from org.Hs.eg.db (SYMBOL) 
+features with a symbol: 0 of 734 
+features finite in every sample: 734 of 734 
+sex check: metadata sex for 252 samples; mismatches 0 
+PCA on the 2000 most variable features (label-free): variance explained PC1-5 24 9.3 3.6 3.4 1.8 % 
+correlation outliers (flag only, no removal): 12 
+panel blood: genes found 0; median score NA 
+panel brain: genes found 0; median score NA 
+panel choroid_plexus: genes found 0; median score NA 
+panel ieg: genes found 0; median score NA 
+written: 734 features x 252 samples (log2) 
