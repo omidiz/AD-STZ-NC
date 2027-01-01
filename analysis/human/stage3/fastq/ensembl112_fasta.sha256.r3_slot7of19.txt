@@ -1,0 +1,2 @@
+0bb3012f45e2474b8ce79911c47de0fc216bd574c60f1ddc8a8d911cd8a32b4d  Homo_sapiens.GRCh38.cdna.all.fa.gz
+16b9e32d047653e42a5d3b8843b30eefea1a08f7984568746d8db15ada26540b  Homo_sapiens.GRCh38.ncrna.fa.gz
