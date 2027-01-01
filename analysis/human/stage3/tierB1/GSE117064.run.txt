@@ -1,0 +1,9 @@
+  get GSE117064_series_matrix.txt.gz
+GSE117064: 1 files
+GSE117064 method series (2027-01-01 08:31:59 UTC) 
+series matrix: 1 file(s), 1785 samples; platforms GPL21263 
+FLAG PROCESSED: the series-matrix values (log scale, kept as they are); normalisation as deposited by the authors 
+series matrix holds no value table (or not used) 
+GPL21263: no symbol column (ID, miRNA, miRNA_ID_LIST) 
+no symbols from org.Hs.eg.db (SYMBOL) 
+features with a symbol: 0 of 2565 

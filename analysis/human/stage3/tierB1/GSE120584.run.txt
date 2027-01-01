@@ -1,0 +1,17 @@
+  get GSE120584_series_matrix.txt.gz
+GSE120584: 1 files
+GSE120584 method series (2027-01-01 08:32:00 UTC) 
+series matrix: 1 file(s), 1601 samples; platforms GPL21263 
+FLAG PROCESSED: the series-matrix values (log scale, kept as they are); normalisation as deposited by the authors 
+series matrix holds no value table (or not used) 
+GPL21263: no symbol column (ID, miRNA, miRNA_ID_LIST) 
+no symbols from org.Hs.eg.db (SYMBOL) 
+features with a symbol: 0 of 2562 
+sex check: metadata sex for 1601 samples; mismatches 0 
+PCA on the 2000 most variable features (label-free): variance explained PC1-5 67.3 5.8 3.1 2.2 0.8 % 
+correlation outliers (flag only, no removal): 14 
+panel blood: genes found 0; median score NA 
+panel brain: genes found 0; median score NA 
+panel choroid_plexus: genes found 0; median score NA 
+panel ieg: genes found 0; median score NA 
+written: 2562 features x 1601 samples (log2) 
