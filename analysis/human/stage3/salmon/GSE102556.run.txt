@@ -1,0 +1,25 @@
+  get GSE102556-GPL11154_series_matrix.txt.gz
+  get GSE102556-GPL13112_series_matrix.txt.gz
+GSE102556: 2 files
+GSE102556: 57 slot tars; salmon files for 48 of 48 samples
+GSE102556 method salmon (2027-01-01 16:16:53 UTC) 
+series matrix: 2 file(s), 341 samples; platforms GPL11154 GPL13112 
+salmon files: 48 
+reading in files with read_tsv
+1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 
+transcripts missing from tx2gene: 16315
+summarizing abundance
+summarizing counts
+summarizing length
+salmon estimated counts summed to genes (tximport, Ensembl 112 map; non-integer counts expected): 59621 genes x 48 samples 
+series matrix holds no value table (or not used) 
+features with a symbol: 35608 of 59621 
+features finite in every sample: 59621 of 59621 
+sex check: metadata sex for 48 samples; mismatches 0 
+PCA on the 2000 most variable features (label-free): variance explained PC1-5 7.9 5.9 3.5 3.2 3 % 
+correlation outliers (flag only, no removal): 1 
+panel blood: genes found 6; median score -0.08 
+panel brain: genes found 6; median score 0.05 
+panel choroid_plexus: genes found 8; median score -0.04 
+panel ieg: genes found 11; median score -0.03 
+written: 59621 features x 48 samples (counts) 
