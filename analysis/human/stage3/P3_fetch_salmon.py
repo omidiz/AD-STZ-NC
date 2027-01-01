@@ -7,7 +7,8 @@ import csv, glob, hashlib, os, shutil, subprocess, sys, tarfile
 acc, _, out, htsv = sys.argv[1:5]; acc = acc.split("__")[0]
 here = os.path.dirname(os.path.abspath(__file__)); os.makedirs(out, exist_ok=True)
 want = {r["sample"] for r in csv.DictReader(open(os.path.join(here, "P3_fastq_samples.tsv")), delimiter="\t") if r["record"] == acc}
-tars = sorted(glob.glob(os.path.join(os.environ.get("P3_SALMON_TARS", "/kaggle/temp/salmon_tars"), "salmon_fastq_*.tar")))
+tars = sorted(glob.glob(os.path.join(os.environ.get("P3_SALMON_TARS", "/kaggle/temp/salmon_tars"), "salmon_fastq_*.tar")),
+              key=lambda t: (os.path.basename(t).startswith("salmon_fastq_k"), t))  # re-quantifications (k 19 index) last: they replace
 got = {}
 for t in tars:
     with tarfile.open(t) as tf:
@@ -18,6 +19,9 @@ for t in tars:
                     shutil.copyfileobj(src, dst)
                 got[p[0]] = os.path.basename(t)
 print(f"{acc}: {len(tars)} slot tars; salmon files for {len(got)} of {len(want)} samples")
+nk = sum(v.startswith("salmon_fastq_k") for v in got.values())
+if nk:
+    print(f"FLAG SHORT-READ-INDEX: {nk} samples from the re-quantification with a smaller k (tars {sorted({v for v in got.values() if v.startswith('salmon_fastq_k')})})")
 miss = sorted(want - set(got))
 if miss:
     print(f"FLAG MISSING-SAMPLES: no salmon output for {len(miss)} samples (download or salmon failed; see fastq_stats): {miss[:10]}")

@@ -7,7 +7,8 @@ set -u
 REPO="$(cd "$(dirname "$0")/../../.." && pwd)"; cd "$REPO"
 T=analysis/human/stage3; BRANCH=${BRANCH:-claude/optimistic-wright-0ydy29}; ROLE=${ROLE:-pilot}
 RAW=${RAW:-/kaggle/temp/p3_raw}; OUT=$T/$ROLE; WORK=/kaggle/working/p3; JOBS=${JOBS:-$(nproc)}  # records at a time: R is single-threaded, so one record per CPU
-NSLOTS=${NSLOTS:-1}; SLOT=${SLOT:-0}; SFX=""; [ "$NSLOTS" -gt 1 ] && SFX=".slot$SLOT"  # record k of the table goes to slot k mod NSLOTS
+export P3_LOCKDIR=/kaggle/temp  # shared by the R processes (package installs one at a time)
+NSLOTS=${NSLOTS:-1}; SLOT=${SLOT:-0}; SFX=""; [ "$NSLOTS" -gt 1 ] && SFX=".slot$SLOT"  # row k of the table (of the REDO list, if there is one) goes to slot k mod NSLOTS
 KEEP_RAW=${KEEP_RAW:-0}  # 0: the downloaded files of a record are deleted after it is processed (their hashes are kept)
 mkdir -p "$RAW" "$OUT" "$WORK" $T/env
 git config user.name "Hossein Omidi"; git config user.email "343078013+omidiz@users.noreply.github.com"
@@ -55,9 +56,9 @@ one() {  # one <id> <method> <files> [<sample filter>]
   [ "$m" = salmon ] && fetch=P3_fetch_salmon.py  # batch 3: the salmon files of run_fastq.sh
   rm -f "$OUT/$id".* "$OUT/${id}"_*  # a re-run replaces the outputs of the record
   python3 -I $T/$fetch "$id" "$f" "$d" "$OUT/$id.hashes.tsv" > "$OUT/$id.run.txt" 2>&1 || { echo "$id: download failed"; finish "$id"; return; }
-  local lock=/kaggle/temp/p3_own_$id.lock  # rows listed in $OUT/HEAVY (e.g. exon arrays) run one at a time: memory
-  [ -s "$OUT/HEAVY" ] && grep -qx "$id" "$OUT/HEAVY" && lock=/kaggle/temp/p3_heavy.lock
-  flock "$lock" "$P3_R" $T/P3_preprocess.R "$id" "$m" "$d" "$OUT" analysis/human/stage2/S2b_samples.tsv.gz "$f" "$sf" >> "$OUT/$id.run.txt" 2>&1 \
+  local lk=-s  # rows listed in $OUT/HEAVY (e.g. exon arrays) run alone: they wait for the running rows, and the others wait for them
+  [ -s "$OUT/HEAVY" ] && grep -qx "$id" "$OUT/HEAVY" && lk=-x
+  flock $lk /kaggle/temp/p3_heavy.lock "$P3_R" $T/P3_preprocess.R "$id" "$m" "$d" "$OUT" analysis/human/stage2/S2b_samples.tsv.gz "$f" "$sf" >> "$OUT/$id.run.txt" 2>&1 \
     && echo "$id: done" || echo "$id: R step failed (see $OUT/$id.run.txt)"
   [ "$KEEP_RAW" = 1 ] || rm -rf "$d"
   finish "$id"
@@ -76,8 +77,8 @@ step "records ($ROLE, $JOBS at a time; each record is pushed when it is done)"
 REDO=$OUT/REDO  # optional: only the records listed there are run again; the others keep their outputs
 k=-1
 while IFS=$'\t' read -r id m f note sf; do
+  [ -s "$REDO" ] && ! grep -qx "$id" "$REDO" && continue  # with a REDO list, the listed rows are split evenly over the slots
   k=$((k + 1)); [ $((k % NSLOTS)) -ne "$SLOT" ] && continue
-  [ -s "$REDO" ] && ! grep -qx "$id" "$REDO" && continue
   [ "$f" = "-" ] && f=""  # "-": no supplementary file (bash read merges empty tab-separated fields)
   while [ "$(jobs -rp | wc -l)" -ge "$JOBS" ]; do sleep 5; done
   echo "start $id ($m)"; one "$id" "$m" "$f" "${sf:--}" &

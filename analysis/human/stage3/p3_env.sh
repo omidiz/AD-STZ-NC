@@ -6,7 +6,7 @@ MM=${MM:-/kaggle/temp/mm}; export MAMBA_ROOT_PREFIX=$MM/root; P3_ENV=$MAMBA_ROOT
 if [ ! -x "$P3_ENV/bin/Rscript" ]; then
   mkdir -p "$MM" && curl -sL https://micro.mamba.pm/api/micromamba/linux-64/latest | tar -xj -C "$MM" bin/micromamba
   "$MM/bin/micromamba" create -y -q -n p3 -c conda-forge -c bioconda r-base=4.4 r-data.table r-r.utils r-biocmanager r-readxl \
-    bioconductor-limma bioconductor-edger bioconductor-oligo bioconductor-affyio bioconductor-geoquery bioconductor-org.hs.eg.db \
+    bioconductor-limma bioconductor-edger bioconductor-oligo bioconductor-affy bioconductor-affyio bioconductor-geoquery bioconductor-org.hs.eg.db \
     bioconductor-tximport salmon=1.10 gcc_linux-64 gxx_linux-64 gfortran_linux-64 make >/dev/null || { echo "ENV FAILED"; return 1; }
   # the conda build of preprocessCore fails on Kaggle ("pthread_create() is 22", P3 pilot 2026-12-30): rebuild it without threads
   for k in 1 2; do  # build log kept next to the environment

@@ -60,10 +60,13 @@ HAND = {
     "E-MTAB-14167": ("counts", r"ApoE-iron_readcounts\.txt", "ArrayExpress read counts; cerebellum and frontal cortex"),
     "E-MTAB-2325": ("table_quantile", r"^raw_data\.txt$", "ArrayExpress Agilent raw table (A-AGIL-28)"),
     "E-MTAB-5621": ("processed", r"^Matrix_data_2017_Array_express_UK\.txt$", "ArrayExpress processed matrix (A-MEXP-930); column names may not match the SDRF"),
-    "E-MTAB-6094": ("agilent_auto", r"^US.*\.txt$", "ArrayExpress Agilent single-colour feature files (GE1)"),
+    "E-MTAB-6094": ("LATER", "", "Agilent GE1 feature files of two sizes (limma read.maimages stops: 'fewer rows'): two array designs? read by hand"),
     "E-MTAB-6667": ("LATER", "", "CEDAR: 2967 Illumina idat files; needs the HT-12 v4 BGX manifest (limma read.idat)"),
     "E-TABM-305": ("LATER", "", "SAFHS: 1240 per-sample Illumina raw csv files; needs a per-sample reader"),
     "E-MTAB-11103": ("FASTQ-SMALL", "", "plasma small RNA-seq, FASTQ only (ENA)"),
+    "GSE354056": ("counts", "GSE354056_Serum_smallRNA_raw_counts.txt.gz", "small RNA raw counts; one file per tissue (Serum, TC)"),
+    "GSE266459": ("LATER", "", "RAW.tar holds bigWig coverage files only (no counts): FASTQ -> salmon, or leave out (P3.6)"),
+    "GSE260461": ("LATER", "", "per-sample 10x features / matrix files: single-cell, tier C, not bulk (P3.6)"),
     "GSE148822": ("LATER", "", "counts of FANS-sorted nuclei only (counts_neun, counts_olig; titles SN_...): tier C (sorted), not bulk"),
 }
 SMALL = ("miRNA", "small RNA", "extracellular RNA")
@@ -157,9 +160,25 @@ for r in man:
                 check.append(f"{rid}: {nsel} samples selected for '{t}' (field {fld}), cell map donors {exp}")
         elif i.startswith("E-") and len(tissues) > 1:
             filt = {"cerebellum": "cerebell", "frontal cortex (other or unstated subregion)": "frontal"}.get(t, t)
+        fs_t = fs
+        if len(tissues) > 1 and fs and fs != "-":  # one file per tissue (GSE215789 plasma / serum, GSE354056 Serum / TC): swap the word
+            sf = [x for x in files.get(i, {}).get("supplementary_files", "").split("; ") if x]
+            words = lambda tt: {TAG.get(tt, ""), tt.split(" ")[0]} - {""}
+            for o in tissues:
+                if o == t:
+                    continue
+                for w in words(o):
+                    mm = re.search(r"(?<![A-Za-z])" + re.escape(w) + r"(?![A-Za-z])", fs, re.I)
+                    if not mm:
+                        continue
+                    for v in words(t):
+                        for vv in (v, v.lower(), v.upper(), v.capitalize()):
+                            c2 = fs[:mm.start()] + vv + fs[mm.end():]
+                            if c2 in sf:
+                                fs_t = c2
         cells = "; ".join(f"{c['cell']} {c['kind']} ({c['donors_A']} v {c['donors_B']}; {c['decision']})" for c in cmap[i] if c["tissue"] in t.split(" + "))
         extra = f"; CHECK: {NOTE[i]}" if i in NOTE else ""
-        out.append([rid, m, fs or "-", f"{note}; {t}: {cells}" + (f"; {nsel} samples" if nsel != "" else "") + extra, filt])
+        out.append([rid, m, fs_t or "-", f"{note}; {t}: {cells}" + (f"; {nsel} samples" if nsel != "" else "") + extra, filt])
 
 nsam = {r["id"]: int(r["n_samples"] or 0) for r in man}
 out.sort(key=lambda o: -nsam.get(o[0].split("__")[0], 0))  # large records first, so that no slot ends with a long tail

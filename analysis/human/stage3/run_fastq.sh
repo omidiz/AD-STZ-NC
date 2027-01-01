@@ -12,9 +12,11 @@
 set -u
 REPO="$(cd "$(dirname "$0")/../../.." && pwd)"; cd "$REPO"
 T=analysis/human/stage3; BRANCH=${BRANCH:-claude/optimistic-wright-0ydy29}; NSLOTS=${NSLOTS:-1}; SLOT=${SLOT:-0}
-NCPU=$(nproc); OUT=$T/fastq; TMP=${TMP_FQ:-/kaggle/temp/fq}; Q=$TMP/quant; RAW=$TMP/raw; IDX=$TMP/salmon_ens112
+FQ_K=${FQ_K:-31}; FQ_RECORDS=${FQ_RECORDS:-}  # k 19 for short reads (GSE243743: 2 x 38 bp), on the records listed (comma-separated)
+NCPU=$(nproc); OUT=$T/fastq; TMP=${TMP_FQ:-/kaggle/temp/fq}; Q=$TMP/quant; RAW=$TMP/raw; IDX=$TMP/salmon_ens112; [ "$FQ_K" != 31 ] && IDX=${IDX}_k$FQ_K
 ROUND=${ROUND:-$(cat $T/fastq/ROUND 2>/dev/null || echo 1)}  # round 2+: only the samples that no earlier round finished, split again
 TAG=slot${SLOT}of${NSLOTS}; [ "$ROUND" -gt 1 ] && TAG=r${ROUND}_$TAG
+[ "$FQ_K" != 31 ] && { TAG=k${FQ_K}_slot${SLOT}of${NSLOTS}; ROUND=1; }  # a re-quantification: all samples of FQ_RECORDS, no earlier rounds
 TAR=$TMP/salmon_fastq_$TAG.tar; STATS=$OUT/fastq_stats.$TAG.tsv; LOG=$OUT/fastq_log.$TAG.txt
 EVERY=${EVERY:-1}  # upload the tar and push the stats after this many samples
 PREFETCH=${PREFETCH:-3}  # samples downloading ahead of salmon (round 1: downloads were the bottleneck, salmon idle half the time)
@@ -84,7 +86,7 @@ build_index() {
   done
   ( cd "$TMP" && sha256sum Homo_sapiens.GRCh38.cdna.all.fa.gz Homo_sapiens.GRCh38.ncrna.fa.gz ) > "$OUT/ensembl112_fasta.sha256.$TAG.txt"
   cat "$TMP/Homo_sapiens.GRCh38.cdna.all.fa.gz" "$TMP/Homo_sapiens.GRCh38.ncrna.fa.gz" > "$TMP/tx.fa.gz"
-  "$SALMON" index -t "$TMP/tx.fa.gz" -i "$IDX" -k 31 -p "$NCPU" > "$TMP/index.log" 2>&1 || { tail -5 "$TMP/index.log"; return 1; }
+  "$SALMON" index -t "$TMP/tx.fa.gz" -i "$IDX" -k "$FQ_K" -p "$NCPU" > "$TMP/index.log" 2>&1 || { tail -5 "$TMP/index.log"; return 1; }
   rm -f "$TMP"/*.fa.gz; echo "index ready: $(du -sh "$IDX" | cut -f1)"
 }
 
@@ -107,10 +109,10 @@ for a in d:
   echo "round $ROUND: $(wc -l < "$TMP/done_before.txt") samples finished in earlier rounds"
 fi
 # this slot's samples: largest first, each to the slot with the fewest bytes so far
-python3 -I - "$T/P3_fastq_samples.tsv" "$NSLOTS" "$SLOT" "$TMP/done_before.txt" > "$TMP/mine.tsv" <<'EOF'
+python3 -I - "$T/P3_fastq_samples.tsv" "$NSLOTS" "$SLOT" "$TMP/done_before.txt" "$FQ_RECORDS" > "$TMP/mine.tsv" <<'EOF'
 import csv, sys
-done = set(open(sys.argv[4]).read().split())
-rows = [r for r in csv.DictReader(open(sys.argv[1]), delimiter="\t") if r["sample"] not in done]; n, me = int(sys.argv[2]), int(sys.argv[3])
+done = set(open(sys.argv[4]).read().split()); recs = set(filter(None, sys.argv[5].split(",")))
+rows = [r for r in csv.DictReader(open(sys.argv[1]), delimiter="\t") if r["sample"] not in done and (not recs or r["record"] in recs)]; n, me = int(sys.argv[2]), int(sys.argv[3])
 load = [0] * n; out = []
 for r in sorted(rows, key=lambda r: (-int(r["bytes"]), r["sample"])):
     k = min(range(n), key=lambda i: (load[i], i)); load[k] += int(r["bytes"])

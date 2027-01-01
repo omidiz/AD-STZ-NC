@@ -92,7 +92,13 @@ match_cols <- function(cols) {  # map matrix columns (sample names in an author 
   cn <- sub("\\s*(\\(GE\\))?\\s*-\\s*(total counts|unique gene reads)$", "", cn, ignore.case = TRUE)  # CLC Genomics exports
   cn <- sub("[_ .](count|counts|read_count)$", "", cn, ignore.case = TRUE)  # GSE328687: "<title>_count"
   cn <- sub("\\s*\\((raw|rpkm|fpkm|tpm)\\)$", "", cn, ignore.case = TRUE)  # GSE180081: "CDX003(raw)"
+  cn <- sub("^.*/", "", cn); cn <- sub("([._](sorted|aligned|Aligned\\.sortedByCoord\\.out|out))*([._](fastq|fq)(\\.gz)?)?\\.(bam|sam)$", "", cn)  # featureCounts: BAM paths
   g <- rep(NA_character_, length(cols)); hit <- grepl("^GSM[0-9]+$", cn); g[hit] <- cn[hit]
+  cmf <- file.path("analysis/human/stage3/colmap", paste0(sub("__.*", "", id), ".tsv"))  # a hand map: column name -> GSM
+  if (file.exists(cmf)) {
+    cm <- fread(cmf, header = FALSE, skip = 1, col.names = c("col", "gsm")); m <- match(cols, cm$col); g[!is.na(m)] <- cm$gsm[m[!is.na(m)]]
+    say("columns matched by the hand map ", basename(cmf), ": ", sum(!is.na(m)), " of ", length(cols)); if (all(!is.na(g))) return(g)
+  }
   fields <- c("title", grep("^(description|source_name|characteristics|supplementary_file)", names(pheno), value = TRUE))
   keys <- function(v) {  # candidate names in a field: the whole value, the value after ":", text in [ ], the part before the first ","
     v <- as.character(v); list(v, sub("^[^:]*:\\s*", "", v), sub(".*\\[\\s*([^]]*?)\\s*\\].*", "\\1", v), sub(",.*", "", v))
@@ -128,6 +134,7 @@ match_cols <- function(cols) {  # map matrix columns (sample names in an author 
   nt <- norm(pheno$title); np <- 0
   for (j in which(is.na(g))) {  # fallback: the column name is a title followed by a suffix (e.g. R15183_merged)
     t <- which(startsWith(norm(cn[j]), nt) & nchar(nt) >= 4)
+    if (!length(t) && nchar(norm(cn[j])) >= 8) t <- which(startsWith(nt, norm(cn[j])))  # the title is the column name plus a suffix (GSE171936: <chip>_<pos>_Nonsmoker)
     if (length(t) == 1 && !pheno$geo_accession[t] %in% g) { g[j] <- pheno$geo_accession[t]; np <- np + 1; if (np <= 3) say("  matched by prefix: ", cols[j], " -> ", pheno$title[t]) }
   }
   if (np > 3) say("  matched by prefix: ", np, " columns in all")
@@ -163,7 +170,7 @@ read_author <- function(f) {  # a header one field shorter than the data rows me
     return(as.data.table(suppressMessages(readxl::read_excel(f, skip = hr - 1, .name_repair = "unique"))))
   }
   con <- if (grepl("\\.gz$", f)) gzfile(f) else file(f); h0 <- readLines(con, n = 50); close(con)
-  nskip <- which(!grepl("^#|^\\s*$", h0))[1] - 1  # comment and blank lines before the header (GSE86434)
+  nskip <- which(!grepl('^"?#|^\\s*$', h0))[1] - 1  # comment and blank lines before the header (GSE86434)
   h1 <- h0[nskip + 1:2]; if (nskip) say("skipped ", nskip, " comment or blank line(s)")
   sep <- if (grepl("\t", h1[1])) "\t" else ","  # fields counted as separators + 1 (strsplit drops empty trailing fields)
   nf <- function(x) lengths(regmatches(x, gregexpr(sep, x, fixed = TRUE))) + 1; nh <- nf(h1[1]); nd <- nf(h1[2])
@@ -178,10 +185,18 @@ read_author <- function(f) {  # a header one field shorter than the data rows me
   if (nh == nd - 1) { hd <- c("feature_id", hd); say("header has one field fewer than the data rows: first column taken as feature ids") }
   hd[hd == ""] <- "feature_id"; setnames(d, make.unique(hd[seq_len(ncol(d))])); d
 }
+bioc_need <- function(pk) {  # install missing Bioconductor packages one process at a time (four rows at once raced on one package)
+  pk <- pk[!sapply(pk, requireNamespace, quietly = TRUE)]; if (!length(pk)) return(invisible(TRUE))
+  lk <- file.path(Sys.getenv("P3_LOCKDIR", tempdir()), "p3_bioc_install.lock"); t0 <- Sys.time()
+  while (!dir.create(lk, showWarnings = FALSE) && difftime(Sys.time(), t0, units = "mins") < 60) Sys.sleep(5)
+  on.exit(unlink(lk, recursive = TRUE))
+  for (x in pk) if (!requireNamespace(x, quietly = TRUE)) tryCatch(BiocManager::install(x, update = FALSE, ask = FALSE), error = function(e) say("install failed: ", x))
+  invisible(all(sapply(pk, requireNamespace, quietly = TRUE)))
+}
 peek <- function(f, n = 4) {  # write the first lines of a file to the log (format notes for hand review)
   if (grepl("\\.xlsx?$", f)) { say("--- ", basename(f), " (", round(file.size(f) / 1e6, 1), " MB): Excel file"); return(invisible()) }
   con <- if (grepl("\\.gz$", f)) gzfile(f) else file(f); l <- readLines(con, n = 40, warn = FALSE); close(con)
-  l <- l[!grepl("^\\s*$", l)]; say("--- ", basename(f), " (", round(file.size(f) / 1e6, 1), " MB): first lines"); for (x in head(l, n)) say("  ", substr(x, 1, 400))
+  l <- l[!grepl("^\\s*$", l)]; say("--- ", basename(f), " (", round(file.size(f) / 1e6, 1), " MB): first lines"); for (x in head(l, n)) say("  ", substr(iconv(x, "latin1", "ASCII", sub = "?"), 1, 400))
 }
 
 E <- NULL; feat <- NULL; counts <- FALSE
@@ -197,15 +212,20 @@ if (method == "inspect") {
 } else if (method == "affy_rma") {
   suppressPackageStartupMessages(library(oligo))
   f <- raw_files(); f <- f[grepl("\\.cel(\\.gz)?$", f, ignore.case = TRUE)]; fg <- setNames(file_gsm(f), basename(f)); f <- pre_keep(f, fg[basename(f)])
-  ty <- sapply(f, function(x) affyio::read.celfile.header(x)$cdfName); say("CEL array types: ", paste(names(table(ty)), table(ty), collapse = "; "))
+  ty <- sapply(f, function(x) tryCatch(affyio::read.celfile.header(x)$cdfName, error = function(e) NA_character_))
+  if (any(is.na(ty))) {  # E-MTAB-5278 run 7: a truncated CEL file (an interrupted download)
+    say("FLAG UNREADABLE-ARRAY: ", sum(is.na(ty)), " CEL file(s) unreadable (truncated?), left out (technical reason, protocol 8.2): ", paste(head(basename(f[is.na(ty)]), 10), collapse = ", "))
+    f <- f[!is.na(ty)]; ty <- ty[!is.na(ty)]
+  }
+  say("CEL array types: ", paste(names(table(ty)), table(ty), collapse = "; "))
   for (t in unique(ty)) {
     pd <- oligo:::cleanPlatformName(t)
-    if (!requireNamespace(pd, quietly = TRUE)) tryCatch(BiocManager::install(pd, update = FALSE, ask = FALSE), error = function(e) NULL)
+    bioc_need(pd)
     if (requireNamespace(pd, quietly = TRUE)) {
       r <- oligo::rma(oligo::read.celfiles(f[ty == t], pkgname = pd)); e <- exprs(r)
     } else {  # no oligo annotation package (GSE132607: PrimeView): affy RMA with the CDF package
       cdf <- paste0(tolower(gsub("[^A-Za-z0-9]", "", t)), "cdf")
-      for (pk in c("affy", cdf)) if (!requireNamespace(pk, quietly = TRUE)) BiocManager::install(pk, update = FALSE, ask = FALSE)
+      if (!bioc_need(c("affy", cdf))) stop("no oligo package and no CDF package for ", t)
       e <- Biobase::exprs(affy::justRMA(filenames = f[ty == t])); say("FLAG AFFY-CDF: no oligo package for ", t, ": RMA with affy and the ", cdf, " package")
     }
     colnames(e) <- fg[basename(f[ty == t])]; say(t, ": RMA ", nrow(e), " probe sets x ", ncol(e), " arrays")  # both keep the file order
@@ -284,7 +304,10 @@ if (method == "inspect") {
   E <- if (logscale) M else log2(pmax(M, 1))
   say("FLAG PROCESSED: the series-matrix values (", if (logscale) "log scale, kept as they are" else "log2", "); normalisation as deposited by the authors")
 } else if (method == "counts_persample") {  # one count file per sample (RAW.tar): htseq-count, featureCounts, RSEM, STAR ReadsPerGene
-  f <- raw_files(); f <- f[!grepl("\\.(tar|annot\\.txt|part)$", f)]; f <- pre_keep(f, file_gsm(f)); peek(f[1], 5)
+  f <- raw_files(); f <- f[!grepl("\\.(tar|annot\\.txt|part)$", f)]
+  f <- f[!grepl("\\.(vcf|bw|bigwig|bam|bai|bed|bedgraph|wig)(\\.gz)?$", f, ignore.case = TRUE)]  # GSE68559: genotype files next to the expression files
+  if (!length(f)) stop("no per-sample expression file (only genotype, coverage or alignment files): FASTQ or leave out")
+  f <- pre_keep(f, file_gsm(f)); peek(f[1], 5)
   one <- function(x) {
     con <- gzfile(x); h <- readLines(con, n = 60); close(con); h <- h[!grepl("^#", h) & nzchar(h)]
     hdr <- !grepl("[\t ,][-0-9.eE+]+\\s*$", h[1])  # a first line ending in a number is data (htseq-count, STAR)
@@ -302,6 +325,12 @@ if (method == "inspect") {
       else tail(num, 1)  # htseq-count (2 columns) and featureCounts (the last column)
     v <- setNames(d[[cc]], as.character(d[[idc]])); v[!grepl("^(__|N_)", names(v))]
   }
+  one0 <- one; one <- function(x) {  # Cufflinks isoforms.fpkm_tracking (GSE68559): FPKM summed over the isoforms of a gene
+    v <- one0(x); if (!exists("fpkm_only") || !mean(grepl("^ENST", names(v))) > 0.5) return(v)
+    d <- fread(cmd = paste("zcat -f", shQuote(x)), select = c("tracking_id", "gene_id"))
+    gid <- d$gene_id[match(names(v), d$tracking_id)]; if (all(is.na(gid))) return(v)
+    tapply(v, gid, sum)
+  }
   L <- lapply(f, function(x) tryCatch(one(x), error = function(e) { say("file not read: ", basename(x), ": ", conditionMessage(e)); NULL }))
   ok <- !sapply(L, is.null); if (!any(ok)) stop("no per-sample count file could be read")
   k <- Reduce(intersect, lapply(L[ok], names)); say("per-sample count files read: ", sum(ok), " of ", length(f), "; shared features ", length(k))
@@ -310,7 +339,7 @@ if (method == "inspect") {
   if (counts && any(abs(E - round(E)) > 1e-6, na.rm = TRUE)) say("FLAG NOT-INTEGER: the per-sample counts are not integers (expected counts?)")
 } else if (method %in% c("illumina_neqc", "abi_quantile", "table_quantile", "counts", "fpkm_log", "processed")) {
   f <- file.path(raw, strsplit(a[6], ";", fixed = TRUE)[[1]][1])
-  if (!file.exists(f)) { f2 <- grep(a[6], list.files(raw, full.names = TRUE), value = TRUE); if (length(f2)) f <- f2[1] }  # ArrayExpress: a regex
+  if (!file.exists(f)) { f2 <- list.files(raw, full.names = TRUE); f2 <- f2[grepl(a[6], basename(f2))]; if (length(f2)) f <- f2[1] }  # ArrayExpress: a regex
   peek(f, 3)
   d <- read_author(f)
   idn <- grep("^(probe_?id|id_ref|probe_?name|probeid|gene[ _.]?id|ensembl([ _.]?gene)?([ _.]?id)?|ensid|target_id)$", names(d), ignore.case = TRUE, value = TRUE)
@@ -396,6 +425,11 @@ if (!"symbol" %in% names(feat) || isTRUE(mean(is.na(feat$symbol)) > 0.9)) {  # E
 feat <- feat[match(rownames(E), feature)]; say("features with a symbol: ", sum(!is.na(feat$symbol)), " of ", nrow(feat))
 
 # ---- sample checks (protocol 8.2, 8.3); no group labels ----
+if (counts) {  # a sample with no counts (GSE311885) cannot be scaled
+  z0 <- !(colSums(E, na.rm = TRUE) > 0)
+  if (any(z0)) { say("FLAG UNREADABLE-ARRAY: ", sum(z0), " sample(s) with no counts left out (technical reason, protocol 8.2): ", paste(head(colnames(E)[z0], 10), collapse = ", ")); E <- E[, !z0, drop = FALSE] }
+  E[is.na(E)] <- 0
+}
 L <- if (counts) { suppressPackageStartupMessages(library(edgeR)); cpm(E, log = TRUE, prior.count = 2) } else E
 bad <- colMeans(!is.finite(L)) > 0.5  # an array with mostly missing / infinite values (E-MTAB-5278 run 6: no row was complete)
 if (any(bad)) {

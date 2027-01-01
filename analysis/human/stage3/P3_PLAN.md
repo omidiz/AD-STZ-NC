@@ -240,3 +240,26 @@ CHECK 6, PROCESSED 3, FPKM-ONLY 1, TARGETED 1.
   (Affymetrix Human Exon 1.0 ST, 142 arrays each) ran RMA at the same time. Fix: rows in `tierB1/HEAVY` run one at a time (flock
   in `run_stage3.sh`). GSE132607 (PrimeView) stopped: no oligo annotation package; now RMA with affy and the CDF package (FLAG
   AFFY-CDF). The remaining 133 rows (`tierB1/REDO`) are split over 10 notebooks (`hs3_tierB1_slot0..9`).
+- 2027-01-01, Tier B batch 1, run 3 (10 slots) and hand items 1: Tier B1 63 done, 7 inspected; hand1 4 of 6 done (GSE39400,
+  GSE180081, GSE221911, GSE198048); salmon gather 7 of 7 done. Slots 0 and 7 did not run and slots 2 and 6 stopped at 16:14 UTC
+  (no error in the logs: memory or disk is likely; the exon-array row GSE131617__EC ran in slot 6). Fixes for run 4:
+  - Bioconductor packages are installed one process at a time (a lock): parallel installs of one package failed
+    (GSE48350__FC, GSE132607); `bioconductor-affy` is now in the environment (the CDF route for PrimeView).
+  - HEAVY rows run alone (exclusive lock; the other rows take a shared lock).
+  - With a REDO list, the listed rows are split evenly over the slots.
+  - Unreadable (truncated) CEL files are left out with FLAG UNREADABLE-ARRAY (E-MTAB-5278 run 7); samples with no counts
+    likewise (GSE311885).
+  - ArrayExpress file regexes are matched against file names, not paths (E-MTAB-5621, E-MTAB-2325).
+  - Quoted featureCounts comment lines are skipped; BAM paths and suffixes are stripped from column names (GSE223043: 140 of
+    140 matched through the series-matrix description, 0 sex mismatches; checked in the session).
+  - A title that is the column name plus a suffix is matched (GSE171936: "<chip>_<pos>_Nonsmoker").
+  - Per-sample files: genotype / coverage files are skipped; Cufflinks isoform FPKM is summed per gene (GSE68559; checked in
+    the session on 3 samples).
+  - One file per tissue: GSE215789 serum and GSE354056 TC took the other tissue's file; the build now swaps the tissue word.
+    GSE354056 is small-RNA counts (counts, not neqc).
+  - LATER: E-MTAB-6094 (Agilent files of two sizes), GSE266459 (bigWig only), GSE260461 (10x single-cell files: tier C).
+  - Held for hand mapping (column names not in GEO): GSE181520 (Sample_<n>, 8 regions), GSE159541 (A<n>_BH), GSE345053
+    (<id>_L001 BAM names), GSE276898 (Excel), GSE62699 (series matrix with < 50 complete rows).
+- 2027-01-01, GSE243743 re-quantified with a k 19 index (`FQ_K=19 FQ_RECORDS=GSE243743`, notebooks `hs3_fastq_k19_slot0..3`;
+  tars `salmon_fastq_k19_*`, used in place of the k 31 files by the gather, FLAG SHORT-READ-INDEX). Fixed choice, recorded for
+  the SAP: reads shorter than 50 bp are quantified with k 19.
