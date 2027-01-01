@@ -1,0 +1,24 @@
+gsm	title	platform_id	source_name_ch1	description	matrix_file
+GSM119615	EC control 1	GPL570	brain, Entorhinal Cortex	arrayconsortium.tgen.org::biosample.433887	GSE5281_series_matrix.txt.gz
+GSM119616	EC control 2	GPL570	brain, Entorhinal Cortex	arrayconsortium.tgen.org::biosample.433901	GSE5281_series_matrix.txt.gz
+GSM119617	EC control 3	GPL570	brain, Entorhinal Cortex	arrayconsortium.tgen.org::biosample.433915	GSE5281_series_matrix.txt.gz
+GSM119618	EC control 4	GPL570	brain, Entorhinal Cortex	arrayconsortium.tgen.org::biosample.433929	GSE5281_series_matrix.txt.gz
+GSM119619	EC control 5	GPL570	brain, Entorhinal Cortex	arrayconsortium.tgen.org::biosample.433943	GSE5281_series_matrix.txt.gz
+GSM119620	EC control 6	GPL570	brain, Entorhinal Cortex	arrayconsortium.tgen.org::biosample.433957	GSE5281_series_matrix.txt.gz
+GSM119621	EC control 7	GPL570	brain, Entorhinal Cortex	arrayconsortium.tgen.org::biosample.433971	GSE5281_series_matrix.txt.gz
+GSM119622	EC control 8	GPL570	brain, Entorhinal Cortex	arrayconsortium.tgen.org::biosample.433985	GSE5281_series_matrix.txt.gz
+GSM119623	EC control 9	GPL570	brain, Entorhinal Cortex	arrayconsortium.tgen.org::biosample.433999	GSE5281_series_matrix.txt.gz
+GSM119624	EC control 10	GPL570	brain, Entorhinal Cortex	arrayconsortium.tgen.org::biosample.434013	GSE5281_series_matrix.txt.gz
+GSM119625	EC control 11	GPL570	brain, Entorhinal Cortex	arrayconsortium.tgen.org::biosample.434027	GSE5281_series_matrix.txt.gz
+GSM119626	EC control 12	GPL570	brain, Entorhinal Cortex	arrayconsortium.tgen.org::biosample.434041	GSE5281_series_matrix.txt.gz
+GSM119627	EC control 13	GPL570	brain, Entorhinal Cortex	arrayconsortium.tgen.org::biosample.434055	GSE5281_series_matrix.txt.gz
+GSM238763	EC_affected_1	GPL570	brain, Entorhinal Cortex	arrayconsortium.tgen.org::biosample.456701	GSE5281_series_matrix.txt.gz
+GSM238790	EC_affected_2	GPL570	brain, Entorhinal Cortex	arrayconsortium.tgen.org::biosample.456718	GSE5281_series_matrix.txt.gz
+GSM238791	EC_affected_3	GPL570	brain, Entorhinal Cortex	arrayconsortium.tgen.org::biosample.456735	GSE5281_series_matrix.txt.gz
+GSM238792	EC_affected_4	GPL570	brain, Entorhinal Cortex	arrayconsortium.tgen.org::biosample.456752	GSE5281_series_matrix.txt.gz
+GSM238793	EC_affected_5	GPL570	brain, Entorhinal Cortex	arrayconsortium.tgen.org::biosample.456769	GSE5281_series_matrix.txt.gz
+GSM238794	EC_affected_6	GPL570	brain, Entorhinal Cortex	arrayconsortium.tgen.org::biosample.456782	GSE5281_series_matrix.txt.gz
+GSM238795	EC_affected_7	GPL570	brain, Entorhinal Cortex	arrayconsortium.tgen.org::biosample.456799	GSE5281_series_matrix.txt.gz
+GSM238796	EC_affected_8	GPL570	brain, Entorhinal Cortex	arrayconsortium.tgen.org::biosample.456816	GSE5281_series_matrix.txt.gz
+GSM238797	EC_affected_9	GPL570	brain, Entorhinal Cortex	arrayconsortium.tgen.org::biosample.457881	GSE5281_series_matrix.txt.gz
+GSM238798	EC_affected_10	GPL570	brain, Entorhinal Cortex	arrayconsortium.tgen.org::biosample.456833	GSE5281_series_matrix.txt.gz

@@ -1,0 +1,13 @@
+  get GSE261775_genes.htseqcount.cufflinks.TCPY.tsv.gz
+  get GSE261775_series_matrix.txt.gz
+GSE261775: 2 files
+GSE261775 method counts (2027-01-01 16:21:24 UTC) 
+series matrix: 1 file(s), 94 samples; platforms GPL11154 
+--- GSE261775_genes.htseqcount.cufflinks.TCPY.tsv.gz (3.8 MB): first lines 
+  tracking_id	AD_BN03-30_TCPY_11_rep1	AD_BN05-19_TCPY_11_rep1	AD_BN07-42_TCPY_11_rep1	AD_BN07-54_TCPY_11_rep1	AD_BN10-16_TCPY_11_rep1	AD_BN11-21_TCPY_11_rep1	AD_BN11-27_TCPY_11_rep1	AD_BN11-38_TCPY_11_rep1	AD_BN11-78_TCPY_11_rep1	AD_BN11-97_TCPY_11_rep1	AD_BN12-27_TCPY_11_rep1	AD_BN13-10_TCPY_11_rep1	AD_MGH1360_TCPY_11_rep1	AD_MGH1362_TCPY_11_rep1	AD_MGH1363_TCPY_11_rep1	AD_MGH1387_TCPY_11_rep1	AD_M 
+  ENSG00000000003.10	3	32	31	0	68	4	12	4	2	30	10	63	1	4	33	5	16	12	3	0	12	0	1	37	18	46	5	77	27	6	165	257	74	42	130	1	0	150	0	17	135	137	35	0	5	54	6	26	0	136	134	417	0	0	0	7	1	0	133	685	0	130	570	0	0	9	22	66	2	27	7	0	26	2	3	80	66	36	7	20	91	10	47	13	26	6	177	69	2	160	88	1	2	43 
+  ENSG00000000005.5	0	0	0	15	0	0	0	0	0	0	0	0	0	0	0	0	0	0	2	0	0	0	0	0	0	0	0	0	0	0	0	0	0	26	0	0	0	0	0	1	0	0	0	0	0	0	0	0	0	0	11	16	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	2	6	13	0	3	87	0	2	0	0	0	0	0	0	0	1	0	0	1 
+file columns: 95; id column 'tracking_id'; numeric 94 (detection 0, values 94) 
+author counts kept as counts 
+columns matched to GSM: 94 of 94 
+series matrix holds no value table (or not used) 

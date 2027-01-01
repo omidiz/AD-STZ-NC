@@ -10,3 +10,11 @@ v the series-matrix values: 23 samples, 54675 features; Spearman r median 0.755,
 GPL570: symbols from column 'Gene Symbol' (45782 of 54675 rows) 
 features with a symbol: 45782 of 54675 
 features finite in every sample: 54675 of 54675 
+sex check: metadata sex for 23 samples; mismatches 2 
+PCA on the 2000 most variable features (label-free): variance explained PC1-5 54.1 28.5 2.9 2.6 2 % 
+correlation outliers (flag only, no removal): 0 
+panel blood: genes found 17; median score 0 
+panel brain: genes found 23; median score -0.08 
+panel choroid_plexus: genes found 19; median score 0.03 
+panel ieg: genes found 21; median score -0.03 
+written: 54675 features x 23 samples (log2) 
