@@ -2,3 +2,87 @@
 GSE48350__FC method affy_rma (2027-01-01 16:00:07 UTC) 
 series matrix: 1 file(s), 253 samples; platforms GPL570 
 sample filter 'gsmfile=analysis/human/stage3/tierB1/cells/GSE48350__FC.txt': 69 of 253 samples of the series 
+RAW.tar: 253 files; types CEL.gz 
+sample filter before normalisation: 69 of 253 kept 
+CEL array types: HG-U133_Plus_2 69 
+Bioconductor version 3.20 (BiocManager 1.30.27), R 4.4.3 (2025-02-28)
+Installing package(s) 'pd.hg.u133.plus.2'
+trying URL 'https://bioconductor.org/packages/3.20/data/annotation/src/contrib/pd.hg.u133.plus.2_3.12.0.tar.gz'
+Content type 'application/gzip' length 24799467 bytes (23.7 MB)
+==================================================
+downloaded 23.7 MB
+
+ERROR: failed to lock directory ‘/kaggle/temp/mm/root/envs/p3/lib/R/library’ for modifying
+Try removing ‘/kaggle/temp/mm/root/envs/p3/lib/R/library/00LOCK-pd.hg.u133.plus.2’
+
+The downloaded source packages are in
+	‘/tmp/RtmpMJXjav/downloaded_packages’
+Updating HTML index of packages in '.Library'
+Making 'packages.html' ... done
+Bioconductor version 3.20 (BiocManager 1.30.27), R 4.4.3 (2025-02-28)
+Installing package(s) 'affy'
+trying URL 'https://bioconductor.org/packages/3.20/bioc/src/contrib/affy_1.84.0.tar.gz'
+Content type 'application/gzip' length 1770606 bytes (1.7 MB)
+==================================================
+downloaded 1.7 MB
+
+* installing *source* package ‘affy’ ...
+** package ‘affy’ successfully unpacked and MD5 sums checked
+** using staged installation
+creating cache ./config.cache
+checking how to run the C preprocessor... /lib/cpp
+checking for main in -lz... no
+updating cache ./config.cache
+creating ./config.status
+creating src/Makevars
+** libs
+sh: 1: x86_64-conda-linux-gnu-cc: not found
+x86_64-conda-linux-gnu-cc -I"/kaggle/temp/mm/root/envs/p3/lib/R/include" -DNDEBUG  -I'/kaggle/temp/mm/root/envs/p3/lib/R/library/preprocessCore/include' -DNDEBUG -D_FORTIFY_SOURCE=2 -O2 -isystem /kaggle/temp/mm/root/envs/p3/include -I/kaggle/temp/mm/root/envs/p3/include -Wl,-rpath-link,/kaggle/temp/mm/root/envs/p3/lib   -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -isystem /kaggle/temp/mm/root/envs/p3/include -fdebug-prefix-map=/home/conda/feedstock_root/build_artifacts/r-base-split_1766426077784/work=/usr/local/src/conda/r-base-4.4.3 -fdebug-prefix-map=/kaggle/temp/mm/root/envs/p3=/usr/local/src/conda-prefix -fpic  -march=nocona -mtune=haswell -ftree-vectorize -fPIC -fstack-protector-strong -fno-plt -O2 -ffunction-sections -pipe -isystem /kaggle/temp/mm/root/envs/p3/include -fdebug-prefix-map=/home/conda/feedstock_root/build_artifacts/r-base-split_1766426077784/work=/usr/local/src/conda/r-base-4.4.3 -fdebug-prefix-map=/kaggle/temp/mm/root/envs/p3=/usr/local/src/conda-prefix  -c chipbackground.c -o chipbackground.o
+/bin/sh: 1: x86_64-conda-linux-gnu-cc: not found
+make: *** [/kaggle/temp/mm/root/envs/p3/lib/R/etc/Makeconf:197: chipbackground.o] Error 127
+ERROR: compilation failed for package ‘affy’
+* removing ‘/kaggle/temp/mm/root/envs/p3/lib/R/library/affy’
+
+The downloaded source packages are in
+	‘/tmp/RtmpMJXjav/downloaded_packages’
+Updating HTML index of packages in '.Library'
+Making 'packages.html' ... done
+Bioconductor version 3.20 (BiocManager 1.30.27), R 4.4.3 (2025-02-28)
+Installing package(s) 'hgu133plus2cdf'
+trying URL 'https://bioconductor.org/packages/3.20/data/annotation/src/contrib/hgu133plus2cdf_2.18.0.tar.gz'
+Content type 'application/gzip' length 4353300 bytes (4.2 MB)
+==================================================
+downloaded 4.2 MB
+
+* installing *source* package ‘hgu133plus2cdf’ ...
+** using staged installation
+** R
+** data
+** byte-compile and prepare package for lazy loading
+Warning: replacing previous import ‘AnnotationDbi::tail’ by ‘utils::tail’ when loading ‘hgu133plus2cdf’
+Warning: replacing previous import ‘AnnotationDbi::head’ by ‘utils::head’ when loading ‘hgu133plus2cdf’
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+Warning: replacing previous import ‘AnnotationDbi::tail’ by ‘utils::tail’ when loading ‘hgu133plus2cdf’
+Warning: replacing previous import ‘AnnotationDbi::head’ by ‘utils::head’ when loading ‘hgu133plus2cdf’
+** testing if installed package can be loaded from final location
+Warning: replacing previous import ‘AnnotationDbi::tail’ by ‘utils::tail’ when loading ‘hgu133plus2cdf’
+Warning: replacing previous import ‘AnnotationDbi::head’ by ‘utils::head’ when loading ‘hgu133plus2cdf’
+** testing if installed package keeps a record of temporary installation path
+* DONE (hgu133plus2cdf)
+
+The downloaded source packages are in
+	‘/tmp/RtmpMJXjav/downloaded_packages’
+Updating HTML index of packages in '.Library'
+Making 'packages.html' ... done
+Error in (function (cond)  : 
+  error in evaluating the argument 'object' in selecting a method for function 'exprs': there is no package called ‘affy’
+Calls: <Anonymous> ... loadNamespace -> withRestarts -> withOneRestart -> doWithOneRestart
+In addition: Warning messages:
+1: In install.packages(...) :
+  installation of package ‘pd.hg.u133.plus.2’ had non-zero exit status
+2: In install.packages(...) :
+  installation of package ‘affy’ had non-zero exit status
+Execution halted
