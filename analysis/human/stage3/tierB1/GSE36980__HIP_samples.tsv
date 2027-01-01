@@ -1,0 +1,19 @@
+gsm	title	platform_id	source_name_ch1	description	matrix_file
+GSM907854	AD_HI, biological rep1	GPL6244	Hippocampus of of AD brain	""	GSE36980_series_matrix.txt.gz
+GSM907855	AD_HI, biological rep2	GPL6244	Hippocampus of of AD brain	""	GSE36980_series_matrix.txt.gz
+GSM907856	AD_HI, biological rep3	GPL6244	Hippocampus of of AD brain	""	GSE36980_series_matrix.txt.gz
+GSM907857	AD_HI, biological rep4	GPL6244	Hippocampus of of AD brain	""	GSE36980_series_matrix.txt.gz
+GSM907858	AD_HI, biological rep5	GPL6244	Hippocampus of of AD brain	""	GSE36980_series_matrix.txt.gz
+GSM907859	AD_HI, biological rep6	GPL6244	Hippocampus of of AD brain	""	GSE36980_series_matrix.txt.gz
+GSM907860	AD_HI, biological rep7	GPL6244	Hippocampus of of AD brain	""	GSE36980_series_matrix.txt.gz
+GSM907861	non-AD_HI, biological rep1	GPL6244	Hippocampus of of non-AD brain	""	GSE36980_series_matrix.txt.gz
+GSM907862	non-AD_HI, biological rep2	GPL6244	Hippocampus of of non-AD brain	""	GSE36980_series_matrix.txt.gz
+GSM907863	non-AD_HI, biological rep3	GPL6244	Hippocampus of of non-AD brain	""	GSE36980_series_matrix.txt.gz
+GSM907864	non-AD_HI, biological rep4	GPL6244	Hippocampus of of non-AD brain	""	GSE36980_series_matrix.txt.gz
+GSM907865	non-AD_HI, biological rep5	GPL6244	Hippocampus of of non-AD brain	""	GSE36980_series_matrix.txt.gz
+GSM907866	non-AD_HI, biological rep6	GPL6244	Hippocampus of of non-AD brain	""	GSE36980_series_matrix.txt.gz
+GSM907867	non-AD_HI, biological rep7	GPL6244	Hippocampus of of non-AD brain	""	GSE36980_series_matrix.txt.gz
+GSM907868	non-AD_HI, biological rep8	GPL6244	Hippocampus of of non-AD brain	""	GSE36980_series_matrix.txt.gz
+GSM907869	non-AD_HI, biological rep9	GPL6244	Hippocampus of of non-AD brain	""	GSE36980_series_matrix.txt.gz
+GSM907870	non-AD_HI, biological rep10	GPL6244	Hippocampus of of non-AD brain	""	GSE36980_series_matrix.txt.gz
+GSM4764672	AD_HI, biological rep8	GPL6244	Hippocampus of of AD brain	2020/09/03 newly added	GSE36980_series_matrix.txt.gz
