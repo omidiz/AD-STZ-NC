@@ -1,1 +1,2 @@
 GSE44456 method affy_rma (2027-01-01 16:03:54 UTC) 
+series matrix: 1 file(s), 39 samples; platforms GPL6244 
