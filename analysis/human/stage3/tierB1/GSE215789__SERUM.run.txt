@@ -1,7 +1,7 @@
   get GSE215789_miR.Counts_plasma.csv.gz
   get GSE215789_series_matrix.txt.gz
 GSE215789: 2 files
-GSE215789__SERUM method counts (2027-01-01 15:36:12 UTC) 
+GSE215789__SERUM method counts (2027-01-01 15:59:31 UTC) 
 series matrix: 1 file(s), 217 samples; platforms GPL24676 
 sample filter 'gsmfile=analysis/human/stage3/tierB1/cells/GSE215789__SERUM.txt': 112 of 217 samples of the series 
 --- GSE215789_miR.Counts_plasma.csv.gz (0.1 MB): first lines 
