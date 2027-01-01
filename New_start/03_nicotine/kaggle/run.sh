@@ -4,6 +4,7 @@
 #   !ROLE=index_star bash /kaggle/temp/AD-STZ-NC/New_start/03_nicotine/kaggle/run.sh
 #   !ROLE=index_salmon bash /kaggle/temp/AD-STZ-NC/New_start/03_nicotine/kaggle/run.sh
 #   !ROLE=quant SHARD=0 bash /kaggle/temp/AD-STZ-NC/New_start/03_nicotine/kaggle/run.sh        (SHARD = 0 ... 18)
+#   !ROLE=quant SHARD=0 RUNS=New_start/06_AD_two_projects/runs_new.tsv bash .../run.sh      (stage 6, two AD projects: SHARD = 0 ... 23)
 #   !ROLE=qc bash /kaggle/temp/AD-STZ-NC/New_start/03_nicotine/kaggle/run.sh
 #   !ROLE=reversal bash /kaggle/temp/AD-STZ-NC/New_start/03_nicotine/kaggle/run.sh  (PRJNA873087 plan, New_start/04_PRJNA873087_reversal)
 # Roles:
@@ -59,9 +60,10 @@ case "${ROLE:-}" in
     push "Nicotine stage (Kaggle): salmon index (Ensembl 112 transcriptome, genome decoys) built; transcript-to-gene table" \
       New_start/03_nicotine/results/logs/index_salmon.log New_start/03_nicotine/results/tx2gene.tsv.gz ;;
   quant)
-    step "counting, shard ${SHARD:?set SHARD=0..18}"
+    step "counting, shard ${SHARD:?set SHARD (0..18; stage 6: 0..23)}"
     PATH=/kaggle/temp/tools/bin:/kaggle/temp/tenv/bin:$PATH python $K/quantify.py --shard "$SHARD" --round "${ROUND:-1}" --hours "${HOURS:-11.2}" --runs "${RUNS:-$K/runs.tsv}" 2>&1 | tee "$LOG/quant_$SHARD.log" | tail -40
-    mkdir -p New_start/03_nicotine/results/logs; L=quant_${RUNS:+five_}${SHARD}${ROUND:+_round$ROUND}.log; tail -n 400 "$LOG/quant_$SHARD.log" > New_start/03_nicotine/results/logs/$L
+    mkdir -p New_start/03_nicotine/results/logs; case "${RUNS:-}" in *05_five_projects*) TAG=five_ ;; *06_AD_two_projects*) TAG=ad6_ ;; *) TAG= ;; esac
+    L=quant_${TAG}${SHARD}${ROUND:+_round$ROUND}.log; tail -n 400 "$LOG/quant_$SHARD.log" > New_start/03_nicotine/results/logs/$L
     push "Nicotine stage (Kaggle): counting log of shard $SHARD${ROUND:+, round $ROUND}" New_start/03_nicotine/results/logs/$L ;;
   qc)
     step "count tables and quality control"; pip install -q scikit-learn > /dev/null 2>&1

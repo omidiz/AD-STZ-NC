@@ -158,15 +158,18 @@ def main():
     subprocess.run(["git", "-C", REPO, "pull", "-q", "--rebase", "origin", BRANCH])
     todo = [r for r in mine.itertuples() if not os.path.exists(os.path.join(RES, r.Run, "qc.json"))]
     log(f"shard {a.shard}: {len(mine)} samples, {len(todo)} to do; budget {a.hours} h; {os.cpu_count()} CPUs")
-    times, failed = [], []
+    times, rates, failed = [], [], []
     for r in todo:
         spent = (time.time() - START) / 3600
-        need = 1.15 * (sorted(times)[len(times) // 2] if times else 120) / 60   # median time of this run's samples (120 min before the first)
+        gb = int(r.bytes) / 1e9
+        # time this sample needs: median minutes per GB of this run's samples (25 min/GB before the first) x its size, + 15 %
+        # (sample sizes differ up to 5-fold in one shard, so a median time per sample would stop too early after a large one)
+        need = 1.15 * (sorted(rates)[len(rates) // 2] if rates else 25) * gb / 60
         if spent + need > a.hours:
             log(f"time budget reached ({spent:.1f} h used): {r.Run} and later samples left for the next run"); break
-        log(f"{r.Run} ({r.Sample}, {r.Comparison}, {int(r.bytes) / 1e9:.1f} GB)")
+        log(f"{r.Run} ({r.Sample}, {r.Comparison}, {gb:.1f} GB)")
         try:
-            times.append(one(r, star_idx, salmon_idx, gtf[0], tx2gene))
+            times.append(one(r, star_idx, salmon_idx, gtf[0], tx2gene)); rates.append(times[-1] / max(gb, 0.1))
         except Exception as e:
             failed.append(r.Run); log(f"   FAILED {r.Run}: {e}"); shutil.rmtree(os.path.join(WORK, r.Run), ignore_errors=True)
     left = [r.Run for r in mine.itertuples() if not os.path.exists(os.path.join(RES, r.Run, "qc.json"))]
