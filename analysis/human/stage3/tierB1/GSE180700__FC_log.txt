@@ -7,3 +7,15 @@ CEL array types: miRNA-4_0 16
 miRNA-4_0: RMA 36353 probe sets x 16 arrays 
 sample filter: 16 of 16 samples kept 
 series-matrix values: no shared features or samples (0, 16) 
+GPL21572: no symbol column (ID, Accession_ID, Accession, Transcript ID(Array Design), Sequence Type, Species Scientific Name, Alignments, Sequence Length, Sequence, Genome Context, Clustered miRNAs within 10kb, Target Genes) 
+no symbols from org.Hs.eg.db (SYMBOL) 
+features with a symbol: 0 of 36353 
+features finite in every sample: 36353 of 36353 
+sex check: metadata sex for 16 samples; mismatches 0 
+PCA on the 2000 most variable features (label-free): variance explained PC1-5 76.8 8.5 3.4 2 1.6 % 
+correlation outliers (flag only, no removal): 0 
+panel blood: genes found 0; median score NA 
+panel brain: genes found 0; median score NA 
+panel choroid_plexus: genes found 0; median score NA 
+panel ieg: genes found 0; median score NA 
+written: 36353 features x 16 samples (log2) 

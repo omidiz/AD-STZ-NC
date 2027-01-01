@@ -1,0 +1,35 @@
+gsm	title	platform_id	source_name_ch1	description	matrix_file
+GSM119666	SFG control 1	GPL570	brain, Superior Frontal Gyrus	arrayconsortium.tgen.org::biosample.435038	GSE5281_series_matrix.txt.gz
+GSM119667	SFG control 2	GPL570	brain, Superior Frontal Gyrus	arrayconsortium.tgen.org::biosample.435053	GSE5281_series_matrix.txt.gz
+GSM119668	SFG control 3	GPL570	brain, Superior Frontal Gyrus	arrayconsortium.tgen.org::biosample.435067	GSE5281_series_matrix.txt.gz
+GSM119669	SFG control 4	GPL570	brain, Superior Frontal Gyrus	arrayconsortium.tgen.org::biosample.435081	GSE5281_series_matrix.txt.gz
+GSM119670	SFG control 5	GPL570	brain, Superior Frontal Gyrus	arrayconsortium.tgen.org::biosample.435095	GSE5281_series_matrix.txt.gz
+GSM119671	SFG control 6	GPL570	brain, Superior Frontal Gyrus	arrayconsortium.tgen.org::biosample.435109	GSE5281_series_matrix.txt.gz
+GSM119672	SFG control 7	GPL570	brain, Superior Frontal Gyrus	arrayconsortium.tgen.org::biosample.435123	GSE5281_series_matrix.txt.gz
+GSM119673	SFG control 8	GPL570	brain, Superior Frontal Gyrus	arrayconsortium.tgen.org::biosample.435137	GSE5281_series_matrix.txt.gz
+GSM119674	SFG control 9	GPL570	brain, Superior Frontal Gyrus	arrayconsortium.tgen.org::biosample.435151	GSE5281_series_matrix.txt.gz
+GSM119675	SFG control 10	GPL570	brain, Superior Frontal Gyrus	arrayconsortium.tgen.org::biosample.435165	GSE5281_series_matrix.txt.gz
+GSM119676	SFG control 11	GPL570	brain, Superior Frontal Gyrus	arrayconsortium.tgen.org::biosample.435179	GSE5281_series_matrix.txt.gz
+GSM238842	SFG_affected_1	GPL570	brain, Superior frontal gyrus	arrayconsortium.tgen.org::biosample.458387	GSE5281_series_matrix.txt.gz
+GSM238843	SFG_affected_2	GPL570	brain, Superior frontal gyrus	arrayconsortium.tgen.org::biosample.458416	GSE5281_series_matrix.txt.gz
+GSM238844	SFG_affected_3	GPL570	brain, Superior frontal gyrus	arrayconsortium.tgen.org::biosample.458444	GSE5281_series_matrix.txt.gz
+GSM238845	SFG_affected_4	GPL570	brain, Superior frontal gyrus	arrayconsortium.tgen.org::biosample.458491	GSE5281_series_matrix.txt.gz
+GSM238846	SFG_affected_5	GPL570	brain, Superior frontal gyrus	arrayconsortium.tgen.org::biosample.458519	GSE5281_series_matrix.txt.gz
+GSM238847	SFG_affected_6	GPL570	brain, Superior frontal gyrus	arrayconsortium.tgen.org::biosample.458548	GSE5281_series_matrix.txt.gz
+GSM238848	SFG_affected_7	GPL570	brain, Superior frontal gyrus	arrayconsortium.tgen.org::biosample.458576	GSE5281_series_matrix.txt.gz
+GSM238851	SFG_affected_8	GPL570	brain, Superior frontal gyrus	arrayconsortium.tgen.org::biosample.458605	GSE5281_series_matrix.txt.gz
+GSM238854	SFG_affected_9	GPL570	brain, Superior frontal gyrus	arrayconsortium.tgen.org::biosample.458633	GSE5281_series_matrix.txt.gz
+GSM238855	SFG_affected_10	GPL570	brain, Superior frontal gyrus	arrayconsortium.tgen.org::biosample.458661	GSE5281_series_matrix.txt.gz
+GSM238856	SFG_affected_11	GPL570	brain, Superior frontal gyrus	arrayconsortium.tgen.org::biosample.458690	GSE5281_series_matrix.txt.gz
+GSM238857	SFG_affected_12	GPL570	brain, Superior frontal gyrus	arrayconsortium.tgen.org::biosample.458718	GSE5281_series_matrix.txt.gz
+GSM238858	SFG_affected_13	GPL570	brain, Superior frontal gyrus	arrayconsortium.tgen.org::biosample.458746	GSE5281_series_matrix.txt.gz
+GSM238860	SFG_affected_14	GPL570	brain, Superior frontal gyrus	arrayconsortium.tgen.org::biosample.458774	GSE5281_series_matrix.txt.gz
+GSM238861	SFG_affected_15	GPL570	brain, Superior frontal gyrus	arrayconsortium.tgen.org::biosample.458802	GSE5281_series_matrix.txt.gz
+GSM238862	SFG_affected_16	GPL570	brain, Superior frontal gyrus	arrayconsortium.tgen.org::biosample.458831	GSE5281_series_matrix.txt.gz
+GSM238863	SFG_affected_17	GPL570	brain, Superior frontal gyrus	arrayconsortium.tgen.org::biosample.458859	GSE5281_series_matrix.txt.gz
+GSM238864	SFG_affected_18	GPL570	brain, Superior frontal gyrus	arrayconsortium.tgen.org::biosample.458887	GSE5281_series_matrix.txt.gz
+GSM238865	SFG_affected_19	GPL570	brain, Superior frontal gyrus	arrayconsortium.tgen.org::biosample.458915	GSE5281_series_matrix.txt.gz
+GSM238867	SFG_affected_20	GPL570	brain, Superior frontal gyrus	arrayconsortium.tgen.org::biosample.458944	GSE5281_series_matrix.txt.gz
+GSM238868	SFG_affected_21	GPL570	brain, Superior frontal gyrus	arrayconsortium.tgen.org::biosample.458972	GSE5281_series_matrix.txt.gz
+GSM238870	SFG_affected_22	GPL570	brain, Superior frontal gyrus	arrayconsortium.tgen.org::biosample.459000	GSE5281_series_matrix.txt.gz
+GSM238871	SFG_affected_23	GPL570	brain, Superior frontal gyrus	arrayconsortium.tgen.org::biosample.568723	GSE5281_series_matrix.txt.gz

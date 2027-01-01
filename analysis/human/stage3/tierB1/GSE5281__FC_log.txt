@@ -7,3 +7,13 @@ CEL array types: HG-U133_Plus_2 34
 HG-U133_Plus_2: RMA 54675 probe sets x 34 arrays 
 sample filter: 34 of 34 samples kept 
 v the series-matrix values: 34 samples, 54675 features; Spearman r median 0.826, min 0.386; samples with r < 0.5: 1 
+GPL570: symbols from column 'Gene Symbol' (45782 of 54675 rows) 
+features with a symbol: 45782 of 54675 
+features finite in every sample: 54675 of 54675 
+sex check: metadata sex for 34 samples; mismatches 10 
+PCA on the 2000 most variable features (label-free): variance explained PC1-5 43.2 23 6.1 4.2 3.9 % 
+correlation outliers (flag only, no removal): 3 
+panel blood: genes found 17; median score -0.13 
+panel brain: genes found 23; median score 0.04 
+panel choroid_plexus: genes found 19; median score -0.11 
+panel ieg: genes found 21; median score 0.01 

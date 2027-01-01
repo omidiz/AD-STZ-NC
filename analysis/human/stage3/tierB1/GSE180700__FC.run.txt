@@ -58,3 +58,4 @@ Calculating Expression
 miRNA-4_0: RMA 36353 probe sets x 16 arrays 
 sample filter: 16 of 16 samples kept 
 series-matrix values: no shared features or samples (0, 16) 
+GPL21572: no symbol column (ID, Accession_ID, Accession, Transcript ID(Array Design), Sequence Type, Species Scientific Name, Alignments, Sequence Length, Sequence, Genome Context, Clustered miRNAs within 10kb, Target Genes) 

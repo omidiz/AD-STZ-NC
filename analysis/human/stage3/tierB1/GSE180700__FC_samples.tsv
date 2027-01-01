@@ -1,0 +1,17 @@
+gsm	title	platform_id	source_name_ch1	description	matrix_file
+GSM5468388	PFC_65_Case	GPL21572	Human postmortem prefrontal cortex	miRNA transcriptome data	GSE180700_series_matrix.txt.gz
+GSM5468389	PFC_66_Control	GPL21572	Human postmortem prefrontal cortex	miRNA transcriptome data	GSE180700_series_matrix.txt.gz
+GSM5468390	PFC_67_Case	GPL21572	Human postmortem prefrontal cortex	miRNA transcriptome data	GSE180700_series_matrix.txt.gz
+GSM5468391	PFC_68_Control	GPL21572	Human postmortem prefrontal cortex	miRNA transcriptome data	GSE180700_series_matrix.txt.gz
+GSM5468392	PFC_69_Case	GPL21572	Human postmortem prefrontal cortex	miRNA transcriptome data	GSE180700_series_matrix.txt.gz
+GSM5468393	PFC_70_Control	GPL21572	Human postmortem prefrontal cortex	miRNA transcriptome data	GSE180700_series_matrix.txt.gz
+GSM5468394	PFC_71_Control	GPL21572	Human postmortem prefrontal cortex	miRNA transcriptome data	GSE180700_series_matrix.txt.gz
+GSM5468395	PFC_72_Case	GPL21572	Human postmortem prefrontal cortex	miRNA transcriptome data	GSE180700_series_matrix.txt.gz
+GSM5468396	PFC_73_Control	GPL21572	Human postmortem prefrontal cortex	miRNA transcriptome data	GSE180700_series_matrix.txt.gz
+GSM5468397	PFC_74_Control	GPL21572	Human postmortem prefrontal cortex	miRNA transcriptome data	GSE180700_series_matrix.txt.gz
+GSM5468398	PFC_75_Case	GPL21572	Human postmortem prefrontal cortex	miRNA transcriptome data	GSE180700_series_matrix.txt.gz
+GSM5468399	PFC_76_Case	GPL21572	Human postmortem prefrontal cortex	miRNA transcriptome data	GSE180700_series_matrix.txt.gz
+GSM5468400	PFC_77_Case	GPL21572	Human postmortem prefrontal cortex	miRNA transcriptome data	GSE180700_series_matrix.txt.gz
+GSM5468401	PFC_78_Case	GPL21572	Human postmortem prefrontal cortex	miRNA transcriptome data	GSE180700_series_matrix.txt.gz
+GSM5468402	PFC_79_Control	GPL21572	Human postmortem prefrontal cortex	miRNA transcriptome data	GSE180700_series_matrix.txt.gz
+GSM5468403	PFC_80_Control	GPL21572	Human postmortem prefrontal cortex	miRNA transcriptome data	GSE180700_series_matrix.txt.gz
