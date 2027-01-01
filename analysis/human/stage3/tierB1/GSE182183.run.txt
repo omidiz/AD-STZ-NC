@@ -1,0 +1,24 @@
+  get GSE182183_Counts.matrix.txt.gz
+  get GSE182183_series_matrix.txt.gz
+GSE182183: 2 files
+GSE182183 method counts (2027-01-01 16:05:12 UTC) 
+series matrix: 1 file(s), 28 samples; platforms GPL18573 
+--- GSE182183_Counts.matrix.txt.gz (0 MB): first lines 
+  Geneid	C9_S19	C8_S18	C7_S5	C6_S4	C5_S3	C4_S17	C30_S16	C29_S15	C28.REP_S28	C27_S24	C26.REP_S27	C25_S14	C24_S13	C23_S12	C22_S11	C21_S23	C20_S22	C2_S2	C19_S10	C18_S9	C17.REP_S26	C16_S21	C15_S20	C14_S8	C13.REP_S25	C12_S7	C11_S6	C1_S1 
+  hsa-let-7a-2-3p	0	0	0	0	0	0	0	0	0	0	1	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	1	0 
+  hsa-let-7a-3p	2	5	17	2	23	9	65	26	4	7	23	36	36	4	38	37	2	38	23	8	3	8	179	7	96	9	107	24 
+file columns: 29; id column 'Geneid'; numeric 28 (detection 0, values 28) 
+author counts kept as counts 
+columns matched to GSM: 28 of 28 
+series matrix holds no value table (or not used) 
+no symbols from org.Hs.eg.db (SYMBOL) 
+features with a symbol: 0 of 1799 
+features finite in every sample: 1799 of 1799 
+sex check: metadata sex for 28 samples; mismatches 0 
+PCA on the 2000 most variable features (label-free): variance explained PC1-5 24.3 21.8 9.8 5.5 4.8 % 
+correlation outliers (flag only, no removal): 1 
+panel blood: genes found 0; median score NA 
+panel brain: genes found 0; median score NA 
+panel choroid_plexus: genes found 0; median score NA 
+panel ieg: genes found 0; median score NA 
+written: 1799 features x 28 samples (counts) 
