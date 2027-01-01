@@ -1,1 +1,11 @@
 GSE21862 method inspect (2027-01-01 16:00:36 UTC) 
+series matrix: 1 file(s), 144 samples; platforms GPL6104 
+RAW.tar: 1 files; types bgx.gz 
+--- GPL6104_Illumina_HumanRef-8_V2_0_R1_11223162_A.bgx.gz (3.6 MB): first lines 
+  ? Illumina, Inc. 
+  [Heading] 
+  Date	21/5/2007 
+  ContentVersion	2.0 
+  FormatVersion	1.0.0 
+  Number of Probes	22185 
+no matrix (inspect) 

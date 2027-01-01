@@ -1,1 +1,4 @@
   get GSE48350_RAW.tar
+GSE48350__PAR method affy_rma (2027-01-01 16:00:49 UTC) 
+series matrix: 1 file(s), 253 samples; platforms GPL570 
+sample filter 'gsmfile=analysis/human/stage3/tierB1/cells/GSE48350__PAR.txt': 68 of 253 samples of the series 

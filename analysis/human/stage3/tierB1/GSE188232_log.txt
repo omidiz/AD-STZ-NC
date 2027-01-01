@@ -8,3 +8,17 @@ header has one field fewer than the data rows: first column taken as feature ids
 file columns: 191; id column 'feature_id'; numeric 190 (detection 0, values 190) 
 FLAG PROCESSED-LOG: values are on a log scale already (min -3.11, max 19.21): not logged again 
 FLAG PROCESSED: the authors' processed matrix, kept as it is (log scale) 
+  numbered columns matched to titles 'Sample_<n>': 190 
+columns matched to GSM: 190 of 190 
+series matrix holds no value table (or not used) 
+no symbols from org.Hs.eg.db (SYMBOL) 
+features with a symbol: 0 of 725 
+features finite in every sample: 725 of 725 
+sex check: metadata sex for 190 samples; mismatches 0 
+PCA on the 2000 most variable features (label-free): variance explained PC1-5 11.6 4.8 3.8 2.4 2.2 % 
+correlation outliers (flag only, no removal): 4 
+panel blood: genes found 0; median score NA 
+panel brain: genes found 0; median score NA 
+panel choroid_plexus: genes found 0; median score NA 
+panel ieg: genes found 0; median score NA 
+written: 725 features x 190 samples (log2) 
