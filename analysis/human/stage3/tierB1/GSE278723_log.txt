@@ -1,2 +1,21 @@
 GSE278723 method counts (2027-01-01 16:13:45 UTC) 
 series matrix: 1 file(s), 248 samples; platforms GPL11154 
+--- GSE278723_Counts.txt.gz (6.6 MB): first lines 
+  	35.CA1	35.CA2	35.CA3	35.CA4	35.NX	29.CA1	29.CA2	29.CA3	29.CA4	29.NX	01.CA1	01.CA2	01.CA3	01.CA4	01.NX	02.CA1	02.CA2	02.CA3	02.CA4	02.NX	03.CA2	03.CA3	03.CA4	03.NX	36.CA1	36.CA2	36.CA3	36.CA4	36.NX	04.CA1	04.CA2	04.CA3	04.CA4	04.NX	05.CA1	05.CA2	05.CA3	05.CA4	05.NX	37.CA1	37.CA2	37.CA3	37.CA4	37.NX	38.CA1	38.CA2	38.CA3	38.CA4	38.NX	06.CA1	06.CA2	06.CA3	06.CA4	06.NX	07.CA1	07.CA2	07.CA3	07.CA4	07.N 
+  TSPAN6	85	132	82	99	139	140	221	78	209	161	92	176	78	65	119	55	109	51	38	49	216	411	27	104	97	116	132	111	106	48	181	185	45	109	16	15	21	21	81	87	113	46	146	85	114	218	92	24	100	121	167	132	70	85	143	59	152	174	95	31	57	135	32	49	110	57	101	134	164	31	183	68	44	47	76	193	151	36	106	83	217	110	417	132	130	146	118	92	180	91	72	157	85	54	103	874	481	297	188	93	58	94	48	48	43	17	39	23	73	85	50	81	74	1 
+  TNMD	0	0	0	2	4	8	0	0	0	0	1	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	2	0	0	0	3	0	0	2	5	0	0	0	0	5	0	0	7	0	0	0	0	3	4	0	0	0	2	0	0	2	3	2	0	0	0	0	0	0	0	4	0	0	9	0	1	0	0	0	5	0	0	2	1	0	0	3	0	1	1	3	0	4	17	0	0	0	0	0	0	2	0	0	0	0	0	2	0	0	0	5	0	0	0	0	0	0	0	2	0	0	0	5	0	0	5	5	0	0	0	0	0	0	0	6	2	2	4	0	0	0	0	0	1	0	0	0	0	0	0	0	9	3	2	1	0	0	0	0	0	0	0	0	2	0	0	0	1	2	0	0	1	0	0	0	0	0	0	0	0	0	0	0	0	0	0	3	0	0	0	0	0	4	0	0	0	0	0	0	0	0	4	 
+file columns: 249; id column 'feature_id'; numeric 248 (detection 0, values 248) 
+author counts kept as counts 
+columns matched to GSM: 194 of 248; unmatched e.g. 35.NX, 29.NX, 01.NX, 02.NX, 03.NX 
+series matrix holds no value table (or not used) 
+features with a symbol: 19592 of 19592 
+features finite in every sample: 19592 of 19592 
+no XIST probe: sex from the Y genes alone (2 clusters); separation 11.1 pooled SD 
+sex check: metadata sex for 0 samples; mismatches 0 
+PCA on the 2000 most variable features (label-free): variance explained PC1-5 21.4 12.8 5.8 5 3.5 % 
+correlation outliers (flag only, no removal): 3 
+panel blood: genes found 6; median score -0.09 
+panel brain: genes found 6; median score 0.06 
+panel choroid_plexus: genes found 8; median score 0.02 
+panel ieg: genes found 11; median score -0.06 
+written: 19592 features x 194 samples (counts) 
