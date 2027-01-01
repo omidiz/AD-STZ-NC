@@ -1,0 +1,17 @@
+gsm	title	platform_id	source_name_ch1	description	matrix_file
+GSM5469028	CER_33_Case	GPL23126	Human postmortem cerebellum	mRNA & lncRNA transcriptome data	GSE180722_series_matrix.txt.gz
+GSM5469029	CER_34_Control	GPL23126	Human postmortem cerebellum	mRNA & lncRNA transcriptome data	GSE180722_series_matrix.txt.gz
+GSM5469030	CER_35_Case	GPL23126	Human postmortem cerebellum	mRNA & lncRNA transcriptome data	GSE180722_series_matrix.txt.gz
+GSM5469031	CER_36_Control	GPL23126	Human postmortem cerebellum	mRNA & lncRNA transcriptome data	GSE180722_series_matrix.txt.gz
+GSM5469032	CER_37_Case	GPL23126	Human postmortem cerebellum	mRNA & lncRNA transcriptome data	GSE180722_series_matrix.txt.gz
+GSM5469033	CER_38_Control	GPL23126	Human postmortem cerebellum	mRNA & lncRNA transcriptome data	GSE180722_series_matrix.txt.gz
+GSM5469034	CER_39_Control	GPL23126	Human postmortem cerebellum	mRNA & lncRNA transcriptome data	GSE180722_series_matrix.txt.gz
+GSM5469035	CER_40_Case	GPL23126	Human postmortem cerebellum	mRNA & lncRNA transcriptome data	GSE180722_series_matrix.txt.gz
+GSM5469036	CER_41_Control	GPL23126	Human postmortem cerebellum	mRNA & lncRNA transcriptome data	GSE180722_series_matrix.txt.gz
+GSM5469037	CER_42_Control	GPL23126	Human postmortem cerebellum	mRNA & lncRNA transcriptome data	GSE180722_series_matrix.txt.gz
+GSM5469038	CER_43_Case	GPL23126	Human postmortem cerebellum	mRNA & lncRNA transcriptome data	GSE180722_series_matrix.txt.gz
+GSM5469039	CER_44_Case	GPL23126	Human postmortem cerebellum	mRNA & lncRNA transcriptome data	GSE180722_series_matrix.txt.gz
+GSM5469040	CER_45_Case	GPL23126	Human postmortem cerebellum	mRNA & lncRNA transcriptome data	GSE180722_series_matrix.txt.gz
+GSM5469041	CER_46_Case	GPL23126	Human postmortem cerebellum	mRNA & lncRNA transcriptome data	GSE180722_series_matrix.txt.gz
+GSM5469042	CER_47_Control	GPL23126	Human postmortem cerebellum	mRNA & lncRNA transcriptome data	GSE180722_series_matrix.txt.gz
+GSM5469043	CER_48_Control	GPL23126	Human postmortem cerebellum	mRNA & lncRNA transcriptome data	GSE180722_series_matrix.txt.gz

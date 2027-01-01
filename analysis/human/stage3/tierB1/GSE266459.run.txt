@@ -1,1 +1,9 @@
   get GSE266459_RAW.tar
+GSE266459 method counts_persample (2027-01-01 16:07:54 UTC) 
+series matrix: 1 file(s), 28 samples; platforms GPL21697 
+RAW.tar: 56 files; types bw 
+--- GSM8247414_Normal_brain9_RNAseq_forward.bw (103.6 MB): first lines 
+Error in substr(x, 1, 400) : invalid multibyte string at '<fc><8f><88>'
+Calls: peek -> say -> paste0 -> substr
+In addition: There were 40 warnings (use warnings() to see them)
+Execution halted
