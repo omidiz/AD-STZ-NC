@@ -182,3 +182,11 @@ CHECK 6, PROCESSED 3, FPKM-ONLY 1, TARGETED 1.
   ahead, fasterq-dump with 2 threads, upload after every sample, a clean stop at 11.3 hours, no bare "wait" at the end (it
   waited for the log's tee); round 2 (`fastq/ROUND`) splits only the 293 samples that round 1 did not finish (8.0 G read
   pairs, 801 GB) over the same 19 slots, in new tars (salmon_fastq_r2_*); the gather reads the tars of both rounds.
+- 2027-01-01, batch 3, round 1 final (the 19 slots ran to the 12-hour limit): 225 of 448 samples uploaded (5 to 20 per slot;
+  uploads were every 5 samples, so up to 4 finished samples per slot were lost at the stop). Slots whose samples all came from
+  ENA finished 20 (salmon-bound, about 1.2 M read pairs per minute); slots with many SRA + fasterq-dump fallbacks finished 10.
+  Source of the 225: ENA 165, SRA 60. Left for round 2: 223 samples (PRJNA949611 118, GSE307931 97, GSE102556 4, GSE248417 4;
+  5.65 G read pairs, 559 GB), about 12 per slot. Round 2 also logs why an ENA download fails (aria2c exit code or md5), uses 4
+  connections per EBI file (EBI refuses connections when loaded) and 8 for the SRA bucket.
+- 2027-01-01, E-MTAB-5278 (run 5): stopped at the file list: https refused once, and the ftp:// fallback returned an FTP LIST,
+  which the HTML parser did not read ("NO SDRF"). `P3_fetch_ae.py` now reads both formats. Redo: E-MTAB-5278.

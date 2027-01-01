@@ -135,17 +135,22 @@ fetch() {  # fetch <sample> <runs> <layout> <fq1> <fq2> <md5_1> <md5_2>: FASTQ f
   local pids=()
   for i in "${!U[@]}"; do  # the files of a sample (R1, R2, ...) download at the same time
     u=${U[$i]}; m=${M[$i]:-}; [ -z "$u" ] && continue
-    ( for k in 1 2 3 4 5 6; do
+    ( for k in 1 2 3 4; do  # 4 connections per file: EBI refuses connections when loaded (P3 batch 2), so not more
         p=${PROTO[$(( (k - 1) % ${#PROTO[@]} ))]}
-        aria2c -q -x 8 -s 8 -k 4M --max-tries=3 --retry-wait=15 --connect-timeout=60 --allow-overwrite=true --auto-file-renaming=false \
-          -d "$d" -o "$(basename "$u")" "$p://$u" \
-          && { [ -z "$m" ] || [ "$(md5sum < "$d/$(basename "$u")" | cut -d' ' -f1)" = "$m" ]; } && exit 0
+        if aria2c -q -x 4 -s 4 -k 4M --max-tries=3 --retry-wait=15 --connect-timeout=60 --allow-overwrite=true --auto-file-renaming=false \
+             -d "$d" -o "$(basename "$u")" "$p://$u"; then
+          [ -z "$m" ] || [ "$(md5sum < "$d/$(basename "$u")" | cut -d' ' -f1)" = "$m" ] && exit 0
+          echo "  $s $(basename "$u"): md5 differs from ENA ($p, try $k)"
+        else
+          echo "  $s $(basename "$u"): aria2c exit $? ($p, try $k)"
+        fi
         sleep $((20 * k))
       done; exit 1 ) & pids+=($!)
   done
   for i in "${pids[@]}"; do wait "$i" || ok=0; done
   for i in "${!U[@]}"; do u=${U[$i]}; [ -n "$u" ] && [ ! -s "$d/$(basename "$u")" ] && ok=0; done
   if [ $ok -eq 0 ]; then  # NCBI SRA open-data bucket (AWS), then fasterq-dump
+    echo "  $s: not from ENA; SRA open-data bucket + fasterq-dump"
     rm -rf "$d"; mkdir -p "$d"; src=sra; ok=1
     for r in ${runs//;/ }; do
       aria2c -q -x 8 -s 8 -k 4M --max-tries=6 --retry-wait=20 --allow-overwrite=true --auto-file-renaming=false -d "$d" -o "$r.sra" \

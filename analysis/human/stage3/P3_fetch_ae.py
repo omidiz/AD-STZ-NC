@@ -38,7 +38,10 @@ def get(url, dest=None, tries=12, fatal=True):
 
 info = json.loads(get(f"https://www.ebi.ac.uk/biostudies/api/v1/studies/{acc}/info"))
 base = info["httpLink"].rstrip("/") + "/Files/"
-names = re.findall(r'href="([^"?/][^"]*)"', get(base).decode("utf-8", "replace"))
+page = get(base).decode("utf-8", "replace")
+names = re.findall(r'href="([^"?/][^"]*)"', page)  # https: an HTML index
+if not names:  # ftp:// (the fallback of get): a LIST of "<mode> <links> <owner> <group> <size> <date> <name>" lines
+    names = [l.split()[-1] for l in page.splitlines() if len(l.split()) >= 9 and not l.startswith("d")]
 sdrf = [n for n in names if n.endswith(".sdrf.txt")]
 want = [n for n in names if re.search(rx, n)]
 print(f"{acc}: {len(names)} files listed, {len(want)} match '{rx}', SDRF {sdrf}", flush=True)
