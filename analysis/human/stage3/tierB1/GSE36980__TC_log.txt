@@ -4,3 +4,4 @@ sample filter 'gsmfile=analysis/human/stage3/tierB1/cells/GSE36980__TC.txt': 29 
 RAW.tar: 160 files; types CEL.gz chp.gz rma-gene-default.chp.gz 
 sample filter before normalisation: 29 of 80 kept 
 CEL array types: HuGene-1_0-st-v1 29 
+v the series-matrix values: 29 samples, 33297 features; Spearman r median 1, min 1; samples with r < 0.5: 0 
