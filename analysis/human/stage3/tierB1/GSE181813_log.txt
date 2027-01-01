@@ -11,3 +11,11 @@ columns matched to GSM: 24 of 24
 series matrix holds no value table (or not used) 
 features with a symbol: 33861 of 57736 
 features finite in every sample: 57736 of 57736 
+sex check: metadata sex for 24 samples; mismatches 1 
+PCA on the 2000 most variable features (label-free): variance explained PC1-5 14 11.1 7.7 7.2 5.4 % 
+correlation outliers (flag only, no removal): 0 
+panel blood: genes found 6; median score -0.01 
+panel brain: genes found 6; median score -0.1 
+panel choroid_plexus: genes found 8; median score -0.06 
+panel ieg: genes found 11; median score -0.11 
+written: 57736 features x 24 samples (counts) 
