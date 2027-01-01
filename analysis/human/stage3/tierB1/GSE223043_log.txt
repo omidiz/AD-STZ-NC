@@ -1,0 +1,9 @@
+GSE223043 method counts (2027-01-01 16:02:56 UTC) 
+series matrix: 1 file(s), 141 samples; platforms GPL11154 
+--- GSE223043_all-counts.txt.gz (0.2 MB): first lines 
+  Geneid	Chr	Start	End	Strand	Length	C001.fastq.gz.bam	C002.fastq.gz.bam	C003.fastq.gz.bam	C004.fastq.gz.bam	C005.fastq.gz.bam	C006.fastq.gz.bam	C007.fastq.gz.bam	C008.fastq.gz.bam	C009.fastq.gz.bam	C010.fastq.gz.bam	C011.fastq.gz.bam	C012.fastq.gz.bam	C013.fastq.gz.bam	C014.fastq.gz.bam	C015.fastq.gz.bam	C016.fastq.gz.bam	C017.fastq.gz.bam	C018.fastq.gz.bam	C019.fastq.gz.bam	C020.fastq.gz.bam	C021. 
+  hsa-miR-6859-5p	chr1;chr1;chr15;chr16	17409;187931;101973529;17092	17431;187953;101973551;17114	-;-;+;-	92	1	3	2	6	1	4	7	2	4	1	6	7	6	6	4	1	0	1	8	1	3	10	12	9	8	1	8	6	4	7	13	8	8	5	9	1	4	1	1	14	8	4	8	17	5	5	13	6	3	3	2	10	7	2	4	15	1	9	11	5	8	2	12	4	3	1	22	5	9	4	10	0	6	2	4	5	2	6	4	2	1	6	1	3	2	5	3	5	9	6	5	9	4	2	10	14	3	8	6	10	5	9	4	8	2	5	2	11	4	5	1	0	2	4	1	8	5	6	16	9	3	9	6	9	0	1	4	9	6	3	6	7	17	7	8	14	20 
+  hsa-miR-6859-3p	chr1;chr1;chr15;chr16	17369;187891;101973569;17052	17391;187913;101973591;17074	-;-;+;-	92	3	2	4	10	2	4	7	5	15	4	3	3	7	4	3	13	5	8	6	6	3	0	27	7	6	1	3	15	27	7	14	18	20	22	11	6	13	5	13	19	13	19	15	28	29	3	19	12	4	2	6	11	7	5	2	39	2	9	15	12	29	15	24	25	6	2	15	15	9	13	16	7	7	6	18	9	18	5	7	6	2	9	9	8	8	6	4	13	2	12	12	6	13	5	4	18	4	3	8	15	16	15	24	23	11	13	0	28	9	17	1	9	3	4	3	5	6	10	10	19	4 
+file columns: 146; id column 'Geneid'; numeric 140 (detection 0, values 140) 
+author counts kept as counts 
+columns matched to GSM: 0 of 140; unmatched e.g. C001.fastq.gz.bam, C002.fastq.gz.bam, C003.fastq.gz.bam, C004.fastq.gz.bam, C005.fastq.gz.bam 

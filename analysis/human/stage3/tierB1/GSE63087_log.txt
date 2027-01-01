@@ -1,0 +1,4 @@
+GSE63087 method series (2027-01-01 16:02:56 UTC) 
+series matrix: 1 file(s), 252 samples; platforms GPL18410 
+FLAG PROCESSED: the series-matrix values (log scale, kept as they are); normalisation as deposited by the authors 
+series matrix holds no value table (or not used) 
