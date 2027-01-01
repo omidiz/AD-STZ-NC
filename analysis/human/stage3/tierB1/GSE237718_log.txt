@@ -1,5 +1,0 @@
-GSE237718 method counts_persample (2027-01-01 15:42:32 UTC) 
-series matrix: 1 file(s), 56 samples; platforms GPL20301 
-RAW.tar: 56 files; types tar.gz 
---- GSM7646113_GEX_1R.tar.gz (96.1 MB): first lines 
-  GEX_1R/ 
