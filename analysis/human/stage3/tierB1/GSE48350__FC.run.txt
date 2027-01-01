@@ -1,1 +1,84 @@
   get GSE48350_RAW.tar
+  get GSE48350_series_matrix.txt.gz
+GSE48350: 2 files
+GSE48350__FC method affy_rma (2027-01-01 15:37:02 UTC) 
+series matrix: 1 file(s), 253 samples; platforms GPL570 
+sample filter 'gsmfile=analysis/human/stage3/tierB1/cells/GSE48350__FC.txt': 69 of 253 samples of the series 
+RAW.tar: 253 files; types CEL.gz 
+sample filter before normalisation: 69 of 253 kept 
+CEL array types: HG-U133_Plus_2 69 
+Loading required package: pd.hg.u133.plus.2
+Loading required package: RSQLite
+Loading required package: DBI
+Platform design info loaded.
+Reading in : /kaggle/temp/p3_raw/GSE48350__FC/untar/GSM1176255_1205A-07_SG-37_AffyHyb.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE48350__FC/untar/GSM1176256_1105A-08_SG-48_Affy.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE48350__FC/untar/GSM1176257_0306A-02_SG-15_AffyHyb.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE48350__FC/untar/GSM1176258_1005A02_SG-9_AffyHyb.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE48350__FC/untar/GSM1176259_0306A-02_SG-24_AffyHyb.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE48350__FC/untar/GSM1176260_0606A-05_SG_57_AffyHyb.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE48350__FC/untar/GSM1176261_0606A-05_SG_91_AffyHyb.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE48350__FC/untar/GSM1176262_1205A-07_SG-23_AffyHyb.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE48350__FC/untar/GSM1176263_1005A02_SG-36_AffyHyb.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE48350__FC/untar/GSM1176264_1005A02_SG-6_AffyHyb.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE48350__FC/untar/GSM1176265_1105A02_SG-75_AffyHyb.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE48350__FC/untar/GSM1176266_1105A02_SG-11_AffyHyb.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE48350__FC/untar/GSM1176267_1105A02_SG-70_AffyHyb.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE48350__FC/untar/GSM1176268_1205A-07_SG-64_AffyHyb.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE48350__FC/untar/GSM1176269_1005A02_SG-33_AffyHyb.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE48350__FC/untar/GSM1176270_1105A-08_SG-51_Affy.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE48350__FC/untar/GSM1176271_1105A02_SG-74_AffyHyb.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE48350__FC/untar/GSM1176272_0306A-02_SG-92_AffyHyb.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE48350__FC/untar/GSM1176273_1105A02_SG-44_AffyHyb.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE48350__FC/untar/GSM1176274_0806A-04_SG_05_03_Affy.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE48350__FC/untar/GSM1176275_1105A02_SG-90_AffyHyb.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE48350__FC/untar/GSM300167.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE48350__FC/untar/GSM300176.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE48350__FC/untar/GSM300180.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE48350__FC/untar/GSM300188.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE48350__FC/untar/GSM300191.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE48350__FC/untar/GSM300195.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE48350__FC/untar/GSM300199.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE48350__FC/untar/GSM300201.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE48350__FC/untar/GSM300203.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE48350__FC/untar/GSM300207.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE48350__FC/untar/GSM300211.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE48350__FC/untar/GSM300213.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE48350__FC/untar/GSM300217.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE48350__FC/untar/GSM300221.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE48350__FC/untar/GSM300225.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE48350__FC/untar/GSM300229.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE48350__FC/untar/GSM300233.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE48350__FC/untar/GSM300237.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE48350__FC/untar/GSM300241.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE48350__FC/untar/GSM300245.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE48350__FC/untar/GSM300247.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE48350__FC/untar/GSM300250.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE48350__FC/untar/GSM300251.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE48350__FC/untar/GSM300254.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE48350__FC/untar/GSM300260.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE48350__FC/untar/GSM300264.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE48350__FC/untar/GSM300266.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE48350__FC/untar/GSM300270.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE48350__FC/untar/GSM300274.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE48350__FC/untar/GSM300278.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE48350__FC/untar/GSM300282.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE48350__FC/untar/GSM300284.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE48350__FC/untar/GSM300288.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE48350__FC/untar/GSM300292.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE48350__FC/untar/GSM300296.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE48350__FC/untar/GSM300299.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE48350__FC/untar/GSM300303.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE48350__FC/untar/GSM300307.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE48350__FC/untar/GSM300311.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE48350__FC/untar/GSM300315.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE48350__FC/untar/GSM300319.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE48350__FC/untar/GSM300323.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE48350__FC/untar/GSM300327.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE48350__FC/untar/GSM300331.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE48350__FC/untar/GSM300335.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE48350__FC/untar/GSM300341.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE48350__FC/untar/GSM318840.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE48350__FC/untar/GSM350078.CEL.gz
+Background correcting
+Normalizing

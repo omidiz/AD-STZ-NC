@@ -1,0 +1,72 @@
+  get GSE180700_RAW.tar
+  get GSE180700_series_matrix.txt.gz
+GSE180700: 2 files
+GSE180700__PUT method affy_rma (2027-01-01 15:36:58 UTC) 
+series matrix: 1 file(s), 96 samples; platforms GPL21572 
+sample filter 'gsmfile=analysis/human/stage3/tierB1/cells/GSE180700__PUT.txt': 16 of 96 samples of the series 
+RAW.tar: 96 files; types CEL.gz 
+sample filter before normalisation: 16 of 96 kept 
+CEL array types: miRNA-4_0 16 
+Bioconductor version 3.20 (BiocManager 1.30.27), R 4.4.3 (2025-02-28)
+Installing package(s) 'pd.mirna.4.0'
+trying URL 'https://bioconductor.org/packages/3.20/data/annotation/src/contrib/pd.mirna.4.0_3.12.0.tar.gz'
+Content type 'application/gzip' length 10518899 bytes (10.0 MB)
+==================================================
+downloaded 10.0 MB
+
+* installing *source* package ‘pd.mirna.4.0’ ...
+** using staged installation
+** R
+** data
+** inst
+** byte-compile and prepare package for lazy loading
+** help
+*** installing help indices
+** building package indices
+** testing if installed package can be loaded from temporary location
+** testing if installed package can be loaded from final location
+** testing if installed package keeps a record of temporary installation path
+* DONE (pd.mirna.4.0)
+
+The downloaded source packages are in
+	‘/tmp/Rtmp1bNJ98/downloaded_packages’
+Updating HTML index of packages in '.Library'
+Making 'packages.html' ... done
+Loading required package: pd.mirna.4.0
+Loading required package: RSQLite
+Loading required package: DBI
+Platform design info loaded.
+Reading in : /kaggle/temp/p3_raw/GSE180700__PUT/untar/GSM5468404_HZHANG_miRNA-4_34_072915_miRNA-4_0_.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE180700__PUT/untar/GSM5468405_HZHANG_miRNA-4_35_072915_miRNA-4_0_.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE180700__PUT/untar/GSM5468406_HZHANG_miRNA-4_46_072915_miRNA-4_0_.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE180700__PUT/untar/GSM5468407_HZHANG_miRNA-4_39_072915_miRNA-4_0_.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE180700__PUT/untar/GSM5468408_HZHANG_miRNA-4_42_072915_miRNA-4_0_.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE180700__PUT/untar/GSM5468409_HZHANG_miRNA-4_41_072915_miRNA-4_0_.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE180700__PUT/untar/GSM5468410_HZHANG_miRNA-4_47_072915_miRNA-4_0_.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE180700__PUT/untar/GSM5468411_HZHANG_miRNA-4_48_072915_miRNA-4_0_.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE180700__PUT/untar/GSM5468412_HZHANG_miRNA-4_43_072915_miRNA-4_0_.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE180700__PUT/untar/GSM5468413_HZHANG_miRNA-4_37_072915_miRNA-4_0_.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE180700__PUT/untar/GSM5468414_HZHANG_miRNA-4_36_072915_miRNA-4_0_.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE180700__PUT/untar/GSM5468415_HZHANG_miRNA-4_44_072915_miRNA-4_0_.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE180700__PUT/untar/GSM5468416_HZHANG_miRNA-4_38_072915_miRNA-4_0_.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE180700__PUT/untar/GSM5468417_HZHANG_miRNA-4_40_072915_miRNA-4_0_.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE180700__PUT/untar/GSM5468418_HZHANG_miRNA-4_45_072915_miRNA-4_0_.CEL.gz
+Reading in : /kaggle/temp/p3_raw/GSE180700__PUT/untar/GSM5468419_HZHANG_miRNA-4_33_072915_miRNA-4_0_.CEL.gz
+Background correcting
+Normalizing
+Calculating Expression
+miRNA-4_0: RMA 36353 probe sets x 16 arrays 
+sample filter: 16 of 16 samples kept 
+series-matrix values: no shared features or samples (0, 16) 
+GPL21572: no symbol column (ID, Accession_ID, Accession, Transcript ID(Array Design), Sequence Type, Species Scientific Name, Alignments, Sequence Length, Sequence, Genome Context, Clustered miRNAs within 10kb, Target Genes) 
+no symbols from org.Hs.eg.db (SYMBOL) 
+features with a symbol: 0 of 36353 
+features finite in every sample: 36353 of 36353 
+sex check: metadata sex for 16 samples; mismatches 0 
+PCA on the 2000 most variable features (label-free): variance explained PC1-5 39.8 17.3 9.4 7.7 4.6 % 
+correlation outliers (flag only, no removal): 0 
+panel blood: genes found 0; median score NA 
+panel brain: genes found 0; median score NA 
+panel choroid_plexus: genes found 0; median score NA 
+panel ieg: genes found 0; median score NA 
+written: 36353 features x 16 samples (log2) 
