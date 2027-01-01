@@ -1,0 +1,20 @@
+GSE261817 method counts (2027-01-01 16:22:41 UTC) 
+series matrix: 1 file(s), 35 samples; platforms GPL24676 
+--- GSE261817_countmatrix.txt.gz (1.6 MB): first lines 
+  	104193-001-004	104193-001-008	104193-001-009	104193-001-012	104193-001-014	104193-001-019	104193-001-021	104193-001-022	104193-001-023	104193-001-024	104193-001-025	104193-001-026	104193-001-027	104193-001-028	104193-001-030	104193-001-031	104193-001-032	104193-001-034	104193-001-035	104193-001-036	104193-001-038	104193-001-039	104193-001-040	104193-001-041	104193-001-042	104397-001-001	104397-00 
+  ENSG00000000003	9	201	20	88	24	20	16	37	44	89	12	81	50	28	31	110	33	68	82	98	58	155	158	130	49	289	388	354	418	60	106	142	220	26	73 
+  ENSG00000000005	0	0	0	0	0	0	0	0	0	4	0	1	0	0	0	1	0	1	0	0	0	0	1	0	0	2	4	3	5	0	4	1	1	0	1 
+file columns: 36; id column 'feature_id'; numeric 35 (detection 0, values 35) 
+author counts kept as counts 
+columns matched to GSM: 35 of 35 
+series matrix holds no value table (or not used) 
+features with a symbol: 36329 of 60675 
+features finite in every sample: 60675 of 60675 
+sex check: metadata sex for 35 samples; mismatches 0 
+PCA on the 2000 most variable features (label-free): variance explained PC1-5 17.1 11 8.2 6.1 4.7 % 
+correlation outliers (flag only, no removal): 0 
+panel blood: genes found 6; median score -0.08 
+panel brain: genes found 6; median score -0.01 
+panel choroid_plexus: genes found 8; median score 0.03 
+panel ieg: genes found 11; median score 0.02 
+written: 60675 features x 35 samples (counts) 

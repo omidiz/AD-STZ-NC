@@ -1,0 +1,3 @@
+  retry 1 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/325/E-MTAB-2325/Files/: <urlopen error [Errno 111] Connection refused>
+E-MTAB-2325: 3 files listed, 1 match '^raw_data\.txt$', SDRF ['E-MTAB-2325.sdrf.txt']
+  retry 1 https://ftp.ebi.ac.uk/biostudies/fire/E-MTAB-/325/E-MTAB-2325/Files/E-MTAB-2325.sdrf.txt: <urlopen error [Errno 111] Connection refused>
