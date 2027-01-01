@@ -1,0 +1,6 @@
+  get GSE113524_series_matrix.txt.gz
+GSE113524: 1 files
+GSE113524: 57 slot tars; salmon files for 39 of 39 samples
+GSE113524 method salmon (2027-01-01 16:19:23 UTC) 
+series matrix: 1 file(s), 39 samples; platforms GPL16791 
+salmon files: 39 

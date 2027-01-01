@@ -3,3 +3,13 @@ series matrix: 1 file(s), 138 samples; platforms RNA-seq
 salmon files: 138 
 salmon estimated counts summed to genes (tximport, Ensembl 112 map; non-integer counts expected): 59621 genes x 138 samples 
 series matrix holds no value table (or not used) 
+features with a symbol: 35608 of 59621 
+features finite in every sample: 59621 of 59621 
+sex check: metadata sex for 138 samples; mismatches 1 
+PCA on the 2000 most variable features (label-free): variance explained PC1-5 8.2 5.3 3.4 3.2 2.6 % 
+correlation outliers (flag only, no removal): 5 
+panel blood: genes found 6; median score -0.02 
+panel brain: genes found 6; median score -0.02 
+panel choroid_plexus: genes found 8; median score -0.03 
+panel ieg: genes found 11; median score -0.04 
+written: 59621 features x 138 samples (counts) 
