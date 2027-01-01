@@ -1,0 +1,149 @@
+id	method	files	note	samples
+GSE117064	series	-	series matrix values (FLAG PROCESSED); platform read by hand later if needed; serum: SMK-CNC miRNA / small RNA (288 v 1324; UNC)	-
+GSE120584	series	-	series matrix values (FLAG PROCESSED); platform read by hand later if needed; serum: AD-C miRNA / small RNA (1021 v 288; INCL)	-
+GSE97810__CD4	illumina_neqc	GSE97810_non-normalized_baseline.txt.gz	non-normalised intensities -> neqc; CD4 T cells: SMK-CN bulk (56 v 68; UNC); 206 samples	gsmfile=analysis/human/stage3/tierB1/cells/GSE97810__CD4.txt
+GSE97810__CD8	illumina_neqc	GSE97810_non-normalized_baseline.txt.gz	non-normalised intensities -> neqc; CD8 T cells: SMK-CN bulk (56 v 72; UNC); 212 samples	gsmfile=analysis/human/stage3/tierB1/cells/GSE97810__CD8.txt
+GSE97810__PBMC	illumina_neqc	GSE97810_non-normalized_baseline.txt.gz	non-normalised intensities -> neqc; PBMC: SMK-CN bulk (63 v 82; UNC); 247 samples	gsmfile=analysis/human/stage3/tierB1/cells/GSE97810__PBMC.txt
+GSE97810__MONO	illumina_neqc	GSE97810_non-normalized_baseline.txt.gz	non-normalised intensities -> neqc; monocytes: SMK-CN bulk (55 v 72; UNC); 211 samples	gsmfile=analysis/human/stage3/tierB1/cells/GSE97810__MONO.txt
+GSE131617__EC	affy_rma	GSE131617_RAW.tar	CEL -> RMA; entorhinal cortex: AD-PATH bulk (71 v 0; INCL); 142 samples	gsmfile=analysis/human/stage3/tierB1/cells/GSE131617__EC.txt
+GSE131617__FC	affy_rma	GSE131617_RAW.tar	CEL -> RMA; frontal cortex (other or unstated subregion): AD-PATH bulk (71 v 0; INCL); 142 samples	gsmfile=analysis/human/stage3/tierB1/cells/GSE131617__FC.txt
+GSE131617__TC	affy_rma	GSE131617_RAW.tar	CEL -> RMA; temporal cortex: AD-PATH bulk (71 v 0; INCL); 142 samples	gsmfile=analysis/human/stage3/tierB1/cells/GSE131617__TC.txt
+GSE118553__CB	illumina_neqc	GSE118553_non-normalized_data.txt.gz	non-normalised intensities -> neqc; cerebellum: AD-C bulk (36 v 18; INCL); 92 samples	gsmfile=analysis/human/stage3/tierB1/cells/GSE118553__CB.txt
+GSE118553__EC	illumina_neqc	GSE118553_non-normalized_data.txt.gz	non-normalised intensities -> neqc; entorhinal cortex: AD-C bulk (35 v 15; INCL); 98 samples	gsmfile=analysis/human/stage3/tierB1/cells/GSE118553__EC.txt
+GSE118553__FC	illumina_neqc	GSE118553_non-normalized_data.txt.gz	non-normalised intensities -> neqc; frontal cortex (other or unstated subregion): AD-C bulk (40 v 22; INCL); 96 samples	gsmfile=analysis/human/stage3/tierB1/cells/GSE118553__FC.txt
+GSE118553__TC	illumina_neqc	GSE118553_non-normalized_data.txt.gz	non-normalised intensities -> neqc; temporal cortex: AD-C bulk (45 v 25; INCL); 115 samples	gsmfile=analysis/human/stage3/tierB1/cells/GSE118553__TC.txt
+GSE15222	inspect	-	Illumina without a non-normalised table: read the files first; cortex, region not stated: AD-C bulk (176 v 187; UNC)	-
+GSE305625	inspect	GSE305625_non_normalized.txt.gz;GSE305625_normalized_data.txt.gz	no value table in the series matrix: read the files first; plasma: AD-C miRNA / small RNA (77 v 83; INCL); 160 samples	gsmfile=analysis/human/stage3/tierB1/cells/GSE305625.txt
+GSE13255	inspect	GSE13255_RAW.tar	Illumina without a non-normalised table: read the files first; PBMC: SMK-CN bulk (35 v 26; UNC)	-
+GSE125583	counts_persample	GSE125583_RAW.tar	per-sample files -> counts (check the log); temporal cortex: AD-C bulk (219 v 70; INCL)	-
+GSE338073	inspect	GSE338073_RAW.tar	no value table in the series matrix: read the files first; plasma: AD-C miRNA / small RNA (87 v 82; INCL)	-
+GSE207715	agilent_auto	GSE207715_RAW.tar	Agilent feature files -> limma; whole blood: SMK-CN miRNA / small RNA (84 v 15; UNC); 174 samples	gsmfile=analysis/human/stage3/tierB1/cells/GSE207715.txt
+GSE132607	affy_rma	GSE132607_RAW.tar	CEL -> RMA; PBMC: SMK-CNC bulk (182 v 91; UNC)	-
+GSE48350__EC	affy_rma	GSE48350_RAW.tar	CEL -> RMA; entorhinal cortex: AD-C bulk (15 v 39; INCL); 54 samples	gsmfile=analysis/human/stage3/tierB1/cells/GSE48350__EC.txt
+GSE48350__FC	affy_rma	GSE48350_RAW.tar	CEL -> RMA; frontal cortex (other or unstated subregion): AD-C bulk (21 v 48; INCL); 69 samples	gsmfile=analysis/human/stage3/tierB1/cells/GSE48350__FC.txt
+GSE48350__HIP	affy_rma	GSE48350_RAW.tar	CEL -> RMA; hippocampus: AD-C bulk (19 v 43; INCL); 62 samples	gsmfile=analysis/human/stage3/tierB1/cells/GSE48350__HIP.txt
+GSE48350__PAR	affy_rma	GSE48350_RAW.tar	CEL -> RMA; parietal cortex: AD-C bulk (25 v 43; INCL); 68 samples	gsmfile=analysis/human/stage3/tierB1/cells/GSE48350__PAR.txt
+GSE63087	series	-	series matrix values (FLAG PROCESSED); platform read by hand later if needed; whole blood: SMK-CN miRNA / small RNA (47 v 69; INCL)	-
+GSE104640	illumina_neqc	GSE104640_non_normalized.txt.gz	non-normalised intensities -> neqc; monocytes: SMK-EN bulk (150 v 52; UNC)	-
+GSE278723	counts	GSE278723_Counts.txt.gz	author counts; hippocampus: AD-C bulk (74 v 64; INCL)	-
+GSE44768	series	-	series matrix values (FLAG PROCESSED); platform read by hand later if needed; cerebellum: AD-C bulk (129 v 101; INCL)	-
+GSE44771	series	-	series matrix values (FLAG PROCESSED); platform read by hand later if needed; occipital / visual cortex: AD-C bulk (129 v 101; INCL)	-
+GSE171936	counts	GSE171936_nac_rnaseq_salmon_dge_gene_data_counts_filters.csv.gz	author counts; nucleus accumbens: SMK-CNC bulk (50 v 171; INCL)	-
+GSE215789__PLASMA	counts	GSE215789_miR.Counts_plasma.csv.gz	author counts; plasma: AD-C miRNA / small RNA (28 v 21; UNC); 105 samples	gsmfile=analysis/human/stage3/tierB1/cells/GSE215789__PLASMA.txt
+GSE215789__SERUM	counts	GSE215789_miR.Counts_plasma.csv.gz	author counts; serum: AD-C miRNA / small RNA (28 v 21; UNC); 112 samples	gsmfile=analysis/human/stage3/tierB1/cells/GSE215789__SERUM.txt
+GSE313307	counts	GSE313307_raw_count.csv.gz	author counts; frontal cortex (other or unstated subregion): AD-C bulk (113 v 89; INCL)	-
+GSE64591	inspect	GSE64591_fold-change.txt.gz;GSE64591_non-normalized.txt.gz	no value table in the series matrix: read the files first; plasma: SMK-EN miRNA / small RNA (149 v 51; UNC)	-
+GSE132903	illumina_neqc	GSE132903_Non-normalized_data.txt.gz	non-normalised intensities -> neqc; temporal cortex: AD-C bulk (97 v 98; INCL)	-
+GSE181520__VTA	counts	GSE181520_Raw_gene_counts_matrix.txt.gz	author counts; VTA / midbrain: SMK-CN miRNA / small RNA (15 v 5; UNC); 24 samples	gsmfile=analysis/human/stage3/tierB1/cells/GSE181520__VTA.txt
+GSE181520__AMY	counts	GSE181520_Raw_gene_counts_matrix.txt.gz	author counts; amygdala: SMK-CN miRNA / small RNA (15 v 5; UNC); 24 samples	gsmfile=analysis/human/stage3/tierB1/cells/GSE181520__AMY.txt
+GSE181520__CAU	counts	GSE181520_Raw_gene_counts_matrix.txt.gz	author counts; caudate: SMK-CN miRNA / small RNA (15 v 5; UNC); 24 samples	gsmfile=analysis/human/stage3/tierB1/cells/GSE181520__CAU.txt
+GSE181520__CB	counts	GSE181520_Raw_gene_counts_matrix.txt.gz	author counts; cerebellum: SMK-CN miRNA / small RNA (15 v 5; UNC); 24 samples	gsmfile=analysis/human/stage3/tierB1/cells/GSE181520__CB.txt
+GSE181520__FC	counts	GSE181520_Raw_gene_counts_matrix.txt.gz	author counts; frontal cortex (other or unstated subregion): SMK-CN miRNA / small RNA (15 v 5; UNC); 24 samples	gsmfile=analysis/human/stage3/tierB1/cells/GSE181520__FC.txt
+GSE181520__HIP	counts	GSE181520_Raw_gene_counts_matrix.txt.gz	author counts; hippocampus: SMK-CN miRNA / small RNA (15 v 5; UNC); 24 samples	gsmfile=analysis/human/stage3/tierB1/cells/GSE181520__HIP.txt
+GSE181520__NAC	counts	GSE181520_Raw_gene_counts_matrix.txt.gz	author counts; nucleus accumbens: SMK-CN miRNA / small RNA (15 v 5; UNC); 24 samples	gsmfile=analysis/human/stage3/tierB1/cells/GSE181520__NAC.txt
+GSE181520__PUT	counts	GSE181520_Raw_gene_counts_matrix.txt.gz	author counts; putamen: SMK-CN miRNA / small RNA (15 v 5; UNC); 24 samples	gsmfile=analysis/human/stage3/tierB1/cells/GSE181520__PUT.txt
+GSE188232	processed	GSE188232_Normalized-miRNA-expression.txt.gz	processed matrix only (FLAG PROCESSED); plasma: SMK-CN miRNA / small RNA (68 v 17; UNC)	-
+GSE153104__CD4	counts	GSE153104_all_counts.tsv.gz	author counts; CD4 T cells: AD-C bulk (27 v 28; INCL); 55 samples	gsmfile=analysis/human/stage3/tierB1/cells/GSE153104__CD4.txt
+GSE153104__CD8	counts	GSE153104_all_counts.tsv.gz	author counts; CD8 T cells: AD-C bulk (26 v 30; INCL); 56 samples	gsmfile=analysis/human/stage3/tierB1/cells/GSE153104__CD8.txt
+GSE153104__PBMC	counts	GSE153104_all_counts.tsv.gz	author counts; PBMC: AD-C bulk (27 v 28; INCL); 55 samples	gsmfile=analysis/human/stage3/tierB1/cells/GSE153104__PBMC.txt
+GSE274848	counts	GSE274848_Rsem_Raw_Counts_hg19.txt.gz	author counts; monocytes: SMK-CNC bulk (66 v 99; UNC)	-
+GSE5281__EC	affy_rma	GSE5281_RAW.tar	CEL -> RMA; entorhinal cortex: AD-C bulk (10 v 13; INCL); 23 samples; CHECK: the arrays are laser-captured layer III pyramidal neurons (sample field 'cell type'): tier C, not bulk? (P3.6)	gsmfile=analysis/human/stage3/tierB1/cells/GSE5281__EC.txt
+GSE5281__FC	affy_rma	GSE5281_RAW.tar	CEL -> RMA; frontal cortex (other or unstated subregion): AD-C bulk (23 v 11; INCL); 34 samples; CHECK: the arrays are laser-captured layer III pyramidal neurons (sample field 'cell type'): tier C, not bulk? (P3.6)	gsmfile=analysis/human/stage3/tierB1/cells/GSE5281__FC.txt
+GSE5281__HIP	affy_rma	GSE5281_RAW.tar	CEL -> RMA; hippocampus: AD-C bulk (10 v 13; INCL); 23 samples; CHECK: the arrays are laser-captured layer III pyramidal neurons (sample field 'cell type'): tier C, not bulk? (P3.6)	gsmfile=analysis/human/stage3/tierB1/cells/GSE5281__HIP.txt
+GSE5281__OCC	affy_rma	GSE5281_RAW.tar	CEL -> RMA; occipital / visual cortex: AD-C bulk (19 v 12; INCL); 31 samples; CHECK: the arrays are laser-captured layer III pyramidal neurons (sample field 'cell type'): tier C, not bulk? (P3.6)	gsmfile=analysis/human/stage3/tierB1/cells/GSE5281__OCC.txt
+GSE5281__TC	affy_rma	GSE5281_RAW.tar	CEL -> RMA; temporal cortex: AD-C bulk (16 v 12; INCL); 28 samples; CHECK: the arrays are laser-captured layer III pyramidal neurons (sample field 'cell type'): tier C, not bulk? (P3.6)	gsmfile=analysis/human/stage3/tierB1/cells/GSE5281__TC.txt
+GSE21862	inspect	GSE21862_RAW.tar	Illumina without a non-normalised table: read the files first; PBMC: SMK-CNC bulk (26 v 99; UNC)	-
+GSE223043	counts	GSE223043_all-counts.txt.gz	author counts; whole blood: SMK-CNC miRNA / small RNA (54 v 83; INCL)	-
+GSE350859	counts	GSE350859_SECmeres_counts_101226.csv.gz	author counts; plasma: AD-C extracellular RNA (29 v 26; UNC); 75 samples	gsmfile=analysis/human/stage3/tierB1/cells/GSE350859.txt
+GSE122063__FC	table_quantile	GSE122063_raw_data_files.tar.gz	Agilent raw table -> log2 + quantile; frontal cortex (other or unstated subregion): AD-C bulk (12 v 11; INCL); 68 samples	gsmfile=analysis/human/stage3/tierB1/cells/GSE122063__FC.txt
+GSE122063__TC	table_quantile	GSE122063_raw_data_files.tar.gz	Agilent raw table -> log2 + quantile; temporal cortex: AD-C bulk (12 v 11; INCL); 68 samples	gsmfile=analysis/human/stage3/tierB1/cells/GSE122063__TC.txt
+GSE42057	affy_rma	GSE42057_RAW.tar	CEL -> RMA; PBMC: SMK-CF bulk (35 v 100; INCL)	-
+GSE273435	counts	GSE273435_processed_data_gene_counts.txt.gz	author counts; serum: SMK-CNC extracellular RNA (12 v 83; UNC)	-
+GSE103393	inspect	GSE103393_Normalized_data.txt.gz;GSE103393_Raw_data.txt.gz	no value table in the series matrix: read the files first; plasma: SMK-EN miRNA / small RNA (34 v 72; UNC)	-
+GSE95587	counts_persample	GSE95587_RAW.tar	per-sample files -> counts (check the log); temporal cortex: AD-C bulk (84 v 33; INCL)	-
+GSE55962	affy_rma	GSE55962_RAW.tar	CEL -> RMA; PBMC: SMK-CNC bulk (42 v 40; INCL)	-
+GSE105449	agilent_auto	GSE105449_RAW.tar	Agilent feature files -> limma; monocytes: SMK-CNC miRNA / small RNA (14 v 49; UNC)	-
+GSE239454	processed	GSE239454_HG19_and_mapping_to_miRBase_V.20_for_every_sample_in_Leukocytes_miRNA_.xlsx	processed matrix only (FLAG PROCESSED); leukocytes: AD-C bulk (11 v 15; UNC); 78 samples	gsmfile=analysis/human/stage3/tierB1/cells/GSE239454.txt
+GSE261050__CING	counts	GSE261050_gene_counts_all.csv.gz	author counts; cingulate cortex: AD-C bulk (34 v 11; INCL); 45 samples	gsmfile=analysis/human/stage3/tierB1/cells/GSE261050__CING.txt
+GSE261050__INS	counts	GSE261050_gene_counts_all.csv.gz	author counts; insula: AD-C bulk (42 v 14; INCL); 56 samples	gsmfile=analysis/human/stage3/tierB1/cells/GSE261050__INS.txt
+GSE226602	counts	GSE226602_rna_raw_counts.rds.gz	author counts; PBMC: AD-C bulk (56 v 44; INCL)	-
+GSE65403	illumina_neqc	GSE65403_non-normalized.txt.gz	non-normalised intensities -> neqc; PBMC: SMK-EN bulk (59 v 36; UNC)	-
+GSE138974__B	affy_rma	GSE138974_RAW.tar	CEL -> RMA; B cells: SMK-CNC bulk (9 v 10; INCL); 19 samples	gsmfile=analysis/human/stage3/tierB1/cells/GSE138974__B.txt
+GSE138974__CD4	affy_rma	GSE138974_RAW.tar	CEL -> RMA; CD4 T cells: SMK-CNC bulk (9 v 10; INCL); 19 samples	gsmfile=analysis/human/stage3/tierB1/cells/GSE138974__CD4.txt
+GSE138974__CD8	affy_rma	GSE138974_RAW.tar	CEL -> RMA; CD8 T cells: SMK-CNC bulk (9 v 10; INCL); 19 samples	gsmfile=analysis/human/stage3/tierB1/cells/GSE138974__CD8.txt
+GSE138974__NK	affy_rma	GSE138974_RAW.tar	CEL -> RMA; NK cells: SMK-CNC bulk (12 v 11; INCL); 23 samples	gsmfile=analysis/human/stage3/tierB1/cells/GSE138974__NK.txt
+GSE138974__MONO	affy_rma	GSE138974_RAW.tar	CEL -> RMA; monocytes: SMK-CNC bulk (9 v 10; INCL); 19 samples	gsmfile=analysis/human/stage3/tierB1/cells/GSE138974__MONO.txt
+GSE65213	illumina_neqc	GSE65213_CHASRSY5_Matrix_Raw.txt.gz	non-normalised intensities -> neqc; PBMC: SMK-EN bulk (55 v 34; UNC)	-
+GSE119533	inspect	GSE119533_McHale_Nanostring_Raw_Data.xlsx	no value table in the series matrix: read the files first; PBMC: SMK-CNC bulk (18 v 78; UNC)	-
+GSE180700__AMY	affy_rma	GSE180700_RAW.tar	CEL -> RMA; amygdala: SMK-CN miRNA / small RNA (8 v 4; UNC); 16 samples	gsmfile=analysis/human/stage3/tierB1/cells/GSE180700__AMY.txt
+GSE180700__CAU	affy_rma	GSE180700_RAW.tar	CEL -> RMA; caudate: SMK-CN miRNA / small RNA (8 v 4; UNC); 16 samples	gsmfile=analysis/human/stage3/tierB1/cells/GSE180700__CAU.txt
+GSE180700__CB	affy_rma	GSE180700_RAW.tar	CEL -> RMA; cerebellum: SMK-CN miRNA / small RNA (8 v 4; UNC); 16 samples	gsmfile=analysis/human/stage3/tierB1/cells/GSE180700__CB.txt
+GSE180700__FC	affy_rma	GSE180700_RAW.tar	CEL -> RMA; frontal cortex (other or unstated subregion): SMK-CN miRNA / small RNA (8 v 4; UNC); 16 samples	gsmfile=analysis/human/stage3/tierB1/cells/GSE180700__FC.txt
+GSE180700__HIP	affy_rma	GSE180700_RAW.tar	CEL -> RMA; hippocampus: SMK-CN miRNA / small RNA (8 v 4; UNC); 16 samples	gsmfile=analysis/human/stage3/tierB1/cells/GSE180700__HIP.txt
+GSE180700__PUT	affy_rma	GSE180700_RAW.tar	CEL -> RMA; putamen: SMK-CN miRNA / small RNA (8 v 4; UNC); 16 samples	gsmfile=analysis/human/stage3/tierB1/cells/GSE180700__PUT.txt
+GSE180722__AMY	affy_rma	GSE180722_RAW.tar	CEL -> RMA; amygdala: SMK-CN bulk (8 v 4; UNC); 16 samples	gsmfile=analysis/human/stage3/tierB1/cells/GSE180722__AMY.txt
+GSE180722__CAU	affy_rma	GSE180722_RAW.tar	CEL -> RMA; caudate: SMK-CN bulk (8 v 4; UNC); 16 samples	gsmfile=analysis/human/stage3/tierB1/cells/GSE180722__CAU.txt
+GSE180722__CB	affy_rma	GSE180722_RAW.tar	CEL -> RMA; cerebellum: SMK-CN bulk (8 v 4; UNC); 16 samples	gsmfile=analysis/human/stage3/tierB1/cells/GSE180722__CB.txt
+GSE180722__FC	affy_rma	GSE180722_RAW.tar	CEL -> RMA; frontal cortex (other or unstated subregion): SMK-CN bulk (8 v 4; UNC); 16 samples	gsmfile=analysis/human/stage3/tierB1/cells/GSE180722__FC.txt
+GSE180722__HIP	affy_rma	GSE180722_RAW.tar	CEL -> RMA; hippocampus: SMK-CN bulk (8 v 4; UNC); 16 samples	gsmfile=analysis/human/stage3/tierB1/cells/GSE180722__HIP.txt
+GSE180722__PUT	affy_rma	GSE180722_RAW.tar	CEL -> RMA; putamen: SMK-CN bulk (8 v 4; UNC); 16 samples	gsmfile=analysis/human/stage3/tierB1/cells/GSE180722__PUT.txt
+GSE261775	counts	GSE261775_genes.htseqcount.cufflinks.TCPY.tsv.gz	author counts; temporal cortex: AD-C bulk (44 v 50; INCL)	-
+GSE65317	illumina_neqc	GSE65317_CHASRSY8_Matrix_Raw.txt.gz	non-normalised intensities -> neqc; PBMC: SMK-EN bulk (51 v 36; UNC)	-
+E-MTAB-14167__CB	counts	ApoE-iron_readcounts\.txt	ArrayExpress read counts; cerebellum and frontal cortex; cerebellum: AD-C bulk (23 v 28; INCL); 51 samples	gsmfile=analysis/human/stage3/tierB1/cells/E-MTAB-14167__CB.txt
+E-MTAB-14167__FC	counts	ApoE-iron_readcounts\.txt	ArrayExpress read counts; cerebellum and frontal cortex; frontal cortex (other or unstated subregion): AD-C bulk (20 v 21; INCL); 41 samples	gsmfile=analysis/human/stage3/tierB1/cells/E-MTAB-14167__FC.txt
+GSE65341	illumina_neqc	GSE65341_CHASRSY9_Matrix_Raw.txt.gz	non-normalised intensities -> neqc; PBMC: SMK-EN bulk (55 v 35; UNC)	-
+GSE159541	counts	GSE159541_Human_combined_raw_counts-AD.xlsx	author counts; parietal cortex + temporal cortex: AD-C miRNA / small RNA (brain EV) (69 v 21; UNC); AD-C miRNA / small RNA (brain EV) (69 v 21; UNC)	-
+GSE354056__SERUM	illumina_neqc	GSE354056_Serum_smallRNA_raw_counts.txt.gz	non-normalised intensities -> neqc; serum: AD-C miRNA / small RNA (27 v 18; INCL); 45 samples	gsmfile=analysis/human/stage3/tierB1/cells/GSE354056__SERUM.txt
+GSE354056__TC	illumina_neqc	GSE354056_Serum_smallRNA_raw_counts.txt.gz	non-normalised intensities -> neqc; temporal cortex: AD-C miRNA / small RNA (27 v 18; INCL); 45 samples	gsmfile=analysis/human/stage3/tierB1/cells/GSE354056__TC.txt
+GSE50011	series	-	series matrix values (FLAG PROCESSED); platform read by hand later if needed; monocytes: SMK-CN bulk (18 v 21; INCL)	-
+GSE36980__FC	affy_rma	GSE36980_RAW.tar	CEL -> RMA; frontal cortex (other or unstated subregion): AD-C bulk (15 v 18; INCL); 33 samples	gsmfile=analysis/human/stage3/tierB1/cells/GSE36980__FC.txt
+GSE36980__HIP	affy_rma	GSE36980_RAW.tar	CEL -> RMA; hippocampus: AD-C bulk (8 v 10; INCL); 18 samples	gsmfile=analysis/human/stage3/tierB1/cells/GSE36980__HIP.txt
+GSE36980__TC	affy_rma	GSE36980_RAW.tar	CEL -> RMA; temporal cortex: AD-C bulk (10 v 19; INCL); 29 samples	gsmfile=analysis/human/stage3/tierB1/cells/GSE36980__TC.txt
+GSE18723	affy_rma	GSE18723_RAW.tar	CEL -> RMA; B cells: SMK-CN bulk (39 v 39; INCL)	-
+GSE45330	illumina_neqc	GSE45330_non_normalized_ProbeData.txt.gz	non-normalised intensities -> neqc; PBMC: SMK-CNC bulk (11 v 66; UNC)	-
+GSE109887	illumina_neqc	GSE109887_MTG_non-normalized_GA_illumina_expression.txt.gz	non-normalised intensities -> neqc; temporal cortex: AD-C bulk (46 v 32; INCL)	-
+GSE62699	series	-	series matrix values (FLAG PROCESSED); platform read by hand later if needed; nucleus accumbens: SMK-CN bulk (42 v 18; UNC)	-
+GSE122438	counts_persample	GSE122438_RAW.tar	per-sample files -> counts (check the log); PBMC: AD-C bulk (40 v 29; UNC)	-
+E-MTAB-5621	processed	^Matrix_data_2017_Array_express_UK\.txt$	ArrayExpress processed matrix (A-MEXP-930); column names may not match the SDRF; monocytes: SMK-EN bulk (14 v 20; UNC)	-
+GSE138261	agilent_auto	GSE138261_RAW.tar	Agilent feature files -> limma; cortex, region not stated: AD-C bulk (31 v 33; INCL)	-
+GSE29378	illumina_neqc	GSE29378_non-normalized.txt.gz	non-normalised intensities -> neqc; hippocampus: AD-C bulk (17 v 16; INCL)	-
+GSE65298	illumina_neqc	GSE65298_CHASRSY7_Matrix_Raw.txt.gz	non-normalised intensities -> neqc; PBMC: SMK-EN bulk (32 v 24; UNC)	-
+GSE345053	counts	GSE345053_filtered_feature_counts.txt.gz	author counts; temporal cortex: AD-C bulk (46 v 15; UNC)	-
+GSE106241	series	-	series matrix values (FLAG PROCESSED); platform read by hand later if needed; temporal cortex: AD-PATH bulk (60 v ; INCL)	-
+GSE237718	counts_persample	GSE237718_RAW.tar	per-sample files -> counts (check the log); temporal cortex: AD-C bulk (29 v 27; UNC)	-
+GSE133298	counts	GSE133298_aligned.readCounts.txt.gz	author counts; PBMC: SMK-EN bulk (14 v 13; UNC)	-
+GSE242923	affy_rma	GSE242923_RAW.tar	CEL -> RMA; serum: AD-C miRNA / small RNA (17 v 12; UNC); 29 samples	gsmfile=analysis/human/stage3/tierB1/cells/GSE242923.txt
+GSE311885	counts_persample	GSE311885_RAW.tar	per-sample files -> counts (check the log); plasma: AD-C miRNA / small RNA (20 v 21; INCL)	-
+GSE90828	series	-	series matrix values (FLAG PROCESSED); platform read by hand later if needed; plasma: AD-MCI miRNA / small RNA (23 v 30; INCL)	-
+GSE264648	counts	GSE264648_counts_all_celltype.rds.gz	author counts; entorhinal, temporal and visual cortex (pooled; split in P3): AD-PATH bulk (49 v ; INCL); CHECK: counts_all_celltype: check whether the columns are sorted cell types (tier C) and split the regions (P3.6)	-
+GSE45847	series	-	series matrix values (FLAG PROCESSED); platform read by hand later if needed; PBMC: SMK-EN bulk (13 v 29; UNC)	-
+E-MTAB-2325	table_quantile	^raw_data\.txt$	ArrayExpress Agilent raw table (A-AGIL-28); occipital / visual cortex: SMK-CNC bulk (8 v 10; UNC)	-
+GSE276898	counts	GSE276898_raw_miRNA_counts.xlsx	author counts; cortex, region not stated: AD-C miRNA / small RNA (27 v 14; INCL)	-
+GSE13850	series	-	series matrix values (FLAG PROCESSED); platform read by hand later if needed; B cells: SMK-CNC bulk (20 v 20; UNC)	-
+GSE29707	series	-	series matrix values (FLAG PROCESSED); platform read by hand later if needed; whole blood: SMK-EN miRNA / small RNA (21 v 18; UNC)	-
+GSE69960	agilent_auto	GSE69960_RAW.tar	Agilent feature files -> limma; plasma: SMK-CN miRNA / small RNA (28 v 12; INCL)	-
+GSE260461	counts_persample	GSE260461_RAW.tar	per-sample files -> counts (check the log); parietal cortex: AD-C bulk (14 v 14; INCL); 37 samples	gsmfile=analysis/human/stage3/tierB1/cells/GSE260461.txt
+GSE44456	affy_rma	GSE44456_RAW.tar	CEL -> RMA; hippocampus: SMK-CN bulk (18 v 12; UNC)	-
+E-MTAB-6094	agilent_auto	^US.*\.txt$	ArrayExpress Agilent single-colour feature files (GE1); PBMC: AD-C bulk (22 v 13; INCL)	-
+GSE161986	affy_rma	GSE161986_RAW.tar	CEL -> RMA; frontal cortex (other or unstated subregion): SMK-CN bulk (20 v 6; UNC)	-
+GSE220113	counts_persample	GSE220113_RAW.tar	per-sample files -> counts (check the log); B cells: SMK-CN bulk (18 v 17; INCL)	-
+GSE261817	counts	GSE261817_countmatrix.txt.gz	author counts; frontal cortex (other or unstated subregion): AD-C bulk (12 v 12; INCL)	-
+GSE352464	series	-	series matrix values (FLAG PROCESSED); platform read by hand later if needed; plasma: SMK-EN miRNA / small RNA (22 v 12; UNC)	-
+GSE1297	affy_rma	GSE1297_RAW.tar	CEL -> RMA; hippocampus: AD-PATH bulk (31 v ; INCL)	-
+GSE18312	affy_rma	GSE18312_RAW.tar	CEL -> RMA; PBMC: SMK-CNC bulk (15 v 15; UNC)	-
+GSE155644	counts	GSE155644_ACCESS_mRNA_Count_Matrix_Rounded.txt.gz	author counts; PBMC: SMK-EN bulk (17 v 11; UNC)	-
+GSE182183	counts	GSE182183_Counts.matrix.txt.gz	author counts; serum: SMK-CNC miRNA / small RNA (11 v 17; UNC)	-
+GSE266459	counts_persample	GSE266459_RAW.tar	per-sample files -> counts (check the log); cortex, region not stated: AD-C bulk (12 v 12; UNC)	-
+GSE80696	series	-	series matrix values (FLAG PROCESSED); platform read by hand later if needed; nucleus accumbens: AD-PATH bulk (26 v ; INCL)	-
+GSE181741	counts	GSE181741_Raw_gene_counts_matrix.txt.gz	author counts; caudate: SMK-CN bulk (15 v 5; UNC)	-
+GSE181804	counts	GSE181804_Raw_gene_counts_matrix.txt.gz	author counts; hippocampus: SMK-CN bulk (15 v 5; UNC)	-
+GSE181813	counts	GSE181813_Raw_gene_counts_matrix.txt.gz	author counts; cerebellum: SMK-CN bulk (15 v 5; UNC)	-
+GSE181981	counts	GSE181981_Raw_gene_counts_matrix.txt.gz	author counts; amygdala: SMK-CN bulk (15 v 5; UNC)	-
+GSE182173	counts	GSE182173_Raw_gene_counts_matrix.txt.gz	author counts; frontal cortex (other or unstated subregion): SMK-CN bulk (15 v 5; UNC)	-
+GSE182223	counts	GSE182223_Raw_gene_counts_matrix.txt.gz	author counts; nucleus accumbens: SMK-CN bulk (15 v 5; UNC)	-
+GSE182440	counts	GSE182440_Raw_gene_counts_matrix.txt.gz	author counts; putamen: SMK-CN bulk (15 v 5; UNC)	-
+GSE182649	counts	GSE182649_Raw_gene_counts_matrix.txt.gz	author counts; VTA / midbrain: SMK-CN bulk (15 v 5; UNC)	-
+E-MTAB-11983	affy_rma	\.CEL$	ArrayExpress CEL (A-MTAB-537, miRNA array); cortex, region not stated: AD-C miRNA / small RNA (10 v 10; UNC)	-
+GSE20568	agilent_auto	GSE20568_RAW.tar	Agilent feature files -> limma; nucleus accumbens: SMK-CNC bulk (10 v 10; UNC)	-
+GSE279624	counts_persample	GSE279624_RAW.tar	per-sample files -> counts (check the log); plasma: AD-C miRNA / small RNA (10 v 10; INCL)	-
+GSE29652	affy_rma	GSE29652_RAW.tar	CEL -> RMA; temporal cortex: AD-PATH bulk (18 v ; INCL)	-

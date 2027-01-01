@@ -55,3 +55,10 @@
 1. Stop the 19 FASTQ notebooks that are still running (round 1). Their uploaded samples are kept.
 2. Run the same 19 notebooks again (Save & Run All); they read `fastq/ROUND` (2) and split the 293 unfinished samples.
 3. Each slot uploads after every sample and stops cleanly at 11.3 hours (`STOPPED AT THE TIME LIMIT`: run it again to resume).
+
+## P3 round 5: Tier B batch 1 (1 notebook, while the FASTQ round 2 runs)
+
+1. Import `analysis/human/stage3/kaggle/hs3_tierB1.ipynb` and run it when a notebook is free (after `hs3_tierA2_slot2`).
+2. Same settings (Accelerator None, Internet On, secret GITHUB_AD); Save & Run All (Commit).
+3. It runs the 148 rows of `P3_tierB1.tsv`, six at a time, large records first; each row is pushed when it is done.
+   Expected time: 4–6 hours. Output: `stage3/tierB1/`; matrices in the draft release `p3-data`.

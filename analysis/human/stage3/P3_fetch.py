@@ -3,7 +3,7 @@ SHA-256 and size of each file (protocol 12). Usage: python3 -I P3_fetch.py <GSE>
 Files are named as in GEO supplementary (S2b_files.tsv); the series matrix files are found from the GEO matrix folder."""
 import hashlib, os, re, sys, time, urllib.request
 
-gse, names, out, htsv = sys.argv[1].split("-GPL")[0], [x for x in sys.argv[2].split(";") if x], sys.argv[3], sys.argv[4]
+gse, names, out, htsv = sys.argv[1].split("__")[0].split("-GPL")[0], [x for x in sys.argv[2].split(";") if x], sys.argv[3], sys.argv[4]
 # files "GSM:<GPL>:<regex>": the per-sample files of the samples on platform <GPL> whose title matches <regex> (e.g. MSBB regions)
 os.makedirs(out, exist_ok=True)
 base = f"https://ftp.ncbi.nlm.nih.gov/geo/series/{gse[:-3]}nnn/{gse}/"

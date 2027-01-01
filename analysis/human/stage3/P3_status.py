@@ -15,7 +15,8 @@ for r in csv.DictReader(open(H + f"P3_{role}.tsv"), delimiter="\t"):
     i = r["id"]; lg = D + f"{i}_log.txt"; t = open(lg).read() if os.path.exists(lg) else ""
     g = lambda rx: (re.search(rx, t) or [None, ""])[1]
     ok = bool(re.search(r"^written", t, re.M))
-    rows.append({"id": i, "method": r["method"], "status": "done" if ok else (("batch 3" if i == "GSE307931" else "batch 2") if i in BATCH2 else "failed"),
+    st = "done" if ok else ("inspected" if r["method"] == "inspect" and t else (("batch 3" if i == "GSE307931" else "batch 2") if i in BATCH2 else "failed"))
+    rows.append({"id": i, "method": r["method"], "status": st,
                  "written": g(r"written: (.*?)\s*$".replace("$", "\n")) if ok else "",
                  "flags": " ".join(sorted(set(re.findall(r"^FLAG ([A-Z-]+)", t, re.M)))),
                  "matched": g(r"columns matched to GSM: ([0-9]+ of [0-9]+)"),

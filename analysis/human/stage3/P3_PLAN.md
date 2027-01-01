@@ -190,3 +190,18 @@ CHECK 6, PROCESSED 3, FPKM-ONLY 1, TARGETED 1.
   connections per EBI file (EBI refuses connections when loaded) and 8 for the SRA bucket.
 - 2027-01-01, E-MTAB-5278 (run 5): stopped at the file list: https refused once, and the ftp:// fallback returned an FTP LIST,
   which the HTML parser did not read ("NO SDRF"). `P3_fetch_ae.py` now reads both formats. Redo: E-MTAB-5278.
+- 2027-01-01, P3.7 Tier B batch 1 set up (`P3_tierB_build.py` -> `P3_tierB1.tsv`): 148 rows from 103 of the 118 Tier B
+  records, one row per analysis cell ("<record>__<cell>") when a record holds several tissues or cell types, so that RMA, neqc
+  and quantile normalisation and the sample checks run within one cell. The samples of a cell are the GSMs whose stage-2 sample
+  field (tissue first, then title, characteristics, compartment: the first that separates the cells) matches the cell's tissue:
+  `tierB1/cells/<id>.txt`, used before normalisation (`P3_preprocess.R`, filter "gsmfile="). Methods: RMA 43, author counts 42,
+  neqc 20, series-matrix values 14 (targeted arrays such as Toray 3D-Gene and TaqMan: FLAG PROCESSED), per-sample count files 9
+  (new reader: htseq-count, featureCounts, RSEM expected counts, STAR ReadsPerGene with the strand read from the counts),
+  Agilent 6, raw tables 3, processed matrices 3, inspection only 8. Not in this batch: 6 mRNA FASTQ records (GSE104704,
+  GSE113524, GSE185101, GSE218203, GSE222007, GSE243743: salmon after round 2), 6 small-RNA FASTQ records (GSE136243,
+  GSE231922, GSE248422, GSE329249, GSE46579, E-MTAB-11103: a small-RNA pipeline is needed, protocol 8.1 is flexible here),
+  E-MTAB-6667 (CEDAR, 2967 Illumina idat files: needs the HT-12 v4 BGX manifest), E-TABM-305 (1240 per-sample Illumina csv
+  files) and GSE148822 (counts of FANS-sorted nuclei only: tier C). Items for P3.6: GSE5281 arrays are laser-captured layer III
+  pyramidal neurons (tier C rather than bulk?); GSE264648 "counts_all_celltype" (sorted cell types? regions to split);
+  GSE159541 holds one pooled tissue ("temporal and inferior parietal cortex") for its two cells: one row.
+  Checked in the session on a real record: GSE261050__CING (45 of 101 samples, 0 sex mismatches).

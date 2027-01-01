@@ -28,6 +28,22 @@ meta <- tryCatch(fread(s2b, sep = "\t", quote = "\"", select = c("gsm", "sex", "
                  error = function(e) NULL)
 if (!is.null(meta) && !"gsm" %in% names(meta)) meta <- NULL
 if (!is.null(meta)) meta <- unique(meta[sub(" .*", "", gsm) %in% pheno$geo_accession][, gsm := sub(" .*", "", gsm)], by = "gsm")
+# ---- sample filter (a[7]): "gsmfile=<file>" = the GSMs of one analysis cell (Tier B), else a regex on title / source /
+# characteristics (e.g. "^cell type: *$", E-MTAB-12751 whole blood). Applied before normalisation where the method allows it.
+keep <- NULL
+if (!is.na(a[7]) && nzchar(a[7]) && a[7] != "-") {
+  if (startsWith(a[7], "gsmfile=")) keep <- trimws(readLines(sub("^gsmfile=", "", a[7]))) else {
+    fc <- c("title", grep("^(source_name|characteristics)", names(pheno), value = TRUE))
+    keep <- pheno$geo_accession[apply(pheno[, ..fc], 1, function(v) any(grepl(a[7], v, ignore.case = TRUE)))]
+  }
+  say("sample filter '", a[7], "': ", sum(pheno$geo_accession %in% keep), " of ", nrow(pheno), " samples of the series")
+  if (!any(pheno$geo_accession %in% keep)) stop("the sample filter selects no sample of the series")
+}
+pre_keep <- function(f, g) {  # files (or columns) of the selected samples only, before normalisation
+  if (is.null(keep)) return(f)
+  k <- !is.na(g) & g %in% keep; say("sample filter before normalisation: ", sum(k), " of ", length(f), " kept")
+  if (!any(k)) stop("the sample filter kept no sample"); f[k]
+}
 
 # ---- feature annotation (symbol) from the GEO platform table ----
 gpl_symbols <- function(gpl) {
@@ -158,7 +174,7 @@ if (method == "inspect") {
   for (x in f[!dir.exists(f) & !grepl("\\.(tar|annot\\.txt|part)$", f)]) peek(x, 6)
 } else if (method == "affy_rma") {
   suppressPackageStartupMessages(library(oligo))
-  f <- raw_files(); f <- f[grepl("\\.cel(\\.gz)?$", f, ignore.case = TRUE)]; fg <- setNames(file_gsm(f), basename(f))
+  f <- raw_files(); f <- f[grepl("\\.cel(\\.gz)?$", f, ignore.case = TRUE)]; fg <- setNames(file_gsm(f), basename(f)); f <- pre_keep(f, fg[basename(f)])
   ty <- sapply(f, function(x) affyio::read.celfile.header(x)$cdfName); say("CEL array types: ", paste(names(table(ty)), table(ty), collapse = "; "))
   for (t in unique(ty)) {
     pd <- oligo:::cleanPlatformName(t)
@@ -168,19 +184,20 @@ if (method == "inspect") {
     E <- if (is.null(E)) e else { k <- intersect(rownames(E), rownames(e)); say("second array type: kept ", length(k), " shared probe sets"); cbind(E[k, ], e[k, ]) }
   }
 } else if (method == "agilent1") {
-  f <- raw_files(); f <- f[grepl("\\.txt(\\.gz)?$", f)]; peek(f[1], 3)
+  f <- raw_files(); f <- f[grepl("\\.txt(\\.gz)?$", f)]; f <- pre_keep(f, file_gsm(f)); peek(f[1], 3)
   x <- read.maimages(f, source = "agilent", green.only = TRUE, other.columns = "gIsWellAboveBG")
   ctl <- if (!is.null(x$genes$ControlType)) x$genes$ControlType != 0 else rep(FALSE, nrow(x))
   y <- normalizeBetweenArrays(backgroundCorrect(x, method = "normexp", offset = 16), method = "quantile")
   y <- avereps(y[!ctl, ], ID = y$genes$ProbeName[!ctl])  # replicate spots of the same probe (not probes sharing a symbol)
-  E <- y$E; colnames(E) <- gsm_of(colnames(E)); say("Agilent single colour: normexp + quantile; ", nrow(E), " probes x ", ncol(E), " arrays")
+  E <- y$E; colnames(E) <- file_gsm(f); say("Agilent single colour: normexp + quantile; ", nrow(E), " probes x ", ncol(E), " arrays")
 } else if (method %in% c("twocol_generic", "imagene2", "agilent2")) {
-  f <- raw_files(); f <- f[grepl("\\.txt(\\.gz)?$", f)]; peek(f[1], 2)
+  f <- raw_files(); f <- f[grepl("\\.txt(\\.gz)?$", f)]
+  if (method != "imagene2") f <- pre_keep(f, file_gsm(f)); peek(f[1], 2)
   if (method == "agilent2") {
     x <- read.maimages(f, source = "agilent"); arr <- gsm_of(basename(f))
     if (!is.null(x$genes$ControlType)) x <- x[x$genes$ControlType == 0, ]
   } else if (method == "imagene2") {  # one file per channel: 532 nm = Cy3 (green), 635 nm = Cy5 (red)
-    g <- sort(f[grepl("_532\\.txt(\\.gz)?$", basename(f))]); r5 <- f[grepl("_635\\.txt(\\.gz)?$", basename(f))]
+    g <- sort(f[grepl("_532\\.txt(\\.gz)?$", basename(f))]); r5 <- f[grepl("_635\\.txt(\\.gz)?$", basename(f))]; g <- pre_keep(g, gsm_of(basename(g)))
     r <- r5[match(gsm_of(basename(g)), gsm_of(basename(r5)))]  # pair by GSM (file names differ, e.g. GSM572517 ..._NSr_635)
     if (anyNA(r)) stop("no 635 file for: ", paste(head(basename(g[is.na(r)]), 3), collapse = ", "))
     x <- read.maimages(cbind(g, r), source = "imagene"); arr <- gsm_of(basename(g))
@@ -230,6 +247,36 @@ if (method == "inspect") {
   E <- txi$counts; counts <- TRUE
   colnames(E) <- if (method == "salmon") sub("\\.quant\\.sf\\.gz$", "", basename(f)) else file_gsm(f)  # salmon files: <GSM or BioSample>.quant.sf.gz
   say(method, " estimated counts summed to genes (tximport, Ensembl 112 map; non-integer counts expected): ", nrow(E), " genes x ", ncol(E), " samples")
+} else if (method == "series") {  # the VALUE table of the series matrix (targeted arrays, platforms without raw files)
+  PVs <- matrix_values(); if (is.null(PVs) || nrow(PVs) < 10) stop("the series matrix holds no value table: read the files by hand")
+  M <- as.matrix(PVs[, -1]); rownames(M) <- as.character(PVs$feature); M <- M[, pre_keep(colnames(M), colnames(M)), drop = FALSE]
+  na <- rowSums(is.na(M)) > 0; if (any(na)) { say("rows with missing values dropped: ", sum(na), " of ", nrow(M)); M <- M[!na, , drop = FALSE] }
+  if (nrow(M) < 50) stop("fewer than 50 complete rows in the series matrix: read the files by hand")
+  logscale <- any(M < 0) || max(M) < 30
+  E <- if (logscale) M else log2(pmax(M, 1))
+  say("FLAG PROCESSED: the series-matrix values (", if (logscale) "log scale, kept as they are" else "log2", "); normalisation as deposited by the authors")
+} else if (method == "counts_persample") {  # one count file per sample (RAW.tar): htseq-count, featureCounts, RSEM, STAR ReadsPerGene
+  f <- raw_files(); f <- f[!grepl("\\.(tar|annot\\.txt|part)$", f)]; f <- pre_keep(f, file_gsm(f)); peek(f[1], 5)
+  one <- function(x) {
+    con <- gzfile(x); h <- readLines(con, n = 60); close(con); h <- h[!grepl("^#", h) & nzchar(h)]
+    hdr <- !grepl("[\t ,][-0-9.eE+]+\\s*$", h[1])  # a first line ending in a number is data (htseq-count, STAR)
+    d <- fread(cmd = paste(if (grepl("\\.gz$", x)) "zcat" else "cat", shQuote(x), "| grep -v '^#'"), header = hdr)
+    nm <- names(d); idc <- nm[1]; num <- nm[sapply(d, is.numeric)]; num <- setdiff(num, idc)
+    if (any(grepl("^(tpm|fpkm|rpkm)$", num, ignore.case = TRUE)) && !any(grepl("count|numreads|reads", num, ignore.case = TRUE)))
+      stop("FLAG FPKM-ONLY: ", basename(x), " holds TPM / FPKM without counts")
+    cc <- if (any(grepl("^expected_count$", num, ignore.case = TRUE))) grep("^expected_count$", num, ignore.case = TRUE, value = TRUE)[1]  # RSEM
+      else if (any(grepl("^numreads$", num, ignore.case = TRUE))) stop("salmon transcript files: use method salmon (tximport)")
+      else if (!hdr && length(num) == 3) {  # STAR ReadsPerGene: unstranded, forward, reverse
+        s3 <- colSums(d[!grepl("^N_", d[[idc]]), ..num]); if (max(s3[2:3]) / max(1, min(s3[2:3])) > 3) num[1 + which.max(s3[2:3])] else num[1] }
+      else if (any(grepl("count|reads", num, ignore.case = TRUE))) tail(grep("count|reads", num, ignore.case = TRUE, value = TRUE), 1)
+      else tail(num, 1)  # htseq-count (2 columns) and featureCounts (the last column)
+    v <- setNames(d[[cc]], as.character(d[[idc]])); v[!grepl("^(__|N_)", names(v))]
+  }
+  L <- lapply(f, function(x) tryCatch(one(x), error = function(e) { say("file not read: ", basename(x), ": ", conditionMessage(e)); NULL }))
+  ok <- !sapply(L, is.null); if (!any(ok)) stop("no per-sample count file could be read")
+  k <- Reduce(intersect, lapply(L[ok], names)); say("per-sample count files read: ", sum(ok), " of ", length(f), "; shared features ", length(k))
+  E <- sapply(L[ok], function(v) v[k]); rownames(E) <- k; colnames(E) <- file_gsm(f[ok]); counts <- TRUE
+  if (any(abs(E - round(E)) > 1e-6, na.rm = TRUE)) say("FLAG NOT-INTEGER: the per-sample counts are not integers (expected counts?)")
 } else if (method %in% c("illumina_neqc", "abi_quantile", "table_quantile", "counts", "fpkm_log", "processed")) {
   f <- file.path(raw, strsplit(a[6], ";", fixed = TRUE)[[1]][1])
   if (!file.exists(f)) { f2 <- grep(a[6], list.files(raw, full.names = TRUE), value = TRUE); if (length(f2)) f <- f2[1] }  # ArrayExpress: a regex
@@ -244,6 +291,8 @@ if (method == "inspect") {
   if (method == "counts" && any(grepl(crx, val, ignore.case = TRUE)) && !all(grepl(crx, val, ignore.case = TRUE)))
     val <- grep(crx, val, ignore.case = TRUE, value = TRUE)  # the count columns of an export that also holds RPKM / TPM (GSE249477, GSE328687)
   say("file columns: ", ncol(d), "; id column '", idc, "'; numeric ", length(num), " (detection ", length(det), ", values ", length(val), ")")
+  if (!is.null(keep)) { g0 <- match_cols(val); k <- which(g0 %in% keep); say("sample filter before normalisation: ", length(k), " of ", length(val), " columns kept")
+    if (!length(k)) stop("the sample filter kept no sample"); if (length(det) == length(val)) det <- det[k]; val <- val[k] }
   M <- as.matrix(d[, ..val]); rownames(M) <- as.character(d[[idc]])
   na <- rowSums(is.na(M)) > 0; if (any(na)) { say("rows with missing values dropped: ", sum(na), " of ", nrow(M)); M <- M[!na, , drop = FALSE] }
   logscale <- any(M < 0) || max(M) < 30  # a "raw" table already on a log scale (GSE85426: gProcessedSignal as log values)
@@ -281,14 +330,12 @@ if (method == "inspect") {
 }
 if (is.null(E)) { say("no matrix (", method, ")"); quit(save = "no") }
 E <- E[, !is.na(colnames(E)), drop = FALSE]
-if (!is.na(a[7]) && nzchar(a[7]) && a[7] != "-") {  # sample filter, e.g. "^cell type: *$" (E-MTAB-12751 whole blood)
-  fc <- c("title", grep("^(source_name|characteristics)", names(pheno), value = TRUE))
-  hit <- pheno$geo_accession[apply(pheno[, ..fc], 1, function(v) any(grepl(a[7], v, ignore.case = TRUE)))]
-  say("sample filter '", a[7], "': ", sum(colnames(E) %in% hit), " of ", ncol(E), " samples kept"); E <- E[, colnames(E) %in% hit, drop = FALSE]
+if (!is.null(keep)) {  # the sample filter on the final matrix (all methods)
+  say("sample filter: ", sum(colnames(E) %in% keep), " of ", ncol(E), " samples kept"); E <- E[, colnames(E) %in% keep, drop = FALSE]
   if (!ncol(E)) stop("the sample filter kept no sample")
 }
 if (any(duplicated(colnames(E)))) stop("two columns matched the same GSM: ", paste(unique(colnames(E)[duplicated(colnames(E))]), collapse = ", "))
-PV <- if (method != "series_ratio_log10") tryCatch(matrix_values(), error = function(e) NULL) else NULL
+PV <- if (!method %in% c("series_ratio_log10", "series")) tryCatch(matrix_values(), error = function(e) NULL) else NULL
 proc_cor <- setNames(rep(NA_real_, ncol(E)), colnames(E))
 if (!is.null(PV) && nrow(PV) > 100) {  # our values against the authors' processed values, per sample (sample matching and orientation check)
   rn <- as.character(PV$feature); PV <- as.matrix(PV[, -1]); rownames(PV) <- rn

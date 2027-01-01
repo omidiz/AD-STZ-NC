@@ -6,7 +6,7 @@ or Derived Array Data File; platform_id = the GPL of the array design (A-AFFY-44
 "<name>: <value>" for each Characteristics[] column (sex, cell type, ...)."""
 import csv, gzip, hashlib, io, json, os, re, sys, time, urllib.request
 
-acc, rx, out, htsv = sys.argv[1], sys.argv[2], sys.argv[3], sys.argv[4]
+acc, rx, out, htsv = sys.argv[1].split("__")[0], sys.argv[2], sys.argv[3], sys.argv[4]  # "<record>__<cell>": one analysis cell
 os.makedirs(out, exist_ok=True)
 UA = {"User-Agent": "research-script"}
 AFFY = {"A-AFFY-44": "GPL570", "A-AFFY-37": "GPL571", "A-AFFY-33": "GPL96", "A-AFFY-34": "GPL97", "A-AFFY-141": "GPL6244",

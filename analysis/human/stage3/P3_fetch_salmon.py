@@ -4,7 +4,7 @@ $P3_SALMON_TARS), plus its series matrix: from GEO for a GSE record, else the on
 Usage: python3 -I P3_fetch_salmon.py <id> <unused> <outdir> <hash_tsv>"""
 import csv, glob, hashlib, os, shutil, subprocess, sys, tarfile
 
-acc, _, out, htsv = sys.argv[1:5]
+acc, _, out, htsv = sys.argv[1:5]; acc = acc.split("__")[0]
 here = os.path.dirname(os.path.abspath(__file__)); os.makedirs(out, exist_ok=True)
 want = {r["sample"] for r in csv.DictReader(open(os.path.join(here, "P3_fastq_samples.tsv")), delimiter="\t") if r["record"] == acc}
 tars = sorted(glob.glob(os.path.join(os.environ.get("P3_SALMON_TARS", "/kaggle/temp/salmon_tars"), "salmon_fastq_*.tar")))
