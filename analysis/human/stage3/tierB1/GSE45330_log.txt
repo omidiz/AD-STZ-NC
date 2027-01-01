@@ -20,3 +20,4 @@ panel blood: genes found 11; median score 0.05
 panel brain: genes found 12; median score 0 
 panel choroid_plexus: genes found 16; median score -0.03 
 panel ieg: genes found 13; median score -0.16 
+written: 47231 features x 79 samples (log2) 
