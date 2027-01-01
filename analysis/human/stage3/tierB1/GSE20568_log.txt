@@ -1,2 +1,8 @@
 GSE20568 method agilent_auto (2027-01-01 16:13:41 UTC) 
 series matrix: 1 file(s), 20 samples; platforms GPL10117 
+RAW.tar: 20 files; types txt.gz 
+Agilent format: Feature Extraction, channels 2 -> method agilent2 
+RAW.tar: 20 files; types txt.gz 
+--- GSM516848.txt.gz (0.6 MB): first lines 
+  Field	Meta Row	Meta Column	Row	Column	Flag	Signal Mean Cy3	Background Mean Cy3	Signal Median Cy3	Background Median Cy3	Signal Mean Cy5	Background Mean Cy5	Signal Median Cy5	Background Median Cy5	ID 
+  A	1	1	1	1	0	1920.0295	184.9082	1636.5	179	1179.8055	205.2442	916	203	UHNhcdna0001003 
