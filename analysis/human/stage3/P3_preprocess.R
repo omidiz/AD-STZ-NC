@@ -116,10 +116,12 @@ match_cols <- function(cols) {  # map matrix columns (sample names in an author 
     m <- match(paste("Sample", cn), pheno$title); g[!is.na(m)] <- pheno$geo_accession[m[!is.na(m)]]
     say("numbered columns matched to the samples 'Sample <n>' of the SDRF (assumption, checked by the sex check): ", sum(!is.na(m)))
   }
+  nt <- norm(pheno$title); np <- 0
   for (j in which(is.na(g))) {  # fallback: the column name is a title followed by a suffix (e.g. R15183_merged)
-    t <- which(startsWith(norm(cn[j]), norm(pheno$title)) & nchar(norm(pheno$title)) >= 4)
-    if (length(t) == 1 && !pheno$geo_accession[t] %in% g) { g[j] <- pheno$geo_accession[t]; say("  matched by prefix: ", cols[j], " -> ", pheno$title[t]) }
+    t <- which(startsWith(norm(cn[j]), nt) & nchar(nt) >= 4)
+    if (length(t) == 1 && !pheno$geo_accession[t] %in% g) { g[j] <- pheno$geo_accession[t]; np <- np + 1; if (np <= 3) say("  matched by prefix: ", cols[j], " -> ", pheno$title[t]) }
   }
+  if (np > 3) say("  matched by prefix: ", np, " columns in all")
   say("columns matched to GSM: ", sum(!is.na(g)), " of ", length(cols), if (any(is.na(g))) paste0("; unmatched e.g. ", paste(head(cols[is.na(g)], 5), collapse = ", ")) else "")
   if (!any(!is.na(g))) stop("no column matched a GSM: read the sample names by hand")
   g
@@ -130,13 +132,18 @@ sample_dye <- function(g) {  # dye of the sample channel of a two-colour array; 
   if (ref1 == ref2) stop("sample channel not clear for ", g)
   if (ref1) r$label_ch2 else r$label_ch1
 }
-matrix_values <- function() {  # the processed VALUE table of the series matrix (for the comparison check and series_ratio)
-  m <- rbindlist(lapply(mats, function(f) {
+matrix_values <- function() {  # the processed VALUE table of the series matrix (comparison check, series methods), read wide as it is
+  # (run tierB1: melt + dcast of GSE97810, 18415 x 1068 values, ran out of time and memory with four rows at once)
+  L <- lapply(mats, function(f) {
     l <- readLines(gzfile(f)); b <- grep("^!series_matrix_table_begin", l); e <- grep("^!series_matrix_table_end", l)
-    if (!length(b) || e - b < 3) return(NULL); d <- fread(text = l[(b + 1):(e - 1)], sep = "\t"); melt(d, id.vars = 1, variable.factor = FALSE)
-  }), fill = TRUE)
-  if (!nrow(m)) return(NULL); setnames(m, c("feature", "gsm", "value")); m[, value := suppressWarnings(as.numeric(value))]
-  dcast(m, feature ~ gsm, value.var = "value", fun.aggregate = mean)
+    if (!length(b) || e - b < 3) return(NULL)
+    d <- fread(text = l[(b + 1):(e - 1)], sep = "\t"); rm(l); setnames(d, 1, "feature"); d[, feature := as.character(feature)]
+    if (!is.null(keep)) d <- d[, c("feature", intersect(names(d)[-1], keep)), with = FALSE]
+    for (k in names(d)[-1]) if (!is.numeric(d[[k]])) set(d, j = k, value = suppressWarnings(as.numeric(d[[k]])))
+    unique(d, by = "feature")
+  })
+  L <- L[!sapply(L, is.null)]; if (!length(L)) return(NULL)
+  if (length(L) == 1) L[[1]] else Reduce(function(x, y) merge(x, y, by = "feature", all = TRUE), L)
 }
 read_author <- function(f) {  # a header one field shorter than the data rows means the first column (feature ids) has no name
   if (grepl("\\.xlsx?$", f)) return(as.data.table(readxl::read_excel(f)))

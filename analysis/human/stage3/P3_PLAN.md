@@ -218,3 +218,8 @@ CHECK 6, PROCESSED 3, FPKM-ONLY 1, TARGETED 1.
   finite in every sample. The mapping of arrays to samples is right (checked); most likely one unreadable array. Now an array
   with > 50% non-finite values is left out with FLAG UNREADABLE-ARRAY (technical reason, protocol 8.2), and the log counts the
   complete features. Redo: E-MTAB-5278.
+- 2027-01-01, Tier B batch 1, run 1: one row done (GSE120584, 1601 sera, series-matrix values) in 20 minutes, then nothing was
+  pushed for 3.5 hours: the four GSE97810 rows (1068 arrays in one file) ran at the same time and each rebuilt the series-matrix
+  value table (18415 x 1068) by melt + dcast for the comparison check. Fix: the value table is read wide as deposited and only for
+  the selected samples; the prefix fallback of the column matching no longer recomputes the titles per column and logs 3
+  examples; a GSE97810 cell now takes under a minute in the session test. JOBS 4. `tierB1/REDO`: the other 147 rows.
