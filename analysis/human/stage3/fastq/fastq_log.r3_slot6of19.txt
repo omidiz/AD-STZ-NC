@@ -1,0 +1,53 @@
+
+=== 2027-01-01 12:36 UTC environment (salmon 1.10, sra-tools, pigz; 4 CPUs)
+stack limit: 8192
+/kaggle/temp/AD-STZ-NC/analysis/human/stage3/run_fastq.sh: line 59:   657 Segmentation fault      (core dumped) "$x" --version > /dev/null 2>&1
+conda salmon fails here: 
+salmon: /kaggle/temp/fq/salmon-latest_linux_x86_64/bin/salmon (salmon 1.10.0)
+
+=== 2027-01-01 12:37 UTC salmon index (Ensembl 112 cDNA + ncRNA, k 31, no decoys), built while the first sample downloads
+round 3: 447 samples finished in earlier rounds
+disk for the FASTQ files: 2.5T free
+slot r3_slot6of19: 9 samples, 6 GB
+
+=== 2027-01-01 12:37 UTC samples: 3 downloading ahead while salmon quantifies the current one
+to do: 9 samples
+  GSM3732967 07246526371c3434deaa70a68c5a6c6b: aria2c exit 19 (https, try 1)
+  GSM2806215 64b4fce1034014127affa791b223d188: aria2c exit 19 (https, try 1)
+  GSM2806228 071f0e1988660e90dc2e1cb76c2cf894: aria2c exit 19 (https, try 1)
+  GSM3732967 07246526371c3434deaa70a68c5a6c6b: aria2c exit 1 (ftp, try 2)
+  GSM2806215 64b4fce1034014127affa791b223d188: aria2c exit 1 (ftp, try 2)
+  GSM2806228 071f0e1988660e90dc2e1cb76c2cf894: aria2c exit 1 (ftp, try 2)
+  GSM3732967 07246526371c3434deaa70a68c5a6c6b: aria2c exit 19 (https, try 3)
+  GSM2806215 64b4fce1034014127affa791b223d188: aria2c exit 19 (https, try 3)
+  GSM2806228 071f0e1988660e90dc2e1cb76c2cf894: aria2c exit 19 (https, try 3)
+  GSM3732967 07246526371c3434deaa70a68c5a6c6b: aria2c exit 1 (ftp, try 4)
+  GSM2806215 64b4fce1034014127affa791b223d188: aria2c exit 1 (ftp, try 4)
+  GSM2806228 071f0e1988660e90dc2e1cb76c2cf894: aria2c exit 1 (ftp, try 4)
+  GSM3732967 SRR8942868.fastq.gz: md5 differs from ENA (https, try 1)
+  GSM2806215 SRR6145416.fastq.gz: md5 differs from ENA (https, try 1)
+index ready: 876M
+  GSM2806228 SRR6145429.fastq.gz: md5 differs from ENA (https, try 1)
+  GSM3732967 SRR8942868.fastq.gz: md5 differs from ENA (ftp, try 2)
+  GSM2806215 SRR6145416.fastq.gz: md5 differs from ENA (ftp, try 2)
+  GSM3732967 SRR8942868.fastq.gz: md5 differs from ENA (https, try 3)
+  GSM2806215 SRR6145416.fastq.gz: md5 differs from ENA (https, try 3)
+  GSM3732967 SRR8942868.fastq.gz: md5 differs from ENA (ftp, try 4)
+  GSM3732967: not from ENA; SRA open-data bucket + fasterq-dump
+  GSM2806228 SRR6145429.fastq.gz: md5 differs from ENA (ftp, try 2)
+  GSM2806215 SRR6145416.fastq.gz: md5 differs from ENA (ftp, try 4)
+  GSM2806215: not from ENA; SRA open-data bucket + fasterq-dump
+  GSM2806228 SRR6145429.fastq.gz: aria2c exit 1 (https, try 3)
+  GSM2806228 SRR6145429.fastq.gz: md5 differs from ENA (ftp, try 4)
+  GSM2806228: not from ENA; SRA open-data bucket + fasterq-dump
+  GSM3732971 c7b269fd4f185a9878eb3ed12e63a26a: aria2c exit 19 (https, try 1)
+  GSM3732971 c7b269fd4f185a9878eb3ed12e63a26a: aria2c exit 1 (ftp, try 2)
+  GSM3732971 c7b269fd4f185a9878eb3ed12e63a26a: aria2c exit 19 (https, try 3)
+  GSM3732971 c7b269fd4f185a9878eb3ed12e63a26a: aria2c exit 1 (ftp, try 4)
+  GSM3732971 SRR8942872.fastq.gz: md5 differs from ENA (https, try 1)
+  GSM3732971 SRR8942872.fastq.gz: md5 differs from ENA (ftp, try 2)
+  GSM3732971 SRR8942872.fastq.gz: md5 differs from ENA (https, try 3)
+  GSM3732971 SRR8942872.fastq.gz: md5 differs from ENA (ftp, try 4)
+  GSM3732971: not from ENA; SRA open-data bucket + fasterq-dump
+GSM2806228 (GSE104704): done, source sra, reads 40036785, mapped 54.99%
+upload salmon_fastq_r3_slot6of19.tar (3420160 bytes): HTTP 201
