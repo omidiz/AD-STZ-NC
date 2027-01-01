@@ -1,0 +1,2 @@
+record	sample	runs	source	num_processed	num_mapped	percent_mapped	library_type	status	utc
+PRJNA949611	SAMN33947986	SRR23992118	ena	46872252	39691679	84.68	IU	done	2027-01-01 06:19
