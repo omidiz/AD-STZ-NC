@@ -1,0 +1,32 @@
+20:39:43 STAR index: /kaggle/input/datasets/omidiz/nic-index-star-d/star_index/idx | salmon index: /kaggle/input/datasets/omidiz/nic-index-salmon-d/salmon_index/idx | GTF: ['/kaggle/input/datasets/omidiz/nic-index-star-d/star_index/genes.gtf'] | tx2gene: ['/kaggle/temp/AD-STZ-NC/New_start/03_nicotine/results/tx2gene.tsv.gz']
+20:39:44 shard 12: 6 samples, 6 to do; budget 11.2 h; 4 CPUs
+20:39:44 SRR34862608 (Ctrl_7M, PRJNA1301423_HIP, 10.2 GB)
+21:17:36    download attempt 1 failed or MD5 mismatch: https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR348/008/SRR34862608/SRR34862608_1.fastq.gz
+22:01:51    download attempt 2 failed or MD5 mismatch: https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR348/008/SRR34862608/SRR34862608_1.fastq.gz
+22:09:26    download attempt 3 failed or MD5 mismatch: https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR348/008/SRR34862608/SRR34862608_1.fastq.gz
+22:53:08    download attempt 4 failed or MD5 mismatch: https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR348/008/SRR34862608/SRR34862608_1.fastq.gz
+22:54:29    FAILED SRR34862608: download failed: https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR348/008/SRR34862608/SRR34862608_1.fastq.gz
+22:54:29 SRR13884073 (NLF_18m_B1, PRJNA707410_HIP, 3.7 GB)
+23:01:54    download attempt 1 failed or MD5 mismatch: https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR138/073/SRR13884073/SRR13884073_1.fastq.gz
+23:14:24    download attempt 2 failed or MD5 mismatch: https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR138/073/SRR13884073/SRR13884073_1.fastq.gz
+23:23:53    download attempt 3 failed or MD5 mismatch: https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR138/073/SRR13884073/SRR13884073_1.fastq.gz
+23:41:14    download attempt 4 failed or MD5 mismatch: https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR138/073/SRR13884073/SRR13884073_1.fastq.gz
+23:42:34    FAILED SRR13884073: download failed: https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR138/073/SRR13884073/SRR13884073_1.fastq.gz
+23:42:34 SRR13884086 (NLF_18m_B2, PRJNA707410_HIP, 2.9 GB)
+23:52:15    download attempt 1 failed or MD5 mismatch: https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR138/086/SRR13884086/SRR13884086_1.fastq.gz
+00:09:36    download attempt 2 failed or MD5 mismatch: https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR138/086/SRR13884086/SRR13884086_1.fastq.gz
+00:10:16    download attempt 3 failed or MD5 mismatch: https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR138/086/SRR13884086/SRR13884086_1.fastq.gz
+00:33:44    download attempt 1 failed or MD5 mismatch: https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR138/086/SRR13884086/SRR13884086_2.fastq.gz
+01:45:08    SRR13884086 done in 122.5 min (salmon 85.28 %, STAR unique 87.28 %, assigned 77.43 %, ISR); push exit 0
+01:45:08 SRR13884049 (NLGF_9m_B7, PRJNA707410_HIP, 2.3 GB)
+01:52:17    download attempt 1 failed or MD5 mismatch: https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR138/049/SRR13884049/SRR13884049_2.fastq.gz
+02:45:01    SRR13884049 done in 59.8 min (salmon 87.91 %, STAR unique 89.17 %, assigned 78.41 %, ISR); push exit 0
+02:45:01 SRR13884029 (WT_6m_B6, PRJNA707410_HIP, 1.7 GB)
+03:26:06    SRR13884029 done in 41.0 min (salmon 89.27 %, STAR unique 91.48 %, assigned 80.44 %, ISR); push exit 0
+03:26:06 SRR13884065 (WT_9m_B1, PRJNA707410_HIP, 3.5 GB)
+03:45:40    download attempt 1 failed or MD5 mismatch: https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR138/065/SRR13884065/SRR13884065_1.fastq.gz
+03:50:05    download attempt 2 failed or MD5 mismatch: https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR138/065/SRR13884065/SRR13884065_1.fastq.gz
+04:02:10    download attempt 3 failed or MD5 mismatch: https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR138/065/SRR13884065/SRR13884065_1.fastq.gz
+04:12:11    download attempt 4 failed or MD5 mismatch: https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR138/065/SRR13884065/SRR13884065_1.fastq.gz
+04:13:31    FAILED SRR13884065: download failed: https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR138/065/SRR13884065/SRR13884065_1.fastq.gz
+04:13:31 finished: 3 of 6 samples of shard 12 done; left: ['SRR34862608', 'SRR13884073', 'SRR13884065']; failed in this run: ['SRR34862608', 'SRR13884073', 'SRR13884065']
