@@ -1,0 +1,29 @@
+{
+ "Run": "SRR13884043",
+ "Sample": "WT_9m_B7",
+ "Comparison": "PRJNA707410_HIP",
+ "Layout": "PAIRED",
+ "Started": "2027-01-02 02:54",
+ "Download_min": 8.2,
+ "Reads_in": 47674838,
+ "Reads_after_fastp": 47593072,
+ "Q30_after": 0.92313,
+ "Duplication": 0.106412,
+ "Adapter_trimmed_reads": 1248907,
+ "Fastp_min": 4.4,
+ "Salmon_mapping_rate": 87.5,
+ "Library_type": "ISR",
+ "Salmon_min": 10.1,
+ "STAR_unique_pct": 89.97,
+ "STAR_multi_pct": 5.9,
+ "featureCounts_strand": 2,
+ "featureCounts_assigned_pct": 78.91,
+ "featureCounts_assigned": 19476495,
+ "STAR_featureCounts_min": 20.8,
+ "Total_min": 43.5,
+ "Finished": "2027-01-02 03:38",
+ "Versions": {
+  "STAR": "2.7.11b",
+  "salmon": "salmon 1.10.0"
+ }
+}
