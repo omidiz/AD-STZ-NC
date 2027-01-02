@@ -1,0 +1,33 @@
+20:42:40 STAR index: /kaggle/input/datasets/omidiz/nic-index-star-d/star_index/idx | salmon index: /kaggle/input/datasets/omidiz/nic-index-salmon-d/salmon_index/idx | GTF: ['/kaggle/input/datasets/omidiz/nic-index-star-d/star_index/genes.gtf'] | tx2gene: ['/kaggle/temp/AD-STZ-NC/New_start/03_nicotine/results/tx2gene.tsv.gz']
+20:42:42 shard 14: 6 samples, 6 to do; budget 11.2 h; 4 CPUs
+20:42:42 SRR34862591 (AD_8M, PRJNA1301423_HIP, 10.0 GB)
+22:01:08    download attempt 1 failed or MD5 mismatch: https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR348/091/SRR34862591/SRR34862591_1.fastq.gz
+22:08:49    download attempt 2 failed or MD5 mismatch: https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR348/091/SRR34862591/SRR34862591_1.fastq.gz
+22:29:37    download attempt 3 failed or MD5 mismatch: https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR348/091/SRR34862591/SRR34862591_1.fastq.gz
+23:40:15    download attempt 4 failed or MD5 mismatch: https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR348/091/SRR34862591/SRR34862591_1.fastq.gz
+23:41:36    FAILED SRR34862591: download failed: https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR348/091/SRR34862591/SRR34862591_1.fastq.gz
+23:41:36 SRR13884071 (NLF_9m_B1, PRJNA707410_HIP, 3.3 GB)
+23:47:34    download attempt 1 failed or MD5 mismatch: https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR138/071/SRR13884071/SRR13884071_1.fastq.gz
+00:00:40    download attempt 2 failed or MD5 mismatch: https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR138/071/SRR13884071/SRR13884071_1.fastq.gz
+00:34:06    download attempt 3 failed or MD5 mismatch: https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR138/071/SRR13884071/SRR13884071_1.fastq.gz
+00:47:52    download attempt 4 failed or MD5 mismatch: https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR138/071/SRR13884071/SRR13884071_1.fastq.gz
+00:49:12    FAILED SRR13884071: download failed: https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR138/071/SRR13884071/SRR13884071_1.fastq.gz
+00:49:12 SRR13884057 (NLGF_3m_B8, PRJNA707410_HIP, 2.7 GB)
+00:49:13    download attempt 1 failed or MD5 mismatch: https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR138/057/SRR13884057/SRR13884057_1.fastq.gz
+02:07:30    SRR13884057 done in 78.2 min (salmon 87.86 %, STAR unique 90.73 %, assigned 79.27 %, ISR); push exit 0
+02:07:30 SRR13884024 (NLGF_6m_B5, PRJNA707410_HIP, 1.8 GB)
+02:21:10    download attempt 1 failed or MD5 mismatch: https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR138/024/SRR13884024/SRR13884024_2.fastq.gz
+03:09:51    SRR13884024 done in 62.3 min (salmon 88.22 %, STAR unique 90.25 %, assigned 79.06 %, ISR); push exit 0
+03:09:51 SRR13884103 (WT_18m_B4, PRJNA707410_HIP, 4.5 GB)
+03:39:34    download attempt 1 failed or MD5 mismatch: https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR138/003/SRR13884103/SRR13884103_1.fastq.gz
+03:57:51    download attempt 2 failed or MD5 mismatch: https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR138/003/SRR13884103/SRR13884103_1.fastq.gz
+04:09:40    download attempt 3 failed or MD5 mismatch: https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR138/003/SRR13884103/SRR13884103_1.fastq.gz
+04:22:12    download attempt 4 failed or MD5 mismatch: https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR138/003/SRR13884103/SRR13884103_1.fastq.gz
+04:23:33    FAILED SRR13884103: download failed: https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR138/003/SRR13884103/SRR13884103_1.fastq.gz
+04:23:33 SRR13884056 (WT_9m_B8, PRJNA707410_HIP, 2.0 GB)
+04:30:12    download attempt 1 failed or MD5 mismatch: https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR138/056/SRR13884056/SRR13884056_1.fastq.gz
+04:44:52    download attempt 1 failed or MD5 mismatch: https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR138/056/SRR13884056/SRR13884056_2.fastq.gz
+04:52:39    download attempt 2 failed or MD5 mismatch: https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR138/056/SRR13884056/SRR13884056_2.fastq.gz
+04:59:49    download attempt 3 failed or MD5 mismatch: https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR138/056/SRR13884056/SRR13884056_2.fastq.gz
+05:51:12    SRR13884056 done in 87.6 min (salmon 87.94 %, STAR unique 89.58 %, assigned 79.31 %, ISR); push exit 0
+05:51:12 finished: 3 of 6 samples of shard 14 done; left: ['SRR34862591', 'SRR13884071', 'SRR13884103']; failed in this run: ['SRR34862591', 'SRR13884071', 'SRR13884103']
