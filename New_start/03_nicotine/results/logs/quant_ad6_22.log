@@ -1,0 +1,18 @@
+09:12:36 STAR index: /kaggle/input/datasets/omidiz/nic-index-star-d/star_index/idx | salmon index: /kaggle/input/datasets/omidiz/nic-index-salmon-d/salmon_index/idx | GTF: ['/kaggle/input/datasets/omidiz/nic-index-star-d/star_index/genes.gtf'] | tx2gene: ['/kaggle/temp/AD-STZ-NC/New_start/03_nicotine/results/tx2gene.tsv.gz']
+09:12:37 shard 22: 5 samples, 5 to do; budget 11.2 h; 4 CPUs
+09:12:37 SRR34862632 (ADVeh_6M, PRJNA1301423_HIP, 8.7 GB)
+09:22:26    download attempt 1 failed or MD5 mismatch: https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR348/032/SRR34862632/SRR34862632_1.fastq.gz
+12:15:48    SRR34862632 done in 183.1 min (salmon 87.82 %, STAR unique 88.88 %, assigned 83.22 %, ISR); push exit 0
+12:15:48 SRR34862640 (CtrlVeh_6M, PRJNA1301423_HIP, 9.2 GB)
+12:18:00    download attempt 1 failed or MD5 mismatch: https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR348/040/SRR34862640/SRR34862640_1.fastq.gz
+12:18:20    download attempt 2 failed or MD5 mismatch: https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR348/040/SRR34862640/SRR34862640_1.fastq.gz
+12:26:25    download attempt 3 failed or MD5 mismatch: https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR348/040/SRR34862640/SRR34862640_1.fastq.gz
+12:35:32    download attempt 4 failed or MD5 mismatch: https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR348/040/SRR34862640/SRR34862640_1.fastq.gz
+12:36:53    FAILED SRR34862640: download failed: https://ftp.sra.ebi.ac.uk/vol1/fastq/SRR348/040/SRR34862640/SRR34862640_1.fastq.gz
+12:36:53 SRR13884033 (NLGF_3m_B6, PRJNA707410_HIP, 2.6 GB)
+13:23:48    SRR13884033 done in 46.9 min (salmon 87.83 %, STAR unique 89.68 %, assigned 78.76 %, ISR); push exit 0
+13:23:48 SRR13884051 (WT_3m_B8, PRJNA707410_HIP, 2.1 GB)
+14:02:18    SRR13884051 done in 38.4 min (salmon 88.45 %, STAR unique 90.22 %, assigned 79.16 %, ISR); push exit 0
+14:02:18 SRR13884052 (WT_3m_B8, PRJNA707410_HIP, 1.7 GB)
+14:36:40    SRR13884052 done in 34.3 min (salmon 87.62 %, STAR unique 89.52 %, assigned 78.93 %, ISR); push exit 0
+14:36:40 finished: 4 of 5 samples of shard 22 done; left: ['SRR34862640']; failed in this run: ['SRR34862640']
